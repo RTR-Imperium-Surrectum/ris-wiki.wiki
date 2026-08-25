@@ -517,3 +517,7 @@ Acarnanian League begins with **3 settlements** and **8,700** people.
 </details>
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+### Automation check
+
+This note was written on the wiki to prove the sync reaches the published site. It will be removed.
