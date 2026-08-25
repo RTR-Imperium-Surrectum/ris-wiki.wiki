@@ -1,3 +1,7 @@
+> 📖 This wiki is an editable mirror. The **[styled site](https://tarnholm.github.io/ris-wiki/)** has search and full formatting.
+>
+> ⚠️ These pages are generated from the RIS data files — edits here are overwritten on the next import.
+
 # RIS vs Vanilla — what is different
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/art/ris-logo.png" alt="Rome: Total Realism — Imperium Surrectum" width="128" style="float:none;margin:.2rem 0 1rem">
