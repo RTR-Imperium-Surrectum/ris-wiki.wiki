@@ -27,10 +27,10 @@ Acquisition is tied to traits: [Pillager](/Tarnholm/ris-wiki/wiki/traits-p#pilla
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 2% | `RemainingMPPercentage = 100 and Trait Disciplinarian >= 2 and FactionType trinovantes and IsGeneral` |
-| ending a turn in a settlement | 2% | `RemainingMPPercentage = 100 and Trait Disciplinarian >= 2 and FactionType trinovantes` |
-| ending a turn in a settlement | 2% | `RemainingMPPercentage = 100 and Trait Despoiler >= 1` |
-| ending a turn in a settlement | 2% | `Trait Despoiler >= 1 and RemainingMPPercentage = 100 and SettlementBuildingExists >= stadium` |
+| ending a turn in a settlement | 2% | `RemainingMPPercentage > 90 and Trait Disciplinarian >= 2 and FactionType trinovantes and IsGeneral` |
+| ending a turn in a settlement | 2% | `RemainingMPPercentage > 90 and Trait Disciplinarian >= 2 and FactionType trinovantes` |
+| ending a turn in a settlement | 2% | `RemainingMPPercentage > 90 and Trait Despoiler >= 1` |
+| ending a turn in a settlement | 2% | `Trait Despoiler >= 1 and RemainingMPPercentage > 90 and SettlementBuildingExists >= stadium` |
 
 </details>
 
@@ -58,17 +58,17 @@ Acquisition is tied to the trait: [Casual Adulterer](/Tarnholm/ris-wiki/wiki/tra
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 4% | `Trait Girls >= 2 and SettlementBuildingExists >= proconsuls_palace and SettlementBuildingExists >= baths and RemainingMPPercentage = 100` |
-| ending a turn in a settlement | 4% | `Trait Girls >= 1 and SettlementBuildingExists >= proconsuls_palace and RemainingMPPercentage = 100 and I_TurnNumber >=  750 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| ending a turn in a settlement | 4% | `Trait Girls >= 1 and SettlementBuildingExists >= proconsuls_palace and RemainingMPPercentage = 100 and I_TurnNumber >=  750 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
+| ending a turn in a settlement | 4% | `Trait Girls >= 2 and SettlementBuildingExists >= proconsuls_palace and SettlementBuildingExists >= baths and RemainingMPPercentage > 90` |
+| ending a turn in a settlement | 4% | `Trait Girls >= 1 and SettlementBuildingExists >= proconsuls_palace and RemainingMPPercentage > 90 and I_TurnNumber >=  750 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
+| ending a turn in a settlement | 4% | `Trait Girls >= 1 and SettlementBuildingExists >= proconsuls_palace and RemainingMPPercentage > 90 and I_TurnNumber >=  750 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
 
 </details>
 
 ---
 
-### Rescued Merchant
+### Rescued Phoenician Merchant
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/arismerchant.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** — one in the world at a time · never alongside [Rescued Merchant](/Tarnholm/ris-wiki/wiki/ancillaries-r#rescued-merchant-phoenician-merchant2), [Rescued Merchant](/Tarnholm/ris-wiki/wiki/ancillaries-r#rescued-merchant-phoenician-merchant3).
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/arismerchant.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** — one in the world at a time · never alongside [Rescued Phoenician Merchant](/Tarnholm/ris-wiki/wiki/ancillaries-r#rescued-phoenician-merchant-phoenician-merchant2), [Rescued Phoenician Merchant](/Tarnholm/ris-wiki/wiki/ancillaries-r#rescued-phoenician-merchant-phoenician-merchant3).
 
 **Effects:** +1 Management, +15 Tax Collection
 
@@ -91,9 +91,9 @@ Acquisition is tied to traits: [Benevolent Ruler](/Tarnholm/ris-wiki/wiki/traits
 
 ---
 
-### Rescued Merchant (phoenician merchant2)
+### Rescued Phoenician Merchant (phoenician merchant2)
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/arismerchant.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** — one in the world at a time · never alongside [Rescued Merchant](/Tarnholm/ris-wiki/wiki/ancillaries-r#rescued-merchant), [Rescued Merchant](/Tarnholm/ris-wiki/wiki/ancillaries-r#rescued-merchant-phoenician-merchant3).
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/arismerchant.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** — one in the world at a time · never alongside [Rescued Phoenician Merchant](/Tarnholm/ris-wiki/wiki/ancillaries-r#rescued-phoenician-merchant), [Rescued Phoenician Merchant](/Tarnholm/ris-wiki/wiki/ancillaries-r#rescued-phoenician-merchant-phoenician-merchant3).
 
 **Effects:** +1 Management, +15 Tax Collection
 
@@ -116,9 +116,9 @@ Acquisition is tied to traits: [Benevolent Ruler](/Tarnholm/ris-wiki/wiki/traits
 
 ---
 
-### Rescued Merchant (phoenician merchant3)
+### Rescued Phoenician Merchant (phoenician merchant3)
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/arismerchant.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** — one in the world at a time · never alongside [Rescued Merchant](/Tarnholm/ris-wiki/wiki/ancillaries-r#rescued-merchant), [Rescued Merchant](/Tarnholm/ris-wiki/wiki/ancillaries-r#rescued-merchant-phoenician-merchant2).
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/arismerchant.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** — one in the world at a time · never alongside [Rescued Phoenician Merchant](/Tarnholm/ris-wiki/wiki/ancillaries-r#rescued-phoenician-merchant), [Rescued Phoenician Merchant](/Tarnholm/ris-wiki/wiki/ancillaries-r#rescued-phoenician-merchant-phoenician-merchant2).
 
 **Effects:** +1 Management, +15 Tax Collection
 
@@ -187,8 +187,8 @@ Acquisition is tied to traits: [Benevolent Ruler](/Tarnholm/ris-wiki/wiki/traits
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 4% | `AgentType = diplomat and RemainingMPPercentage = 100 and SettlementBuildingExists >= ludus_magnus` |
-| ending a turn in a settlement | 2% | `RemainingMPPercentage = 100 and SettlementBuildingExists >= academy and AgentType = diplomat` |
+| ending a turn in a settlement | 4% | `AgentType = diplomat and RemainingMPPercentage > 90 and SettlementBuildingExists >= ludus_magnus` |
+| ending a turn in a settlement | 2% | `RemainingMPPercentage > 90 and SettlementBuildingExists >= academy and AgentType = diplomat` |
 
 </details>
 
@@ -238,7 +238,7 @@ Acquisition is tied to the trait: [Wealthy](/Tarnholm/ris-wiki/wiki/traits-w#wea
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 1% | `IsGeneral and HasResource thracian and Trait Wealthy >= 1 and RemainingMPPercentage = 100` |
+| ending a turn in a settlement | 1% | `IsGeneral and HasResource thracian and Trait Wealthy >= 1 and RemainingMPPercentage > 90` |
 
 </details>
 
@@ -346,7 +346,7 @@ Acquisition is tied to the trait: [Wealthy](/Tarnholm/ris-wiki/wiki/traits-w#wea
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 1% | `IsGeneral and HasResource thracian and CultureType thracian and RemainingMPPercentage = 100 and IsFactionLeader and Attribute Influence > 2 and Trait Wealthy >= 2` |
+| ending a turn in a settlement | 1% | `IsGeneral and HasResource thracian and CultureType thracian and RemainingMPPercentage > 90 and IsFactionLeader and Attribute Influence > 2 and Trait Wealthy >= 2` |
 
 </details>
 
@@ -374,7 +374,7 @@ Acquisition is tied to the trait: [Wealthy](/Tarnholm/ris-wiki/wiki/traits-w#wea
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 1% | `IsGeneral and CultureType thracian and RemainingMPPercentage = 100 and IsFactionLeader and Attribute Influence > 5 and Trait Wealthy >= 1` |
+| ending a turn in a settlement | 1% | `IsGeneral and CultureType thracian and RemainingMPPercentage > 90 and IsFactionLeader and Attribute Influence > 5 and Trait Wealthy >= 1` |
 
 </details>
 
@@ -402,7 +402,7 @@ Acquisition is tied to traits: [Rational Concerns](/Tarnholm/ris-wiki/wiki/trait
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 1% | `RemainingMPPercentage = 100 and SettlementBuildingExists >= awesome_temple and SettlementBuildingExists >= smiths_workshop and not FactionType sparta and not FactionType pergamon and not FactionType greeks and not Factio…` |
+| ending a turn in a settlement | 1% | `RemainingMPPercentage > 90 and SettlementBuildingExists >= awesome_temple and SettlementBuildingExists >= smiths_workshop and not FactionType sparta and not FactionType pergamon and not FactionType greeks and not Faction…` |
 
 </details>
 
@@ -429,8 +429,8 @@ Acquisition is tied to traits: [Rational Concerns](/Tarnholm/ris-wiki/wiki/trait
 | When | Chance | Conditions |
 |---|---:|---|
 | after a battle | 3% | `not Routs and WonBattle and IsGeneral` |
-| at the end of the character's turn | 2% | `EndedInSettlement and RemainingMPPercentage = 100 and SettlementBuildingExists >= awesome_temple and SettlementBuildingExists >= baths and RandomPercent < 10 and IsGeneral` |
-| ending a turn in a settlement | 2% | `IsGeneral and RemainingMPPercentage = 100 and SettlementBuildingExists >= stadium and RandomPercent < 10` |
+| at the end of the character's turn | 2% | `EndedInSettlement and RemainingMPPercentage > 90 and SettlementBuildingExists >= awesome_temple and SettlementBuildingExists >= baths and RandomPercent < 10 and IsGeneral` |
+| ending a turn in a settlement | 2% | `IsGeneral and RemainingMPPercentage > 90 and SettlementBuildingExists >= stadium and RandomPercent < 10` |
 
 </details>
 

@@ -10,7 +10,7 @@
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/labeatae.png" alt="Labeatae" width="120" height="120" style="vertical-align:middle">
 
-**[Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/illyrian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Illyrian](/Tarnholm/ris-wiki/wiki/religions-illyrian) · **2** settlements · capital **Skodra** · **4,000** people · **3** characters · **17** faction units · **430** regional
+**[Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/illyrian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Illyrian](/Tarnholm/ris-wiki/wiki/religions-illyrian) · **2** settlements · capital **Skodra** · **5,700** people · **3** characters · **17** faction units · **430** regional
 
 </div>
 
@@ -22,17 +22,17 @@
 
 ## Starting settlements
 
-Labeatae begins with **2 settlements** and **4,000** people.
+Labeatae begins with **2 settlements** and **5,700** people.
 
 | Settlement | Region | Size | Population | Already built |
 |---|---|---|---:|---|
-| [Skodra](/Tarnholm/ris-wiki/wiki/settlements-Skodra) **(capital)** | [Labeataia](/Tarnholm/ris-wiki/wiki/regions-Labeataia) | large town | 3,000 | 11 buildings |
-| [Meteon](/Tarnholm/ris-wiki/wiki/settlements-Meteon) | [Boreia Labeataia](/Tarnholm/ris-wiki/wiki/regions-Boreios_Labeataia) | town | 1,000 | 3 buildings |
+| [Skodra](/Tarnholm/ris-wiki/wiki/settlements-Skodra) **(capital)** | [Labeataia](/Tarnholm/ris-wiki/wiki/regions-Labeataia) | large town | 3,800 | 11 buildings |
+| [Meteon](/Tarnholm/ris-wiki/wiki/settlements-Meteon) | [Boreia Labeataia](/Tarnholm/ris-wiki/wiki/regions-Boreios_Labeataia) | town | 1,900 | 3 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Skodra](/Tarnholm/ris-wiki/wiki/settlements-Skodra), in [Labeataia](/Tarnholm/ris-wiki/wiki/regions-Labeataia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Irrigation Ditches (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Skodra](/Tarnholm/ris-wiki/wiki/settlements-Skodra), in [Labeataia](/Tarnholm/ris-wiki/wiki/regions-Labeataia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Basin Irrigation (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
 
 **[Meteon](/Tarnholm/ris-wiki/wiki/settlements-Meteon), in [Boreia Labeataia](/Tarnholm/ris-wiki/wiki/regions-Boreios_Labeataia)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region)
 

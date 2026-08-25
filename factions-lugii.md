@@ -10,7 +10,7 @@
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/lugii.png" alt="Lugii" width="120" height="120" style="vertical-align:middle">
 
-**[Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/germanic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Germanic](/Tarnholm/ris-wiki/wiki/religions-germanic) · **5** settlements · capital **Leucaristus** · **8,175** people · **3** characters · **18** faction units · **438** regional
+**[Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/germanic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Germanic](/Tarnholm/ris-wiki/wiki/religions-germanic) · **5** settlements · capital **Leucaristus** · **11,200** people · **3** characters · **18** faction units · **438** regional
 
 </div>
 
@@ -30,28 +30,28 @@
 
 ## Starting settlements
 
-Lugii begins with **5 settlements** and **8,175** people.
+Lugii begins with **5 settlements** and **11,200** people.
 
 | Settlement | Region | Size | Population | Already built |
 |---|---|---|---:|---|
-| [Leucaristus](/Tarnholm/ris-wiki/wiki/settlements-Leucaristus) **(capital)** | [Naharvalia](/Tarnholm/ris-wiki/wiki/regions-Naharvalia) | large town | 2,500 | 10 buildings |
-| [Helveconium](/Tarnholm/ris-wiki/wiki/settlements-Helveconium) | [Helveconia](/Tarnholm/ris-wiki/wiki/regions-Helveconia) | town | 725 | 3 buildings |
-| [Harium](/Tarnholm/ris-wiki/wiki/settlements-Harium) | [Haria](/Tarnholm/ris-wiki/wiki/regions-Haria) | town | 2,300 | 3 buildings |
-| [Manimium](/Tarnholm/ris-wiki/wiki/settlements-Manimium) | [Manimia](/Tarnholm/ris-wiki/wiki/regions-Manimia) | town | 580 | 3 buildings |
-| [Helisium](/Tarnholm/ris-wiki/wiki/settlements-Helisium) | [Helisia](/Tarnholm/ris-wiki/wiki/regions-Helisia) | town | 2,070 | 3 buildings |
+| [Leucaristus](/Tarnholm/ris-wiki/wiki/settlements-Leucaristus) **(capital)** | [Naharvalia](/Tarnholm/ris-wiki/wiki/regions-Naharvalia) | large town | 2,800 | 10 buildings |
+| [Helveconium](/Tarnholm/ris-wiki/wiki/settlements-Helveconium) | [Helveconia](/Tarnholm/ris-wiki/wiki/regions-Helveconia) | town | 1,900 | 3 buildings |
+| [Harium](/Tarnholm/ris-wiki/wiki/settlements-Harium) | [Haria](/Tarnholm/ris-wiki/wiki/regions-Haria) | town | 2,600 | 4 buildings |
+| [Manimium](/Tarnholm/ris-wiki/wiki/settlements-Manimium) | [Manimia](/Tarnholm/ris-wiki/wiki/regions-Manimia) | town | 1,600 | 4 buildings |
+| [Helisium](/Tarnholm/ris-wiki/wiki/settlements-Helisium) | [Helisia](/Tarnholm/ris-wiki/wiki/regions-Helisia) | town | 2,300 | 4 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Leucaristus](/Tarnholm/ris-wiki/wiki/settlements-Leucaristus), in [Naharvalia](/Tarnholm/ris-wiki/wiki/regions-Naharvalia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Slash and Burn (Crops)](/Tarnholm/ris-wiki/wiki/buildings-shifting_cultivation), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Leucaristus](/Tarnholm/ris-wiki/wiki/settlements-Leucaristus), in [Naharvalia](/Tarnholm/ris-wiki/wiki/regions-Naharvalia)** — [Small Treasury](/Tarnholm/ris-wiki/wiki/buildings-capital_treasury), [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Slash and Burn (Crops)](/Tarnholm/ris-wiki/wiki/buildings-shifting_cultivation), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
 
 **[Helveconium](/Tarnholm/ris-wiki/wiki/settlements-Helveconium), in [Helveconia](/Tarnholm/ris-wiki/wiki/regions-Helveconia)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region)
 
-**[Harium](/Tarnholm/ris-wiki/wiki/settlements-Harium), in [Haria](/Tarnholm/ris-wiki/wiki/regions-Haria)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region)
+**[Harium](/Tarnholm/ris-wiki/wiki/settlements-Harium), in [Haria](/Tarnholm/ris-wiki/wiki/regions-Haria)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Hunting Grounds (Rural)](/Tarnholm/ris-wiki/wiki/buildings-hunters)
 
-**[Manimium](/Tarnholm/ris-wiki/wiki/settlements-Manimium), in [Manimia](/Tarnholm/ris-wiki/wiki/regions-Manimia)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region)
+**[Manimium](/Tarnholm/ris-wiki/wiki/settlements-Manimium), in [Manimia](/Tarnholm/ris-wiki/wiki/regions-Manimia)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Horse Trainer (Rural)](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer)
 
-**[Helisium](/Tarnholm/ris-wiki/wiki/settlements-Helisium), in [Helisia](/Tarnholm/ris-wiki/wiki/regions-Helisia)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region)
+**[Helisium](/Tarnholm/ris-wiki/wiki/settlements-Helisium), in [Helisia](/Tarnholm/ris-wiki/wiki/regions-Helisia)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Mast Pasturing (Adaptive husbandry)](/Tarnholm/ris-wiki/wiki/buildings-forest_pastoralism), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region)
 
 </details>
 

@@ -2,7 +2,7 @@
 
 [← all traits](/Tarnholm/ris-wiki/wiki/traits) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-**76** traits whose display name begins with **T**.
+**77** traits whose display name begins with **T**.
 [A](/Tarnholm/ris-wiki/wiki/traits-a) · [B](/Tarnholm/ris-wiki/wiki/traits-b) · [C](/Tarnholm/ris-wiki/wiki/traits-c) · [D](/Tarnholm/ris-wiki/wiki/traits-d) · [E](/Tarnholm/ris-wiki/wiki/traits-e) · [F](/Tarnholm/ris-wiki/wiki/traits-f) · [G](/Tarnholm/ris-wiki/wiki/traits-g) · [H](/Tarnholm/ris-wiki/wiki/traits-h) · [I](/Tarnholm/ris-wiki/wiki/traits-i) · [J](/Tarnholm/ris-wiki/wiki/traits-j) · [K](/Tarnholm/ris-wiki/wiki/traits-k) · [L](/Tarnholm/ris-wiki/wiki/traits-l) · [M](/Tarnholm/ris-wiki/wiki/traits-m) · [N](/Tarnholm/ris-wiki/wiki/traits-n) · [O](/Tarnholm/ris-wiki/wiki/traits-o) · [P](/Tarnholm/ris-wiki/wiki/traits-p) · [Q](/Tarnholm/ris-wiki/wiki/traits-q) · [R](/Tarnholm/ris-wiki/wiki/traits-r) · [S](/Tarnholm/ris-wiki/wiki/traits-s) · **T** · [U](/Tarnholm/ris-wiki/wiki/traits-u) · [V](/Tarnholm/ris-wiki/wiki/traits-v) · [W](/Tarnholm/ris-wiki/wiki/traits-w) · [Y](/Tarnholm/ris-wiki/wiki/traits-y) · [Z](/Tarnholm/ris-wiki/wiki/traits-z)
 
 ### Tamias
@@ -596,7 +596,7 @@ Appears on family members — generals, governors, leaders · pulls against [Pen
 
 **Effects:** no stat effects
 
-> The Assembly, sometimes called 'the Commons', is one of the powerbases in Carthage. The People's Assembly acts as the deciding party if the aristocratic Council of the Elders and the Suffetes cannot reach an agreement on something. The Carthaginian were most successful in avoiding civil disturbance by sending out from time to time a certain number of the common people to their subjects and thereby enabling them to acquire riches. This was their means of healing the wounds of politics and the inequity of wealth.
+> This man is part of the Assembly, sometimes called 'the Commons', one of the powerbases in Carthage, which acts as the deciding party if the aristocratic Council of the Elders and the Suffetes cannot reach an agreement on something.
 
 <details>
 <summary>Cultures that never receive it (17)</summary>
@@ -1483,6 +1483,32 @@ Appears on family members — generals, governors, leaders · **3** levels · pu
 | after a battle | +1 | 16% | `IsGeneral and not GeneralFoughtInCombat and WonBattle and Trait Centurion = 1 and BattleSuccess >= clear and BattleOdds > 0.9 and BattleOdds < 1.1 and not Trait Coward > 0` |
 | after a battle | +1 | 24% | `IsGeneral and not GeneralFoughtInCombat and WonBattle and Trait Centurion = 1 and BattleOdds > 0.7 and BattleOdds < 1.0 and BattleSuccess >= average and not Trait Coward > 0` |
 | after a battle | +1 | 30% | `IsGeneral and not GeneralFoughtInCombat and WonBattle and Trait Centurion = 1 and BattleOdds < 0.8 and BattleSuccess >= close and not Trait Coward > 0` |
+
+</details>
+
+---
+
+### Traditionalist
+
+Appears on family members — generals, governors, leaders · never on 21 of the cultures.
+
+**Effects:** +1 Law
+
+> This man regards the Mos Maiorum, the way of the ancestors, as something close to sacred, and speaks with real conviction against changes he considers a betrayal of the older noble ways. A familiar sight at the temples, he is always inclined to see any departure from tradition as the first step towards ruin.
+
+<details>
+<summary>Cultures that never receive it (21)</summary>
+
+[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) · [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) · [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) · [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) · [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) · [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) · [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian) · [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) · [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) · [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian) · [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic) · [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) · [Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian) · [Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian)
+
+</details>
+
+<details>
+<summary>How it is gained — 1 trigger, when a building completes in the governed city</summary>
+
+| When | Points | Chance | Conditions |
+|---|---|---:|---|
+| when a building completes in the governed city | +1 | 40% | `SettlementBuildingFinished = pantheon and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 ) and Trait Optimate > 2` |
 
 </details>
 

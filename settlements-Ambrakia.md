@@ -10,7 +10,7 @@ The settlement of the region of **[Ambrakikos Kolpos](/Tarnholm/ris-wiki/wiki/re
 
 | | Building chain | Level |
 |:-:|---|---|
-|  | [capital treasury](/Tarnholm/ris-wiki/wiki/buildings-capital_treasury) | [**Small Treasury**](/Tarnholm/ris-wiki/wiki/buildings-capital_treasury) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/greek__treasury.png" alt="" width="32"> | [capital treasury](/Tarnholm/ris-wiki/wiki/buildings-capital_treasury) | [**Small Treasury**](/Tarnholm/ris-wiki/wiki/buildings-capital_treasury) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__governors_villa.png" alt="" width="32"> | [core building](/Tarnholm/ris-wiki/wiki/buildings-core_building) | [**Governor's Villa**](/Tarnholm/ris-wiki/wiki/buildings-core_building) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__wooden_pallisade.png" alt="" width="32"> | [defenses](/Tarnholm/ris-wiki/wiki/buildings-defenses) | [**Wooden Palisade**](/Tarnholm/ris-wiki/wiki/buildings-defenses) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/w_hellenistic__gov4.png" alt="" width="32"> | [governmentD](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | [**Homeland**](/Tarnholm/ris-wiki/wiki/buildings-governmentd) |
@@ -22,7 +22,7 @@ The settlement of the region of **[Ambrakikos Kolpos](/Tarnholm/ris-wiki/wiki/re
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__port.png" alt="" width="32"> | [port buildings](/Tarnholm/ris-wiki/wiki/buildings-port_buildings) | [**Trade Port**](/Tarnholm/ris-wiki/wiki/buildings-port_buildings) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__shrine.png" alt="" width="32"> | [temples standard](/Tarnholm/ris-wiki/wiki/buildings-temples_standard) | [**Shrine**](/Tarnholm/ris-wiki/wiki/buildings-temples_standard) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/w_hellenistic__odeon.png" alt="" width="32"> | [theatres](/Tarnholm/ris-wiki/wiki/buildings-theatres) | [**Odeon (Leisure)**](/Tarnholm/ris-wiki/wiki/buildings-theatres) |
-|  | [hides industry](/Tarnholm/ris-wiki/wiki/buildings-hides_industry) | [**Tannery (Urban)**](/Tarnholm/ris-wiki/wiki/buildings-hides_industry) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__hides_1.png" alt="" width="32"> | [hides industry](/Tarnholm/ris-wiki/wiki/buildings-hides_industry) | [**Tannery (Urban)**](/Tarnholm/ris-wiki/wiki/buildings-hides_industry) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__loggers.png" alt="" width="32"> | [timber industry](/Tarnholm/ris-wiki/wiki/buildings-timber_industry) | [**Lumber Camp (Rural)**](/Tarnholm/ris-wiki/wiki/buildings-timber_industry) |
 
 ## What can be recruited here

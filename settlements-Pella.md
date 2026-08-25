@@ -10,7 +10,7 @@ The settlement of the region of **[Emathia](/Tarnholm/ris-wiki/wiki/regions-Emat
 
 | | Building chain | Level |
 |:-:|---|---|
-|  | [capital treasury](/Tarnholm/ris-wiki/wiki/buildings-capital_treasury) | [**Treasury**](/Tarnholm/ris-wiki/wiki/buildings-capital_treasury) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__large_treasury.png" alt="" width="32"> | [capital treasury](/Tarnholm/ris-wiki/wiki/buildings-capital_treasury) | [**Treasury**](/Tarnholm/ris-wiki/wiki/buildings-capital_treasury) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__ludus_magnus.png" alt="" width="32"> | [centralized mint](/Tarnholm/ris-wiki/wiki/buildings-centralized_mint) | [**State Mint (Civic)**](/Tarnholm/ris-wiki/wiki/buildings-centralized_mint) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__governors_palace.png" alt="" width="32"> | [core building](/Tarnholm/ris-wiki/wiki/buildings-core_building) | [**Governor's Palace**](/Tarnholm/ris-wiki/wiki/buildings-core_building) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__wooden_wall.png" alt="" width="32"> | [defenses](/Tarnholm/ris-wiki/wiki/buildings-defenses) | [**Small Stone Wall**](/Tarnholm/ris-wiki/wiki/buildings-defenses) |

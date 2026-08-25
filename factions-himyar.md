@@ -10,7 +10,7 @@
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/himyar.png" alt="Himyar" width="120" height="120" style="vertical-align:middle">
 
-**[Arab](/Tarnholm/ris-wiki/wiki/cultures-arab)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/arab.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Arab](/Tarnholm/ris-wiki/wiki/religions-arab) · **3** settlements · capital **Sapphar** · **5,100** people · **2** characters · **20** faction units · **430** regional
+**[Arab](/Tarnholm/ris-wiki/wiki/cultures-arab)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/arab.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Arab](/Tarnholm/ris-wiki/wiki/religions-arab) · **3** settlements · capital **Sapphar** · **5,900** people · **2** characters · **20** faction units · **430** regional
 
 </div>
 
@@ -22,22 +22,22 @@
 
 ## Starting settlements
 
-Himyar begins with **3 settlements** and **5,100** people.
+Himyar begins with **3 settlements** and **5,900** people.
 
 | Settlement | Region | Size | Population | Already built |
 |---|---|---|---:|---|
-| [Sapphar](/Tarnholm/ris-wiki/wiki/settlements-Sapphar) **(capital)** | [Homeritis](/Tarnholm/ris-wiki/wiki/regions-Homeritis) | large town | 1,750 | 8 buildings |
-| [Mesala](/Tarnholm/ris-wiki/wiki/settlements-Mesala) | [Anatolike Homeritis](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Homeritis) | town | 1,850 | 4 buildings |
-| [Arabias Emporion](/Tarnholm/ris-wiki/wiki/settlements-Arabias_Emporion) | [Eudaimon Arabia](/Tarnholm/ris-wiki/wiki/regions-Eudaimon_Arabia) | town | 1,500 | 4 buildings |
+| [Sapphar](/Tarnholm/ris-wiki/wiki/settlements-Sapphar) **(capital)** | [Homeritis](/Tarnholm/ris-wiki/wiki/regions-Homeritis) | large town | 2,000 | 9 buildings |
+| [Mesala](/Tarnholm/ris-wiki/wiki/settlements-Mesala) | [Anatolike Homeritis](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Homeritis) | town | 2,000 | 5 buildings |
+| [Arabias Emporion](/Tarnholm/ris-wiki/wiki/settlements-Arabias_Emporion) | [Eudaimon Arabia](/Tarnholm/ris-wiki/wiki/regions-Eudaimon_Arabia) | town | 1,900 | 5 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Sapphar](/Tarnholm/ris-wiki/wiki/settlements-Sapphar), in [Homeritis](/Tarnholm/ris-wiki/wiki/regions-Homeritis)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Sapphar](/Tarnholm/ris-wiki/wiki/settlements-Sapphar), in [Homeritis](/Tarnholm/ris-wiki/wiki/regions-Homeritis)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Contour Furrows (Crops)](/Tarnholm/ris-wiki/wiki/buildings-rainfed_farming), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
 
-**[Mesala](/Tarnholm/ris-wiki/wiki/settlements-Mesala), in [Anatolike Homeritis](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Homeritis)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings)
+**[Mesala](/Tarnholm/ris-wiki/wiki/settlements-Mesala), in [Anatolike Homeritis](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Homeritis)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings)
 
-**[Arabias Emporion](/Tarnholm/ris-wiki/wiki/settlements-Arabias_Emporion), in [Eudaimon Arabia](/Tarnholm/ris-wiki/wiki/regions-Eudaimon_Arabia)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings)
+**[Arabias Emporion](/Tarnholm/ris-wiki/wiki/settlements-Arabias_Emporion), in [Eudaimon Arabia](/Tarnholm/ris-wiki/wiki/regions-Eudaimon_Arabia)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings)
 
 </details>
 

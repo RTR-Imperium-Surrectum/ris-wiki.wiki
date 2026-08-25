@@ -26,18 +26,18 @@ Cenomani begins with **3 settlements** and **10,500** people.
 
 | Settlement | Region | Size | Population | Already built |
 |---|---|---|---:|---|
-| [Brixia](/Tarnholm/ris-wiki/wiki/settlements-Brixia) **(capital)** | [Cenomania](/Tarnholm/ris-wiki/wiki/regions-Cenomania) | large town | 5,000 | 11 buildings |
-| [Mantua](/Tarnholm/ris-wiki/wiki/settlements-Mantua) | [Cenomania Meridionalis](/Tarnholm/ris-wiki/wiki/regions-Cenomania_Meridionalis) | town | 1,500 | 3 buildings |
-| [Verona](/Tarnholm/ris-wiki/wiki/settlements-Verona) | [Athesia](/Tarnholm/ris-wiki/wiki/regions-Athesia) | large town | 4,000 | 12 buildings |
+| [Brixia](/Tarnholm/ris-wiki/wiki/settlements-Brixia) **(capital)** | [Cenomania](/Tarnholm/ris-wiki/wiki/regions-Cenomania) | large town | 4,300 | 11 buildings |
+| [Mantua](/Tarnholm/ris-wiki/wiki/settlements-Mantua) | [Cenomania Meridionalis](/Tarnholm/ris-wiki/wiki/regions-Cenomania_Meridionalis) | town | 2,400 | 5 buildings |
+| [Verona](/Tarnholm/ris-wiki/wiki/settlements-Verona) | [Athesia](/Tarnholm/ris-wiki/wiki/regions-Athesia) | large town | 3,800 | 12 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
 **[Brixia](/Tarnholm/ris-wiki/wiki/settlements-Brixia), in [Cenomania](/Tarnholm/ris-wiki/wiki/regions-Cenomania)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Slope Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Tar Gatherer (Industry)](/Tarnholm/ris-wiki/wiki/buildings-pitch_gathering), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
 
-**[Mantua](/Tarnholm/ris-wiki/wiki/settlements-Mantua), in [Cenomania Meridionalis](/Tarnholm/ris-wiki/wiki/regions-Cenomania_Meridionalis)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region)
+**[Mantua](/Tarnholm/ris-wiki/wiki/settlements-Mantua), in [Cenomania Meridionalis](/Tarnholm/ris-wiki/wiki/regions-Cenomania_Meridionalis)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Reedland Pasturing (Adaptive husbandry)](/Tarnholm/ris-wiki/wiki/buildings-wetland_pastoralism), [Hemp Farm (Rural)](/Tarnholm/ris-wiki/wiki/buildings-hemp_cultivation)
 
-**[Verona](/Tarnholm/ris-wiki/wiki/settlements-Verona), in [Athesia](/Tarnholm/ris-wiki/wiki/regions-Athesia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Irrigation Ditches (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Training Grounds](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Grape Orchards (Rural)](/Tarnholm/ris-wiki/wiki/buildings-wine_industry), [Stone Quarry (Industry)](/Tarnholm/ris-wiki/wiki/buildings-stone_quarry), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Verona](/Tarnholm/ris-wiki/wiki/settlements-Verona), in [Athesia](/Tarnholm/ris-wiki/wiki/regions-Athesia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Basin Irrigation (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Training Grounds](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Stone Quarry (Industry)](/Tarnholm/ris-wiki/wiki/buildings-stone_quarry), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Grape Orchards (Rural)](/Tarnholm/ris-wiki/wiki/buildings-wine_industry)
 
 </details>
 

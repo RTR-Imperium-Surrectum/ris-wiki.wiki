@@ -33,6 +33,8 @@ Blacksmiths in RIS do not confer weapon or armour bonuses without access to spec
 
 Note that you just need the resource in the region, you don't need to build up that resource's specific exploitation chain, just the blacksmith. This building also provides income, increased further when coal or iron are present, or an iron supply has been built. Special attack bonuses (for slingers and ships) come from the port buildings instead (with timber or hemp). The top tier is also where you recruit artillery from, if your faction has access to them.
 
+_Wording varies by culture: 2 versions of this description exist in the game files._
+
 | | |
 |---|---|
 | Cost | 2,500 denarii |
@@ -63,15 +65,17 @@ Note that you just need the resource in the region, you don't need to build up t
 
 **An armourer works closely with a blacksmith, and produces fine armour to match the smith's superior weapons.**
 
-The ancients made even temple doors of brass. The double portico to the Flaminian Circus was erected with brazen capitals as pillars. The Temple of Vesta was covered with a coating of bronze. The capitals of the pillars placed by M. Agrippa in the Pantheon are made of similar metal. Even the opulence of private individuals was wrested to similar purposes - Spurius Carvilius accused Camillus of having brazen doors in his house. Oh for the days of this opulence! Now, our women despise any bath not made of silver. Even our soldiers have sword hilts of chased silver, scabbards jingling with silver chains, and belts inlaid with silver plates. Women wear gold upon their arms, fingers, necks, ears, and hair. Oh, the times!
-
-History
-
-In Etruria metalworking was immensely important: workshops are located within urban areas, and votive objects were almost entirely metal. From the 4th century onwards, production of metal objects increased profusely. Status objects consisted mostly of goods for elite women - mirrors and cistae (metal caskets decorated with mythological scenes). By contrast, in Samnium, where metals were scarcer, metalwork was more limited to militaristic contexts.
+Similarly to the ceramics of Republican Italy, there is a large degree of variation in the metalwork of the peninsula. In Etruria, metalworking was an immensely important part of society: workshops are often located within urban areas, and votive objects were almost entirely metal.
 
 Strategy
 
-Blacksmiths in RIS do not confer weapon or armour bonuses without access to specific resources. Iron is most useful, providing +1 to heavy (melee) attack, +1 light (melee) attack, +1 missile attack and +1 armour. Without local iron, you can build a single 'Iron exports' anywhere in your faction to supply all regions. Besides iron, copper, flax and livestock all give +1 armour. Coal does not provide a unit upgrade by itself, but when iron is available too, it increases the heavy attack bonus to +2. This building also provides income, increased when coal or iron are present. Special attack bonuses come from port buildings (with timber or hemp). The top tier is where you recruit artillery from, if your faction has access.
+Blacksmiths in RIS only confer weapon or armour bonuses if you have access to specific resources. The resource iron is the most useful, providing +1 to heavy (melee) attack, +1 light (melee) attack, +1 missile attack and +1 armour. If you do not have iron available you can build a single 'Iron exports' anywhere in your faction, to supply all regions with iron, meaning blacksmiths everywhere will then offer all these bonuses regardless of local iron availability. But as that is a mid game building, at first you will only get the upgrades in regions with resources. Besides iron, copper, flax and livestock give +1 armour as these were also used extensively for armour making (bronze, linen, leather armour respectively). Note that these do not stack with the iron bonus or each other, they only offer the +1. Coal meanwhile does not provide a unit upgrade by itself but when iron is available too (locally or by Iron export) it increases the bonus to heavy attack to +2, which is the only way to get such an upgrade. The plus 3's bonuses from vanilla do not exist in RIS for balance purposes. Note that you just need the resource to be the region, you don't need to build up that resource specific exploitation chain, just the blacksmith.
+
+This building also provides income, which is increased further when coal or iron is present, or an iron supply has been built.
+
+Special attack bonuses (for slingers and ships) do not come from the blacksmith line but from the port buildings instead(with timber or hemp).
+
+The top tier of the blacksmith line is also where you recruit artillery from, if your faction has access to it.
 
 _Wording varies by culture: 8 versions of this description exist in the game files._
 

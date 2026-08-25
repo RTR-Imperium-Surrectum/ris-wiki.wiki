@@ -17,7 +17,7 @@ The settlement of the region of **[Pandoouia](/Tarnholm/ris-wiki/wiki/regions-Pa
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/indian__region_base.png" alt="" width="32"> | [hinterland region](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [**Region Information Scroll**](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__irrigation_ditches.png" alt="" width="32"> | [irrigated farming](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming) | [**Irrigation Ditches (Crops)**](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/eastern__trader.png" alt="" width="32"> | [market](/Tarnholm/ris-wiki/wiki/buildings-market) | [**Local Barter**](/Tarnholm/ris-wiki/wiki/buildings-market) |
-|  | [ivory trade](/Tarnholm/ris-wiki/wiki/buildings-ivory_trade) | [**Elephant Hunters (Rural)**](/Tarnholm/ris-wiki/wiki/buildings-ivory_trade) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__ivory_1.png" alt="" width="32"> | [ivory trade](/Tarnholm/ris-wiki/wiki/buildings-ivory_trade) | [**Elephant Hunters (Rural)**](/Tarnholm/ris-wiki/wiki/buildings-ivory_trade) |
 
 ## What can be recruited here
 

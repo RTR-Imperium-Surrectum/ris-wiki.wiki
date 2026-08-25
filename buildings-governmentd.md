@@ -25,7 +25,8 @@ _Wording varies by culture: 2 versions of this description exist in the game fil
 **What it does**
 
 - extra construction points 1
-- recruits gain 1 morale
+- recruits gain 1 experience
+- +10 taxable income
 
 <details>
 <summary>Show 1 effect that apply only in the circumstances shown</summary>
@@ -84,10 +85,10 @@ _Wording varies by culture: 2 versions of this description exist in the game fil
 
 </details>
 
-**Recruitment** — unlocks 679 units. Which of them you can actually raise depends on your faction, your government and the region, exactly as the game files state it.
+**Recruitment** — unlocks 684 units. Which of them you can actually raise depends on your faction, your government and the region, exactly as the game files state it.
 
 <details>
-<summary>Show the 679 units</summary>
+<summary>Show the 684 units</summary>
 
 - Achaian Epilektoi
 - Achaian Epilektoi Phalangites
@@ -231,8 +232,8 @@ _Wording varies by culture: 2 versions of this description exist in the game fil
 - Cappadocian Cataphracts
 - Cappadocian Cavalry
 - Cappadocian Chariots
-- Cappadocian General
-- Cappadocian General (Late)
+- Cappadocian General's Bodyguard
+- Cappadocian General's Bodyguard (Late)
 - Cappadocian Heavy Skirmisher Cavalry
 - Cappadocian Javelinmen
 - Cappadocian Levy Spearmen
@@ -666,6 +667,11 @@ _Wording varies by culture: 2 versions of this description exist in the game fil
 - Scordiscian Noble Cavalry
 - Scutarii Cavalry
 - Scutarii Spearmen
+- Scythian Archers
+- Scythian General
+- Scythian Horse Archers
+- Scythian Noble Cavalry
+- Scythian Royal Infantry
 - Scytho-Bosporan Archers
 - Scytho-Bosporan Horse Archers
 - Scytho-Bosporan Infantry
@@ -755,7 +761,7 @@ _Wording varies by culture: 2 versions of this description exist in the game fil
 - Triarii (Early)
 - Triarii (Polybian)
 - Tylisian Heavy Spearmen
-- Umbrian General
+- Umbrian General's Bodyguard
 - Umbrian Heavy Cavalry
 - Umbrian Heavy Spearmen
 - Umbrian Hoplites

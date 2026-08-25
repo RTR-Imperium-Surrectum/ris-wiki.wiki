@@ -10,7 +10,7 @@
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/priene.png" alt="Priene" width="120" height="120" style="vertical-align:middle">
 
-**[Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/ionian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Ionian](/Tarnholm/ris-wiki/wiki/religions-ionian) · **1** settlement · capital **Priene** · **5,500** people · **4** characters · **16** faction units · **430** regional
+**[Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/ionian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Ionian](/Tarnholm/ris-wiki/wiki/religions-ionian) · **1** settlement · capital **Priene** · **6,000** people · **4** characters · **16** faction units · **430** regional
 
 </div>
 
@@ -22,11 +22,11 @@
 
 ## Starting settlements
 
-Priene begins with **1 settlement** and **5,500** people.
+Priene begins with **1 settlement** and **6,000** people.
 
 | Settlement | Region | Size | Population | Already built |
 |---|---|---|---:|---|
-| [Priene](/Tarnholm/ris-wiki/wiki/settlements-Priene) **(capital)** | [Mykale](/Tarnholm/ris-wiki/wiki/regions-Mykale) | large town | 5,500 | 11 buildings |
+| [Priene](/Tarnholm/ris-wiki/wiki/settlements-Priene) **(capital)** | [Mykale](/Tarnholm/ris-wiki/wiki/regions-Mykale) | large town | 6,000 | 11 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>

@@ -4,7 +4,7 @@
 
 <a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_etruscan_light_swordsmen_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_etruscan_light_swordsmen.png" alt="Mercenary Etruscan Light Swordsmen unit card" width="164" align="right"></a>
 
-> **Mercenary.** Hired from a regional pool, not recruited from a building. The mod calls it "Etruscan Light Swordsmen"; this wiki prefixes "Mercenary" so the roster reads unambiguously.
+> **Mercenary.** Hired from a regional pool, not recruited from a building. The mod already names it as one.
 
 **Class:** light · **Category:** infantry
 
@@ -12,17 +12,17 @@
 
 | | | Rank in roster |
 |---|---:|---|
-| Attack | 10 | `███·······` 27% |
+| Attack | 10 | `███·······` 28% |
 | Charge bonus | 11 | `████······` 39% |
 | Weapon | sword | |
 | Armour | 3 | `██········` 22% |
-| Defence skill | 22 | `██████····` 60% |
-| Shield | 4 | `█████·····` 48% |
+| Defence skill | 22 | `██████····` 59% |
+| Shield | 4 | `█████·····` 49% |
 | Morale | 11 | `████······` 40% |
 | Discipline | impetuous | |
 | Training | highly_trained | |
-| Recruitment cost | 2,172 dn | `██████····` 56% |
-| Upkeep per turn | 530 dn | `██········` 22% |
+| Recruitment cost | 2,172 dn | `██████····` 57% |
+| Upkeep per turn | 530 dn | `██········` 24% |
 | Turns to recruit | 2 |  |
 
 

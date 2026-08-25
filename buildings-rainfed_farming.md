@@ -61,12 +61,10 @@ Tier 1: mountains
 **What it does**
 
 <details>
-<summary>Show 5 effects that apply only in the circumstances shown</summary>
+<summary>Show 3 effects that apply only in the circumstances shown</summary>
 
-- +1 farming level — only when `not wet_climate and not resource grain`
-- +2 farming level — only when `wet_climate and not resource grain`
-- +2 farming level — only when `not wet_climate and resource grain`
-- +3 farming level — only when `wet_climate and resource grain`
+- +1 farming level — only when `not wet_climate`
+- +2 farming level — only when `wet_climate`
 - +1 trade income — only when `resource fruits or resource olive_oil or resource wine or resource flax`
 
 </details>
@@ -163,14 +161,14 @@ Tier 1: mountains
 <details>
 <summary>Show 9 effects that apply only in the circumstances shown</summary>
 
-- +4 farming level — only when `not wet_climate and not resource grain and not sulphur_building_supply`
-- +5 farming level — only when `wet_climate and not resource grain and not sulphur_building_supply`
-- +5 farming level — only when `not wet_climate and resource grain and not sulphur_building_supply`
-- +5 farming level — only when `not wet_climate and not resource grain and sulphur_building_supply`
-- +5 farming level — only when `not wet_climate and resource grain and sulphur_building_supply`
-- +6 farming level — only when `wet_climate and not resource grain and sulphur_building_supply`
-- +6 farming level — only when `wet_climate and resource grain and not sulphur_building_supply`
-- +6 farming level — only when `wet_climate and resource grain and sulphur_building_supply`
+- +3 farming level — only when `not wet_climate and not resource grain and not sulphur_building_supply`
+- +4 farming level — only when `wet_climate and not resource grain and not sulphur_building_supply`
+- +4 farming level — only when `not wet_climate and resource grain and not sulphur_building_supply`
+- +4 farming level — only when `not wet_climate and not resource grain and sulphur_building_supply`
+- +4 farming level — only when `not wet_climate and resource grain and sulphur_building_supply`
+- +5 farming level — only when `wet_climate and not resource grain and sulphur_building_supply`
+- +5 farming level — only when `wet_climate and resource grain and not sulphur_building_supply`
+- +5 farming level — only when `wet_climate and resource grain and sulphur_building_supply`
 - +1 trade income — only when `resource fruits or resource olive_oil or resource wine or resource flax`
 
 </details>
@@ -214,22 +212,19 @@ Tier 1: mountains
 
 **What it does**
 
-- -1 population growth _(player only)_
-
 <details>
-<summary>Show 11 effects that apply only in the circumstances shown</summary>
+<summary>Show 10 effects that apply only in the circumstances shown</summary>
 
-- +6 farming level — only when `not wet_climate and not resource grain and not sulphur_building_supply`
-- +7 farming level — only when `wet_climate and not resource grain and not sulphur_building_supply`
-- +7 farming level — only when `not wet_climate and resource grain and not sulphur_building_supply`
-- +7 farming level — only when `not wet_climate and not resource grain and sulphur_building_supply`
-- +7 farming level — only when `not wet_climate and resource grain and sulphur_building_supply`
-- +8 farming level — only when `wet_climate and not resource grain and sulphur_building_supply`
-- +8 farming level — only when `wet_climate and resource grain and not sulphur_building_supply`
-- +8 farming level — only when `wet_climate and resource grain and sulphur_building_supply`
+- +5 farming level — only when `not wet_climate and not resource grain and not sulphur_building_supply`
+- +6 farming level — only when `wet_climate and not resource grain and not sulphur_building_supply`
+- +6 farming level — only when `not wet_climate and resource grain and not sulphur_building_supply`
+- +6 farming level — only when `not wet_climate and not resource grain and sulphur_building_supply`
+- +6 farming level — only when `not wet_climate and resource grain and sulphur_building_supply`
+- +7 farming level — only when `wet_climate and not resource grain and sulphur_building_supply`
+- +7 farming level — only when `wet_climate and resource grain and not sulphur_building_supply`
+- +7 farming level — only when `wet_climate and resource grain and sulphur_building_supply`
 - +1 trade income — only when `resource fruits or resource olive_oil or resource wine or resource flax`
 - +5 taxable income — only when `slave_trade_building_supply`
-- -1 population growth — only when `building_present_min_level rainfed_farming rainwater_cisterns and not is_player`
 
 </details>
 
@@ -276,14 +271,14 @@ Tier 1: mountains
 <details>
 <summary>Show 11 effects that apply only in the circumstances shown</summary>
 
-- +7 farming level — only when `not wet_climate and not resource grain and not sulphur_building_supply`
-- +8 farming level — only when `wet_climate and not resource grain and not sulphur_building_supply`
-- +8 farming level — only when `not wet_climate and resource grain and not sulphur_building_supply`
-- +8 farming level — only when `not wet_climate and not resource grain and sulphur_building_supply`
-- +8 farming level — only when `not wet_climate and resource grain and sulphur_building_supply`
-- +9 farming level — only when `wet_climate and not resource grain and sulphur_building_supply`
-- +9 farming level — only when `wet_climate and resource grain and not sulphur_building_supply`
-- +9 farming level — only when `wet_climate and resource grain and sulphur_building_supply`
+- +6 farming level — only when `not wet_climate and not resource grain and not sulphur_building_supply`
+- +7 farming level — only when `wet_climate and not resource grain and not sulphur_building_supply`
+- +7 farming level — only when `not wet_climate and resource grain and not sulphur_building_supply`
+- +7 farming level — only when `not wet_climate and not resource grain and sulphur_building_supply`
+- +7 farming level — only when `not wet_climate and resource grain and sulphur_building_supply`
+- +8 farming level — only when `wet_climate and not resource grain and sulphur_building_supply`
+- +8 farming level — only when `wet_climate and resource grain and not sulphur_building_supply`
+- +8 farming level — only when `wet_climate and resource grain and sulphur_building_supply`
 - +2 trade income — only when `resource fruits or resource olive_oil or resource wine or resource flax`
 - +10 taxable income — only when `slave_trade_building_supply`
 - -2 public order (happiness) — only when `building_present_min_level rainfed_farming rainwater_cisterns and not is_player`
@@ -299,7 +294,7 @@ These are the mod's own, quoted from the game files unchanged.
 | Shorthand | Stands for |
 |---|---|
 | `slave_trade_building_supply` | `resource slave_trade or hidden_resource slave_supply_built factionwide` |
-| `sulphur_building_supply` | `resource sulphur or hidden_resource sulphur_supply_built factionwide` |
+| `sulphur_building_supply` | `hidden_resource sulphur_supply_built factionwide` |
 | `wet_climate` | `hidden_resource continental or hidden_resource temperate or hidden_resource oceanic or hidden_resource mediterranean or hidden_resource humid_sub_tropical` |
 
 </details>

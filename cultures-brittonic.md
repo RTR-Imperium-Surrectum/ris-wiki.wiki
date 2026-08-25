@@ -2,7 +2,7 @@
 
 [← all cultures](/Tarnholm/ris-wiki/wiki/cultures) · [all factions](/Tarnholm/ris-wiki/wiki/factions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-Internal token `brittonic`, localised from `BRITTONIC`. **10** factions · **24** of 1,305 provinces at the campaign start · **18** building levels · **2** units
+Internal token `brittonic`, localised from `BRITTONIC`. **10** factions · **24** of 1,306 provinces at the campaign start · **18** building levels · **2** units
 
 <details>
 <summary>Where these answers come from</summary>
@@ -13,7 +13,7 @@ Internal token `brittonic`, localised from `BRITTONIC`. **10** factions · **24*
 
 ## The factions in it
 
-**10** of the 239 factions in descr_sm_factions.txt are Brittonic. Between them they hold **24** of the 1,305 settlements the campaign file places — **1.8%** of the map at turn 0.
+**10** of the 239 factions in descr_sm_factions.txt are Brittonic. Between them they hold **24** of the 1,306 settlements the campaign file places — **1.8%** of the map at turn 0.
 
 | Faction | Provinces at the start | Default belief |
 |---|---:|---|
@@ -91,7 +91,7 @@ _No government level names this culture. All 4 levels of the 4 government chains
 
 ## What it lets you raise
 
-**2** unit types name this culture in a recruitment gate, out of the 743 distinct units the mod's 29,894 `recruit` lines name. These are the ones open to a Brittonic faction *because* it is Brittonic — a faction's own roster and the regional units it can raise where it holds the right province are on its own page.
+**2** unit types name this culture in a recruitment gate, out of the 744 distinct units the mod's 29,752 `recruit` lines name. These are the ones open to a Brittonic faction *because* it is Brittonic — a faction's own roster and the regional units it can raise where it holds the right province are on its own page.
 
 | | Unit | Raised at |
 |:-:|---|---|

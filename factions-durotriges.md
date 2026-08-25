@@ -10,7 +10,7 @@
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/durotriges.png" alt="Durotriges" width="120" height="120" style="vertical-align:middle">
 
-**[Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) · **4** settlements · capital **Castrum Durotrigum** · **5,900** people · **2** characters · **13** faction units · **435** regional
+**[Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) · **4** settlements · capital **Castrum Durotrigum** · **7,500** people · **2** characters · **13** faction units · **435** regional
 
 </div>
 
@@ -22,25 +22,25 @@
 
 ## Starting settlements
 
-Durotriges begins with **4 settlements** and **5,900** people.
+Durotriges begins with **4 settlements** and **7,500** people.
 
 | Settlement | Region | Size | Population | Already built |
 |---|---|---|---:|---|
-| [Castrum Durotrigum](/Tarnholm/ris-wiki/wiki/settlements-Castrum_Durotrigum) **(capital)** | [Durotrigia](/Tarnholm/ris-wiki/wiki/regions-Durotrigia) | large town | 1,400 | 11 buildings |
-| [Oppidum Durotrigum](/Tarnholm/ris-wiki/wiki/settlements-Oppidum_Durotrigum) | [Durotrigia Orientalis](/Tarnholm/ris-wiki/wiki/regions-Durotrigia_Orientalis) | town | 1,500 | 4 buildings |
-| [Durotrigium](/Tarnholm/ris-wiki/wiki/settlements-Durotrigium) | [Durotrigia Occidentalis](/Tarnholm/ris-wiki/wiki/regions-Durotrigia_Occidentalis) | town | 1,500 | 4 buildings |
-| [Sorviodunum](/Tarnholm/ris-wiki/wiki/settlements-Sorviodunum) | [Durotrigia Centralis](/Tarnholm/ris-wiki/wiki/regions-Durotrigia_Centralis) | town | 1,500 | 4 buildings |
+| [Castrum Durotrigum](/Tarnholm/ris-wiki/wiki/settlements-Castrum_Durotrigum) **(capital)** | [Durotrigia](/Tarnholm/ris-wiki/wiki/regions-Durotrigia) | large town | 1,900 | 13 buildings |
+| [Oppidum Durotrigum](/Tarnholm/ris-wiki/wiki/settlements-Oppidum_Durotrigum) | [Durotrigia Orientalis](/Tarnholm/ris-wiki/wiki/regions-Durotrigia_Orientalis) | town | 2,000 | 6 buildings |
+| [Durotrigium](/Tarnholm/ris-wiki/wiki/settlements-Durotrigium) | [Durotrigia Occidentalis](/Tarnholm/ris-wiki/wiki/regions-Durotrigia_Occidentalis) | town | 1,800 | 5 buildings |
+| [Sorviodunum](/Tarnholm/ris-wiki/wiki/settlements-Sorviodunum) | [Durotrigia Centralis](/Tarnholm/ris-wiki/wiki/regions-Durotrigia_Centralis) | town | 1,800 | 3 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Castrum Durotrigum](/Tarnholm/ris-wiki/wiki/settlements-Castrum_Durotrigum), in [Durotrigia](/Tarnholm/ris-wiki/wiki/regions-Durotrigia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Stone Quarry (Industry)](/Tarnholm/ris-wiki/wiki/buildings-stone_quarry), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Castrum Durotrigum](/Tarnholm/ris-wiki/wiki/settlements-Castrum_Durotrigum), in [Durotrigia](/Tarnholm/ris-wiki/wiki/regions-Durotrigia)** — [Small Treasury](/Tarnholm/ris-wiki/wiki/buildings-capital_treasury), [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Contour Furrows (Crops)](/Tarnholm/ris-wiki/wiki/buildings-rainfed_farming), [Stone Quarry (Industry)](/Tarnholm/ris-wiki/wiki/buildings-stone_quarry), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
 
-**[Oppidum Durotrigum](/Tarnholm/ris-wiki/wiki/settlements-Oppidum_Durotrigum), in [Durotrigia Orientalis](/Tarnholm/ris-wiki/wiki/regions-Durotrigia_Orientalis)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings)
+**[Oppidum Durotrigum](/Tarnholm/ris-wiki/wiki/settlements-Oppidum_Durotrigum), in [Durotrigia Orientalis](/Tarnholm/ris-wiki/wiki/regions-Durotrigia_Orientalis)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Beekepers (Rural)](/Tarnholm/ris-wiki/wiki/buildings-honey_industry)
 
-**[Durotrigium](/Tarnholm/ris-wiki/wiki/settlements-Durotrigium), in [Durotrigia Occidentalis](/Tarnholm/ris-wiki/wiki/regions-Durotrigia_Occidentalis)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings)
+**[Durotrigium](/Tarnholm/ris-wiki/wiki/settlements-Durotrigium), in [Durotrigia Occidentalis](/Tarnholm/ris-wiki/wiki/regions-Durotrigia_Occidentalis)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings)
 
-**[Sorviodunum](/Tarnholm/ris-wiki/wiki/settlements-Sorviodunum), in [Durotrigia Centralis](/Tarnholm/ris-wiki/wiki/regions-Durotrigia_Centralis)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Irrigation Ditches (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming)
+**[Sorviodunum](/Tarnholm/ris-wiki/wiki/settlements-Sorviodunum), in [Durotrigia Centralis](/Tarnholm/ris-wiki/wiki/regions-Durotrigia_Centralis)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region)
 
 </details>
 

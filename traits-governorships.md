@@ -1182,7 +1182,7 @@ per-city flavour text, read in game rather than reprinted 1,419 times here.
 | **Archon of Susa** | +1 Management | 1 |
 | **Archon of Susudata** | +1 Management | 1 |
 | **Archon of Suthul** | +1 Management | 1 |
-| **Archon of Syagros** | +1 Management | 1 |
+| **Archon of Syagrou Phrourion** | +1 Management | 1 |
 | **Archon of Syene Philai** | +1 Management | — |
 | **Archon of Synnada** | +1 Management | 1 |
 | **Archon of Syracuse** | +1 Influence, +1 Management | 1 |

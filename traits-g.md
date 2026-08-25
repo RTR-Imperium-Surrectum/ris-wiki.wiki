@@ -2,7 +2,7 @@
 
 [← all traits](/Tarnholm/ris-wiki/wiki/traits) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-**36** traits whose display name begins with **G**.
+**37** traits whose display name begins with **G**.
 [A](/Tarnholm/ris-wiki/wiki/traits-a) · [B](/Tarnholm/ris-wiki/wiki/traits-b) · [C](/Tarnholm/ris-wiki/wiki/traits-c) · [D](/Tarnholm/ris-wiki/wiki/traits-d) · [E](/Tarnholm/ris-wiki/wiki/traits-e) · [F](/Tarnholm/ris-wiki/wiki/traits-f) · **G** · [H](/Tarnholm/ris-wiki/wiki/traits-h) · [I](/Tarnholm/ris-wiki/wiki/traits-i) · [J](/Tarnholm/ris-wiki/wiki/traits-j) · [K](/Tarnholm/ris-wiki/wiki/traits-k) · [L](/Tarnholm/ris-wiki/wiki/traits-l) · [M](/Tarnholm/ris-wiki/wiki/traits-m) · [N](/Tarnholm/ris-wiki/wiki/traits-n) · [O](/Tarnholm/ris-wiki/wiki/traits-o) · [P](/Tarnholm/ris-wiki/wiki/traits-p) · [Q](/Tarnholm/ris-wiki/wiki/traits-q) · [R](/Tarnholm/ris-wiki/wiki/traits-r) · [S](/Tarnholm/ris-wiki/wiki/traits-s) · [T](/Tarnholm/ris-wiki/wiki/traits-t) · [U](/Tarnholm/ris-wiki/wiki/traits-u) · [V](/Tarnholm/ris-wiki/wiki/traits-v) · [W](/Tarnholm/ris-wiki/wiki/traits-w) · [Y](/Tarnholm/ris-wiki/wiki/traits-y) · [Z](/Tarnholm/ris-wiki/wiki/traits-z)
 
 ### Galabrioi
@@ -71,7 +71,7 @@ Appears on family members — generals, governors, leaders · **4** levels · pu
 Retinue whose arrival is tied to this trait: [Epimachus of Athens](/Tarnholm/ris-wiki/wiki/ancillaries-e#epimachus-of-athens), [Marcus Vitruvius Pollio](/Tarnholm/ris-wiki/wiki/ancillaries-m#marcus-vitruvius-pollio), [Siege Engineer](/Tarnholm/ris-wiki/wiki/ancillaries-s#siege-engineer).
 
 <details>
-<summary>How it is gained — 95 triggers, at the end of the character's turn, when offered for adoption, on coming of age, on capturing a settlement</summary>
+<summary>How it is gained — 96 triggers, at the end of the character's turn, when offered for adoption, on coming of age, on capturing a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -135,7 +135,7 @@ Retinue whose arrival is tied to this trait: [Epimachus of Athens](/Tarnholm/ris
 | on capturing a settlement | +2 | 100% | `SettlementName Seleucia and Trait Seleucid_Captured_Ptolemaics < 1 and FactionType ptolemaic` |
 | on capturing a settlement | +3 | 100% | `SettlementName Alexandria and Trait Alexandria_Captured_Seleucids < 1 and ( FactionType seleucid or FactionType seleucid_rebels or FactionType seleucid_rebels2 )` |
 | on capturing a settlement | +3 | 100% | `SettlementName Alexandria and Trait Alexandria_Captured < 1 and not FactionType antigonid and not FactionType seleucid and not FactionType cyrene` |
-| _…and 35 more_ | | | |
+| _…and 36 more_ | | | |
 
 </details>
 
@@ -926,6 +926,32 @@ Appears on family members — generals, governors, leaders · at most **2** char
 | ending a turn in a settlement | +1 | 1% | `Trait LoyaltyLevel < 6 and DistanceCapital > 160 and not IsFactionLeader and not IsFactionHeir and Trait Law_Unto_Himself < 1 and Trait Unjust > 1 and Trait Selflessness < 4 and RandomPercent < 10` |
 | ending a turn in a settlement | +1 | 1% | `Trait LoyaltyLevel < 6 and DistanceCapital > 160 and not IsFactionLeader and not IsFactionHeir and Trait Law_Unto_Himself < 1 and Trait HarshJustice > 0 and Trait Selflessness < 4 and RandomPercent < 10` |
 | at the end of the character's turn | loses1 | 100% | `Trait Law_Unto_Himself > 0 and DistanceCapital < 150 and not IsFactionLeader and not IsFactionHeir` |
+
+</details>
+
+---
+
+### Grain Patron
+
+Appears on family members — generals, governors, leaders · never on 21 of the cultures.
+
+**Effects:** +1 Local Popularity
+
+> This man has taken a personal interest in the grain supply of the settlements under his care, ensuring that granaries are kept full and prices within reach of ordinary citizens. It is not a matter of policy for him so much as reputation, for the people remember who fed them, and who did not.
+
+<details>
+<summary>Cultures that never receive it (21)</summary>
+
+[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) · [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) · [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) · [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) · [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) · [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) · [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian) · [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) · [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) · [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian) · [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic) · [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) · [Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian) · [Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian)
+
+</details>
+
+<details>
+<summary>How it is gained — 1 trigger, when a building completes in the governed city</summary>
+
+| When | Points | Chance | Conditions |
+|---|---|---:|---|
+| when a building completes in the governed city | +1 | 50% | `SettlementBuildingFinished = grain_supply and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
 
 </details>
 

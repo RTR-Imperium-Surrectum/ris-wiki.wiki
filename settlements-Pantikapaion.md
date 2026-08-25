@@ -11,7 +11,7 @@ The settlement of the region of **[Kimmerikos Bosporos](/Tarnholm/ris-wiki/wiki/
 | | Building chain | Level |
 |:-:|---|---|
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/greek__academy.png" alt="" width="32"> | [autonomous mint](/Tarnholm/ris-wiki/wiki/buildings-autonomous_mint) | [**Local Mint (Civic)**](/Tarnholm/ris-wiki/wiki/buildings-autonomous_mint) |
-|  | [capital treasury](/Tarnholm/ris-wiki/wiki/buildings-capital_treasury) | [**Small Treasury**](/Tarnholm/ris-wiki/wiki/buildings-capital_treasury) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/greek__treasury.png" alt="" width="32"> | [capital treasury](/Tarnholm/ris-wiki/wiki/buildings-capital_treasury) | [**Small Treasury**](/Tarnholm/ris-wiki/wiki/buildings-capital_treasury) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__governors_palace.png" alt="" width="32"> | [core building](/Tarnholm/ris-wiki/wiki/buildings-core_building) | [**Governor's Palace**](/Tarnholm/ris-wiki/wiki/buildings-core_building) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__wooden_wall.png" alt="" width="32"> | [defenses](/Tarnholm/ris-wiki/wiki/buildings-defenses) | [**Small Stone Wall**](/Tarnholm/ris-wiki/wiki/buildings-defenses) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__granary_1.png" alt="" width="32"> | [food storage](/Tarnholm/ris-wiki/wiki/buildings-food_storage) | [**Grain Silos (Food trade)**](/Tarnholm/ris-wiki/wiki/buildings-food_storage) |
@@ -23,7 +23,7 @@ The settlement of the region of **[Kimmerikos Bosporos](/Tarnholm/ris-wiki/wiki/
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/w_hellenistic__mic_2.png" alt="" width="32"> | [military industrial complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) | [**Basic Armoury**](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__shipwright.png" alt="" width="32"> | [port buildings](/Tarnholm/ris-wiki/wiki/buildings-port_buildings) | [**Shipwright**](/Tarnholm/ris-wiki/wiki/buildings-port_buildings) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__temple.png" alt="" width="32"> | [temples standard](/Tarnholm/ris-wiki/wiki/buildings-temples_standard) | [**Temple**](/Tarnholm/ris-wiki/wiki/buildings-temples_standard) |
-|  | [grain industry](/Tarnholm/ris-wiki/wiki/buildings-grain_industry) | [**Brewing Quarter (Urban)**](/Tarnholm/ris-wiki/wiki/buildings-grain_industry) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__brewery.png" alt="" width="32"> | [grain industry](/Tarnholm/ris-wiki/wiki/buildings-grain_industry) | [**Brewing Quarter (Urban)**](/Tarnholm/ris-wiki/wiki/buildings-grain_industry) |
 
 ## What can be recruited here
 

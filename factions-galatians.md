@@ -10,7 +10,7 @@
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/galatians.png" alt="Galatians" width="120" height="120" style="vertical-align:middle">
 
-**[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) · **6** settlements · capital **Tektosagikon Phrourion** · **9,900** people · **6** characters · **21** faction units · **429** regional
+**[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) · **6** settlements · capital **Tektosagikon Phrourion** · **13,600** people · **6** characters · **21** faction units · **429** regional
 
 </div>
 
@@ -30,31 +30,31 @@
 
 ## Starting settlements
 
-Galatians begins with **6 settlements** and **9,900** people.
+Galatians begins with **6 settlements** and **13,600** people.
 
 | Settlement | Region | Size | Population | Already built |
 |---|---|---|---:|---|
-| [Tektosagikon Phrourion](/Tarnholm/ris-wiki/wiki/settlements-Tektosagikon_Phrourion) **(capital)** | [Tektosagia](/Tarnholm/ris-wiki/wiki/regions-Tektosagia) | large town | 1,700 | 9 buildings |
-| [Ankyra](/Tarnholm/ris-wiki/wiki/settlements-Ankyra) | [Nea Tektosagia](/Tarnholm/ris-wiki/wiki/regions-Nea_Tektosagia) | town | 1,000 | 5 buildings |
-| [Bithynion](/Tarnholm/ris-wiki/wiki/settlements-Bithynion) | [Salone](/Tarnholm/ris-wiki/wiki/regions-Salone) | town | 1,500 | 3 buildings |
-| [Bloukion](/Tarnholm/ris-wiki/wiki/settlements-Bloukion) | [Anatolike Tolistobogia](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Tolistobogia) | large town | 2,200 | 9 buildings |
+| [Tektosagikon Phrourion](/Tarnholm/ris-wiki/wiki/settlements-Tektosagikon_Phrourion) **(capital)** | [Tektosagia](/Tarnholm/ris-wiki/wiki/regions-Tektosagia) | large town | 2,000 | 10 buildings |
+| [Ankyra](/Tarnholm/ris-wiki/wiki/settlements-Ankyra) | [Nea Tektosagia](/Tarnholm/ris-wiki/wiki/regions-Nea_Tektosagia) | town | 3,000 | 6 buildings |
+| [Bithynion](/Tarnholm/ris-wiki/wiki/settlements-Bithynion) | [Salone](/Tarnholm/ris-wiki/wiki/regions-Salone) | town | 1,900 | 5 buildings |
+| [Bloukion](/Tarnholm/ris-wiki/wiki/settlements-Bloukion) | [Anatolike Tolistobogia](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Tolistobogia) | large town | 2,400 | 7 buildings |
 | [Peion](/Tarnholm/ris-wiki/wiki/settlements-Peion) | [Tolistobogia](/Tarnholm/ris-wiki/wiki/regions-Tolistobogia) | town | 1,800 | 3 buildings |
-| [Ekkobriga](/Tarnholm/ris-wiki/wiki/settlements-Ekkobriga) | [Trokmia](/Tarnholm/ris-wiki/wiki/regions-Trokmia) | town | 1,700 | 3 buildings |
+| [Ekkobriga](/Tarnholm/ris-wiki/wiki/settlements-Ekkobriga) | [Trokmia](/Tarnholm/ris-wiki/wiki/regions-Trokmia) | town | 2,500 | 4 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Tektosagikon Phrourion](/Tarnholm/ris-wiki/wiki/settlements-Tektosagikon_Phrourion), in [Tektosagia](/Tarnholm/ris-wiki/wiki/regions-Tektosagia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Slope Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Tektosagikon Phrourion](/Tarnholm/ris-wiki/wiki/settlements-Tektosagikon_Phrourion), in [Tektosagia](/Tarnholm/ris-wiki/wiki/regions-Tektosagia)** — [Small Treasury](/Tarnholm/ris-wiki/wiki/buildings-capital_treasury), [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Highland Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
 
-**[Ankyra](/Tarnholm/ris-wiki/wiki/settlements-Ankyra), in [Nea Tektosagia](/Tarnholm/ris-wiki/wiki/regions-Nea_Tektosagia)** — [Small Colony](/Tarnholm/ris-wiki/wiki/buildings-colony), [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Direct Rule, [Slope Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region)
+**[Ankyra](/Tarnholm/ris-wiki/wiki/settlements-Ankyra), in [Nea Tektosagia](/Tarnholm/ris-wiki/wiki/regions-Nea_Tektosagia)** — [Small Colony](/Tarnholm/ris-wiki/wiki/buildings-colony), [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Direct Rule, [Slope Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market)
 
-**[Bithynion](/Tarnholm/ris-wiki/wiki/settlements-Bithynion), in [Salone](/Tarnholm/ris-wiki/wiki/regions-Salone)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Dependency, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region)
+**[Bithynion](/Tarnholm/ris-wiki/wiki/settlements-Bithynion), in [Salone](/Tarnholm/ris-wiki/wiki/regions-Salone)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Dependency, [Slope Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Lumber Camp (Rural)](/Tarnholm/ris-wiki/wiki/buildings-timber_industry)
 
-**[Bloukion](/Tarnholm/ris-wiki/wiki/settlements-Bloukion), in [Anatolike Tolistobogia](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Tolistobogia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Slope Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Training Grounds](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Bloukion](/Tarnholm/ris-wiki/wiki/settlements-Bloukion), in [Anatolike Tolistobogia](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Tolistobogia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Slope Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Training Grounds](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
 
 **[Peion](/Tarnholm/ris-wiki/wiki/settlements-Peion), in [Tolistobogia](/Tarnholm/ris-wiki/wiki/regions-Tolistobogia)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region)
 
-**[Ekkobriga](/Tarnholm/ris-wiki/wiki/settlements-Ekkobriga), in [Trokmia](/Tarnholm/ris-wiki/wiki/regions-Trokmia)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region)
+**[Ekkobriga](/Tarnholm/ris-wiki/wiki/settlements-Ekkobriga), in [Trokmia](/Tarnholm/ris-wiki/wiki/regions-Trokmia)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Slope Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region)
 
 </details>
 

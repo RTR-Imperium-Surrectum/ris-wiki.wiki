@@ -15,11 +15,11 @@ The settlement of the region of **[Delmatia](/Tarnholm/ris-wiki/wiki/regions-Del
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/greek__gov4.png" alt="" width="32"> | [governmentD](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | [**Homeland**](/Tarnholm/ris-wiki/wiki/buildings-governmentd) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__highland_pasturing.png" alt="" width="32"> | [highland pastoralism](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism) | [**Highland Pasturing (Husbandry)**](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/illyrian__region_base.png" alt="" width="32"> | [hinterland region](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [**Region Information Scroll**](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) |
-|  | [market](/Tarnholm/ris-wiki/wiki/buildings-market) | [**Local Market**](/Tarnholm/ris-wiki/wiki/buildings-market) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/greek__market.png" alt="" width="32"> | [market](/Tarnholm/ris-wiki/wiki/buildings-market) | [**Local Market**](/Tarnholm/ris-wiki/wiki/buildings-market) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/greek__mic_2.png" alt="" width="32"> | [military industrial complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) | [**Basic Armoury**](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__stone_1.png" alt="" width="32"> | [stone quarry](/Tarnholm/ris-wiki/wiki/buildings-stone_quarry) | [**Stone Quarry (Industry)**](/Tarnholm/ris-wiki/wiki/buildings-stone_quarry) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__shrine.png" alt="" width="32"> | [temples standard](/Tarnholm/ris-wiki/wiki/buildings-temples_standard) | [**Shrine**](/Tarnholm/ris-wiki/wiki/buildings-temples_standard) |
-|  | [textiles production](/Tarnholm/ris-wiki/wiki/buildings-textiles_production) | [**Weavery (Urban)**](/Tarnholm/ris-wiki/wiki/buildings-textiles_production) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__textiles_1.png" alt="" width="32"> | [textiles production](/Tarnholm/ris-wiki/wiki/buildings-textiles_production) | [**Weavery (Urban)**](/Tarnholm/ris-wiki/wiki/buildings-textiles_production) |
 
 ## What can be recruited here
 

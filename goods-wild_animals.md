@@ -10,7 +10,7 @@
 |---|---|
 | Subtype | **Ordinary trade good** — no special engine handling; it works through trade and through what the mod conditions on it. |
 | Tier | **3** |
-| Trade value | **1** |
+| Trade value | **2** |
 | Groups | [hunting](/Tarnholm/ris-wiki/wiki/trade-goods#hunting), [live goods](/Tarnholm/ris-wiki/wiki/trade-goods#live-goods) |
 
 ## What it does
@@ -25,12 +25,12 @@ The mod calls this good `wild_animals` internally; that is the word the conditio
 </details>
 
 - **Lets you build** — 3 building levels: [Hunting Grounds (Rural)](/Tarnholm/ris-wiki/wiki/buildings-hunters), [Fur Market (Rural)](/Tarnholm/ris-wiki/wiki/buildings-hunters), [Wild Animals Supply (Rural)](/Tarnholm/ris-wiki/wiki/buildings-hunters)
-- **Numeric effects where it is present** — trade income +1 (Nomad Communal Herding (Husbandry)); trade income +1 to +2 (Water Covenants (Husbandry)); trade income +1 to +2 (Breeding Stock Exchanges (Husbandry)); trade income +1 to +2 (Warlord's Reserve Herd (Husbandry)); trade income +1 (Mast Pasturing (Adaptive husbandry)); trade income +1 to +2 (Forest Gardening (Adaptive husbandry)); trade income +1 to +2 (Managed Woodland Pastures (Adaptive husbandry)); trade income +1 (Reedland Pasturing (Adaptive husbandry)); trade income +1 to +2 (Seasonal Pasture Rotation (Adaptive husbandry)); trade income +1 to +2 (Managed Wetland Pastures (Adaptive husbandry)); public order (happiness) +4 to +6 (Amphitheatre (Leisure)); public order (happiness) +6 to +9 (Colosseum (Leisure))
-- **Numeric effects it withholds** — these are granted only where it is absent: trade income +1 (Water Covenants (Husbandry)); trade income +1 (Breeding Stock Exchanges (Husbandry)); trade income +1 (Warlord's Reserve Herd (Husbandry)); trade income +1 (Forest Gardening (Adaptive husbandry)); trade income +1 (Managed Woodland Pastures (Adaptive husbandry)); trade income +1 (Seasonal Pasture Rotation (Adaptive husbandry)); trade income +1 (Managed Wetland Pastures (Adaptive husbandry)); public order (happiness) +3 to +5 (Amphitheatre (Leisure)); public order (happiness) +4 to +7 (Colosseum (Leisure))
+- **Numeric effects where it is present** — trade income +1 (Nomad Communal Herding (Husbandry)); trade income +1 to +2 (Water Covenants (Husbandry)); trade income +1 to +2 (Breeding Stock Exchanges (Husbandry)); trade income +1 (Mast Pasturing (Adaptive husbandry)); trade income +1 to +2 (Forest Gardening (Adaptive husbandry)); trade income +1 to +2 (Managed Woodland Pastures (Adaptive husbandry)); trade income +1 (Reedland Pasturing (Adaptive husbandry)); trade income +1 to +2 (Seasonal Pasture Rotation (Adaptive husbandry)); trade income +1 to +2 (Managed Wetland Pastures (Adaptive husbandry)); public order (happiness) +4 to +6 (Amphitheatre (Leisure)); public order (happiness) +6 to +9 (Colosseum (Leisure))
+- **Numeric effects it withholds** — these are granted only where it is absent: trade income +1 (Water Covenants (Husbandry)); trade income +1 (Breeding Stock Exchanges (Husbandry)); trade income +1 (Forest Gardening (Adaptive husbandry)); trade income +1 (Managed Woodland Pastures (Adaptive husbandry)); trade income +1 (Seasonal Pasture Rotation (Adaptive husbandry)); trade income +1 (Managed Wetland Pastures (Adaptive husbandry)); public order (happiness) +3 to +5 (Amphitheatre (Leisure)); public order (happiness) +4 to +7 (Colosseum (Leisure))
 
 ## Where it is found
 
-**150** markers on the map, 267 in total quantity, across **150** regions.
+**151** markers on the map, 270 in total quantity, across **151** regions.
 
 <details>
 <summary>Who holds those regions at the campaign start (61 factions)</summary>
@@ -38,8 +38,8 @@ The mod calls this good `wild_animals` internally; that is the word the conditio
 | Faction | Regions |
 |---|---:|
 | Rebels | 68 |
+| [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) | 9 |
 | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 9 |
-| [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) | 8 |
 | [Antigonid Kingdom](/Tarnholm/ris-wiki/wiki/factions-antigonid) | 4 |
 | [Carthage](/Tarnholm/ris-wiki/wiki/factions-carthage) | 4 |
 | [Pontus](/Tarnholm/ris-wiki/wiki/factions-pontus) | 2 |
@@ -91,7 +91,7 @@ The mod calls this good `wild_animals` internally; that is the word the conditio
 | Seleucid Rebels | 1 |
 | [Sequani](/Tarnholm/ris-wiki/wiki/factions-sequani) | 1 |
 | [Siraces](/Tarnholm/ris-wiki/wiki/factions-siraces) | 1 |
-| [Suebi](/Tarnholm/ris-wiki/wiki/factions-suebi) | 1 |
+| [Semnones](/Tarnholm/ris-wiki/wiki/factions-suebi) | 1 |
 | [Thamud](/Tarnholm/ris-wiki/wiki/factions-thamud) | 1 |
 | [Treveri](/Tarnholm/ris-wiki/wiki/factions-treveri) | 1 |
 | [Triballi](/Tarnholm/ris-wiki/wiki/factions-triballi) | 1 |
@@ -102,7 +102,7 @@ The mod calls this good `wild_animals` internally; that is the word the conditio
 </details>
 
 <details>
-<summary>Every region that has it (150)</summary>
+<summary>Every region that has it (151)</summary>
 
 | Region | Amount | Held at the campaign start by |
 |---|---:|---|
@@ -138,6 +138,7 @@ The mod calls this good `wild_animals` internally; that is the word the conditio
 | [Bastarnia Vetus](/Tarnholm/ris-wiki/wiki/regions-Bastarnia_Vetus) | 2 | [Bastarnae](/Tarnholm/ris-wiki/wiki/factions-bastarnae) |
 | [Bellovacia](/Tarnholm/ris-wiki/wiki/regions-Bellovacia) | 2 | [Belgae](/Tarnholm/ris-wiki/wiki/factions-belgae) |
 | [Bessike](/Tarnholm/ris-wiki/wiki/regions-Bessike) | 2 | [Bessi](/Tarnholm/ris-wiki/wiki/factions-bessi) |
+| [Boreia Tracheiotis](/Tarnholm/ris-wiki/wiki/regions-Boreia_Tracheiotis) | 2 | Rebels |
 | [Briantike-Korpilike](/Tarnholm/ris-wiki/wiki/regions-Briantike-Korpilike) | 2 | Seleucid Rebels |
 | [Caerosia-Paemania](/Tarnholm/ris-wiki/wiki/regions-Caerosia-Paemania) | 2 | Rebels |
 | [Caledonia](/Tarnholm/ris-wiki/wiki/regions-Caledonia) | 2 | [Caledonii](/Tarnholm/ris-wiki/wiki/factions-caledonii) |
@@ -169,6 +170,7 @@ The mod calls this good `wild_animals` internally; that is the word the conditio
 | [Lusitania](/Tarnholm/ris-wiki/wiki/regions-Lusitania) | 2 | [Lusitanians](/Tarnholm/ris-wiki/wiki/factions-lusitani) |
 | [Lusonia](/Tarnholm/ris-wiki/wiki/regions-Lusonia) | 2 | Rebels |
 | [Lykaonia](/Tarnholm/ris-wiki/wiki/regions-Lykaonia) | 2 | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) |
+| [Lykopolites-Hypselites Nomoi](/Tarnholm/ris-wiki/wiki/regions-Lykopolites-Hypselites_Nomoi) | 2 | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) |
 | [Machlya](/Tarnholm/ris-wiki/wiki/regions-Machlya) | 2 | Rebels |
 | [Maidia](/Tarnholm/ris-wiki/wiki/regions-Maidia) | 2 | [Maedi](/Tarnholm/ris-wiki/wiki/factions-maedi) |
 | [Mandubia-Blannovia](/Tarnholm/ris-wiki/wiki/regions-Mandubia-Blannovia) | 2 | [Aedui](/Tarnholm/ris-wiki/wiki/factions-aedui) |
@@ -179,18 +181,18 @@ The mod calls this good `wild_animals` internally; that is the word the conditio
 | [Osia](/Tarnholm/ris-wiki/wiki/regions-Osia) | 2 | Rebels |
 | [Oxeiane](/Tarnholm/ris-wiki/wiki/regions-Oxeiane) | 2 | [Bactria](/Tarnholm/ris-wiki/wiki/factions-bactria) |
 | [Pandoouia](/Tarnholm/ris-wiki/wiki/regions-Pandoouia) | 2 | [Indians](/Tarnholm/ris-wiki/wiki/factions-indians) |
+| [Paroreia Phrygia](/Tarnholm/ris-wiki/wiki/regions-Paroreia_Phrygia) | 2 | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) |
 | [Pasargadaia-Kyrtia](/Tarnholm/ris-wiki/wiki/regions-Pasargadaia-Kyrtia) | 2 | [Persis](/Tarnholm/ris-wiki/wiki/factions-persis) |
 | [Phanaroia](/Tarnholm/ris-wiki/wiki/regions-Phanaroia) | 2 | [Pontus](/Tarnholm/ris-wiki/wiki/factions-pontus) |
 | [Polyrhen](/Tarnholm/ris-wiki/wiki/regions-Polyrhen) | 2 | [Kydonia](/Tarnholm/ris-wiki/wiki/factions-kydonia) |
 | [Predavensia](/Tarnholm/ris-wiki/wiki/regions-Predavensia) | 2 | Rebels |
 | [Salda](/Tarnholm/ris-wiki/wiki/regions-Salda) | 2 | [Carthage](/Tarnholm/ris-wiki/wiki/factions-carthage) |
-| [Semnonia](/Tarnholm/ris-wiki/wiki/regions-Semnonia) | 2 | [Suebi](/Tarnholm/ris-wiki/wiki/factions-suebi) |
+| [Semnonia](/Tarnholm/ris-wiki/wiki/regions-Semnonia) | 2 | [Semnones](/Tarnholm/ris-wiki/wiki/factions-suebi) |
 | [Sequania Orientalis](/Tarnholm/ris-wiki/wiki/regions-Sequania_Orientalis) | 2 | [Sequani](/Tarnholm/ris-wiki/wiki/factions-sequani) |
 | [Sirakene](/Tarnholm/ris-wiki/wiki/regions-Sirakene) | 2 | [Siraces](/Tarnholm/ris-wiki/wiki/factions-siraces) |
 | [Soanaia](/Tarnholm/ris-wiki/wiki/regions-Soanaia) | 2 | Rebels |
 | [Suionia-Sitonia](/Tarnholm/ris-wiki/wiki/regions-Suionia-Sitonia) | 2 | Rebels |
 | [Ting](/Tarnholm/ris-wiki/wiki/regions-Ting) | 2 | [Carthage](/Tarnholm/ris-wiki/wiki/factions-carthage) |
-| [Tracheiotis](/Tarnholm/ris-wiki/wiki/regions-Tracheiotis) | 2 | Rebels |
 | [Tulingia-Verbigenia](/Tarnholm/ris-wiki/wiki/regions-Tulingia-Verbigenia) | 2 | [Helvetii](/Tarnholm/ris-wiki/wiki/factions-helvetii) |
 | [Turboletia](/Tarnholm/ris-wiki/wiki/regions-Turboletia) | 2 | Rebels |
 | [Venedia](/Tarnholm/ris-wiki/wiki/regions-Venedia) | 2 | [Venedae](/Tarnholm/ris-wiki/wiki/factions-venedae) |
@@ -243,7 +245,6 @@ The mod calls this good `wild_animals` internally; that is the word the conditio
 | [Nasamonia](/Tarnholm/ris-wiki/wiki/regions-Nasamonia) | 1 | [Nasamones](/Tarnholm/ris-wiki/wiki/factions-nasamones) |
 | [Noubaia](/Tarnholm/ris-wiki/wiki/regions-Noubaia) | 1 | Rebels |
 | [Orestis-Elimeia](/Tarnholm/ris-wiki/wiki/regions-Orestis-Elimeia) | 1 | [Antigonid Kingdom](/Tarnholm/ris-wiki/wiki/factions-antigonid) |
-| [Paroreia Phrygia](/Tarnholm/ris-wiki/wiki/regions-Paroreia_Phrygia) | 1 | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) |
 | [Pontos](/Tarnholm/ris-wiki/wiki/regions-Pontos) | 1 | [Pontus](/Tarnholm/ris-wiki/wiki/factions-pontus) |
 | [Sindike](/Tarnholm/ris-wiki/wiki/regions-Sindike) | 1 | [Bosporans](/Tarnholm/ris-wiki/wiki/factions-bosporan) |
 | [Thamoudaia](/Tarnholm/ris-wiki/wiki/regions-Thamoudaia) | 1 | [Thamud](/Tarnholm/ris-wiki/wiki/factions-thamud) |

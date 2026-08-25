@@ -27,7 +27,7 @@ Acquisition is tied to the trait: [Favour of the Gods](/Tarnholm/ris-wiki/wiki/t
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 2% | `Trait ReligiousMania >= 2 and RemainingMPPercentage = 100 and SettlementBuildingExists >= awesome_temple` |
+| ending a turn in a settlement | 2% | `Trait ReligiousMania >= 2 and RemainingMPPercentage > 90 and SettlementBuildingExists >= awesome_temple` |
 
 </details>
 
@@ -53,8 +53,8 @@ Acquisition is tied to the trait: [Favour of the Gods](/Tarnholm/ris-wiki/wiki/t
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 80% | `IsGeneral and RemainingMPPercentage = 100 and SettlementBuildingExists >= academy and I_TurnNumber >= -60 and I_TurnNumber <=  40` |
-| at the end of the character's turn | 20% | `EndedInSettlement and RemainingMPPercentage = 100 and SettlementBuildingExists >= academy and not CultureType barbarian and not CultureType celtiberian and not CultureType brittonic and not CultureType germanic and not C…` |
+| ending a turn in a settlement | 80% | `IsGeneral and RemainingMPPercentage > 90 and SettlementBuildingExists >= academy and I_TurnNumber >= -60 and I_TurnNumber <=  40` |
+| at the end of the character's turn | 20% | `EndedInSettlement and RemainingMPPercentage > 90 and SettlementBuildingExists >= academy and not CultureType barbarian and not CultureType celtiberian and not CultureType brittonic and not CultureType germanic and not Cu…` |
 
 </details>
 
@@ -75,7 +75,7 @@ Acquisition is tied to traits: [Curious about Humanities](/Tarnholm/ris-wiki/wik
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 1% | `Trait Interested_Humanities > 0 and Trait Scholarly >= 2 and RemainingMPPercentage = 100 and SettlementBuildingExists >= academy and not FactionwideAncillaryExists Ethika` |
+| ending a turn in a settlement | 1% | `Trait Interested_Humanities > 0 and Trait Scholarly >= 2 and RemainingMPPercentage > 90 and SettlementBuildingExists >= academy and not FactionwideAncillaryExists Ethika` |
 
 </details>
 
@@ -96,7 +96,7 @@ Acquisition is tied to traits: [Curious about Humanities](/Tarnholm/ris-wiki/wik
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 1% | `Trait Interested_Humanities > 0 and Trait Scholarly >= 2 and RemainingMPPercentage = 100 and SettlementBuildingExists >= scriptorium and not FactionwideAncillaryExists Peri_Hellenikes_Paideias` |
+| ending a turn in a settlement | 1% | `Trait Interested_Humanities > 0 and Trait Scholarly >= 2 and RemainingMPPercentage > 90 and SettlementBuildingExists >= scriptorium and not FactionwideAncillaryExists Peri_Hellenikes_Paideias` |
 
 </details>
 
@@ -117,7 +117,7 @@ Acquisition is tied to traits: [Likes Sciences](/Tarnholm/ris-wiki/wiki/traits-l
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 1% | `Trait Interested_Sciences > 0 and RemainingMPPercentage = 100 and Trait Scholarly >= 2 and SettlementBuildingExists >= academy and not FactionwideAncillaryExists Peri_Pathon and I_TurnNumber >=  40 and I_TurnNumber <=  9…` |
+| ending a turn in a settlement | 1% | `Trait Interested_Sciences > 0 and RemainingMPPercentage > 90 and Trait Scholarly >= 2 and SettlementBuildingExists >= academy and not FactionwideAncillaryExists Peri_Pathon and I_TurnNumber >=  40 and I_TurnNumber <=  92…` |
 
 </details>
 
@@ -138,8 +138,8 @@ Acquisition is tied to the trait: [Gourmet of Life](/Tarnholm/ris-wiki/wiki/trai
 
 | When | Chance | Conditions |
 |---|---:|---|
-| at the end of the character's turn | 40% | `EndedInSettlement and RemainingMPPercentage = 100 and SettlementBuildingExists >= ludus_magnus and SettlementBuildingExists >= odeon and not CultureType barbarian and not CultureType celtiberian and not CultureType britt…` |
-| at the end of the character's turn | 40% | `EndedInSettlement and RemainingMPPercentage = 100 and SettlementBuildingExists >= ludus_magnus and SettlementBuildingExists >= odeon and not CultureType barbarian and not CultureType celtiberian and not CultureType britt…` |
+| at the end of the character's turn | 40% | `EndedInSettlement and RemainingMPPercentage > 90 and SettlementBuildingExists >= ludus_magnus and SettlementBuildingExists >= odeon and not CultureType barbarian and not CultureType celtiberian and not CultureType britto…` |
+| at the end of the character's turn | 40% | `EndedInSettlement and RemainingMPPercentage > 90 and SettlementBuildingExists >= ludus_magnus and SettlementBuildingExists >= odeon and not CultureType barbarian and not CultureType celtiberian and not CultureType britto…` |
 
 </details>
 
@@ -160,7 +160,7 @@ Acquisition is tied to the trait: [Firm Personal Morality](/Tarnholm/ris-wiki/wi
 
 | When | Chance | Conditions |
 |---|---:|---|
-| at the end of the character's turn | 40% | `EndedInSettlement and RemainingMPPercentage = 100 and SettlementBuildingExists >= scriptorium_sp1 and IsGeneral and I_TurnNumber >=  1 and I_TurnNumber <=  20 and not CultureType barbarian and not CultureType celtiberian…` |
+| at the end of the character's turn | 40% | `EndedInSettlement and RemainingMPPercentage > 90 and SettlementBuildingExists >= scriptorium_sp1 and IsGeneral and I_TurnNumber >=  1 and I_TurnNumber <=  20 and not CultureType barbarian and not CultureType celtiberian …` |
 
 </details>
 
@@ -186,7 +186,7 @@ Acquisition is tied to the trait: [Firm Personal Morality](/Tarnholm/ris-wiki/wi
 
 | When | Chance | Conditions |
 |---|---:|---|
-| at the end of the character's turn | 40% | `EndedInSettlement and RemainingMPPercentage = 100 and FactionType ptolemaic and Attribute Management > 3 and IsGeneral and I_TurnNumber >=  60 and I_TurnNumber <=  120` |
+| at the end of the character's turn | 40% | `EndedInSettlement and RemainingMPPercentage > 90 and FactionType ptolemaic and Attribute Management > 3 and IsGeneral and I_TurnNumber >=  60 and I_TurnNumber <=  120` |
 
 </details>
 
@@ -240,7 +240,7 @@ Acquisition is tied to the trait: [Punisher Judge](/Tarnholm/ris-wiki/wiki/trait
 
 | When | Chance | Conditions |
 |---|---:|---|
-| at the end of the character's turn | 2% | `AgentType = family and EndedInSettlement and RemainingMPPercentage = 100 and SettlementBuildingExists >= awesome_temple and not FactionType greeks and not FactionType antigonid and not FactionType seleucid and not Factio…` |
+| at the end of the character's turn | 2% | `AgentType = family and EndedInSettlement and RemainingMPPercentage > 90 and SettlementBuildingExists >= awesome_temple and not FactionType greeks and not FactionType antigonid and not FactionType seleucid and not Faction…` |
 
 </details>
 

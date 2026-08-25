@@ -10,7 +10,7 @@
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/athens.png" alt="Athens" width="120" height="120" style="vertical-align:middle">
 
-**[Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/ionian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Ionian](/Tarnholm/ris-wiki/wiki/religions-ionian) · **3** settlements · capital **Athens** · **12,300** people · **5** characters · **20** faction units · **430** regional
+**[Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/ionian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Ionian](/Tarnholm/ris-wiki/wiki/religions-ionian) · **3** settlements · capital **Athens** · **13,600** people · **5** characters · **20** faction units · **430** regional
 
 </div>
 
@@ -36,22 +36,22 @@
 
 ## Starting settlements
 
-Athens begins with **3 settlements** and **12,300** people.
+Athens begins with **3 settlements** and **13,600** people.
 
 | Settlement | Region | Size | Population | Already built |
 |---|---|---|---:|---|
-| [Athens](/Tarnholm/ris-wiki/wiki/settlements-Athens) **(capital)** | [Attike](/Tarnholm/ris-wiki/wiki/regions-Attike) | large city | 9,000 | 16 buildings |
-| [Myrina](/Tarnholm/ris-wiki/wiki/settlements-Myrina) | [Lemnos](/Tarnholm/ris-wiki/wiki/regions-Lemnos) | large town | 2,000 | 12 buildings |
-| [Skyros](/Tarnholm/ris-wiki/wiki/settlements-Skyros) | [Skyros](/Tarnholm/ris-wiki/wiki/regions-Skyros) | town | 1,300 | 6 buildings |
+| [Athens](/Tarnholm/ris-wiki/wiki/settlements-Athens) **(capital)** | [Attike](/Tarnholm/ris-wiki/wiki/regions-Attike) | large city | 9,500 | 16 buildings |
+| [Myrina](/Tarnholm/ris-wiki/wiki/settlements-Myrina) | [Lemnos](/Tarnholm/ris-wiki/wiki/regions-Lemnos) | large town | 2,300 | 12 buildings |
+| [Skyros](/Tarnholm/ris-wiki/wiki/settlements-Skyros) | [Skyros](/Tarnholm/ris-wiki/wiki/regions-Skyros) | town | 1,800 | 7 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Athens](/Tarnholm/ris-wiki/wiki/settlements-Athens), in [Attike](/Tarnholm/ris-wiki/wiki/regions-Attike)** — [Plato's Academy](/Tarnholm/ris-wiki/wiki/buildings-academic), [Pro-Consul's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Stone Wall](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Highways](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Forum](/Tarnholm/ris-wiki/wiki/buildings-market), [Acropolis of Athens](/Tarnholm/ris-wiki/wiki/buildings-temples_unique), [Odeon (Leisure)](/Tarnholm/ris-wiki/wiki/buildings-theatres), [Public Baths (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Wax Workshop (Rural)](/Tarnholm/ris-wiki/wiki/buildings-honey_industry), [Amphora Maker (Urban)](/Tarnholm/ris-wiki/wiki/buildings-pottery_production), [Runoff Water Collection (Crops)](/Tarnholm/ris-wiki/wiki/buildings-rainfed_farming), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Deep Mining Complex (Industry)](/Tarnholm/ris-wiki/wiki/buildings-mines)
+**[Athens](/Tarnholm/ris-wiki/wiki/settlements-Athens), in [Attike](/Tarnholm/ris-wiki/wiki/regions-Attike)** — [Plato's Academy](/Tarnholm/ris-wiki/wiki/buildings-academic), [Pro-Consul's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Stone Wall](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Highways](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Forum](/Tarnholm/ris-wiki/wiki/buildings-market), [Runoff Water Collection (Crops)](/Tarnholm/ris-wiki/wiki/buildings-rainfed_farming), [Acropolis of Athens](/Tarnholm/ris-wiki/wiki/buildings-temples_unique), [Odeon (Leisure)](/Tarnholm/ris-wiki/wiki/buildings-theatres), [Public Baths (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Deep Mining Complex (Industry)](/Tarnholm/ris-wiki/wiki/buildings-mines), [Amphora Maker (Urban)](/Tarnholm/ris-wiki/wiki/buildings-pottery_production), [Wax Workshop (Rural)](/Tarnholm/ris-wiki/wiki/buildings-honey_industry)
 
-**[Myrina](/Tarnholm/ris-wiki/wiki/settlements-Myrina), in [Lemnos](/Tarnholm/ris-wiki/wiki/regions-Lemnos)** — [Large Colony](/Tarnholm/ris-wiki/wiki/buildings-colony), [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Irrigation Ditches (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Training Grounds](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Grape Orchards (Rural)](/Tarnholm/ris-wiki/wiki/buildings-wine_industry), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Myrina](/Tarnholm/ris-wiki/wiki/settlements-Myrina), in [Lemnos](/Tarnholm/ris-wiki/wiki/regions-Lemnos)** — [Large Colony](/Tarnholm/ris-wiki/wiki/buildings-colony), [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Irrigation Ditches (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Training Grounds](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Grape Orchards (Rural)](/Tarnholm/ris-wiki/wiki/buildings-wine_industry)
 
-**[Skyros](/Tarnholm/ris-wiki/wiki/settlements-Skyros)** — [Small Colony](/Tarnholm/ris-wiki/wiki/buildings-colony), [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings)
+**[Skyros](/Tarnholm/ris-wiki/wiki/settlements-Skyros)** — [Small Colony](/Tarnholm/ris-wiki/wiki/buildings-colony), [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Open Field Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-sedentary_animal_husbandry)
 
 </details>
 

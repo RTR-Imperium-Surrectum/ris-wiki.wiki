@@ -10,7 +10,7 @@
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/sequani.png" alt="Sequani" width="120" height="120" style="vertical-align:middle">
 
-**[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) · **3** settlements · capital **Vesontio** · **7,700** people · **2** characters · **19** faction units · **429** regional
+**[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) · **3** settlements · capital **Vesontio** · **8,000** people · **2** characters · **19** faction units · **429** regional
 
 </div>
 
@@ -22,22 +22,22 @@
 
 ## Starting settlements
 
-Sequani begins with **3 settlements** and **7,700** people.
+Sequani begins with **3 settlements** and **8,000** people.
 
 | Settlement | Region | Size | Population | Already built |
 |---|---|---|---:|---|
-| [Vesontio](/Tarnholm/ris-wiki/wiki/settlements-Vesontio) **(capital)** | [Sequania](/Tarnholm/ris-wiki/wiki/regions-Sequania) | large town | 3,000 | 13 buildings |
-| [Brenodurum](/Tarnholm/ris-wiki/wiki/settlements-Brenodurum) | [Sequania Meridionalis](/Tarnholm/ris-wiki/wiki/regions-Sequania_Meridionalis) | large town | 3,200 | 8 buildings |
-| [Turicum](/Tarnholm/ris-wiki/wiki/settlements-Turicum) | [Sequania Orientalis](/Tarnholm/ris-wiki/wiki/regions-Sequania_Orientalis) | town | 1,500 | 3 buildings |
+| [Vesontio](/Tarnholm/ris-wiki/wiki/settlements-Vesontio) **(capital)** | [Sequania](/Tarnholm/ris-wiki/wiki/regions-Sequania) | large town | 3,000 | 12 buildings |
+| [Brenodurum](/Tarnholm/ris-wiki/wiki/settlements-Brenodurum) | [Sequania Meridionalis](/Tarnholm/ris-wiki/wiki/regions-Sequania_Meridionalis) | large town | 3,200 | 9 buildings |
+| [Turicum](/Tarnholm/ris-wiki/wiki/settlements-Turicum) | [Sequania Orientalis](/Tarnholm/ris-wiki/wiki/regions-Sequania_Orientalis) | town | 1,800 | 4 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Vesontio](/Tarnholm/ris-wiki/wiki/settlements-Vesontio), in [Sequania](/Tarnholm/ris-wiki/wiki/regions-Sequania)** — [Orchards (Rural)](/Tarnholm/ris-wiki/wiki/buildings-agroforestry), [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Tannery (Urban)](/Tarnholm/ris-wiki/wiki/buildings-hides_industry), [Slope Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Saltworks (Industry)](/Tarnholm/ris-wiki/wiki/buildings-salt_production), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Vesontio](/Tarnholm/ris-wiki/wiki/settlements-Vesontio), in [Sequania](/Tarnholm/ris-wiki/wiki/regions-Sequania)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Highland Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Saltworks (Industry)](/Tarnholm/ris-wiki/wiki/buildings-salt_production), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Tannery (Urban)](/Tarnholm/ris-wiki/wiki/buildings-hides_industry), [Orchards (Rural)](/Tarnholm/ris-wiki/wiki/buildings-agroforestry)
 
-**[Brenodurum](/Tarnholm/ris-wiki/wiki/settlements-Brenodurum), in [Sequania Meridionalis](/Tarnholm/ris-wiki/wiki/regions-Sequania_Meridionalis)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Training Grounds](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Brenodurum](/Tarnholm/ris-wiki/wiki/settlements-Brenodurum), in [Sequania Meridionalis](/Tarnholm/ris-wiki/wiki/regions-Sequania_Meridionalis)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Training Grounds](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Contour Furrows (Crops)](/Tarnholm/ris-wiki/wiki/buildings-rainfed_farming), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
 
-**[Turicum](/Tarnholm/ris-wiki/wiki/settlements-Turicum), in [Sequania Orientalis](/Tarnholm/ris-wiki/wiki/regions-Sequania_Orientalis)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region)
+**[Turicum](/Tarnholm/ris-wiki/wiki/settlements-Turicum), in [Sequania Orientalis](/Tarnholm/ris-wiki/wiki/regions-Sequania_Orientalis)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Hunting Grounds (Rural)](/Tarnholm/ris-wiki/wiki/buildings-hunters)
 
 </details>
 

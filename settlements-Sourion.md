@@ -15,7 +15,7 @@ The settlement of the region of **[Notia Kolchis](/Tarnholm/ris-wiki/wiki/region
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/eastern__region_base.png" alt="" width="32"> | [hinterland region](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [**Region Information Scroll**](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/eastern__trader.png" alt="" width="32"> | [market](/Tarnholm/ris-wiki/wiki/buildings-market) | [**Local Barter**](/Tarnholm/ris-wiki/wiki/buildings-market) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/eastern__port.png" alt="" width="32"> | [port buildings](/Tarnholm/ris-wiki/wiki/buildings-port_buildings) | [**Trade Port**](/Tarnholm/ris-wiki/wiki/buildings-port_buildings) |
-|  | [honey industry](/Tarnholm/ris-wiki/wiki/buildings-honey_industry) | [**Beekepers (Rural)**](/Tarnholm/ris-wiki/wiki/buildings-honey_industry) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__honey_1.png" alt="" width="32"> | [honey industry](/Tarnholm/ris-wiki/wiki/buildings-honey_industry) | [**Beekepers (Rural)**](/Tarnholm/ris-wiki/wiki/buildings-honey_industry) |
 
 ## What can be recruited here
 

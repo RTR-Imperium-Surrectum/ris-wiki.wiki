@@ -15,12 +15,12 @@
 | Weapon | spear | |
 | Armour | 10 | `██████····` 55% |
 | Defence skill | 33 | `██████████` 97% |
-| Shield | 5 | `██████····` 57% |
-| Morale | 14 | `████████··` 80% |
+| Shield | 5 | `██████····` 58% |
+| Morale | 14 | `████████··` 79% |
 | Discipline | normal | |
 | Training | highly_trained | |
-| Recruitment cost | 1,761 dn | `████······` 36% |
-| Upkeep per turn | 645 dn | `█████·····` 53% |
+| Recruitment cost | 1,761 dn | `████······` 37% |
+| Upkeep per turn | 645 dn | `██████····` 55% |
 | Turns to recruit | 4 |  |
 
 
@@ -40,7 +40,7 @@ puts into words is left as the file writes it rather than given a meaning it nev
 
 A core roster unit for 4 factions, each able to raise it anywhere they hold the right building:
 
-[Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii) · [The House of Aemilii](/Tarnholm/ris-wiki/wiki/factions-non-playable) _(not playable)_ · [The House of Cornelii](/Tarnholm/ris-wiki/wiki/factions-non-playable) _(not playable)_ · [The Roman Senate](/Tarnholm/ris-wiki/wiki/factions-non-playable) _(not playable)_
+[Roman Rebels `roman_rebels_1`](/Tarnholm/ris-wiki/wiki/factions-non-playable) _(not playable)_ · [Roman Rebels `roman_rebels_2`](/Tarnholm/ris-wiki/wiki/factions-non-playable) _(not playable)_ · [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii) · [The Roman Senate](/Tarnholm/ris-wiki/wiki/factions-non-playable) _(not playable)_
 
 A further 4 factions can raise it in the provinces below.
 

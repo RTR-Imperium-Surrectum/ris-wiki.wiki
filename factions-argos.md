@@ -10,7 +10,7 @@
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/argos.png" alt="Argos" width="120" height="120" style="vertical-align:middle">
 
-**[Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/dorian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Dorian](/Tarnholm/ris-wiki/wiki/religions-dorian) · **2** settlements · capital **Argos** · **5,600** people · **3** characters · **15** faction units · **431** regional
+**[Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/dorian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Dorian](/Tarnholm/ris-wiki/wiki/religions-dorian) · **2** settlements · capital **Argos** · **6,300** people · **3** characters · **15** faction units · **431** regional
 
 </div>
 
@@ -22,19 +22,19 @@
 
 ## Starting settlements
 
-Argos begins with **2 settlements** and **5,600** people.
+Argos begins with **2 settlements** and **6,300** people.
 
 | Settlement | Region | Size | Population | Already built |
 |---|---|---|---:|---|
-| [Argos](/Tarnholm/ris-wiki/wiki/settlements-Argos) **(capital)** | [Argolis](/Tarnholm/ris-wiki/wiki/regions-Argolis) | city | 4,000 | 14 buildings |
-| [Prasiai](/Tarnholm/ris-wiki/wiki/settlements-Prasiai) | [Brasiai](/Tarnholm/ris-wiki/wiki/regions-Brasiai) | town | 1,600 | 4 buildings |
+| [Argos](/Tarnholm/ris-wiki/wiki/settlements-Argos) **(capital)** | [Argolis](/Tarnholm/ris-wiki/wiki/regions-Argolis) | city | 4,400 | 14 buildings |
+| [Prasiai](/Tarnholm/ris-wiki/wiki/settlements-Prasiai) | [Brasiai](/Tarnholm/ris-wiki/wiki/regions-Brasiai) | town | 1,900 | 5 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Argos](/Tarnholm/ris-wiki/wiki/settlements-Argos), in [Argolis](/Tarnholm/ris-wiki/wiki/regions-Argolis)** — [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Small Stone Wall](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Sewers (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Paved Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Horse Breeder (Rural)](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer), [Basin Irrigation (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Herb gatherer (Urban)](/Tarnholm/ris-wiki/wiki/buildings-perfumes_industry), [Shipwright](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Odeon (Leisure)](/Tarnholm/ris-wiki/wiki/buildings-theatres), [Sanctuary of Asklepios](/Tarnholm/ris-wiki/wiki/buildings-temples_unique)
+**[Argos](/Tarnholm/ris-wiki/wiki/settlements-Argos), in [Argolis](/Tarnholm/ris-wiki/wiki/regions-Argolis)** — [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Small Stone Wall](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Sewers (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Paved Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Basin Irrigation (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shipwright](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Odeon (Leisure)](/Tarnholm/ris-wiki/wiki/buildings-theatres), [Sanctuary of Asklepios](/Tarnholm/ris-wiki/wiki/buildings-temples_unique), [Herb gatherer (Urban)](/Tarnholm/ris-wiki/wiki/buildings-perfumes_industry), [Horse Breeder (Rural)](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer)
 
-**[Prasiai](/Tarnholm/ris-wiki/wiki/settlements-Prasiai), in [Brasiai](/Tarnholm/ris-wiki/wiki/regions-Brasiai)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Indirect Rule, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings)
+**[Prasiai](/Tarnholm/ris-wiki/wiki/settlements-Prasiai), in [Brasiai](/Tarnholm/ris-wiki/wiki/regions-Brasiai)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Indirect Rule, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings)
 
 </details>
 

@@ -10,27 +10,27 @@
 
 | | | Rank in roster |
 |---|---:|---|
-| Attack | 7 | `█·········` 8% |
-| Charge bonus | 4 | `██········` 21% |
+| Attack | 7 | `█·········` 9% |
+| Charge bonus | 8 | `███·······` 32% |
 | Weapon | none | |
 | Armour | 2 | `█·········` 13% |
-| Defence skill | 14 | `██········` 20% |
+| Defence skill | 14 | `██········` 18% |
 | Shield | 0 | `█·········` 0% |
-| Morale | 8 | `██········` 19% |
+| Morale | 9 | `███·······` 27% |
 | Discipline | normal | |
 | Training | untrained | |
 | Men per unit | 40 | `████······` 36% |
-| Recruitment cost | 1,879 dn | `████······` 43% |
-| Upkeep per turn | 688 dn | `██████····` 64% |
+| Recruitment cost | 1,796 dn | `████······` 39% |
+| Upkeep per turn | 657 dn | `██████····` 58% |
 | Turns to recruit | 3 |  |
 
 
-**In battle:** Can swim · Can hide in long grass · Very good stamina
+**In battle:** Can hide in long grass · Very good stamina
 
 <details>
-<summary>The full attribute list, as the unit file writes it (7)</summary>
+<summary>The full attribute list, as the unit file writes it (6)</summary>
 
-`sea_faring`, `can_swim`, `hide_forest`, `hide_long_grass`, `no_custom`, `mercenary_unit`, `very_hardy`
+`sea_faring`, `hide_forest`, `hide_long_grass`, `no_custom`, `mercenary_unit`, `very_hardy`
 
 The names above are the game's own wording for these flags. A flag the mod's text never
 puts into words is left as the file writes it rather than given a meaning it never states.

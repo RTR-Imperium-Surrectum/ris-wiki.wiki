@@ -50,13 +50,12 @@ Limited to: Tier 5: forest
 
 **What it does**
 
+- +1 farming level
 - +1 population growth
 
 <details>
-<summary>Show 3 effects that apply only in the circumstances shown</summary>
+<summary>Show 1 effect that apply only in the circumstances shown</summary>
 
-- +1 farming level — only when `not resource grain and not resource elephants`
-- +2 farming level — only when `resource grain or resource elephants`
 - +1 trade income — only when `resource fruits or resource honey or resource hemp or resource perfumes`
 
 </details>
@@ -133,8 +132,8 @@ Limited to: Tier 5: forest
 <details>
 <summary>Show 4 effects that apply only in the circumstances shown</summary>
 
-- +4 farming level — only when `not resource grain and not sulphur_building_supply and not resource elephants`
-- +5 farming level — only when `resource grain or sulphur_building_supply or resource elephants`
+- +3 farming level — only when `not resource grain and not sulphur_building_supply and not resource elephants`
+- +4 farming level — only when `resource grain or sulphur_building_supply or resource elephants`
 - -1 population growth — only when `building_present_min_level shifting_cultivation rotational_grove_fields and not is_player`
 - +1 trade income — only when `resource fruits or resource honey or resource hemp or resource perfumes`
 
@@ -207,15 +206,15 @@ Limited to: Tier 5: forest
 
 **What it does**
 
-- -2 population growth _(player only)_
+- -1 population growth _(player only)_
 - -2 public order (happiness) _(player only)_
 
 <details>
 <summary>Show 6 effects that apply only in the circumstances shown</summary>
 
-- +8 farming level — only when `not resource grain and not sulphur_building_supply or resource elephants`
-- +9 farming level — only when `resource grain or sulphur_building_supply or resource elephants`
-- -2 population growth — only when `not is_player and building_present_min_level shifting_cultivation reclaimed_estates`
+- +7 farming level — only when `not resource grain and not sulphur_building_supply or resource elephants`
+- +8 farming level — only when `resource grain or sulphur_building_supply or resource elephants`
+- -1 population growth — only when `not is_player and building_present_min_level shifting_cultivation reclaimed_estates`
 - +2 trade income — only when `resource fruits or resource honey or resource wine or resource hemp or resource olive_oil or resource flax`
 - +10 taxable income — only when `slave_trade_building_supply`
 - -2 public order (happiness) — only when `not is_player and building_present_min_level shifting_cultivation reclaimed_estates`
@@ -231,7 +230,7 @@ These are the mod's own, quoted from the game files unchanged.
 | Shorthand | Stands for |
 |---|---|
 | `slave_trade_building_supply` | `resource slave_trade or hidden_resource slave_supply_built factionwide` |
-| `sulphur_building_supply` | `resource sulphur or hidden_resource sulphur_supply_built factionwide` |
+| `sulphur_building_supply` | `hidden_resource sulphur_supply_built factionwide` |
 
 </details>
 

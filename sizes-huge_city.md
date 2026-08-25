@@ -40,7 +40,7 @@ But descr_sm_settlements.txt, which is where a culture gets its strategy-map mod
 
 ### Building levels first buildable here — 23
 
-**23** levels declare `settlement_min huge_city`, so they are the buildings a settlement can first put up on reaching this size. Counting everything from the bottom of the ladder up to here, **273** of the 273 building levels in the mod are available at this size.
+**23** levels declare `settlement_min huge_city`, so they are the buildings a settlement can first put up on reaching this size. Counting everything from the bottom of the ladder up to here, **272** of the 272 building levels in the mod are available at this size.
 
 <details>
 <summary>The 23 levels</summary>
@@ -59,7 +59,7 @@ But descr_sm_settlements.txt, which is where a culture gets its strategy-map mod
 |  | [**Great Theatre (Leisure)**](/Tarnholm/ris-wiki/wiki/buildings-theatres) | [theatres](/Tarnholm/ris-wiki/wiki/buildings-theatres) |
 |  | [**Huge Hippodrome (Leisure)**](/Tarnholm/ris-wiki/wiki/buildings-racing_stadium) | [racing stadium](/Tarnholm/ris-wiki/wiki/buildings-racing_stadium) |
 |  | [**Incense Exports (Urban)**](/Tarnholm/ris-wiki/wiki/buildings-incense_trader) | [incense trader](/Tarnholm/ris-wiki/wiki/buildings-incense_trader) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__great_estates.png" alt="" width="32"> | [**Irrigated Great Estates (Crops)**](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming) | [irrigated farming](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming) |
+|  | [**Irrigated Great Estates (Crops)**](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming) | [irrigated farming](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming) |
 |  | [**Jewellery Exports (Industry)**](/Tarnholm/ris-wiki/wiki/buildings-jewelry) | [jewelry](/Tarnholm/ris-wiki/wiki/buildings-jewelry) |
 |  | [**Livestock Estates (Husbandry)**](/Tarnholm/ris-wiki/wiki/buildings-sedentary_animal_husbandry) | [sedentary animal husbandry](/Tarnholm/ris-wiki/wiki/buildings-sedentary_animal_husbandry) |
 |  | [**Magnificent Court of Law (Civic)**](/Tarnholm/ris-wiki/wiki/buildings-justice_court) | [justice court](/Tarnholm/ris-wiki/wiki/buildings-justice_court) |
@@ -75,20 +75,20 @@ But descr_sm_settlements.txt, which is where a culture gets its strategy-map mod
 
 ### Units first raisable here — 0
 
-_No unit first becomes raisable at this size. All 29,894 recruit lines in the mod were resolved to the 743 distinct units they name, and each unit's minimum size taken from the smallest level that can raise it. 743 of them are raisable at this size, every one of them from lower down the ladder._
+_No unit first becomes raisable at this size. All 29,752 recruit lines in the mod were resolved to the 744 distinct units they name, and each unit's minimum size taken from the smallest level that can raise it. 744 of them are raisable at this size, every one of them from lower down the ladder._
 
 ### What it blocks — none
 
 _Nothing in the mod is withheld for a settlement being **this large or larger**. The size clause
 in export_descr_buildings.txt is `settlement_min`, a field on a building level rather than a
-condition, and it appears **273** times with **0** of them negated —
+condition, and it appears **272** times with **0** of them negated —
 a field cannot be. There is no `settlement_max_level` in the file (**0** occurrences) and no
 `settlement_min_level` either (**0**), and **0** `requires` expressions in the whole
 file mention a settlement size at all._
 
 ## At the campaign start
 
-**4** of the 1,305 settlements the campaign file places begin at this size — 0.3% of them. 3 of those are a faction's capital.
+**4** of the 1,306 settlements the campaign file places begin at this size — 0.3% of them. 3 of those are a faction's capital.
 
 <details>
 <summary>Who holds them (3 factions)</summary>
@@ -106,10 +106,10 @@ file mention a settlement size at all._
 
 | Settlement | Held by | Population | Buildings |
 |---|---|---:|---:|
-| [Alexandria](/Tarnholm/ris-wiki/wiki/settlements-Alexandria) ★ | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) | 12,000 | 15 |
-| [Antioch](/Tarnholm/ris-wiki/wiki/settlements-Antioch) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 8,500 | 13 |
-| [Carthage](/Tarnholm/ris-wiki/wiki/settlements-Carthage) ★ | [Carthage](/Tarnholm/ris-wiki/wiki/factions-carthage) | 12,000 | 15 |
-| [Seleucia](/Tarnholm/ris-wiki/wiki/settlements-Seleucia) ★ | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 11,000 | 15 |
+| [Alexandria](/Tarnholm/ris-wiki/wiki/settlements-Alexandria) ★ | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) | 20,000 | 16 |
+| [Antioch](/Tarnholm/ris-wiki/wiki/settlements-Antioch) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 17,000 | 13 |
+| [Carthage](/Tarnholm/ris-wiki/wiki/settlements-Carthage) ★ | [Carthage](/Tarnholm/ris-wiki/wiki/factions-carthage) | 17,000 | 16 |
+| [Seleucia](/Tarnholm/ris-wiki/wiki/settlements-Seleucia) ★ | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 16,000 | 16 |
 
 </details>
 

@@ -10,7 +10,7 @@
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/bithynia.png" alt="Bithynia" width="120" height="120" style="vertical-align:middle">
 
-**[Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/bithynian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Bithynian](/Tarnholm/ris-wiki/wiki/religions-bithynian) · **2** settlements · capital **Nikaia** · **4,800** people · **2** characters · **18** faction units · **432** regional
+**[Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/bithynian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Bithynian](/Tarnholm/ris-wiki/wiki/religions-bithynian) · **2** settlements · capital **Nikaia** · **6,800** people · **2** characters · **18** faction units · **432** regional
 
 </div>
 
@@ -32,19 +32,19 @@
 
 ## Starting settlements
 
-Bithynia begins with **2 settlements** and **4,800** people.
+Bithynia begins with **2 settlements** and **6,800** people.
 
 | Settlement | Region | Size | Population | Already built |
 |---|---|---|---:|---|
-| [Nikaia](/Tarnholm/ris-wiki/wiki/settlements-Nikaia) **(capital)** | [Notia Bithynia](/Tarnholm/ris-wiki/wiki/regions-Notia_Bithynia) | large town | 3,300 | 11 buildings |
-| [Nikomedia](/Tarnholm/ris-wiki/wiki/settlements-Nikomedia) | [Bithynia](/Tarnholm/ris-wiki/wiki/regions-Bithynia) | town | 1,500 | 7 buildings |
+| [Nikaia](/Tarnholm/ris-wiki/wiki/settlements-Nikaia) **(capital)** | [Notia Bithynia](/Tarnholm/ris-wiki/wiki/regions-Notia_Bithynia) | large town | 4,000 | 11 buildings |
+| [Nikomedia](/Tarnholm/ris-wiki/wiki/settlements-Nikomedia) | [Bithynia](/Tarnholm/ris-wiki/wiki/regions-Bithynia) | town | 2,800 | 8 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Nikaia](/Tarnholm/ris-wiki/wiki/settlements-Nikaia), in [Notia Bithynia](/Tarnholm/ris-wiki/wiki/regions-Notia_Bithynia)** — [Orchards (Rural)](/Tarnholm/ris-wiki/wiki/buildings-agroforestry), [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Irrigation Ditches (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings)
+**[Nikaia](/Tarnholm/ris-wiki/wiki/settlements-Nikaia), in [Notia Bithynia](/Tarnholm/ris-wiki/wiki/regions-Notia_Bithynia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Basin Irrigation (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Orchards (Rural)](/Tarnholm/ris-wiki/wiki/buildings-agroforestry)
 
-**[Nikomedia](/Tarnholm/ris-wiki/wiki/settlements-Nikomedia), in [Bithynia](/Tarnholm/ris-wiki/wiki/regions-Bithynia)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Healer (Healing)](/Tarnholm/ris-wiki/wiki/buildings-hospitals), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Lumber Camp (Rural)](/Tarnholm/ris-wiki/wiki/buildings-timber_industry)
+**[Nikomedia](/Tarnholm/ris-wiki/wiki/settlements-Nikomedia), in [Bithynia](/Tarnholm/ris-wiki/wiki/regions-Bithynia)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Healer (Healing)](/Tarnholm/ris-wiki/wiki/buildings-hospitals), [Irrigation Ditches (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Lumber Camp (Rural)](/Tarnholm/ris-wiki/wiki/buildings-timber_industry)
 
 </details>
 

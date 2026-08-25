@@ -20,8 +20,8 @@ Acquisition is tied to traits: [Fond of Linguistics](/Tarnholm/ris-wiki/wiki/tra
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 1% | `Trait Interested_Languages > 0 and RemainingMPPercentage = 100 and SettlementBuildingExists >= scriptorium and not FactionwideAncillaryExists Epigrammata and I_TurnNumber >=  41 and I_TurnNumber <=  920` |
-| ending a turn in a settlement | 1% | `Trait Scholarly > 0 and RemainingMPPercentage = 100 and SettlementBuildingExists >= scriptorium and not FactionwideAncillaryExists Epigrammata and I_TurnNumber >=  41 and I_TurnNumber <=  920` |
+| ending a turn in a settlement | 1% | `Trait Interested_Languages > 0 and RemainingMPPercentage > 90 and SettlementBuildingExists >= scriptorium and not FactionwideAncillaryExists Epigrammata and I_TurnNumber >=  41 and I_TurnNumber <=  920` |
+| ending a turn in a settlement | 1% | `Trait Scholarly > 0 and RemainingMPPercentage > 90 and SettlementBuildingExists >= scriptorium and not FactionwideAncillaryExists Epigrammata and I_TurnNumber >=  41 and I_TurnNumber <=  920` |
 
 </details>
 
@@ -42,7 +42,7 @@ Acquisition is tied to the trait: [Wealthy](/Tarnholm/ris-wiki/wiki/traits-w#wea
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 2% | `Trait Wealthy >= 2 and HasResource asia_minor and Attribute Influence > 4 and RemainingMPPercentage = 100 and ( CultureType greek or CultureType w_hellenistic or CultureType e_hellenistic or CultureType anatolian or Cult…` |
+| ending a turn in a settlement | 2% | `Trait Wealthy >= 2 and HasResource asia_minor and Attribute Influence > 4 and RemainingMPPercentage > 90 and ( CultureType greek or CultureType w_hellenistic or CultureType e_hellenistic or CultureType anatolian or Cultu…` |
 | ending a turn in a settlement | 5% | `AgentType = diplomat and HasResource asia_minor and ( CultureType greek or CultureType w_hellenistic or CultureType e_hellenistic or CultureType anatolian or CultureType iranian )` |
 
 </details>
@@ -64,7 +64,7 @@ Acquisition is tied to the trait: [Healthy](/Tarnholm/ris-wiki/wiki/traits-h#hea
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 40% | `Trait HaleAndHearty > 1 and RemainingMPPercentage = 100 and SettlementBuildingExists >= baths and not CultureType barbarian and not CultureType celtiberian and not CultureType brittonic and not CultureType germanic and n…` |
+| ending a turn in a settlement | 40% | `Trait HaleAndHearty > 1 and RemainingMPPercentage > 90 and SettlementBuildingExists >= baths and not CultureType barbarian and not CultureType celtiberian and not CultureType brittonic and not CultureType germanic and no…` |
 
 </details>
 

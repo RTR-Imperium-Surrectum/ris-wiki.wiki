@@ -10,7 +10,7 @@
 
 | | | Rank in roster |
 |---|---:|---|
-| Attack | 12 | `█████·····` 54% |
+| Attack | 12 | `██████····` 55% |
 | Charge bonus | 3 | `██········` 16% |
 | Weapon | spear | |
 | Armour | 5 | `████······` 36% |
@@ -19,17 +19,17 @@
 | Morale | 8 | `██········` 19% |
 | Discipline | normal | |
 | Training | trained | |
-| Recruitment cost | 1,354 dn | `█·········` 10% |
-| Upkeep per turn | 496 dn | `██········` 18% |
+| Recruitment cost | 1,227 dn | `█·········` 8% |
+| Upkeep per turn | 449 dn | `██········` 17% |
 | Turns to recruit | 3 |  |
 
 
-**In battle:** Can swim · Very good stamina
+**In battle:** Very good stamina
 
 <details>
-<summary>The full attribute list, as the unit file writes it (4)</summary>
+<summary>The full attribute list, as the unit file writes it (3)</summary>
 
-`sea_faring`, `can_swim`, `hide_forest`, `very_hardy`
+`sea_faring`, `hide_forest`, `very_hardy`
 
 The names above are the game's own wording for these flags. A flag the mod's text never
 puts into words is left as the file writes it rather than given a meaning it never states.

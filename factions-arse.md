@@ -10,7 +10,7 @@
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/arse.png" alt="Arse" width="120" height="120" style="vertical-align:middle">
 
-**[Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/iberian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Iberian](/Tarnholm/ris-wiki/wiki/religions-iberian) · **1** settlement · capital **Arse** · **6,500** people · **2** characters · **15** faction units · **431** regional
+**[Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/iberian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Iberian](/Tarnholm/ris-wiki/wiki/religions-iberian) · **1** settlement · capital **Arse** · **6,200** people · **2** characters · **15** faction units · **431** regional
 
 </div>
 
@@ -22,16 +22,16 @@
 
 ## Starting settlements
 
-Arse begins with **1 settlement** and **6,500** people.
+Arse begins with **1 settlement** and **6,200** people.
 
 | Settlement | Region | Size | Population | Already built |
 |---|---|---|---:|---|
-| [Arse](/Tarnholm/ris-wiki/wiki/settlements-Arse) **(capital)** | [Saguntia](/Tarnholm/ris-wiki/wiki/regions-Saguntia) | large town | 6,500 | 12 buildings |
+| [Arse](/Tarnholm/ris-wiki/wiki/settlements-Arse) **(capital)** | [Saguntia](/Tarnholm/ris-wiki/wiki/regions-Saguntia) | large town | 6,200 | 12 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Arse](/Tarnholm/ris-wiki/wiki/settlements-Arse), in [Saguntia](/Tarnholm/ris-wiki/wiki/regions-Saguntia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Basin Irrigation (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Olive Grove (Rural)](/Tarnholm/ris-wiki/wiki/buildings-olive_cultivation), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Arse](/Tarnholm/ris-wiki/wiki/settlements-Arse), in [Saguntia](/Tarnholm/ris-wiki/wiki/regions-Saguntia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Basin Irrigation (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Olive Grove (Rural)](/Tarnholm/ris-wiki/wiki/buildings-olive_cultivation)
 
 </details>
 

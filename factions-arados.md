@@ -10,7 +10,7 @@
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/arados.png" alt="Arados" width="120" height="120" style="vertical-align:middle">
 
-**[Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/phoenician.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Phoenician](/Tarnholm/ris-wiki/wiki/religions-phoenician) · **1** settlement · capital **Arados-Marathos** · **3,000** people · **2** characters · **15** faction units · **429** regional
+**[Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/phoenician.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Phoenician](/Tarnholm/ris-wiki/wiki/religions-phoenician) · **1** settlement · capital **Arados-Marathos** · **3,600** people · **2** characters · **15** faction units · **429** regional
 
 </div>
 
@@ -22,16 +22,16 @@
 
 ## Starting settlements
 
-Arados begins with **1 settlement** and **3,000** people.
+Arados begins with **1 settlement** and **3,600** people.
 
 | Settlement | Region | Size | Population | Already built |
 |---|---|---|---:|---|
-| [Arados-Marathos](/Tarnholm/ris-wiki/wiki/settlements-Arados-Marathos) **(capital)** | [Arwad-Marat](/Tarnholm/ris-wiki/wiki/regions-Arwad-Marat) | city | 3,000 | 12 buildings |
+| [Arados-Marathos](/Tarnholm/ris-wiki/wiki/settlements-Arados-Marathos) **(capital)** | [Arwad-Marat](/Tarnholm/ris-wiki/wiki/regions-Arwad-Marat) | city | 3,600 | 12 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Arados-Marathos](/Tarnholm/ris-wiki/wiki/settlements-Arados-Marathos), in [Arwad-Marat](/Tarnholm/ris-wiki/wiki/regions-Arwad-Marat)** — [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Small Stone Wall](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Sewers (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shipwright](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Fish Salter (Urban)](/Tarnholm/ris-wiki/wiki/buildings-salted_fish), [Enclosures (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-sedentary_animal_husbandry), [Temple](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Arados-Marathos](/Tarnholm/ris-wiki/wiki/settlements-Arados-Marathos), in [Arwad-Marat](/Tarnholm/ris-wiki/wiki/regions-Arwad-Marat)** — [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Small Stone Wall](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Sewers (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shipwright](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Enclosures (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-sedentary_animal_husbandry), [Temple](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Fish Salter (Urban)](/Tarnholm/ris-wiki/wiki/buildings-salted_fish)
 
 </details>
 

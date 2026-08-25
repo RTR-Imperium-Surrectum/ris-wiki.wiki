@@ -22,7 +22,7 @@ The settlement of the region of **[Rhodos](/Tarnholm/ris-wiki/wiki/regions-Rhodo
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__dockyard.png" alt="" width="32"> | [port buildings](/Tarnholm/ris-wiki/wiki/buildings-port_buildings) | [**Dockyard**](/Tarnholm/ris-wiki/wiki/buildings-port_buildings) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__ludus_magnus.png" alt="" width="32"> | [centralized mint](/Tarnholm/ris-wiki/wiki/buildings-centralized_mint) | [**State Mint (Civic)**](/Tarnholm/ris-wiki/wiki/buildings-centralized_mint) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__large_temple.png" alt="" width="32"> | [temples standard](/Tarnholm/ris-wiki/wiki/buildings-temples_standard) | [**Large Temple**](/Tarnholm/ris-wiki/wiki/buildings-temples_standard) |
-|  | [glass production](/Tarnholm/ris-wiki/wiki/buildings-glass_production) | [**Large Glass Reworking Shop (Urban)**](/Tarnholm/ris-wiki/wiki/buildings-glass_production) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__glass_production_2.png" alt="" width="32"> | [glass production](/Tarnholm/ris-wiki/wiki/buildings-glass_production) | [**Large Glass Reworking Shop (Urban)**](/Tarnholm/ris-wiki/wiki/buildings-glass_production) |
 
 ## What can be recruited here
 

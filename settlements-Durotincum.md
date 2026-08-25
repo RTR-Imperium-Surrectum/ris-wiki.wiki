@@ -17,7 +17,7 @@ The settlement of the region of **[Lemovicia](/Tarnholm/ris-wiki/wiki/regions-Le
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/libyan__region_base.png" alt="" width="32"> | [hinterland region](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [**Region Information Scroll**](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/eastern__roads.png" alt="" width="32"> | [hinterland roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads) | [**Roads**](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/carthaginian__market.png" alt="" width="32"> | [market](/Tarnholm/ris-wiki/wiki/buildings-market) | [**Local Market**](/Tarnholm/ris-wiki/wiki/buildings-market) |
-|  | [mines](/Tarnholm/ris-wiki/wiki/buildings-mines) | [**Mines (Industry)**](/Tarnholm/ris-wiki/wiki/buildings-mines) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/eastern__mines.png" alt="" width="32"> | [mines](/Tarnholm/ris-wiki/wiki/buildings-mines) | [**Mines (Industry)**](/Tarnholm/ris-wiki/wiki/buildings-mines) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__honey_1.png" alt="" width="32"> | [honey industry](/Tarnholm/ris-wiki/wiki/buildings-honey_industry) | [**Beekepers (Rural)**](/Tarnholm/ris-wiki/wiki/buildings-honey_industry) |
 
 ## What can be recruited here

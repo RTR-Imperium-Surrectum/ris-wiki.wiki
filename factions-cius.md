@@ -10,7 +10,7 @@
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/cius.png" alt="Cius" width="120" height="120" style="vertical-align:middle">
 
-**[Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/ionian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Ionian](/Tarnholm/ris-wiki/wiki/religions-ionian) · **1** settlement · capital **Kios** · **3,000** people · **3** characters · **14** faction units · **431** regional
+**[Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/ionian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Ionian](/Tarnholm/ris-wiki/wiki/religions-ionian) · **1** settlement · capital **Kios** · **3,600** people · **3** characters · **14** faction units · **431** regional
 
 </div>
 
@@ -22,16 +22,16 @@
 
 ## Starting settlements
 
-Cius begins with **1 settlement** and **3,000** people.
+Cius begins with **1 settlement** and **3,600** people.
 
 | Settlement | Region | Size | Population | Already built |
 |---|---|---|---:|---|
-| [Kios](/Tarnholm/ris-wiki/wiki/settlements-Kios) **(capital)** | [Kianos Kolpos](/Tarnholm/ris-wiki/wiki/regions-Kianos_Kolpos) | large town | 3,000 | 11 buildings |
+| [Kios](/Tarnholm/ris-wiki/wiki/settlements-Kios) **(capital)** | [Kianos Kolpos](/Tarnholm/ris-wiki/wiki/regions-Kianos_Kolpos) | large town | 3,600 | 11 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Kios](/Tarnholm/ris-wiki/wiki/settlements-Kios), in [Kianos Kolpos](/Tarnholm/ris-wiki/wiki/regions-Kianos_Kolpos)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Irrigation Ditches (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Lumber Camp (Rural)](/Tarnholm/ris-wiki/wiki/buildings-timber_industry), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Kios](/Tarnholm/ris-wiki/wiki/settlements-Kios), in [Kianos Kolpos](/Tarnholm/ris-wiki/wiki/regions-Kianos_Kolpos)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Irrigation Ditches (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Lumber Camp (Rural)](/Tarnholm/ris-wiki/wiki/buildings-timber_industry)
 
 </details>
 

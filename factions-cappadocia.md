@@ -10,7 +10,7 @@
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/cappadocia.png" alt="Cappadocia" width="120" height="120" style="vertical-align:middle">
 
-**[Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/iranian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Iranian](/Tarnholm/ris-wiki/wiki/religions-iranian) · **5** settlements · capital **Mazaka** · **11,500** people · **6** characters · **20** faction units · **430** regional
+**[Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/iranian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Iranian](/Tarnholm/ris-wiki/wiki/religions-iranian) · **5** settlements · capital **Mazaka** · **14,000** people · **6** characters · **20** faction units · **430** regional
 
 </div>
 
@@ -36,28 +36,28 @@
 
 ## Starting settlements
 
-Cappadocia begins with **5 settlements** and **11,500** people.
+Cappadocia begins with **5 settlements** and **14,000** people.
 
 | Settlement | Region | Size | Population | Already built |
 |---|---|---|---:|---|
-| [Mazaka](/Tarnholm/ris-wiki/wiki/settlements-Mazaka) **(capital)** | [Kappadokia](/Tarnholm/ris-wiki/wiki/regions-Kappadokia) | large town | 3,000 | 10 buildings |
-| [Tyana](/Tarnholm/ris-wiki/wiki/settlements-Tyana) | [Tyanitis](/Tarnholm/ris-wiki/wiki/regions-Tyanitis) | large town | 2,800 | 11 buildings |
-| [Garsaoura](/Tarnholm/ris-wiki/wiki/settlements-Garsaoura) | [Garsaouritis](/Tarnholm/ris-wiki/wiki/regions-Garsaouritis) | town | 1,500 | 4 buildings |
-| [Ouenasa](/Tarnholm/ris-wiki/wiki/settlements-Ouenasa) | [Morimene-Chammanene](/Tarnholm/ris-wiki/wiki/regions-Morimene-Chammanene) | town | 2,000 | 3 buildings |
-| [Anisa](/Tarnholm/ris-wiki/wiki/settlements-Anisa) | [Saraouene-Laouiniasene](/Tarnholm/ris-wiki/wiki/regions-Saraouene-Laouiniasene) | town | 2,200 | 3 buildings |
+| [Mazaka](/Tarnholm/ris-wiki/wiki/settlements-Mazaka) **(capital)** | [Kappadokia](/Tarnholm/ris-wiki/wiki/regions-Kappadokia) | large town | 4,200 | 12 buildings |
+| [Tyana](/Tarnholm/ris-wiki/wiki/settlements-Tyana) | [Tyanitis](/Tarnholm/ris-wiki/wiki/regions-Tyanitis) | large town | 3,200 | 11 buildings |
+| [Garsaoura](/Tarnholm/ris-wiki/wiki/settlements-Garsaoura) | [Garsaouritis](/Tarnholm/ris-wiki/wiki/regions-Garsaouritis) | town | 2,000 | 5 buildings |
+| [Ouenasa](/Tarnholm/ris-wiki/wiki/settlements-Ouenasa) | [Morimene-Chammanene](/Tarnholm/ris-wiki/wiki/regions-Morimene-Chammanene) | town | 2,400 | 5 buildings |
+| [Anisa](/Tarnholm/ris-wiki/wiki/settlements-Anisa) | [Saraouene-Laouiniasene](/Tarnholm/ris-wiki/wiki/regions-Saraouene-Laouiniasene) | town | 2,200 | 6 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Mazaka](/Tarnholm/ris-wiki/wiki/settlements-Mazaka), in [Kappadokia](/Tarnholm/ris-wiki/wiki/regions-Kappadokia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Horse Trainer (Rural)](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer), [Highland Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Stone Quarry (Industry)](/Tarnholm/ris-wiki/wiki/buildings-stone_quarry), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Mazaka](/Tarnholm/ris-wiki/wiki/settlements-Mazaka), in [Kappadokia](/Tarnholm/ris-wiki/wiki/regions-Kappadokia)** — [Small Treasury](/Tarnholm/ris-wiki/wiki/buildings-capital_treasury), [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Highland Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Stone Quarry (Industry)](/Tarnholm/ris-wiki/wiki/buildings-stone_quarry), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Tannery (Urban)](/Tarnholm/ris-wiki/wiki/buildings-hides_industry), [Horse Trainer (Rural)](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer)
 
-**[Tyana](/Tarnholm/ris-wiki/wiki/settlements-Tyana), in [Tyanitis](/Tarnholm/ris-wiki/wiki/regions-Tyanitis)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), [Local Garrisons](/Tarnholm/ris-wiki/wiki/buildings-garrison), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Irrigation Ditches (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Marble Pit (Industry)](/Tarnholm/ris-wiki/wiki/buildings-marble_production), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Tyana](/Tarnholm/ris-wiki/wiki/settlements-Tyana), in [Tyanitis](/Tarnholm/ris-wiki/wiki/regions-Tyanitis)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), [Local Garrisons](/Tarnholm/ris-wiki/wiki/buildings-garrison), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Irrigation Ditches (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Marble Pit (Industry)](/Tarnholm/ris-wiki/wiki/buildings-marble_production), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
 
-**[Garsaoura](/Tarnholm/ris-wiki/wiki/settlements-Garsaoura), in [Garsaouritis](/Tarnholm/ris-wiki/wiki/regions-Garsaouritis)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Slope Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region)
+**[Garsaoura](/Tarnholm/ris-wiki/wiki/settlements-Garsaoura), in [Garsaouritis](/Tarnholm/ris-wiki/wiki/regions-Garsaouritis)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Slope Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market)
 
-**[Ouenasa](/Tarnholm/ris-wiki/wiki/settlements-Ouenasa), in [Morimene-Chammanene](/Tarnholm/ris-wiki/wiki/regions-Morimene-Chammanene)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Dependency, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region)
+**[Ouenasa](/Tarnholm/ris-wiki/wiki/settlements-Ouenasa), in [Morimene-Chammanene](/Tarnholm/ris-wiki/wiki/regions-Morimene-Chammanene)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Dependency, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Irrigation Ditches (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market)
 
-**[Anisa](/Tarnholm/ris-wiki/wiki/settlements-Anisa), in [Saraouene-Laouiniasene](/Tarnholm/ris-wiki/wiki/regions-Saraouene-Laouiniasene)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region)
+**[Anisa](/Tarnholm/ris-wiki/wiki/settlements-Anisa), in [Saraouene-Laouiniasene](/Tarnholm/ris-wiki/wiki/regions-Saraouene-Laouiniasene)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Slope Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Horse Trainer (Rural)](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer)
 
 </details>
 
@@ -86,8 +86,8 @@ Cappadocia begins with **5 settlements** and **11,500** people.
 | [Cappadocian Cataphracts](/Tarnholm/ris-wiki/wiki/units-cappadocian_cataphracts) | Tier 2 Military Industrial Complex · Cappadocia reforms 3 |
 | [Cappadocian Cavalry](/Tarnholm/ris-wiki/wiki/units-cappadocian_cavalry) | Garrison Building or Tier 1 Military Industrial Complex |
 | [Cappadocian Chariots](/Tarnholm/ris-wiki/wiki/units-cappadocian_chariots) | Tier 2 Military Industrial Complex |
-| [Cappadocian General](/Tarnholm/ris-wiki/wiki/units-cappadocian_general) | Tier 2 Military Industrial Complex · not Cappadocia reforms 3 |
-| [Cappadocian General (Late)](/Tarnholm/ris-wiki/wiki/units-cappadocian_general_late) | Tier 2 Military Industrial Complex · Cappadocia reforms 3 |
+| [Cappadocian General's Bodyguard](/Tarnholm/ris-wiki/wiki/units-cappadocian_general) | Tier 2 Military Industrial Complex · not Cappadocia reforms 3 |
+| [Cappadocian General's Bodyguard (Late)](/Tarnholm/ris-wiki/wiki/units-cappadocian_general_late) | Tier 2 Military Industrial Complex · Cappadocia reforms 3 |
 | [Cappadocian Heavy Skirmisher Cavalry](/Tarnholm/ris-wiki/wiki/units-cappadocian_heavy_skirmisher_cavalry) | Tier 2 Military Industrial Complex · Cappadocia reforms 2 |
 | [Cappadocian Javelinmen](/Tarnholm/ris-wiki/wiki/units-cappadocian_javelinmen) | Garrison Building or Tier 1 Military Industrial Complex |
 | [Cappadocian Levy Spearmen](/Tarnholm/ris-wiki/wiki/units-cappadocian_levy_spearmen) | Garrison Building or Tier 1 Military Industrial Complex |

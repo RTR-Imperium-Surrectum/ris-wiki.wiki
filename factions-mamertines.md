@@ -10,7 +10,7 @@
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/mamertines.png" alt="Mamertines" width="120" height="120" style="vertical-align:middle">
 
-**[Roman](/Tarnholm/ris-wiki/wiki/cultures-roman)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/italic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Italic](/Tarnholm/ris-wiki/wiki/religions-italic) · **1** settlement · capital **Messana** · **2,700** people · **2** characters · **11** faction units · **432** regional
+**[Roman](/Tarnholm/ris-wiki/wiki/cultures-roman)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/italic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Italic](/Tarnholm/ris-wiki/wiki/religions-italic) · **1** settlement · capital **Messana** · **3,100** people · **2** characters · **11** faction units · **432** regional
 
 </div>
 
@@ -22,16 +22,16 @@
 
 ## Starting settlements
 
-Mamertines begins with **1 settlement** and **2,700** people.
+Mamertines begins with **1 settlement** and **3,100** people.
 
 | Settlement | Region | Size | Population | Already built |
 |---|---|---|---:|---|
-| [Messana](/Tarnholm/ris-wiki/wiki/settlements-Messana) **(capital)** | [Mamertina](/Tarnholm/ris-wiki/wiki/regions-Mamertina) | large town | 2,700 | 11 buildings |
+| [Messana](/Tarnholm/ris-wiki/wiki/settlements-Messana) **(capital)** | [Mamertina](/Tarnholm/ris-wiki/wiki/regions-Mamertina) | large town | 3,100 | 11 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Messana](/Tarnholm/ris-wiki/wiki/settlements-Messana), in [Mamertina](/Tarnholm/ris-wiki/wiki/regions-Mamertina)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Irrigation Ditches (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Grape Orchards (Rural)](/Tarnholm/ris-wiki/wiki/buildings-wine_industry), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Messana](/Tarnholm/ris-wiki/wiki/settlements-Messana), in [Mamertina](/Tarnholm/ris-wiki/wiki/regions-Mamertina)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Irrigation Ditches (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Grape Orchards (Rural)](/Tarnholm/ris-wiki/wiki/buildings-wine_industry)
 
 </details>
 

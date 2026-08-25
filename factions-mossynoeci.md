@@ -10,7 +10,7 @@
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/mossynoeci.png" alt="Mossynoeci" width="120" height="120" style="vertical-align:middle">
 
-**[Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/armenian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Armenian](/Tarnholm/ris-wiki/wiki/religions-armenian) · **1** settlement · capital **Mossynoikon Metropolis** · **1,500** people · **2** characters · **17** faction units · **439** regional
+**[Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/caucasian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Caucasian](/Tarnholm/ris-wiki/wiki/religions-caucasian) · **1** settlement · capital **Mossynoikon Metropolis** · **2,400** people · **2** characters · **17** faction units · **439** regional
 
 </div>
 
@@ -22,16 +22,16 @@
 
 ## Starting settlements
 
-Mossynoeci begins with **1 settlement** and **1,500** people.
+Mossynoeci begins with **1 settlement** and **2,400** people.
 
 | Settlement | Region | Size | Population | Already built |
 |---|---|---|---:|---|
-| [Mossynoikon Metropolis](/Tarnholm/ris-wiki/wiki/settlements-Mossynoikon_Metropolis) **(capital)** | [Mossynoikia](/Tarnholm/ris-wiki/wiki/regions-Mossynoikia) | large town | 1,500 | 10 buildings |
+| [Mossynoikon Metropolis](/Tarnholm/ris-wiki/wiki/settlements-Mossynoikon_Metropolis) **(capital)** | [Mossynoikia](/Tarnholm/ris-wiki/wiki/regions-Mossynoikia) | large town | 2,400 | 9 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Mossynoikon Metropolis](/Tarnholm/ris-wiki/wiki/settlements-Mossynoikon_Metropolis), in [Mossynoikia](/Tarnholm/ris-wiki/wiki/regions-Mossynoikia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Slope Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Mossynoikon Metropolis](/Tarnholm/ris-wiki/wiki/settlements-Mossynoikon_Metropolis), in [Mossynoikia](/Tarnholm/ris-wiki/wiki/regions-Mossynoikia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Slope Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
 
 </details>
 

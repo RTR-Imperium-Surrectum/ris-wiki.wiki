@@ -105,7 +105,7 @@ Acquisition is tied to traits: [Army Connections](/Tarnholm/ris-wiki/wiki/traits
 |---|---:|---|
 | ending a turn in a settlement | 2% | `Trait LogisticalSkill >= 1 and SettlementBuildingExists >= mic_2` |
 | ending a turn in a settlement | 2% | `Trait GoodGeneral >= 1 and Trait LogisticalSkill >= 1` |
-| ending a turn in a settlement | 2% | `RemainingMPPercentage = 100 and SettlementBuildingExists >= mic_3 and Trait LogisticalSkill >= 2 and IsGeneral` |
+| ending a turn in a settlement | 2% | `RemainingMPPercentage > 90 and SettlementBuildingExists >= mic_3 and Trait LogisticalSkill >= 2 and IsGeneral` |
 
 </details>
 
@@ -133,8 +133,8 @@ Acquisition is tied to the trait: [Fond of Ribald Rhymes](/Tarnholm/ris-wiki/wik
 
 | When | Chance | Conditions |
 |---|---:|---|
-| at the end of the character's turn | 20% | `EndedInSettlement and RemainingMPPercentage = 100 and SettlementBuildingExists >= academy and IsGeneral and I_TurnNumber >=  122 and I_TurnNumber <=  224 and Trait PoeticSkill >= 2` |
-| at the end of the character's turn | 20% | `EndedInSettlement and RemainingMPPercentage = 100 and SettlementBuildingExists >= academy and IsGeneral and I_TurnNumber >=  122 and I_TurnNumber <=  224 and Trait PoeticSkill >= 2` |
+| at the end of the character's turn | 20% | `EndedInSettlement and RemainingMPPercentage > 90 and SettlementBuildingExists >= academy and IsGeneral and I_TurnNumber >=  122 and I_TurnNumber <=  224 and Trait PoeticSkill >= 2` |
+| at the end of the character's turn | 20% | `EndedInSettlement and RemainingMPPercentage > 90 and SettlementBuildingExists >= academy and IsGeneral and I_TurnNumber >=  122 and I_TurnNumber <=  224 and Trait PoeticSkill >= 2` |
 
 </details>
 
@@ -155,8 +155,8 @@ Acquisition is tied to traits: [Curious about Humanities](/Tarnholm/ris-wiki/wik
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 1% | `Trait Interested_Sciences > 0 and RemainingMPPercentage = 100 and SettlementBuildingExists >= academy and CultureType roman and Trait Scholarly >= 1 and not FactionwideAncillaryExists Annales and I_TurnNumber >=  300` |
-| ending a turn in a settlement | 1% | `Trait Interested_Humanities > 0 and RemainingMPPercentage = 100 and SettlementBuildingExists >= academy and CultureType roman and Trait Scholarly >= 1 and not FactionwideAncillaryExists Annales and I_TurnNumber >=  300` |
+| ending a turn in a settlement | 1% | `Trait Interested_Sciences > 0 and RemainingMPPercentage > 90 and SettlementBuildingExists >= academy and CultureType roman and Trait Scholarly >= 1 and not FactionwideAncillaryExists Annales and I_TurnNumber >=  300` |
+| ending a turn in a settlement | 1% | `Trait Interested_Humanities > 0 and RemainingMPPercentage > 90 and SettlementBuildingExists >= academy and CultureType roman and Trait Scholarly >= 1 and not FactionwideAncillaryExists Annales and I_TurnNumber >=  300` |
 
 </details>
 
@@ -184,7 +184,7 @@ Acquisition is tied to the trait: [Fluent Speaker](/Tarnholm/ris-wiki/wiki/trait
 
 | When | Chance | Conditions |
 |---|---:|---|
-| at the end of the character's turn | 40% | `EndedInSettlement and RemainingMPPercentage = 100 and SettlementBuildingExists >= odeon and IsGeneral and I_TurnNumber >=  348 and I_TurnNumber <=  436 and Trait RhetoricSkill >= 1` |
+| at the end of the character's turn | 40% | `EndedInSettlement and RemainingMPPercentage > 90 and SettlementBuildingExists >= odeon and IsGeneral and I_TurnNumber >=  348 and I_TurnNumber <=  436 and Trait RhetoricSkill >= 1` |
 
 </details>
 

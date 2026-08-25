@@ -10,7 +10,7 @@
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/silures.png" alt="Silures" width="120" height="120" style="vertical-align:middle">
 
-**[Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) · **2** settlements · capital **Ratostabius** · **2,900** people · **2** characters · **13** faction units · **435** regional
+**[Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) · **2** settlements · capital **Ratostabius** · **4,100** people · **2** characters · **13** faction units · **435** regional
 
 </div>
 
@@ -22,19 +22,19 @@
 
 ## Starting settlements
 
-Silures begins with **2 settlements** and **2,900** people.
+Silures begins with **2 settlements** and **4,100** people.
 
 | Settlement | Region | Size | Population | Already built |
 |---|---|---|---:|---|
-| [Ratostabius](/Tarnholm/ris-wiki/wiki/settlements-Ratostabius) **(capital)** | [Siluria](/Tarnholm/ris-wiki/wiki/regions-Siluria) | large town | 1,400 | 12 buildings |
-| [Oppidum Silurum](/Tarnholm/ris-wiki/wiki/settlements-Oppidum_Silurum) | [Siluria Orientalis](/Tarnholm/ris-wiki/wiki/regions-Siluria_Orientalis) | town | 1,500 | 3 buildings |
+| [Ratostabius](/Tarnholm/ris-wiki/wiki/settlements-Ratostabius) **(capital)** | [Siluria](/Tarnholm/ris-wiki/wiki/regions-Siluria) | large town | 2,000 | 13 buildings |
+| [Oppidum Silurum](/Tarnholm/ris-wiki/wiki/settlements-Oppidum_Silurum) | [Siluria Orientalis](/Tarnholm/ris-wiki/wiki/regions-Siluria_Orientalis) | town | 2,100 | 4 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Ratostabius](/Tarnholm/ris-wiki/wiki/settlements-Ratostabius), in [Siluria](/Tarnholm/ris-wiki/wiki/regions-Siluria)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Slope Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Lumber Camp (Rural)](/Tarnholm/ris-wiki/wiki/buildings-timber_industry), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Ratostabius](/Tarnholm/ris-wiki/wiki/settlements-Ratostabius), in [Siluria](/Tarnholm/ris-wiki/wiki/regions-Siluria)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Highland Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Blacksmith (Industry)](/Tarnholm/ris-wiki/wiki/buildings-smith), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Weavery (Urban)](/Tarnholm/ris-wiki/wiki/buildings-textiles_production), [Lumber Camp (Rural)](/Tarnholm/ris-wiki/wiki/buildings-timber_industry)
 
-**[Oppidum Silurum](/Tarnholm/ris-wiki/wiki/settlements-Oppidum_Silurum), in [Siluria Orientalis](/Tarnholm/ris-wiki/wiki/regions-Siluria_Orientalis)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region)
+**[Oppidum Silurum](/Tarnholm/ris-wiki/wiki/settlements-Oppidum_Silurum), in [Siluria Orientalis](/Tarnholm/ris-wiki/wiki/regions-Siluria_Orientalis)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market)
 
 </details>
 

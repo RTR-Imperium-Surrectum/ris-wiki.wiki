@@ -10,7 +10,7 @@
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/acarnania.png" alt="Acarnanian League" width="120" height="120" style="vertical-align:middle">
 
-**[Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/dorian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Dorian](/Tarnholm/ris-wiki/wiki/religions-dorian) · **3** settlements · capital **Stratos** · **8,300** people · **5** characters · **14** faction units · **431** regional
+**[Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/dorian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Dorian](/Tarnholm/ris-wiki/wiki/religions-dorian) · **3** settlements · capital **Stratos** · **8,700** people · **5** characters · **14** faction units · **431** regional
 
 </div>
 
@@ -22,22 +22,22 @@
 
 ## Starting settlements
 
-Acarnanian League begins with **3 settlements** and **8,300** people.
+Acarnanian League begins with **3 settlements** and **8,700** people.
 
 | Settlement | Region | Size | Population | Already built |
 |---|---|---|---:|---|
-| [Stratos](/Tarnholm/ris-wiki/wiki/settlements-Stratos) **(capital)** | [Akarnania](/Tarnholm/ris-wiki/wiki/regions-Akarnania) | large town | 3,500 | 11 buildings |
-| [Oiniadai](/Tarnholm/ris-wiki/wiki/settlements-Oiniadai) | [Acheloos](/Tarnholm/ris-wiki/wiki/regions-Acheloos) | large town | 2,500 | 13 buildings |
-| [Leukas](/Tarnholm/ris-wiki/wiki/settlements-Leukas) | [Leukas](/Tarnholm/ris-wiki/wiki/regions-Leukas) | large town | 2,300 | 12 buildings |
+| [Stratos](/Tarnholm/ris-wiki/wiki/settlements-Stratos) **(capital)** | [Akarnania](/Tarnholm/ris-wiki/wiki/regions-Akarnania) | large town | 3,600 | 11 buildings |
+| [Oiniadai](/Tarnholm/ris-wiki/wiki/settlements-Oiniadai) | [Acheloos](/Tarnholm/ris-wiki/wiki/regions-Acheloos) | large town | 2,600 | 12 buildings |
+| [Leukas](/Tarnholm/ris-wiki/wiki/settlements-Leukas) | [Leukas](/Tarnholm/ris-wiki/wiki/regions-Leukas) | large town | 2,500 | 13 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Stratos](/Tarnholm/ris-wiki/wiki/settlements-Stratos), in [Akarnania](/Tarnholm/ris-wiki/wiki/regions-Akarnania)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Slope Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Odeon (Leisure)](/Tarnholm/ris-wiki/wiki/buildings-theatres), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Stratos](/Tarnholm/ris-wiki/wiki/settlements-Stratos), in [Akarnania](/Tarnholm/ris-wiki/wiki/regions-Akarnania)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Highland Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Odeon (Leisure)](/Tarnholm/ris-wiki/wiki/buildings-theatres)
 
-**[Oiniadai](/Tarnholm/ris-wiki/wiki/settlements-Oiniadai), in [Acheloos](/Tarnholm/ris-wiki/wiki/regions-Acheloos)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Training Grounds](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Odeon (Leisure)](/Tarnholm/ris-wiki/wiki/buildings-theatres), [Reedland Pasturing (Adaptive husbandry)](/Tarnholm/ris-wiki/wiki/buildings-wetland_pastoralism), [Saltworks (Industry)](/Tarnholm/ris-wiki/wiki/buildings-salt_production), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Oiniadai](/Tarnholm/ris-wiki/wiki/settlements-Oiniadai), in [Acheloos](/Tarnholm/ris-wiki/wiki/regions-Acheloos)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Training Grounds](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Saltworks (Industry)](/Tarnholm/ris-wiki/wiki/buildings-salt_production), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Odeon (Leisure)](/Tarnholm/ris-wiki/wiki/buildings-theatres), [Reedland Pasturing (Adaptive husbandry)](/Tarnholm/ris-wiki/wiki/buildings-wetland_pastoralism)
 
-**[Leukas](/Tarnholm/ris-wiki/wiki/settlements-Leukas)** — [Large Colony](/Tarnholm/ris-wiki/wiki/buildings-colony), [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Direct Rule, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Healer (Healing)](/Tarnholm/ris-wiki/wiki/buildings-hospitals), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Training Grounds](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Grape Orchards (Rural)](/Tarnholm/ris-wiki/wiki/buildings-wine_industry), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Leukas](/Tarnholm/ris-wiki/wiki/settlements-Leukas)** — [Large Colony](/Tarnholm/ris-wiki/wiki/buildings-colony), [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Direct Rule, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Healer (Healing)](/Tarnholm/ris-wiki/wiki/buildings-hospitals), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Training Grounds](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Open Field Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-sedentary_animal_husbandry), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Grape Orchards (Rural)](/Tarnholm/ris-wiki/wiki/buildings-wine_industry)
 
 </details>
 

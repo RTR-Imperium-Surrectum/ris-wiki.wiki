@@ -10,7 +10,7 @@
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/bastarnae.png" alt="Bastarnae" width="120" height="120" style="vertical-align:middle">
 
-**[Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/germanic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Germanic](/Tarnholm/ris-wiki/wiki/religions-germanic) · **1** settlement · capital **Scurgum** · **1,750** people · **2** characters · **18** faction units · **437** regional
+**[Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/germanic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Germanic](/Tarnholm/ris-wiki/wiki/religions-germanic) · **1** settlement · capital **Scurgum** · **2,600** people · **2** characters · **18** faction units · **437** regional
 
 </div>
 
@@ -22,16 +22,16 @@
 
 ## Starting settlements
 
-Bastarnae begins with **1 settlement** and **1,750** people.
+Bastarnae begins with **1 settlement** and **2,600** people.
 
 | Settlement | Region | Size | Population | Already built |
 |---|---|---|---:|---|
-| [Scurgum](/Tarnholm/ris-wiki/wiki/settlements-Scurgum) **(capital)** | [Bastarnia Vetus](/Tarnholm/ris-wiki/wiki/regions-Bastarnia_Vetus) | large town | 1,750 | 11 buildings |
+| [Scurgum](/Tarnholm/ris-wiki/wiki/settlements-Scurgum) **(capital)** | [Bastarnia Vetus](/Tarnholm/ris-wiki/wiki/regions-Bastarnia_Vetus) | large town | 2,600 | 11 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Scurgum](/Tarnholm/ris-wiki/wiki/settlements-Scurgum), in [Bastarnia Vetus](/Tarnholm/ris-wiki/wiki/regions-Bastarnia_Vetus)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Hunting Grounds (Rural)](/Tarnholm/ris-wiki/wiki/buildings-hunters), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Slash and Burn (Crops)](/Tarnholm/ris-wiki/wiki/buildings-shifting_cultivation), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings)
+**[Scurgum](/Tarnholm/ris-wiki/wiki/settlements-Scurgum), in [Bastarnia Vetus](/Tarnholm/ris-wiki/wiki/regions-Bastarnia_Vetus)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Slash and Burn (Crops)](/Tarnholm/ris-wiki/wiki/buildings-shifting_cultivation), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Hunting Grounds (Rural)](/Tarnholm/ris-wiki/wiki/buildings-hunters)
 
 </details>
 

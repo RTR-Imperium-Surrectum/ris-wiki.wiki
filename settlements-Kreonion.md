@@ -14,7 +14,7 @@ The settlement of the region of **[Basilike Dassaretia](/Tarnholm/ris-wiki/wiki/
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__governors_house.png" alt="" width="32"> | [core building](/Tarnholm/ris-wiki/wiki/buildings-core_building) | [**Governor's House**](/Tarnholm/ris-wiki/wiki/buildings-core_building) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/greek__gov2.png" alt="" width="32"> | [governmentB](/Tarnholm/ris-wiki/wiki/buildings-governmentb) | [**Indirect Rule**](/Tarnholm/ris-wiki/wiki/buildings-governmentb) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/illyrian__region_base.png" alt="" width="32"> | [hinterland region](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [**Region Information Scroll**](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) |
-|  | [hunters](/Tarnholm/ris-wiki/wiki/buildings-hunters) | [**Hunting Grounds (Rural)**](/Tarnholm/ris-wiki/wiki/buildings-hunters) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__hunters.png" alt="" width="32"> | [hunters](/Tarnholm/ris-wiki/wiki/buildings-hunters) | [**Hunting Grounds (Rural)**](/Tarnholm/ris-wiki/wiki/buildings-hunters) |
 
 ## What can be recruited here
 

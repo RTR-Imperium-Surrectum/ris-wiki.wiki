@@ -10,7 +10,7 @@
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/atropatene.png" alt="Atropatene" width="120" height="120" style="vertical-align:middle">
 
-**[Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/iranian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Iranian](/Tarnholm/ris-wiki/wiki/religions-iranian) · **3** settlements · capital **Gazaka** · **7,150** people · **3** characters · **15** faction units · **429** regional
+**[Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/iranian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Iranian](/Tarnholm/ris-wiki/wiki/religions-iranian) · **3** settlements · capital **Gazaka** · **8,700** people · **3** characters · **15** faction units · **429** regional
 
 </div>
 
@@ -30,22 +30,22 @@
 
 ## Starting settlements
 
-Atropatene begins with **3 settlements** and **7,150** people.
+Atropatene begins with **3 settlements** and **8,700** people.
 
 | Settlement | Region | Size | Population | Already built |
 |---|---|---|---:|---|
-| [Gazaka](/Tarnholm/ris-wiki/wiki/settlements-Gazaka) **(capital)** | [Pedias Atropatene](/Tarnholm/ris-wiki/wiki/regions-Pedias_Atropatene) | large town | 3,500 | 12 buildings |
-| [Ouera](/Tarnholm/ris-wiki/wiki/settlements-Ouera) | [Tracheia Atropatene](/Tarnholm/ris-wiki/wiki/regions-Tracheia_Atropatene) | town | 2,150 | 3 buildings |
-| [Kapouta](/Tarnholm/ris-wiki/wiki/settlements-Kapouta) | [Matiane](/Tarnholm/ris-wiki/wiki/regions-Matiane) | town | 1,500 | 4 buildings |
+| [Gazaka](/Tarnholm/ris-wiki/wiki/settlements-Gazaka) **(capital)** | [Pedias Atropatene](/Tarnholm/ris-wiki/wiki/regions-Pedias_Atropatene) | large town | 4,000 | 12 buildings |
+| [Ouera](/Tarnholm/ris-wiki/wiki/settlements-Ouera) | [Tracheia Atropatene](/Tarnholm/ris-wiki/wiki/regions-Tracheia_Atropatene) | town | 2,800 | 6 buildings |
+| [Kapouta](/Tarnholm/ris-wiki/wiki/settlements-Kapouta) | [Matiane](/Tarnholm/ris-wiki/wiki/regions-Matiane) | town | 1,900 | 5 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Gazaka](/Tarnholm/ris-wiki/wiki/settlements-Gazaka), in [Pedias Atropatene](/Tarnholm/ris-wiki/wiki/regions-Pedias_Atropatene)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Irrigation Ditches (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Grape Orchards (Rural)](/Tarnholm/ris-wiki/wiki/buildings-wine_industry), [Saltworks (Industry)](/Tarnholm/ris-wiki/wiki/buildings-salt_production), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Gazaka](/Tarnholm/ris-wiki/wiki/settlements-Gazaka), in [Pedias Atropatene](/Tarnholm/ris-wiki/wiki/regions-Pedias_Atropatene)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Irrigation Ditches (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Saltworks (Industry)](/Tarnholm/ris-wiki/wiki/buildings-salt_production), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Grape Orchards (Rural)](/Tarnholm/ris-wiki/wiki/buildings-wine_industry)
 
-**[Ouera](/Tarnholm/ris-wiki/wiki/settlements-Ouera), in [Tracheia Atropatene](/Tarnholm/ris-wiki/wiki/regions-Tracheia_Atropatene)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region)
+**[Ouera](/Tarnholm/ris-wiki/wiki/settlements-Ouera), in [Tracheia Atropatene](/Tarnholm/ris-wiki/wiki/regions-Tracheia_Atropatene)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Slope Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Horse Trainer (Rural)](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer)
 
-**[Kapouta](/Tarnholm/ris-wiki/wiki/settlements-Kapouta), in [Matiane](/Tarnholm/ris-wiki/wiki/regions-Matiane)** — [Small Colony](/Tarnholm/ris-wiki/wiki/buildings-colony), [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Indirect Rule, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region)
+**[Kapouta](/Tarnholm/ris-wiki/wiki/settlements-Kapouta), in [Matiane](/Tarnholm/ris-wiki/wiki/regions-Matiane)** — [Small Colony](/Tarnholm/ris-wiki/wiki/buildings-colony), [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Indirect Rule, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market)
 
 </details>
 

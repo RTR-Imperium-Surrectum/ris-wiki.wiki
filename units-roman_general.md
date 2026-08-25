@@ -10,12 +10,12 @@
 
 | | | Rank in roster |
 |---|---:|---|
-| Attack | 12 | `█████·····` 54% |
+| Attack | 12 | `██████····` 55% |
 | Charge bonus | 28 | `█████████·` 86% |
 | Weapon | spear | |
 | Armour | 12 | `███████···` 71% |
 | Defence skill | 19 | `█████·····` 45% |
-| Shield | 4 | `█████·····` 48% |
+| Shield | 4 | `█████·····` 49% |
 | Morale | 15 | `█████████·` 91% |
 | Discipline | normal | |
 | Training | highly_trained | |
@@ -38,9 +38,7 @@ puts into words is left as the file writes it rather than given a meaning it nev
 
 ## Who can recruit it
 
-A core roster unit for 4 factions, each able to raise it anywhere they hold the right building:
-
-[Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii) · [The House of Aemilii](/Tarnholm/ris-wiki/wiki/factions-non-playable) _(not playable)_ · [The House of Cornelii](/Tarnholm/ris-wiki/wiki/factions-non-playable) _(not playable)_ · [The Roman Senate](/Tarnholm/ris-wiki/wiki/factions-non-playable) _(not playable)_
+No faction has this on its core roster: it can be raised only in the provinces below.
 
 A further 4 factions can raise it in the provinces below.
 

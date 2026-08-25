@@ -15,7 +15,7 @@
 | Weapon | spear | |
 | Armour | 15 | `████████··` 84% |
 | Defence skill | 35 | `██████████` 98% |
-| Shield | 5 | `██████····` 57% |
+| Shield | 5 | `██████····` 58% |
 | Morale | 15 | `█████████·` 91% |
 | Discipline | normal | |
 | Training | highly_trained | |

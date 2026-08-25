@@ -10,7 +10,7 @@ The settlement of the region of **[Mesopotamia](/Tarnholm/ris-wiki/wiki/regions-
 
 | | Building chain | Level |
 |:-:|---|---|
-|  | [capital treasury](/Tarnholm/ris-wiki/wiki/buildings-capital_treasury) | [**Great Treasury**](/Tarnholm/ris-wiki/wiki/buildings-capital_treasury) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/greek__great_treasury.png" alt="" width="32"> | [capital treasury](/Tarnholm/ris-wiki/wiki/buildings-capital_treasury) | [**Great Treasury**](/Tarnholm/ris-wiki/wiki/buildings-capital_treasury) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__ludus_magnus.png" alt="" width="32"> | [centralized mint](/Tarnholm/ris-wiki/wiki/buildings-centralized_mint) | [**State Mint (Civic)**](/Tarnholm/ris-wiki/wiki/buildings-centralized_mint) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__imperial_palace.png" alt="" width="32"> | [core building](/Tarnholm/ris-wiki/wiki/buildings-core_building) | [**Imperial Palace**](/Tarnholm/ris-wiki/wiki/buildings-core_building) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/e_hellenistic__stone_wall.png" alt="" width="32"> | [defenses](/Tarnholm/ris-wiki/wiki/buildings-defenses) | [**Stone Wall**](/Tarnholm/ris-wiki/wiki/buildings-defenses) |

@@ -10,18 +10,18 @@
 
 | | | Rank in roster |
 |---|---:|---|
-| Attack | 10 | `███·······` 27% |
+| Attack | 10 | `███·······` 28% |
 | Charge bonus | 0 | `█·········` 0% |
 | Weapon | none | |
 | Armour | 5 | `████······` 36% |
-| Defence skill | 5 | `█·········` 0% |
+| Defence skill | 5 | `█·········` 1% |
 | Shield | 0 | `█·········` 0% |
 | Morale | 8 | `██········` 19% |
 | Discipline | normal | |
 | Training | highly_trained | |
 | Men per unit | 6 | `█·········` 0% |
-| Recruitment cost | 972 dn | `█·········` 3% |
-| Upkeep per turn | 242 dn | `█·········` 6% |
+| Recruitment cost | 972 dn | `█·········` 5% |
+| Upkeep per turn | 242 dn | `█·········` 7% |
 | Turns to recruit | 4 |  |
 
 
@@ -34,6 +34,9 @@ The names above are the game's own wording for these flags. A flag the mod's tex
 puts into words is left as the file writes it rather than given a meaning it never states.
 
 </details>
+
+> **The mod gives this unit more than one set of numbers.** The figures above are one of
+> them, so check in-game if the exact values matter.
 
 ## Who can recruit it
 

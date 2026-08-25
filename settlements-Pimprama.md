@@ -21,7 +21,7 @@ The settlement of the region of **[Adraistaia](/Tarnholm/ris-wiki/wiki/regions-A
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/eastern__mic_2.png" alt="" width="32"> | [military industrial complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) | [**Basic Armoury**](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__slash_and_burn.png" alt="" width="32"> | [shifting cultivation](/Tarnholm/ris-wiki/wiki/buildings-shifting_cultivation) | [**Assart Clearings (Crops)**](/Tarnholm/ris-wiki/wiki/buildings-shifting_cultivation) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/eastern__temple.png" alt="" width="32"> | [temples standard](/Tarnholm/ris-wiki/wiki/buildings-temples_standard) | [**Temple**](/Tarnholm/ris-wiki/wiki/buildings-temples_standard) |
-|  | [grain industry](/Tarnholm/ris-wiki/wiki/buildings-grain_industry) | [**Brewing Quarter (Urban)**](/Tarnholm/ris-wiki/wiki/buildings-grain_industry) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__brewery.png" alt="" width="32"> | [grain industry](/Tarnholm/ris-wiki/wiki/buildings-grain_industry) | [**Brewing Quarter (Urban)**](/Tarnholm/ris-wiki/wiki/buildings-grain_industry) |
 
 ## What can be recruited here
 

@@ -10,7 +10,7 @@ The settlement of the region of **[Tektosagia](/Tarnholm/ris-wiki/wiki/regions-T
 
 | | Building chain | Level |
 |:-:|---|---|
-|  | [capital treasury](/Tarnholm/ris-wiki/wiki/buildings-capital_treasury) | [**Small Treasury**](/Tarnholm/ris-wiki/wiki/buildings-capital_treasury) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__treasury.png" alt="" width="32"> | [capital treasury](/Tarnholm/ris-wiki/wiki/buildings-capital_treasury) | [**Small Treasury**](/Tarnholm/ris-wiki/wiki/buildings-capital_treasury) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/barbarian__governors_villa.png" alt="" width="32"> | [core building](/Tarnholm/ris-wiki/wiki/buildings-core_building) | [**Governor's Villa**](/Tarnholm/ris-wiki/wiki/buildings-core_building) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/barbarian__wooden_pallisade.png" alt="" width="32"> | [defenses](/Tarnholm/ris-wiki/wiki/buildings-defenses) | [**Wooden Palisade**](/Tarnholm/ris-wiki/wiki/buildings-defenses) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/barbarian__gov4.png" alt="" width="32"> | [governmentD](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | [**Homeland**](/Tarnholm/ris-wiki/wiki/buildings-governmentd) |

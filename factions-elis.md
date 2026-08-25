@@ -10,7 +10,7 @@
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/elis.png" alt="Elis" width="120" height="120" style="vertical-align:middle">
 
-**[Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/northwest_greek.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Northwest Greek](/Tarnholm/ris-wiki/wiki/religions-northwest_greek) · **2** settlements · capital **Elis** · **4,300** people · **3** characters · **15** faction units · **431** regional
+**[Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/northwest_greek.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Northwest Greek](/Tarnholm/ris-wiki/wiki/religions-northwest_greek) · **2** settlements · capital **Elis** · **4,900** people · **3** characters · **15** faction units · **431** regional
 
 </div>
 
@@ -22,19 +22,19 @@
 
 ## Starting settlements
 
-Elis begins with **2 settlements** and **4,300** people.
+Elis begins with **2 settlements** and **4,900** people.
 
 | Settlement | Region | Size | Population | Already built |
 |---|---|---|---:|---|
-| [Elis](/Tarnholm/ris-wiki/wiki/settlements-Elis) **(capital)** | [Elis](/Tarnholm/ris-wiki/wiki/regions-Elis) | large town | 2,800 | 14 buildings |
-| [Olympia](/Tarnholm/ris-wiki/wiki/settlements-Olympia) | [Pisatis](/Tarnholm/ris-wiki/wiki/regions-Pisatis) | town | 1,500 | 5 buildings |
+| [Elis](/Tarnholm/ris-wiki/wiki/settlements-Elis) **(capital)** | [Elis](/Tarnholm/ris-wiki/wiki/regions-Elis) | large town | 3,000 | 14 buildings |
+| [Olympia](/Tarnholm/ris-wiki/wiki/settlements-Olympia) | [Pisatis](/Tarnholm/ris-wiki/wiki/regions-Pisatis) | town | 1,900 | 7 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Elis](/Tarnholm/ris-wiki/wiki/settlements-Elis)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Odeon (Leisure)](/Tarnholm/ris-wiki/wiki/buildings-theatres), [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Olive Grove (Rural)](/Tarnholm/ris-wiki/wiki/buildings-olive_cultivation), [Weavery (Urban)](/Tarnholm/ris-wiki/wiki/buildings-textiles_production), [Small Granary (Food trade)](/Tarnholm/ris-wiki/wiki/buildings-food_storage), [Irrigation Ditches (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Elis](/Tarnholm/ris-wiki/wiki/settlements-Elis)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Small Granary (Food trade)](/Tarnholm/ris-wiki/wiki/buildings-food_storage), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Basin Irrigation (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Odeon (Leisure)](/Tarnholm/ris-wiki/wiki/buildings-theatres), [Weavery (Urban)](/Tarnholm/ris-wiki/wiki/buildings-textiles_production), [Olive Grove (Rural)](/Tarnholm/ris-wiki/wiki/buildings-olive_cultivation)
 
-**[Olympia](/Tarnholm/ris-wiki/wiki/settlements-Olympia), in [Pisatis](/Tarnholm/ris-wiki/wiki/regions-Pisatis)** — [Small Colony](/Tarnholm/ris-wiki/wiki/buildings-colony), [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Indirect Rule, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings)
+**[Olympia](/Tarnholm/ris-wiki/wiki/settlements-Olympia), in [Pisatis](/Tarnholm/ris-wiki/wiki/regions-Pisatis)** — [Small Colony](/Tarnholm/ris-wiki/wiki/buildings-colony), [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Indirect Rule, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Olive Grove (Rural)](/Tarnholm/ris-wiki/wiki/buildings-olive_cultivation)
 
 </details>
 

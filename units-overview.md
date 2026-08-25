@@ -4,16 +4,16 @@
 
 | | Vanilla | RIS | Change | |
 |---|---:|---:|---:|---:|
-| Unit types in the roster | 261 | 1,697 | +1,436 | 6.5x |
+| Unit types in the roster | 261 | 1,731 | +1,470 | 6.6x |
 | Cultures they are drawn from | 6 | 22 | +16 | 3.7x |
 
 ## What this means to play
 
-**The roster is 6.5x the size of vanilla's** — 261 unit
-types become 1,697.
+**The roster is 6.6x the size of vanilla's** — 261 unit
+types become 1,731.
 
 What that buys is regional distinctiveness. Vanilla gives each culture a fairly short
-list, so two barbarian factions field broadly similar armies. With 1,697 types
+list, so two barbarian factions field broadly similar armies. With 1,731 types
 across 22 cultures, RIS can give neighbouring peoples genuinely different
 troops — which makes recruitment a local decision rather than a faction-wide one, and
 makes knowing your enemy worth the effort.

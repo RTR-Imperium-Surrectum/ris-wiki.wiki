@@ -10,7 +10,7 @@
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/rhoxolani.png" alt="Rhoxolani" width="120" height="120" style="vertical-align:middle">
 
-**[Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/scythian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Scythian](/Tarnholm/ris-wiki/wiki/religions-scythian) · **1** settlement · capital **Hygreis** · **1,800** people · **2** characters · **12** faction units · **436** regional
+**[Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/scythian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Scythian](/Tarnholm/ris-wiki/wiki/religions-scythian) · **1** settlement · capital **Hygreis** · **2,900** people · **2** characters · **12** faction units · **436** regional
 
 </div>
 
@@ -22,16 +22,16 @@
 
 ## Starting settlements
 
-Rhoxolani begins with **1 settlement** and **1,800** people.
+Rhoxolani begins with **1 settlement** and **2,900** people.
 
 | Settlement | Region | Size | Population | Already built |
 |---|---|---|---:|---|
-| [Hygreis](/Tarnholm/ris-wiki/wiki/settlements-Hygreis) **(capital)** | [Rhoxolania](/Tarnholm/ris-wiki/wiki/regions-Rhoxolania) | large town | 1,800 | 12 buildings |
+| [Hygreis](/Tarnholm/ris-wiki/wiki/settlements-Hygreis) **(capital)** | [Rhoxolania](/Tarnholm/ris-wiki/wiki/regions-Rhoxolania) | large town | 2,900 | 12 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Hygreis](/Tarnholm/ris-wiki/wiki/settlements-Hygreis), in [Rhoxolania](/Tarnholm/ris-wiki/wiki/regions-Rhoxolania)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Horse Trainer (Rural)](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Nomad Communal Herding (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-nomadic_pastoralism), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Hygreis](/Tarnholm/ris-wiki/wiki/settlements-Hygreis), in [Rhoxolania](/Tarnholm/ris-wiki/wiki/regions-Rhoxolania)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Water Covenants (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-nomadic_pastoralism), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Weavery (Urban)](/Tarnholm/ris-wiki/wiki/buildings-textiles_production), [Horse Trainer (Rural)](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer)
 
 </details>
 

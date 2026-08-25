@@ -18,7 +18,7 @@ The settlement of the region of **[Frisia](/Tarnholm/ris-wiki/wiki/regions-Frisi
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/barbarian__mic_2.png" alt="" width="32"> | [military industrial complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) | [**Basic Armoury**](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/barbarian__port.png" alt="" width="32"> | [port buildings](/Tarnholm/ris-wiki/wiki/buildings-port_buildings) | [**Trade Port**](/Tarnholm/ris-wiki/wiki/buildings-port_buildings) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/barbarian__shrine.png" alt="" width="32"> | [temples standard](/Tarnholm/ris-wiki/wiki/buildings-temples_standard) | [**Shrine**](/Tarnholm/ris-wiki/wiki/buildings-temples_standard) |
-|  | [wetland pastoralism](/Tarnholm/ris-wiki/wiki/buildings-wetland_pastoralism) | [**Seasonal Pasture Rotation (Adaptive husbandry)**](/Tarnholm/ris-wiki/wiki/buildings-wetland_pastoralism) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/barbarian__farms_1.png" alt="" width="32"> | [wetland pastoralism](/Tarnholm/ris-wiki/wiki/buildings-wetland_pastoralism) | [**Seasonal Pasture Rotation (Adaptive husbandry)**](/Tarnholm/ris-wiki/wiki/buildings-wetland_pastoralism) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__horse_1.png" alt="" width="32"> | [horse trainer](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer) | [**Horse Trainer (Rural)**](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer) |
 
 ## What can be recruited here

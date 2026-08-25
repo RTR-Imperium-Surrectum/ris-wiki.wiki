@@ -10,7 +10,7 @@
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/picentes.png" alt="Picentes" width="120" height="120" style="vertical-align:middle">
 
-**[Roman](/Tarnholm/ris-wiki/wiki/cultures-roman)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/italic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Italic](/Tarnholm/ris-wiki/wiki/religions-italic) · **1** settlement · capital **Asculum** · **2,250** people · **2** characters · **10** faction units · **433** regional
+**[Roman](/Tarnholm/ris-wiki/wiki/cultures-roman)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/italic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Italic](/Tarnholm/ris-wiki/wiki/religions-italic) · **1** settlement · capital **Asculum** · **3,900** people · **2** characters · **10** faction units · **433** regional
 
 </div>
 
@@ -22,16 +22,16 @@
 
 ## Starting settlements
 
-Picentes begins with **1 settlement** and **2,250** people.
+Picentes begins with **1 settlement** and **3,900** people.
 
 | Settlement | Region | Size | Population | Already built |
 |---|---|---|---:|---|
-| [Asculum](/Tarnholm/ris-wiki/wiki/settlements-Asculum) **(capital)** | [Picenum](/Tarnholm/ris-wiki/wiki/regions-Picenum) | large town | 2,250 | 12 buildings |
+| [Asculum](/Tarnholm/ris-wiki/wiki/settlements-Asculum) **(capital)** | [Picenum](/Tarnholm/ris-wiki/wiki/regions-Picenum) | large town | 3,900 | 12 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Asculum](/Tarnholm/ris-wiki/wiki/settlements-Asculum), in [Picenum](/Tarnholm/ris-wiki/wiki/regions-Picenum)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Irrigation Ditches (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Olive Grove (Rural)](/Tarnholm/ris-wiki/wiki/buildings-olive_cultivation), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Asculum](/Tarnholm/ris-wiki/wiki/settlements-Asculum), in [Picenum](/Tarnholm/ris-wiki/wiki/regions-Picenum)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Irrigation Ditches (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Olive Grove (Rural)](/Tarnholm/ris-wiki/wiki/buildings-olive_cultivation)
 
 </details>
 

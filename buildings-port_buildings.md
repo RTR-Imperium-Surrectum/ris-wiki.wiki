@@ -179,7 +179,7 @@ These are the mod's own, quoted from the game files unchanged.
 
 | Shorthand | Stands for |
 |---|---|
-| `disabling_in_winter` | `not_extreme_cold or not major_event "winter" or not is_player` |
+| `disabling_in_winter` | `not_extreme_cold or not major_event "winter"` |
 | `hemp_building_supply` | `resource hemp or hidden_resource hemp_supply_built factionwide` |
 | `homeland` | any one of 221 alternatives — too long to quote here |
 | `not_extreme_cold` | `not hidden_resource sub_artic and not hidden_resource alpine` |

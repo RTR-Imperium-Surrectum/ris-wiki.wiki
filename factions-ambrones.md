@@ -10,7 +10,7 @@
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/ambrones.png" alt="Ambrones" width="120" height="120" style="vertical-align:middle">
 
-**[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) · **1** settlement · capital **Carrodunum-Ambronia** · **1,400** people · **2** characters · **18** faction units · **433** regional
+**[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) · **1** settlement · capital **Carrodunum-Ambronia** · **2,100** people · **2** characters · **18** faction units · **433** regional
 
 </div>
 
@@ -22,16 +22,16 @@
 
 ## Starting settlements
 
-Ambrones begins with **1 settlement** and **1,400** people.
+Ambrones begins with **1 settlement** and **2,100** people.
 
 | Settlement | Region | Size | Population | Already built |
 |---|---|---|---:|---|
-| [Carrodunum-Ambronia](/Tarnholm/ris-wiki/wiki/settlements-Carrodunum-Ambronia) **(capital)** | [Ambronia](/Tarnholm/ris-wiki/wiki/regions-Ambronia) | large town | 1,400 | 10 buildings |
+| [Carrodunum-Ambronia](/Tarnholm/ris-wiki/wiki/settlements-Carrodunum-Ambronia) **(capital)** | [Ambronia](/Tarnholm/ris-wiki/wiki/regions-Ambronia) | large town | 2,100 | 9 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Carrodunum-Ambronia](/Tarnholm/ris-wiki/wiki/settlements-Carrodunum-Ambronia), in [Ambronia](/Tarnholm/ris-wiki/wiki/regions-Ambronia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Slash and Burn (Crops)](/Tarnholm/ris-wiki/wiki/buildings-shifting_cultivation), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Carrodunum-Ambronia](/Tarnholm/ris-wiki/wiki/settlements-Carrodunum-Ambronia), in [Ambronia](/Tarnholm/ris-wiki/wiki/regions-Ambronia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Slash and Burn (Crops)](/Tarnholm/ris-wiki/wiki/buildings-shifting_cultivation), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
 
 </details>
 

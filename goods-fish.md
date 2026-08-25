@@ -27,20 +27,20 @@ The mod calls this good `fish` internally; that is the word the conditions on th
 </details>
 
 - **Lets you build** — 3 building levels: [Fish Salter (Urban)](/Tarnholm/ris-wiki/wiki/buildings-salted_fish), [Salted Fish Market (Urban)](/Tarnholm/ris-wiki/wiki/buildings-salted_fish), [Garum Factory (Urban)](/Tarnholm/ris-wiki/wiki/buildings-salted_fish)
-- **Numeric effects where it is present** — farming level +3 (Reedland Pasturing (Adaptive husbandry)); farming level +5 (Seasonal Pasture Rotation (Adaptive husbandry)); farming level +8 (Managed Wetland Pastures (Adaptive husbandry)); population growth +1 (Trade Port); population growth +1 (Shipwright); population growth +1 (Dockyard)
-- **Numeric effects it withholds** — these are granted only where it is absent: farming level +2 (Reedland Pasturing (Adaptive husbandry)); farming level +4 (Seasonal Pasture Rotation (Adaptive husbandry)); farming level +7 (Managed Wetland Pastures (Adaptive husbandry))
+- **Numeric effects where it is present** — farming level +2 (Reedland Pasturing (Adaptive husbandry)); farming level +4 (Seasonal Pasture Rotation (Adaptive husbandry)); farming level +5 (Managed Wetland Pastures (Adaptive husbandry)); population growth +1 (Trade Port); population growth +1 (Shipwright); population growth +1 (Dockyard)
+- **Numeric effects it withholds** — these are granted only where it is absent: farming level +1 (Reedland Pasturing (Adaptive husbandry)); farming level +3 (Seasonal Pasture Rotation (Adaptive husbandry)); farming level +4 (Managed Wetland Pastures (Adaptive husbandry))
 
 ## Where it is found
 
-**181** markers on the map, 333 in total quantity, across **181** regions.
+**183** markers on the map, 338 in total quantity, across **183** regions.
 
 <details>
-<summary>Who holds those regions at the campaign start (55 factions)</summary>
+<summary>Who holds those regions at the campaign start (56 factions)</summary>
 
 | Faction | Regions |
 |---|---:|
 | Rebels | 71 |
-| [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) | 16 |
+| [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) | 17 |
 | [Carthage](/Tarnholm/ris-wiki/wiki/factions-carthage) | 12 |
 | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 12 |
 | [Antigonid Kingdom](/Tarnholm/ris-wiki/wiki/factions-antigonid) | 5 |
@@ -74,6 +74,7 @@ The mod calls this good `fish` internally; that is the word the conditions on th
 | [Histri](/Tarnholm/ris-wiki/wiki/factions-histri) | 1 |
 | [Histria](/Tarnholm/ris-wiki/wiki/factions-histria) | 1 |
 | [Illyrian Kingdom](/Tarnholm/ris-wiki/wiki/factions-illyrian_kingdom) | 1 |
+| [Issa](/Tarnholm/ris-wiki/wiki/factions-issa) | 1 |
 | [Kydonia](/Tarnholm/ris-wiki/wiki/factions-kydonia) | 1 |
 | [Labeatae](/Tarnholm/ris-wiki/wiki/factions-labeatae) | 1 |
 | [Lugii](/Tarnholm/ris-wiki/wiki/factions-lugii) | 1 |
@@ -98,7 +99,7 @@ The mod calls this good `fish` internally; that is the word the conditions on th
 </details>
 
 <details>
-<summary>Every region that has it (181)</summary>
+<summary>Every region that has it (183)</summary>
 
 | Region | Amount | Held at the campaign start by |
 |---|---:|---|
@@ -121,6 +122,7 @@ The mod calls this good `fish` internally; that is the word the conditions on th
 | [Halmyris](/Tarnholm/ris-wiki/wiki/regions-Halmyris) | 3 | [Histria](/Tarnholm/ris-wiki/wiki/factions-histria) |
 | [Hellenike Mariandynia](/Tarnholm/ris-wiki/wiki/regions-Hellenike_Mariandynia) | 3 | [Heraclea Pontica](/Tarnholm/ris-wiki/wiki/factions-heraclea_pontica) |
 | [Histria](/Tarnholm/ris-wiki/wiki/regions-Histria) | 3 | [Histri](/Tarnholm/ris-wiki/wiki/factions-histri) |
+| [Issa](/Tarnholm/ris-wiki/wiki/regions-Issa) | 3 | [Issa](/Tarnholm/ris-wiki/wiki/factions-issa) |
 | [Kimmerikos Bosporos](/Tarnholm/ris-wiki/wiki/regions-Kimmerikos_Bosporos) | 3 | [Bosporans](/Tarnholm/ris-wiki/wiki/factions-bosporan) |
 | [Liksho](/Tarnholm/ris-wiki/wiki/regions-Liksho) | 3 | Rebels |
 | [Maiotis](/Tarnholm/ris-wiki/wiki/regions-Maiotis) | 3 | [Bosporans](/Tarnholm/ris-wiki/wiki/factions-bosporan) |
@@ -129,6 +131,7 @@ The mod calls this good `fish` internally; that is the word the conditions on th
 | [Pelousiake](/Tarnholm/ris-wiki/wiki/regions-Pelousiake) | 3 | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) |
 | [Phanagoreion](/Tarnholm/ris-wiki/wiki/regions-Phanagoreion) | 3 | [Bosporans](/Tarnholm/ris-wiki/wiki/factions-bosporan) |
 | [Pityoussa](/Tarnholm/ris-wiki/wiki/regions-Pityoussa) | 3 | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) |
+| [Qart-Khadasht Zaxyir](/Tarnholm/ris-wiki/wiki/regions-Qart-Khadasht_Zaxyir) | 3 | [Carthage](/Tarnholm/ris-wiki/wiki/factions-carthage) |
 | [Segobrigia](/Tarnholm/ris-wiki/wiki/regions-Segobrigia) | 3 | [Massalia](/Tarnholm/ris-wiki/wiki/factions-massalia) |
 | [Tagia](/Tarnholm/ris-wiki/wiki/regions-Tagia) | 3 | Rebels |
 | [Thraikie Propontis](/Tarnholm/ris-wiki/wiki/regions-Thraikie_Propontis) | 3 | [Byzantium](/Tarnholm/ris-wiki/wiki/factions-byzantium) |
@@ -196,7 +199,6 @@ The mod calls this good `fish` internally; that is the word the conditions on th
 | [Peiraieus](/Tarnholm/ris-wiki/wiki/regions-Peiraieus) | 2 | [Antigonid Kingdom](/Tarnholm/ris-wiki/wiki/factions-antigonid) |
 | [Pieria-Syria](/Tarnholm/ris-wiki/wiki/regions-Pieria-Syria) | 2 | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) |
 | [Poseidonia](/Tarnholm/ris-wiki/wiki/regions-Poseidonia) | 2 | [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii) |
-| [Qart-Khadasht Zaxyir](/Tarnholm/ris-wiki/wiki/regions-Qart-Khadasht_Zaxyir) | 2 | [Carthage](/Tarnholm/ris-wiki/wiki/factions-carthage) |
 | [Reudignia](/Tarnholm/ris-wiki/wiki/regions-Reudignia) | 2 | Rebels |
 | [Rhegion](/Tarnholm/ris-wiki/wiki/regions-Rhegion) | 2 | Rebels |
 | [Rhodetia](/Tarnholm/ris-wiki/wiki/regions-Rhodetia) | 2 | [Emporion](/Tarnholm/ris-wiki/wiki/factions-emporion) |
@@ -223,6 +225,7 @@ The mod calls this good `fish` internally; that is the word the conditions on th
 | [Amardokaia-Anariakaia](/Tarnholm/ris-wiki/wiki/regions-Amardokaia-Anariakaia) | 1 | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) |
 | [Ambarria](/Tarnholm/ris-wiki/wiki/regions-Ambarria) | 1 | [Allobroges](/Tarnholm/ris-wiki/wiki/factions-allobroges) |
 | [Anatolike Albania](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Albania) | 1 | [Albanians](/Tarnholm/ris-wiki/wiki/factions-albanians) |
+| [Arabike Aigyptos](/Tarnholm/ris-wiki/wiki/regions-Arabike_Aigyptos) | 1 | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) |
 | [Attasia](/Tarnholm/ris-wiki/wiki/regions-Attasia) | 1 | Rebels |
 | [Bardyetia](/Tarnholm/ris-wiki/wiki/regions-Bardyetia) | 1 | Rebels |
 | [Boudinia-Gelonia](/Tarnholm/ris-wiki/wiki/regions-Boudinia-Gelonia) | 1 | Rebels |

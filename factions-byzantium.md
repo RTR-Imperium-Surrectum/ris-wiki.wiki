@@ -10,7 +10,7 @@
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/byzantium.png" alt="Byzantium" width="120" height="120" style="vertical-align:middle">
 
-**[Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/dorian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Dorian](/Tarnholm/ris-wiki/wiki/religions-dorian) · **3** settlements · capital **Byzantium** · **10,050** people · **4** characters · **15** faction units · **430** regional
+**[Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/dorian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Dorian](/Tarnholm/ris-wiki/wiki/religions-dorian) · **3** settlements · capital **Byzantium** · **11,200** people · **4** characters · **15** faction units · **430** regional
 
 </div>
 
@@ -28,22 +28,22 @@
 
 ## Starting settlements
 
-Byzantium begins with **3 settlements** and **10,050** people.
+Byzantium begins with **3 settlements** and **11,200** people.
 
 | Settlement | Region | Size | Population | Already built |
 |---|---|---|---:|---|
-| [Byzantium](/Tarnholm/ris-wiki/wiki/settlements-Byzantium) **(capital)** | [Bosporos](/Tarnholm/ris-wiki/wiki/regions-Bosporos) | large town | 3,650 | 14 buildings |
-| [Chalkedon](/Tarnholm/ris-wiki/wiki/settlements-Chalkedon) | [Chalkedonia](/Tarnholm/ris-wiki/wiki/regions-Chalkedonia) | large town | 2,700 | 11 buildings |
-| [Perinthos](/Tarnholm/ris-wiki/wiki/settlements-Perinthos) | [Thraikie Propontis](/Tarnholm/ris-wiki/wiki/regions-Thraikie_Propontis) | large town | 3,700 | 10 buildings |
+| [Byzantium](/Tarnholm/ris-wiki/wiki/settlements-Byzantium) **(capital)** | [Bosporos](/Tarnholm/ris-wiki/wiki/regions-Bosporos) | large town | 4,600 | 14 buildings |
+| [Chalkedon](/Tarnholm/ris-wiki/wiki/settlements-Chalkedon) | [Chalkedonia](/Tarnholm/ris-wiki/wiki/regions-Chalkedonia) | large town | 2,800 | 11 buildings |
+| [Perinthos](/Tarnholm/ris-wiki/wiki/settlements-Perinthos) | [Thraikie Propontis](/Tarnholm/ris-wiki/wiki/regions-Thraikie_Propontis) | large town | 3,800 | 12 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Byzantium](/Tarnholm/ris-wiki/wiki/settlements-Byzantium), in [Bosporos](/Tarnholm/ris-wiki/wiki/regions-Bosporos)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), [Small Granary (Food trade)](/Tarnholm/ris-wiki/wiki/buildings-food_storage), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Basin Irrigation (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Fish Salter (Urban)](/Tarnholm/ris-wiki/wiki/buildings-salted_fish), [Saltworks (Industry)](/Tarnholm/ris-wiki/wiki/buildings-salt_production), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Byzantium](/Tarnholm/ris-wiki/wiki/settlements-Byzantium), in [Bosporos](/Tarnholm/ris-wiki/wiki/regions-Bosporos)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), [Small Granary (Food trade)](/Tarnholm/ris-wiki/wiki/buildings-food_storage), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Basin Irrigation (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Saltworks (Industry)](/Tarnholm/ris-wiki/wiki/buildings-salt_production), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Fish Salter (Urban)](/Tarnholm/ris-wiki/wiki/buildings-salted_fish)
 
-**[Chalkedon](/Tarnholm/ris-wiki/wiki/settlements-Chalkedon), in [Chalkedonia](/Tarnholm/ris-wiki/wiki/regions-Chalkedonia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Dependency, [Slope Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Hunting Grounds (Rural)](/Tarnholm/ris-wiki/wiki/buildings-hunters), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Training Grounds](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Chalkedon](/Tarnholm/ris-wiki/wiki/settlements-Chalkedon), in [Chalkedonia](/Tarnholm/ris-wiki/wiki/regions-Chalkedonia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Dependency, [Slope Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Training Grounds](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Hunting Grounds (Rural)](/Tarnholm/ris-wiki/wiki/buildings-hunters)
 
-**[Perinthos](/Tarnholm/ris-wiki/wiki/settlements-Perinthos), in [Thraikie Propontis](/Tarnholm/ris-wiki/wiki/regions-Thraikie_Propontis)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), [Small Granary (Food trade)](/Tarnholm/ris-wiki/wiki/buildings-food_storage), [Local Garrisons](/Tarnholm/ris-wiki/wiki/buildings-garrison), Dependency, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Perinthos](/Tarnholm/ris-wiki/wiki/settlements-Perinthos), in [Thraikie Propontis](/Tarnholm/ris-wiki/wiki/regions-Thraikie_Propontis)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), [Small Granary (Food trade)](/Tarnholm/ris-wiki/wiki/buildings-food_storage), [Local Garrisons](/Tarnholm/ris-wiki/wiki/buildings-garrison), Dependency, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Contour Furrows (Crops)](/Tarnholm/ris-wiki/wiki/buildings-rainfed_farming), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Fish Salter (Urban)](/Tarnholm/ris-wiki/wiki/buildings-salted_fish)
 
 </details>
 

@@ -33,7 +33,9 @@ Forest pastoralism is available here because this is a forest region.
 
 Note on the effects
 
-Some levels of this building chain might have both positive and negative growth modifiers on the same building, this is due to a modding limitation. In these cases, all effects apply. So if it says +3 growth and -0.5 growth, your total growth is +2.5. Tip: put any building in the building queue (and only that one) and look at the 'Settlement income' and 'Settlement details' tabs to see its complete effects highlighted in green and red.
+Some levels of this building chain might have both positive and negative growth modifiers on the same building, this is due to a modding limitation. In these cases, all effects apply. So if it says +3 growth and -0.5 growth, your total growth is +2.5.
+
+Tip: put any building in the building queue (and only that one) and look at the 'Settlement income' and 'Settlement details' tabs to see its complete effects highlighted in green and red.
 
 | | |
 |---|---|
@@ -44,14 +46,14 @@ Some levels of this building chain might have both positive and negative growth 
 
 **What it does**
 
-- -2 population growth _(player only)_
+- -1 population growth _(player only)_
 
 <details>
 <summary>Show 4 effects that apply only in the circumstances shown</summary>
 
-- +3 farming level — only when `not resource livestock and not resource elephants`
-- +4 farming level — only when `resource livestock or resource elephants`
-- -2 population growth — only when `not is_player and building_present_min_level forest_pastoralism forest_grazing`
+- +2 farming level — only when `not resource livestock and not resource elephants`
+- +3 farming level — only when `resource livestock or resource elephants`
+- -1 population growth — only when `not is_player and building_present_min_level forest_pastoralism forest_grazing`
 - +1 trade income — only when `forest_trade_animals`
 
 </details>
@@ -70,7 +72,9 @@ Forest pastoralism is available here because this is a forest region.
 
 Note on the effects
 
-Some levels of this building chain might have both positive and negative growth modifiers on the same building, this is due to a modding limitation. In these cases, all effects apply. So if it says +3 growth and -0.5 growth, your total growth is +2.5. Tip: put any building in the building queue (and only that one) and look at the 'Settlement income' and 'Settlement details' tabs to see its complete effects highlighted in green and red.
+Some levels of this building chain might have both positive and negative growth modifiers on the same building, this is due to a modding limitation. In these cases, all effects apply. So if it says +3 growth and -0.5 growth, your total growth is +2.5.
+
+Tip: put any building in the building queue (and only that one) and look at the 'Settlement income' and 'Settlement details' tabs to see its complete effects highlighted in green and red.
 
 | | |
 |---|---|
@@ -81,14 +85,14 @@ Some levels of this building chain might have both positive and negative growth 
 
 **What it does**
 
-- -2 population growth _(player only)_
+- -1 population growth _(player only)_
 
 <details>
 <summary>Show 6 effects that apply only in the circumstances shown</summary>
 
-- +4 farming level — only when `not resource livestock and not resource elephants`
-- +5 farming level — only when `resource livestock or resource elephants`
-- -2 population growth — only when `not is_player and building_present_min_level forest_pastoralism managed_forest_pastures`
+- +3 farming level — only when `not resource livestock and not resource elephants`
+- +4 farming level — only when `resource livestock or resource elephants`
+- -1 population growth — only when `not is_player and building_present_min_level forest_pastoralism managed_forest_pastures`
 - +1 trade income — only when `salt_building_supply and not forest_trade_animals`
 - +1 trade income — only when `not salt_building_supply and forest_trade_animals`
 - +2 trade income — only when `salt_building_supply and forest_trade_animals`
@@ -109,7 +113,9 @@ Forest pastoralism is available here because this is a forest region.
 
 Note on the effects
 
-Some levels of this building chain might have both positive and negative growth modifiers on the same building, this is due to a modding limitation. In these cases, all effects apply. So if it says +3 growth and -0.5 growth, your total growth is +2.5. Tip: put any building in the building queue (and only that one) and look at the 'Settlement income' and 'Settlement details' tabs to see its complete effects highlighted in green and red.
+Some levels of this building chain might have both positive and negative growth modifiers on the same building, this is due to a modding limitation. In these cases, all effects apply. So if it says +3 growth and -0.5 growth, your total growth is +2.5.
+
+Tip: put any building in the building queue (and only that one) and look at the 'Settlement income' and 'Settlement details' tabs to see its complete effects highlighted in green and red.
 
 | | |
 |---|---|
@@ -119,14 +125,14 @@ Some levels of this building chain might have both positive and negative growth 
 
 **What it does**
 
-- -5 population growth _(player only)_
+- -4 population growth _(player only)_
 
 <details>
 <summary>Show 6 effects that apply only in the circumstances shown</summary>
 
-- +7 farming level — only when `not resource livestock and not resource elephants`
-- +8 farming level — only when `resource livestock or resource elephants`
-- -5 population growth — only when `not is_player and building_present_min_level forest_pastoralism expanded_forest_pastures`
+- +6 farming level — only when `not resource livestock and not resource elephants`
+- +7 farming level — only when `resource livestock or resource elephants`
+- -4 population growth — only when `not is_player and building_present_min_level forest_pastoralism expanded_forest_pastures`
 - +1 trade income — only when `salt_building_supply and not forest_trade_animals`
 - +1 trade income — only when `not salt_building_supply and forest_trade_animals`
 - +2 trade income — only when `salt_building_supply and forest_trade_animals`

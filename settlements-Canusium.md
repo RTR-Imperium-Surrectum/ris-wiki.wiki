@@ -20,7 +20,7 @@ The settlement of the region of **[Kanysion](/Tarnholm/ris-wiki/wiki/regions-Kan
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__market.png" alt="" width="32"> | [market](/Tarnholm/ris-wiki/wiki/buildings-market) | [**Local Market**](/Tarnholm/ris-wiki/wiki/buildings-market) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__port.png" alt="" width="32"> | [port buildings](/Tarnholm/ris-wiki/wiki/buildings-port_buildings) | [**Trade Port**](/Tarnholm/ris-wiki/wiki/buildings-port_buildings) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__shrine.png" alt="" width="32"> | [temples standard](/Tarnholm/ris-wiki/wiki/buildings-temples_standard) | [**Shrine**](/Tarnholm/ris-wiki/wiki/buildings-temples_standard) |
-|  | [textiles production](/Tarnholm/ris-wiki/wiki/buildings-textiles_production) | [**Weavery (Urban)**](/Tarnholm/ris-wiki/wiki/buildings-textiles_production) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__textiles_1.png" alt="" width="32"> | [textiles production](/Tarnholm/ris-wiki/wiki/buildings-textiles_production) | [**Weavery (Urban)**](/Tarnholm/ris-wiki/wiki/buildings-textiles_production) |
 
 ## What can be recruited here
 

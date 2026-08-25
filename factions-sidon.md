@@ -10,7 +10,7 @@
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/sidon.png" alt="Sidon" width="120" height="120" style="vertical-align:middle">
 
-**[Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/phoenician.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Phoenician](/Tarnholm/ris-wiki/wiki/religions-phoenician) · **1** settlement · capital **Sidon** · **6,500** people · **2** characters · **15** faction units · **439** regional
+**[Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/phoenician.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Phoenician](/Tarnholm/ris-wiki/wiki/religions-phoenician) · **1** settlement · capital **Sidon** · **6,400** people · **2** characters · **15** faction units · **439** regional
 
 </div>
 
@@ -22,16 +22,16 @@
 
 ## Starting settlements
 
-Sidon begins with **1 settlement** and **6,500** people.
+Sidon begins with **1 settlement** and **6,400** people.
 
 | Settlement | Region | Size | Population | Already built |
 |---|---|---|---:|---|
-| [Sidon](/Tarnholm/ris-wiki/wiki/settlements-Sidon) **(capital)** | [Zidun](/Tarnholm/ris-wiki/wiki/regions-Zidun) | city | 6,500 | 12 buildings |
+| [Sidon](/Tarnholm/ris-wiki/wiki/settlements-Sidon) **(capital)** | [Zidun](/Tarnholm/ris-wiki/wiki/regions-Zidun) | city | 6,400 | 12 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Sidon](/Tarnholm/ris-wiki/wiki/settlements-Sidon), in [Zidun](/Tarnholm/ris-wiki/wiki/regions-Zidun)** — [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Small Stone Wall](/Tarnholm/ris-wiki/wiki/buildings-defenses), [Large Glass Reworking Shop (Urban)](/Tarnholm/ris-wiki/wiki/buildings-glass_production), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Paved Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Basin Irrigation (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shipwright](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Murex Snail Collectors (Industry)](/Tarnholm/ris-wiki/wiki/buildings-purple_dye_production), [Temple](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Sidon](/Tarnholm/ris-wiki/wiki/settlements-Sidon), in [Zidun](/Tarnholm/ris-wiki/wiki/regions-Zidun)** — [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Small Stone Wall](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Paved Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Basin Irrigation (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shipwright](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Temple](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Murex Snail Collectors (Industry)](/Tarnholm/ris-wiki/wiki/buildings-purple_dye_production), [Large Glass Reworking Shop (Urban)](/Tarnholm/ris-wiki/wiki/buildings-glass_production)
 
 </details>
 

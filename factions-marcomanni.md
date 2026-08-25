@@ -10,7 +10,7 @@
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/marcomanni.png" alt="Marcomanni" width="120" height="120" style="vertical-align:middle">
 
-**[Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/germanic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Germanic](/Tarnholm/ris-wiki/wiki/religions-germanic) · **1** settlement · capital **Galaegia** · **1,500** people · **2** characters · **17** faction units · **438** regional
+**[Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/germanic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Germanic](/Tarnholm/ris-wiki/wiki/religions-germanic) · **1** settlement · capital **Galaegia** · **2,400** people · **2** characters · **17** faction units · **438** regional
 
 </div>
 
@@ -22,16 +22,16 @@
 
 ## Starting settlements
 
-Marcomanni begins with **1 settlement** and **1,500** people.
+Marcomanni begins with **1 settlement** and **2,400** people.
 
 | Settlement | Region | Size | Population | Already built |
 |---|---|---|---:|---|
-| [Galaegia](/Tarnholm/ris-wiki/wiki/settlements-Galaegia) **(capital)** | [Marcomannia Vetus](/Tarnholm/ris-wiki/wiki/regions-Marcomannia_Vetus) | large town | 1,500 | 11 buildings |
+| [Galaegia](/Tarnholm/ris-wiki/wiki/settlements-Galaegia) **(capital)** | [Marcomannia Vetus](/Tarnholm/ris-wiki/wiki/regions-Marcomannia_Vetus) | large town | 2,400 | 11 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Galaegia](/Tarnholm/ris-wiki/wiki/settlements-Galaegia), in [Marcomannia Vetus](/Tarnholm/ris-wiki/wiki/regions-Marcomannia_Vetus)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Horse Trainer (Rural)](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Slash and Burn (Crops)](/Tarnholm/ris-wiki/wiki/buildings-shifting_cultivation), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Galaegia](/Tarnholm/ris-wiki/wiki/settlements-Galaegia), in [Marcomannia Vetus](/Tarnholm/ris-wiki/wiki/regions-Marcomannia_Vetus)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Slash and Burn (Crops)](/Tarnholm/ris-wiki/wiki/buildings-shifting_cultivation), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Horse Trainer (Rural)](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer)
 
 </details>
 

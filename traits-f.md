@@ -2,7 +2,7 @@
 
 [← all traits](/Tarnholm/ris-wiki/wiki/traits) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-**72** traits whose display name begins with **F**.
+**75** traits whose display name begins with **F**.
 [A](/Tarnholm/ris-wiki/wiki/traits-a) · [B](/Tarnholm/ris-wiki/wiki/traits-b) · [C](/Tarnholm/ris-wiki/wiki/traits-c) · [D](/Tarnholm/ris-wiki/wiki/traits-d) · [E](/Tarnholm/ris-wiki/wiki/traits-e) · **F** · [G](/Tarnholm/ris-wiki/wiki/traits-g) · [H](/Tarnholm/ris-wiki/wiki/traits-h) · [I](/Tarnholm/ris-wiki/wiki/traits-i) · [J](/Tarnholm/ris-wiki/wiki/traits-j) · [K](/Tarnholm/ris-wiki/wiki/traits-k) · [L](/Tarnholm/ris-wiki/wiki/traits-l) · [M](/Tarnholm/ris-wiki/wiki/traits-m) · [N](/Tarnholm/ris-wiki/wiki/traits-n) · [O](/Tarnholm/ris-wiki/wiki/traits-o) · [P](/Tarnholm/ris-wiki/wiki/traits-p) · [Q](/Tarnholm/ris-wiki/wiki/traits-q) · [R](/Tarnholm/ris-wiki/wiki/traits-r) · [S](/Tarnholm/ris-wiki/wiki/traits-s) · [T](/Tarnholm/ris-wiki/wiki/traits-t) · [U](/Tarnholm/ris-wiki/wiki/traits-u) · [V](/Tarnholm/ris-wiki/wiki/traits-v) · [W](/Tarnholm/ris-wiki/wiki/traits-w) · [Y](/Tarnholm/ris-wiki/wiki/traits-y) · [Z](/Tarnholm/ris-wiki/wiki/traits-z)
 
 ### Faction Heir
@@ -99,7 +99,7 @@ Appears on family members — generals, governors, leaders · **4** levels · pu
 Retinue whose arrival is tied to this trait: [High Priest of Astarte](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods), [High Priestess of Astarte](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods), [Manetho](/Tarnholm/ris-wiki/wiki/ancillaries-m#manetho), [Nicander](/Tarnholm/ris-wiki/wiki/ancillaries-n#nicander), [Priest of Abnoba](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods), [Priest of Adonis](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods), [Priest of Agin](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods), [Priest of Aion](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods), [Priest of Airyaman](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods), [Priest of Ameretat](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods), [Priest of Amon](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods), [Priest of Anacharsis](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods), and 188 more.
 
 <details>
-<summary>How it is gained — 8 triggers, when offered for adoption, when offered for marriage, on coming of age</summary>
+<summary>How it is gained — 9 triggers, when offered for adoption, when offered for marriage, on coming of age, at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -111,6 +111,7 @@ Retinue whose arrival is tied to this trait: [High Priest of Astarte](/Tarnholm/
 | on coming of age | +2 | 3% | `Trait NaturalIntelligence > 2` |
 | on coming of age | +2 | 3% | `Trait NaturalIntelligence > 3` |
 | on coming of age | +1 | 2% | always |
+| at the end of the character's turn | +1 | 20% | `IsGeneral and FactionLeaderTrait Neglects_Artemis > 0` |
 
 </details>
 
@@ -543,7 +544,7 @@ Appears on family members — generals, governors, leaders · **3** levels · pu
 
 </details>
 
-Retinue whose arrival is tied to this trait: [Druidic Doctor](/Tarnholm/ris-wiki/wiki/ancillaries-d#druidic-doctor), [Healer](/Tarnholm/ris-wiki/wiki/ancillaries-h#healer), [Herbalist](/Tarnholm/ris-wiki/wiki/ancillaries-h#herbalist), [Illyrian Herbalist](/Tarnholm/ris-wiki/wiki/ancillaries-i#illyrian-herbalist), [Leech](/Tarnholm/ris-wiki/wiki/ancillaries-l#leech), [Leech](/Tarnholm/ris-wiki/wiki/ancillaries-l#leech-leech2), [Physician](/Tarnholm/ris-wiki/wiki/ancillaries-p#physician).
+Retinue whose arrival is tied to this trait: [Druidic Doctor](/Tarnholm/ris-wiki/wiki/ancillaries-d#druidic-doctor), [Healer](/Tarnholm/ris-wiki/wiki/ancillaries-h#healer), [Herbalist](/Tarnholm/ris-wiki/wiki/ancillaries-h#herbalist-herbalist), [Illyrian Herbalist](/Tarnholm/ris-wiki/wiki/ancillaries-i#illyrian-herbalist), [Leech](/Tarnholm/ris-wiki/wiki/ancillaries-l#leech), [Leech](/Tarnholm/ris-wiki/wiki/ancillaries-l#leech-leech2), [Physician](/Tarnholm/ris-wiki/wiki/ancillaries-p#physician).
 
 <details>
 <summary>How it is gained — 11 triggers, on coming of age, when offered for marriage, lesser general offered for adoption, ending a turn in a settlement</summary>
@@ -791,6 +792,55 @@ Retinue whose arrival is tied to this trait: [Aristarchus of Samoodrysians](/Tar
 | at the end of the character's turn | +1 | 5% | `Trait SpoilsPopular > 0` |
 | at the end of the character's turn | +1 | 5% | `Trait SpoilsChampion > 0` |
 | at the end of the character's turn | +1 | 10% | `Trait SpoilsIncorruptible > 0` |
+
+</details>
+
+---
+
+### First to Charge
+
+Appears on family members — generals, governors, leaders · **4** levels · pulls against [Confident Attacker](/Tarnholm/ris-wiki/wiki/traits-c#confident-attacker), [Confident in Defence](/Tarnholm/ris-wiki/wiki/traits-c#confident-in-defence), [Chancer](/Tarnholm/ris-wiki/wiki/traits-c#chancer), [Good When Outnumbered](/Tarnholm/ris-wiki/wiki/traits-g#good-when-outnumbered) · cannot fall back below level 2.
+
+| Level | At points | Effects |
+|---|---:|---|
+| **First to Charge** | 1 | -1 Command |
+| **Glory Hunter** | 3 | -2 Command, +1 Troop Morale |
+| **Battle-Hungry Commander** | 5 | -3 Command, +2 Troop Morale |
+| **Glorious Fool** · epithet _the Glorious_ | 8 | -4 Command, +3 Troop Morale |
+
+<details>
+<summary>What the game says at each level</summary>
+
+**First to Charge** — This man’s enthusiasm for battle is infectious, so much so that he’s often the first to charge. While his energy is admirable, his lack of restraint often leads to some setbacks which seem more the result of bad luck than a lack of talent.
+
+**Glory Hunter** — This general’s enthusiasm for leading charges is famous among his men. He has a habit of leaping into the fray with an unrestrained impulsiveness, which can lead to unexpected victories… or terrible setbacks.
+
+**Battle-Hungry Commander** — This man is the kind of commander that would charge an enemy army single-handedly if he thought it would inspire his troops and bring him glory. His love for battle has won him many loyal followers… and a few who worry about him charging without a care in the world.
+
+**Glorious Fool** — This man inspires his soldiers to follow him to almost certain death. His determined drive to be at the front of the battle has led to some glorious victories, but also many close calls. His soldiers can’t help but be swept up in his enthusiasm, for better or worse.
+
+
+</details>
+
+<details>
+<summary>How it is gained — 14 triggers, after a battle, on coming of age</summary>
+
+| When | Points | Chance | Conditions |
+|---|---|---:|---|
+| after a battle | +1 | 2% | `WasAttacker and IsGeneral and WonBattle and BattleSuccess = crushing and I_ConflictType Normal and BattleOdds >= 0.5 and BattleOdds < 1.5 and not Toggled gradual trait loss` |
+| after a battle | +1 | 2% | `WasAttacker and IsGeneral and WonBattle and BattleSuccess = crushing and I_ConflictType Normal and BattleOdds >= 0.5 and BattleOdds < 1.5 and Toggled gradual trait loss and Trait BadAttacker = 0` |
+| after a battle | +1 | 8% | `WasAttacker and IsGeneral and WonBattle and BattleSuccess = crushing and I_ConflictType Normal and BattleOdds >= 0.5 and BattleOdds < 1.5 and Toggled gradual trait loss and Trait BadAttacker > 0` |
+| after a battle | +1 | 25% | `WasAttacker and IsGeneral and not WonBattle and BattleSuccess = crushing and I_ConflictType Normal and BattleOdds >= 0.5 and not Toggled gradual trait loss` |
+| after a battle | +1 | 25% | `WasAttacker and IsGeneral and not WonBattle and BattleSuccess = crushing and I_ConflictType Normal and BattleOdds >= 0.5 and Toggled gradual trait loss and Trait GoodAttacker = 0` |
+| after a battle | +1 | 25% | `not WasAttacker and IsGeneral and not WonBattle and BattleSuccess = crushing and I_ConflictType Normal and BattleOdds >= 0.5 and Toggled gradual trait loss and Trait BadDefender < 3` |
+| after a battle | +1 | 25% | `WasAttacker and IsGeneral and not WonBattle and BattleSuccess = clear and I_ConflictType Normal and BattleOdds >= 0.5 and not Toggled gradual trait loss` |
+| after a battle | +1 | 50% | `WasAttacker and IsGeneral and not WonBattle and BattleSuccess = clear and I_ConflictType Normal and BattleOdds >= 0.5 and Toggled gradual trait loss and Trait GoodAttacker = 0` |
+| after a battle | +1 | 25% | `not WasAttacker and IsGeneral and not WonBattle and BattleSuccess = clear and I_ConflictType Normal and BattleOdds >= 0.5 and not Toggled gradual trait loss and CharacterIsLocal` |
+| after a battle | +1 | 25% | `not WasAttacker and IsGeneral and not WonBattle and BattleSuccess = clear and I_ConflictType Normal and BattleOdds >= 0.5 and Toggled gradual trait loss and Trait GoodDefender = 0 and CharacterIsLocal` |
+| after a battle | +1 | 15% | `IsGeneral and not WonBattle and BattleOdds > 1.5 and not Toggled gradual trait loss and PercentageOfArmyKilled > 15` |
+| after a battle | +1 | 15% | `IsGeneral and not WonBattle and BattleOdds > 1.5 and Toggled gradual trait loss and Trait GoodCommander = 0 and PercentageOfArmyKilled > 15` |
+| after a battle | +1 | 15% | `IsGeneral and not WonBattle and BattleOdds > 1.5 and Toggled gradual trait loss and Trait GoodCommander > 0 and CharacterIsLocal` |
+| on coming of age | +1 | 3% | always |
 
 </details>
 
@@ -1531,7 +1581,7 @@ Appears on every character, agents included · **4** levels · at most **10** ch
 
 Appears on family members — generals, governors, leaders · pulls against [Uses Strong Watchwords](/Tarnholm/ris-wiki/wiki/traits-u#uses-strong-watchwords), [Uses Good Watchwords](/Tarnholm/ris-wiki/wiki/traits-u#uses-good-watchwords), [Uses Weak Watchwords](/Tarnholm/ris-wiki/wiki/traits-u#uses-weak-watchwords), [No Watchwords](/Tarnholm/ris-wiki/wiki/traits-n#no-watchwords) · at most **10** characters may hold it.
 
-**Effects:** -1 Troop Morale, -2 Public Security
+**Effects:** -1 Troop Morale, -3 Public Security
 
 > 'Erm, right... Hermes... No Hermes was for yesterday's patrol… Wait, is it Zeus? Zeus the Watcher maybe? Look it's me, just let me through!' This man is forgetful and careless with the watchword whenever he returns to camp or encounters a patrol of his soldiers. His men often find themselves rolling their eyes and just not bothering with it all. He sometimes even carries it written down on him, easily read by an enemy who gets a hold of it if worse comes to worst. A bad example to set.
 
@@ -1551,7 +1601,7 @@ Appears on family members — generals, governors, leaders · pulls against [Use
 
 Appears on family members — generals, governors, leaders · pulls against [Uses Strong Watchwords](/Tarnholm/ris-wiki/wiki/traits-u#uses-strong-watchwords-strong-watchwords-cart), [Uses Good Watchwords](/Tarnholm/ris-wiki/wiki/traits-u#uses-good-watchwords-uses-watchwords-cart), [Uses Weak Watchwords](/Tarnholm/ris-wiki/wiki/traits-u#uses-weak-watchwords-weak-watchwords-cart), [No Watchwords](/Tarnholm/ris-wiki/wiki/traits-n#no-watchwords-no-watchwords-cart) · at most **10** characters may hold it.
 
-**Effects:** -1 Troop Morale, -2 Public Security
+**Effects:** -1 Troop Morale, -3 Public Security
 
 > 'Erm, right... Baal Hamon... Oh no, Baal Hamon was for yesterday's patrol… Wait, is it Baal Shamim? Baal Sapon maybe? Look it's me, just let me through!' This man is forgetful and careless with the watchword whenever he returns to camp or encounters a patrol of his soldiers. His men often find themselves rolling their eyes and just not bothering with it all. He sometimes even carries it written down on him, easily read by an enemy who gets a hold of it if worse comes to worst. A bad example to set.
 
@@ -2222,6 +2272,44 @@ Appears on family members — generals, governors, leaders · **3** levels · pu
 | on coming of age | +1 | 10% | `FatherTrait ExpensiveTastes >= 1` |
 | on coming of age | +1 | 3% | always |
 | at the end of the character's turn | +1 | 1% | `Trait Cheapskate >= 1` |
+
+</details>
+
+---
+
+### Frugal Patron
+
+Appears on family members — generals, governors, leaders.
+
+**Effects:** -2 Influence, +1 Management
+
+> This man supported a more restrained festival of Artemis Potamia and Soteria in Syrakousai. While the treasury profits from his frugality, his public influence has suffered among the citizens who expected a great display of his royal power.
+
+<details>
+<summary>How it is gained — 1 trigger, at the end of the character's turn</summary>
+
+| When | Points | Chance | Conditions |
+|---|---|---:|---|
+| at the end of the character's turn | +1 | 100% | `Trait Neglects_Artemis = 1` |
+
+</details>
+
+---
+
+### Frugal Patron (Ptolemaieia Frugal)
+
+Appears on family members — generals, governors, leaders.
+
+**Effects:** -1 Influence, +1 Management
+
+> This man supported a more restrained Ptolemaieia festival to preserve state treasury funds. While the treasury profits from his frugality, his public influence has suffered among the citizens who expected a great display of his royal power.
+
+<details>
+<summary>How it is gained — 1 trigger, at the end of the character's turn</summary>
+
+| When | Points | Chance | Conditions |
+|---|---|---:|---|
+| at the end of the character's turn | +1 | 100% | `Trait Ptolemaieia_Frugal = 1` |
 
 </details>
 

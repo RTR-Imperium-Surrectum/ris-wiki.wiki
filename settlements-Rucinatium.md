@@ -10,10 +10,10 @@ The settlement of the region of **[Rucinatia](/Tarnholm/ris-wiki/wiki/regions-Ru
 
 | | Building chain | Level |
 |:-:|---|---|
-|  | [capital treasury](/Tarnholm/ris-wiki/wiki/buildings-capital_treasury) | [**Small Treasury**](/Tarnholm/ris-wiki/wiki/buildings-capital_treasury) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__treasury.png" alt="" width="32"> | [capital treasury](/Tarnholm/ris-wiki/wiki/buildings-capital_treasury) | [**Small Treasury**](/Tarnholm/ris-wiki/wiki/buildings-capital_treasury) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/barbarian__governors_villa.png" alt="" width="32"> | [core building](/Tarnholm/ris-wiki/wiki/buildings-core_building) | [**Governor's Villa**](/Tarnholm/ris-wiki/wiki/buildings-core_building) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/barbarian__wooden_pallisade.png" alt="" width="32"> | [defenses](/Tarnholm/ris-wiki/wiki/buildings-defenses) | [**Wooden Palisade**](/Tarnholm/ris-wiki/wiki/buildings-defenses) |
-|  | [forest pastoralism](/Tarnholm/ris-wiki/wiki/buildings-forest_pastoralism) | [**Forest Gardening (Adaptive husbandry)**](/Tarnholm/ris-wiki/wiki/buildings-forest_pastoralism) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/barbarian__farms_1.png" alt="" width="32"> | [forest pastoralism](/Tarnholm/ris-wiki/wiki/buildings-forest_pastoralism) | [**Forest Gardening (Adaptive husbandry)**](/Tarnholm/ris-wiki/wiki/buildings-forest_pastoralism) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/barbarian__gov4.png" alt="" width="32"> | [governmentD](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | [**Homeland**](/Tarnholm/ris-wiki/wiki/buildings-governmentd) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/barbarian__cisterns.png" alt="" width="32"> | [health](/Tarnholm/ris-wiki/wiki/buildings-health) | [**Cisterns (Sanitation)**](/Tarnholm/ris-wiki/wiki/buildings-health) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/barbarian__region_base.png" alt="" width="32"> | [hinterland region](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [**Region Information Scroll**](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) |

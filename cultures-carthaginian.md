@@ -2,7 +2,7 @@
 
 [← all cultures](/Tarnholm/ris-wiki/wiki/cultures) · [all factions](/Tarnholm/ris-wiki/wiki/factions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-Internal token `carthaginian`, localised from `CARTHAGINIAN`. **5** factions · **45** of 1,305 provinces at the campaign start · **49** building levels · **3** units
+Internal token `carthaginian`, localised from `CARTHAGINIAN`. **5** factions · **45** of 1,306 provinces at the campaign start · **49** building levels · **3** units
 
 <details>
 <summary>Where these answers come from</summary>
@@ -13,7 +13,7 @@ Internal token `carthaginian`, localised from `CARTHAGINIAN`. **5** factions · 
 
 ## The factions in it
 
-**5** of the 239 factions in descr_sm_factions.txt are Phoenician. Between them they hold **45** of the 1,305 settlements the campaign file places — **3.4%** of the map at turn 0.
+**5** of the 239 factions in descr_sm_factions.txt are Phoenician. Between them they hold **45** of the 1,306 settlements the campaign file places — **3.4%** of the map at turn 0.
 
 | Faction | Provinces at the start | Default belief |
 |---|---:|---|
@@ -123,17 +123,17 @@ _No government level names this culture. All 4 levels of the 4 government chains
 |  | [**The Temple of Anahita at Ecbatana**](/Tarnholm/ris-wiki/wiki/buildings-temples_unique) | [temples unique](/Tarnholm/ris-wiki/wiki/buildings-temples_unique) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/carthaginian__temple_unique_sp15.png" alt="" width="32"> | [**The Tophet of Carthage**](/Tarnholm/ris-wiki/wiki/buildings-temples_unique) | [temples unique](/Tarnholm/ris-wiki/wiki/buildings-temples_unique) |
 |  | [**Theatre (Leisure)**](/Tarnholm/ris-wiki/wiki/buildings-theatres) | [theatres](/Tarnholm/ris-wiki/wiki/buildings-theatres) |
-|  | [**Treasury**](/Tarnholm/ris-wiki/wiki/buildings-capital_treasury) | [capital treasury](/Tarnholm/ris-wiki/wiki/buildings-capital_treasury) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/carthaginian__large_treasury.png" alt="" width="32"> | [**Treasury**](/Tarnholm/ris-wiki/wiki/buildings-capital_treasury) | [capital treasury](/Tarnholm/ris-wiki/wiki/buildings-capital_treasury) |
 
 </details>
 
 ### What it blocks — 0
 
-_No building level in the mod excludes this culture. All 273 level blocks were checked, negated clauses included._
+_No building level in the mod excludes this culture. All 272 level blocks were checked, negated clauses included._
 
 ## What it lets you raise
 
-**3** unit types name this culture in a recruitment gate, out of the 743 distinct units the mod's 29,894 `recruit` lines name. These are the ones open to a Phoenician faction *because* it is Phoenician — a faction's own roster and the regional units it can raise where it holds the right province are on its own page.
+**3** unit types name this culture in a recruitment gate, out of the 744 distinct units the mod's 29,752 `recruit` lines name. These are the ones open to a Phoenician faction *because* it is Phoenician — a faction's own roster and the regional units it can raise where it holds the right province are on its own page.
 
 | | Unit | Raised at |
 |:-:|---|---|

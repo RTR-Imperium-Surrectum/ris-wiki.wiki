@@ -10,26 +10,26 @@
 
 | | | Rank in roster |
 |---|---:|---|
-| Attack | 10 | `███·······` 27% |
+| Attack | 10 | `███·······` 28% |
 | Charge bonus | 4 | `██········` 21% |
 | Weapon | spear | |
 | Armour | 3 | `██········` 22% |
-| Defence skill | 17 | `████······` 37% |
-| Shield | 4 | `█████·····` 48% |
+| Defence skill | 17 | `████······` 35% |
+| Shield | 4 | `█████·····` 49% |
 | Morale | 8 | `██········` 19% |
 | Discipline | impetuous | |
 | Training | trained | |
-| Recruitment cost | 1,032 dn | `█·········` 3% |
-| Upkeep per turn | 378 dn | `█·········` 10% |
+| Recruitment cost | 935 dn | `█·········` 4% |
+| Upkeep per turn | 342 dn | `█·········` 12% |
 | Turns to recruit | 2 |  |
 
 
-**In battle:** Can swim · Very good stamina
+**In battle:** Very good stamina
 
 <details>
-<summary>The full attribute list, as the unit file writes it (4)</summary>
+<summary>The full attribute list, as the unit file writes it (3)</summary>
 
-`sea_faring`, `can_swim`, `hide_forest`, `very_hardy`
+`sea_faring`, `hide_forest`, `very_hardy`
 
 The names above are the game's own wording for these flags. A flag the mod's text never
 puts into words is left as the file writes it rather than given a meaning it never states.
@@ -40,7 +40,7 @@ puts into words is left as the file writes it rather than given a meaning it nev
 
 A core roster unit for 4 factions, each able to raise it anywhere they hold the right building:
 
-[Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii) · [The House of Aemilii](/Tarnholm/ris-wiki/wiki/factions-non-playable) _(not playable)_ · [The House of Cornelii](/Tarnholm/ris-wiki/wiki/factions-non-playable) _(not playable)_ · [The Roman Senate](/Tarnholm/ris-wiki/wiki/factions-non-playable) _(not playable)_
+[Roman Rebels `roman_rebels_1`](/Tarnholm/ris-wiki/wiki/factions-non-playable) _(not playable)_ · [Roman Rebels `roman_rebels_2`](/Tarnholm/ris-wiki/wiki/factions-non-playable) _(not playable)_ · [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii) · [The Roman Senate](/Tarnholm/ris-wiki/wiki/factions-non-playable) _(not playable)_
 
 <details>
 <summary>Exactly what a settlement must have, route by route (3)</summary>

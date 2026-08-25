@@ -2,7 +2,7 @@
 
 [← all traits](/Tarnholm/ris-wiki/wiki/traits) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-**25** traits whose display name begins with **V**.
+**26** traits whose display name begins with **V**.
 [A](/Tarnholm/ris-wiki/wiki/traits-a) · [B](/Tarnholm/ris-wiki/wiki/traits-b) · [C](/Tarnholm/ris-wiki/wiki/traits-c) · [D](/Tarnholm/ris-wiki/wiki/traits-d) · [E](/Tarnholm/ris-wiki/wiki/traits-e) · [F](/Tarnholm/ris-wiki/wiki/traits-f) · [G](/Tarnholm/ris-wiki/wiki/traits-g) · [H](/Tarnholm/ris-wiki/wiki/traits-h) · [I](/Tarnholm/ris-wiki/wiki/traits-i) · [J](/Tarnholm/ris-wiki/wiki/traits-j) · [K](/Tarnholm/ris-wiki/wiki/traits-k) · [L](/Tarnholm/ris-wiki/wiki/traits-l) · [M](/Tarnholm/ris-wiki/wiki/traits-m) · [N](/Tarnholm/ris-wiki/wiki/traits-n) · [O](/Tarnholm/ris-wiki/wiki/traits-o) · [P](/Tarnholm/ris-wiki/wiki/traits-p) · [Q](/Tarnholm/ris-wiki/wiki/traits-q) · [R](/Tarnholm/ris-wiki/wiki/traits-r) · [S](/Tarnholm/ris-wiki/wiki/traits-s) · [T](/Tarnholm/ris-wiki/wiki/traits-t) · [U](/Tarnholm/ris-wiki/wiki/traits-u) · **V** · [W](/Tarnholm/ris-wiki/wiki/traits-w) · [Y](/Tarnholm/ris-wiki/wiki/traits-y) · [Z](/Tarnholm/ris-wiki/wiki/traits-z)
 
 ### Vanquisher
@@ -37,7 +37,7 @@ Appears on family members — generals, governors, leaders · **3** levels · pu
 Retinue whose arrival is tied to this trait: [Epigonus of Pergamum](/Tarnholm/ris-wiki/wiki/ancillaries-e#epigonus-of-pergamum), [Military Tribune](/Tarnholm/ris-wiki/wiki/ancillaries-m#military-tribune).
 
 <details>
-<summary>How it is gained — 45 triggers, after a battle, on capturing a settlement, general capture wonder, leader destroyed faction</summary>
+<summary>How it is gained — 46 triggers, after a battle, on capturing a settlement, general capture wonder, leader destroyed faction</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -84,6 +84,7 @@ Retinue whose arrival is tied to this trait: [Epigonus of Pergamum](/Tarnholm/ri
 | on capturing a settlement | +2 | 100% | `IsGeneral and SettlementName Carthage and Trait CelebratedTriumphator < 5 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
 | on capturing a settlement | +2 | 100% | `IsGeneral and SettlementName Alexandria and Trait CelebratedTriumphator < 5 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
 | on capturing a settlement | +2 | 100% | `IsGeneral and SettlementName Pella and Trait CelebratedTriumphator < 5 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
+| on capturing a settlement | +2 | 100% | `IsGeneral and SettlementName Corinth and Trait CelebratedTriumphator < 5 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
 | on capturing a settlement | +2 | 100% | `IsGeneral and SettlementName Sarmizegetusa and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 ) and Trait CelebratedTriumphator < 5` |
 | on capturing a settlement | +2 | 100% | `IsGeneral and SettlementName Antioch and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 ) and Trait CelebratedTriumphator < 5` |
 
@@ -314,6 +315,45 @@ Appears on family members — generals, governors, leaders · **2** levels · ne
 
 ---
 
+### Vanquisher of the Achaeans
+
+Appears on family members — generals, governors, leaders · **2** levels · never on 21 of the cultures.
+
+| Level | At points | Effects |
+|---|---:|---|
+| **Vanquisher of the Achaeans** | 3 | no stat effects |
+| **Conqueror of Achaea** · epithet _Achaicvs_ | 10 | no stat effects |
+
+<details>
+<summary>What the game says at each level</summary>
+
+**Vanquisher of the Achaeans** — By defeating them in battle, looting their cities, and binding them in the chains of slavery, this man is well on his way to defeating the Achaeans, his first step towards receiving a Triumphus in Rome!
+
+**Conqueror of Achaea** — This man has subjugated Greece and crushed the Achaean League! By defeating their armies and conquering their cities, he has proven Roman supremacy over Greece.
+
+
+</details>
+
+<details>
+<summary>Cultures that never receive it (21)</summary>
+
+[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) · [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian) · [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) · [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) · [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) · [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) · [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) · [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) · [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) · [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian) · [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic) · [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) · [Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian) · [Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian)
+
+</details>
+
+<details>
+<summary>How it is gained — 3 triggers, after a battle, enslave population, on capturing a settlement</summary>
+
+| When | Points | Chance | Conditions |
+|---|---|---:|---|
+| after a battle | +1 | 100% | `IsGeneral and WonBattle and GeneralFoughtFaction achaea and PercentageEnemyKilled > 40 and Trait RomanConquerorAchaea < 2 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
+| enslave population | +2 | 100% | `TargetFactionType achaea and Trait RomanConquerorAchaea < 2 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
+| on capturing a settlement | +10 | 100% | `IsGeneral and SettlementName Corinth and Trait RomanConquerorAchaea < 2 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
+
+</details>
+
+---
+
 ### Vanquisher of the Cretans
 
 Appears on family members — generals, governors, leaders · **2** levels · never on 21 of the cultures.
@@ -372,7 +412,7 @@ Appears on family members — generals, governors, leaders · **2** levels · ne
 <details>
 <summary>What the game says at each level</summary>
 
-**Vanquisher of the Dacians** — By defeating them in battle, looting their cities, and binding them in the chains of slavery, this man is well on his way to defeating the hated Dacians, his first step towards receiving a Triumphus in Rome!
+**Vanquisher of the Dacians** — By defeating them in battle, looting their cities, and binding them in the chains of slavery, this man is well on his way to defeating the Dacian barbarians, his first step towards receiving a Triumphus in Rome!
 
 **Victor over Dacia** — This man has defeated the fierce mountain warriors of Dacia and brought eternal glory to Rome! By conquering the gold-rich lands beyond the Danube and subduing the wild falx-wielding tribes, he has expanded Rome's dominion into these barbarian lands.
 
@@ -701,7 +741,7 @@ Appears on family members — generals, governors, leaders · **2** levels · ne
 <details>
 <summary>What the game says at each level</summary>
 
-**Vanquisher of the Ptolemaics** — By defeating them in battle, looting their cities, and binding them in the chains of slavery, this man is well on his way to defeating the hated Macedonians, his first step towards receiving a Triumphus in Rome!
+**Vanquisher of the Ptolemaics** — By defeating them in battle, looting their cities, and binding them in the chains of slavery, this man is well on his way to defeating the Ptolemaics, his first step towards receiving a Triumphus in Rome!
 
 **Conqueror of Egypt** — This man has crushed the heirs of Alexander and brought the spoils of Egypt to Rome! By defeating their armies, conquering their cities and vanquishing the successors of the great conqueror, he has proven Roman supremacy over the rulers of Egypt.
 
@@ -817,7 +857,7 @@ Appears on family members — generals, governors, leaders · **2** levels · ne
 <details>
 <summary>What the game says at each level</summary>
 
-**Vanquisher of the Seleucids** — By defeating them in battle, looting their cities, and binding them in the chains of slavery, this man is well on his way to defeating the hated Syrians, his first step towards receiving a Triumphus in Rome!
+**Vanquisher of the Seleucids** — By defeating them in battle, looting their cities, and binding them in the chains of slavery, this man is well on his way to defeating the Seleucids, his first step towards receiving a Triumphus in Rome!
 
 **Victor over Seleucids** — This man has broken the backs of the Seleucids, and deserves the acclamation of the Senate in a Triumphus!
 
@@ -890,7 +930,7 @@ Appears on family members — generals, governors, leaders · **2** levels · ne
 | Level | At points | Effects |
 |---|---:|---|
 | **Vanquisher of the Volsinii** | 1 | no stat effects |
-| **Victor Volsinii** · epithet _the Conqueror of Etruria_ | 8 | no stat effects |
+| **Victor Volsinii** · epithet _the Conqueror of Volsinii_ | 8 | no stat effects |
 
 <details>
 <summary>What the game says at each level</summary>
@@ -981,11 +1021,11 @@ Appears on family members — generals, governors, leaders · **3** levels · pu
 <details>
 <summary>What the game says at each level</summary>
 
-**Vexillum** — This man has been awarded the Vexillum, a silver emblem or a standard matching the Legion's banner, given for valour in battle, and may be related to performance in a siege battle, since there were instances of the award being called 'Vexillum Obsidionale' (Obsidionale: 'crown' and a siege).
+**Vexillum** — This man has been awarded the Vexillum, a silver emblem or a standard matching the Legion's banner, given for valour in battle.
 
-**Second Vexilla** — This man has been awarded the Vexillum, a silver emblem or a standard matching the Legion's banner, given for valour in battle, and may be related to performance in a siege battle, since there were instances of the award being called 'Vexillum Obsidionale' (Obsidionale: 'crown' and a siege).
+**Second Vexilla** — This man has been awarded the Vexillum, a silver emblem or a standard matching the Legion's banner, given for valour in battle.
 
-**Third Vexilla** — This man has been awarded the Vexillum, a silver emblem or a standard matching the Legion's banner, given for valour in battle, and may be related to performance in a siege battle, since there were instances of the award being called 'Vexillum Obsidionale' (Obsidionale: 'crown' and a siege).
+**Third Vexilla** — This man has been awarded the Vexillum, a silver emblem or a standard matching the Legion's banner, given for valour in battle.
 
 
 </details>

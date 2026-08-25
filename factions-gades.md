@@ -10,7 +10,7 @@
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/gades.png" alt="Gades" width="120" height="120" style="vertical-align:middle">
 
-**[Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/phoenician.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Phoenician](/Tarnholm/ris-wiki/wiki/religions-phoenician) · **1** settlement · capital **Gades** · **6,500** people · **2** characters · **20** faction units · **430** regional
+**[Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/phoenician.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Phoenician](/Tarnholm/ris-wiki/wiki/religions-phoenician) · **1** settlement · capital **Gades** · **7,800** people · **2** characters · **20** faction units · **430** regional
 
 </div>
 
@@ -22,16 +22,16 @@
 
 ## Starting settlements
 
-Gades begins with **1 settlement** and **6,500** people.
+Gades begins with **1 settlement** and **7,800** people.
 
 | Settlement | Region | Size | Population | Already built |
 |---|---|---|---:|---|
-| [Gades](/Tarnholm/ris-wiki/wiki/settlements-Gades) **(capital)** | [Agadir](/Tarnholm/ris-wiki/wiki/regions-Agadir) | city | 6,500 | 14 buildings |
+| [Gades](/Tarnholm/ris-wiki/wiki/settlements-Gades) **(capital)** | [Agadir](/Tarnholm/ris-wiki/wiki/regions-Agadir) | city | 7,800 | 13 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Gades](/Tarnholm/ris-wiki/wiki/settlements-Gades), in [Agadir](/Tarnholm/ris-wiki/wiki/regions-Agadir)** — [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Small Stone Wall](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Sewers (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Paved Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shipwright](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Salted Fish Market (Urban)](/Tarnholm/ris-wiki/wiki/buildings-salted_fish), [Seasonal Pasture Rotation (Adaptive husbandry)](/Tarnholm/ris-wiki/wiki/buildings-wetland_pastoralism), [State Mint (Civic)](/Tarnholm/ris-wiki/wiki/buildings-centralized_mint), [Salt Refiner (Industry)](/Tarnholm/ris-wiki/wiki/buildings-salt_production), [Temple](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Gades](/Tarnholm/ris-wiki/wiki/settlements-Gades), in [Agadir](/Tarnholm/ris-wiki/wiki/regions-Agadir)** — [State Mint (Civic)](/Tarnholm/ris-wiki/wiki/buildings-centralized_mint), [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Small Stone Wall](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Sewers (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shipwright](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Murex Snail Collectors (Industry)](/Tarnholm/ris-wiki/wiki/buildings-purple_dye_production), [Temple](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Seasonal Pasture Rotation (Adaptive husbandry)](/Tarnholm/ris-wiki/wiki/buildings-wetland_pastoralism), [Salted Fish Market (Urban)](/Tarnholm/ris-wiki/wiki/buildings-salted_fish)
 
 </details>
 

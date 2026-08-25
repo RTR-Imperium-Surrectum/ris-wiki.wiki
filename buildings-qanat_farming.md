@@ -52,13 +52,12 @@ Tier 2: mountains
 
 **What it does**
 
+- +2 farming level
 - -3 taxable income _(player only)_
 
 <details>
-<summary>Show 4 effects that apply only in the circumstances shown</summary>
+<summary>Show 2 effects that apply only in the circumstances shown</summary>
 
-- +2 farming level — only when `not resource grain`
-- +3 farming level — only when `resource grain`
 - +1 trade income — only when `resource fruits or resource cotton or resource flax or resource hemp or resource dates`
 - -3 taxable income — only when `not is_player and building_present_min_level qanat_farming qanat_well`
 
@@ -97,15 +96,13 @@ Tier 2: mountains
 
 **What it does**
 
-- -1 population growth _(player only)_
 - -4 taxable income _(player only)_
 
 <details>
-<summary>Show 5 effects that apply only in the circumstances shown</summary>
+<summary>Show 4 effects that apply only in the circumstances shown</summary>
 
-- +4 farming level — only when `not resource grain`
-- +5 farming level — only when `resource grain`
-- -1 population growth — only when `not is_player and building_present_min_level qanat_farming qanat_network`
+- +3 farming level — only when `not resource grain`
+- +4 farming level — only when `resource grain`
 - +1 trade income — only when `resource fruits or resource cotton or resource flax or resource hemp or resource dates`
 - -4 taxable income — only when `not is_player and building_present_min_level qanat_farming qanat_network`
 
@@ -143,15 +140,15 @@ Tier 2: mountains
 
 **What it does**
 
-- -2 population growth _(player only)_
+- -1 population growth _(player only)_
 - -5 taxable income _(player only)_
 
 <details>
 <summary>Show 6 effects that apply only in the circumstances shown</summary>
 
-- +6 farming level — only when `not resource grain and not sulphur_building_supply`
-- +7 farming level — only when `resource grain or sulphur_building_supply`
-- -2 population growth — only when `not is_player and building_present_min_level qanat_farming expanded_qanats`
+- +5 farming level — only when `not resource grain and not sulphur_building_supply`
+- +6 farming level — only when `resource grain or sulphur_building_supply`
+- -1 population growth — only when `not is_player and building_present_min_level qanat_farming expanded_qanats`
 - +2 trade income — only when `resource fruits or resource cotton or resource flax or resource hemp or resource dates`
 - -5 taxable income — only when `not is_player and building_present_min_level qanat_farming qanat_network`
 - +5 taxable income — only when `slave_trade_building_supply`
@@ -167,7 +164,7 @@ These are the mod's own, quoted from the game files unchanged.
 | Shorthand | Stands for |
 |---|---|
 | `slave_trade_building_supply` | `resource slave_trade or hidden_resource slave_supply_built factionwide` |
-| `sulphur_building_supply` | `resource sulphur or hidden_resource sulphur_supply_built factionwide` |
+| `sulphur_building_supply` | `hidden_resource sulphur_supply_built factionwide` |
 
 </details>
 

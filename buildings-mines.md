@@ -30,7 +30,9 @@ Most mines are not very deep, as they are dug by back-breaking labour and follow
 
 Note on the effects
 
-Due to a modding limitation the mining value shown under the effects does not reflect the actual profit of this building, the actual profit is wholly dependent on what minable resources are present en in what quantities. Tip: To see the actual profit put this building in the building queue (and only that one) and look at the 'Settlement income' tab to see the true effect highlighted in green.
+The mining value of these Mines is 15 in provinces with gold, 12 in provinces with silver (and no gold), and 9 elsewhere. Due to a modding limitation the value shown under the effects does not reflect the actual profit of this building, which also depends on what minable resources are present and in what quantities.
+
+Tip: To see the actual profit put this building in the building queue (and only that one) and look at the 'Settlement income' tab to see the true effect highlighted in green.
 
 _Wording varies by culture: 4 versions of this description exist in the game files._
 
@@ -102,12 +104,12 @@ _Wording varies by culture: 4 versions of this description exist in the game fil
 - Mining income from tin: +45 per turn — only when `resource tin and hidden_resource qty_tin_1 and resource silver and not resource gold`
 - Mining income from tin: +90 per turn — only when `resource tin and hidden_resource qty_tin_2 and resource silver and not resource gold`
 - Mining income from tin: +135 per turn — only when `resource tin and hidden_resource qty_tin_3 and resource silver and not resource gold`
-- mining income 12 — only when `resource gold and hidden_resource has_mine_deposits and not no_other_government`
-- mining income 12 — only when `resource gold and hidden_resource has_mine_deposits and no_other_government and not is_player`
-- mining income 9 — only when `resource silver and not resource gold and hidden_resource has_mine_deposits and not no_other_government`
-- mining income 9 — only when `resource silver and not resource gold and hidden_resource has_mine_deposits and no_other_government and not is_player`
-- mining income 6 — only when `not resource silver and not resource gold and hidden_resource has_mine_deposits and not no_other_government`
-- mining income 6 — only when `not resource silver and not resource gold and hidden_resource has_mine_deposits and no_other_government and not is_player`
+- mining income 15 — only when `resource gold`
+- mining income 12 — only when `resource silver and not resource gold`
+- mining income 9 — only when `not resource silver and not resource gold`
+- mine resource -15 — only when `resource gold and no_other_government and is_player`
+- mine resource -12 — only when `resource silver and not resource gold and no_other_government and is_player`
+- mine resource -9 — only when `not resource silver and not resource gold and no_other_government and is_player`
 - +4 taxable income — only when `slave_trade_building_supply`
 - -2 public order (happiness) — only when `not is_player and building_present_min_level mines mines`
 - -1 population growth — only when `not is_player and building_present_min_level mines mines`
@@ -126,7 +128,9 @@ The wealth extracted by these mines is more than enough to make a handsome profi
 
 Note on the effects
 
-Due to a modding limitation the mining value shown under the effects does not reflect the actual profit of this building, the actual profit is wholly dependent on what minable resources are present en in what quantities. Tip: To see the actual profit put this building in the building queue (and only that one) and look at the 'Settlement income' tab to see the true effect highlighted in green.
+The mining value of the Deep Mining Complex is 25 in provinces with gold, 20 in provinces with silver (and no gold), and 15 elsewhere. Due to a modding limitation the value shown under the effects does not reflect the actual profit of this building, which also depends on what minable resources are present and in what quantities.
+
+Tip: To see the actual profit put this building in the building queue (and only that one) and look at the 'Settlement income' tab to see the true effect highlighted in green.
 
 _Wording varies by culture: 3 versions of this description exist in the game files._
 
@@ -197,12 +201,12 @@ _Wording varies by culture: 3 versions of this description exist in the game fil
 - Mining income from tin: +75 per turn — only when `resource tin and hidden_resource qty_tin_1 and resource silver and not resource gold`
 - Mining income from tin: +150 per turn — only when `resource tin and hidden_resource qty_tin_2 and resource silver and not resource gold`
 - Mining income from tin: +225 per turn — only when `resource tin and hidden_resource qty_tin_3 and resource silver and not resource gold`
-- mining income 20 — only when `resource gold and hidden_resource has_mine_deposits and not no_other_government`
-- mining income 20 — only when `resource gold and hidden_resource has_mine_deposits and no_other_government and not is_player`
-- mining income 15 — only when `resource silver and not resource gold and hidden_resource has_mine_deposits and not no_other_government`
-- mining income 15 — only when `resource silver and not resource gold and hidden_resource has_mine_deposits and no_other_government and not is_player`
-- mining income 10 — only when `not resource silver and not resource gold and hidden_resource has_mine_deposits and not no_other_government`
-- mining income 10 — only when `not resource silver and not resource gold and hidden_resource has_mine_deposits and no_other_government and not is_player`
+- mining income 25 — only when `resource gold`
+- mining income 20 — only when `resource silver and not resource gold`
+- mining income 15 — only when `not resource silver and not resource gold`
+- mine resource -25 — only when `resource gold and no_other_government and is_player`
+- mine resource -20 — only when `resource silver and not resource gold and no_other_government and is_player`
+- mine resource -15 — only when `not resource silver and not resource gold and no_other_government and is_player`
 - +8 taxable income — only when `slave_trade_building_supply`
 - -4 public order (happiness) — only when `not is_player and building_present_min_level mines mines+1`
 - -2 population growth — only when `not is_player and building_present_min_level mines mines+1`

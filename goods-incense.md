@@ -63,10 +63,10 @@ The mod calls this good `incense` internally; that is the word the conditions on
 | [Aromaton Akroterion](/Tarnholm/ris-wiki/wiki/regions-Aromaton_Akroterion) | 3 | Rebels |
 | [Aualitaia](/Tarnholm/ris-wiki/wiki/regions-Aualitaia) | 3 | Rebels |
 | [Gerrhaia](/Tarnholm/ris-wiki/wiki/regions-Gerrhaia) | 3 | [Gerrha](/Tarnholm/ris-wiki/wiki/factions-gerrha) |
+| [Lhabwat](/Tarnholm/ris-wiki/wiki/regions-Lhabwat) | 3 | [Hadhramaut](/Tarnholm/ris-wiki/wiki/factions-hadhramaut) |
 | [Mosyllia](/Tarnholm/ris-wiki/wiki/regions-Mosyllia) | 3 | Rebels |
 | [Notia Elisaria](/Tarnholm/ris-wiki/wiki/regions-Notia_Elisaria) | 3 | Rebels |
 | [Notia Omanitis](/Tarnholm/ris-wiki/wiki/regions-Notia_Omanitis) | 3 | Rebels |
-| [Ssabwat](/Tarnholm/ris-wiki/wiki/regions-Ssabwat) | 3 | [Hadhramaut](/Tarnholm/ris-wiki/wiki/factions-hadhramaut) |
 | [Banizomeneia](/Tarnholm/ris-wiki/wiki/regions-Banizomeneia) | 2 | Rebels |
 | [Boreia Trogodytike](/Tarnholm/ris-wiki/wiki/regions-Boreia_Trogodytike) | 2 | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) |
 | [Deire](/Tarnholm/ris-wiki/wiki/regions-Deire) | 2 | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) |

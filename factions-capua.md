@@ -10,7 +10,7 @@
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/capua.png" alt="Capua" width="120" height="120" style="vertical-align:middle">
 
-**[Roman](/Tarnholm/ris-wiki/wiki/cultures-roman)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/italic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Italic](/Tarnholm/ris-wiki/wiki/religions-italic) · **1** settlement · capital **Capua** · **6,750** people · **2** characters · **11** faction units · **432** regional
+**[Roman](/Tarnholm/ris-wiki/wiki/cultures-roman)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/italic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Italic](/Tarnholm/ris-wiki/wiki/religions-italic) · **1** settlement · capital **Capua** · **9,000** people · **2** characters · **11** faction units · **432** regional
 
 </div>
 
@@ -22,16 +22,16 @@
 
 ## Starting settlements
 
-Capua begins with **1 settlement** and **6,750** people.
+Capua begins with **1 settlement** and **9,000** people.
 
 | Settlement | Region | Size | Population | Already built |
 |---|---|---|---:|---|
-| [Capua](/Tarnholm/ris-wiki/wiki/settlements-Capua) **(capital)** | [Campania](/Tarnholm/ris-wiki/wiki/regions-Campania) | city | 6,750 | 15 buildings |
+| [Capua](/Tarnholm/ris-wiki/wiki/settlements-Capua) **(capital)** | [Campania](/Tarnholm/ris-wiki/wiki/regions-Campania) | city | 9,000 | 15 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Capua](/Tarnholm/ris-wiki/wiki/settlements-Capua), in [Campania](/Tarnholm/ris-wiki/wiki/regions-Campania)** — [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Small Stone Wall](/Tarnholm/ris-wiki/wiki/buildings-defenses), [Grain Silos (Food trade)](/Tarnholm/ris-wiki/wiki/buildings-food_storage), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Paved Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Physician's Clinics (Healing)](/Tarnholm/ris-wiki/wiki/buildings-hospitals), [Canal Network (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shipwright](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Pottery Kiln (Urban)](/Tarnholm/ris-wiki/wiki/buildings-pottery_production), [Winery (Rural)](/Tarnholm/ris-wiki/wiki/buildings-wine_industry), [Magistrates' Court (Civic)](/Tarnholm/ris-wiki/wiki/buildings-justice_court), [Temple](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Capua](/Tarnholm/ris-wiki/wiki/settlements-Capua), in [Campania](/Tarnholm/ris-wiki/wiki/regions-Campania)** — [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Small Stone Wall](/Tarnholm/ris-wiki/wiki/buildings-defenses), [Grain Silos (Food trade)](/Tarnholm/ris-wiki/wiki/buildings-food_storage), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Paved Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Physician's Clinics (Healing)](/Tarnholm/ris-wiki/wiki/buildings-hospitals), [Basin Irrigation (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shipwright](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Magistrates' Court (Civic)](/Tarnholm/ris-wiki/wiki/buildings-justice_court), [Temple](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Pottery Kiln (Urban)](/Tarnholm/ris-wiki/wiki/buildings-pottery_production), [Vineyard (Rural)](/Tarnholm/ris-wiki/wiki/buildings-wine_industry)
 
 </details>
 

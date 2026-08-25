@@ -24,7 +24,7 @@ The settlement of the region of **[Campania](/Tarnholm/ris-wiki/wiki/regions-Cam
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__magistrate_court.png" alt="" width="32"> | [justice court](/Tarnholm/ris-wiki/wiki/buildings-justice_court) | [**Magistrates' Court (Civic)**](/Tarnholm/ris-wiki/wiki/buildings-justice_court) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__temple.png" alt="" width="32"> | [temples standard](/Tarnholm/ris-wiki/wiki/buildings-temples_standard) | [**Temple**](/Tarnholm/ris-wiki/wiki/buildings-temples_standard) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__amphora_maker.png" alt="" width="32"> | [pottery production](/Tarnholm/ris-wiki/wiki/buildings-pottery_production) | [**Pottery Kiln (Urban)**](/Tarnholm/ris-wiki/wiki/buildings-pottery_production) |
-|  | [wine industry](/Tarnholm/ris-wiki/wiki/buildings-wine_industry) | [**Vineyard (Rural)**](/Tarnholm/ris-wiki/wiki/buildings-wine_industry) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__wine_2.png" alt="" width="32"> | [wine industry](/Tarnholm/ris-wiki/wiki/buildings-wine_industry) | [**Vineyard (Rural)**](/Tarnholm/ris-wiki/wiki/buildings-wine_industry) |
 
 ## What can be recruited here
 

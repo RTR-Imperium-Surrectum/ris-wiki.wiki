@@ -60,13 +60,12 @@ Tier 1: mountains, karst terrain
 
 **What it does**
 
+- +2 farming level
 - -1 taxable income _(player only)_
 
 <details>
-<summary>Show 4 effects that apply only in the circumstances shown</summary>
+<summary>Show 2 effects that apply only in the circumstances shown</summary>
 
-- +2 farming level — only when `not resource grain`
-- +3 farming level — only when `resource grain`
 - +1 trade income — only when `resource fruits or resource olive_oil or resource wine or resource papyrus or resource cotton or resource flax or resource dates`
 - -1 taxable income — only when `building_present_min_level irrigated_farming irrigation_ditches and not is_player`
 
@@ -116,8 +115,8 @@ Tier 1: mountains, karst terrain
 <details>
 <summary>Show 4 effects that apply only in the circumstances shown</summary>
 
-- +4 farming level — only when `not resource grain`
-- +5 farming level — only when `resource grain`
+- +3 farming level — only when `not resource grain`
+- +4 farming level — only when `resource grain`
 - +1 trade income — only when `resource fruits or resource olive_oil or resource wine or resource papyrus or resource cotton or resource flax or resource dates`
 - -2 taxable income — only when `building_present_min_level irrigated_farming basin_irrigation and not is_player`
 
@@ -167,8 +166,8 @@ Tier 1: mountains, karst terrain
 <details>
 <summary>Show 4 effects that apply only in the circumstances shown</summary>
 
-- +6 farming level — only when `not resource grain and not sulphur_building_supply`
-- +7 farming level — only when `resource grain or sulphur_building_supply`
+- +5 farming level — only when `not resource grain and not sulphur_building_supply`
+- +6 farming level — only when `resource grain or sulphur_building_supply`
 - +1 trade income — only when `resource fruits or resource olive_oil or resource wine or resource papyrus or resource cotton or resource flax or resource dates`
 - -3 taxable income — only when `building_present_min_level irrigated_farming canal_network and not is_player`
 
@@ -218,8 +217,8 @@ Tier 1: mountains, karst terrain
 <details>
 <summary>Show 5 effects that apply only in the circumstances shown</summary>
 
-- +8 farming level — only when `not resource grain and not sulphur_building_supply`
-- +9 farming level — only when `resource grain or sulphur_building_supply`
+- +7 farming level — only when `not resource grain and not sulphur_building_supply`
+- +8 farming level — only when `resource grain or sulphur_building_supply`
 - +1 trade income — only when `resource fruits or resource olive_oil or resource wine or resource papyrus or resource cotton or resource flax or resource dates`
 - +5 taxable income — only when `slave_trade_building_supply`
 - -4 taxable income — only when `building_present_min_level irrigated_farming irrigation_aquaducts and not is_player`
@@ -270,8 +269,8 @@ Tier 1: mountains, karst terrain
 <details>
 <summary>Show 8 effects that apply only in the circumstances shown</summary>
 
-- +10 farming level — only when `not resource grain and not sulphur_building_supply`
-- +11 farming level — only when `resource grain or sulphur_building_supply`
+- +9 farming level — only when `not resource grain and not sulphur_building_supply`
+- +10 farming level — only when `resource grain or sulphur_building_supply`
 - +2 trade income — only when `resource fruits or resource olive_oil or resource wine or resource papyrus or resource cotton or resource flax or resource dates`
 - +10 taxable income — only when `slave_trade_building_supply`
 - -5 taxable income — only when `not slave_trade_building_supply and is_player`
@@ -290,7 +289,7 @@ These are the mod's own, quoted from the game files unchanged.
 | Shorthand | Stands for |
 |---|---|
 | `slave_trade_building_supply` | `resource slave_trade or hidden_resource slave_supply_built factionwide` |
-| `sulphur_building_supply` | `resource sulphur or hidden_resource sulphur_supply_built factionwide` |
+| `sulphur_building_supply` | `hidden_resource sulphur_supply_built factionwide` |
 
 </details>
 

@@ -10,7 +10,7 @@
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/pontus.png" alt="Pontus" width="120" height="120" style="vertical-align:middle">
 
-**[Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/iranian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Iranian](/Tarnholm/ris-wiki/wiki/religions-iranian) · **6** settlements · capital **Amaseia** · **11,650** people · **6** characters · **14** faction units · **443** regional
+**[Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/iranian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Iranian](/Tarnholm/ris-wiki/wiki/religions-iranian) · **6** settlements · capital **Amaseia** · **15,100** people · **6** characters · **14** faction units · **443** regional
 
 </div>
 
@@ -30,31 +30,31 @@
 
 ## Starting settlements
 
-Pontus begins with **6 settlements** and **11,650** people.
+Pontus begins with **6 settlements** and **15,100** people.
 
 | Settlement | Region | Size | Population | Already built |
 |---|---|---|---:|---|
-| [Amaseia](/Tarnholm/ris-wiki/wiki/settlements-Amaseia) **(capital)** | [Pontos](/Tarnholm/ris-wiki/wiki/regions-Pontos) | large town | 3,000 | 12 buildings |
-| [Komana-Pontos](/Tarnholm/ris-wiki/wiki/settlements-Komana-Pontos) | [Hieratikos Pontos](/Tarnholm/ris-wiki/wiki/regions-Hieratikos_Pontos) | large town | 2,500 | 10 buildings |
-| [Pimolisa](/Tarnholm/ris-wiki/wiki/settlements-Pimolisa) | [Pimolisene](/Tarnholm/ris-wiki/wiki/regions-Pimolisene) | town | 1,750 | 3 buildings |
-| [Kabeira](/Tarnholm/ris-wiki/wiki/settlements-Kabeira) | [Phanaroia](/Tarnholm/ris-wiki/wiki/regions-Phanaroia) | town | 1,400 | 3 buildings |
-| [Zela](/Tarnholm/ris-wiki/wiki/settlements-Zela) | [Zelitis](/Tarnholm/ris-wiki/wiki/regions-Zelitis) | town | 1,400 | 3 buildings |
-| [Kimiata](/Tarnholm/ris-wiki/wiki/settlements-Kimiata) | [Kimiatene](/Tarnholm/ris-wiki/wiki/regions-Kimiatene) | town | 1,600 | 4 buildings |
+| [Amaseia](/Tarnholm/ris-wiki/wiki/settlements-Amaseia) **(capital)** | [Pontos](/Tarnholm/ris-wiki/wiki/regions-Pontos) | large town | 4,400 | 13 buildings |
+| [Komana-Pontos](/Tarnholm/ris-wiki/wiki/settlements-Komana-Pontos) | [Hieratikos Pontos](/Tarnholm/ris-wiki/wiki/regions-Hieratikos_Pontos) | large town | 2,800 | 11 buildings |
+| [Pimolisa](/Tarnholm/ris-wiki/wiki/settlements-Pimolisa) | [Pimolisene](/Tarnholm/ris-wiki/wiki/regions-Pimolisene) | town | 1,900 | 3 buildings |
+| [Kabeira](/Tarnholm/ris-wiki/wiki/settlements-Kabeira) | [Phanaroia](/Tarnholm/ris-wiki/wiki/regions-Phanaroia) | town | 2,300 | 5 buildings |
+| [Zela](/Tarnholm/ris-wiki/wiki/settlements-Zela) | [Zelitis](/Tarnholm/ris-wiki/wiki/regions-Zelitis) | town | 1,900 | 3 buildings |
+| [Kimiata](/Tarnholm/ris-wiki/wiki/settlements-Kimiata) | [Kimiatene](/Tarnholm/ris-wiki/wiki/regions-Kimiatene) | town | 1,800 | 5 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Amaseia](/Tarnholm/ris-wiki/wiki/settlements-Amaseia), in [Pontos](/Tarnholm/ris-wiki/wiki/regions-Pontos)** — [Orchards (Rural)](/Tarnholm/ris-wiki/wiki/buildings-agroforestry), [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), [Small Granary (Food trade)](/Tarnholm/ris-wiki/wiki/buildings-food_storage), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Irrigation Ditches (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Amaseia](/Tarnholm/ris-wiki/wiki/settlements-Amaseia), in [Pontos](/Tarnholm/ris-wiki/wiki/regions-Pontos)** — [Small Treasury](/Tarnholm/ris-wiki/wiki/buildings-capital_treasury), [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), [Small Granary (Food trade)](/Tarnholm/ris-wiki/wiki/buildings-food_storage), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Basin Irrigation (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Orchards (Rural)](/Tarnholm/ris-wiki/wiki/buildings-agroforestry)
 
-**[Komana-Pontos](/Tarnholm/ris-wiki/wiki/settlements-Komana-Pontos), in [Hieratikos Pontos](/Tarnholm/ris-wiki/wiki/regions-Hieratikos_Pontos)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), [Local Garrisons](/Tarnholm/ris-wiki/wiki/buildings-garrison), Dependency, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Grape Orchards (Rural)](/Tarnholm/ris-wiki/wiki/buildings-wine_industry), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Komana-Pontos](/Tarnholm/ris-wiki/wiki/settlements-Komana-Pontos), in [Hieratikos Pontos](/Tarnholm/ris-wiki/wiki/regions-Hieratikos_Pontos)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), [Local Garrisons](/Tarnholm/ris-wiki/wiki/buildings-garrison), Dependency, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Contour Furrows (Crops)](/Tarnholm/ris-wiki/wiki/buildings-rainfed_farming), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Grape Orchards (Rural)](/Tarnholm/ris-wiki/wiki/buildings-wine_industry)
 
 **[Pimolisa](/Tarnholm/ris-wiki/wiki/settlements-Pimolisa), in [Pimolisene](/Tarnholm/ris-wiki/wiki/regions-Pimolisene)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region)
 
-**[Kabeira](/Tarnholm/ris-wiki/wiki/settlements-Kabeira), in [Phanaroia](/Tarnholm/ris-wiki/wiki/regions-Phanaroia)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region)
+**[Kabeira](/Tarnholm/ris-wiki/wiki/settlements-Kabeira), in [Phanaroia](/Tarnholm/ris-wiki/wiki/regions-Phanaroia)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Grape Orchards (Rural)](/Tarnholm/ris-wiki/wiki/buildings-wine_industry)
 
 **[Zela](/Tarnholm/ris-wiki/wiki/settlements-Zela), in [Zelitis](/Tarnholm/ris-wiki/wiki/regions-Zelitis)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Dependency, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region)
 
-**[Kimiata](/Tarnholm/ris-wiki/wiki/settlements-Kimiata), in [Kimiatene](/Tarnholm/ris-wiki/wiki/regions-Kimiatene)** — [Small Colony](/Tarnholm/ris-wiki/wiki/buildings-colony), [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Direct Rule, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region)
+**[Kimiata](/Tarnholm/ris-wiki/wiki/settlements-Kimiata), in [Kimiatene](/Tarnholm/ris-wiki/wiki/regions-Kimiatene)** — [Small Colony](/Tarnholm/ris-wiki/wiki/buildings-colony), [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Direct Rule, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Lumber Camp (Rural)](/Tarnholm/ris-wiki/wiki/buildings-timber_industry)
 
 </details>
 
@@ -79,7 +79,7 @@ Pontus begins with **6 settlements** and **11,650** people.
 | Unit | Requires |
 |---|---|
 | [Ballistas](/Tarnholm/ris-wiki/wiki/units-ballistas) | Government Building · not [Small School (Civic)](/Tarnholm/ris-wiki/wiki/buildings-academic) |
-| [Cappadocian General](/Tarnholm/ris-wiki/wiki/units-cappadocian_general) | Tier 2 Military Industrial Complex · not Pontus reforms 2 |
+| [Cappadocian General's Bodyguard](/Tarnholm/ris-wiki/wiki/units-cappadocian_general) | Tier 2 Military Industrial Complex · not Pontus reforms 2 |
 | [Freedmen Phalangites](/Tarnholm/ris-wiki/wiki/units-freedmen_phalangites) | Garrison Building or Tier 1 Military Industrial Complex · Pontus reforms 2 |
 | [Galato-Pontic Epibatai](/Tarnholm/ris-wiki/wiki/units-galato_pontic_epibatai) | Trade Port · Pontus reforms 1 |
 | [Pontic Imitation Legionaries](/Tarnholm/ris-wiki/wiki/units-imitation_legionaries) | Tier 2 Military Industrial Complex · Pontus reforms 3 |

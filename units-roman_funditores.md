@@ -11,25 +11,25 @@
 | | | Rank in roster |
 |---|---:|---|
 | Attack | 5 | `█·········` 0% |
-| Charge bonus | 1 | `█·········` 1% |
+| Charge bonus | 0 | `█·········` 0% |
 | Weapon | none | |
 | Armour | 1 | `█·········` 0% |
-| Defence skill | 11 | `█·········` 5% |
+| Defence skill | 10 | `█·········` 5% |
 | Shield | 0 | `█·········` 0% |
-| Morale | 4 | `█·········` 0% |
+| Morale | 5 | `█·········` 4% |
 | Discipline | low | |
 | Training | untrained | |
-| Recruitment cost | 841 dn | `█·········` 1% |
-| Upkeep per turn | 308 dn | `█·········` 7% |
+| Recruitment cost | 713 dn | `█·········` 0% |
+| Upkeep per turn | 261 dn | `█·········` 7% |
 | Turns to recruit | 2 |  |
 
 
-**In battle:** Can swim · Very good stamina
+**In battle:** Very good stamina
 
 <details>
-<summary>The full attribute list, as the unit file writes it (4)</summary>
+<summary>The full attribute list, as the unit file writes it (3)</summary>
 
-`sea_faring`, `can_swim`, `hide_forest`, `very_hardy`
+`sea_faring`, `hide_forest`, `very_hardy`
 
 The names above are the game's own wording for these flags. A flag the mod's text never
 puts into words is left as the file writes it rather than given a meaning it never states.
@@ -40,7 +40,7 @@ puts into words is left as the file writes it rather than given a meaning it nev
 
 A core roster unit for 5 factions, each able to raise it anywhere they hold the right building:
 
-[Italics](/Tarnholm/ris-wiki/wiki/factions-italics) · [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii) · [The House of Aemilii](/Tarnholm/ris-wiki/wiki/factions-non-playable) _(not playable)_ · [The House of Cornelii](/Tarnholm/ris-wiki/wiki/factions-non-playable) _(not playable)_ · [The Roman Senate](/Tarnholm/ris-wiki/wiki/factions-non-playable) _(not playable)_
+[Italics](/Tarnholm/ris-wiki/wiki/factions-italics) · [Roman Rebels `roman_rebels_1`](/Tarnholm/ris-wiki/wiki/factions-non-playable) _(not playable)_ · [Roman Rebels `roman_rebels_2`](/Tarnholm/ris-wiki/wiki/factions-non-playable) _(not playable)_ · [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii) · [The Roman Senate](/Tarnholm/ris-wiki/wiki/factions-non-playable) _(not playable)_
 
 A further 5 factions can raise it in the provinces below.
 

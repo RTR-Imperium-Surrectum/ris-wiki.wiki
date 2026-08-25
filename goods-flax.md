@@ -10,7 +10,7 @@
 |---|---|
 | Subtype | **Ordinary trade good** — no special engine handling; it works through trade and through what the mod conditions on it. |
 | Tier | **2** |
-| Trade value | **0** |
+| Trade value | **1** |
 | Groups | _none declared_ |
 
 ## What it does
@@ -32,11 +32,11 @@ The mod calls this good `flax` internally; that is the word the conditions on th
 **107** markers on the map, 193 in total quantity, across **107** regions.
 
 <details>
-<summary>Who holds those regions at the campaign start (40 factions)</summary>
+<summary>Who holds those regions at the campaign start (41 factions)</summary>
 
 | Faction | Regions |
 |---|---:|
-| Rebels | 34 |
+| Rebels | 33 |
 | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 13 |
 | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) | 12 |
 | [Antigonid Kingdom](/Tarnholm/ris-wiki/wiki/factions-antigonid) | 4 |
@@ -52,6 +52,7 @@ The mod calls this good `flax` internally; that is the word the conditions on th
 | [Cadurci](/Tarnholm/ris-wiki/wiki/factions-cadurci) | 1 |
 | [Carpetani](/Tarnholm/ris-wiki/wiki/factions-carpetani) | 1 |
 | [Cenomani](/Tarnholm/ris-wiki/wiki/factions-cenomani) | 1 |
+| [Chatti](/Tarnholm/ris-wiki/wiki/factions-chatti) | 1 |
 | [Chauci](/Tarnholm/ris-wiki/wiki/factions-chauci) | 1 |
 | [Eburones](/Tarnholm/ris-wiki/wiki/factions-eburones) | 1 |
 | [Elis](/Tarnholm/ris-wiki/wiki/factions-elis) | 1 |
@@ -174,7 +175,7 @@ The mod calls this good `flax` internally; that is the word the conditions on th
 | [Langobardia](/Tarnholm/ris-wiki/wiki/regions-Langobardia) | 1 | [Langobardi](/Tarnholm/ris-wiki/wiki/factions-langobardi) |
 | [Maiandros](/Tarnholm/ris-wiki/wiki/regions-Maiandros) | 1 | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) |
 | [Marsia Vetus](/Tarnholm/ris-wiki/wiki/regions-Marsia_Vetus) | 1 | Rebels |
-| [Marvingia Vetus](/Tarnholm/ris-wiki/wiki/regions-Marvingia_Vetus) | 1 | Rebels |
+| [Marvingia Vetus](/Tarnholm/ris-wiki/wiki/regions-Marvingia_Vetus) | 1 | [Chatti](/Tarnholm/ris-wiki/wiki/factions-chatti) |
 | [Mugilonia-Sibinia](/Tarnholm/ris-wiki/wiki/regions-Mugilonia-Sibinia) | 1 | Rebels |
 | [Napa](/Tarnholm/ris-wiki/wiki/regions-Napa) | 1 | Rebels |
 | [Oretania Meridionalis](/Tarnholm/ris-wiki/wiki/regions-Oretania_Meridionalis) | 1 | [Oretani](/Tarnholm/ris-wiki/wiki/factions-oretani) |

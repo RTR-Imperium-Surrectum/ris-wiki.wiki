@@ -10,7 +10,7 @@
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/garamantes.png" alt="Garamantes" width="120" height="120" style="vertical-align:middle">
 
-**[Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/libyan.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Libyan](/Tarnholm/ris-wiki/wiki/religions-libyan) · **3** settlements · capital **Garama** · **7,000** people · **2** characters · **12** faction units · **432** regional
+**[Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/libyan.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Libyan](/Tarnholm/ris-wiki/wiki/religions-libyan) · **3** settlements · capital **Garama** · **7,900** people · **2** characters · **12** faction units · **432** regional
 
 </div>
 
@@ -22,22 +22,22 @@
 
 ## Starting settlements
 
-Garamantes begins with **3 settlements** and **7,000** people.
+Garamantes begins with **3 settlements** and **7,900** people.
 
 | Settlement | Region | Size | Population | Already built |
 |---|---|---|---:|---|
-| [Garama](/Tarnholm/ris-wiki/wiki/settlements-Garama) **(capital)** | [Garamantia](/Tarnholm/ris-wiki/wiki/regions-Garamantia) | large town | 4,000 | 10 buildings |
-| [Bedirum](/Tarnholm/ris-wiki/wiki/settlements-Bedirum) | [Garamantia Occidentalis](/Tarnholm/ris-wiki/wiki/regions-Garamantia_Occidentalis) | town | 1,500 | 3 buildings |
-| [Sabae](/Tarnholm/ris-wiki/wiki/settlements-Sabae) | [Garamantia Orientalis](/Tarnholm/ris-wiki/wiki/regions-Garamantia_Orientalis) | town | 1,500 | 3 buildings |
+| [Garama](/Tarnholm/ris-wiki/wiki/settlements-Garama) **(capital)** | [Garamantia](/Tarnholm/ris-wiki/wiki/regions-Garamantia) | large town | 3,300 | 9 buildings |
+| [Bedirum](/Tarnholm/ris-wiki/wiki/settlements-Bedirum) | [Garamantia Occidentalis](/Tarnholm/ris-wiki/wiki/regions-Garamantia_Occidentalis) | town | 2,200 | 6 buildings |
+| [Sabae](/Tarnholm/ris-wiki/wiki/settlements-Sabae) | [Garamantia Orientalis](/Tarnholm/ris-wiki/wiki/regions-Garamantia_Orientalis) | town | 2,400 | 4 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Garama](/Tarnholm/ris-wiki/wiki/settlements-Garama), in [Garamantia](/Tarnholm/ris-wiki/wiki/regions-Garamantia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Horse Trainer (Rural)](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Qanat Well (Crops)](/Tarnholm/ris-wiki/wiki/buildings-qanat_farming), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Garama](/Tarnholm/ris-wiki/wiki/settlements-Garama), in [Garamantia](/Tarnholm/ris-wiki/wiki/regions-Garamantia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Qanat Network (Crops)](/Tarnholm/ris-wiki/wiki/buildings-qanat_farming), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Horse Trainer (Rural)](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer)
 
-**[Bedirum](/Tarnholm/ris-wiki/wiki/settlements-Bedirum), in [Garamantia Occidentalis](/Tarnholm/ris-wiki/wiki/regions-Garamantia_Occidentalis)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region)
+**[Bedirum](/Tarnholm/ris-wiki/wiki/settlements-Bedirum), in [Garamantia Occidentalis](/Tarnholm/ris-wiki/wiki/regions-Garamantia_Occidentalis)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Nomad Communal Herding (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-nomadic_pastoralism), [Hunting Grounds (Rural)](/Tarnholm/ris-wiki/wiki/buildings-hunters)
 
-**[Sabae](/Tarnholm/ris-wiki/wiki/settlements-Sabae), in [Garamantia Orientalis](/Tarnholm/ris-wiki/wiki/regions-Garamantia_Orientalis)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region)
+**[Sabae](/Tarnholm/ris-wiki/wiki/settlements-Sabae), in [Garamantia Orientalis](/Tarnholm/ris-wiki/wiki/regions-Garamantia_Orientalis)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Nomad Communal Herding (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-nomadic_pastoralism)
 
 </details>
 

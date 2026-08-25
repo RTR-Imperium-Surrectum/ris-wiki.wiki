@@ -17,7 +17,7 @@ The settlement of the region of **[Turdetania Occidentalis](/Tarnholm/ris-wiki/w
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/eastern__roads.png" alt="" width="32"> | [hinterland roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads) | [**Roads**](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__basin_irrigation.png" alt="" width="32"> | [irrigated farming](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming) | [**Basin Irrigation (Crops)**](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/carthaginian__market.png" alt="" width="32"> | [market](/Tarnholm/ris-wiki/wiki/buildings-market) | [**Local Market**](/Tarnholm/ris-wiki/wiki/buildings-market) |
-|  | [mines](/Tarnholm/ris-wiki/wiki/buildings-mines) | [**Mines (Industry)**](/Tarnholm/ris-wiki/wiki/buildings-mines) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/eastern__mines.png" alt="" width="32"> | [mines](/Tarnholm/ris-wiki/wiki/buildings-mines) | [**Mines (Industry)**](/Tarnholm/ris-wiki/wiki/buildings-mines) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/carthaginian__port.png" alt="" width="32"> | [port buildings](/Tarnholm/ris-wiki/wiki/buildings-port_buildings) | [**Trade Port**](/Tarnholm/ris-wiki/wiki/buildings-port_buildings) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__olive_1.png" alt="" width="32"> | [olive cultivation](/Tarnholm/ris-wiki/wiki/buildings-olive_cultivation) | [**Olive Grove (Rural)**](/Tarnholm/ris-wiki/wiki/buildings-olive_cultivation) |
 

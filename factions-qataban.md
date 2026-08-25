@@ -10,7 +10,7 @@
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/qataban.png" alt="Qataban" width="120" height="120" style="vertical-align:middle">
 
-**[Arab](/Tarnholm/ris-wiki/wiki/cultures-arab)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/arab.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Arab](/Tarnholm/ris-wiki/wiki/religions-arab) · **3** settlements · capital **Tamna** · **4,850** people · **2** characters · **20** faction units · **430** regional
+**[Arab](/Tarnholm/ris-wiki/wiki/cultures-arab)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/arab.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Arab](/Tarnholm/ris-wiki/wiki/religions-arab) · **3** settlements · capital **Tamna** · **7,000** people · **2** characters · **20** faction units · **430** regional
 
 </div>
 
@@ -22,22 +22,22 @@
 
 ## Starting settlements
 
-Qataban begins with **3 settlements** and **4,850** people.
+Qataban begins with **3 settlements** and **7,000** people.
 
 | Settlement | Region | Size | Population | Already built |
 |---|---|---|---:|---|
-| [Tamna](/Tarnholm/ris-wiki/wiki/settlements-Tamna) **(capital)** | [Kattabaneia](/Tarnholm/ris-wiki/wiki/regions-Kattabaneia) | large town | 1,850 | 12 buildings |
-| [Karipeta](/Tarnholm/ris-wiki/wiki/settlements-Karipeta) | [Haribut](/Tarnholm/ris-wiki/wiki/regions-Haribut) | town | 1,500 | 3 buildings |
-| [Mariama](/Tarnholm/ris-wiki/wiki/settlements-Mariama) | [Marda](/Tarnholm/ris-wiki/wiki/regions-Marda) | town | 1,500 | 5 buildings |
+| [Tamna](/Tarnholm/ris-wiki/wiki/settlements-Tamna) **(capital)** | [Kattabaneia](/Tarnholm/ris-wiki/wiki/regions-Kattabaneia) | large town | 3,300 | 11 buildings |
+| [Karipeta](/Tarnholm/ris-wiki/wiki/settlements-Karipeta) | [Haribut](/Tarnholm/ris-wiki/wiki/regions-Haribut) | town | 1,900 | 4 buildings |
+| [Mariama](/Tarnholm/ris-wiki/wiki/settlements-Mariama) | [Marda](/Tarnholm/ris-wiki/wiki/regions-Marda) | town | 1,800 | 5 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Tamna](/Tarnholm/ris-wiki/wiki/settlements-Tamna), in [Kattabaneia](/Tarnholm/ris-wiki/wiki/regions-Kattabaneia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Healer (Healing)](/Tarnholm/ris-wiki/wiki/buildings-hospitals), [Incense Resin Collectors (Urban)](/Tarnholm/ris-wiki/wiki/buildings-incense_trader), [Irrigation Ditches (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Tar Gatherer (Industry)](/Tarnholm/ris-wiki/wiki/buildings-pitch_gathering), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Tamna](/Tarnholm/ris-wiki/wiki/settlements-Tamna), in [Kattabaneia](/Tarnholm/ris-wiki/wiki/regions-Kattabaneia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Healer (Healing)](/Tarnholm/ris-wiki/wiki/buildings-hospitals), [Irrigation Ditches (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Tar Gatherer (Industry)](/Tarnholm/ris-wiki/wiki/buildings-pitch_gathering), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Incense Resin Collectors (Urban)](/Tarnholm/ris-wiki/wiki/buildings-incense_trader)
 
-**[Karipeta](/Tarnholm/ris-wiki/wiki/settlements-Karipeta), in [Haribut](/Tarnholm/ris-wiki/wiki/regions-Haribut)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region)
+**[Karipeta](/Tarnholm/ris-wiki/wiki/settlements-Karipeta), in [Haribut](/Tarnholm/ris-wiki/wiki/regions-Haribut)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market)
 
-**[Mariama](/Tarnholm/ris-wiki/wiki/settlements-Mariama), in [Marda](/Tarnholm/ris-wiki/wiki/regions-Marda)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Beekepers (Rural)](/Tarnholm/ris-wiki/wiki/buildings-honey_industry), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market)
+**[Mariama](/Tarnholm/ris-wiki/wiki/settlements-Mariama), in [Marda](/Tarnholm/ris-wiki/wiki/regions-Marda)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Beekepers (Rural)](/Tarnholm/ris-wiki/wiki/buildings-honey_industry)
 
 </details>
 

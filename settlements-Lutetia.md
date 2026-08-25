@@ -17,7 +17,7 @@ The settlement of the region of **[Parisia](/Tarnholm/ris-wiki/wiki/regions-Pari
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/libyan__region_base.png" alt="" width="32"> | [hinterland region](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [**Region Information Scroll**](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/eastern__roads.png" alt="" width="32"> | [hinterland roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads) | [**Roads**](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/eastern__trader.png" alt="" width="32"> | [market](/Tarnholm/ris-wiki/wiki/buildings-market) | [**Local Barter**](/Tarnholm/ris-wiki/wiki/buildings-market) |
-|  | [rainfed farming](/Tarnholm/ris-wiki/wiki/buildings-rainfed_farming) | [**Contour Furrows (Crops)**](/Tarnholm/ris-wiki/wiki/buildings-rainfed_farming) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__contour_furrows.png" alt="" width="32"> | [rainfed farming](/Tarnholm/ris-wiki/wiki/buildings-rainfed_farming) | [**Contour Furrows (Crops)**](/Tarnholm/ris-wiki/wiki/buildings-rainfed_farming) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__stone_1.png" alt="" width="32"> | [stone quarry](/Tarnholm/ris-wiki/wiki/buildings-stone_quarry) | [**Stone Quarry (Industry)**](/Tarnholm/ris-wiki/wiki/buildings-stone_quarry) |
 
 ## What can be recruited here

@@ -22,7 +22,7 @@ The settlement of the region of **[Boia](/Tarnholm/ris-wiki/wiki/regions-Boia)**
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/barbarian__mic_2.png" alt="" width="32"> | [military industrial complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) | [**Basic Armoury**](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/barbarian__temple.png" alt="" width="32"> | [temples standard](/Tarnholm/ris-wiki/wiki/buildings-temples_standard) | [**Temple**](/Tarnholm/ris-wiki/wiki/buildings-temples_standard) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/barbarian__blacksmith.png" alt="" width="32"> | [smith](/Tarnholm/ris-wiki/wiki/buildings-smith) | [**Blacksmith (Industry)**](/Tarnholm/ris-wiki/wiki/buildings-smith) |
-|  | [grain industry](/Tarnholm/ris-wiki/wiki/buildings-grain_industry) | [**Brewing Quarter (Urban)**](/Tarnholm/ris-wiki/wiki/buildings-grain_industry) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__brewery.png" alt="" width="32"> | [grain industry](/Tarnholm/ris-wiki/wiki/buildings-grain_industry) | [**Brewing Quarter (Urban)**](/Tarnholm/ris-wiki/wiki/buildings-grain_industry) |
 
 ## What can be recruited here
 

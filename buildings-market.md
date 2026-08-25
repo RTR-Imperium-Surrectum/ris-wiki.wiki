@@ -44,7 +44,16 @@ _Wording varies by culture: 9 versions of this description exist in the game fil
 
 **What it does**
 
-- +1 trade income
+- +3 taxable income
+
+<details>
+<summary>Show 3 effects that apply only in the circumstances shown</summary>
+
+- +2 trade income — only when `port`
+- +6 trade income — only when `not port and not hidden_resource inland_trade_centre`
+- +8 trade income — only when `not port and hidden_resource inland_trade_centre`
+
+</details>
 
 ## Local Market
 
@@ -70,13 +79,16 @@ _Wording varies by culture: 3 versions of this description exist in the game fil
 **What it does**
 
 - +1 public order (happiness)
-- +2 trade income
+- +3 taxable income
 - up to 1 Assassin can be recruited in this settlement
 - up to 1 Spy can be recruited in this settlement
 
 <details>
-<summary>Show 1 effect that apply only in the circumstances shown</summary>
+<summary>Show 4 effects that apply only in the circumstances shown</summary>
 
+- +3 trade income — only when `port`
+- +9 trade income — only when `not port and not hidden_resource inland_trade_centre`
+- +12 trade income — only when `not port and hidden_resource inland_trade_centre`
 - allows recruiting Spies — only when `requires_gov`
 
 </details>
@@ -103,14 +115,17 @@ _Wording varies by culture: 6 versions of this description exist in the game fil
 **What it does**
 
 - +1 public order (happiness)
-- +3 trade income
+- +4 taxable income
 - +1 population growth
 - up to 1 Assassin can be recruited in this settlement
 - up to 2 Spies can be recruited in this settlement
 
 <details>
-<summary>Show 2 effects that apply only in the circumstances shown</summary>
+<summary>Show 5 effects that apply only in the circumstances shown</summary>
 
+- +4 trade income — only when `port`
+- +12 trade income — only when `not port and not hidden_resource inland_trade_centre`
+- +16 trade income — only when `not port and hidden_resource inland_trade_centre`
 - allows recruiting Spies — only when `requires_gov`
 - allows recruiting Assassins — only when `requires_gov`
 
@@ -136,14 +151,17 @@ _Wording varies by culture: 5 versions of this description exist in the game fil
 **What it does**
 
 - +2 public order (happiness)
-- +4 trade income
+- +5 taxable income
 - +1 population growth
 - up to 1 Assassin can be recruited in this settlement
 - up to 2 Spies can be recruited in this settlement
 
 <details>
-<summary>Show 2 effects that apply only in the circumstances shown</summary>
+<summary>Show 5 effects that apply only in the circumstances shown</summary>
 
+- +5 trade income — only when `port`
+- +15 trade income — only when `not port and not hidden_resource inland_trade_centre`
+- +20 trade income — only when `not port and hidden_resource inland_trade_centre`
 - allows recruiting Spies — only when `requires_gov`
 - allows recruiting Assassins — only when `requires_gov`
 
@@ -157,7 +175,7 @@ The Great Forum is the commercial hub of many provinces, a place where the great
 
 The merchants control all trade within a region, bringing in riches and exotic goods in the process. They supply luxuries to guarantee the goodwill of the political class; that trade is taxed (to the hilt, if need be) as well is just another part of the cost of doing business.
 
-_Wording varies by culture: 3 versions of this description exist in the game files._
+_Wording varies by culture: 4 versions of this description exist in the game files._
 
 | | |
 |---|---|
@@ -168,14 +186,17 @@ _Wording varies by culture: 3 versions of this description exist in the game fil
 **What it does**
 
 - +3 public order (happiness)
-- +5 trade income
+- +5 taxable income
 - +1 population growth
 - up to 2 Spies can be recruited in this settlement
 - up to 1 Assassin can be recruited in this settlement
 
 <details>
-<summary>Show 2 effects that apply only in the circumstances shown</summary>
+<summary>Show 5 effects that apply only in the circumstances shown</summary>
 
+- +6 trade income — only when `port`
+- +18 trade income — only when `not port and not hidden_resource inland_trade_centre`
+- +24 trade income — only when `not port and hidden_resource inland_trade_centre`
 - allows recruiting Spies — only when `requires_gov`
 - allows recruiting Assassins — only when `requires_gov`
 

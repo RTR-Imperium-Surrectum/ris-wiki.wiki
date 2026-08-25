@@ -10,7 +10,7 @@
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/taurisci.png" alt="Taurisci" width="120" height="120" style="vertical-align:middle">
 
-**[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) · **5** settlements · capital **Poetovio** · **9,600** people · **2** characters · **19** faction units · **429** regional
+**[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) · **5** settlements · capital **Poetovio** · **11,700** people · **2** characters · **19** faction units · **429** regional
 
 </div>
 
@@ -22,20 +22,20 @@
 
 ## Starting settlements
 
-Taurisci begins with **5 settlements** and **9,600** people.
+Taurisci begins with **5 settlements** and **11,700** people.
 
 | Settlement | Region | Size | Population | Already built |
 |---|---|---|---:|---|
-| [Poetovio](/Tarnholm/ris-wiki/wiki/settlements-Poetovio) **(capital)** | [Tauriscia](/Tarnholm/ris-wiki/wiki/regions-Tauriscia) | large town | 3,500 | 10 buildings |
-| [Acervo](/Tarnholm/ris-wiki/wiki/settlements-Acervo) | [Tauriscia Occidentalis](/Tarnholm/ris-wiki/wiki/regions-Tauriscia_Occidentalis) | town | 1,500 | 3 buildings |
-| [Nauportos](/Tarnholm/ris-wiki/wiki/settlements-Nauportos) | [Tauriscia Meridionalis](/Tarnholm/ris-wiki/wiki/regions-Tauriscia_Meridionalis) | town | 1,600 | 3 buildings |
-| [Ara Bona](/Tarnholm/ris-wiki/wiki/settlements-Ara_Bona) | [Tauriscia Orientalis](/Tarnholm/ris-wiki/wiki/regions-Tauriscia_Orientalis) | town | 1,500 | 3 buildings |
-| [Tauriscium](/Tarnholm/ris-wiki/wiki/settlements-Tauriscium) | [Tauriscia Centralis](/Tarnholm/ris-wiki/wiki/regions-Tauriscia_Centralis) | town | 1,500 | 3 buildings |
+| [Poetovio](/Tarnholm/ris-wiki/wiki/settlements-Poetovio) **(capital)** | [Tauriscia](/Tarnholm/ris-wiki/wiki/regions-Tauriscia) | large town | 3,600 | 12 buildings |
+| [Acervo](/Tarnholm/ris-wiki/wiki/settlements-Acervo) | [Tauriscia Occidentalis](/Tarnholm/ris-wiki/wiki/regions-Tauriscia_Occidentalis) | town | 2,000 | 3 buildings |
+| [Nauportos](/Tarnholm/ris-wiki/wiki/settlements-Nauportos) | [Tauriscia Meridionalis](/Tarnholm/ris-wiki/wiki/regions-Tauriscia_Meridionalis) | town | 2,100 | 3 buildings |
+| [Ara Bona](/Tarnholm/ris-wiki/wiki/settlements-Ara_Bona) | [Tauriscia Orientalis](/Tarnholm/ris-wiki/wiki/regions-Tauriscia_Orientalis) | town | 2,200 | 3 buildings |
+| [Tauriscium](/Tarnholm/ris-wiki/wiki/settlements-Tauriscium) | [Tauriscia Centralis](/Tarnholm/ris-wiki/wiki/regions-Tauriscia_Centralis) | town | 1,800 | 3 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Poetovio](/Tarnholm/ris-wiki/wiki/settlements-Poetovio), in [Tauriscia](/Tarnholm/ris-wiki/wiki/regions-Tauriscia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Slash and Burn (Crops)](/Tarnholm/ris-wiki/wiki/buildings-shifting_cultivation), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Poetovio](/Tarnholm/ris-wiki/wiki/settlements-Poetovio), in [Tauriscia](/Tarnholm/ris-wiki/wiki/regions-Tauriscia)** — [Small Treasury](/Tarnholm/ris-wiki/wiki/buildings-capital_treasury), [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Slash and Burn (Crops)](/Tarnholm/ris-wiki/wiki/buildings-shifting_cultivation), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Weavery (Urban)](/Tarnholm/ris-wiki/wiki/buildings-textiles_production)
 
 **[Acervo](/Tarnholm/ris-wiki/wiki/settlements-Acervo), in [Tauriscia Occidentalis](/Tarnholm/ris-wiki/wiki/regions-Tauriscia_Occidentalis)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region)
 

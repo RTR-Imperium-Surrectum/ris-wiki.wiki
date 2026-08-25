@@ -10,7 +10,7 @@
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/dumnonii.png" alt="Dumnonii" width="120" height="120" style="vertical-align:middle">
 
-**[Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) · **3** settlements · capital **Castrum Dumnoniorum** · **4,600** people · **2** characters · **13** faction units · **435** regional
+**[Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) · **3** settlements · capital **Castrum Dumnoniorum** · **5,900** people · **2** characters · **13** faction units · **435** regional
 
 </div>
 
@@ -22,22 +22,22 @@
 
 ## Starting settlements
 
-Dumnonii begins with **3 settlements** and **4,600** people.
+Dumnonii begins with **3 settlements** and **5,900** people.
 
 | Settlement | Region | Size | Population | Already built |
 |---|---|---|---:|---|
-| [Castrum Dumnoniorum](/Tarnholm/ris-wiki/wiki/settlements-Castrum_Dumnoniorum) **(capital)** | [Dumnonia](/Tarnholm/ris-wiki/wiki/regions-Dumnonia) | large town | 1,400 | 11 buildings |
-| [Oppidum Dumnoniorum](/Tarnholm/ris-wiki/wiki/settlements-Oppidum_Dumnoniorum) | [Dumnonia Occidentalis](/Tarnholm/ris-wiki/wiki/regions-Dumnonia_Occidentalis) | large town | 2,200 | 10 buildings |
-| [Dumnonium](/Tarnholm/ris-wiki/wiki/settlements-Dumnonium) | [Dumnonia Meridionalis](/Tarnholm/ris-wiki/wiki/regions-Dumnonia_Meridionalis) | town | 1,000 | 4 buildings |
+| [Castrum Dumnoniorum](/Tarnholm/ris-wiki/wiki/settlements-Castrum_Dumnoniorum) **(capital)** | [Dumnonia](/Tarnholm/ris-wiki/wiki/regions-Dumnonia) | large town | 1,800 | 11 buildings |
+| [Oppidum Dumnoniorum](/Tarnholm/ris-wiki/wiki/settlements-Oppidum_Dumnoniorum) | [Dumnonia Occidentalis](/Tarnholm/ris-wiki/wiki/regions-Dumnonia_Occidentalis) | large town | 2,200 | 11 buildings |
+| [Dumnonium](/Tarnholm/ris-wiki/wiki/settlements-Dumnonium) | [Dumnonia Meridionalis](/Tarnholm/ris-wiki/wiki/regions-Dumnonia_Meridionalis) | town | 1,900 | 6 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
 **[Castrum Dumnoniorum](/Tarnholm/ris-wiki/wiki/settlements-Castrum_Dumnoniorum), in [Dumnonia](/Tarnholm/ris-wiki/wiki/regions-Dumnonia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Slope Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
 
-**[Oppidum Dumnoniorum](/Tarnholm/ris-wiki/wiki/settlements-Oppidum_Dumnoniorum), in [Dumnonia Occidentalis](/Tarnholm/ris-wiki/wiki/regions-Dumnonia_Occidentalis)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Training Grounds](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Open Field Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-sedentary_animal_husbandry), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Oppidum Dumnoniorum](/Tarnholm/ris-wiki/wiki/settlements-Oppidum_Dumnoniorum), in [Dumnonia Occidentalis](/Tarnholm/ris-wiki/wiki/regions-Dumnonia_Occidentalis)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Training Grounds](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Mines (Industry)](/Tarnholm/ris-wiki/wiki/buildings-mines), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Open Field Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-sedentary_animal_husbandry), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
 
-**[Dumnonium](/Tarnholm/ris-wiki/wiki/settlements-Dumnonium), in [Dumnonia Meridionalis](/Tarnholm/ris-wiki/wiki/regions-Dumnonia_Meridionalis)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings)
+**[Dumnonium](/Tarnholm/ris-wiki/wiki/settlements-Dumnonium), in [Dumnonia Meridionalis](/Tarnholm/ris-wiki/wiki/regions-Dumnonia_Meridionalis)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Hunting Grounds (Rural)](/Tarnholm/ris-wiki/wiki/buildings-hunters)
 
 </details>
 

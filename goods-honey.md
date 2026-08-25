@@ -33,11 +33,11 @@ The mod calls this good `honey` internally; that is the word the conditions on t
 **117** markers on the map, 192 in total quantity, across **117** regions.
 
 <details>
-<summary>Who holds those regions at the campaign start (45 factions)</summary>
+<summary>Who holds those regions at the campaign start (46 factions)</summary>
 
 | Faction | Regions |
 |---|---:|
-| Rebels | 49 |
+| Rebels | 48 |
 | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 10 |
 | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) | 7 |
 | [Carthage](/Tarnholm/ris-wiki/wiki/factions-carthage) | 4 |
@@ -53,6 +53,7 @@ The mod calls this good `honey` internally; that is the word the conditions on t
 | [Bessi](/Tarnholm/ris-wiki/wiki/factions-bessi) | 1 |
 | [Boii](/Tarnholm/ris-wiki/wiki/factions-boii) | 1 |
 | [Brigantes](/Tarnholm/ris-wiki/wiki/factions-brigantes) | 1 |
+| [Chatti](/Tarnholm/ris-wiki/wiki/factions-chatti) | 1 |
 | [Chersonesus](/Tarnholm/ris-wiki/wiki/factions-chersonesus) | 1 |
 | [Cimbri](/Tarnholm/ris-wiki/wiki/factions-cimbri) | 1 |
 | [Colchians](/Tarnholm/ris-wiki/wiki/factions-colchians) | 1 |
@@ -131,7 +132,7 @@ The mod calls this good `honey` internally; that is the word the conditions on t
 | [Lesbos](/Tarnholm/ris-wiki/wiki/regions-Lesbos) | 2 | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) |
 | [Lingonia](/Tarnholm/ris-wiki/wiki/regions-Lingonia) | 2 | Rebels |
 | [Mapharitis](/Tarnholm/ris-wiki/wiki/regions-Mapharitis) | 2 | Rebels |
-| [Marvingia Vetus](/Tarnholm/ris-wiki/wiki/regions-Marvingia_Vetus) | 2 | Rebels |
+| [Marvingia Vetus](/Tarnholm/ris-wiki/wiki/regions-Marvingia_Vetus) | 2 | [Chatti](/Tarnholm/ris-wiki/wiki/factions-chatti) |
 | [Megale Chersonesos](/Tarnholm/ris-wiki/wiki/regions-Megale_Chersonesos) | 2 | [Royal Scythians](/Tarnholm/ris-wiki/wiki/factions-royal_scythians) |
 | [Notios Rhodos](/Tarnholm/ris-wiki/wiki/regions-Notios_Rhodos) | 2 | [Rhodes](/Tarnholm/ris-wiki/wiki/factions-rhodes) |
 | [Ocheia](/Tarnholm/ris-wiki/wiki/regions-Ocheia) | 2 | [Antigonid Kingdom](/Tarnholm/ris-wiki/wiki/factions-antigonid) |

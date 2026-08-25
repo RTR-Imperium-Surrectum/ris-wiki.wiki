@@ -10,7 +10,7 @@
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/celtici.png" alt="Celtici" width="120" height="120" style="vertical-align:middle">
 
-**[Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) · **2** settlements · capital **Ebora** · **3,000** people · **2** characters · **15** faction units · **431** regional
+**[Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) · **2** settlements · capital **Ebora** · **4,800** people · **2** characters · **15** faction units · **431** regional
 
 </div>
 
@@ -22,17 +22,17 @@
 
 ## Starting settlements
 
-Celtici begins with **2 settlements** and **3,000** people.
+Celtici begins with **2 settlements** and **4,800** people.
 
 | Settlement | Region | Size | Population | Already built |
 |---|---|---|---:|---|
-| [Ebora](/Tarnholm/ris-wiki/wiki/settlements-Ebora) **(capital)** | [Celticia](/Tarnholm/ris-wiki/wiki/regions-Celticia) | large town | 1,500 | 11 buildings |
-| [Nertobriga Celticorum](/Tarnholm/ris-wiki/wiki/settlements-Nertobriga_Celticorum) | [Celticia Orientalis](/Tarnholm/ris-wiki/wiki/regions-Celticia_Orientalis) | town | 1,500 | 3 buildings |
+| [Ebora](/Tarnholm/ris-wiki/wiki/settlements-Ebora) **(capital)** | [Celticia](/Tarnholm/ris-wiki/wiki/regions-Celticia) | large town | 2,600 | 12 buildings |
+| [Nertobriga Celticorum](/Tarnholm/ris-wiki/wiki/settlements-Nertobriga_Celticorum) | [Celticia Orientalis](/Tarnholm/ris-wiki/wiki/regions-Celticia_Orientalis) | town | 2,200 | 3 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Ebora](/Tarnholm/ris-wiki/wiki/settlements-Ebora), in [Celticia](/Tarnholm/ris-wiki/wiki/regions-Celticia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Irrigation Ditches (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Marble Pit (Industry)](/Tarnholm/ris-wiki/wiki/buildings-marble_production), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Ebora](/Tarnholm/ris-wiki/wiki/settlements-Ebora), in [Celticia](/Tarnholm/ris-wiki/wiki/regions-Celticia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Irrigation Ditches (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Marble Pit (Industry)](/Tarnholm/ris-wiki/wiki/buildings-marble_production), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Dyes Collectors (Urban)](/Tarnholm/ris-wiki/wiki/buildings-dyes_production)
 
 **[Nertobriga Celticorum](/Tarnholm/ris-wiki/wiki/settlements-Nertobriga_Celticorum), in [Celticia Orientalis](/Tarnholm/ris-wiki/wiki/regions-Celticia_Orientalis)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region)
 

@@ -10,7 +10,7 @@
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/boeotia.png" alt="Boeotians" width="120" height="120" style="vertical-align:middle">
 
-**[Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/aeolian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Aeolian](/Tarnholm/ris-wiki/wiki/religions-aeolian) · **3** settlements · capital **Orchomenos** · **8,000** people · **4** characters · **17** faction units · **432** regional
+**[Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/aeolian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Aeolian](/Tarnholm/ris-wiki/wiki/religions-aeolian) · **3** settlements · capital **Orchomenos** · **8,700** people · **4** characters · **17** faction units · **432** regional
 
 </div>
 
@@ -38,20 +38,20 @@
 
 ## Starting settlements
 
-Boeotians begins with **3 settlements** and **8,000** people.
+Boeotians begins with **3 settlements** and **8,700** people.
 
 | Settlement | Region | Size | Population | Already built |
 |---|---|---|---:|---|
-| [Orchomenos](/Tarnholm/ris-wiki/wiki/settlements-Orchomenos) **(capital)** | [Boiotia](/Tarnholm/ris-wiki/wiki/regions-Boiotia) | large town | 3,500 | 12 buildings |
+| [Orchomenos](/Tarnholm/ris-wiki/wiki/settlements-Orchomenos) **(capital)** | [Boiotia](/Tarnholm/ris-wiki/wiki/regions-Boiotia) | large town | 3,800 | 13 buildings |
 | [Tanagra](/Tarnholm/ris-wiki/wiki/settlements-Tanagra) | [Poimandris](/Tarnholm/ris-wiki/wiki/regions-Poimandris) | large town | 3,300 | 12 buildings |
-| [Thebes](/Tarnholm/ris-wiki/wiki/settlements-Thebes) | [Thebai](/Tarnholm/ris-wiki/wiki/regions-Thebai) | town | 1,200 | 3 buildings |
+| [Thebes](/Tarnholm/ris-wiki/wiki/settlements-Thebes) | [Thebai](/Tarnholm/ris-wiki/wiki/regions-Thebai) | town | 1,600 | 3 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Orchomenos](/Tarnholm/ris-wiki/wiki/settlements-Orchomenos), in [Boiotia](/Tarnholm/ris-wiki/wiki/regions-Boiotia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), [Small Granary (Food trade)](/Tarnholm/ris-wiki/wiki/buildings-food_storage), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Irrigation Ditches (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Odeon (Leisure)](/Tarnholm/ris-wiki/wiki/buildings-theatres), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Orchomenos](/Tarnholm/ris-wiki/wiki/settlements-Orchomenos), in [Boiotia](/Tarnholm/ris-wiki/wiki/regions-Boiotia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), [Small Granary (Food trade)](/Tarnholm/ris-wiki/wiki/buildings-food_storage), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Basin Irrigation (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Odeon (Leisure)](/Tarnholm/ris-wiki/wiki/buildings-theatres), [Tannery (Urban)](/Tarnholm/ris-wiki/wiki/buildings-hides_industry)
 
-**[Tanagra](/Tarnholm/ris-wiki/wiki/settlements-Tanagra), in [Poimandris](/Tarnholm/ris-wiki/wiki/regions-Poimandris)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Irrigation Ditches (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Training Grounds](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Grape Orchards (Rural)](/Tarnholm/ris-wiki/wiki/buildings-wine_industry), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Tanagra](/Tarnholm/ris-wiki/wiki/settlements-Tanagra), in [Poimandris](/Tarnholm/ris-wiki/wiki/regions-Poimandris)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Irrigation Ditches (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Training Grounds](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Grape Orchards (Rural)](/Tarnholm/ris-wiki/wiki/buildings-wine_industry)
 
 **[Thebes](/Tarnholm/ris-wiki/wiki/settlements-Thebes), in [Thebai](/Tarnholm/ris-wiki/wiki/regions-Thebai)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region)
 

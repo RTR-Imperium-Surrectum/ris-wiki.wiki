@@ -10,7 +10,7 @@
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/saba.png" alt="Saba" width="120" height="120" style="vertical-align:middle">
 
-**[Arab](/Tarnholm/ris-wiki/wiki/cultures-arab)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/arab.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Arab](/Tarnholm/ris-wiki/wiki/religions-arab) · **6** settlements · capital **Marib** · **11,000** people · **3** characters · **20** faction units · **430** regional
+**[Arab](/Tarnholm/ris-wiki/wiki/cultures-arab)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/arab.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Arab](/Tarnholm/ris-wiki/wiki/religions-arab) · **6** settlements · capital **Marib** · **15,400** people · **3** characters · **20** faction units · **430** regional
 
 </div>
 
@@ -36,31 +36,31 @@
 
 ## Starting settlements
 
-Saba begins with **6 settlements** and **11,000** people.
+Saba begins with **6 settlements** and **15,400** people.
 
 | Settlement | Region | Size | Population | Already built |
 |---|---|---|---:|---|
-| [Marib](/Tarnholm/ris-wiki/wiki/settlements-Marib) **(capital)** | [Sabaia](/Tarnholm/ris-wiki/wiki/regions-Sabaia) | city | 3,500 | 12 buildings |
-| [Marasdou](/Tarnholm/ris-wiki/wiki/settlements-Marasdou) | [Ssirwakh](/Tarnholm/ris-wiki/wiki/regions-Ssirwakh) | town | 1,500 | 3 buildings |
-| [Athloula](/Tarnholm/ris-wiki/wiki/settlements-Athloula) | [Yathil](/Tarnholm/ris-wiki/wiki/regions-Yathil) | town | 1,500 | 3 buildings |
-| [Menambis](/Tarnholm/ris-wiki/wiki/settlements-Menambis) | [Manahiytim](/Tarnholm/ris-wiki/wiki/regions-Manahiytim) | town | 1,500 | 3 buildings |
-| [Sakatia](/Tarnholm/ris-wiki/wiki/settlements-Sakatia) | [Elisaria](/Tarnholm/ris-wiki/wiki/regions-Elisaria) | town | 1,500 | 5 buildings |
-| [Sabai](/Tarnholm/ris-wiki/wiki/settlements-Sabai) | [Sabaike Aithiopia](/Tarnholm/ris-wiki/wiki/regions-Sabaike_Aithiopia) | town | 1,500 | 5 buildings |
+| [Marib](/Tarnholm/ris-wiki/wiki/settlements-Marib) **(capital)** | [Sabaia](/Tarnholm/ris-wiki/wiki/regions-Sabaia) | city | 5,800 | 13 buildings |
+| [Marasdou](/Tarnholm/ris-wiki/wiki/settlements-Marasdou) | [Swirwakh](/Tarnholm/ris-wiki/wiki/regions-Swirwakh) | town | 2,200 | 4 buildings |
+| [Athloula](/Tarnholm/ris-wiki/wiki/settlements-Athloula) | [Yathil](/Tarnholm/ris-wiki/wiki/regions-Yathil) | town | 1,900 | 5 buildings |
+| [Menambis](/Tarnholm/ris-wiki/wiki/settlements-Menambis) | [Manahiytim](/Tarnholm/ris-wiki/wiki/regions-Manahiytim) | town | 1,800 | 6 buildings |
+| [Sakatia](/Tarnholm/ris-wiki/wiki/settlements-Sakatia) | [Elisaria](/Tarnholm/ris-wiki/wiki/regions-Elisaria) | town | 2,000 | 6 buildings |
+| [Sabai](/Tarnholm/ris-wiki/wiki/settlements-Sabai) | [Sabaike Aithiopia](/Tarnholm/ris-wiki/wiki/regions-Sabaike_Aithiopia) | town | 1,700 | 6 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Marib](/Tarnholm/ris-wiki/wiki/settlements-Marib), in [Sabaia](/Tarnholm/ris-wiki/wiki/regions-Sabaia)** — [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Small Stone Wall](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Paved Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Mead Brewer (Rural)](/Tarnholm/ris-wiki/wiki/buildings-honey_industry), [Incense Resin Collectors (Urban)](/Tarnholm/ris-wiki/wiki/buildings-incense_trader), [Basin Irrigation (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Mines (Industry)](/Tarnholm/ris-wiki/wiki/buildings-mines), [Temple](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Marib](/Tarnholm/ris-wiki/wiki/settlements-Marib), in [Sabaia](/Tarnholm/ris-wiki/wiki/regions-Sabaia)** — [Small Treasury](/Tarnholm/ris-wiki/wiki/buildings-capital_treasury), [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Small Stone Wall](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Paved Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Basin Irrigation (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Mines (Industry)](/Tarnholm/ris-wiki/wiki/buildings-mines), [Temple](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Incense Resin Collectors (Urban)](/Tarnholm/ris-wiki/wiki/buildings-incense_trader), [Mead Brewer (Rural)](/Tarnholm/ris-wiki/wiki/buildings-honey_industry)
 
-**[Marasdou](/Tarnholm/ris-wiki/wiki/settlements-Marasdou), in [Ssirwakh](/Tarnholm/ris-wiki/wiki/regions-Ssirwakh)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region)
+**[Marasdou](/Tarnholm/ris-wiki/wiki/settlements-Marasdou), in [Swirwakh](/Tarnholm/ris-wiki/wiki/regions-Swirwakh)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market)
 
-**[Athloula](/Tarnholm/ris-wiki/wiki/settlements-Athloula), in [Yathil](/Tarnholm/ris-wiki/wiki/regions-Yathil)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Direct Rule, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region)
+**[Athloula](/Tarnholm/ris-wiki/wiki/settlements-Athloula), in [Yathil](/Tarnholm/ris-wiki/wiki/regions-Yathil)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Direct Rule, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Camel Herd (Rural)](/Tarnholm/ris-wiki/wiki/buildings-camels_trade)
 
-**[Menambis](/Tarnholm/ris-wiki/wiki/settlements-Menambis), in [Manahiytim](/Tarnholm/ris-wiki/wiki/regions-Manahiytim)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region)
+**[Menambis](/Tarnholm/ris-wiki/wiki/settlements-Menambis), in [Manahiytim](/Tarnholm/ris-wiki/wiki/regions-Manahiytim)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Slope Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Camel Herd (Rural)](/Tarnholm/ris-wiki/wiki/buildings-camels_trade)
 
-**[Sakatia](/Tarnholm/ris-wiki/wiki/settlements-Sakatia), in [Elisaria](/Tarnholm/ris-wiki/wiki/regions-Elisaria)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Indirect Rule, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Nomad Communal Herding (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-nomadic_pastoralism), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings)
+**[Sakatia](/Tarnholm/ris-wiki/wiki/settlements-Sakatia), in [Elisaria](/Tarnholm/ris-wiki/wiki/regions-Elisaria)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Indirect Rule, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Nomad Communal Herding (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-nomadic_pastoralism), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings)
 
-**[Sabai](/Tarnholm/ris-wiki/wiki/settlements-Sabai), in [Sabaike Aithiopia](/Tarnholm/ris-wiki/wiki/regions-Sabaike_Aithiopia)** — [Small Colony](/Tarnholm/ris-wiki/wiki/buildings-colony), [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Direct Rule, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings)
+**[Sabai](/Tarnholm/ris-wiki/wiki/settlements-Sabai), in [Sabaike Aithiopia](/Tarnholm/ris-wiki/wiki/regions-Sabaike_Aithiopia)** — [Small Colony](/Tarnholm/ris-wiki/wiki/buildings-colony), [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Direct Rule, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings)
 
 </details>
 

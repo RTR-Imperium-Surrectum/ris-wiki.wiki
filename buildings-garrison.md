@@ -33,7 +33,7 @@ Yet these bastions of civilization serve more than a martial purpose. Traders fi
 
 A conquered land is never truly pacified until Rome’s will is firmly established. Fortified garrisons serve as a symbol of the Republic’s dominion, housing the soldiers necessary to enforce law and suppress unrest. These outposts are manned by legionaries and auxiliaries alike, ensuring swift response to rebellion or foreign incursion. These fortifications also serve a secondary purpose, providing a haven for traders and messengers, ensuring the safe passage of goods and information across the province. As Rome’s road network expands, these garrisons become essential to maintaining the Republic’s growing influence.
 
-_Wording varies by culture: 7 versions of this description exist in the game files._
+_Wording varies by culture: 8 versions of this description exist in the game files._
 
 | | |
 |---|---|

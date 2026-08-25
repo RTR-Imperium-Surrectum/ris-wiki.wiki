@@ -24,15 +24,15 @@ Costs in denarii, build time in turns.
 
 **A small Latin colony to gain a cultural, military and economic foothold.**
 
-This level enables factional recruitment outside unit's homeland up to tier 3 and grants a minor trade bonus, but also causes a minor public order penalty. It increases spread of the factional culture in 50% (unless Homeland is built).
+The intent behind the establishment of Latin coloniae is to project Roman influence into defeated regions which remain hostile and are beyond the reach of territory explicitly controlled by the res publica. They are designed for defence and have relatively large populations: the numbers given by Livy vary from 2500 colonists, that is males with families in tow, at Cales to 6000 at Alba Fucens, giving an average of 3500-4000 (Liv. 8.16.13-4, 10.1.1).
 
-History
+As the name implies, the colonists of a Colonia Latina held Latin rights, rather than full citizen rights. In spite of this, the majority of the colonists were originally full Roman citizens (Livy 9.24, 9.26, 27.9). Both the landless and small landholders apparently felt that exchanging full citizenship for Latin rights plus a relatively large piece of land was a good bargain.
 
-Appian claims that the Romani, as they subdued the Italian peninsula, were accustomed to seize some land from their defeated opponents and settle colonists there, using them as garrisons. Cicero is equally forthcoming: 'our ancestors established coloniae as a defence against danger so that they seem less like towns of Italy and more like propugnacula imperii' (bulwarks of power). The intent behind establishing Latin coloniae was to project Roman influence into defeated regions which remained hostile and were beyond territory controlled by the res publica. They were designed for defence with large populations: numbers given by Livy vary from 2500 colonists at Cales to 6000 at Alba Fucens.
+Politically, the Coloniae Latinae were independent city-states allied to Rome, required to supply soldiers to the Roman army. However, they were not subject to taxation or Roman magistrates, and even had the right to coin their own money. In spite of this high degree of political independence, the bond with Rome was very strong. During the second Punic War, most of the cities allied to Rome in Campania, Apulia, Samnium, and southern Italy abandoned her or were captured. Yet every one of the nine Coloniae Latinae in those areas remained loyal, and none fell to Hannibal. During the Social war, only one of the 33 remaining Coloniae Latinae took up arms against Rome.
 
-Archaeological excavation at Fregellae, Paestum and Alba Fucens gives insight into the development of coloniae. The earliest buildings were the fortifications, fairly large for settlements serving a garrison purpose. Then work began on public buildings: the local senate, comitium, usually a temple. This urban centre, modelled on Rome, was augmented by market spaces and basilicae.
+Strategy
 
-The colonists of a Colonia Latina held Latin rights, rather than full citizen rights. The majority were originally full Roman citizens who felt that exchanging citizenship for Latin rights plus a large piece of land was a good bargain. Politically, the Coloniae Latinae were independent city-states allied to Rome, required to supply soldiers to the Roman army but not subject to taxation or Roman magistrates. During the second Punic War, every one of the nine Coloniae Latinae in southern Italy remained loyal, and none fell to Hannibal.
+This level enables factional recruitment outside the unit's homeland up to tier 3 and grants a minor trade bonus, but also causes a minor public order penalty. It increases the spread of the factional culture in 50% (unless Homeland is built).
 
 _Wording varies by culture: 3 versions of this description exist in the game files._
 
@@ -45,7 +45,6 @@ _Wording varies by culture: 3 versions of this description exist in the game fil
 
 **What it does**
 
-- -2 public order (happiness)
 - +1 trade income
 - +5 taxable income
 
@@ -114,7 +113,7 @@ In the first century BC, almost all Roman soldiers were Roman citizens and natur
 
 During the 1st century BC, large numbers of coloniae were also founded in Spain (26), Africa (23), Asia Minor (14), Gaul (13), and Mauretania (12).
 
-_Wording varies by culture: 3 versions of this description exist in the game files._
+_Wording varies by culture: 4 versions of this description exist in the game files._
 
 | | |
 |---|---|
@@ -124,7 +123,6 @@ _Wording varies by culture: 3 versions of this description exist in the game fil
 
 **What it does**
 
-- -4 public order (happiness)
 - +2 trade income
 - +10 taxable income
 

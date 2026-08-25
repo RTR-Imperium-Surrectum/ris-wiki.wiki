@@ -10,7 +10,7 @@
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/salluvii.png" alt="Salluvii" width="120" height="120" style="vertical-align:middle">
 
-**[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) · **2** settlements · capital **Glanum** · **5,500** people · **2** characters · **20** faction units · **428** regional
+**[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) · **2** settlements · capital **Glanum** · **5,900** people · **2** characters · **20** faction units · **428** regional
 
 </div>
 
@@ -22,19 +22,19 @@
 
 ## Starting settlements
 
-Salluvii begins with **2 settlements** and **5,500** people.
+Salluvii begins with **2 settlements** and **5,900** people.
 
 | Settlement | Region | Size | Population | Already built |
 |---|---|---|---:|---|
 | [Glanum](/Tarnholm/ris-wiki/wiki/settlements-Glanum) **(capital)** | [Salluvia](/Tarnholm/ris-wiki/wiki/regions-Salluvia) | large town | 4,000 | 12 buildings |
-| [Avaticium](/Tarnholm/ris-wiki/wiki/settlements-Avaticium) | [Avaticia](/Tarnholm/ris-wiki/wiki/regions-Avaticia) | town | 1,500 | 4 buildings |
+| [Avaticium](/Tarnholm/ris-wiki/wiki/settlements-Avaticium) | [Avaticia](/Tarnholm/ris-wiki/wiki/regions-Avaticia) | town | 1,900 | 6 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Glanum](/Tarnholm/ris-wiki/wiki/settlements-Glanum), in [Salluvia](/Tarnholm/ris-wiki/wiki/regions-Salluvia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), [Small Granary (Food trade)](/Tarnholm/ris-wiki/wiki/buildings-food_storage), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Basin Irrigation (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Olive Grove (Rural)](/Tarnholm/ris-wiki/wiki/buildings-olive_cultivation), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Glanum](/Tarnholm/ris-wiki/wiki/settlements-Glanum), in [Salluvia](/Tarnholm/ris-wiki/wiki/regions-Salluvia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), [Small Granary (Food trade)](/Tarnholm/ris-wiki/wiki/buildings-food_storage), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Basin Irrigation (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Olive Grove (Rural)](/Tarnholm/ris-wiki/wiki/buildings-olive_cultivation)
 
-**[Avaticium](/Tarnholm/ris-wiki/wiki/settlements-Avaticium), in [Avaticia](/Tarnholm/ris-wiki/wiki/regions-Avaticia)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings)
+**[Avaticium](/Tarnholm/ris-wiki/wiki/settlements-Avaticium), in [Avaticia](/Tarnholm/ris-wiki/wiki/regions-Avaticia)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Reedland Pasturing (Adaptive husbandry)](/Tarnholm/ris-wiki/wiki/buildings-wetland_pastoralism)
 
 </details>
 

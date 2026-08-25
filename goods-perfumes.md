@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Subtype | **Ordinary trade good** — no special engine handling; it works through trade and through what the mod conditions on it. |
-| Tier | **2** |
+| Tier | **3** |
 | Trade value | **1** |
 | Groups | _none declared_ |
 
@@ -141,6 +141,7 @@ The mod calls this good `perfumes` internally; that is the word the conditions o
 | [Axoumitis](/Tarnholm/ris-wiki/wiki/regions-Axoumitis) | 2 | [Axum](/Tarnholm/ris-wiki/wiki/factions-axum) |
 | [Basoropeda](/Tarnholm/ris-wiki/wiki/regions-Basoropeda) | 2 | [Armenia](/Tarnholm/ris-wiki/wiki/factions-armenia) |
 | [Boreia Baktriane](/Tarnholm/ris-wiki/wiki/regions-Boreia_Baktriane) | 2 | [Bactria](/Tarnholm/ris-wiki/wiki/factions-bactria) |
+| [Boreia Tracheiotis](/Tarnholm/ris-wiki/wiki/regions-Boreia_Tracheiotis) | 2 | Rebels |
 | [Brenaia](/Tarnholm/ris-wiki/wiki/regions-Brenaia) | 2 | Seleucid Rebels |
 | [Buridavensia Meridionalis](/Tarnholm/ris-wiki/wiki/regions-Buridavensia_Meridionalis) | 2 | [Buri](/Tarnholm/ris-wiki/wiki/factions-buri) |
 | [Chalonitis](/Tarnholm/ris-wiki/wiki/regions-Chalonitis) | 2 | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) |
@@ -174,7 +175,6 @@ The mod calls this good `perfumes` internally; that is the word the conditions o
 | [Synnadia](/Tarnholm/ris-wiki/wiki/regions-Synnadia) | 2 | [Lysiad Kingdom](/Tarnholm/ris-wiki/wiki/factions-lysiad) |
 | [Syria](/Tarnholm/ris-wiki/wiki/regions-Syria) | 2 | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) |
 | [Thamoudaia](/Tarnholm/ris-wiki/wiki/regions-Thamoudaia) | 2 | [Thamud](/Tarnholm/ris-wiki/wiki/factions-thamud) |
-| [Tracheiotis](/Tarnholm/ris-wiki/wiki/regions-Tracheiotis) | 2 | Rebels |
 | [Vocontia](/Tarnholm/ris-wiki/wiki/regions-Vocontia) | 2 | Rebels |
 | [Agathyrsia](/Tarnholm/ris-wiki/wiki/regions-Agathyrsia) | 1 | Rebels |
 | [Akibia-Sauaria](/Tarnholm/ris-wiki/wiki/regions-Akibia-Sauaria) | 1 | Rebels |

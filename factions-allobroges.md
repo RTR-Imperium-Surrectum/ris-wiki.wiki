@@ -10,7 +10,7 @@
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/allobroges.png" alt="Allobroges" width="120" height="120" style="vertical-align:middle">
 
-**[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) · **3** settlements · capital **Vienna** · **7,050** people · **5** characters · **19** faction units · **429** regional
+**[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) · **3** settlements · capital **Vienna** · **8,700** people · **5** characters · **19** faction units · **429** regional
 
 </div>
 
@@ -28,22 +28,22 @@
 
 ## Starting settlements
 
-Allobroges begins with **3 settlements** and **7,050** people.
+Allobroges begins with **3 settlements** and **8,700** people.
 
 | Settlement | Region | Size | Population | Already built |
 |---|---|---|---:|---|
-| [Vienna](/Tarnholm/ris-wiki/wiki/settlements-Vienna) **(capital)** | [Allobrogia](/Tarnholm/ris-wiki/wiki/regions-Allobrogia) | large town | 3,750 | 11 buildings |
-| [Genava](/Tarnholm/ris-wiki/wiki/settlements-Genava) | [Lemannus Inferior](/Tarnholm/ris-wiki/wiki/regions-Lemannus_Inferior) | town | 1,800 | 3 buildings |
-| [Brioratis](/Tarnholm/ris-wiki/wiki/settlements-Brioratis) | [Ambarria](/Tarnholm/ris-wiki/wiki/regions-Ambarria) | town | 1,500 | 5 buildings |
+| [Vienna](/Tarnholm/ris-wiki/wiki/settlements-Vienna) **(capital)** | [Allobrogia](/Tarnholm/ris-wiki/wiki/regions-Allobrogia) | large town | 4,800 | 12 buildings |
+| [Genava](/Tarnholm/ris-wiki/wiki/settlements-Genava) | [Lemannus Inferior](/Tarnholm/ris-wiki/wiki/regions-Lemannus_Inferior) | town | 2,100 | 3 buildings |
+| [Brioratis](/Tarnholm/ris-wiki/wiki/settlements-Brioratis) | [Ambarria](/Tarnholm/ris-wiki/wiki/regions-Ambarria) | town | 1,800 | 5 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Vienna](/Tarnholm/ris-wiki/wiki/settlements-Vienna), in [Allobrogia](/Tarnholm/ris-wiki/wiki/regions-Allobrogia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), [Small Granary (Food trade)](/Tarnholm/ris-wiki/wiki/buildings-food_storage), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Weavery (Urban)](/Tarnholm/ris-wiki/wiki/buildings-textiles_production), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Vienna](/Tarnholm/ris-wiki/wiki/settlements-Vienna), in [Allobrogia](/Tarnholm/ris-wiki/wiki/regions-Allobrogia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), [Small Granary (Food trade)](/Tarnholm/ris-wiki/wiki/buildings-food_storage), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Contour Furrows (Crops)](/Tarnholm/ris-wiki/wiki/buildings-rainfed_farming), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Weavery (Urban)](/Tarnholm/ris-wiki/wiki/buildings-textiles_production)
 
 **[Genava](/Tarnholm/ris-wiki/wiki/settlements-Genava), in [Lemannus Inferior](/Tarnholm/ris-wiki/wiki/regions-Lemannus_Inferior)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region)
 
-**[Brioratis](/Tarnholm/ris-wiki/wiki/settlements-Brioratis), in [Ambarria](/Tarnholm/ris-wiki/wiki/regions-Ambarria)** — [Small Colony](/Tarnholm/ris-wiki/wiki/buildings-colony), [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Indirect Rule, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Irrigation Ditches (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming)
+**[Brioratis](/Tarnholm/ris-wiki/wiki/settlements-Brioratis), in [Ambarria](/Tarnholm/ris-wiki/wiki/regions-Ambarria)** — [Small Colony](/Tarnholm/ris-wiki/wiki/buildings-colony), [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Indirect Rule, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market)
 
 </details>
 

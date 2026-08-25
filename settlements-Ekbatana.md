@@ -24,7 +24,7 @@ The settlement of the region of **[Media](/Tarnholm/ris-wiki/wiki/regions-Media)
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__salt_2.png" alt="" width="32"> | [salt production](/Tarnholm/ris-wiki/wiki/buildings-salt_production) | [**Salt Refiner (Industry)**](/Tarnholm/ris-wiki/wiki/buildings-salt_production) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__hides_1.png" alt="" width="32"> | [hides industry](/Tarnholm/ris-wiki/wiki/buildings-hides_industry) | [**Tannery (Urban)**](/Tarnholm/ris-wiki/wiki/buildings-hides_industry) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__horse_2.png" alt="" width="32"> | [horse trainer](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer) | [**Horse Breeder (Rural)**](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer) |
-|  | [garrison](/Tarnholm/ris-wiki/wiki/buildings-garrison) | [**Permanent Military Garrisons**](/Tarnholm/ris-wiki/wiki/buildings-garrison) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__garrison_2.png" alt="" width="32"> | [garrison](/Tarnholm/ris-wiki/wiki/buildings-garrison) | [**Permanent Military Garrisons**](/Tarnholm/ris-wiki/wiki/buildings-garrison) |
 
 ## What can be recruited here
 

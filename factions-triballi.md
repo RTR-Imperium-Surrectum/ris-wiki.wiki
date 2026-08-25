@@ -10,7 +10,7 @@
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/triballi.png" alt="Triballi" width="120" height="120" style="vertical-align:middle">
 
-**[Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/triballian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Triballian](/Tarnholm/ris-wiki/wiki/religions-triballian) · **2** settlements · capital **Oiskos** · **3,550** people · **4** characters · **15** faction units · **430** regional
+**[Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/triballian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Triballian](/Tarnholm/ris-wiki/wiki/religions-triballian) · **2** settlements · capital **Oiskos** · **5,100** people · **4** characters · **15** faction units · **430** regional
 
 </div>
 
@@ -22,17 +22,17 @@
 
 ## Starting settlements
 
-Triballi begins with **2 settlements** and **3,550** people.
+Triballi begins with **2 settlements** and **5,100** people.
 
 | Settlement | Region | Size | Population | Already built |
 |---|---|---|---:|---|
-| [Oiskos](/Tarnholm/ris-wiki/wiki/settlements-Oiskos) **(capital)** | [Triballia](/Tarnholm/ris-wiki/wiki/regions-Triballia) | large town | 1,800 | 10 buildings |
-| [Triballon Teichos](/Tarnholm/ris-wiki/wiki/settlements-Triballon_Teichos) | [Hesperos Triballia](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Triballia) | town | 1,750 | 3 buildings |
+| [Oiskos](/Tarnholm/ris-wiki/wiki/settlements-Oiskos) **(capital)** | [Triballia](/Tarnholm/ris-wiki/wiki/regions-Triballia) | large town | 3,000 | 11 buildings |
+| [Triballon Teichos](/Tarnholm/ris-wiki/wiki/settlements-Triballon_Teichos) | [Hesperos Triballia](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Triballia) | town | 2,100 | 3 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Oiskos](/Tarnholm/ris-wiki/wiki/settlements-Oiskos), in [Triballia](/Tarnholm/ris-wiki/wiki/regions-Triballia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Open Field Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-sedentary_animal_husbandry), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Oiskos](/Tarnholm/ris-wiki/wiki/settlements-Oiskos), in [Triballia](/Tarnholm/ris-wiki/wiki/regions-Triballia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Open Field Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-sedentary_animal_husbandry), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Weavery (Urban)](/Tarnholm/ris-wiki/wiki/buildings-textiles_production)
 
 **[Triballon Teichos](/Tarnholm/ris-wiki/wiki/settlements-Triballon_Teichos), in [Hesperos Triballia](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Triballia)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region)
 

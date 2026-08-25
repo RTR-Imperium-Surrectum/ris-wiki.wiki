@@ -4,12 +4,12 @@
 
 | | Vanilla | RIS | Change | |
 |---|---:|---:|---:|---:|
-| Regions | 103 | 1,311 | +1,208 | 12.7x |
-| Settlements at campaign start | 96 | 1,305 | +1,209 | 13.6x |
+| Regions | 103 | 1,312 | +1,209 | 12.7x |
+| Settlements at campaign start | 96 | 1,306 | +1,210 | 13.6x |
 
 ## What this means to play
 
-**The map is cut far finer.** 103 regions become 1,311. This is the
+**The map is cut far finer.** 103 regions become 1,312. This is the
 single biggest structural difference in RIS, and it changes the pace of everything:
 
 - **Campaigns run longer.** More regions between you and any objective means more turns

@@ -10,7 +10,7 @@
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/arevaci.png" alt="Arevaci" width="120" height="120" style="vertical-align:middle">
 
-**[Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) · **3** settlements · capital **Numantia** · **7,000** people · **3** characters · **15** faction units · **431** regional
+**[Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) · **3** settlements · capital **Numantia** · **9,200** people · **3** characters · **15** faction units · **431** regional
 
 </div>
 
@@ -28,22 +28,22 @@
 
 ## Starting settlements
 
-Arevaci begins with **3 settlements** and **7,000** people.
+Arevaci begins with **3 settlements** and **9,200** people.
 
 | Settlement | Region | Size | Population | Already built |
 |---|---|---|---:|---|
-| [Numantia](/Tarnholm/ris-wiki/wiki/settlements-Numantia) **(capital)** | [Arevacia](/Tarnholm/ris-wiki/wiki/regions-Arevacia) | large town | 3,500 | 11 buildings |
-| [Uxama](/Tarnholm/ris-wiki/wiki/settlements-Uxama) | [Arevacia Septentrionalis](/Tarnholm/ris-wiki/wiki/regions-Arevacia_Septentrionalis) | town | 1,500 | 3 buildings |
-| [Termes](/Tarnholm/ris-wiki/wiki/settlements-Termes) | [Arevacia Centralis](/Tarnholm/ris-wiki/wiki/regions-Arevacia_Centralis) | town | 2,000 | 3 buildings |
+| [Numantia](/Tarnholm/ris-wiki/wiki/settlements-Numantia) **(capital)** | [Arevacia](/Tarnholm/ris-wiki/wiki/regions-Arevacia) | large town | 4,900 | 12 buildings |
+| [Uxama](/Tarnholm/ris-wiki/wiki/settlements-Uxama) | [Arevacia Septentrionalis](/Tarnholm/ris-wiki/wiki/regions-Arevacia_Septentrionalis) | town | 1,900 | 4 buildings |
+| [Termes](/Tarnholm/ris-wiki/wiki/settlements-Termes) | [Arevacia Centralis](/Tarnholm/ris-wiki/wiki/regions-Arevacia_Centralis) | town | 2,400 | 5 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Numantia](/Tarnholm/ris-wiki/wiki/settlements-Numantia), in [Arevacia](/Tarnholm/ris-wiki/wiki/regions-Arevacia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Highland Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Horse Trainer (Rural)](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Numantia](/Tarnholm/ris-wiki/wiki/settlements-Numantia), in [Arevacia](/Tarnholm/ris-wiki/wiki/regions-Arevacia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Highland Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Tannery (Urban)](/Tarnholm/ris-wiki/wiki/buildings-hides_industry), [Horse Trainer (Rural)](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer)
 
-**[Uxama](/Tarnholm/ris-wiki/wiki/settlements-Uxama), in [Arevacia Septentrionalis](/Tarnholm/ris-wiki/wiki/regions-Arevacia_Septentrionalis)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region)
+**[Uxama](/Tarnholm/ris-wiki/wiki/settlements-Uxama), in [Arevacia Septentrionalis](/Tarnholm/ris-wiki/wiki/regions-Arevacia_Septentrionalis)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Horse Trainer (Rural)](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer)
 
-**[Termes](/Tarnholm/ris-wiki/wiki/settlements-Termes), in [Arevacia Centralis](/Tarnholm/ris-wiki/wiki/regions-Arevacia_Centralis)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region)
+**[Termes](/Tarnholm/ris-wiki/wiki/settlements-Termes), in [Arevacia Centralis](/Tarnholm/ris-wiki/wiki/regions-Arevacia_Centralis)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Slope Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market)
 
 </details>
 

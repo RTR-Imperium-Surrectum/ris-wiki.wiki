@@ -10,7 +10,7 @@
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/teurisci.png" alt="Teurisci" width="120" height="120" style="vertical-align:middle">
 
-**[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) · **2** settlements · capital **Teuriscium** · **3,100** people · **2** characters · **18** faction units · **433** regional
+**[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) · **2** settlements · capital **Teuriscium** · **4,000** people · **2** characters · **18** faction units · **433** regional
 
 </div>
 
@@ -22,19 +22,19 @@
 
 ## Starting settlements
 
-Teurisci begins with **2 settlements** and **3,100** people.
+Teurisci begins with **2 settlements** and **4,000** people.
 
 | Settlement | Region | Size | Population | Already built |
 |---|---|---|---:|---|
-| [Teuriscium](/Tarnholm/ris-wiki/wiki/settlements-Teuriscium) **(capital)** | [Teuriscia](/Tarnholm/ris-wiki/wiki/regions-Teuriscia) | large town | 1,600 | 11 buildings |
-| [Oppidum Teuriscorum](/Tarnholm/ris-wiki/wiki/settlements-Oppidum_Teuriscorum) | [Teuriscia Occidentalis](/Tarnholm/ris-wiki/wiki/regions-Teuriscia_Occidentalis) | town | 1,500 | 3 buildings |
+| [Teuriscium](/Tarnholm/ris-wiki/wiki/settlements-Teuriscium) **(capital)** | [Teuriscia](/Tarnholm/ris-wiki/wiki/regions-Teuriscia) | large town | 2,100 | 11 buildings |
+| [Oppidum Teuriscorum](/Tarnholm/ris-wiki/wiki/settlements-Oppidum_Teuriscorum) | [Teuriscia Occidentalis](/Tarnholm/ris-wiki/wiki/regions-Teuriscia_Occidentalis) | town | 1,900 | 4 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Teuriscium](/Tarnholm/ris-wiki/wiki/settlements-Teuriscium), in [Teuriscia](/Tarnholm/ris-wiki/wiki/regions-Teuriscia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Slope Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Saltworks (Industry)](/Tarnholm/ris-wiki/wiki/buildings-salt_production), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Teuriscium](/Tarnholm/ris-wiki/wiki/settlements-Teuriscium), in [Teuriscia](/Tarnholm/ris-wiki/wiki/regions-Teuriscia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Slope Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Saltworks (Industry)](/Tarnholm/ris-wiki/wiki/buildings-salt_production), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
 
-**[Oppidum Teuriscorum](/Tarnholm/ris-wiki/wiki/settlements-Oppidum_Teuriscorum), in [Teuriscia Occidentalis](/Tarnholm/ris-wiki/wiki/regions-Teuriscia_Occidentalis)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region)
+**[Oppidum Teuriscorum](/Tarnholm/ris-wiki/wiki/settlements-Oppidum_Teuriscorum), in [Teuriscia Occidentalis](/Tarnholm/ris-wiki/wiki/regions-Teuriscia_Occidentalis)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Hemp Farm (Rural)](/Tarnholm/ris-wiki/wiki/buildings-hemp_cultivation)
 
 </details>
 

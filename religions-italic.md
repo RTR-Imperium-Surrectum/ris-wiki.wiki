@@ -2,7 +2,7 @@
 
 [← all beliefs](/Tarnholm/ris-wiki/wiki/religions) · [all cultures](/Tarnholm/ris-wiki/wiki/cultures) · [all regions](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-Internal token `italic`, in the Italic group. **59** of 1,311 regions · named as a people in **61** · **14** factions default to it
+Internal token `italic`, in the Italic group. **59** of 1,312 regions · named as a people in **61** · **14** factions default to it
 
 <details>
 <summary>Where these answers come from</summary>
@@ -13,7 +13,7 @@ descr_beliefs.txt declares the belief, its pip and its localised name. **Where i
 
 ## Where it is on the map
 
-**59** of the 1,311 regions carry a `rel_italic_…` tag — **4.5%** of the map. What matters is whether it is the **majority** belief in the settlement or a **minority** one. The file records a finer number behind that, and it is not a percentage — the one place it shows is how much `religious_belief` a building generates, which is the table further down.
+**59** of the 1,312 regions carry a `rel_italic_…` tag — **4.5%** of the map. What matters is whether it is the **majority** belief in the settlement or a **minority** one. The file records a finer number behind that, and it is not a percentage — the one place it shows is how much `religious_belief` a building generates, which is the table further down.
 
 | Strength | Regions | Share of its regions |
 |---|---:|---:|
@@ -111,7 +111,7 @@ The two vocabularies do not line up exactly. **2** regions name this people but 
 
 ## Who follows it
 
-**14** of the 239 factions in descr_sm_factions.txt carry `"default religion": "italic"`. Between them they hold **39** of the 1,305 settlements the campaign file places.
+**14** of the 239 factions in descr_sm_factions.txt carry `"default religion": "italic"`. Between them they hold **39** of the 1,306 settlements the campaign file places.
 
 <details>
 <summary>The 14 factions</summary>
@@ -181,7 +181,7 @@ Beyond the tier table, **41** further `religious_belief italic` lines grant it o
 ## What it gates
 
 _**Nothing.** No building level and no recruitment line in the mod is conditioned on a belief:
-all 273 building level blocks and all 29,894 `recruit` lines were checked against every
+all 272 building level blocks and all 29,752 `recruit` lines were checked against every
 `rel_<belief>_<tier>` token, and **0** levels and **0** recruit lines came back. A belief is a
 number a settlement carries, not a key that opens anything._
 

@@ -1396,7 +1396,7 @@ _Wording varies by culture: 6 versions of this description exist in the game fil
 - Tomian Epilektoi
 - Towered Forest Elephants
 - Tylisian Heavy Spearmen
-- Umbrian General
+- Umbrian General's Bodyguard
 - Umbrian Heavy Cavalry
 - Umbrian Heavy Spearmen
 - Umbrian Hoplites
@@ -2124,7 +2124,7 @@ _Wording varies by culture: 6 versions of this description exist in the game fil
 - Triarii (Early)
 - Triarii (Polybian)
 - Tylisian Heavy Spearmen
-- Umbrian General
+- Umbrian General's Bodyguard
 - Umbrian Heavy Cavalry
 - Umbrian Heavy Spearmen
 - Umbrian Hoplites
@@ -2195,10 +2195,10 @@ _Wording varies by culture: 6 versions of this description exist in the game fil
 
 </details>
 
-**Recruitment** — unlocks 673 units. Which of them you can actually raise depends on your faction, your government and the region, exactly as the game files state it.
+**Recruitment** — unlocks 666 units. Which of them you can actually raise depends on your faction, your government and the region, exactly as the game files state it.
 
 <details>
-<summary>Show the 673 units</summary>
+<summary>Show the 666 units</summary>
 
 - Achaian Epilektoi (1 experience)
 - Achaian Epilektoi Phalangites (1 experience)
@@ -2324,7 +2324,6 @@ _Wording varies by culture: 6 versions of this description exist in the game fil
 - Caetrati Infantry (1 experience)
 - Caledonian Swordsmen (1 experience)
 - Campanian Cavalry (1 experience)
-- Campanian General's Bodyguard (1 experience)
 - Campanian Heavy Cavalry (1 experience)
 - Campanian Hoplites (1 experience)
 - Campanian Javelinmen (1 experience)
@@ -2407,7 +2406,6 @@ _Wording varies by culture: 6 versions of this description exist in the game fil
 - Equites (Polybian) (1 experience)
 - Etennian Hoplites (1 experience)
 - Etruscan Elite Swordsmen (1 experience)
-- Etruscan General's Bodyguard (1 experience)
 - Etruscan Heavy Cavalry (1 experience)
 - Etruscan Hoplites (1 experience)
 - Etruscan Javelinmen (1 experience)
@@ -2608,7 +2606,6 @@ _Wording varies by culture: 6 versions of this description exist in the game fil
 - Mercenary Towered Forest Elephants (1 experience)
 - Mercenary Trallian Infantry (1 experience)
 - Mesembrian Hoplites (1 experience)
-- Messapian General's Bodyguard (1 experience)
 - Messapian Heavy Cavalry (1 experience)
 - Messapian Hoplite (1 experience)
 - Messapian Javelinmen (1 experience)
@@ -2659,7 +2656,6 @@ _Wording varies by culture: 6 versions of this description exist in the game fil
 - Olbiopolite Hoplites (1 experience)
 - Oscan Axemen (1 experience)
 - Oscan Cavalry (1 experience)
-- Oscan General's Bodyguard (1 experience)
 - Oscan Heavy Skirmishers (1 experience)
 - Oscan Hoplites (1 experience)
 - Oscan Javelinmen (1 experience)
@@ -2700,7 +2696,6 @@ _Wording varies by culture: 6 versions of this description exist in the game fil
 - Phrygian Javelinmen (1 experience)
 - Phrygian Slingers (1 experience)
 - Phrygian Spearmen (1 experience)
-- Picentine General's Bodyguard (1 experience)
 - Picentine Heavy Cavalry (1 experience)
 - Picentine Heavy Spearmen (1 experience)
 - Picentine Light Cavalry (1 experience)
@@ -2735,7 +2730,6 @@ _Wording varies by culture: 6 versions of this description exist in the game fil
 - Rhodian Hoplites (1 experience)
 - Rhodian Neoteroi (1 experience)
 - Rhodian Slingers (1 experience)
-- Roman General's Bodyguard
 - Roman Praetorian Cavalry (1 experience)
 - Rorarii (1 experience)
 - Royal Peltasts (Assault Infantry) (1 experience)
@@ -2858,7 +2852,6 @@ _Wording varies by culture: 6 versions of this description exist in the game fil
 - Triarii (Early) (1 experience)
 - Triarii (Polybian) (1 experience)
 - Tylisian Heavy Spearmen (1 experience)
-- Umbrian General (1 experience)
 - Umbrian Heavy Cavalry (1 experience)
 - Umbrian Heavy Spearmen (1 experience)
 - Umbrian Hoplites (1 experience)

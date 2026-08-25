@@ -10,7 +10,7 @@
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/siraces.png" alt="Siraces" width="120" height="120" style="vertical-align:middle">
 
-**[Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/scythian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Scythian](/Tarnholm/ris-wiki/wiki/religions-scythian) · **2** settlements · capital **Seraka** · **5,300** people · **3** characters · **12** faction units · **436** regional
+**[Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/scythian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Scythian](/Tarnholm/ris-wiki/wiki/religions-scythian) · **2** settlements · capital **Seraka** · **5,700** people · **3** characters · **12** faction units · **436** regional
 
 </div>
 
@@ -30,17 +30,17 @@
 
 ## Starting settlements
 
-Siraces begins with **2 settlements** and **5,300** people.
+Siraces begins with **2 settlements** and **5,700** people.
 
 | Settlement | Region | Size | Population | Already built |
 |---|---|---|---:|---|
-| [Seraka](/Tarnholm/ris-wiki/wiki/settlements-Seraka) **(capital)** | [Sirakene](/Tarnholm/ris-wiki/wiki/regions-Sirakene) | large town | 3,500 | 10 buildings |
-| [Ouspe](/Tarnholm/ris-wiki/wiki/settlements-Ouspe) | [Pandaia](/Tarnholm/ris-wiki/wiki/regions-Pandaia) | town | 1,800 | 3 buildings |
+| [Seraka](/Tarnholm/ris-wiki/wiki/settlements-Seraka) **(capital)** | [Sirakene](/Tarnholm/ris-wiki/wiki/regions-Sirakene) | large town | 3,600 | 10 buildings |
+| [Ouspe](/Tarnholm/ris-wiki/wiki/settlements-Ouspe) | [Pandaia](/Tarnholm/ris-wiki/wiki/regions-Pandaia) | town | 2,100 | 3 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Seraka](/Tarnholm/ris-wiki/wiki/settlements-Seraka), in [Sirakene](/Tarnholm/ris-wiki/wiki/regions-Sirakene)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Horse Trainer (Rural)](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Seraka](/Tarnholm/ris-wiki/wiki/settlements-Seraka), in [Sirakene](/Tarnholm/ris-wiki/wiki/regions-Sirakene)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Contour Furrows (Crops)](/Tarnholm/ris-wiki/wiki/buildings-rainfed_farming), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Horse Trainer (Rural)](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer)
 
 **[Ouspe](/Tarnholm/ris-wiki/wiki/settlements-Ouspe), in [Pandaia](/Tarnholm/ris-wiki/wiki/regions-Pandaia)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region)
 

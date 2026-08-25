@@ -10,7 +10,7 @@
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/vindelici.png" alt="Vindelici" width="120" height="120" style="vertical-align:middle">
 
-**[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) · **4** settlements · capital **Rucinatium** · **12,500** people · **2** characters · **19** faction units · **429** regional
+**[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) · **4** settlements · capital **Rucinatium** · **12,700** people · **2** characters · **19** faction units · **429** regional
 
 </div>
 
@@ -22,25 +22,25 @@
 
 ## Starting settlements
 
-Vindelici begins with **4 settlements** and **12,500** people.
+Vindelici begins with **4 settlements** and **12,700** people.
 
 | Settlement | Region | Size | Population | Already built |
 |---|---|---|---:|---|
-| [Rucinatium](/Tarnholm/ris-wiki/wiki/settlements-Rucinatium) **(capital)** | [Rucinatia](/Tarnholm/ris-wiki/wiki/regions-Rucinatia) | large town | 4,000 | 11 buildings |
+| [Rucinatium](/Tarnholm/ris-wiki/wiki/settlements-Rucinatium) **(capital)** | [Rucinatia](/Tarnholm/ris-wiki/wiki/regions-Rucinatia) | large town | 4,100 | 12 buildings |
 | [Sorviodurum](/Tarnholm/ris-wiki/wiki/settlements-Sorviodurum) | [Cosuanetia](/Tarnholm/ris-wiki/wiki/regions-Cosuanetia) | large town | 3,000 | 11 buildings |
-| [Catenatium](/Tarnholm/ris-wiki/wiki/settlements-Catenatium) | [Catenatia](/Tarnholm/ris-wiki/wiki/regions-Catenatia) | town | 1,500 | 3 buildings |
-| [Damasia](/Tarnholm/ris-wiki/wiki/settlements-Damasia) | [Licatia-Focunatia](/Tarnholm/ris-wiki/wiki/regions-Licatia-Focunatia) | large town | 4,000 | 10 buildings |
+| [Catenatium](/Tarnholm/ris-wiki/wiki/settlements-Catenatium) | [Catenatia](/Tarnholm/ris-wiki/wiki/regions-Catenatia) | town | 1,800 | 3 buildings |
+| [Damasia](/Tarnholm/ris-wiki/wiki/settlements-Damasia) | [Licatia-Focunatia](/Tarnholm/ris-wiki/wiki/regions-Licatia-Focunatia) | large town | 3,800 | 9 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Rucinatium](/Tarnholm/ris-wiki/wiki/settlements-Rucinatium), in [Rucinatia](/Tarnholm/ris-wiki/wiki/regions-Rucinatia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), [Mast Pasturing (Adaptive husbandry)](/Tarnholm/ris-wiki/wiki/buildings-forest_pastoralism), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Lumber Camp (Rural)](/Tarnholm/ris-wiki/wiki/buildings-timber_industry), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Rucinatium](/Tarnholm/ris-wiki/wiki/settlements-Rucinatium), in [Rucinatia](/Tarnholm/ris-wiki/wiki/regions-Rucinatia)** — [Small Treasury](/Tarnholm/ris-wiki/wiki/buildings-capital_treasury), [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), [Forest Gardening (Adaptive husbandry)](/Tarnholm/ris-wiki/wiki/buildings-forest_pastoralism), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Lumber Camp (Rural)](/Tarnholm/ris-wiki/wiki/buildings-timber_industry)
 
-**[Sorviodurum](/Tarnholm/ris-wiki/wiki/settlements-Sorviodurum), in [Cosuanetia](/Tarnholm/ris-wiki/wiki/regions-Cosuanetia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Beekepers (Rural)](/Tarnholm/ris-wiki/wiki/buildings-honey_industry), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Training Grounds](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Slash and Burn (Crops)](/Tarnholm/ris-wiki/wiki/buildings-shifting_cultivation), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Sorviodurum](/Tarnholm/ris-wiki/wiki/settlements-Sorviodurum), in [Cosuanetia](/Tarnholm/ris-wiki/wiki/regions-Cosuanetia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Training Grounds](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Slash and Burn (Crops)](/Tarnholm/ris-wiki/wiki/buildings-shifting_cultivation), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Beekepers (Rural)](/Tarnholm/ris-wiki/wiki/buildings-honey_industry)
 
 **[Catenatium](/Tarnholm/ris-wiki/wiki/settlements-Catenatium), in [Catenatia](/Tarnholm/ris-wiki/wiki/regions-Catenatia)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region)
 
-**[Damasia](/Tarnholm/ris-wiki/wiki/settlements-Damasia), in [Licatia-Focunatia](/Tarnholm/ris-wiki/wiki/regions-Licatia-Focunatia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Slope Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Training Grounds](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Damasia](/Tarnholm/ris-wiki/wiki/settlements-Damasia), in [Licatia-Focunatia](/Tarnholm/ris-wiki/wiki/regions-Licatia-Focunatia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Slope Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Training Grounds](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
 
 </details>
 

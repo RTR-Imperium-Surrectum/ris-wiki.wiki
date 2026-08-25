@@ -10,7 +10,7 @@
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/taras.png" alt="Taras" width="120" height="120" style="vertical-align:middle">
 
-**[Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/dorian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Dorian](/Tarnholm/ris-wiki/wiki/religions-dorian) · **1** settlement · capital **Tarentum** · **2,250** people · **2** characters · **17** faction units · **429** regional
+**[Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/dorian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Dorian](/Tarnholm/ris-wiki/wiki/religions-dorian) · **1** settlement · capital **Tarentum** · **6,400** people · **2** characters · **17** faction units · **429** regional
 
 </div>
 
@@ -22,16 +22,16 @@
 
 ## Starting settlements
 
-Taras begins with **1 settlement** and **2,250** people.
+Taras begins with **1 settlement** and **6,400** people.
 
 | Settlement | Region | Size | Population | Already built |
 |---|---|---|---:|---|
-| [Tarentum](/Tarnholm/ris-wiki/wiki/settlements-Tarentum) **(capital)** | [Taras](/Tarnholm/ris-wiki/wiki/regions-Taras) | city | 2,250 | 15 buildings |
+| [Tarentum](/Tarnholm/ris-wiki/wiki/settlements-Tarentum) **(capital)** | [Taras](/Tarnholm/ris-wiki/wiki/regions-Taras) | city | 6,400 | 15 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Tarentum](/Tarnholm/ris-wiki/wiki/settlements-Tarentum), in [Taras](/Tarnholm/ris-wiki/wiki/regions-Taras)** — [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Small Stone Wall](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Sewers (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Paved Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Basin Irrigation (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Olive Press (Rural)](/Tarnholm/ris-wiki/wiki/buildings-olive_cultivation), [Shipwright](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Textile Factory (Urban)](/Tarnholm/ris-wiki/wiki/buildings-textiles_production), [Local Mint (Civic)](/Tarnholm/ris-wiki/wiki/buildings-autonomous_mint), [Murex Snail Collectors (Industry)](/Tarnholm/ris-wiki/wiki/buildings-purple_dye_production), [Temple](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Tarentum](/Tarnholm/ris-wiki/wiki/settlements-Tarentum), in [Taras](/Tarnholm/ris-wiki/wiki/regions-Taras)** — [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Small Stone Wall](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Sewers (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Paved Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shipwright](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Enclosures (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-sedentary_animal_husbandry), [Local Mint (Civic)](/Tarnholm/ris-wiki/wiki/buildings-autonomous_mint), [Temple](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Murex Snail Collectors (Industry)](/Tarnholm/ris-wiki/wiki/buildings-purple_dye_production), [Textile Factory (Urban)](/Tarnholm/ris-wiki/wiki/buildings-textiles_production), [Olive Press (Rural)](/Tarnholm/ris-wiki/wiki/buildings-olive_cultivation)
 
 </details>
 

@@ -205,7 +205,7 @@ Appears on family members — generals, governors, leaders · **3** levels · pu
 
 </details>
 
-Retinue whose arrival is tied to this trait: [Babylonian Historian](/Tarnholm/ris-wiki/wiki/ancillaries-b#babylonian-historian), [Educated Slave](/Tarnholm/ris-wiki/wiki/ancillaries-e#educated-slave), [Hellenic Tutor](/Tarnholm/ris-wiki/wiki/ancillaries-h#hellenic-tutor), [Historian](/Tarnholm/ris-wiki/wiki/ancillaries-h#historian), [Magian Tutor](/Tarnholm/ris-wiki/wiki/ancillaries-m#magian-tutor), [Sophist](/Tarnholm/ris-wiki/wiki/ancillaries-s#sophist), [Tutor](/Tarnholm/ris-wiki/wiki/ancillaries-t#tutor), [Wild Mule](/Tarnholm/ris-wiki/wiki/ancillaries-w#wild-mule), [Wise Mentor](/Tarnholm/ris-wiki/wiki/ancillaries-w#wise-mentor).
+Retinue whose arrival is tied to this trait: [Babylonian Historian](/Tarnholm/ris-wiki/wiki/ancillaries-b#babylonian-historian), [Educated Slave](/Tarnholm/ris-wiki/wiki/ancillaries-e#educated-slave), [Greek Tutor](/Tarnholm/ris-wiki/wiki/ancillaries-g#greek-tutor), [Historian](/Tarnholm/ris-wiki/wiki/ancillaries-h#historian), [Magian Tutor](/Tarnholm/ris-wiki/wiki/ancillaries-m#magian-tutor), [Sophist](/Tarnholm/ris-wiki/wiki/ancillaries-s#sophist), [Tutor](/Tarnholm/ris-wiki/wiki/ancillaries-t#tutor), [Wild Mule](/Tarnholm/ris-wiki/wiki/ancillaries-w#wild-mule), [Wise Mentor](/Tarnholm/ris-wiki/wiki/ancillaries-w#wise-mentor).
 
 <details>
 <summary>How it is gained — 8 triggers, on coming of age, when offered for marriage, lesser general offered for adoption, ending a turn in a settlement</summary>
@@ -555,7 +555,7 @@ _No trigger in the file grants this trait. It comes from the campaign script, fr
 
 ### Impartial Judge
 
-Appears on family members — generals, governors, leaders · **3** levels · pulls against [Judgemental](/Tarnholm/ris-wiki/wiki/traits-j#judgemental), [Punisher Judge](/Tarnholm/ris-wiki/wiki/traits-p#punisher-judge), [Lenient Judge](/Tarnholm/ris-wiki/wiki/traits-l#lenient-judge) · cannot fall back below level 2.
+Appears on family members — generals, governors, leaders · **3** levels · pulls against [Judgemental](/Tarnholm/ris-wiki/wiki/traits-j#judgemental), [Punisher Judge](/Tarnholm/ris-wiki/wiki/traits-p#punisher-judge) · cannot fall back below level 2.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -619,7 +619,7 @@ Appears on family members — generals, governors, leaders · pulls against [Tri
 </details>
 
 <details>
-<summary>How it is gained — 48 triggers, on capturing a settlement, after a battle</summary>
+<summary>How it is gained — 49 triggers, on capturing a settlement, after a battle</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -661,6 +661,7 @@ Appears on family members — generals, governors, leaders · pulls against [Tri
 | on capturing a settlement | +1 | 100% | `IsGeneral and SettlementName Carthage and Trait CelebratedTriumphator < 5 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
 | on capturing a settlement | +1 | 100% | `IsGeneral and SettlementName Alexandria and Trait CelebratedTriumphator < 5 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
 | on capturing a settlement | +1 | 100% | `IsGeneral and SettlementName Pella and Trait CelebratedTriumphator < 5 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
+| on capturing a settlement | +1 | 100% | `IsGeneral and SettlementName Corinth and Trait CelebratedTriumphator < 5 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
 | on capturing a settlement | +1 | 100% | `IsGeneral and SettlementName Sarmizegetusa and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 ) and Trait CelebratedTriumphator < 5` |
 | on capturing a settlement | +1 | 100% | `IsGeneral and SettlementName Antioch and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 ) and Trait CelebratedTriumphator < 5` |
 | after a battle | +2 | 100% | `IsGeneral and WonBattle and BattleOdds < 0.7 and BattleSuccess >= close and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 ) and not TargetFactionType slave and WasAttacker and Tra…` |

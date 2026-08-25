@@ -10,7 +10,7 @@
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/belgae.png" alt="Belgae" width="120" height="120" style="vertical-align:middle">
 
-**[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) · **5** settlements · capital **Viromanduium** · **8,880** people · **4** characters · **19** faction units · **428** regional
+**[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) · **5** settlements · capital **Viromanduium** · **10,300** people · **4** characters · **19** faction units · **428** regional
 
 </div>
 
@@ -32,28 +32,28 @@
 
 ## Starting settlements
 
-Belgae begins with **5 settlements** and **8,880** people.
+Belgae begins with **5 settlements** and **10,300** people.
 
 | Settlement | Region | Size | Population | Already built |
 |---|---|---|---:|---|
-| [Viromanduium](/Tarnholm/ris-wiki/wiki/settlements-Viromanduium) **(capital)** | [Viromandua](/Tarnholm/ris-wiki/wiki/regions-Viromandua) | large town | 2,640 | 9 buildings |
-| [Samarobriva](/Tarnholm/ris-wiki/wiki/settlements-Samarobriva) | [Ambiana](/Tarnholm/ris-wiki/wiki/regions-Ambiana) | town | 1,600 | 4 buildings |
-| [Suessionium](/Tarnholm/ris-wiki/wiki/settlements-Suessionium) | [Suessionia](/Tarnholm/ris-wiki/wiki/regions-Suessionia) | town | 1,400 | 3 buildings |
-| [Bellovacium](/Tarnholm/ris-wiki/wiki/settlements-Bellovacium) | [Bellovacia](/Tarnholm/ris-wiki/wiki/regions-Bellovacia) | town | 1,800 | 3 buildings |
-| [Atrebatium](/Tarnholm/ris-wiki/wiki/settlements-Atrebatium) | [Atrebatia](/Tarnholm/ris-wiki/wiki/regions-Atrebatia) | town | 1,440 | 3 buildings |
+| [Viromanduium](/Tarnholm/ris-wiki/wiki/settlements-Viromanduium) **(capital)** | [Viromandua](/Tarnholm/ris-wiki/wiki/regions-Viromandua) | large town | 2,900 | 11 buildings |
+| [Samarobriva](/Tarnholm/ris-wiki/wiki/settlements-Samarobriva) | [Ambiana](/Tarnholm/ris-wiki/wiki/regions-Ambiana) | town | 1,900 | 6 buildings |
+| [Suessionium](/Tarnholm/ris-wiki/wiki/settlements-Suessionium) | [Suessionia](/Tarnholm/ris-wiki/wiki/regions-Suessionia) | town | 1,700 | 4 buildings |
+| [Bellovacium](/Tarnholm/ris-wiki/wiki/settlements-Bellovacium) | [Bellovacia](/Tarnholm/ris-wiki/wiki/regions-Bellovacia) | town | 2,000 | 4 buildings |
+| [Atrebatium](/Tarnholm/ris-wiki/wiki/settlements-Atrebatium) | [Atrebatia](/Tarnholm/ris-wiki/wiki/regions-Atrebatia) | town | 1,800 | 4 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Viromanduium](/Tarnholm/ris-wiki/wiki/settlements-Viromanduium), in [Viromandua](/Tarnholm/ris-wiki/wiki/regions-Viromandua)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Viromanduium](/Tarnholm/ris-wiki/wiki/settlements-Viromanduium), in [Viromandua](/Tarnholm/ris-wiki/wiki/regions-Viromandua)** — [Small Treasury](/Tarnholm/ris-wiki/wiki/buildings-capital_treasury), [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Contour Furrows (Crops)](/Tarnholm/ris-wiki/wiki/buildings-rainfed_farming), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
 
-**[Samarobriva](/Tarnholm/ris-wiki/wiki/settlements-Samarobriva), in [Ambiana](/Tarnholm/ris-wiki/wiki/regions-Ambiana)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings)
+**[Samarobriva](/Tarnholm/ris-wiki/wiki/settlements-Samarobriva), in [Ambiana](/Tarnholm/ris-wiki/wiki/regions-Ambiana)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Reedland Pasturing (Adaptive husbandry)](/Tarnholm/ris-wiki/wiki/buildings-wetland_pastoralism)
 
-**[Suessionium](/Tarnholm/ris-wiki/wiki/settlements-Suessionium), in [Suessionia](/Tarnholm/ris-wiki/wiki/regions-Suessionia)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region)
+**[Suessionium](/Tarnholm/ris-wiki/wiki/settlements-Suessionium), in [Suessionia](/Tarnholm/ris-wiki/wiki/regions-Suessionia)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Mast Pasturing (Adaptive husbandry)](/Tarnholm/ris-wiki/wiki/buildings-forest_pastoralism), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region)
 
-**[Bellovacium](/Tarnholm/ris-wiki/wiki/settlements-Bellovacium), in [Bellovacia](/Tarnholm/ris-wiki/wiki/regions-Bellovacia)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region)
+**[Bellovacium](/Tarnholm/ris-wiki/wiki/settlements-Bellovacium), in [Bellovacia](/Tarnholm/ris-wiki/wiki/regions-Bellovacia)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Hunting Grounds (Rural)](/Tarnholm/ris-wiki/wiki/buildings-hunters)
 
-**[Atrebatium](/Tarnholm/ris-wiki/wiki/settlements-Atrebatium), in [Atrebatia](/Tarnholm/ris-wiki/wiki/regions-Atrebatia)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region)
+**[Atrebatium](/Tarnholm/ris-wiki/wiki/settlements-Atrebatium), in [Atrebatia](/Tarnholm/ris-wiki/wiki/regions-Atrebatia)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market)
 
 </details>
 

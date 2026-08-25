@@ -10,7 +10,7 @@
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/arverni.png" alt="Arverni" width="120" height="120" style="vertical-align:middle">
 
-**[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) · **3** settlements · capital **Arvernium** · **9,300** people · **4** characters · **20** faction units · **427** regional
+**[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) · **3** settlements · capital **Arvernium** · **10,000** people · **4** characters · **20** faction units · **427** regional
 
 </div>
 
@@ -32,20 +32,20 @@
 
 ## Starting settlements
 
-Arverni begins with **3 settlements** and **9,300** people.
+Arverni begins with **3 settlements** and **10,000** people.
 
 | Settlement | Region | Size | Population | Already built |
 |---|---|---|---:|---|
-| [Arvernium](/Tarnholm/ris-wiki/wiki/settlements-Arvernium) **(capital)** | [Arvernia](/Tarnholm/ris-wiki/wiki/regions-Arvernia) | city | 6,300 | 13 buildings |
-| [Indiciacum](/Tarnholm/ris-wiki/wiki/settlements-Indiciacum) | [Vellavia-Eleutetia](/Tarnholm/ris-wiki/wiki/regions-Vellavia-Eleutetia) | town | 1,500 | 4 buildings |
-| [Eborolacum](/Tarnholm/ris-wiki/wiki/settlements-Eborolacum) | [Arvernia Septentrionalis](/Tarnholm/ris-wiki/wiki/regions-Arvernia_Septentrionalis) | town | 1,500 | 3 buildings |
+| [Arvernium](/Tarnholm/ris-wiki/wiki/settlements-Arvernium) **(capital)** | [Arvernia](/Tarnholm/ris-wiki/wiki/regions-Arvernia) | city | 6,100 | 13 buildings |
+| [Indiciacum](/Tarnholm/ris-wiki/wiki/settlements-Indiciacum) | [Vellavia-Eleutetia](/Tarnholm/ris-wiki/wiki/regions-Vellavia-Eleutetia) | town | 1,900 | 5 buildings |
+| [Eborolacum](/Tarnholm/ris-wiki/wiki/settlements-Eborolacum) | [Arvernia Septentrionalis](/Tarnholm/ris-wiki/wiki/regions-Arvernia_Septentrionalis) | town | 2,000 | 3 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Arvernium](/Tarnholm/ris-wiki/wiki/settlements-Arvernium), in [Arvernia](/Tarnholm/ris-wiki/wiki/regions-Arvernia)** — [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Small Stone Wall](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Sewers (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Highland Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Paved Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Pottery Kiln (Urban)](/Tarnholm/ris-wiki/wiki/buildings-pottery_production), [Sawmill (Rural)](/Tarnholm/ris-wiki/wiki/buildings-timber_industry), [Mines (Industry)](/Tarnholm/ris-wiki/wiki/buildings-mines), [Temple](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Arvernium](/Tarnholm/ris-wiki/wiki/settlements-Arvernium), in [Arvernia](/Tarnholm/ris-wiki/wiki/regions-Arvernia)** — [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Small Stone Wall](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Sewers (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Highland Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Paved Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Temple](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Mines (Industry)](/Tarnholm/ris-wiki/wiki/buildings-mines), [Amphora Maker (Urban)](/Tarnholm/ris-wiki/wiki/buildings-pottery_production), [Sawmill (Rural)](/Tarnholm/ris-wiki/wiki/buildings-timber_industry)
 
-**[Indiciacum](/Tarnholm/ris-wiki/wiki/settlements-Indiciacum), in [Vellavia-Eleutetia](/Tarnholm/ris-wiki/wiki/regions-Vellavia-Eleutetia)** — [Small Colony](/Tarnholm/ris-wiki/wiki/buildings-colony), [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Indirect Rule, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region)
+**[Indiciacum](/Tarnholm/ris-wiki/wiki/settlements-Indiciacum), in [Vellavia-Eleutetia](/Tarnholm/ris-wiki/wiki/regions-Vellavia-Eleutetia)** — [Small Colony](/Tarnholm/ris-wiki/wiki/buildings-colony), [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Indirect Rule, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market)
 
 **[Eborolacum](/Tarnholm/ris-wiki/wiki/settlements-Eborolacum), in [Arvernia Septentrionalis](/Tarnholm/ris-wiki/wiki/regions-Arvernia_Septentrionalis)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region)
 

@@ -40,7 +40,7 @@ But descr_sm_settlements.txt, which is where a culture gets its strategy-map mod
 
 ### Building levels first buildable here — 46
 
-**46** levels declare `settlement_min large_city`, so they are the buildings a settlement can first put up on reaching this size. Counting everything from the bottom of the ladder up to here, **250** of the 273 building levels in the mod are available at this size.
+**46** levels declare `settlement_min large_city`, so they are the buildings a settlement can first put up on reaching this size. Counting everything from the bottom of the ladder up to here, **249** of the 272 building levels in the mod are available at this size.
 
 <details>
 <summary>The 46 levels</summary>
@@ -66,6 +66,7 @@ But descr_sm_settlements.txt, which is where a culture gets its strategy-map mod
 |  | [**Grain Export Port (Food trade)**](/Tarnholm/ris-wiki/wiki/buildings-food_storage) | [food storage](/Tarnholm/ris-wiki/wiki/buildings-food_storage) |
 |  | [**Great Droveways (Husbandry)**](/Tarnholm/ris-wiki/wiki/buildings-sedentary_animal_husbandry) | [sedentary animal husbandry](/Tarnholm/ris-wiki/wiki/buildings-sedentary_animal_husbandry) |
 |  | [**Great Transhumance Roads (Husbandry)**](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism) | [highland pastoralism](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__highways.png" alt="" width="32"> | [**Highways**](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads) | [hinterland roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads) |
 |  | [**Hippodrome (Leisure)**](/Tarnholm/ris-wiki/wiki/buildings-racing_stadium) | [racing stadium](/Tarnholm/ris-wiki/wiki/buildings-racing_stadium) |
 |  | [**Honey and Wax Exports (Rural)**](/Tarnholm/ris-wiki/wiki/buildings-honey_industry) | [honey industry](/Tarnholm/ris-wiki/wiki/buildings-honey_industry) |
 |  | [**Huge Grain Import Network (Food trade)**](/Tarnholm/ris-wiki/wiki/buildings-grain_imports) | [grain imports](/Tarnholm/ris-wiki/wiki/buildings-grain_imports) |
@@ -77,7 +78,7 @@ But descr_sm_settlements.txt, which is where a culture gets its strategy-map mod
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/eastern__great_forum.png" alt="" width="32"> | [**Large Forum**](/Tarnholm/ris-wiki/wiki/buildings-market) | [market](/Tarnholm/ris-wiki/wiki/buildings-market) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/greek__large_stone_wall.png" alt="" width="32"> | [**Large Stone Wall**](/Tarnholm/ris-wiki/wiki/buildings-defenses) | [defenses](/Tarnholm/ris-wiki/wiki/buildings-defenses) |
 |  | [**Lowland Deforestation (Crops)**](/Tarnholm/ris-wiki/wiki/buildings-shifting_cultivation) | [shifting cultivation](/Tarnholm/ris-wiki/wiki/buildings-shifting_cultivation) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/greek__forum.png" alt="" width="32"> | [**Luxury Clothiers Quarter(Urban)**](/Tarnholm/ris-wiki/wiki/buildings-textiles_production) | [textiles production](/Tarnholm/ris-wiki/wiki/buildings-textiles_production) |
+|  | [**Luxury Clothiers Quarter(Urban)**](/Tarnholm/ris-wiki/wiki/buildings-textiles_production) | [textiles production](/Tarnholm/ris-wiki/wiki/buildings-textiles_production) |
 |  | [**Medicine and Perfume Export (Urban)**](/Tarnholm/ris-wiki/wiki/buildings-perfumes_industry) | [perfumes industry](/Tarnholm/ris-wiki/wiki/buildings-perfumes_industry) |
 |  | [**Metalworking District (Industry)**](/Tarnholm/ris-wiki/wiki/buildings-artisans) | [artisans](/Tarnholm/ris-wiki/wiki/buildings-artisans) |
 |  | [**Olive Oil Exports (Rural)**](/Tarnholm/ris-wiki/wiki/buildings-olive_cultivation) | [olive cultivation](/Tarnholm/ris-wiki/wiki/buildings-olive_cultivation) |
@@ -91,14 +92,13 @@ But descr_sm_settlements.txt, which is where a culture gets its strategy-map mod
 |  | [**Spices Exports (Urban)**](/Tarnholm/ris-wiki/wiki/buildings-spices_trading) | [spices trading](/Tarnholm/ris-wiki/wiki/buildings-spices_trading) |
 |  | [**Sulphur Fumigant Exports (Industry)**](/Tarnholm/ris-wiki/wiki/buildings-sulphur_industry) | [sulphur industry](/Tarnholm/ris-wiki/wiki/buildings-sulphur_industry) |
 |  | [**Theatre (Leisure)**](/Tarnholm/ris-wiki/wiki/buildings-theatres) | [theatres](/Tarnholm/ris-wiki/wiki/buildings-theatres) |
-|  | [**Warlord's Reserve Herd (Husbandry)**](/Tarnholm/ris-wiki/wiki/buildings-nomadic_pastoralism) | [nomadic pastoralism](/Tarnholm/ris-wiki/wiki/buildings-nomadic_pastoralism) |
 |  | [**Wine Exports (Rural)**](/Tarnholm/ris-wiki/wiki/buildings-wine_industry) | [wine industry](/Tarnholm/ris-wiki/wiki/buildings-wine_industry) |
 
 </details>
 
 ### Units first raisable here — 1
 
-**1** unit cannot be raised in a smaller settlement — the smallest building level that lists it needs this size. Cumulatively **743** of the 743 distinct units the recruitment file names are raisable at this size.
+**1** unit cannot be raised in a smaller settlement — the smallest building level that lists it needs this size. Cumulatively **744** of the 744 distinct units the recruitment file names are raisable at this size.
 
 | | Unit | Raised at |
 |:-:|---|---|
@@ -108,14 +108,14 @@ But descr_sm_settlements.txt, which is where a culture gets its strategy-map mod
 
 _Nothing in the mod is withheld for a settlement being **this large or larger**. The size clause
 in export_descr_buildings.txt is `settlement_min`, a field on a building level rather than a
-condition, and it appears **273** times with **0** of them negated —
+condition, and it appears **272** times with **0** of them negated —
 a field cannot be. There is no `settlement_max_level` in the file (**0** occurrences) and no
 `settlement_min_level` either (**0**), and **0** `requires` expressions in the whole
 file mention a settlement size at all._
 
 ## At the campaign start
 
-**15** of the 1,305 settlements the campaign file places begin at this size — 1.1% of them. 5 of those are a faction's capital.
+**15** of the 1,306 settlements the campaign file places begin at this size — 1.1% of them. 5 of those are a faction's capital.
 
 <details>
 <summary>Who holds them (9 factions)</summary>
@@ -139,21 +139,21 @@ file mention a settlement size at all._
 
 | Settlement | Held by | Population | Buildings |
 |---|---|---:|---:|
-| [Antiocheia-Margiane](/Tarnholm/ris-wiki/wiki/settlements-Antiocheia-Margiane) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 2,250 | 14 |
-| [Apameia-Syria](/Tarnholm/ris-wiki/wiki/settlements-Apameia-Syria) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 3,500 | 13 |
-| [Athens](/Tarnholm/ris-wiki/wiki/settlements-Athens) ★ | [Athens](/Tarnholm/ris-wiki/wiki/factions-athens) | 9,000 | 16 |
-| [Babylon](/Tarnholm/ris-wiki/wiki/settlements-Babylon) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 4,000 | 15 |
-| [Ephesos](/Tarnholm/ris-wiki/wiki/settlements-Ephesos) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 5,200 | 16 |
-| [Kyrene](/Tarnholm/ris-wiki/wiki/settlements-Kyrene) ★ | [Cyrene](/Tarnholm/ris-wiki/wiki/factions-cyrene) | 6,200 | 15 |
-| [Marakanda](/Tarnholm/ris-wiki/wiki/settlements-Marakanda) | [Bactria](/Tarnholm/ris-wiki/wiki/factions-bactria) | 3,000 | 15 |
-| [Memphis](/Tarnholm/ris-wiki/wiki/settlements-Memphis) | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) | 5,500 | 15 |
-| [Rhodes](/Tarnholm/ris-wiki/wiki/settlements-Rhodes) ★ | [Rhodes](/Tarnholm/ris-wiki/wiki/factions-rhodes) | 6,000 | 13 |
-| [Rome](/Tarnholm/ris-wiki/wiki/settlements-Rome) ★ | [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii) | 9,000 | 15 |
-| [Sardis](/Tarnholm/ris-wiki/wiki/settlements-Sardis) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 5,500 | 13 |
-| [Susa](/Tarnholm/ris-wiki/wiki/settlements-Susa) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 7,500 | 16 |
-| [Syracuse](/Tarnholm/ris-wiki/wiki/settlements-Syracuse) ★ | [Syracuse](/Tarnholm/ris-wiki/wiki/factions-syracuse) | 7,000 | 17 |
-| [Taxila](/Tarnholm/ris-wiki/wiki/settlements-Taxila) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 7,000 | 12 |
-| [Uruk](/Tarnholm/ris-wiki/wiki/settlements-Uruk) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 4,750 | 14 |
+| [Antiocheia-Margiane](/Tarnholm/ris-wiki/wiki/settlements-Antiocheia-Margiane) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 6,500 | 14 |
+| [Apameia-Syria](/Tarnholm/ris-wiki/wiki/settlements-Apameia-Syria) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 5,600 | 13 |
+| [Athens](/Tarnholm/ris-wiki/wiki/settlements-Athens) ★ | [Athens](/Tarnholm/ris-wiki/wiki/factions-athens) | 9,500 | 16 |
+| [Babylon](/Tarnholm/ris-wiki/wiki/settlements-Babylon) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 7,000 | 15 |
+| [Ephesos](/Tarnholm/ris-wiki/wiki/settlements-Ephesos) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 10,000 | 16 |
+| [Kyrene](/Tarnholm/ris-wiki/wiki/settlements-Kyrene) ★ | [Cyrene](/Tarnholm/ris-wiki/wiki/factions-cyrene) | 7,400 | 16 |
+| [Marakanda](/Tarnholm/ris-wiki/wiki/settlements-Marakanda) | [Bactria](/Tarnholm/ris-wiki/wiki/factions-bactria) | 7,300 | 15 |
+| [Memphis](/Tarnholm/ris-wiki/wiki/settlements-Memphis) | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) | 13,000 | 16 |
+| [Rhodes](/Tarnholm/ris-wiki/wiki/settlements-Rhodes) ★ | [Rhodes](/Tarnholm/ris-wiki/wiki/factions-rhodes) | 8,600 | 13 |
+| [Rome](/Tarnholm/ris-wiki/wiki/settlements-Rome) ★ | [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii) | 12,500 | 16 |
+| [Sardis](/Tarnholm/ris-wiki/wiki/settlements-Sardis) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 11,000 | 13 |
+| [Susa](/Tarnholm/ris-wiki/wiki/settlements-Susa) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 8,500 | 16 |
+| [Syracuse](/Tarnholm/ris-wiki/wiki/settlements-Syracuse) ★ | [Syracuse](/Tarnholm/ris-wiki/wiki/factions-syracuse) | 11,000 | 18 |
+| [Taxila](/Tarnholm/ris-wiki/wiki/settlements-Taxila) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 8,300 | 12 |
+| [Uruk](/Tarnholm/ris-wiki/wiki/settlements-Uruk) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 5,500 | 14 |
 
 </details>
 

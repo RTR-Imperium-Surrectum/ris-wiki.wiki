@@ -3,8 +3,8 @@
 [← reference tables](/Tarnholm/ris-wiki/wiki/tags) · [all regions](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
 A homeland tag marks the region a faction comes from. **222** of them exist, one per
-faction with a homeland, and between them they cover **547** of the
-1,311 regions on the map.
+faction with a homeland, and between them they cover **555** of the
+1,312 regions on the map.
 
 <details>
 <summary>Where these answers come from, and what an unestablished effect means</summary>
@@ -18,7 +18,7 @@ write a paired condition — `requires factions { massalia, } and hidden_resourc
 homeland_massaliote` — and all 222 of those pairs are or-ed together into one
 `homeland` condition. That condition is what has consequences:
 
-- **It is required by [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd).** A faction can only install that government in its own homeland, and that level carries 2,939 recruit lines of its own.
+- **It is required by [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd).** A faction can only install that government in its own homeland, and that level carries 2,922 recruit lines of its own.
 - **It blocks 7 other levels**: [Liberation](/Tarnholm/ris-wiki/wiki/buildings-liberation), [Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc), [Small Colony](/Tarnholm/ris-wiki/wiki/buildings-colony), [Large Colony](/Tarnholm/ris-wiki/wiki/buildings-colony), [Local Mint (Civic)](/Tarnholm/ris-wiki/wiki/buildings-autonomous_mint). Your own homeland cannot be given a lesser government, made a colony, or given a local mint.
 - The tag only counts **for the faction it belongs to**. Anyone else holding the region gets nothing from it — the condition tests the owner as well as the tag.
 
@@ -158,7 +158,7 @@ homeland_massaliote` — and all 222 of those pairs are or-ed together into one
 | [Lycian](#lycian) | Lycian League | 6 |
 | [Lysiad](#lysiad) | Lysiad Kingdom | 1 |
 | [Lyttian](#lyttian) | Lyttos | 1 |
-| [Macedonian](#macedonian) | Antigonid Kingdom, Seleucid Empire, Seleucid Rebels, seleucid rebels2, Ptolemaic Empire, Ptolemaic Rebels | 17 |
+| [Macedonian](#macedonian) | Antigonid Kingdom, Seleucid Empire, Seleucid Rebels, Seleucid Rebels, Ptolemaic Empire, Ptolemaic Rebels | 17 |
 | [Maedian](#maedian) | Maedi | 1 |
 | [Mamertine](#mamertine) | Mamertines | 1 |
 | [Marcomannian](#marcomannian) | Marcomanni | 1 |
@@ -187,7 +187,7 @@ homeland_massaliote` — and all 222 of those pairs are or-ed together into one
 | [Paionian](#paionian) | Paeonia | 5 |
 | [Palmyrene](#palmyrene) | Palmyra | 1 |
 | [Paphlagonian](#paphlagonian) | Paphlagonia | 3 |
-| [Parnian](#parnian) | Parni | 1 |
+| [Parnian](#parnian) | Parni | 9 |
 | [Pentapolitan](#pentapolitan) | Pontic Pentapolis | 5 |
 | [Pergamene](#pergamene) | Pergamon | 1 |
 | [Persian](#persian) | Persis | 2 |
@@ -198,7 +198,7 @@ homeland_massaliote` — and all 222 of those pairs are or-ed together into one
 | [Quadian](#quadian) | Quadi | 1 |
 | [Rhodian](#rhodian) | Rhodes | 2 |
 | [Rhoxolanian](#rhoxolanian) | Rhoxolani | 1 |
-| [Roman](#roman) | Rome, The House of Aemilii, The House of Cornelii, The Roman Senate | 1 |
+| [Roman](#roman) | Rome, Roman Rebels, Roman Rebels, The Roman Senate | 1 |
 | [Royal sarmatian](#royal-sarmatian) | Royal Sarmatians | 2 |
 | [Royal scythian](#royal-scythian) | Royal Scythians | 4 |
 | [Sabaean](#sabaean) | Saba | 3 |
@@ -219,7 +219,7 @@ homeland_massaliote` — and all 222 of those pairs are or-ed together into one
 | [Sophenian](#sophenian) | Sophene | 2 |
 | [Sotiate](#sotiate) | Sotiates | 1 |
 | [Spartan](#spartan) | Sparta | 2 |
-| [Suebian](#suebian) | Suebi | 1 |
+| [Suebian](#suebian) | Semnones | 1 |
 | [Sugambrian](#sugambrian) | Sugambri | 1 |
 | [Syracusan](#syracusan) | Syracuse | 1 |
 | [Tarentine](#tarentine) | Taras | 1 |
@@ -710,7 +710,7 @@ Regions: [Gutia](/Tarnholm/ris-wiki/wiki/regions-Gutia) · [Gutia Orientalis](/T
 ## Hadhramite
 
 The homeland of **Hadhramaut**.
-Regions: [Adramitia](/Tarnholm/ris-wiki/wiki/regions-Adramitia) · [Anatolike Chatramonitaia](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Chatramonitaia) · [Omana Kolpos](/Tarnholm/ris-wiki/wiki/regions-Omana_Kolpos) · [Raybun](/Tarnholm/ris-wiki/wiki/regions-Raybun) · [Ssabwat](/Tarnholm/ris-wiki/wiki/regions-Ssabwat)
+Regions: [Adramitia](/Tarnholm/ris-wiki/wiki/regions-Adramitia) · [Anatolike Chatramonitaia](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Chatramonitaia) · [Lhabwat](/Tarnholm/ris-wiki/wiki/regions-Lhabwat) · [Omana Kolpos](/Tarnholm/ris-wiki/wiki/regions-Omana_Kolpos) · [Raybun](/Tarnholm/ris-wiki/wiki/regions-Raybun)
 
 ## Hasmonean
 
@@ -919,7 +919,7 @@ Region: [Lyttos](/Tarnholm/ris-wiki/wiki/regions-Lyttos)
 
 ## Macedonian
 
-The homeland of **Antigonid Kingdom, Seleucid Empire, Seleucid Rebels, seleucid rebels2, Ptolemaic Empire, Ptolemaic Rebels**.
+The homeland of **Antigonid Kingdom, Seleucid Empire, Seleucid Rebels, Seleucid Rebels, Ptolemaic Empire, Ptolemaic Rebels**.
 Regions: [Amphaxitis](/Tarnholm/ris-wiki/wiki/regions-Amphaxitis) · [Apamene](/Tarnholm/ris-wiki/wiki/regions-Apamene) · [Arsinoites-Aphroditopolites Nomoi](/Tarnholm/ris-wiki/wiki/regions-Arsinoites-Aphroditopolites_Nomoi) · [Bottiaia](/Tarnholm/ris-wiki/wiki/regions-Bottiaia) · [Chalkidike](/Tarnholm/ris-wiki/wiki/regions-Chalkidike) · [Datos](/Tarnholm/ris-wiki/wiki/regions-Datos) · [Emathia](/Tarnholm/ris-wiki/wiki/regions-Emathia) · [Gynaikopolites Nomos](/Tarnholm/ris-wiki/wiki/regions-Gynaikopolites_Nomos) · [Leuke Akte](/Tarnholm/ris-wiki/wiki/regions-Leuke_Akte) · [Magnesia](/Tarnholm/ris-wiki/wiki/regions-Magnesia) · [Mesopotamia](/Tarnholm/ris-wiki/wiki/regions-Mesopotamia) · [Mygdonia](/Tarnholm/ris-wiki/wiki/regions-Mygdonia) · [Notia Bottiaia](/Tarnholm/ris-wiki/wiki/regions-Notia_Bottiaia) · [Pieria](/Tarnholm/ris-wiki/wiki/regions-Pieria) · [Pieria-Syria](/Tarnholm/ris-wiki/wiki/regions-Pieria-Syria) · [Syria](/Tarnholm/ris-wiki/wiki/regions-Syria) · [Thinites-Diospolites Mikros Nomoi](/Tarnholm/ris-wiki/wiki/regions-Thinites-Diospolites_Mikros_Nomoi)
 
 ## Maedian
@@ -985,7 +985,7 @@ Region: [Latmikos Kolpos](/Tarnholm/ris-wiki/wiki/regions-Latmikos_Kolpos)
 ## Minaean
 
 The homeland of **Minaeans**.
-Regions: [Boreia Minaia](/Tarnholm/ris-wiki/wiki/regions-Boreia_Minaia) · [Nagran](/Tarnholm/ris-wiki/wiki/regions-Nagran) · [Nashaq](/Tarnholm/ris-wiki/wiki/regions-Nashaq) · [Nassan](/Tarnholm/ris-wiki/wiki/regions-Nassan) · [Qarnawu](/Tarnholm/ris-wiki/wiki/regions-Qarnawu) · [Yathil](/Tarnholm/ris-wiki/wiki/regions-Yathil)
+Regions: [Boreia Minaia](/Tarnholm/ris-wiki/wiki/regions-Boreia_Minaia) · [Nagran](/Tarnholm/ris-wiki/wiki/regions-Nagran) · [Nalhan](/Tarnholm/ris-wiki/wiki/regions-Nalhan) · [Nashaq](/Tarnholm/ris-wiki/wiki/regions-Nashaq) · [Qarnawu](/Tarnholm/ris-wiki/wiki/regions-Qarnawu) · [Yathil](/Tarnholm/ris-wiki/wiki/regions-Yathil)
 
 ## Mossynoecian
 
@@ -1065,7 +1065,7 @@ Regions: [Boreia Paphlagonia](/Tarnholm/ris-wiki/wiki/regions-Boreia_Paphlagonia
 ## Parnian
 
 The homeland of **Parni**.
-Region: [Parnia](/Tarnholm/ris-wiki/wiki/regions-Parnia)
+Regions: [Apauarktikene](/Tarnholm/ris-wiki/wiki/regions-Apauarktikene) · [Komisene](/Tarnholm/ris-wiki/wiki/regions-Komisene) · [Nisaia](/Tarnholm/ris-wiki/wiki/regions-Nisaia) · [Notia Parthia](/Tarnholm/ris-wiki/wiki/regions-Notia_Parthia) · [Parnia](/Tarnholm/ris-wiki/wiki/regions-Parnia) · [Parthia](/Tarnholm/ris-wiki/wiki/regions-Parthia) · [Rhagiane](/Tarnholm/ris-wiki/wiki/regions-Rhagiane) · [Tapyria-Kyrtia](/Tarnholm/ris-wiki/wiki/regions-Tapyria-Kyrtia) · [Xandia-Paria](/Tarnholm/ris-wiki/wiki/regions-Xandia-Paria)
 
 ## Pentapolitan
 
@@ -1119,7 +1119,7 @@ Region: [Rhoxolania](/Tarnholm/ris-wiki/wiki/regions-Rhoxolania)
 
 ## Roman
 
-The homeland of **Rome, The House of Aemilii, The House of Cornelii, The Roman Senate**.
+The homeland of **Rome, Roman Rebels, Roman Rebels, The Roman Senate**.
 Region: [Roma](/Tarnholm/ris-wiki/wiki/regions-Roma)
 
 ## Royal sarmatian
@@ -1135,7 +1135,7 @@ Regions: [Basilike Skythia](/Tarnholm/ris-wiki/wiki/regions-Basilike_Skythia) ·
 ## Sabaean
 
 The homeland of **Saba**.
-Regions: [Manahiytim](/Tarnholm/ris-wiki/wiki/regions-Manahiytim) · [Sabaia](/Tarnholm/ris-wiki/wiki/regions-Sabaia) · [Ssirwakh](/Tarnholm/ris-wiki/wiki/regions-Ssirwakh)
+Regions: [Manahiytim](/Tarnholm/ris-wiki/wiki/regions-Manahiytim) · [Sabaia](/Tarnholm/ris-wiki/wiki/regions-Sabaia) · [Swirwakh](/Tarnholm/ris-wiki/wiki/regions-Swirwakh)
 
 ## Saka
 
@@ -1224,7 +1224,7 @@ Regions: [Lakonia](/Tarnholm/ris-wiki/wiki/regions-Lakonia) · [Lakonikos Kolpos
 
 ## Suebian
 
-The homeland of **Suebi**.
+The homeland of **Semnones**.
 Region: [Semnonia](/Tarnholm/ris-wiki/wiki/regions-Semnonia)
 
 ## Sugambrian

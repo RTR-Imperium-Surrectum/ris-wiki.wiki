@@ -10,7 +10,7 @@
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/vaccaei.png" alt="Vaccaei" width="120" height="120" style="vertical-align:middle">
 
-**[Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) · **2** settlements · capital **Pallantia** · **6,000** people · **2** characters · **15** faction units · **431** regional
+**[Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) · **2** settlements · capital **Pallantia** · **6,100** people · **2** characters · **15** faction units · **431** regional
 
 </div>
 
@@ -22,19 +22,19 @@
 
 ## Starting settlements
 
-Vaccaei begins with **2 settlements** and **6,000** people.
+Vaccaei begins with **2 settlements** and **6,100** people.
 
 | Settlement | Region | Size | Population | Already built |
 |---|---|---|---:|---|
-| [Pallantia](/Tarnholm/ris-wiki/wiki/settlements-Pallantia) **(capital)** | [Vaccaea](/Tarnholm/ris-wiki/wiki/regions-Vaccaea) | large town | 4,500 | 11 buildings |
-| [Intercatia](/Tarnholm/ris-wiki/wiki/settlements-Intercatia) | [Vaccaea Occidentalis](/Tarnholm/ris-wiki/wiki/regions-Vaccaea_Occidentalis) | large town | 1,500 | 10 buildings |
+| [Pallantia](/Tarnholm/ris-wiki/wiki/settlements-Pallantia) **(capital)** | [Vaccaea](/Tarnholm/ris-wiki/wiki/regions-Vaccaea) | large town | 4,300 | 11 buildings |
+| [Intercatia](/Tarnholm/ris-wiki/wiki/settlements-Intercatia) | [Vaccaea Occidentalis](/Tarnholm/ris-wiki/wiki/regions-Vaccaea_Occidentalis) | large town | 1,800 | 11 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Pallantia](/Tarnholm/ris-wiki/wiki/settlements-Pallantia), in [Vaccaea](/Tarnholm/ris-wiki/wiki/regions-Vaccaea)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Horse Trainer (Rural)](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer), [Irrigation Ditches (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Pallantia](/Tarnholm/ris-wiki/wiki/settlements-Pallantia), in [Vaccaea](/Tarnholm/ris-wiki/wiki/regions-Vaccaea)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Basin Irrigation (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Horse Trainer (Rural)](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer)
 
-**[Intercatia](/Tarnholm/ris-wiki/wiki/settlements-Intercatia), in [Vaccaea Occidentalis](/Tarnholm/ris-wiki/wiki/regions-Vaccaea_Occidentalis)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Highland Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Training Grounds](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Intercatia](/Tarnholm/ris-wiki/wiki/settlements-Intercatia), in [Vaccaea Occidentalis](/Tarnholm/ris-wiki/wiki/regions-Vaccaea_Occidentalis)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Highland Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Training Grounds](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Weavery (Urban)](/Tarnholm/ris-wiki/wiki/buildings-textiles_production)
 
 </details>
 

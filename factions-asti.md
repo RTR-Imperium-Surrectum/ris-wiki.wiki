@@ -10,7 +10,7 @@
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/asti.png" alt="Asti" width="120" height="120" style="vertical-align:middle">
 
-**[Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/thracian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Thracian](/Tarnholm/ris-wiki/wiki/religions-thracian) · **1** settlement · capital **Bizye** · **1,800** people · **1** character · **15** faction units · **431** regional
+**[Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/thracian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Thracian](/Tarnholm/ris-wiki/wiki/religions-thracian) · **1** settlement · capital **Bizye** · **3,200** people · **1** character · **15** faction units · **431** regional
 
 </div>
 
@@ -22,11 +22,11 @@
 
 ## Starting settlements
 
-Asti begins with **1 settlement** and **1,800** people.
+Asti begins with **1 settlement** and **3,200** people.
 
 | Settlement | Region | Size | Population | Already built |
 |---|---|---|---:|---|
-| [Bizye](/Tarnholm/ris-wiki/wiki/settlements-Bizye) **(capital)** | [Astia](/Tarnholm/ris-wiki/wiki/regions-Astia) | large town | 1,800 | 11 buildings |
+| [Bizye](/Tarnholm/ris-wiki/wiki/settlements-Bizye) **(capital)** | [Astia](/Tarnholm/ris-wiki/wiki/regions-Astia) | large town | 3,200 | 11 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>

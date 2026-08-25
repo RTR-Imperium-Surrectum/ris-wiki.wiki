@@ -15,13 +15,13 @@
 | Weapon | spear | |
 | Armour | 3 | `██········` 22% |
 | Defence skill | 25 | `███████···` 74% |
-| Shield | 5 | `██████····` 57% |
+| Shield | 5 | `██████····` 58% |
 | Morale | 11 | `████······` 40% |
 | Discipline | normal | |
 | Training | trained | |
 | Men per unit | 40 | `████······` 36% |
-| Recruitment cost | 1,669 dn | `███·······` 30% |
-| Upkeep per turn | 611 dn | `█████·····` 45% |
+| Recruitment cost | 1,669 dn | `███·······` 32% |
+| Upkeep per turn | 611 dn | `█████·····` 48% |
 | Turns to recruit | 2 |  |
 
 
@@ -39,9 +39,9 @@ puts into words is left as the file writes it rather than given a meaning it nev
 
 ## Who can recruit it
 
-A core roster unit for 9 factions, each able to raise it anywhere they hold the right building:
+A core roster unit for 10 factions, each able to raise it anywhere they hold the right building:
 
-[Cherusci](/Tarnholm/ris-wiki/wiki/factions-cherusci) · [Cimbri](/Tarnholm/ris-wiki/wiki/factions-cimbri) · [Hermunduri](/Tarnholm/ris-wiki/wiki/factions-hermunduri) · [Langobardi](/Tarnholm/ris-wiki/wiki/factions-langobardi) · [Lugii](/Tarnholm/ris-wiki/wiki/factions-lugii) · [Marcomanni](/Tarnholm/ris-wiki/wiki/factions-marcomanni) · [Quadi](/Tarnholm/ris-wiki/wiki/factions-quadi) · [Suebi](/Tarnholm/ris-wiki/wiki/factions-suebi) · [Sugambri](/Tarnholm/ris-wiki/wiki/factions-sugambri)
+[Cherusci](/Tarnholm/ris-wiki/wiki/factions-cherusci) · [Cimbri](/Tarnholm/ris-wiki/wiki/factions-cimbri) · [Frisii](/Tarnholm/ris-wiki/wiki/factions-frisii) · [Hermunduri](/Tarnholm/ris-wiki/wiki/factions-hermunduri) · [Langobardi](/Tarnholm/ris-wiki/wiki/factions-langobardi) · [Lugii](/Tarnholm/ris-wiki/wiki/factions-lugii) · [Marcomanni](/Tarnholm/ris-wiki/wiki/factions-marcomanni) · [Quadi](/Tarnholm/ris-wiki/wiki/factions-quadi) · [Semnones](/Tarnholm/ris-wiki/wiki/factions-suebi) · [Sugambri](/Tarnholm/ris-wiki/wiki/factions-sugambri)
 
 Any faction holding one of the provinces below can field it.
 
@@ -61,7 +61,7 @@ Any faction holding one of the provinces below can field it.
 
 | Zone | Provinces |
 |---|---:|
-| [Germanic](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#germanic) | 72 |
+| [Germanic](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#germanic) | 63 |
 
 ## Description
 

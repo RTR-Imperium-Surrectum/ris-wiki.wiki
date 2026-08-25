@@ -10,27 +10,27 @@
 
 | | | Rank in roster |
 |---|---:|---|
-| Attack | 10 | `███·······` 27% |
+| Attack | 10 | `███·······` 28% |
 | Charge bonus | 15 | `██████····` 64% |
 | Weapon | none | |
 | Armour | 3 | `██········` 22% |
 | Defence skill | 13 | `█·········` 14% |
 | Shield | 0 | `█·········` 0% |
-| Morale | 9 | `███·······` 28% |
+| Morale | 9 | `███·······` 27% |
 | Discipline | normal | |
 | Training | trained | |
 | Men per unit | 32 | `██········` 18% |
-| Recruitment cost | 1,766 dn | `████······` 36% |
-| Upkeep per turn | 711 dn | `███████···` 68% |
+| Recruitment cost | 1,766 dn | `████······` 37% |
+| Upkeep per turn | 711 dn | `███████···` 69% |
 | Turns to recruit | 2 |  |
 
 
 **In battle:** Can form Cantabrian circle · Very good stamina
 
 <details>
-<summary>The full attribute list, as the unit file writes it (6)</summary>
+<summary>The full attribute list, as the unit file writes it (4)</summary>
 
-`sea_faring`, `hide_forest`, `cantabrian_circle`, `no_custom`, `mercenary_unit`, `very_hardy`
+`sea_faring`, `hide_forest`, `cantabrian_circle`, `very_hardy`
 
 The names above are the game's own wording for these flags. A flag the mod's text never
 puts into words is left as the file writes it rather than given a meaning it never states.
@@ -39,15 +39,20 @@ puts into words is left as the file writes it rather than given a meaning it nev
 
 ## Who can recruit it
 
-No faction has this on its core roster: it can be raised only in the provinces below.
+A core roster unit for one faction, which can raise it anywhere it holds the right building:
+
+[Royal Scythians](/Tarnholm/ris-wiki/wiki/factions-royal_scythians)
 
 Any faction holding one of the provinces below can field it.
 
 <details>
-<summary>Exactly what a settlement must have, route by route (1)</summary>
+<summary>Exactly what a settlement must have, route by route (4)</summary>
 
 | Building | Also requires |
 |---|---|
+| Indirect Rule | Garrison Building or Tier 1 Military Industrial Complex · Tier 1 Colony |
+| Direct Rule | Garrison Building or Tier 1 Military Industrial Complex · Tier 1 Colony |
+| Homeland | Garrison Building or Tier 1 Military Industrial Complex |
 | Region Information Scroll | Garrison Building or Tier 1 Military Industrial Complex · Scythian area of recruitment · not Dahae area of recruitment · not Alanic area of recruitment · Any Government \| Tier 2 Colony not built |
 
 </details>

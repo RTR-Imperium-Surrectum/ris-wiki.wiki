@@ -1121,8 +1121,8 @@ Retinue whose arrival is tied to this trait: [Leader of the Popular Assembly](/T
 | on capturing a settlement | +2 | 100% | `SettlementName Carmo and FactionType carthage and Trait Captured_Carmo < 1` |
 | on capturing a settlement | +2 | 100% | `SettlementName Nertobriga_Celticorum and FactionType carthage and Trait Captured_Nertobriga < 1` |
 | on capturing a settlement | +2 | 100% | `SettlementName Gades and FactionType carthage and Trait Captured_Gades < 1` |
-| character selected | +5 | 100% | `IsGeneral and Trait Triumphal_Right = 1 and DistanceCapital < 2` |
-| character selected | +5 | 100% | `IsGeneral and Trait Triumphal_Right = 1 and DistanceCapital < 2` |
+| character selected | +5 | 100% | `IsGeneral and Trait Triumphal_Right = 1 and DistanceCapital < 3` |
+| character selected | +5 | 100% | `IsGeneral and Trait Triumphal_Right = 1 and DistanceCapital < 3` |
 | ending a turn in a settlement | +1 | 35% | `FactionType carthage and SettlementName Carthage and Trait PoliticalSupport < 6 and Attribute Influence >= 2 and Trait EstatesC > 2 and Trait Carthage_Disgrace < 1 and Trait ICERating > 4 and Trait NoPoliticsSkill < 1 an…` |
 | after a battle | +5 | 100% | `FactionType carthage and WonBattle and BattleSuccess = crushing and Trait PoliticalSupport < 9 and Trait Carthaginian_Aristocrat > 0 and Trait Carthage_Disgrace < 1` |
 | after a battle | +3 | 50% | `FactionType carthage and WonBattle and BattleSuccess = crushing and Trait PoliticalSupport < 9 and Trait Carthaginian_Aristocrat > 0 and Trait Carthage_Disgrace < 1` |
@@ -1184,7 +1184,7 @@ Appears on family members — generals, governors, leaders · **3** levels · pu
 
 Appears on family members — generals, governors, leaders · pulls against [Uses Strong Watchwords](/Tarnholm/ris-wiki/wiki/traits-u#uses-strong-watchwords), [Uses Good Watchwords](/Tarnholm/ris-wiki/wiki/traits-u#uses-good-watchwords), [Uses Weak Watchwords](/Tarnholm/ris-wiki/wiki/traits-u#uses-weak-watchwords), [Forgets Watchwords](/Tarnholm/ris-wiki/wiki/traits-f#forgets-watchwords) · at most **10** characters may hold it.
 
-**Effects:** -2 Public Security
+**Effects:** -2 Public Security, -1 Troop Morale
 
 > This man's troops do not use watchwords when out on patrols or encountering other bands of soldiers, relying only on colours, standards, and other such devices. A disguised enemy could easily sneak into camp and cause mayhem. This seems to not be a strong enough issue for this man to be stricter on his troop's behaviour.
 
@@ -1203,7 +1203,7 @@ Appears on family members — generals, governors, leaders · pulls against [Use
 
 Appears on family members — generals, governors, leaders · pulls against [Uses Strong Watchwords](/Tarnholm/ris-wiki/wiki/traits-u#uses-strong-watchwords-strong-watchwords-cart), [Uses Good Watchwords](/Tarnholm/ris-wiki/wiki/traits-u#uses-good-watchwords-uses-watchwords-cart), [Uses Weak Watchwords](/Tarnholm/ris-wiki/wiki/traits-u#uses-weak-watchwords-weak-watchwords-cart), [Forgets Watchwords](/Tarnholm/ris-wiki/wiki/traits-f#forgets-watchwords-forgets-watchwords-cart) · at most **10** characters may hold it.
 
-**Effects:** -2 Public Security
+**Effects:** -2 Public Security, -1 Troop Morale
 
 > This man's troops do not use watchwords when out on patrols or encountering other bands of soldiers, relying only on colours, standards, and other such devices. A disguised enemy could easily sneak into camp and cause mayhem. This seems to not be a strong enough issue for this man to be stricter on his troop's behaviour.
 

@@ -10,7 +10,7 @@
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/lyttos.png" alt="Lyttos" width="120" height="120" style="vertical-align:middle">
 
-**[Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/dorian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Dorian](/Tarnholm/ris-wiki/wiki/religions-dorian) · **2** settlements · capital **Lyktos** · **4,300** people · **4** characters · **15** faction units · **431** regional
+**[Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/dorian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Dorian](/Tarnholm/ris-wiki/wiki/religions-dorian) · **2** settlements · capital **Lyktos** · **5,700** people · **4** characters · **15** faction units · **431** regional
 
 </div>
 
@@ -22,19 +22,19 @@
 
 ## Starting settlements
 
-Lyttos begins with **2 settlements** and **4,300** people.
+Lyttos begins with **2 settlements** and **5,700** people.
 
 | Settlement | Region | Size | Population | Already built |
 |---|---|---|---:|---|
-| [Lyktos](/Tarnholm/ris-wiki/wiki/settlements-Lyktos) **(capital)** | [Lyttos](/Tarnholm/ris-wiki/wiki/regions-Lyttos) | large town | 2,500 | 11 buildings |
-| [Lato](/Tarnholm/ris-wiki/wiki/settlements-Lato) | [Latia](/Tarnholm/ris-wiki/wiki/regions-Latia) | town | 1,800 | 4 buildings |
+| [Lyktos](/Tarnholm/ris-wiki/wiki/settlements-Lyktos) **(capital)** | [Lyttos](/Tarnholm/ris-wiki/wiki/regions-Lyttos) | large town | 3,600 | 11 buildings |
+| [Lato](/Tarnholm/ris-wiki/wiki/settlements-Lato) | [Latia](/Tarnholm/ris-wiki/wiki/regions-Latia) | town | 2,100 | 5 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Lyktos](/Tarnholm/ris-wiki/wiki/settlements-Lyktos), in [Lyttos](/Tarnholm/ris-wiki/wiki/regions-Lyttos)** — [Orchards (Rural)](/Tarnholm/ris-wiki/wiki/buildings-agroforestry), [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Irrigation Ditches (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Lyktos](/Tarnholm/ris-wiki/wiki/settlements-Lyktos), in [Lyttos](/Tarnholm/ris-wiki/wiki/regions-Lyttos)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Irrigation Ditches (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Orchards (Rural)](/Tarnholm/ris-wiki/wiki/buildings-agroforestry)
 
-**[Lato](/Tarnholm/ris-wiki/wiki/settlements-Lato), in [Latia](/Tarnholm/ris-wiki/wiki/regions-Latia)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Dependency, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings)
+**[Lato](/Tarnholm/ris-wiki/wiki/settlements-Lato), in [Latia](/Tarnholm/ris-wiki/wiki/regions-Latia)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Dependency, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings)
 
 </details>
 

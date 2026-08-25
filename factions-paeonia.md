@@ -10,7 +10,7 @@
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/paeonia.png" alt="Paeonia" width="120" height="120" style="vertical-align:middle">
 
-**[Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/paeonian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Paeonian](/Tarnholm/ris-wiki/wiki/religions-paeonian) · **2** settlements · capital **Bylazora** · **3,750** people · **2** characters · **16** faction units · **430** regional
+**[Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/paeonian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Paeonian](/Tarnholm/ris-wiki/wiki/religions-paeonian) · **2** settlements · capital **Bylazora** · **5,300** people · **2** characters · **16** faction units · **430** regional
 
 </div>
 
@@ -22,17 +22,17 @@
 
 ## Starting settlements
 
-Paeonia begins with **2 settlements** and **3,750** people.
+Paeonia begins with **2 settlements** and **5,300** people.
 
 | Settlement | Region | Size | Population | Already built |
 |---|---|---|---:|---|
-| [Bylazora](/Tarnholm/ris-wiki/wiki/settlements-Bylazora) **(capital)** | [Paionia](/Tarnholm/ris-wiki/wiki/regions-Paionia) | large town | 2,000 | 11 buildings |
-| [Stoboi](/Tarnholm/ris-wiki/wiki/settlements-Stoboi) | [Erigonia](/Tarnholm/ris-wiki/wiki/regions-Erigonia) | town | 1,750 | 3 buildings |
+| [Bylazora](/Tarnholm/ris-wiki/wiki/settlements-Bylazora) **(capital)** | [Paionia](/Tarnholm/ris-wiki/wiki/regions-Paionia) | large town | 3,000 | 11 buildings |
+| [Stoboi](/Tarnholm/ris-wiki/wiki/settlements-Stoboi) | [Erigonia](/Tarnholm/ris-wiki/wiki/regions-Erigonia) | town | 2,300 | 3 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Bylazora](/Tarnholm/ris-wiki/wiki/settlements-Bylazora), in [Paionia](/Tarnholm/ris-wiki/wiki/regions-Paionia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Horse Trainer (Rural)](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer), [Irrigation Ditches (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Bylazora](/Tarnholm/ris-wiki/wiki/settlements-Bylazora), in [Paionia](/Tarnholm/ris-wiki/wiki/regions-Paionia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Basin Irrigation (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Horse Trainer (Rural)](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer)
 
 **[Stoboi](/Tarnholm/ris-wiki/wiki/settlements-Stoboi), in [Erigonia](/Tarnholm/ris-wiki/wiki/regions-Erigonia)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region)
 

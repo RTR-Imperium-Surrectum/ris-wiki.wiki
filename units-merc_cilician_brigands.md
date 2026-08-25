@@ -16,13 +16,13 @@
 | Charge bonus | 5 | `███·······` 26% |
 | Weapon | sword | |
 | Armour | 4 | `███·······` 33% |
-| Defence skill | 14 | `██········` 20% |
-| Shield | 5 | `██████····` 57% |
-| Morale | 7 | `█·········` 12% |
+| Defence skill | 14 | `██········` 18% |
+| Shield | 5 | `██████····` 58% |
+| Morale | 7 | `█·········` 11% |
 | Discipline | impetuous | |
 | Training | untrained | |
 | Recruitment cost | 2,250 dn | `██████····` 60% |
-| Upkeep per turn | 549 dn | `███·······` 27% |
+| Upkeep per turn | 549 dn | `███·······` 28% |
 | Turns to recruit | 2 |  |
 
 
@@ -41,14 +41,14 @@ puts into words is left as the file writes it rather than given a meaning it nev
 ## Where to hire it
 
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
-offered by **1 pool** covering **4 regions**, at **2,475 dn** to hire and **0 experience**.
+offered by **1 pool** covering **5 regions**, at **2,475 dn** to hire and **0 experience**.
 
 At least one of those pools sells to **any faction** that has an army in range — no faction restriction.
 
 <details>
-<summary>The 4 regions where this unit appears in a mercenary pool</summary>
+<summary>The 5 regions where this unit appears in a mercenary pool</summary>
 
-[Anatolike Tracheiotis](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Tracheiotis) · [Hesperos Tracheiotis](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Tracheiotis) · [Notia Tracheiotis](/Tarnholm/ris-wiki/wiki/regions-Notia_Tracheiotis) · [Tracheiotis](/Tarnholm/ris-wiki/wiki/regions-Tracheiotis)
+[Anatolike Tracheiotis](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Tracheiotis) · [Boreia Tracheiotis](/Tarnholm/ris-wiki/wiki/regions-Boreia_Tracheiotis) · [Hesperos Tracheiotis](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Tracheiotis) · [Notia Tracheiotis](/Tarnholm/ris-wiki/wiki/regions-Notia_Tracheiotis) · [Tracheiotis](/Tarnholm/ris-wiki/wiki/regions-Tracheiotis)
 
 </details>
 

@@ -10,7 +10,7 @@
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/langobardi.png" alt="Langobardi" width="120" height="120" style="vertical-align:middle">
 
-**[Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/germanic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Germanic](/Tarnholm/ris-wiki/wiki/religions-germanic) · **1** settlement · capital **Marionis** · **1,400** people · **2** characters · **17** faction units · **438** regional
+**[Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/germanic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Germanic](/Tarnholm/ris-wiki/wiki/religions-germanic) · **1** settlement · capital **Marionis** · **2,300** people · **2** characters · **17** faction units · **438** regional
 
 </div>
 
@@ -22,16 +22,16 @@
 
 ## Starting settlements
 
-Langobardi begins with **1 settlement** and **1,400** people.
+Langobardi begins with **1 settlement** and **2,300** people.
 
 | Settlement | Region | Size | Population | Already built |
 |---|---|---|---:|---|
-| [Marionis](/Tarnholm/ris-wiki/wiki/settlements-Marionis) **(capital)** | [Langobardia](/Tarnholm/ris-wiki/wiki/regions-Langobardia) | large town | 1,400 | 12 buildings |
+| [Marionis](/Tarnholm/ris-wiki/wiki/settlements-Marionis) **(capital)** | [Langobardia](/Tarnholm/ris-wiki/wiki/regions-Langobardia) | large town | 2,300 | 11 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Marionis](/Tarnholm/ris-wiki/wiki/settlements-Marionis), in [Langobardia](/Tarnholm/ris-wiki/wiki/regions-Langobardia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Reedland Pasturing (Adaptive husbandry)](/Tarnholm/ris-wiki/wiki/buildings-wetland_pastoralism), [Saltworks (Industry)](/Tarnholm/ris-wiki/wiki/buildings-salt_production), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Marionis](/Tarnholm/ris-wiki/wiki/settlements-Marionis), in [Langobardia](/Tarnholm/ris-wiki/wiki/regions-Langobardia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Saltworks (Industry)](/Tarnholm/ris-wiki/wiki/buildings-salt_production), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Reedland Pasturing (Adaptive husbandry)](/Tarnholm/ris-wiki/wiki/buildings-wetland_pastoralism)
 
 </details>
 

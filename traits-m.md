@@ -2,7 +2,7 @@
 
 [← all traits](/Tarnholm/ris-wiki/wiki/traits) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-**65** traits whose display name begins with **M**.
+**64** traits whose display name begins with **M**.
 [A](/Tarnholm/ris-wiki/wiki/traits-a) · [B](/Tarnholm/ris-wiki/wiki/traits-b) · [C](/Tarnholm/ris-wiki/wiki/traits-c) · [D](/Tarnholm/ris-wiki/wiki/traits-d) · [E](/Tarnholm/ris-wiki/wiki/traits-e) · [F](/Tarnholm/ris-wiki/wiki/traits-f) · [G](/Tarnholm/ris-wiki/wiki/traits-g) · [H](/Tarnholm/ris-wiki/wiki/traits-h) · [I](/Tarnholm/ris-wiki/wiki/traits-i) · [J](/Tarnholm/ris-wiki/wiki/traits-j) · [K](/Tarnholm/ris-wiki/wiki/traits-k) · [L](/Tarnholm/ris-wiki/wiki/traits-l) · **M** · [N](/Tarnholm/ris-wiki/wiki/traits-n) · [O](/Tarnholm/ris-wiki/wiki/traits-o) · [P](/Tarnholm/ris-wiki/wiki/traits-p) · [Q](/Tarnholm/ris-wiki/wiki/traits-q) · [R](/Tarnholm/ris-wiki/wiki/traits-r) · [S](/Tarnholm/ris-wiki/wiki/traits-s) · [T](/Tarnholm/ris-wiki/wiki/traits-t) · [U](/Tarnholm/ris-wiki/wiki/traits-u) · [V](/Tarnholm/ris-wiki/wiki/traits-v) · [W](/Tarnholm/ris-wiki/wiki/traits-w) · [Y](/Tarnholm/ris-wiki/wiki/traits-y) · [Z](/Tarnholm/ris-wiki/wiki/traits-z)
 
 ### Maduatenoi
@@ -671,103 +671,6 @@ Appears on family members — generals, governors, leaders · **3** levels · pu
 | after a battle | +1 | 30% | `not WasAttacker and IsGeneral and not WonBattle and BattleSuccess = crushing and BattleOdds <= 0.16 and not Toggled gradual trait loss` |
 | after a battle | +1 | 25% | `not WasAttacker and IsGeneral and not WonBattle and BattleSuccess = crushing and BattleOdds <= 0.16 and Toggled gradual trait loss and Trait GoodRiskyDefender = 0` |
 | on coming of age | +1 | 2% | always |
-
-</details>
-
----
-
-### Medium Estate
-
-Appears on family members — generals, governors, leaders · **4** levels · pulls against Removing Traits, [Burdened with Debt](/Tarnholm/ris-wiki/wiki/traits-b#burdened-with-debt) · cannot fall back below level 1 · never on 17 of the cultures.
-
-| Level | At points | Effects |
-|---|---:|---|
-| **Medium Estate** | 3 | +1 Influence |
-| **Large Estate** | 20 | +1 Management, +1 Influence |
-| **Great Estate** | 40 | +1 Management, +2 Influence, +1 Squalor |
-| **Huge Estate** | 60 | +2 Management, +3 Influence, +1 Farming, +2 Squalor |
-
-<details>
-<summary>What the game says at each level</summary>
-
-**Medium Estate** — Within the territories controled by Carthage, this man owns a medium estate, which reflects the size of his wealth and power. Every day, a few hundreds of slaves and Libyans work for him.
-
-**Large Estate** — This man owns a large estate which reflects the size of his wealth and power. His vast lands yield ever-growing profits, tended to by hundreds of slaves and Libyans under his authority.
-
-**Great Estate** — This man owns a great amount of lands across all the regions dominated by the Carthaginians. Its great extension and plentiful harvest reflects the size of his powerful wealth and growing influence. Harvested from these extensive lands flows a bountiful income, managed by numerous slaves, Libyans, and capable citizens under his authority.
-
-**Huge Estate** — This man owns one of the largest estates across all the regions and peoples dominated by the Carthaginians and it's a source of fierce pride among his family. Thousands of slaves and Libyans plant and harvest the crops that bring him enormous profit while many renowned and capable citizens help him manage the fields. As such, he is respected and envied by the other nobleman for this great wealth.
-
-
-</details>
-
-<details>
-<summary>Cultures that never receive it (17)</summary>
-
-[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) · [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) · [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) · [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) · [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) · [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) · [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian) · [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) · [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) · [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) · [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian)
-
-</details>
-
-Retinue whose arrival is tied to this trait: [Aristocrat Merchant](/Tarnholm/ris-wiki/wiki/ancillaries-a#aristocrat-merchant), [Aristocrat Merchant](/Tarnholm/ris-wiki/wiki/ancillaries-a#aristocrat-merchant-aristocrat-merchant2), [Aristocrat Merchant](/Tarnholm/ris-wiki/wiki/ancillaries-a#aristocrat-merchant-aristocrat-merchant3), [Chief of Estimated Costs](/Tarnholm/ris-wiki/wiki/ancillaries-c#chief-of-estimated-costs), [Chief of the Trade Agents](/Tarnholm/ris-wiki/wiki/ancillaries-c#chief-of-the-trade-agents), [Estate Manager](/Tarnholm/ris-wiki/wiki/ancillaries-e#estate-manager), [Garrison Commander](/Tarnholm/ris-wiki/wiki/ancillaries-g#garrison-commander), [Man of Sidon](/Tarnholm/ris-wiki/wiki/ancillaries-m#man-of-sidon), [Man of Sidon](/Tarnholm/ris-wiki/wiki/ancillaries-m#man-of-sidon-sidon-man2), [Man of Sidon](/Tarnholm/ris-wiki/wiki/ancillaries-m#man-of-sidon-sidon-man3), [Market Inspector](/Tarnholm/ris-wiki/wiki/ancillaries-m#market-inspector).
-
-<details>
-<summary>How it is gained — 53 triggers, when offered for adoption, on coming of age, lesser general offered for adoption, when offered for marriage</summary>
-
-| When | Points | Chance | Conditions |
-|---|---|---:|---|
-| when offered for adoption | +1 | 70% | `FactionType carthage and Trait Punic_Citizen = 0 and Trait Numidian_Nobleman = 0` |
-| when offered for adoption | +10 | 35% | `FactionType carthage and Trait Punic_Citizen = 0 and Trait Numidian_Nobleman = 0` |
-| when offered for adoption | +10 | 30% | `FactionType carthage and Trait Punic_Citizen = 0 and Trait Numidian_Nobleman = 0` |
-| on coming of age | +1 | 80% | `FactionType carthage and FatherTrait Carthaginian_Aristocrat = 1` |
-| on coming of age | +10 | 45% | `FactionType carthage and FatherTrait Carthaginian_Aristocrat = 1` |
-| on coming of age | +10 | 30% | `FactionType carthage and FatherTrait Carthaginian_Aristocrat = 1` |
-| when offered for adoption | +1 | 80% | `FactionType carthage and FatherTrait Carthaginian_Aristocrat = 1` |
-| when offered for adoption | +10 | 35% | `FactionType carthage and FatherTrait Carthaginian_Aristocrat = 1` |
-| when offered for adoption | +10 | 20% | `FactionType carthage and FatherTrait Carthaginian_Aristocrat = 1` |
-| lesser general offered for adoption | +1 | 80% | `FactionType carthage and FatherTrait Carthaginian_Aristocrat = 1` |
-| lesser general offered for adoption | +10 | 25% | `FactionType carthage and FatherTrait Carthaginian_Aristocrat = 1` |
-| lesser general offered for adoption | +10 | 20% | `FactionType carthage and FatherTrait Carthaginian_Aristocrat = 1` |
-| when offered for marriage | +1 | 60% | `FactionType carthage and Trait Carthaginian_Aristocrat = 0` |
-| when offered for marriage | +10 | 35% | `FactionType carthage and Trait Carthaginian_Aristocrat = 0` |
-| when offered for marriage | +10 | 20% | `FactionType carthage and Trait Carthaginian_Aristocrat = 0` |
-| ending a turn in a settlement | +1 | 1% | `FactionType carthage and Trait EstatesC = 0 and Trait Wealthy > 0 and Trait Carthaginian_Aristocrat > 0 and Trait Carthage_Disgrace < 1` |
-| ending a turn in a settlement | +1 | 15% | `FactionType carthage and Trait EstatesC > 0 and Trait Carthaginian_Aristocrat > 0 and Trait Carthage_Disgrace < 1 and Trait NoPoliticsSkill < 1 and Trait AttunedGovernor > 0` |
-| when a building completes in the governed city | +2 | 80% | `SettlementBuildingFinished >= irrigation_ditches and Trait Carthaginian_Citizens > 0 and Trait Ignorance < 1 and Trait Carthage_Disgrace < 1 and FactionType carthage` |
-| when a building completes in the governed city | +2 | 30% | `SettlementBuildingFinished >= irrigation_ditches and Trait Carthaginian_Citizens > 0 and Trait Ignorance < 1 and Trait Carthage_Disgrace < 1 and FactionType carthage` |
-| when a building completes in the governed city | +2 | 10% | `SettlementBuildingFinished >= irrigation_ditches and Trait Carthaginian_Citizens > 0 and Trait Ignorance < 1 and Trait Carthage_Disgrace < 1 and FactionType carthage` |
-| when a building completes in the governed city | +2 | 10% | `SettlementBuildingFinished >= irrigation_ditches and Trait Carthaginian_Citizens > 0 and Trait Ignorance < 1 and Trait Carthage_Disgrace < 1 and FactionType carthage` |
-| when a building completes in the governed city | +2 | 15% | `SettlementBuildingFinished >= irrigation_ditches and Trait Carthaginian_Citizens > 0 and Trait Ignorance < 1 and Trait Carthage_Disgrace < 1 and FactionType carthage` |
-| when a building completes in the governed city | +2 | 10% | `SettlementBuildingFinished >= irrigation_ditches and Trait Carthaginian_Citizens > 0 and Trait Ignorance < 1 and Trait Carthage_Disgrace < 1 and FactionType carthage` |
-| when a building completes in the governed city | +2 | 5% | `SettlementBuildingFinished >= irrigation_ditches and Trait Carthaginian_Citizens > 0 and Trait Ignorance < 1 and Trait Carthage_Disgrace < 1 and FactionType carthage` |
-| when a building completes in the governed city | +2 | 80% | `SettlementBuildingFinished >= irrigation_ditches and Trait Carthaginian_Aristocrat > 0 and Trait Carthage_Disgrace < 1 and FactionType carthage` |
-| when a building completes in the governed city | +3 | 50% | `SettlementBuildingFinished >= irrigation_ditches and Trait Carthaginian_Aristocrat > 0 and Trait Carthage_Disgrace < 1 and FactionType carthage` |
-| when a building completes in the governed city | +3 | 50% | `SettlementBuildingFinished >= irrigation_ditches and Trait Carthaginian_Aristocrat > 0 and Trait Carthage_Disgrace < 1 and FactionType carthage` |
-| when a building completes in the governed city | +3 | 40% | `SettlementBuildingFinished >= irrigation_ditches and Trait Carthaginian_Aristocrat > 0 and Trait Carthage_Disgrace < 1 and FactionType carthage` |
-| when a building completes in the governed city | +3 | 30% | `SettlementBuildingFinished >= irrigation_ditches and Trait Carthaginian_Aristocrat > 0 and Trait Carthage_Disgrace < 1 and FactionType carthage` |
-| when a building completes in the governed city | +3 | 30% | `SettlementBuildingFinished >= irrigation_ditches and Trait Carthaginian_Aristocrat > 0 and Trait Carthage_Disgrace < 1 and FactionType carthage` |
-| when a building completes in the governed city | +3 | 20% | `SettlementBuildingFinished >= irrigation_ditches and Trait Carthaginian_Aristocrat > 0 and Trait Carthage_Disgrace < 1 and FactionType carthage` |
-| ending a turn in a settlement | +1 | 15% | `FactionType carthage and Trait EstatesC > 0 and Trait ICERating >= 4 and Trait GoodAdministrator > 0 and Trait Carthaginian_Citizens > 0 and Trait Ignorance < 1 and Trait Carthage_Disgrace < 1` |
-| ending a turn in a settlement | +1 | 25% | `FactionType carthage and Trait EstatesC > 0 and Trait GoodFarmer > 0 and Trait GoodAdministrator > 0 and Trait Carthaginian_Aristocrat > 0 and Trait Ignorance < 1 and Trait Carthage_Disgrace < 1` |
-| ending a turn in a settlement | +1 | 15% | `FactionType carthage and Trait EstatesC > 0 and Trait GoodFarmer > 0 and Trait GoodAdministrator > 0 and Trait Carthaginian_Aristocrat > 0 and Trait Ignorance < 1 and Trait Carthage_Disgrace < 1` |
-| ending a turn in a settlement | +1 | 8% | `FactionType carthage and Trait WifeFamilyWealth = 5 and Trait Ignorance < 1 and Trait Carthage_Disgrace < 1` |
-| ending a turn in a settlement | +1 | 10% | `FactionType carthage and Trait WifeFamilyWealth = 6 and Trait Carthage_Disgrace < 1` |
-| ending a turn in a settlement | +1 | 15% | `FactionType carthage and Trait EstatesC > 0 and Trait GoodFarmer > 1 and Trait Wealthy > 1 and Trait Carthaginian_Aristocrat > 0 and Treasury > 80000 and Trait Ignorance < 1 and Trait Carthage_Disgrace < 1` |
-| ending a turn in a settlement | +1 | 15% | `FactionType carthage and Trait GoodAdministrator > 0 and Trait Carthaginian_Citizens > 0 and Trait Ignorance < 1 and Trait NaturalIntelligence > 2 and Trait Carthage_Disgrace < 1` |
-| ending a turn in a settlement | +1 | 20% | `FactionType carthage and Trait GoodAdministrator > 0 and Trait Carthaginian_Aristocrat > 0 and Trait Ignorance < 1 and Trait NaturalIntelligence > 2 and Trait Carthage_Disgrace < 1 and Trait Wealthy > 1` |
-| on marriage | +5 | 20% | `FactionType carthage and Trait WifeFamilyWealth > 3 and Trait EstatesC > 0 and Trait Carthaginian_Aristocrat > 0` |
-| on marriage | +5 | 10% | `FactionType carthage and Trait WifeFamilyWealth > 3 and Trait EstatesC > 0 and Trait Carthaginian_Aristocrat > 0` |
-| on marriage | +5 | 20% | `FactionType carthage and Trait WifeFamilyWealth > 3 and Trait EstatesC > 0 and Trait Carthaginian_Aristocrat > 0` |
-| on marriage | +5 | 10% | `FactionType carthage and Trait WifeFamilyWealth > 3 and Trait EstatesC > 0 and Trait Carthaginian_Aristocrat > 0` |
-| on marriage | +4 | 10% | `FactionType carthage and Trait WifeFamilyWealth > 3 and Trait EstatesC > 0 and Trait Carthaginian_Aristocrat > 0` |
-| on marriage | +3 | 10% | `FactionType carthage and Trait WifeFamilyWealth > 3 and Trait EstatesC > 0 and Trait Carthaginian_Aristocrat > 0` |
-| on marriage | +3 | 10% | `FactionType carthage and Trait WifeFamilyWealth > 3 and Trait EstatesC > 0 and Trait Carthaginian_Aristocrat > 0` |
-| on marriage | +3 | 10% | `FactionType carthage and Trait WifeFamilyWealth > 3 and Trait EstatesC > 0 and Trait Carthaginian_Aristocrat > 0` |
-| on marriage | +1 | 25% | `Trait WifeFamilyWealth > 3 and Trait EstatesC < 1 and FactionType carthage` |
-| on marriage | +5 | 10% | `Trait WifeFamilyWealth > 3 and Trait EstatesC < 1 and FactionType carthage` |
-| on marriage | +5 | 25% | `Trait WifeFamilyWealth > 3 and Trait EstatesC < 1 and FactionType carthage` |
-| on marriage | +5 | 15% | `Trait WifeFamilyWealth > 3 and Trait EstatesC < 1 and FactionType carthage` |
-| on marriage | +3 | 15% | `Trait WifeFamilyWealth > 3 and Trait EstatesC < 1 and FactionType carthage` |
-| on marriage | +3 | 10% | `Trait WifeFamilyWealth > 3 and Trait EstatesC < 1 and FactionType carthage` |
 
 </details>
 
@@ -1803,7 +1706,7 @@ Appears on family members — generals, governors, leaders · **4** levels · pu
 </details>
 
 <details>
-<summary>How it is gained — 23 triggers, when offered for adoption, when offered for marriage, on coming of age, ending a turn in a settlement</summary>
+<summary>How it is gained — 24 triggers, when offered for adoption, when offered for marriage, on coming of age, ending a turn in a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1829,6 +1732,7 @@ Appears on family members — generals, governors, leaders · **4** levels · pu
 | at the end of the character's turn | +1 | 1% | `Trait Sobriety >= 1` |
 | lesser general offered for adoption | +1 | 12% | `IsGeneral and Trait NaturalIntelligence > 2` |
 | at the end of the character's turn | +1 | 5% | `Trait Selflessness > 2 and Trait Gambling < 1 and RandomPercent < 5` |
+| at the end of the character's turn | +1 | 20% | `IsGeneral and FactionLeaderTrait Neglects_Artemis > 0` |
 | at the end of the character's turn | +1 | 1% | `Trait Drink > 0 and Trait Supplies < 4` |
 
 </details>

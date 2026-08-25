@@ -11,15 +11,15 @@
 | | | Rank in roster |
 |---|---:|---|
 | Attack | 15 | `████████··` 84% |
-| Charge bonus | 24 | `████████··` 80% |
+| Charge bonus | 24 | `████████··` 81% |
 | Weapon | spear | |
-| Armour | 9 | `█████·····` 50% |
+| Armour | 9 | `█████·····` 51% |
 | Defence skill | 21 | `█████·····` 54% |
-| Shield | 5 | `██████····` 57% |
+| Shield | 5 | `██████····` 58% |
 | Morale | 12 | `██████····` 58% |
 | Discipline | impetuous | |
 | Training | highly_trained | |
-| Men per unit | 30 | `█·········` 8% |
+| Men per unit | 30 | `█·········` 9% |
 | Recruitment cost | 2,149 dn | `██████····` 56% |
 | Upkeep per turn | 865 dn | `████████··` 84% |
 | Turns to recruit | 3 |  |
@@ -39,7 +39,7 @@ puts into words is left as the file writes it rather than given a meaning it nev
 
 A core roster unit for 5 factions, each able to raise it anywhere they hold the right building:
 
-[Hermunduri](/Tarnholm/ris-wiki/wiki/factions-hermunduri) · [Langobardi](/Tarnholm/ris-wiki/wiki/factions-langobardi) · [Marcomanni](/Tarnholm/ris-wiki/wiki/factions-marcomanni) · [Quadi](/Tarnholm/ris-wiki/wiki/factions-quadi) · [Suebi](/Tarnholm/ris-wiki/wiki/factions-suebi)
+[Hermunduri](/Tarnholm/ris-wiki/wiki/factions-hermunduri) · [Langobardi](/Tarnholm/ris-wiki/wiki/factions-langobardi) · [Marcomanni](/Tarnholm/ris-wiki/wiki/factions-marcomanni) · [Quadi](/Tarnholm/ris-wiki/wiki/factions-quadi) · [Semnones](/Tarnholm/ris-wiki/wiki/factions-suebi)
 
 Any faction holding one of the provinces below can field it.
 

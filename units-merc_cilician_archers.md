@@ -12,7 +12,7 @@
 
 | | | Rank in roster |
 |---|---:|---|
-| Attack | 10 | `███·······` 27% |
+| Attack | 10 | `███·······` 28% |
 | Charge bonus | 4 | `██········` 21% |
 | Weapon | none | |
 | Armour | 8 | `█████·····` 47% |
@@ -21,17 +21,17 @@
 | Morale | 8 | `██········` 19% |
 | Discipline | normal | |
 | Training | trained | |
-| Recruitment cost | 2,613 dn | `████████··` 75% |
-| Upkeep per turn | 638 dn | `█████·····` 52% |
+| Recruitment cost | 2,358 dn | `███████···` 65% |
+| Upkeep per turn | 575 dn | `████······` 35% |
 | Turns to recruit | 2 |  |
 
 
-**In battle:** Can swim · Very good stamina
+**In battle:** Very good stamina
 
 <details>
-<summary>The full attribute list, as the unit file writes it (5)</summary>
+<summary>The full attribute list, as the unit file writes it (4)</summary>
 
-`sea_faring`, `can_swim`, `hide_forest`, `mercenary_unit`, `very_hardy`
+`sea_faring`, `hide_forest`, `mercenary_unit`, `very_hardy`
 
 The names above are the game's own wording for these flags. A flag the mod's text never
 puts into words is left as the file writes it rather than given a meaning it never states.
@@ -41,14 +41,14 @@ puts into words is left as the file writes it rather than given a meaning it nev
 ## Where to hire it
 
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
-offered by **1 pool** covering **4 regions**, at **4,589 dn** to hire and **2 experience**.
+offered by **1 pool** covering **5 regions**, at **4,589 dn** to hire and **2 experience**.
 
 At least one of those pools sells to **any faction** that has an army in range — no faction restriction.
 
 <details>
-<summary>The 4 regions where this unit appears in a mercenary pool</summary>
+<summary>The 5 regions where this unit appears in a mercenary pool</summary>
 
-[Anatolike Tracheiotis](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Tracheiotis) · [Hesperos Tracheiotis](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Tracheiotis) · [Notia Tracheiotis](/Tarnholm/ris-wiki/wiki/regions-Notia_Tracheiotis) · [Tracheiotis](/Tarnholm/ris-wiki/wiki/regions-Tracheiotis)
+[Anatolike Tracheiotis](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Tracheiotis) · [Boreia Tracheiotis](/Tarnholm/ris-wiki/wiki/regions-Boreia_Tracheiotis) · [Hesperos Tracheiotis](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Tracheiotis) · [Notia Tracheiotis](/Tarnholm/ris-wiki/wiki/regions-Notia_Tracheiotis) · [Tracheiotis](/Tarnholm/ris-wiki/wiki/regions-Tracheiotis)
 
 </details>
 

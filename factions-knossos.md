@@ -10,7 +10,7 @@
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/knossos.png" alt="Knossos" width="120" height="120" style="vertical-align:middle">
 
-**[Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/dorian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Dorian](/Tarnholm/ris-wiki/wiki/religions-dorian) · **2** settlements · capital **Knosos** · **6,200** people · **4** characters · **17** faction units · **431** regional
+**[Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/dorian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Dorian](/Tarnholm/ris-wiki/wiki/religions-dorian) · **2** settlements · capital **Knosos** · **7,100** people · **4** characters · **17** faction units · **431** regional
 
 </div>
 
@@ -30,19 +30,19 @@
 
 ## Starting settlements
 
-Knossos begins with **2 settlements** and **6,200** people.
+Knossos begins with **2 settlements** and **7,100** people.
 
 | Settlement | Region | Size | Population | Already built |
 |---|---|---|---:|---|
-| [Knosos](/Tarnholm/ris-wiki/wiki/settlements-Knosos) **(capital)** | [Minoa](/Tarnholm/ris-wiki/wiki/regions-Minoa) | large town | 4,000 | 12 buildings |
-| [Aptera](/Tarnholm/ris-wiki/wiki/settlements-Aptera) | [Apteraia](/Tarnholm/ris-wiki/wiki/regions-Apteraia) | large town | 2,200 | 10 buildings |
+| [Knosos](/Tarnholm/ris-wiki/wiki/settlements-Knosos) **(capital)** | [Minoa](/Tarnholm/ris-wiki/wiki/regions-Minoa) | large town | 4,700 | 12 buildings |
+| [Aptera](/Tarnholm/ris-wiki/wiki/settlements-Aptera) | [Apteraia](/Tarnholm/ris-wiki/wiki/regions-Apteraia) | large town | 2,400 | 10 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Knosos](/Tarnholm/ris-wiki/wiki/settlements-Knosos), in [Minoa](/Tarnholm/ris-wiki/wiki/regions-Minoa)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Irrigation Ditches (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Odeon (Leisure)](/Tarnholm/ris-wiki/wiki/buildings-theatres), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Knosos](/Tarnholm/ris-wiki/wiki/settlements-Knosos), in [Minoa](/Tarnholm/ris-wiki/wiki/regions-Minoa)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Irrigation Ditches (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Odeon (Leisure)](/Tarnholm/ris-wiki/wiki/buildings-theatres)
 
-**[Aptera](/Tarnholm/ris-wiki/wiki/settlements-Aptera), in [Apteraia](/Tarnholm/ris-wiki/wiki/regions-Apteraia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Dependency, [Highland Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Training Grounds](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Aptera](/Tarnholm/ris-wiki/wiki/settlements-Aptera), in [Apteraia](/Tarnholm/ris-wiki/wiki/regions-Apteraia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Dependency, [Highland Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Training Grounds](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Weavery (Urban)](/Tarnholm/ris-wiki/wiki/buildings-textiles_production)
 
 </details>
 

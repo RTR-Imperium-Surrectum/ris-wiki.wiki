@@ -10,7 +10,7 @@
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/masaesyli.png" alt="Masaesyli" width="120" height="120" style="vertical-align:middle">
 
-**[Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/libyan.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Libyan](/Tarnholm/ris-wiki/wiki/religions-libyan) · **2** settlements · capital **Siga** · **3,850** people · **3** characters · **12** faction units · **432** regional
+**[Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/libyan.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Libyan](/Tarnholm/ris-wiki/wiki/religions-libyan) · **2** settlements · capital **Siga** · **4,400** people · **3** characters · **12** faction units · **432** regional
 
 </div>
 
@@ -30,19 +30,19 @@
 
 ## Starting settlements
 
-Masaesyli begins with **2 settlements** and **3,850** people.
+Masaesyli begins with **2 settlements** and **4,400** people.
 
 | Settlement | Region | Size | Population | Already built |
 |---|---|---|---:|---|
-| [Siga](/Tarnholm/ris-wiki/wiki/settlements-Siga) **(capital)** | [Shigan](/Tarnholm/ris-wiki/wiki/regions-Shigan) | large town | 2,250 | 12 buildings |
-| [Auzea](/Tarnholm/ris-wiki/wiki/settlements-Auzea) | [Masaesylia Septentrionalis](/Tarnholm/ris-wiki/wiki/regions-Masaesylia_Septentrionalis) | town | 1,600 | 3 buildings |
+| [Siga](/Tarnholm/ris-wiki/wiki/settlements-Siga) **(capital)** | [Shigan](/Tarnholm/ris-wiki/wiki/regions-Shigan) | large town | 2,600 | 12 buildings |
+| [Auzea](/Tarnholm/ris-wiki/wiki/settlements-Auzea) | [Masaesylia Septentrionalis](/Tarnholm/ris-wiki/wiki/regions-Masaesylia_Septentrionalis) | town | 1,800 | 5 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Siga](/Tarnholm/ris-wiki/wiki/settlements-Siga), in [Shigan](/Tarnholm/ris-wiki/wiki/regions-Shigan)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Slope Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Horse Trainer (Rural)](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Siga](/Tarnholm/ris-wiki/wiki/settlements-Siga), in [Shigan](/Tarnholm/ris-wiki/wiki/regions-Shigan)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Highland Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Horse Trainer (Rural)](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer)
 
-**[Auzea](/Tarnholm/ris-wiki/wiki/settlements-Auzea), in [Masaesylia Septentrionalis](/Tarnholm/ris-wiki/wiki/regions-Masaesylia_Septentrionalis)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region)
+**[Auzea](/Tarnholm/ris-wiki/wiki/settlements-Auzea), in [Masaesylia Septentrionalis](/Tarnholm/ris-wiki/wiki/regions-Masaesylia_Septentrionalis)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Hunting Grounds (Rural)](/Tarnholm/ris-wiki/wiki/buildings-hunters)
 
 </details>
 

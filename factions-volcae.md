@@ -10,7 +10,7 @@
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/volcae.png" alt="Volcae" width="120" height="120" style="vertical-align:middle">
 
-**[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) · **4** settlements · capital **Menosgada** · **10,900** people · **4** characters · **19** faction units · **429** regional
+**[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) · **4** settlements · capital **Menosgada** · **11,000** people · **4** characters · **19** faction units · **429** regional
 
 </div>
 
@@ -32,23 +32,23 @@
 
 ## Starting settlements
 
-Volcae begins with **4 settlements** and **10,900** people.
+Volcae begins with **4 settlements** and **11,000** people.
 
 | Settlement | Region | Size | Population | Already built |
 |---|---|---|---:|---|
-| [Menosgada](/Tarnholm/ris-wiki/wiki/settlements-Menosgada) **(capital)** | [Volcaea](/Tarnholm/ris-wiki/wiki/regions-Volcaea) | large town | 5,000 | 10 buildings |
-| [Coridorgis](/Tarnholm/ris-wiki/wiki/settlements-Coridorgis) | [Volcaea Orientalis](/Tarnholm/ris-wiki/wiki/regions-Volcaea_Orientalis) | large town | 3,000 | 9 buildings |
-| [Strevinta](/Tarnholm/ris-wiki/wiki/settlements-Strevinta) | [Volcaea Septentrionalis](/Tarnholm/ris-wiki/wiki/regions-Volcaea_Septentrionalis) | town | 1,500 | 3 buildings |
-| [Eburum](/Tarnholm/ris-wiki/wiki/settlements-Eburum) | [Hercynia](/Tarnholm/ris-wiki/wiki/regions-Hercynia) | town | 1,400 | 3 buildings |
+| [Menosgada](/Tarnholm/ris-wiki/wiki/settlements-Menosgada) **(capital)** | [Volcaea](/Tarnholm/ris-wiki/wiki/regions-Volcaea) | large town | 4,800 | 10 buildings |
+| [Coridorgis](/Tarnholm/ris-wiki/wiki/settlements-Coridorgis) | [Volcaea Orientalis](/Tarnholm/ris-wiki/wiki/regions-Volcaea_Orientalis) | large town | 2,800 | 9 buildings |
+| [Strevinta](/Tarnholm/ris-wiki/wiki/settlements-Strevinta) | [Volcaea Septentrionalis](/Tarnholm/ris-wiki/wiki/regions-Volcaea_Septentrionalis) | town | 1,600 | 4 buildings |
+| [Eburum](/Tarnholm/ris-wiki/wiki/settlements-Eburum) | [Hercynia](/Tarnholm/ris-wiki/wiki/regions-Hercynia) | town | 1,800 | 3 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Menosgada](/Tarnholm/ris-wiki/wiki/settlements-Menosgada), in [Volcaea](/Tarnholm/ris-wiki/wiki/regions-Volcaea)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), [Mast Pasturing (Adaptive husbandry)](/Tarnholm/ris-wiki/wiki/buildings-forest_pastoralism), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Menosgada](/Tarnholm/ris-wiki/wiki/settlements-Menosgada), in [Volcaea](/Tarnholm/ris-wiki/wiki/regions-Volcaea)** — [Small Treasury](/Tarnholm/ris-wiki/wiki/buildings-capital_treasury), [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), [Mast Pasturing (Adaptive husbandry)](/Tarnholm/ris-wiki/wiki/buildings-forest_pastoralism), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
 
-**[Coridorgis](/Tarnholm/ris-wiki/wiki/settlements-Coridorgis), in [Volcaea Orientalis](/Tarnholm/ris-wiki/wiki/regions-Volcaea_Orientalis)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Training Grounds](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Coridorgis](/Tarnholm/ris-wiki/wiki/settlements-Coridorgis), in [Volcaea Orientalis](/Tarnholm/ris-wiki/wiki/regions-Volcaea_Orientalis)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Training Grounds](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Open Field Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-sedentary_animal_husbandry), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
 
-**[Strevinta](/Tarnholm/ris-wiki/wiki/settlements-Strevinta), in [Volcaea Septentrionalis](/Tarnholm/ris-wiki/wiki/regions-Volcaea_Septentrionalis)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region)
+**[Strevinta](/Tarnholm/ris-wiki/wiki/settlements-Strevinta), in [Volcaea Septentrionalis](/Tarnholm/ris-wiki/wiki/regions-Volcaea_Septentrionalis)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market)
 
 **[Eburum](/Tarnholm/ris-wiki/wiki/settlements-Eburum), in [Hercynia](/Tarnholm/ris-wiki/wiki/regions-Hercynia)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region)
 

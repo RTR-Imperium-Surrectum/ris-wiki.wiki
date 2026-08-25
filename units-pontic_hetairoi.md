@@ -14,7 +14,7 @@
 | Charge bonus | 35 | `██████████` 96% |
 | Weapon | spear | |
 | Armour | 15 | `████████··` 84% |
-| Defence skill | 20 | `█████·····` 49% |
+| Defence skill | 20 | `█████·····` 48% |
 | Shield | 0 | `█·········` 0% |
 | Morale | 13 | `███████···` 71% |
 | Discipline | normal | |

@@ -10,7 +10,7 @@
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/treveri.png" alt="Treveri" width="120" height="120" style="vertical-align:middle">
 
-**[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) · **2** settlements · capital **Treverium** · **4,850** people · **2** characters · **20** faction units · **428** regional
+**[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) · **2** settlements · capital **Treverium** · **5,200** people · **2** characters · **20** faction units · **428** regional
 
 </div>
 
@@ -22,19 +22,19 @@
 
 ## Starting settlements
 
-Treveri begins with **2 settlements** and **4,850** people.
+Treveri begins with **2 settlements** and **5,200** people.
 
 | Settlement | Region | Size | Population | Already built |
 |---|---|---|---:|---|
-| [Treverium](/Tarnholm/ris-wiki/wiki/settlements-Treverium) **(capital)** | [Treveria](/Tarnholm/ris-wiki/wiki/regions-Treveria) | large town | 1,850 | 11 buildings |
-| [Oppidum Treverorum](/Tarnholm/ris-wiki/wiki/settlements-Oppidum_Treverorum) | [Treveria Orientalis](/Tarnholm/ris-wiki/wiki/regions-Treveria_Orientalis) | large town | 3,000 | 9 buildings |
+| [Treverium](/Tarnholm/ris-wiki/wiki/settlements-Treverium) **(capital)** | [Treveria](/Tarnholm/ris-wiki/wiki/regions-Treveria) | large town | 2,000 | 11 buildings |
+| [Oppidum Treverorum](/Tarnholm/ris-wiki/wiki/settlements-Oppidum_Treverorum) | [Treveria Orientalis](/Tarnholm/ris-wiki/wiki/regions-Treveria_Orientalis) | large town | 3,200 | 10 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Treverium](/Tarnholm/ris-wiki/wiki/settlements-Treverium), in [Treveria](/Tarnholm/ris-wiki/wiki/regions-Treveria)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Slope Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Horse Trainer (Rural)](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Treverium](/Tarnholm/ris-wiki/wiki/settlements-Treverium), in [Treveria](/Tarnholm/ris-wiki/wiki/regions-Treveria)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Slope Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Horse Trainer (Rural)](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer)
 
-**[Oppidum Treverorum](/Tarnholm/ris-wiki/wiki/settlements-Oppidum_Treverorum), in [Treveria Orientalis](/Tarnholm/ris-wiki/wiki/regions-Treveria_Orientalis)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Training Grounds](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Oppidum Treverorum](/Tarnholm/ris-wiki/wiki/settlements-Oppidum_Treverorum), in [Treveria Orientalis](/Tarnholm/ris-wiki/wiki/regions-Treveria_Orientalis)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Training Grounds](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Contour Furrows (Crops)](/Tarnholm/ris-wiki/wiki/buildings-rainfed_farming), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
 
 </details>
 

@@ -20,7 +20,7 @@ The settlement of the region of **[Samnium](/Tarnholm/ris-wiki/wiki/regions-Samn
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__roads.png" alt="" width="32"> | [hinterland roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads) | [**Roads**](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__market.png" alt="" width="32"> | [market](/Tarnholm/ris-wiki/wiki/buildings-market) | [**Local Market**](/Tarnholm/ris-wiki/wiki/buildings-market) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__shrine.png" alt="" width="32"> | [temples standard](/Tarnholm/ris-wiki/wiki/buildings-temples_standard) | [**Shrine**](/Tarnholm/ris-wiki/wiki/buildings-temples_standard) |
-|  | [hides industry](/Tarnholm/ris-wiki/wiki/buildings-hides_industry) | [**Tannery (Urban)**](/Tarnholm/ris-wiki/wiki/buildings-hides_industry) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__hides_1.png" alt="" width="32"> | [hides industry](/Tarnholm/ris-wiki/wiki/buildings-hides_industry) | [**Tannery (Urban)**](/Tarnholm/ris-wiki/wiki/buildings-hides_industry) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__mic_2.png" alt="" width="32"> | [military industrial complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) | [**Basic Armoury**](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) |
 
 ## What can be recruited here

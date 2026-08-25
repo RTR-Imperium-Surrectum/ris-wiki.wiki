@@ -10,17 +10,17 @@
 
 | | | Rank in roster |
 |---|---:|---|
-| Attack | 16 | `█████████·` 90% |
+| Attack | 16 | `█████████·` 89% |
 | Charge bonus | 27 | `█████████·` 85% |
 | Weapon | spear | |
 | Armour | 12 | `███████···` 71% |
 | Defence skill | 24 | `███████···` 70% |
-| Shield | 5 | `██████····` 57% |
-| Morale | 16 | `██████████` 98% |
+| Shield | 5 | `██████····` 58% |
+| Morale | 16 | `██████████` 97% |
 | Discipline | impetuous | |
 | Training | highly_trained | |
 | Men per unit | 6 | `█·········` 0% |
-| Recruitment cost | 4,807 dn | `██████████` 97% |
+| Recruitment cost | 4,807 dn | `██████████` 96% |
 | Upkeep per turn | 73 dn | `█·········` 3% |
 | Turns to recruit | 4 |  |
 
@@ -41,7 +41,7 @@ puts into words is left as the file writes it rather than given a meaning it nev
 
 A core roster unit for 5 factions, each able to raise it anywhere they hold the right building:
 
-[Hermunduri](/Tarnholm/ris-wiki/wiki/factions-hermunduri) · [Langobardi](/Tarnholm/ris-wiki/wiki/factions-langobardi) · [Marcomanni](/Tarnholm/ris-wiki/wiki/factions-marcomanni) · [Quadi](/Tarnholm/ris-wiki/wiki/factions-quadi) · [Suebi](/Tarnholm/ris-wiki/wiki/factions-suebi)
+[Hermunduri](/Tarnholm/ris-wiki/wiki/factions-hermunduri) · [Langobardi](/Tarnholm/ris-wiki/wiki/factions-langobardi) · [Marcomanni](/Tarnholm/ris-wiki/wiki/factions-marcomanni) · [Quadi](/Tarnholm/ris-wiki/wiki/factions-quadi) · [Semnones](/Tarnholm/ris-wiki/wiki/factions-suebi)
 
 <details>
 <summary>Exactly what a settlement must have, route by route (2)</summary>

@@ -10,7 +10,7 @@
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/odrysians.png" alt="Odrysian Kingdom" width="120" height="120" style="vertical-align:middle">
 
-**[Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/thracian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Thracian](/Tarnholm/ris-wiki/wiki/religions-thracian) · **2** settlements · capital **Seuthopolis** · **2,700** people · **6** characters · **15** faction units · **432** regional
+**[Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/thracian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Thracian](/Tarnholm/ris-wiki/wiki/religions-thracian) · **2** settlements · capital **Seuthopolis** · **5,200** people · **6** characters · **15** faction units · **432** regional
 
 </div>
 
@@ -36,17 +36,17 @@
 
 ## Starting settlements
 
-Odrysian Kingdom begins with **2 settlements** and **2,700** people.
+Odrysian Kingdom begins with **2 settlements** and **5,200** people.
 
 | Settlement | Region | Size | Population | Already built |
 |---|---|---|---:|---|
-| [Seuthopolis](/Tarnholm/ris-wiki/wiki/settlements-Seuthopolis) **(capital)** | [Basilike Brenaia](/Tarnholm/ris-wiki/wiki/regions-Odrysia) | large town | 1,700 | 9 buildings |
-| [Beroia-Thraike](/Tarnholm/ris-wiki/wiki/settlements-Beroia-Thraike) | [Pyrogeria](/Tarnholm/ris-wiki/wiki/regions-Pyrogeria) | town | 1,000 | 3 buildings |
+| [Seuthopolis](/Tarnholm/ris-wiki/wiki/settlements-Seuthopolis) **(capital)** | [Basilike Brenaia](/Tarnholm/ris-wiki/wiki/regions-Odrysia) | large town | 3,200 | 9 buildings |
+| [Beroia-Thraike](/Tarnholm/ris-wiki/wiki/settlements-Beroia-Thraike) | [Pyrogeria](/Tarnholm/ris-wiki/wiki/regions-Pyrogeria) | town | 2,000 | 3 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Seuthopolis](/Tarnholm/ris-wiki/wiki/settlements-Seuthopolis), in [Basilike Brenaia](/Tarnholm/ris-wiki/wiki/regions-Odrysia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Seuthopolis](/Tarnholm/ris-wiki/wiki/settlements-Seuthopolis), in [Basilike Brenaia](/Tarnholm/ris-wiki/wiki/regions-Odrysia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Contour Furrows (Crops)](/Tarnholm/ris-wiki/wiki/buildings-rainfed_farming), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
 
 **[Beroia-Thraike](/Tarnholm/ris-wiki/wiki/settlements-Beroia-Thraike), in [Pyrogeria](/Tarnholm/ris-wiki/wiki/regions-Pyrogeria)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region)
 

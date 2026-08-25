@@ -18,10 +18,10 @@ spawn scripts and what it gives them at the campaign start.
 | **Free Peoples** | `slave` | [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/ionian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Ionian](/Tarnholm/ris-wiki/wiki/religions-ionian) | 502 regions | — |
 | **Hellenistic Rebels** | `hellenistic_rebels` | [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic) | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/macedonian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Macedonian](/Tarnholm/ris-wiki/wiki/religions-macedonian) | none | — |
 | **Ptolemaic Rebels** | `ptolemaic_rebels` | [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/macedonian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Macedonian](/Tarnholm/ris-wiki/wiki/religions-macedonian) | none | 34 unit types |
+| **Roman Rebels** | `roman_rebels_1` | [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/italic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Italic](/Tarnholm/ris-wiki/wiki/religions-italic) | none | 22 unit types |
+| **Roman Rebels** | `roman_rebels_2` | [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/italic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Italic](/Tarnholm/ris-wiki/wiki/religions-italic) | none | 25 unit types |
 | **Seleucid Rebels** | `seleucid_rebels` | [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/macedonian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Macedonian](/Tarnholm/ris-wiki/wiki/religions-macedonian) | 4 regions | 27 unit types |
 | **Seleucid Rebels** | `seleucid_rebels2` | [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/macedonian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Macedonian](/Tarnholm/ris-wiki/wiki/religions-macedonian) | none | 27 unit types |
-| **The House of Aemilii** | `roman_rebels_1` | [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/italic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Italic](/Tarnholm/ris-wiki/wiki/religions-italic) | none | 22 unit types |
-| **The House of Cornelii** | `roman_rebels_2` | [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/italic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Italic](/Tarnholm/ris-wiki/wiki/religions-italic) | none | 25 unit types |
 | **The Roman Senate** | `roman_senate` | [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/italic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Italic](/Tarnholm/ris-wiki/wiki/religions-italic) | none | 22 unit types |
 
 ## What each one is
@@ -92,6 +92,42 @@ Placed on the map by the campaign script, not chosen: `ptolemaic_revolt1.txt` in
 
 `ptolemaic_rebels` is named in the recruitment gate of **34 unit types**, which is why its name turns up on unit pages.
 
+### Roman Rebels (`roman_rebels_1`)
+
+`roman_rebels_1` · culture [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/italic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Italic](/Tarnholm/ris-wiki/wiki/religions-italic) · Legionary infantry and supporting auxiliary troops, limited cavalry
+
+The mod's own text for this faction, verbatim:
+
+> The founding of Rome is shrouded in legend. Legend has it, for example, that the Romans can trace their ancestry back to Aeneas, the hero who escaped from the sack of Troy. The founding of Rome also involves violence and murder. Viewed in a certain light, much of subsequent Roman history can be seen as a continuation of these aggressive ways. Since this time, the Romans have kept fine traditions of warfare and high-stakes (or even murderous) politics.
+>
+> The Brutii know all about Roman politics. The founding of the Republic of Rome involves them closely, as they have been at the heart of the Republic for centuries and can even claim to the ‘Father of the Republic’ in the family. Lucius Junius Brutus pretended to be an idiot for years to avoid being killed by Lucius Tarquinius Superbus (Tarquin), the last king of Rome, and then managed to lead his people in expelling the hated king after the rape of Lucrece. Casting aside his idiot persona, he became one of the first praetors, a ruling office of the patrician class established before the consulship. Lucius Junius Brutus even had his own sons executed for plotting to restore the Tarquins to power. And that’s power politics played out to the bitter end.
+>
+> Membership of the patrician class is what sets the Brutii apart from the other Roman factions. They are counted among the old families of Rome, those related by blood, marriage or adoption to the founders. These are people who have always been important within the social hierarchy, people who would expect to have authority as a matter of course. This is why they now have control of southern Italy. The Brutii would not have expectations of power, however, if they had not been able to deliver the political and military skills that Rome requires. But now, perhaps, with Rome surrounded by enemies within and without, there is a chance to secure ultimate power, to become the new Imperators of a Roman Republic that extends throughout the known world…
+
+_No spawn script in `spawn_scripts/` names it._
+
+**Holds no territory at the campaign start.**
+
+`roman_rebels_1` is named in the recruitment gate of **22 unit types**, which is why its name turns up on unit pages.
+
+### Roman Rebels (`roman_rebels_2`)
+
+`roman_rebels_2` · culture [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/italic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Italic](/Tarnholm/ris-wiki/wiki/religions-italic) · Legionary infantry and supporting auxiliary troops, limited cavalry
+
+The mod's own text for this faction, verbatim:
+
+> The city of Rome had a violent foundation, one that mirrors much of the political and military infighting that happens between the great families of Rome. Romulus murdered Remus for jumping over the walls of the city, and then named himself King and renamed the city in his own honour. The patrician families of Rome claim descent from the adventurers, exiles and warriors Romulus recruited to help establish his city. The Scipii should be numbered among these ancient bloodlines.
+>
+> They are not, perhaps, of quite the first rank, although this in itself means that they are keen to prove themselves the equal of any other Romans, but they are certainly among the optimates, the aristocracy of the city, and have been for many generations. They are important people, used to the privileges of rank and the usages of power, both to further Rome’s ambitions and that of their own family. They have also produced able politicians and generals - the two go hand-in-hand in Rome, as political success rarely comes without success on the battlefield.
+>
+> They are, however, unusual in a couple of respects for a Roman family of the old ways. Firstly, they are extravagantly wealthy. Wealth is one thing, and this always brings power with it, but their use of wealth has sometimes surprised more conservative Romans (and Romans are nothing if not conservative). The Scipii also have a taste for Greek learning and culture, again something that surprises and concerns the conservative elements. Nevertheless, despite these un-Roman ways, the Scipii have the political skills and military competence to make their family greatest in Rome, and possibly the rulers of the known world. They may only directly control a couple of provinces in Italy and Sicily, but their ambitions are boundless... and realistic.
+
+_No spawn script in `spawn_scripts/` names it._
+
+**Holds no territory at the campaign start.**
+
+`roman_rebels_2` is named in the recruitment gate of **25 unit types**, which is why its name turns up on unit pages.
+
 ### Seleucid Rebels (`seleucid_rebels`)
 
 `seleucid_rebels` · culture [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/macedonian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Macedonian](/Tarnholm/ris-wiki/wiki/religions-macedonian) · Versatile mix of pike phalanxes, elite skirmisher infantry and strong cavalry
@@ -117,49 +153,15 @@ Placed on the map by the campaign script, not chosen: `seleucid_revolt1.txt` in 
 
 `seleucid_rebels2` · culture [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/macedonian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Macedonian](/Tarnholm/ris-wiki/wiki/religions-macedonian) · Powerful selection of pike phalanxes, heavy cataphract cavalry and elephants
 
-_The mod ships no campaign description for this faction._
+The mod's own text for this faction, verbatim:
+
+> This faction does not need a description to be written, since it triggers amidst a campaign in a scripted event.
 
 Placed on the map by the campaign script, not chosen: `seleucid_revolt2.txt` in `spawn_scripts/` names it.
 
 **Holds no territory at the campaign start.**
 
 `seleucid_rebels2` is named in the recruitment gate of **27 unit types**, which is why its name turns up on unit pages.
-
-### The House of Aemilii
-
-`roman_rebels_1` · culture [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/italic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Italic](/Tarnholm/ris-wiki/wiki/religions-italic) · Legionary infantry and supporting auxiliary troops, limited cavalry
-
-The mod's own text for this faction, verbatim:
-
-> The founding of Rome is shrouded in legend. Legend has it, for example, that the Romans can trace their ancestry back to Aeneas, the hero who escaped from the sack of Troy. The founding of Rome also involves violence and murder. Viewed in a certain light, much of subsequent Roman history can be seen as a continuation of these aggressive ways. Since this time, the Romans have kept fine traditions of warfare and high-stakes (or even murderous) politics.
->
-> The Brutii know all about Roman politics. The founding of the Republic of Rome involves them closely, as they have been at the heart of the Republic for centuries and can even claim to the ‘Father of the Republic’ in the family. Lucius Junius Brutus pretended to be an idiot for years to avoid being killed by Lucius Tarquinius Superbus (Tarquin), the last king of Rome, and then managed to lead his people in expelling the hated king after the rape of Lucrece. Casting aside his idiot persona, he became one of the first praetors, a ruling office of the patrician class established before the consulship. Lucius Junius Brutus even had his own sons executed for plotting to restore the Tarquins to power. And that’s power politics played out to the bitter end.
->
-> Membership of the patrician class is what sets the Brutii apart from the other Roman factions. They are counted among the old families of Rome, those related by blood, marriage or adoption to the founders. These are people who have always been important within the social hierarchy, people who would expect to have authority as a matter of course. This is why they now have control of southern Italy. The Brutii would not have expectations of power, however, if they had not been able to deliver the political and military skills that Rome requires. But now, perhaps, with Rome surrounded by enemies within and without, there is a chance to secure ultimate power, to become the new Imperators of a Roman Republic that extends throughout the known world…
-
-_No spawn script in `spawn_scripts/` names it._
-
-**Holds no territory at the campaign start.**
-
-`roman_rebels_1` is named in the recruitment gate of **22 unit types**, which is why its name turns up on unit pages.
-
-### The House of Cornelii
-
-`roman_rebels_2` · culture [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/italic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Italic](/Tarnholm/ris-wiki/wiki/religions-italic) · Legionary infantry and supporting auxiliary troops, limited cavalry
-
-The mod's own text for this faction, verbatim:
-
-> The city of Rome had a violent foundation, one that mirrors much of the political and military infighting that happens between the great families of Rome. Romulus murdered Remus for jumping over the walls of the city, and then named himself King and renamed the city in his own honour. The patrician families of Rome claim descent from the adventurers, exiles and warriors Romulus recruited to help establish his city. The Scipii should be numbered among these ancient bloodlines.
->
-> They are not, perhaps, of quite the first rank, although this in itself means that they are keen to prove themselves the equal of any other Romans, but they are certainly among the optimates, the aristocracy of the city, and have been for many generations. They are important people, used to the privileges of rank and the usages of power, both to further Rome’s ambitions and that of their own family. They have also produced able politicians and generals - the two go hand-in-hand in Rome, as political success rarely comes without success on the battlefield.
->
-> They are, however, unusual in a couple of respects for a Roman family of the old ways. Firstly, they are extravagantly wealthy. Wealth is one thing, and this always brings power with it, but their use of wealth has sometimes surprised more conservative Romans (and Romans are nothing if not conservative). The Scipii also have a taste for Greek learning and culture, again something that surprises and concerns the conservative elements. Nevertheless, despite these un-Roman ways, the Scipii have the political skills and military competence to make their family greatest in Rome, and possibly the rulers of the known world. They may only directly control a couple of provinces in Italy and Sicily, but their ambitions are boundless... and realistic.
-
-_No spawn script in `spawn_scripts/` names it._
-
-**Holds no territory at the campaign start.**
-
-`roman_rebels_2` is named in the recruitment gate of **25 unit types**, which is why its name turns up on unit pages.
 
 ### The Roman Senate
 

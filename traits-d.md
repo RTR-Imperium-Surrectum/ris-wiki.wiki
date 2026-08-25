@@ -2,7 +2,7 @@
 
 [← all traits](/Tarnholm/ris-wiki/wiki/traits) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-**66** traits whose display name begins with **D**.
+**67** traits whose display name begins with **D**.
 [A](/Tarnholm/ris-wiki/wiki/traits-a) · [B](/Tarnholm/ris-wiki/wiki/traits-b) · [C](/Tarnholm/ris-wiki/wiki/traits-c) · **D** · [E](/Tarnholm/ris-wiki/wiki/traits-e) · [F](/Tarnholm/ris-wiki/wiki/traits-f) · [G](/Tarnholm/ris-wiki/wiki/traits-g) · [H](/Tarnholm/ris-wiki/wiki/traits-h) · [I](/Tarnholm/ris-wiki/wiki/traits-i) · [J](/Tarnholm/ris-wiki/wiki/traits-j) · [K](/Tarnholm/ris-wiki/wiki/traits-k) · [L](/Tarnholm/ris-wiki/wiki/traits-l) · [M](/Tarnholm/ris-wiki/wiki/traits-m) · [N](/Tarnholm/ris-wiki/wiki/traits-n) · [O](/Tarnholm/ris-wiki/wiki/traits-o) · [P](/Tarnholm/ris-wiki/wiki/traits-p) · [Q](/Tarnholm/ris-wiki/wiki/traits-q) · [R](/Tarnholm/ris-wiki/wiki/traits-r) · [S](/Tarnholm/ris-wiki/wiki/traits-s) · [T](/Tarnholm/ris-wiki/wiki/traits-t) · [U](/Tarnholm/ris-wiki/wiki/traits-u) · [V](/Tarnholm/ris-wiki/wiki/traits-v) · [W](/Tarnholm/ris-wiki/wiki/traits-w) · [Y](/Tarnholm/ris-wiki/wiki/traits-y) · [Z](/Tarnholm/ris-wiki/wiki/traits-z)
 
 ### Daesitiates
@@ -673,7 +673,7 @@ Appears on family members — generals, governors, leaders · pulls against [Asp
 
 **Effects:** no stat effects
 
-> The Basileus of Syracuse harbours a determined vision: the taking of Messana. That city, placed like a dagger at our throat, cannot be left to foreign hands. Whether it belongs to the rogue Mamertines or a greater threat, it is a thorn that must be removed for our security.
+> This man harbours a determined vision: the taking of Messana. That city, placed like a dagger at our throat, cannot be left to foreign hands.
 
 <details>
 <summary>How it is gained — 1 trigger, at the start of the character's turn</summary>
@@ -681,6 +681,26 @@ Appears on family members — generals, governors, leaders · pulls against [Asp
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
 | at the start of the character's turn | +1 | 100% | `FactionType syracuse and IsFactionLeader and Trait Designs_Upon_Messana < 1 and Trait Sicilian_Hegemony < 1 and not I_SettlementOwner Messana = syracuse` |
+
+</details>
+
+---
+
+### Destroyed Engines
+
+Appears on family members — generals, governors, leaders · at most **2** characters may hold it.
+
+**Effects:** -1 Troop Morale, -80 Siege Engineering
+
+> The labour of many weeks was destroyed by fire when a strong wind, aided by the incendiary efforts of groups of citizens from the besieged city, managed to engulf in flames most of the siege engines.
+
+<details>
+<summary>How it is gained — 2 triggers, at the start of the character's turn</summary>
+
+| When | Points | Chance | Conditions |
+|---|---|---:|---|
+| at the start of the character's turn | +1 | 100% | `Trait Destroyed_Engines > 0` |
+| at the start of the character's turn | +1 | 100% | `Trait Destroyed_Engines = 0 and ( Trait BadSiegeAttacker > 0 or Trait Disciplinarian < 2 or Trait BadCommander > 0 or Trait GeneralExperience < 4 ) and IsBesieging and CharacterIsLocal and RandomPercent < 3` |
 
 </details>
 
@@ -857,7 +877,7 @@ Appears on family members — generals, governors, leaders · **4** levels · pu
 Retinue whose arrival is tied to this trait: [Cauldron](/Tarnholm/ris-wiki/wiki/ancillaries-c#cauldron), [Druid](/Tarnholm/ris-wiki/wiki/ancillaries-d#druid), [Euphorion of Chalcis](/Tarnholm/ris-wiki/wiki/ancillaries-e#euphorion-of-chalcis), [Master Embalmer](/Tarnholm/ris-wiki/wiki/ancillaries-m#master-embalmer), [Pontifex](/Tarnholm/ris-wiki/wiki/ancillaries-p#pontifex), [Priest of Herakles](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods), [Priest of Zeus](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods), [Sacred Menhir Carver](/Tarnholm/ris-wiki/wiki/ancillaries-s#sacred-menhir-carver).
 
 <details>
-<summary>How it is gained — 17 triggers, when offered for adoption, when offered for marriage, ending a turn in a settlement, on coming of age</summary>
+<summary>How it is gained — 18 triggers, when offered for adoption, when offered for marriage, ending a turn in a settlement, on coming of age</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -877,6 +897,7 @@ Retinue whose arrival is tied to this trait: [Cauldron](/Tarnholm/ris-wiki/wiki/
 | on coming of age | +1 | 10% | `CultureType carthaginian` |
 | on holding games | +1 | 1% | `not CultureType roman` |
 | at the end of the character's turn | +1 | 5% | `Trait Selflessness > 2 and Trait Gambling < 1 and RandomPercent < 5` |
+| at the end of the character's turn | +1 | 20% | `IsGeneral and FactionLeaderTrait Artemis_Patron > 0` |
 | at the end of the character's turn | +1 | 2% | `Trait TurnsAlive > 5 and RandomPercent < 20` |
 
 </details>
@@ -1144,6 +1165,27 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 
 ---
 
+### Disagrees with the Council
+
+Appears on family members — generals, governors, leaders.
+
+**Effects:** +1 Unrest
+
+> This General has made clear to everyone that he and his supporters disagree entirely with the last decision of the Council of the One Hundred and Four.
+
+<details>
+<summary>How it is gained — 3 triggers, at the end of the character's turn</summary>
+
+| When | Points | Chance | Conditions |
+|---|---|---:|---|
+| at the end of the character's turn | +1 | 15% | `Trait DisagreesWithCouncil > 0` |
+| at the end of the character's turn | +1 | 100% | `Trait Punishment_Accepted > 0 and Trait LoyaltyLevel > 1 and Trait LoyaltyLevel < 7 and ( Trait Prim > 0 or Trait Upright > 0 or Trait Duty > 0 or Trait Coward > 0 or Trait Just > 0 or Trait LenientJustice > 0 or Trait B…` |
+| at the end of the character's turn | +1 | 100% | `Trait Punishment_Refused > 0 and Trait LoyaltyLevel < 9 and ( Trait Corrupt > 0 or Trait Greed > 0 or Trait Pompous > 0 or Trait Insane > 0 or Trait Envy > 0 or Trait Brave > 0 or Trait GoodGeneral > 0 or Trait GoodComma…` |
+
+</details>
+
+---
+
 ### Disappointment to his Father's Legacy
 
 Appears on family members — generals, governors, leaders · **2** levels · pulls against [Heir to his Father's Legacy](/Tarnholm/ris-wiki/wiki/traits-h#heir-to-his-father-s-legacy), [Natural Command Talent](/Tarnholm/ris-wiki/wiki/traits-n#natural-command-talent) · at most **5** characters may hold it · cannot fall back below level 3.
@@ -1175,27 +1217,6 @@ Appears on family members — generals, governors, leaders · **2** levels · pu
 
 ---
 
-### Disciplined Despoiler
-
-Appears on family members — generals, governors, leaders.
-
-**Effects:** -1 Troop Morale, +25 Looting
-
-> This man rigidly believes that the spoils of war belong solely to the State. Every captured spoil is meticulously cataloged and shipped directly back to the capital treasury. While some praise his virtue, his bureaucratic approach denies his men the rewards of victory, leaving them frustrated.
-
-<details>
-<summary>How it is gained — 3 triggers, at the end of the character's turn, after a battle (1 remove points)</summary>
-
-| When | Points | Chance | Conditions |
-|---|---|---:|---|
-| at the end of the character's turn | loses1 | 100% | `Trait SpoilsPatriot > 0` |
-| after a battle | +1 | 100% | `WonBattle and Trait SpoilsManager < 1 and Trait SpoilsScrooge < 1 and Trait SpoilsPopular < 1 and Trait SpoilsPopulist < 1 and Trait SpoilsChampion < 1 and Trait SpoilsPatriot < 1 and Trait SpoilsIncompetent < 1 and Trai…` |
-| after a battle | +1 | 100% | `WonBattle and Trait SpoilsManager < 1 and Trait SpoilsScrooge < 1 and Trait SpoilsPopular < 1 and Trait SpoilsPopulist < 1 and Trait SpoilsChampion < 1 and Trait SpoilsPatriot < 1 and Trait SpoilsIncompetent < 1 and Trai…` |
-
-</details>
-
----
-
 ### Discontent
 
 Appears on family members — generals, governors, leaders · **4** levels · pulls against [Open-minded](/Tarnholm/ris-wiki/wiki/traits-o#open-minded), Remove · cannot fall back below level 5.
@@ -1222,7 +1243,7 @@ Appears on family members — generals, governors, leaders · **4** levels · pu
 </details>
 
 <details>
-<summary>How it is gained — 13 triggers, at the end of the character's turn</summary>
+<summary>How it is gained — 14 triggers, at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1239,6 +1260,7 @@ Appears on family members — generals, governors, leaders · **4** levels · pu
 | at the end of the character's turn | +1 | 5% | `not IsFactionLeader and Treasury < 5000 and Trait LoyaltyLevel < 5 and Trait Approval_Bad < 4 and ( FactionLeaderTrait HarshRuler > 1 or FactionLeaderTrait Corrupt > 1 or FactionLeaderTrait PublicAtheism > 1 or FactionLe…` |
 | at the end of the character's turn | +1 | 2% | `not IsFactionLeader and FactionLeaderTrait BadGeneral > 1 and Trait Approval_Bad < 4` |
 | at the end of the character's turn | +1 | 10% | `not IsFactionLeader and FactionLeaderTrait Corruption_Affair > 0 and Trait Approval_Bad < 4` |
+| at the end of the character's turn | +1 | 100% | `IsGeneral and FactionLeaderTrait Neglects_Artemis > 0` |
 
 </details>
 
@@ -1375,10 +1397,10 @@ Appears on family members — generals, governors, leaders · **6** levels · ca
 
 | Level | At points | Effects |
 |---|---:|---|
-| **Disgraced Family** | 1 | -1 Influence |
+| **Disgraced Family** | 1 | -1 Influence, -10 Tax Collection |
 | **Wealthy Family** | 2 | no stat effects |
 | **Powerful Family** | 3 | +1 Bribe Resistance, +1 Influence |
-| **Impoverished Noble Family** | 4 | +2 Bribe Resistance, +1 Influence |
+| **Impoverished Noble Family** | 4 | +2 Bribe Resistance, +1 Influence, -5 Tax Collection |
 | **Noble Family** | 5 | +3 Bribe Resistance, +2 Influence |
 | **Powerful Noble Family** | 6 | +5 Bribe Resistance, +2 Influence, +1 Management, +2 Personal Security |
 

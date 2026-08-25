@@ -10,7 +10,7 @@
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/gerrha.png" alt="Gerrha" width="120" height="120" style="vertical-align:middle">
 
-**[Arab](/Tarnholm/ris-wiki/wiki/cultures-arab)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/arab.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Arab](/Tarnholm/ris-wiki/wiki/religions-arab) · **3** settlements · capital **Gerrha** · **4,800** people · **2** characters · **20** faction units · **430** regional
+**[Arab](/Tarnholm/ris-wiki/wiki/cultures-arab)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/arab.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Arab](/Tarnholm/ris-wiki/wiki/religions-arab) · **3** settlements · capital **Gerrha** · **5,200** people · **2** characters · **20** faction units · **430** regional
 
 </div>
 
@@ -22,22 +22,22 @@
 
 ## Starting settlements
 
-Gerrha begins with **3 settlements** and **4,800** people.
+Gerrha begins with **3 settlements** and **5,200** people.
 
 | Settlement | Region | Size | Population | Already built |
 |---|---|---|---:|---|
-| [Gerrha](/Tarnholm/ris-wiki/wiki/settlements-Gerrha) **(capital)** | [Gerrhaia](/Tarnholm/ris-wiki/wiki/regions-Gerrhaia) | large town | 1,800 | 12 buildings |
-| [Labai](/Tarnholm/ris-wiki/wiki/settlements-Labai) | [Chattenia](/Tarnholm/ris-wiki/wiki/regions-Chattenia) | town | 1,500 | 4 buildings |
-| [Sabai-Chattenia](/Tarnholm/ris-wiki/wiki/settlements-Sabai-Chattenia) | [Hesperos Chattenia](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Chattenia) | town | 1,500 | 3 buildings |
+| [Gerrha](/Tarnholm/ris-wiki/wiki/settlements-Gerrha) **(capital)** | [Gerrhaia](/Tarnholm/ris-wiki/wiki/regions-Gerrhaia) | large town | 2,500 | 12 buildings |
+| [Labai](/Tarnholm/ris-wiki/wiki/settlements-Labai) | [Chattenia](/Tarnholm/ris-wiki/wiki/regions-Chattenia) | town | 1,400 | 6 buildings |
+| [Sabai-Chattenia](/Tarnholm/ris-wiki/wiki/settlements-Sabai-Chattenia) | [Hesperos Chattenia](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Chattenia) | town | 1,300 | 5 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Gerrha](/Tarnholm/ris-wiki/wiki/settlements-Gerrha), in [Gerrhaia](/Tarnholm/ris-wiki/wiki/regions-Gerrhaia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Date Palm Plantation (Rural)](/Tarnholm/ris-wiki/wiki/buildings-dates_cultivation), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Irrigation Ditches (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Saltworks (Industry)](/Tarnholm/ris-wiki/wiki/buildings-salt_production), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Gerrha](/Tarnholm/ris-wiki/wiki/settlements-Gerrha), in [Gerrhaia](/Tarnholm/ris-wiki/wiki/regions-Gerrhaia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Irrigation Ditches (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Saltworks (Industry)](/Tarnholm/ris-wiki/wiki/buildings-salt_production), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Incense Resin Collectors (Urban)](/Tarnholm/ris-wiki/wiki/buildings-incense_trader), [Date Palm Plantation (Rural)](/Tarnholm/ris-wiki/wiki/buildings-dates_cultivation)
 
-**[Labai](/Tarnholm/ris-wiki/wiki/settlements-Labai), in [Chattenia](/Tarnholm/ris-wiki/wiki/regions-Chattenia)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings)
+**[Labai](/Tarnholm/ris-wiki/wiki/settlements-Labai), in [Chattenia](/Tarnholm/ris-wiki/wiki/regions-Chattenia)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Date Palm Plantation (Rural)](/Tarnholm/ris-wiki/wiki/buildings-dates_cultivation)
 
-**[Sabai-Chattenia](/Tarnholm/ris-wiki/wiki/settlements-Sabai-Chattenia), in [Hesperos Chattenia](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Chattenia)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region)
+**[Sabai-Chattenia](/Tarnholm/ris-wiki/wiki/settlements-Sabai-Chattenia), in [Hesperos Chattenia](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Chattenia)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Nomad Communal Herding (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-nomadic_pastoralism), [Camel Herd (Rural)](/Tarnholm/ris-wiki/wiki/buildings-camels_trade)
 
 </details>
 

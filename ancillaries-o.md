@@ -27,7 +27,7 @@ Acquisition is tied to the trait: [Benevolent Ruler](/Tarnholm/ris-wiki/wiki/tra
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 2% | `AgentType = family and RemainingMPPercentage = 100 and not FactionType antigonid and not FactionType greeks and not FactionType sparta and not FactionType pergamon and not FactionType seleucid and Trait KindRuler > 0` |
+| ending a turn in a settlement | 2% | `AgentType = family and RemainingMPPercentage > 90 and not FactionType antigonid and not FactionType greeks and not FactionType sparta and not FactionType pergamon and not FactionType seleucid and Trait KindRuler > 0` |
 
 </details>
 
@@ -171,7 +171,7 @@ Acquisition is tied to the trait: [Junior Admiral](/Tarnholm/ris-wiki/wiki/trait
 
 **Effects:** +1 Farming
 
-> This man knows the secret arts of making olives grow plump and plentiful. While your people praise his work, you just smile at the wealth it brings to your coffers.
+> This man knows the secret of making olives grow plump and plentiful. While your people praise his work, you just smile at the wealth it brings to your coffers.
 
 Acquisition is tied to traits: [Grower](/Tarnholm/ris-wiki/wiki/traits-g#grower), [Likes Olives](/Tarnholm/ris-wiki/wiki/traits-l#likes-olives).
 
@@ -180,8 +180,8 @@ Acquisition is tied to traits: [Grower](/Tarnholm/ris-wiki/wiki/traits-g#grower)
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 1% | `Trait OliveLover >= 1 and RemainingMPPercentage = 100 and SettlementBuildingExists >= olive_1 and CultureType carthaginian` |
-| ending a turn in a settlement | 1% | `Trait GoodFarmer >= 2 and RemainingMPPercentage = 100 and SettlementBuildingExists >= olive_1` |
+| ending a turn in a settlement | 1% | `Trait OliveLover >= 1 and RemainingMPPercentage > 90 and SettlementBuildingExists >= olive_1 and CultureType carthaginian` |
+| ending a turn in a settlement | 1% | `Trait GoodFarmer >= 2 and RemainingMPPercentage > 90 and SettlementBuildingExists >= olive_1` |
 
 </details>
 
@@ -213,9 +213,9 @@ Acquisition is tied to traits: [Reverent](/Tarnholm/ris-wiki/wiki/traits-r#rever
 | ending a turn in a settlement | 1% | `Trait ReligiousMania > 1 and HasResource greece` |
 | ending a turn in a settlement | 1% | `Trait Pious > 1 and SettlementName Delphoi` |
 | ending a turn in a settlement | 1% | `Trait Pious > 1 and SettlementName Dodona` |
-| ending a turn in a settlement | 2% | `Trait Superstitious >= 1 and RemainingMPPercentage = 100 and SettlementBuildingExists >= brewery` |
-| ending a turn in a settlement | 2% | `IsGeneral and RemainingMPPercentage = 100 and Trait Superstitious >= 2` |
-| ending a turn in a settlement | 2% | `Trait Superstitious >= 1 and RemainingMPPercentage = 100 and SettlementBuildingExists >= temple_unique_sp1` |
+| ending a turn in a settlement | 2% | `Trait Superstitious >= 1 and RemainingMPPercentage > 90 and SettlementBuildingExists >= brewery` |
+| ending a turn in a settlement | 2% | `IsGeneral and RemainingMPPercentage > 90 and Trait Superstitious >= 2` |
+| ending a turn in a settlement | 2% | `Trait Superstitious >= 1 and RemainingMPPercentage > 90 and SettlementBuildingExists >= temple_unique_sp1` |
 
 </details>
 
@@ -243,11 +243,11 @@ Acquisition is tied to traits: NaturalCharisma, [Political General](/Tarnholm/ri
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 3% | `IsGeneral and RemainingMPPercentage = 100 and SettlementBuildingExists >= odeon and SettlementBuildingExists >= imperial_palace` |
-| ending a turn in a settlement | 3% | `Trait NaturalCharisma > 4 and RemainingMPPercentage = 100 and SettlementBuildingExists >= imperial_palace` |
-| ending a turn in a settlement | 3% | `Trait Political_General > 0 and RemainingMPPercentage = 100 and SettlementBuildingExists >= imperial_palace` |
-| ending a turn in a settlement | 3% | `Trait PoliticsSkill > 1 and RemainingMPPercentage = 100 and SettlementBuildingExists >= imperial_palace` |
-| ending a turn in a settlement | 1% | `RemainingMPPercentage = 100 and SettlementBuildingExists = scriptorium_sp3 and RandomPercent < 10 and IsGeneral` |
+| ending a turn in a settlement | 3% | `IsGeneral and RemainingMPPercentage > 90 and SettlementBuildingExists >= odeon and SettlementBuildingExists >= imperial_palace` |
+| ending a turn in a settlement | 3% | `Trait NaturalCharisma > 4 and RemainingMPPercentage > 90 and SettlementBuildingExists >= imperial_palace` |
+| ending a turn in a settlement | 3% | `Trait Political_General > 0 and RemainingMPPercentage > 90 and SettlementBuildingExists >= imperial_palace` |
+| ending a turn in a settlement | 3% | `Trait PoliticsSkill > 1 and RemainingMPPercentage > 90 and SettlementBuildingExists >= imperial_palace` |
+| ending a turn in a settlement | 1% | `RemainingMPPercentage > 90 and SettlementBuildingExists = scriptorium_sp3 and RandomPercent < 10 and IsGeneral` |
 
 </details>
 
@@ -276,7 +276,7 @@ Acquisition is tied to the trait: [Scant Trust](/Tarnholm/ris-wiki/wiki/traits-s
 | When | Chance | Conditions |
 |---|---:|---|
 | on coming of age | 7% | `FatherTrait Paranoia >= 2` |
-| at the end of the character's turn | 1% | `EndedInSettlement and RemainingMPPercentage = 100 and SettlementBuildingExists >= mic_3 and RandomPercent < 10 and IsGeneral` |
+| at the end of the character's turn | 1% | `EndedInSettlement and RemainingMPPercentage > 90 and SettlementBuildingExists >= mic_3 and RandomPercent < 10 and IsGeneral` |
 
 </details>
 
@@ -325,11 +325,11 @@ Acquisition is tied to traits: [Strict Governor](/Tarnholm/ris-wiki/wiki/traits-
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 2% | `IsGeneral and RemainingMPPercentage = 100 and SettlementBuildingExists >= shifting_cultivation_fields and Trait HarshRuler >= 1` |
-| ending a turn in a settlement | 2% | `Trait HarshRuler >= 1 and RemainingMPPercentage = 100 and SettlementBuildingExists >= irrigation_ditches` |
-| ending a turn in a settlement | 2% | `Trait Authoritarian >= 1 and RemainingMPPercentage = 100 and SettlementBuildingExists >= irrigation_ditches` |
-| ending a turn in a settlement | 2% | `Trait Authoritarian >= 1 and RemainingMPPercentage = 100 and SettlementBuildingExists >= contour_furrows` |
-| ending a turn in a settlement | 2% | `Trait Authoritarian >= 1 and RemainingMPPercentage = 100 and SettlementBuildingExists >= drainage_canals` |
+| ending a turn in a settlement | 2% | `IsGeneral and RemainingMPPercentage > 90 and SettlementBuildingExists >= shifting_cultivation_fields and Trait HarshRuler >= 1` |
+| ending a turn in a settlement | 2% | `Trait HarshRuler >= 1 and RemainingMPPercentage > 90 and SettlementBuildingExists >= irrigation_ditches` |
+| ending a turn in a settlement | 2% | `Trait Authoritarian >= 1 and RemainingMPPercentage > 90 and SettlementBuildingExists >= irrigation_ditches` |
+| ending a turn in a settlement | 2% | `Trait Authoritarian >= 1 and RemainingMPPercentage > 90 and SettlementBuildingExists >= contour_furrows` |
+| ending a turn in a settlement | 2% | `Trait Authoritarian >= 1 and RemainingMPPercentage > 90 and SettlementBuildingExists >= drainage_canals` |
 
 </details>
 

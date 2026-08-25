@@ -2,7 +2,7 @@
 
 [← all beliefs](/Tarnholm/ris-wiki/wiki/religions) · [all cultures](/Tarnholm/ris-wiki/wiki/cultures) · [all regions](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-Internal token `indo_greek`, in the hellenic group. **28** of 1,311 regions · named as a people in **32** · **0** factions default to it
+Internal token `indo_greek`, in the hellenic group. **28** of 1,312 regions · named as a people in **32** · **0** factions default to it
 
 <details>
 <summary>Where these answers come from</summary>
@@ -13,7 +13,7 @@ descr_beliefs.txt declares the belief, its pip and its localised name. **Where i
 
 ## Where it is on the map
 
-**28** of the 1,311 regions carry a `rel_indo_greek_…` tag — **2.1%** of the map. What matters is whether it is the **majority** belief in the settlement or a **minority** one. The file records a finer number behind that, and it is not a percentage — the one place it shows is how much `religious_belief` a building generates, which is the table further down.
+**28** of the 1,312 regions carry a `rel_indo_greek_…` tag — **2.1%** of the map. What matters is whether it is the **majority** belief in the settlement or a **minority** one. The file records a finer number behind that, and it is not a percentage — the one place it shows is how much `religious_belief` a building generates, which is the table further down.
 
 | Strength | Regions | Share of its regions |
 |---|---:|---:|
@@ -94,12 +94,12 @@ These building levels generate the belief in a region that already carries its t
 
 ### Spread by conversion — none
 
-_Nothing outside the tier table grants this belief. All 4,459 conditional effect lines were checked for a `religious_belief indo_greek` grant._
+_Nothing outside the tier table grants this belief. All 4,329 conditional effect lines were checked for a `religious_belief indo_greek` grant._
 
 ## What it gates
 
 _**Nothing.** No building level and no recruitment line in the mod is conditioned on a belief:
-all 273 building level blocks and all 29,894 `recruit` lines were checked against every
+all 272 building level blocks and all 29,752 `recruit` lines were checked against every
 `rel_<belief>_<tier>` token, and **0** levels and **0** recruit lines came back. A belief is a
 number a settlement carries, not a key that opens anything._
 

@@ -10,7 +10,7 @@
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/gauts.png" alt="Gauts" width="120" height="120" style="vertical-align:middle">
 
-**[Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/germanic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Germanic](/Tarnholm/ris-wiki/wiki/religions-germanic) · **3** settlements · capital **Gutum** · **4,375** people · **2** characters · **17** faction units · **438** regional
+**[Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/germanic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Germanic](/Tarnholm/ris-wiki/wiki/religions-germanic) · **3** settlements · capital **Gutum** · **5,300** people · **2** characters · **17** faction units · **438** regional
 
 </div>
 
@@ -22,22 +22,22 @@
 
 ## Starting settlements
 
-Gauts begins with **3 settlements** and **4,375** people.
+Gauts begins with **3 settlements** and **5,300** people.
 
 | Settlement | Region | Size | Population | Already built |
 |---|---|---|---:|---|
-| [Gutum](/Tarnholm/ris-wiki/wiki/settlements-Gutum) **(capital)** | [Gutia](/Tarnholm/ris-wiki/wiki/regions-Gutia) | large town | 2,800 | 9 buildings |
-| [Castrum Gutarum](/Tarnholm/ris-wiki/wiki/settlements-Castrum_Gutarum) | [Gutia Orientalis](/Tarnholm/ris-wiki/wiki/regions-Gutia_Orientalis) | town | 875 | 4 buildings |
-| [Oppidum Gutarum](/Tarnholm/ris-wiki/wiki/settlements-Oppidum_Gutarum) | [Insula Gutarum](/Tarnholm/ris-wiki/wiki/regions-Insula_Gutarum) | town | 700 | 4 buildings |
+| [Gutum](/Tarnholm/ris-wiki/wiki/settlements-Gutum) **(capital)** | [Gutia](/Tarnholm/ris-wiki/wiki/regions-Gutia) | large town | 1,900 | 10 buildings |
+| [Castrum Gutarum](/Tarnholm/ris-wiki/wiki/settlements-Castrum_Gutarum) | [Gutia Orientalis](/Tarnholm/ris-wiki/wiki/regions-Gutia_Orientalis) | town | 1,800 | 5 buildings |
+| [Oppidum Gutarum](/Tarnholm/ris-wiki/wiki/settlements-Oppidum_Gutarum) | [Insula Gutarum](/Tarnholm/ris-wiki/wiki/regions-Insula_Gutarum) | town | 1,600 | 5 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Gutum](/Tarnholm/ris-wiki/wiki/settlements-Gutum), in [Gutia](/Tarnholm/ris-wiki/wiki/regions-Gutia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Gutum](/Tarnholm/ris-wiki/wiki/settlements-Gutum), in [Gutia](/Tarnholm/ris-wiki/wiki/regions-Gutia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Contour Furrows (Crops)](/Tarnholm/ris-wiki/wiki/buildings-rainfed_farming), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
 
-**[Castrum Gutarum](/Tarnholm/ris-wiki/wiki/settlements-Castrum_Gutarum), in [Gutia Orientalis](/Tarnholm/ris-wiki/wiki/regions-Gutia_Orientalis)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings)
+**[Castrum Gutarum](/Tarnholm/ris-wiki/wiki/settlements-Castrum_Gutarum), in [Gutia Orientalis](/Tarnholm/ris-wiki/wiki/regions-Gutia_Orientalis)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings)
 
-**[Oppidum Gutarum](/Tarnholm/ris-wiki/wiki/settlements-Oppidum_Gutarum), in [Insula Gutarum](/Tarnholm/ris-wiki/wiki/regions-Insula_Gutarum)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings)
+**[Oppidum Gutarum](/Tarnholm/ris-wiki/wiki/settlements-Oppidum_Gutarum), in [Insula Gutarum](/Tarnholm/ris-wiki/wiki/regions-Insula_Gutarum)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings)
 
 </details>
 

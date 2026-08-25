@@ -10,7 +10,7 @@
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/ilergetes.png" alt="Ilergetes" width="120" height="120" style="vertical-align:middle">
 
-**[Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/iberian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Iberian](/Tarnholm/ris-wiki/wiki/religions-iberian) · **2** settlements · capital **Atanagrus** · **3,500** people · **2** characters · **15** faction units · **431** regional
+**[Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/iberian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Iberian](/Tarnholm/ris-wiki/wiki/religions-iberian) · **2** settlements · capital **Atanagrus** · **4,100** people · **2** characters · **15** faction units · **431** regional
 
 </div>
 
@@ -22,19 +22,19 @@
 
 ## Starting settlements
 
-Ilergetes begins with **2 settlements** and **3,500** people.
+Ilergetes begins with **2 settlements** and **4,100** people.
 
 | Settlement | Region | Size | Population | Already built |
 |---|---|---|---:|---|
-| [Atanagrus](/Tarnholm/ris-wiki/wiki/settlements-Atanagrus) **(capital)** | [Ilergetia Orientalis](/Tarnholm/ris-wiki/wiki/regions-Ilergetia_Orientalis) | large town | 1,500 | 11 buildings |
-| [Ilerda](/Tarnholm/ris-wiki/wiki/settlements-Ilerda) | [Ilergetia](/Tarnholm/ris-wiki/wiki/regions-Ilergetia) | town | 2,000 | 3 buildings |
+| [Atanagrus](/Tarnholm/ris-wiki/wiki/settlements-Atanagrus) **(capital)** | [Ilergetia Orientalis](/Tarnholm/ris-wiki/wiki/regions-Ilergetia_Orientalis) | large town | 1,900 | 11 buildings |
+| [Ilerda](/Tarnholm/ris-wiki/wiki/settlements-Ilerda) | [Ilergetia](/Tarnholm/ris-wiki/wiki/regions-Ilergetia) | town | 2,200 | 6 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Atanagrus](/Tarnholm/ris-wiki/wiki/settlements-Atanagrus), in [Ilergetia Orientalis](/Tarnholm/ris-wiki/wiki/regions-Ilergetia_Orientalis)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Slope Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Horse Breeder (Rural)](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Atanagrus](/Tarnholm/ris-wiki/wiki/settlements-Atanagrus), in [Ilergetia Orientalis](/Tarnholm/ris-wiki/wiki/regions-Ilergetia_Orientalis)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Slope Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Horse Breeder (Rural)](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer)
 
-**[Ilerda](/Tarnholm/ris-wiki/wiki/settlements-Ilerda), in [Ilergetia](/Tarnholm/ris-wiki/wiki/regions-Ilergetia)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region)
+**[Ilerda](/Tarnholm/ris-wiki/wiki/settlements-Ilerda), in [Ilergetia](/Tarnholm/ris-wiki/wiki/regions-Ilergetia)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Irrigation Ditches (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Olive Grove (Rural)](/Tarnholm/ris-wiki/wiki/buildings-olive_cultivation)
 
 </details>
 

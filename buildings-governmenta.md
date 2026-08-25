@@ -26,8 +26,10 @@ _Wording varies by culture: 3 versions of this description exist in the game fil
 
 **What it does**
 
-- -40 taxable income
-- -4 trade income
+- -50 taxable income
+- -5 trade income
+- +1 public order (law)
+- +2 public order (happiness)
 
 **Religious belief** — spreads 51 beliefs, by how much depending on what the region already believes.
 

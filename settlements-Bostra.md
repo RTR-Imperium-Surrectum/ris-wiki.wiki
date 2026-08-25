@@ -14,7 +14,7 @@ The settlement of the region of **[Auranitis](/Tarnholm/ris-wiki/wiki/regions-Au
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/libyan__region_base.png" alt="" width="32"> | [hinterland region](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [**Region Information Scroll**](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/eastern__trader.png" alt="" width="32"> | [market](/Tarnholm/ris-wiki/wiki/buildings-market) | [**Local Barter**](/Tarnholm/ris-wiki/wiki/buildings-market) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__qanat_well.png" alt="" width="32"> | [qanat farming](/Tarnholm/ris-wiki/wiki/buildings-qanat_farming) | [**Qanat Well (Crops)**](/Tarnholm/ris-wiki/wiki/buildings-qanat_farming) |
-|  | [camels trade](/Tarnholm/ris-wiki/wiki/buildings-camels_trade) | [**Camel Herd (Rural)**](/Tarnholm/ris-wiki/wiki/buildings-camels_trade) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__camels_1.png" alt="" width="32"> | [camels trade](/Tarnholm/ris-wiki/wiki/buildings-camels_trade) | [**Camel Herd (Rural)**](/Tarnholm/ris-wiki/wiki/buildings-camels_trade) |
 
 ## What can be recruited here
 

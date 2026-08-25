@@ -10,7 +10,7 @@
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/persis.png" alt="Persis" width="120" height="120" style="vertical-align:middle">
 
-**[Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/iranian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Iranian](/Tarnholm/ris-wiki/wiki/religions-iranian) · **2** settlements · capital **Persepolis** · **5,250** people · **2** characters · **15** faction units · **429** regional
+**[Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/iranian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Iranian](/Tarnholm/ris-wiki/wiki/religions-iranian) · **2** settlements · capital **Persepolis** · **6,200** people · **2** characters · **15** faction units · **429** regional
 
 </div>
 
@@ -22,19 +22,19 @@
 
 ## Starting settlements
 
-Persis begins with **2 settlements** and **5,250** people.
+Persis begins with **2 settlements** and **6,200** people.
 
 | Settlement | Region | Size | Population | Already built |
 |---|---|---|---:|---|
-| [Persepolis](/Tarnholm/ris-wiki/wiki/settlements-Persepolis) **(capital)** | [Persia](/Tarnholm/ris-wiki/wiki/regions-Persia) | city | 2,750 | 14 buildings |
-| [Pasargadai](/Tarnholm/ris-wiki/wiki/settlements-Pasargadai) | [Pasargadaia-Kyrtia](/Tarnholm/ris-wiki/wiki/regions-Pasargadaia-Kyrtia) | large town | 2,500 | 11 buildings |
+| [Persepolis](/Tarnholm/ris-wiki/wiki/settlements-Persepolis) **(capital)** | [Persia](/Tarnholm/ris-wiki/wiki/regions-Persia) | city | 3,200 | 14 buildings |
+| [Pasargadai](/Tarnholm/ris-wiki/wiki/settlements-Pasargadai) | [Pasargadaia-Kyrtia](/Tarnholm/ris-wiki/wiki/regions-Pasargadaia-Kyrtia) | large town | 3,000 | 11 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Persepolis](/Tarnholm/ris-wiki/wiki/settlements-Persepolis), in [Persia](/Tarnholm/ris-wiki/wiki/regions-Persia)** — [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Small Stone Wall](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Sewers (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Tannery (Urban)](/Tarnholm/ris-wiki/wiki/buildings-hides_industry), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Paved Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Basin Irrigation (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Persepolis](/Tarnholm/ris-wiki/wiki/buildings-temples_unique), [Vineyard (Rural)](/Tarnholm/ris-wiki/wiki/buildings-wine_industry), [Jewellery Crafter (Industry)](/Tarnholm/ris-wiki/wiki/buildings-jewelry)
+**[Persepolis](/Tarnholm/ris-wiki/wiki/settlements-Persepolis), in [Persia](/Tarnholm/ris-wiki/wiki/regions-Persia)** — [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Small Stone Wall](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Sewers (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Paved Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Basin Irrigation (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Persepolis](/Tarnholm/ris-wiki/wiki/buildings-temples_unique), [Jewellery Crafter (Industry)](/Tarnholm/ris-wiki/wiki/buildings-jewelry), [Tannery (Urban)](/Tarnholm/ris-wiki/wiki/buildings-hides_industry), [Vineyard (Rural)](/Tarnholm/ris-wiki/wiki/buildings-wine_industry)
 
-**[Pasargadai](/Tarnholm/ris-wiki/wiki/settlements-Pasargadai), in [Pasargadaia-Kyrtia](/Tarnholm/ris-wiki/wiki/regions-Pasargadaia-Kyrtia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Slope Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Horse Trainer (Rural)](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Training Grounds](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Pasargadai](/Tarnholm/ris-wiki/wiki/settlements-Pasargadai), in [Pasargadaia-Kyrtia](/Tarnholm/ris-wiki/wiki/regions-Pasargadaia-Kyrtia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Highland Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Training Grounds](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Horse Trainer (Rural)](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer)
 
 </details>
 

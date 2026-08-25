@@ -10,7 +10,7 @@
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/eravisci.png" alt="Eravisci" width="120" height="120" style="vertical-align:middle">
 
-**[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) · **4** settlements · capital **Aquincum** · **6,600** people · **2** characters · **19** faction units · **429** regional
+**[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) · **4** settlements · capital **Aquincum** · **7,900** people · **2** characters · **19** faction units · **429** regional
 
 </div>
 
@@ -22,23 +22,23 @@
 
 ## Starting settlements
 
-Eravisci begins with **4 settlements** and **6,600** people.
+Eravisci begins with **4 settlements** and **7,900** people.
 
 | Settlement | Region | Size | Population | Already built |
 |---|---|---|---:|---|
-| [Aquincum](/Tarnholm/ris-wiki/wiki/settlements-Aquincum) **(capital)** | [Eraviscia](/Tarnholm/ris-wiki/wiki/regions-Eraviscia) | large town | 2,000 | 10 buildings |
-| [Oppidum Eraviscorum](/Tarnholm/ris-wiki/wiki/settlements-Oppidum_Eraviscorum) | [Eraviscia Occidentalis](/Tarnholm/ris-wiki/wiki/regions-Eraviscia_Occidentalis) | town | 1,500 | 3 buildings |
-| [Bormanum](/Tarnholm/ris-wiki/wiki/settlements-Bormanum) | [Eraviscia Orientalis](/Tarnholm/ris-wiki/wiki/regions-Eraviscia_Orientalis) | town | 1,600 | 3 buildings |
-| [Eraviscium](/Tarnholm/ris-wiki/wiki/settlements-Eraviscium) | [Eraviscia Septentrionalis](/Tarnholm/ris-wiki/wiki/regions-Eraviscia_Septentrionalis) | town | 1,500 | 3 buildings |
+| [Aquincum](/Tarnholm/ris-wiki/wiki/settlements-Aquincum) **(capital)** | [Eraviscia](/Tarnholm/ris-wiki/wiki/regions-Eraviscia) | large town | 2,400 | 12 buildings |
+| [Oppidum Eraviscorum](/Tarnholm/ris-wiki/wiki/settlements-Oppidum_Eraviscorum) | [Eraviscia Occidentalis](/Tarnholm/ris-wiki/wiki/regions-Eraviscia_Occidentalis) | town | 1,900 | 4 buildings |
+| [Bormanum](/Tarnholm/ris-wiki/wiki/settlements-Bormanum) | [Eraviscia Orientalis](/Tarnholm/ris-wiki/wiki/regions-Eraviscia_Orientalis) | town | 2,000 | 5 buildings |
+| [Eraviscium](/Tarnholm/ris-wiki/wiki/settlements-Eraviscium) | [Eraviscia Septentrionalis](/Tarnholm/ris-wiki/wiki/regions-Eraviscia_Septentrionalis) | town | 1,600 | 3 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Aquincum](/Tarnholm/ris-wiki/wiki/settlements-Aquincum), in [Eraviscia](/Tarnholm/ris-wiki/wiki/regions-Eraviscia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), [Small Granary (Food trade)](/Tarnholm/ris-wiki/wiki/buildings-food_storage), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Aquincum](/Tarnholm/ris-wiki/wiki/settlements-Aquincum), in [Eraviscia](/Tarnholm/ris-wiki/wiki/regions-Eraviscia)** — [Small Treasury](/Tarnholm/ris-wiki/wiki/buildings-capital_treasury), [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), [Small Granary (Food trade)](/Tarnholm/ris-wiki/wiki/buildings-food_storage), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Contour Furrows (Crops)](/Tarnholm/ris-wiki/wiki/buildings-rainfed_farming), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
 
-**[Oppidum Eraviscorum](/Tarnholm/ris-wiki/wiki/settlements-Oppidum_Eraviscorum), in [Eraviscia Occidentalis](/Tarnholm/ris-wiki/wiki/regions-Eraviscia_Occidentalis)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region)
+**[Oppidum Eraviscorum](/Tarnholm/ris-wiki/wiki/settlements-Oppidum_Eraviscorum), in [Eraviscia Occidentalis](/Tarnholm/ris-wiki/wiki/regions-Eraviscia_Occidentalis)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Grape Orchards (Rural)](/Tarnholm/ris-wiki/wiki/buildings-wine_industry)
 
-**[Bormanum](/Tarnholm/ris-wiki/wiki/settlements-Bormanum), in [Eraviscia Orientalis](/Tarnholm/ris-wiki/wiki/regions-Eraviscia_Orientalis)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region)
+**[Bormanum](/Tarnholm/ris-wiki/wiki/settlements-Bormanum), in [Eraviscia Orientalis](/Tarnholm/ris-wiki/wiki/regions-Eraviscia_Orientalis)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Open Field Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-sedentary_animal_husbandry), [Horse Trainer (Rural)](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer)
 
 **[Eraviscium](/Tarnholm/ris-wiki/wiki/settlements-Eraviscium), in [Eraviscia Septentrionalis](/Tarnholm/ris-wiki/wiki/regions-Eraviscia_Septentrionalis)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region)
 

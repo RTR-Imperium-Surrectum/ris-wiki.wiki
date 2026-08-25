@@ -11,7 +11,7 @@ The settlement of the region of **[Gynaikopolites Nomos](/Tarnholm/ris-wiki/wiki
 | | Building chain | Level |
 |:-:|---|---|
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/e_hellenistic__scriptorium_sp1.png" alt="" width="32"> | [academic](/Tarnholm/ris-wiki/wiki/buildings-academic) | [**Mouseion and the Great Library**](/Tarnholm/ris-wiki/wiki/buildings-academic) |
-|  | [capital treasury](/Tarnholm/ris-wiki/wiki/buildings-capital_treasury) | [**Great Treasury**](/Tarnholm/ris-wiki/wiki/buildings-capital_treasury) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/greek__great_treasury.png" alt="" width="32"> | [capital treasury](/Tarnholm/ris-wiki/wiki/buildings-capital_treasury) | [**Great Treasury**](/Tarnholm/ris-wiki/wiki/buildings-capital_treasury) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__imperial_palace.png" alt="" width="32"> | [core building](/Tarnholm/ris-wiki/wiki/buildings-core_building) | [**Imperial Palace**](/Tarnholm/ris-wiki/wiki/buildings-core_building) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/e_hellenistic__stone_wall.png" alt="" width="32"> | [defenses](/Tarnholm/ris-wiki/wiki/buildings-defenses) | [**Stone Wall**](/Tarnholm/ris-wiki/wiki/buildings-defenses) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__granary_2.png" alt="" width="32"> | [food storage](/Tarnholm/ris-wiki/wiki/buildings-food_storage) | [**Huge Granary (Food trade)**](/Tarnholm/ris-wiki/wiki/buildings-food_storage) |

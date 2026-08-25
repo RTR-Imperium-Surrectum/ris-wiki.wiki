@@ -10,7 +10,7 @@
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/caledonii.png" alt="Caledonii" width="120" height="120" style="vertical-align:middle">
 
-**[Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) · **1** settlement · capital **Castrum Caledoniorum** · **1,000** people · **2** characters · **13** faction units · **435** regional
+**[Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) · **1** settlement · capital **Castrum Caledoniorum** · **2,200** people · **2** characters · **13** faction units · **435** regional
 
 </div>
 
@@ -22,16 +22,16 @@
 
 ## Starting settlements
 
-Caledonii begins with **1 settlement** and **1,000** people.
+Caledonii begins with **1 settlement** and **2,200** people.
 
 | Settlement | Region | Size | Population | Already built |
 |---|---|---|---:|---|
-| [Castrum Caledoniorum](/Tarnholm/ris-wiki/wiki/settlements-Castrum_Caledoniorum) **(capital)** | [Caledonia](/Tarnholm/ris-wiki/wiki/regions-Caledonia) | large town | 1,000 | 12 buildings |
+| [Castrum Caledoniorum](/Tarnholm/ris-wiki/wiki/settlements-Castrum_Caledoniorum) **(capital)** | [Caledonia](/Tarnholm/ris-wiki/wiki/regions-Caledonia) | large town | 2,200 | 11 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Castrum Caledoniorum](/Tarnholm/ris-wiki/wiki/settlements-Castrum_Caledoniorum), in [Caledonia](/Tarnholm/ris-wiki/wiki/regions-Caledonia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Slope Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Healer (Healing)](/Tarnholm/ris-wiki/wiki/buildings-hospitals), [Hunting Grounds (Rural)](/Tarnholm/ris-wiki/wiki/buildings-hunters), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Castrum Caledoniorum](/Tarnholm/ris-wiki/wiki/settlements-Castrum_Caledoniorum), in [Caledonia](/Tarnholm/ris-wiki/wiki/regions-Caledonia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Slope Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Healer (Healing)](/Tarnholm/ris-wiki/wiki/buildings-hospitals), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Hunting Grounds (Rural)](/Tarnholm/ris-wiki/wiki/buildings-hunters)
 
 </details>
 

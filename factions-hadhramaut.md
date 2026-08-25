@@ -10,7 +10,7 @@
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/hadhramaut.png" alt="Hadhramaut" width="120" height="120" style="vertical-align:middle">
 
-**[Arab](/Tarnholm/ris-wiki/wiki/cultures-arab)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/arab.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Arab](/Tarnholm/ris-wiki/wiki/religions-arab) · **4** settlements · capital **Sabbatha** · **7,600** people · **2** characters · **20** faction units · **430** regional
+**[Arab](/Tarnholm/ris-wiki/wiki/cultures-arab)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/arab.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Arab](/Tarnholm/ris-wiki/wiki/religions-arab) · **4** settlements · capital **Sabbatha** · **8,500** people · **2** characters · **20** faction units · **430** regional
 
 </div>
 
@@ -22,25 +22,25 @@
 
 ## Starting settlements
 
-Hadhramaut begins with **4 settlements** and **7,600** people.
+Hadhramaut begins with **4 settlements** and **8,500** people.
 
 | Settlement | Region | Size | Population | Already built |
 |---|---|---|---:|---|
-| [Sabbatha](/Tarnholm/ris-wiki/wiki/settlements-Sabbatha) **(capital)** | [Ssabwat](/Tarnholm/ris-wiki/wiki/regions-Ssabwat) | large town | 3,100 | 10 buildings |
-| [Thabba](/Tarnholm/ris-wiki/wiki/settlements-Thabba) | [Raybun](/Tarnholm/ris-wiki/wiki/regions-Raybun) | town | 1,500 | 3 buildings |
-| [Kane](/Tarnholm/ris-wiki/wiki/settlements-Kane) | [Adramitia](/Tarnholm/ris-wiki/wiki/regions-Adramitia) | town | 1,500 | 6 buildings |
-| [Sadasara](/Tarnholm/ris-wiki/wiki/settlements-Sadasara) | [Anatolike Chatramonitaia](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Chatramonitaia) | town | 1,500 | 3 buildings |
+| [Sabbatha](/Tarnholm/ris-wiki/wiki/settlements-Sabbatha) **(capital)** | [Lhabwat](/Tarnholm/ris-wiki/wiki/regions-Lhabwat) | large town | 3,100 | 11 buildings |
+| [Thabba](/Tarnholm/ris-wiki/wiki/settlements-Thabba) | [Raybun](/Tarnholm/ris-wiki/wiki/regions-Raybun) | town | 1,500 | 4 buildings |
+| [Kane](/Tarnholm/ris-wiki/wiki/settlements-Kane) | [Adramitia](/Tarnholm/ris-wiki/wiki/regions-Adramitia) | town | 2,100 | 6 buildings |
+| [Sadasara](/Tarnholm/ris-wiki/wiki/settlements-Sadasara) | [Anatolike Chatramonitaia](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Chatramonitaia) | town | 1,800 | 5 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Sabbatha](/Tarnholm/ris-wiki/wiki/settlements-Sabbatha), in [Ssabwat](/Tarnholm/ris-wiki/wiki/regions-Ssabwat)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Date Palm Plantation (Rural)](/Tarnholm/ris-wiki/wiki/buildings-dates_cultivation), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Qanat Well (Crops)](/Tarnholm/ris-wiki/wiki/buildings-qanat_farming), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Sabbatha](/Tarnholm/ris-wiki/wiki/settlements-Sabbatha), in [Lhabwat](/Tarnholm/ris-wiki/wiki/regions-Lhabwat)** — [Small Treasury](/Tarnholm/ris-wiki/wiki/buildings-capital_treasury), [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Qanat Network (Crops)](/Tarnholm/ris-wiki/wiki/buildings-qanat_farming), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Incense Resin Collectors (Urban)](/Tarnholm/ris-wiki/wiki/buildings-incense_trader), [Date Palm Plantation (Rural)](/Tarnholm/ris-wiki/wiki/buildings-dates_cultivation)
 
-**[Thabba](/Tarnholm/ris-wiki/wiki/settlements-Thabba), in [Raybun](/Tarnholm/ris-wiki/wiki/regions-Raybun)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region)
+**[Thabba](/Tarnholm/ris-wiki/wiki/settlements-Thabba), in [Raybun](/Tarnholm/ris-wiki/wiki/regions-Raybun)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market)
 
 **[Kane](/Tarnholm/ris-wiki/wiki/settlements-Kane), in [Adramitia](/Tarnholm/ris-wiki/wiki/regions-Adramitia)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings)
 
-**[Sadasara](/Tarnholm/ris-wiki/wiki/settlements-Sadasara), in [Anatolike Chatramonitaia](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Chatramonitaia)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region)
+**[Sadasara](/Tarnholm/ris-wiki/wiki/settlements-Sadasara), in [Anatolike Chatramonitaia](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Chatramonitaia)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Nomad Communal Herding (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-nomadic_pastoralism), [Camel Herd (Rural)](/Tarnholm/ris-wiki/wiki/buildings-camels_trade)
 
 </details>
 

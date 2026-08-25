@@ -10,7 +10,7 @@
 |---|---|
 | Subtype | **Ordinary trade good** — no special engine handling; it works through trade and through what the mod conditions on it. |
 | Tier | **2** |
-| Trade value | **0** |
+| Trade value | **1** |
 | Groups | _none declared_ |
 
 ## What it does
@@ -36,11 +36,12 @@ The mod calls this good `stone` internally; that is the word the conditions on t
 
 | Faction | Regions |
 |---|---:|
-| Rebels | 45 |
+| Rebels | 44 |
 | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) | 12 |
 | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 11 |
 | [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii) | 4 |
 | [Antigonid Kingdom](/Tarnholm/ris-wiki/wiki/factions-antigonid) | 3 |
+| [Carthage](/Tarnholm/ris-wiki/wiki/factions-carthage) | 2 |
 | [Gauts](/Tarnholm/ris-wiki/wiki/factions-gauts) | 2 |
 | [Sophene](/Tarnholm/ris-wiki/wiki/factions-sophene) | 2 |
 | [Syracuse](/Tarnholm/ris-wiki/wiki/factions-syracuse) | 2 |
@@ -57,7 +58,6 @@ The mod calls this good `stone` internally; that is the word the conditions on t
 | [Byzantium](/Tarnholm/ris-wiki/wiki/factions-byzantium) | 1 |
 | [Cantiaci](/Tarnholm/ris-wiki/wiki/factions-cantiaci) | 1 |
 | [Cappadocia](/Tarnholm/ris-wiki/wiki/factions-cappadocia) | 1 |
-| [Carthage](/Tarnholm/ris-wiki/wiki/factions-carthage) | 1 |
 | [Cenomani](/Tarnholm/ris-wiki/wiki/factions-cenomani) | 1 |
 | [Delmatae](/Tarnholm/ris-wiki/wiki/factions-delmatae) | 1 |
 | [Dumnonii](/Tarnholm/ris-wiki/wiki/factions-dumnonii) | 1 |
@@ -137,7 +137,6 @@ The mod calls this good `stone` internally; that is the word the conditions on t
 | [Drilaia](/Tarnholm/ris-wiki/wiki/regions-Drilaia) | 2 | Rebels |
 | [Etruria Occidentalis](/Tarnholm/ris-wiki/wiki/regions-Etruria_Occidentalis) | 2 | [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii) |
 | [Haribut](/Tarnholm/ris-wiki/wiki/regions-Haribut) | 2 | [Qataban](/Tarnholm/ris-wiki/wiki/factions-qataban) |
-| [Heroopolites-Heliopolites Nomoi](/Tarnholm/ris-wiki/wiki/regions-Heroopolites-Heliopolites_Nomoi) | 2 | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) |
 | [Idrias](/Tarnholm/ris-wiki/wiki/regions-Idrias) | 2 | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) |
 | [Ituna Aestuarium](/Tarnholm/ris-wiki/wiki/regions-Ituna_Aestuarium) | 2 | [Brigantes](/Tarnholm/ris-wiki/wiki/factions-brigantes) |
 | [Kalliste](/Tarnholm/ris-wiki/wiki/regions-Kalliste) | 2 | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) |
@@ -146,6 +145,7 @@ The mod calls this good `stone` internally; that is the word the conditions on t
 | [Lepontia](/Tarnholm/ris-wiki/wiki/regions-Lepontia) | 2 | Rebels |
 | [Macaea](/Tarnholm/ris-wiki/wiki/regions-Macaea) | 2 | Rebels |
 | [Manahiytim](/Tarnholm/ris-wiki/wiki/regions-Manahiytim) | 2 | [Saba](/Tarnholm/ris-wiki/wiki/factions-saba) |
+| [Memphites-Letopolites Nomoi](/Tarnholm/ris-wiki/wiki/regions-Memphites-Letopolites_Nomoi) | 2 | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) |
 | [Mlaundos](/Tarnholm/ris-wiki/wiki/regions-Mlaundos) | 2 | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) |
 | [Notios Rhodos](/Tarnholm/ris-wiki/wiki/regions-Notios_Rhodos) | 2 | [Rhodes](/Tarnholm/ris-wiki/wiki/factions-rhodes) |
 | [Olkinia](/Tarnholm/ris-wiki/wiki/regions-Olkinia) | 2 | Rebels |
@@ -157,12 +157,12 @@ The mod calls this good `stone` internally; that is the word the conditions on t
 | [Sirtibis](/Tarnholm/ris-wiki/wiki/regions-Sirtibis) | 2 | [Kush](/Tarnholm/ris-wiki/wiki/factions-kush) |
 | [Skythenia](/Tarnholm/ris-wiki/wiki/regions-Skythenia) | 2 | Rebels |
 | [Syrastrene](/Tarnholm/ris-wiki/wiki/regions-Syrastrene) | 2 | Rebels |
+| [Thapsos](/Tarnholm/ris-wiki/wiki/regions-Thapsos) | 2 | [Carthage](/Tarnholm/ris-wiki/wiki/factions-carthage) |
 | [Thebai](/Tarnholm/ris-wiki/wiki/regions-Thebai) | 2 | [Boeotians](/Tarnholm/ris-wiki/wiki/factions-boeotia) |
 | [Thesprotia](/Tarnholm/ris-wiki/wiki/regions-Thesprotia) | 2 | [Epirus](/Tarnholm/ris-wiki/wiki/factions-epirus) |
 | [Tsenmure](/Tarnholm/ris-wiki/wiki/regions-Tsenmure) | 2 | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) |
 | [Turonia](/Tarnholm/ris-wiki/wiki/regions-Turonia) | 2 | Rebels |
 | [Veliocassia](/Tarnholm/ris-wiki/wiki/regions-Veliocassia) | 2 | Rebels |
-| [Zygantia-Zauecia](/Tarnholm/ris-wiki/wiki/regions-Zygantia-Zauecia) | 2 | Rebels |
 | [Adaboulia](/Tarnholm/ris-wiki/wiki/regions-Adaboulia) | 1 | Rebels |
 | [Altiburosh](/Tarnholm/ris-wiki/wiki/regions-Altiburosh) | 1 | Rebels |
 | [Anatolike Phrygia](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Phrygia) | 1 | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) |

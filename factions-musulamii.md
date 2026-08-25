@@ -10,7 +10,7 @@
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/musulamii.png" alt="Musulamii" width="120" height="120" style="vertical-align:middle">
 
-**[Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/libyan.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Libyan](/Tarnholm/ris-wiki/wiki/religions-libyan) · **2** settlements · capital **Castrum Gaetulorum** · **3,200** people · **2** characters · **12** faction units · **432** regional
+**[Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/libyan.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Libyan](/Tarnholm/ris-wiki/wiki/religions-libyan) · **2** settlements · capital **Castrum Gaetulorum** · **3,900** people · **2** characters · **12** faction units · **432** regional
 
 </div>
 
@@ -22,19 +22,19 @@
 
 ## Starting settlements
 
-Musulamii begins with **2 settlements** and **3,200** people.
+Musulamii begins with **2 settlements** and **3,900** people.
 
 | Settlement | Region | Size | Population | Already built |
 |---|---|---|---:|---|
-| [Castrum Gaetulorum](/Tarnholm/ris-wiki/wiki/settlements-Castrum_Gaetulorum) **(capital)** | [Gaetulia](/Tarnholm/ris-wiki/wiki/regions-Gaetulia) | large town | 1,600 | 10 buildings |
-| [Miglis](/Tarnholm/ris-wiki/wiki/settlements-Miglis) | [Gaetulia Septentrionalis](/Tarnholm/ris-wiki/wiki/regions-Gaetulia_Septentrionalis) | town | 1,600 | 3 buildings |
+| [Castrum Gaetulorum](/Tarnholm/ris-wiki/wiki/settlements-Castrum_Gaetulorum) **(capital)** | [Gaetulia](/Tarnholm/ris-wiki/wiki/regions-Gaetulia) | large town | 2,000 | 9 buildings |
+| [Miglis](/Tarnholm/ris-wiki/wiki/settlements-Miglis) | [Gaetulia Septentrionalis](/Tarnholm/ris-wiki/wiki/regions-Gaetulia_Septentrionalis) | town | 1,900 | 5 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Castrum Gaetulorum](/Tarnholm/ris-wiki/wiki/settlements-Castrum_Gaetulorum), in [Gaetulia](/Tarnholm/ris-wiki/wiki/regions-Gaetulia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Horse Trainer (Rural)](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Nomad Communal Herding (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-nomadic_pastoralism), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Castrum Gaetulorum](/Tarnholm/ris-wiki/wiki/settlements-Castrum_Gaetulorum), in [Gaetulia](/Tarnholm/ris-wiki/wiki/regions-Gaetulia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Water Covenants (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-nomadic_pastoralism), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Horse Trainer (Rural)](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer)
 
-**[Miglis](/Tarnholm/ris-wiki/wiki/settlements-Miglis), in [Gaetulia Septentrionalis](/Tarnholm/ris-wiki/wiki/regions-Gaetulia_Septentrionalis)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region)
+**[Miglis](/Tarnholm/ris-wiki/wiki/settlements-Miglis), in [Gaetulia Septentrionalis](/Tarnholm/ris-wiki/wiki/regions-Gaetulia_Septentrionalis)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Nomad Communal Herding (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-nomadic_pastoralism), [Date Palm Plantation (Rural)](/Tarnholm/ris-wiki/wiki/buildings-dates_cultivation)
 
 </details>
 

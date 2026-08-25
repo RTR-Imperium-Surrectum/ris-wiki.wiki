@@ -27,8 +27,8 @@ Acquisition is tied to traits: [Understands Natural Philosophy](/Tarnholm/ris-wi
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 3% | `IsGeneral and RemainingMPPercentage = 100 and SettlementBuildingExists = ludus_magnus and Trait NaturalPhilosophySkill >= 1` |
-| ending a turn in a settlement | 3% | `IsGeneral and RemainingMPPercentage = 100 and SettlementBuildingExists = ludus_magnus and Trait Scholarly >= 3` |
+| ending a turn in a settlement | 3% | `IsGeneral and RemainingMPPercentage > 90 and SettlementBuildingExists = ludus_magnus and Trait NaturalPhilosophySkill >= 1` |
+| ending a turn in a settlement | 3% | `IsGeneral and RemainingMPPercentage > 90 and SettlementBuildingExists = ludus_magnus and Trait Scholarly >= 3` |
 
 </details>
 
@@ -172,7 +172,7 @@ _No trigger in the file grants this — it comes from the campaign script or an 
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 2% | `RemainingMPPercentage = 100 and SettlementBuildingExists >= forum and not FactionType antigonid and not FactionType greeks and not FactionType sparta and not FactionType pergamon` |
+| ending a turn in a settlement | 2% | `RemainingMPPercentage > 90 and SettlementBuildingExists >= forum and not FactionType antigonid and not FactionType greeks and not FactionType sparta and not FactionType pergamon` |
 
 </details>
 
@@ -226,8 +226,8 @@ Acquisition is tied to traits: [Healthy](/Tarnholm/ris-wiki/wiki/traits-h#health
 
 | When | Chance | Conditions |
 |---|---:|---|
-| at the end of the character's turn | 20% | `EndedInSettlement and RemainingMPPercentage = 100 and SettlementBuildingExists >= hospital_2 and I_TurnNumber >=  220 and I_TurnNumber <=  320 and Trait HaleAndHearty >= 1 and not Trait PublicAtheism >= 1 and not Trait P…` |
-| at the end of the character's turn | 20% | `EndedInSettlement and RemainingMPPercentage = 100 and SettlementBuildingExists >= hospital_2 and I_TurnNumber >=  220 and I_TurnNumber <=  320 and Trait HaleAndHearty >= 1 and not Trait PublicAtheism >= 1 and not Trait P…` |
+| at the end of the character's turn | 20% | `EndedInSettlement and RemainingMPPercentage > 90 and SettlementBuildingExists >= hospital_2 and I_TurnNumber >=  220 and I_TurnNumber <=  320 and Trait HaleAndHearty >= 1 and not Trait PublicAtheism >= 1 and not Trait Pr…` |
+| at the end of the character's turn | 20% | `EndedInSettlement and RemainingMPPercentage > 90 and SettlementBuildingExists >= hospital_2 and I_TurnNumber >=  220 and I_TurnNumber <=  320 and Trait HaleAndHearty >= 1 and not Trait PublicAtheism >= 1 and not Trait Pr…` |
 
 </details>
 
@@ -248,7 +248,7 @@ Acquisition is tied to the trait: [Skilled Cavalry Commander](/Tarnholm/ris-wiki
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 1% | `IsGeneral and RemainingMPPercentage = 100 and Trait GoodCavalryGeneral > 1` |
+| ending a turn in a settlement | 1% | `IsGeneral and RemainingMPPercentage > 90 and Trait GoodCavalryGeneral > 1` |
 
 </details>
 
@@ -471,11 +471,11 @@ Acquisition is tied to traits: [Mints New Coins](/Tarnholm/ris-wiki/wiki/traits-
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 1% | `Trait NaturalIntelligence >= 4 and RemainingMPPercentage = 100 and SettlementBuildingExists >= great_forum and Trait GoodTrader >= 2` |
-| ending a turn in a settlement | 1% | `Trait Barbarian_Mints = 1 and RemainingMPPercentage = 100 and SettlementBuildingExists >= great_forum and Trait NaturalIntelligence >= 4` |
-| ending a turn in a settlement | 1% | `Trait NaturalIntelligence >= 3 and RemainingMPPercentage = 100 and SettlementBuildingExists >= large_treasury` |
-| ending a turn in a settlement | 1% | `Trait NaturalIntelligence >= 3 and RemainingMPPercentage = 100 and SettlementBuildingExists = centralized_mint` |
-| ending a turn in a settlement | 2% | `IsGeneral and RemainingMPPercentage = 100 and SettlementBuildingExists >= large_treasury and SettlementBuildingExists >= forum and RandomPercent < 10` |
+| ending a turn in a settlement | 1% | `Trait NaturalIntelligence >= 4 and RemainingMPPercentage > 90 and SettlementBuildingExists >= great_forum and Trait GoodTrader >= 2` |
+| ending a turn in a settlement | 1% | `Trait Barbarian_Mints = 1 and RemainingMPPercentage > 90 and SettlementBuildingExists >= great_forum and Trait NaturalIntelligence >= 4` |
+| ending a turn in a settlement | 1% | `Trait NaturalIntelligence >= 3 and RemainingMPPercentage > 90 and SettlementBuildingExists >= large_treasury` |
+| ending a turn in a settlement | 1% | `Trait NaturalIntelligence >= 3 and RemainingMPPercentage > 90 and SettlementBuildingExists = centralized_mint` |
+| ending a turn in a settlement | 2% | `IsGeneral and RemainingMPPercentage > 90 and SettlementBuildingExists >= large_treasury and SettlementBuildingExists >= forum and RandomPercent < 10` |
 | on coming of age | 10% | `Trait CarthageEducation = 1 and RandomPercent < 10` |
 
 </details>

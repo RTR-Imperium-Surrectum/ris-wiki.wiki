@@ -10,7 +10,7 @@
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/sinope.png" alt="Sinope" width="120" height="120" style="vertical-align:middle">
 
-**[Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/ionian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Ionian](/Tarnholm/ris-wiki/wiki/religions-ionian) · **1** settlement · capital **Sinope** · **3,900** people · **4** characters · **15** faction units · **430** regional
+**[Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/ionian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Ionian](/Tarnholm/ris-wiki/wiki/religions-ionian) · **1** settlement · capital **Sinope** · **6,800** people · **4** characters · **15** faction units · **430** regional
 
 </div>
 
@@ -22,16 +22,16 @@
 
 ## Starting settlements
 
-Sinope begins with **1 settlement** and **3,900** people.
+Sinope begins with **1 settlement** and **6,800** people.
 
 | Settlement | Region | Size | Population | Already built |
 |---|---|---|---:|---|
-| [Sinope](/Tarnholm/ris-wiki/wiki/settlements-Sinope) **(capital)** | [Sinopeia](/Tarnholm/ris-wiki/wiki/regions-Sinopeia) | city | 3,900 | 12 buildings |
+| [Sinope](/Tarnholm/ris-wiki/wiki/settlements-Sinope) **(capital)** | [Sinopeia](/Tarnholm/ris-wiki/wiki/regions-Sinopeia) | city | 6,800 | 12 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Sinope](/Tarnholm/ris-wiki/wiki/settlements-Sinope), in [Sinopeia](/Tarnholm/ris-wiki/wiki/regions-Sinopeia)** — [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Small Stone Wall](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Paved Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Olive Press (Rural)](/Tarnholm/ris-wiki/wiki/buildings-olive_cultivation), [Shipwright](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Contour Furrows (Crops)](/Tarnholm/ris-wiki/wiki/buildings-rainfed_farming), [Salted Fish Market (Urban)](/Tarnholm/ris-wiki/wiki/buildings-salted_fish), [Temple](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Sinope](/Tarnholm/ris-wiki/wiki/settlements-Sinope), in [Sinopeia](/Tarnholm/ris-wiki/wiki/regions-Sinopeia)** — [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Small Stone Wall](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Paved Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shipwright](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Contour Furrows (Crops)](/Tarnholm/ris-wiki/wiki/buildings-rainfed_farming), [Temple](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Salted Fish Market (Urban)](/Tarnholm/ris-wiki/wiki/buildings-salted_fish), [Olive Press (Rural)](/Tarnholm/ris-wiki/wiki/buildings-olive_cultivation)
 
 </details>
 

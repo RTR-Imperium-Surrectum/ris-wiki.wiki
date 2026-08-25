@@ -10,7 +10,7 @@
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/cisalpine_boii.png" alt="Cisalpine Boii" width="120" height="120" style="vertical-align:middle">
 
-**[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) · **2** settlements · capital **Bononia** · **12,000** people · **2** characters · **20** faction units · **428** regional
+**[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) · **2** settlements · capital **Bononia** · **11,800** people · **2** characters · **20** faction units · **428** regional
 
 </div>
 
@@ -22,19 +22,19 @@
 
 ## Starting settlements
 
-Cisalpine Boii begins with **2 settlements** and **12,000** people.
+Cisalpine Boii begins with **2 settlements** and **11,800** people.
 
 | Settlement | Region | Size | Population | Already built |
 |---|---|---|---:|---|
-| [Bononia](/Tarnholm/ris-wiki/wiki/settlements-Bononia) **(capital)** | [Boia](/Tarnholm/ris-wiki/wiki/regions-Boia) | city | 7,000 | 13 buildings |
-| [Mutina](/Tarnholm/ris-wiki/wiki/settlements-Mutina) | [Boia Occidentalis](/Tarnholm/ris-wiki/wiki/regions-Boia_Occidentalis) | large town | 5,000 | 11 buildings |
+| [Bononia](/Tarnholm/ris-wiki/wiki/settlements-Bononia) **(capital)** | [Boia](/Tarnholm/ris-wiki/wiki/regions-Boia) | city | 6,800 | 13 buildings |
+| [Mutina](/Tarnholm/ris-wiki/wiki/settlements-Mutina) | [Boia Occidentalis](/Tarnholm/ris-wiki/wiki/regions-Boia_Occidentalis) | large town | 5,000 | 12 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Bononia](/Tarnholm/ris-wiki/wiki/settlements-Bononia), in [Boia](/Tarnholm/ris-wiki/wiki/regions-Boia)** — [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Small Stone Wall](/Tarnholm/ris-wiki/wiki/buildings-defenses), [Grain Silos (Food trade)](/Tarnholm/ris-wiki/wiki/buildings-food_storage), Homeland, [Milling District (Urban)](/Tarnholm/ris-wiki/wiki/buildings-grain_industry), [Sewers (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Paved Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Canal Network (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Blacksmith (Industry)](/Tarnholm/ris-wiki/wiki/buildings-smith), [Temple](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Bononia](/Tarnholm/ris-wiki/wiki/settlements-Bononia), in [Boia](/Tarnholm/ris-wiki/wiki/regions-Boia)** — [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Small Stone Wall](/Tarnholm/ris-wiki/wiki/buildings-defenses), [Grain Silos (Food trade)](/Tarnholm/ris-wiki/wiki/buildings-food_storage), Homeland, [Sewers (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Paved Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Basin Irrigation (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Temple](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Blacksmith (Industry)](/Tarnholm/ris-wiki/wiki/buildings-smith), [Brewing Quarter (Urban)](/Tarnholm/ris-wiki/wiki/buildings-grain_industry)
 
-**[Mutina](/Tarnholm/ris-wiki/wiki/settlements-Mutina), in [Boia Occidentalis](/Tarnholm/ris-wiki/wiki/regions-Boia_Occidentalis)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), [Small Granary (Food trade)](/Tarnholm/ris-wiki/wiki/buildings-food_storage), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Basin Irrigation (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Training Grounds](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Mutina](/Tarnholm/ris-wiki/wiki/settlements-Mutina), in [Boia Occidentalis](/Tarnholm/ris-wiki/wiki/regions-Boia_Occidentalis)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), [Small Granary (Food trade)](/Tarnholm/ris-wiki/wiki/buildings-food_storage), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Basin Irrigation (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Training Grounds](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Weavery (Urban)](/Tarnholm/ris-wiki/wiki/buildings-textiles_production)
 
 </details>
 

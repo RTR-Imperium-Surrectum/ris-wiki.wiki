@@ -10,7 +10,7 @@
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/messapians.png" alt="Messapians" width="120" height="120" style="vertical-align:middle">
 
-**[Roman](/Tarnholm/ris-wiki/wiki/cultures-roman)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/italic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Italic](/Tarnholm/ris-wiki/wiki/religions-italic) · **2** settlements · capital **Brundisium** · **4,500** people · **2** characters · **12** faction units · **431** regional
+**[Roman](/Tarnholm/ris-wiki/wiki/cultures-roman)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/italic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Italic](/Tarnholm/ris-wiki/wiki/religions-italic) · **2** settlements · capital **Brundisium** · **6,100** people · **2** characters · **12** faction units · **431** regional
 
 </div>
 
@@ -22,19 +22,19 @@
 
 ## Starting settlements
 
-Messapians begins with **2 settlements** and **4,500** people.
+Messapians begins with **2 settlements** and **6,100** people.
 
 | Settlement | Region | Size | Population | Already built |
 |---|---|---|---:|---|
-| [Brundisium](/Tarnholm/ris-wiki/wiki/settlements-Brundisium) **(capital)** | [Calabria](/Tarnholm/ris-wiki/wiki/regions-Calabria) | large town | 3,000 | 11 buildings |
-| [Uria](/Tarnholm/ris-wiki/wiki/settlements-Uria) | [Salentinia](/Tarnholm/ris-wiki/wiki/regions-Salentinia) | town | 1,500 | 4 buildings |
+| [Brundisium](/Tarnholm/ris-wiki/wiki/settlements-Brundisium) **(capital)** | [Calabria](/Tarnholm/ris-wiki/wiki/regions-Calabria) | large town | 3,200 | 12 buildings |
+| [Uria](/Tarnholm/ris-wiki/wiki/settlements-Uria) | [Salentinia](/Tarnholm/ris-wiki/wiki/regions-Salentinia) | town | 2,900 | 6 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Brundisium](/Tarnholm/ris-wiki/wiki/settlements-Brundisium), in [Calabria](/Tarnholm/ris-wiki/wiki/regions-Calabria)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Beekepers (Rural)](/Tarnholm/ris-wiki/wiki/buildings-honey_industry), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Contour Furrows (Crops)](/Tarnholm/ris-wiki/wiki/buildings-rainfed_farming), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Brundisium](/Tarnholm/ris-wiki/wiki/settlements-Brundisium), in [Calabria](/Tarnholm/ris-wiki/wiki/regions-Calabria)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Contour Furrows (Crops)](/Tarnholm/ris-wiki/wiki/buildings-rainfed_farming), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Weavery (Urban)](/Tarnholm/ris-wiki/wiki/buildings-textiles_production), [Beekepers (Rural)](/Tarnholm/ris-wiki/wiki/buildings-honey_industry)
 
-**[Uria](/Tarnholm/ris-wiki/wiki/settlements-Uria), in [Salentinia](/Tarnholm/ris-wiki/wiki/regions-Salentinia)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings)
+**[Uria](/Tarnholm/ris-wiki/wiki/settlements-Uria), in [Salentinia](/Tarnholm/ris-wiki/wiki/regions-Salentinia)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Olive Grove (Rural)](/Tarnholm/ris-wiki/wiki/buildings-olive_cultivation)
 
 </details>
 

@@ -89,15 +89,15 @@ _Wording varies by culture: 2 versions of this description exist in the game fil
 
 **Bread so fresh and soft, it’ll make your legions weep.**
 
-The Baking Guild District represents a vast confederation of ovens, workshops, and distribution centers ensuring fresh bread reaches every neighborhood before dawn. Master bakers coordinate enormous operations where hundreds of workers press, shape, and bake in carefully timed shifts. Massive communal ovens dominate the skyline. Networks of apprentices and delivery carts spread out like arteries, carrying warm loaves to markets, homes, and temples. The district's guild halls coordinate grain purchases, set quality standards, and ensure that from the humblest tenement to the greatest palace, the daily miracle of fresh bread continues unbroken.
-
-As the saying goes, armies may march on their stomachs, but a city finds its strength in the bakery's steady hum.
+The Baking Guild District represents a vast confederation of ovens, workshops, and distribution centers that ensures fresh bread reaches every neighborhood before dawn breaks. Master bakers coordinate enormous operations where hundreds of workers press, shape, and bake these goods in carefully timed shifts. Massive communal ovens, some large enough to bake for entire districts, dominate the skyline with their tall chimneys. Networks of apprentices and delivery carts spread out like arteries from these centres, carrying warm loaves to markets, homes, and temples across the region.
 
 History:
 
-In 171 BC, during the Third Macedonian War, Greek bakers established the first professional bakers, known as pistores, in Rome. It was in ancient Rome where bread and pastries first began to be mass-produced. Archaeological research identified five different kinds of Roman baking, including baking in ashes, surrounding hot ashes, the sub testu method, and baking in earthenware vessels. Pastry cooks were known as pastillarium and bakers of sweetmeats as dulciarius or crustularius. By the end of the Republic, private bakers used mills to mass produce bread. Trajan established a collegium pistorum to ensure continuous bread supply. According to Pliny the Elder, women were the primary bakers in most families. Slaves or criminals were commonly used as workers in bakeries. Archaeologists have found over thirty commercial bakeries in Pompeii. Wealthy Romans purchased domestic slaves as bakers, seen as a sign of aristocratic status. Cicero considered baking a lowly occupation.
+In 171 BC, during the Third Macedonian War, the arrival of Greek bakers established the first professional bakers, known as the pistores, in Rome. It was in ancient Rome where bread and pastries first began to be mass-produced.
 
-_Wording varies by culture: 2 versions of this description exist in the game files._
+Archaeological research conducted in Britain identified five different kinds of Roman baking, including baking in the ashes, baking surrounding hot ashes, the sub testu method, and baking in earthenware vessels. The most basic method of baking was cooking in ashes. The hot ashes and tiles were used to heat the bread. The sub testu method involved baking bread underneath a hot cover or hot coals. These baking covers are typically ceramics with pie-shaped lids and foot-long sides. Although none of the examples have handles or holes at the top, some have flanges on the sides. Bread could also be cooked in earthenware vessels. Pastry cooks were known as pastillarium and bakers of sweetmeats and cakes were termed dulciarius or crustularius. These were respected professions in ancient Rome. By the end of the Republic, private bakers known as pistores used mills to mass produce bread. Trajan is said to have established a collegium pistorum to help ensure the continuous supply of bread.
+
+_Wording varies by culture: 3 versions of this description exist in the game files._
 
 | | |
 |---|---|

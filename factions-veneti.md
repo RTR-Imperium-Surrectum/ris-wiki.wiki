@@ -10,7 +10,7 @@
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/veneti.png" alt="Veneti" width="120" height="120" style="vertical-align:middle">
 
-**[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/venetic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Venetic](/Tarnholm/ris-wiki/wiki/religions-venetic) · **3** settlements · capital **Patavium** · **8,000** people · **2** characters · **19** faction units · **429** regional
+**[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/venetic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Venetic](/Tarnholm/ris-wiki/wiki/religions-venetic) · **3** settlements · capital **Patavium** · **9,000** people · **2** characters · **19** faction units · **429** regional
 
 </div>
 
@@ -22,22 +22,22 @@
 
 ## Starting settlements
 
-Veneti begins with **3 settlements** and **8,000** people.
+Veneti begins with **3 settlements** and **9,000** people.
 
 | Settlement | Region | Size | Population | Already built |
 |---|---|---|---:|---|
-| [Patavium](/Tarnholm/ris-wiki/wiki/settlements-Patavium) **(capital)** | [Venetia](/Tarnholm/ris-wiki/wiki/regions-Venetia) | large town | 5,000 | 14 buildings |
-| [Ateste](/Tarnholm/ris-wiki/wiki/settlements-Ateste) | [Venetia Occidentalis](/Tarnholm/ris-wiki/wiki/regions-Venetia_Occidentalis) | town | 1,500 | 3 buildings |
-| [Altinum](/Tarnholm/ris-wiki/wiki/settlements-Altinum) | [Venetia Orientalis](/Tarnholm/ris-wiki/wiki/regions-Venetia_Orientalis) | town | 1,500 | 4 buildings |
+| [Patavium](/Tarnholm/ris-wiki/wiki/settlements-Patavium) **(capital)** | [Venetia](/Tarnholm/ris-wiki/wiki/regions-Venetia) | large town | 5,000 | 15 buildings |
+| [Ateste](/Tarnholm/ris-wiki/wiki/settlements-Ateste) | [Venetia Occidentalis](/Tarnholm/ris-wiki/wiki/regions-Venetia_Occidentalis) | town | 1,900 | 5 buildings |
+| [Altinum](/Tarnholm/ris-wiki/wiki/settlements-Altinum) | [Venetia Orientalis](/Tarnholm/ris-wiki/wiki/regions-Venetia_Orientalis) | town | 2,100 | 5 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Patavium](/Tarnholm/ris-wiki/wiki/settlements-Patavium), in [Venetia](/Tarnholm/ris-wiki/wiki/regions-Venetia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), [Small Granary (Food trade)](/Tarnholm/ris-wiki/wiki/buildings-food_storage), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Horse Trainer (Rural)](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer), [Basin Irrigation (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Tar Gatherer (Industry)](/Tarnholm/ris-wiki/wiki/buildings-pitch_gathering), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Patavium](/Tarnholm/ris-wiki/wiki/settlements-Patavium), in [Venetia](/Tarnholm/ris-wiki/wiki/regions-Venetia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), [Small Granary (Food trade)](/Tarnholm/ris-wiki/wiki/buildings-food_storage), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Tar Gatherer (Industry)](/Tarnholm/ris-wiki/wiki/buildings-pitch_gathering), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Enclosures (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-sedentary_animal_husbandry), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Weavery (Urban)](/Tarnholm/ris-wiki/wiki/buildings-textiles_production), [Horse Trainer (Rural)](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer)
 
-**[Ateste](/Tarnholm/ris-wiki/wiki/settlements-Ateste), in [Venetia Occidentalis](/Tarnholm/ris-wiki/wiki/regions-Venetia_Occidentalis)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region)
+**[Ateste](/Tarnholm/ris-wiki/wiki/settlements-Ateste), in [Venetia Occidentalis](/Tarnholm/ris-wiki/wiki/regions-Venetia_Occidentalis)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Irrigation Ditches (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Horse Trainer (Rural)](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer)
 
-**[Altinum](/Tarnholm/ris-wiki/wiki/settlements-Altinum), in [Venetia Orientalis](/Tarnholm/ris-wiki/wiki/regions-Venetia_Orientalis)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings)
+**[Altinum](/Tarnholm/ris-wiki/wiki/settlements-Altinum), in [Venetia Orientalis](/Tarnholm/ris-wiki/wiki/regions-Venetia_Orientalis)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings)
 
 </details>
 

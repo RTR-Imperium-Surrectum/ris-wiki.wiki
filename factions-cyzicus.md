@@ -10,7 +10,7 @@
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/cyzicus.png" alt="Cyzicus" width="120" height="120" style="vertical-align:middle">
 
-**[Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/ionian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Ionian](/Tarnholm/ris-wiki/wiki/religions-ionian) · **1** settlement · capital **Kyzikos** · **4,000** people · **3** characters · **15** faction units · **429** regional
+**[Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/ionian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Ionian](/Tarnholm/ris-wiki/wiki/religions-ionian) · **1** settlement · capital **Kyzikos** · **4,500** people · **3** characters · **15** faction units · **429** regional
 
 </div>
 
@@ -22,16 +22,16 @@
 
 ## Starting settlements
 
-Cyzicus begins with **1 settlement** and **4,000** people.
+Cyzicus begins with **1 settlement** and **4,500** people.
 
 | Settlement | Region | Size | Population | Already built |
 |---|---|---|---:|---|
-| [Kyzikos](/Tarnholm/ris-wiki/wiki/settlements-Kyzikos) **(capital)** | [Arktonnesos](/Tarnholm/ris-wiki/wiki/regions-Arktonnesos) | city | 4,000 | 14 buildings |
+| [Kyzikos](/Tarnholm/ris-wiki/wiki/settlements-Kyzikos) **(capital)** | [Arktonnesos](/Tarnholm/ris-wiki/wiki/regions-Arktonnesos) | city | 4,500 | 14 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Kyzikos](/Tarnholm/ris-wiki/wiki/settlements-Kyzikos), in [Arktonnesos](/Tarnholm/ris-wiki/wiki/regions-Arktonnesos)** — [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Small Stone Wall](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Olive Press (Rural)](/Tarnholm/ris-wiki/wiki/buildings-olive_cultivation), [Shipwright](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Contour Furrows (Crops)](/Tarnholm/ris-wiki/wiki/buildings-rainfed_farming), [Fish Salter (Urban)](/Tarnholm/ris-wiki/wiki/buildings-salted_fish), [State Mint (Civic)](/Tarnholm/ris-wiki/wiki/buildings-centralized_mint), [Marble Quarry (Industry)](/Tarnholm/ris-wiki/wiki/buildings-marble_production), [Temple](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Kyzikos](/Tarnholm/ris-wiki/wiki/settlements-Kyzikos), in [Arktonnesos](/Tarnholm/ris-wiki/wiki/regions-Arktonnesos)** — [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Small Stone Wall](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shipwright](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Contour Furrows (Crops)](/Tarnholm/ris-wiki/wiki/buildings-rainfed_farming), [State Mint (Civic)](/Tarnholm/ris-wiki/wiki/buildings-centralized_mint), [Temple](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Marble Quarry (Industry)](/Tarnholm/ris-wiki/wiki/buildings-marble_production), [Salted Fish Market (Urban)](/Tarnholm/ris-wiki/wiki/buildings-salted_fish), [Olive Press (Rural)](/Tarnholm/ris-wiki/wiki/buildings-olive_cultivation)
 
 </details>
 

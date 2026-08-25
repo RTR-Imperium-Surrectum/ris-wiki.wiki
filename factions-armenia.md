@@ -10,7 +10,7 @@
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/armenia.png" alt="Armenia" width="120" height="120" style="vertical-align:middle">
 
-**[Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/armenian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Armenian](/Tarnholm/ris-wiki/wiki/religions-armenian) · **5** settlements · capital **Armavir** · **8,900** people · **3** characters · **17** faction units · **429** regional
+**[Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/armenian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Armenian](/Tarnholm/ris-wiki/wiki/religions-armenian) · **5** settlements · capital **Armavir** · **12,800** people · **3** characters · **17** faction units · **429** regional
 
 </div>
 
@@ -30,28 +30,28 @@
 
 ## Starting settlements
 
-Armenia begins with **5 settlements** and **8,900** people.
+Armenia begins with **5 settlements** and **12,800** people.
 
 | Settlement | Region | Size | Population | Already built |
 |---|---|---|---:|---|
-| [Armavir](/Tarnholm/ris-wiki/wiki/settlements-Armavir) **(capital)** | [Megale Armenia](/Tarnholm/ris-wiki/wiki/regions-Megale_Armenia) | large town | 3,100 | 12 buildings |
-| [Thospia](/Tarnholm/ris-wiki/wiki/settlements-Thospia) | [Basoropeda](/Tarnholm/ris-wiki/wiki/regions-Basoropeda) | large town | 2,000 | 11 buildings |
-| [Gorniai](/Tarnholm/ris-wiki/wiki/settlements-Gorniai) | [Lychnitis](/Tarnholm/ris-wiki/wiki/regions-Lychnitis) | town | 800 | 3 buildings |
-| [Olane](/Tarnholm/ris-wiki/wiki/settlements-Olane) | [Ano Araxes](/Tarnholm/ris-wiki/wiki/regions-Ano_Araxes) | town | 1,500 | 3 buildings |
-| [Seltia](/Tarnholm/ris-wiki/wiki/settlements-Seltia) | [Taronitis](/Tarnholm/ris-wiki/wiki/regions-Taronitis) | town | 1,500 | 3 buildings |
+| [Armavir](/Tarnholm/ris-wiki/wiki/settlements-Armavir) **(capital)** | [Megale Armenia](/Tarnholm/ris-wiki/wiki/regions-Megale_Armenia) | large town | 4,500 | 13 buildings |
+| [Thospia](/Tarnholm/ris-wiki/wiki/settlements-Thospia) | [Basoropeda](/Tarnholm/ris-wiki/wiki/regions-Basoropeda) | large town | 2,700 | 11 buildings |
+| [Gorniai](/Tarnholm/ris-wiki/wiki/settlements-Gorniai) | [Lychnitis](/Tarnholm/ris-wiki/wiki/regions-Lychnitis) | town | 1,600 | 4 buildings |
+| [Olane](/Tarnholm/ris-wiki/wiki/settlements-Olane) | [Ano Araxes](/Tarnholm/ris-wiki/wiki/regions-Ano_Araxes) | town | 2,000 | 4 buildings |
+| [Seltia](/Tarnholm/ris-wiki/wiki/settlements-Seltia) | [Taronitis](/Tarnholm/ris-wiki/wiki/regions-Taronitis) | town | 2,000 | 5 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Armavir](/Tarnholm/ris-wiki/wiki/settlements-Armavir), in [Megale Armenia](/Tarnholm/ris-wiki/wiki/regions-Megale_Armenia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), [Dyes Collectors (Urban)](/Tarnholm/ris-wiki/wiki/buildings-dyes_production), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Horse Breeder (Rural)](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer), [Basin Irrigation (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Karahunj](/Tarnholm/ris-wiki/wiki/buildings-temples_unique)
+**[Armavir](/Tarnholm/ris-wiki/wiki/settlements-Armavir), in [Megale Armenia](/Tarnholm/ris-wiki/wiki/regions-Megale_Armenia)** — [Small Treasury](/Tarnholm/ris-wiki/wiki/buildings-capital_treasury), [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Basin Irrigation (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Karahunj](/Tarnholm/ris-wiki/wiki/buildings-temples_unique), [Dyes Collectors (Urban)](/Tarnholm/ris-wiki/wiki/buildings-dyes_production), [Horse Breeder (Rural)](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer)
 
-**[Thospia](/Tarnholm/ris-wiki/wiki/settlements-Thospia), in [Basoropeda](/Tarnholm/ris-wiki/wiki/regions-Basoropeda)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Slope Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Training Grounds](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Saltworks (Industry)](/Tarnholm/ris-wiki/wiki/buildings-salt_production), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Thospia](/Tarnholm/ris-wiki/wiki/settlements-Thospia), in [Basoropeda](/Tarnholm/ris-wiki/wiki/regions-Basoropeda)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Highland Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Training Grounds](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Saltworks (Industry)](/Tarnholm/ris-wiki/wiki/buildings-salt_production), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
 
-**[Gorniai](/Tarnholm/ris-wiki/wiki/settlements-Gorniai), in [Lychnitis](/Tarnholm/ris-wiki/wiki/regions-Lychnitis)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region)
+**[Gorniai](/Tarnholm/ris-wiki/wiki/settlements-Gorniai), in [Lychnitis](/Tarnholm/ris-wiki/wiki/regions-Lychnitis)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market)
 
-**[Olane](/Tarnholm/ris-wiki/wiki/settlements-Olane), in [Ano Araxes](/Tarnholm/ris-wiki/wiki/regions-Ano_Araxes)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region)
+**[Olane](/Tarnholm/ris-wiki/wiki/settlements-Olane), in [Ano Araxes](/Tarnholm/ris-wiki/wiki/regions-Ano_Araxes)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market)
 
-**[Seltia](/Tarnholm/ris-wiki/wiki/settlements-Seltia), in [Taronitis](/Tarnholm/ris-wiki/wiki/regions-Taronitis)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region)
+**[Seltia](/Tarnholm/ris-wiki/wiki/settlements-Seltia), in [Taronitis](/Tarnholm/ris-wiki/wiki/regions-Taronitis)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Slope Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market)
 
 </details>
 

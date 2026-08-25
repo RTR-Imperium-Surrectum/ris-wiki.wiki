@@ -10,7 +10,7 @@
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/thamud.png" alt="Thamud" width="120" height="120" style="vertical-align:middle">
 
-**[Arab](/Tarnholm/ris-wiki/wiki/cultures-arab)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/arab.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Arab](/Tarnholm/ris-wiki/wiki/religions-arab) · **1** settlement · capital **Baklanaza** · **1,950** people · **2** characters · **21** faction units · **430** regional
+**[Arab](/Tarnholm/ris-wiki/wiki/cultures-arab)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/arab.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Arab](/Tarnholm/ris-wiki/wiki/religions-arab) · **1** settlement · capital **Baklanaza** · **2,700** people · **2** characters · **21** faction units · **430** regional
 
 </div>
 
@@ -22,16 +22,16 @@
 
 ## Starting settlements
 
-Thamud begins with **1 settlement** and **1,950** people.
+Thamud begins with **1 settlement** and **2,700** people.
 
 | Settlement | Region | Size | Population | Already built |
 |---|---|---|---:|---|
-| [Baklanaza](/Tarnholm/ris-wiki/wiki/settlements-Baklanaza) **(capital)** | [Thamoudaia](/Tarnholm/ris-wiki/wiki/regions-Thamoudaia) | large town | 1,950 | 11 buildings |
+| [Baklanaza](/Tarnholm/ris-wiki/wiki/settlements-Baklanaza) **(capital)** | [Thamoudaia](/Tarnholm/ris-wiki/wiki/regions-Thamoudaia) | large town | 2,700 | 10 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Baklanaza](/Tarnholm/ris-wiki/wiki/settlements-Baklanaza), in [Thamoudaia](/Tarnholm/ris-wiki/wiki/regions-Thamoudaia)** — [Camel Herd (Rural)](/Tarnholm/ris-wiki/wiki/buildings-camels_trade), [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Slope Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Healer (Healing)](/Tarnholm/ris-wiki/wiki/buildings-hospitals), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Baklanaza](/Tarnholm/ris-wiki/wiki/settlements-Baklanaza), in [Thamoudaia](/Tarnholm/ris-wiki/wiki/regions-Thamoudaia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Slope Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Healer (Healing)](/Tarnholm/ris-wiki/wiki/buildings-hospitals), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Camel Herd (Rural)](/Tarnholm/ris-wiki/wiki/buildings-camels_trade)
 
 </details>
 

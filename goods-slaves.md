@@ -31,7 +31,7 @@ The mod calls this good `slaves` internally; that is the word the conditions on 
 
 ## Where it is found
 
-**1,312** markers on the map, 1,312 in total quantity, across **1,311** regions.
+**1,313** markers on the map, 1,313 in total quantity, across **1,312** regions.
 
 It is on **every region on the map**, so its presence says nothing about a region — only a surplus does. 1 region has more than one, and a region page lists it only where there is a surplus.
 
@@ -98,6 +98,7 @@ It is on **every region on the map**, so its presence says nothing about a regio
 | [Byzantium](/Tarnholm/ris-wiki/wiki/factions-byzantium) | 3 |
 | [Catuvellauni](/Tarnholm/ris-wiki/wiki/factions-catuvellauni) | 3 |
 | [Cenomani](/Tarnholm/ris-wiki/wiki/factions-cenomani) | 3 |
+| [Chatti](/Tarnholm/ris-wiki/wiki/factions-chatti) | 3 |
 | [Costoboci](/Tarnholm/ris-wiki/wiki/factions-costoboci) | 3 |
 | [Dardania](/Tarnholm/ris-wiki/wiki/factions-dardania) | 3 |
 | [Dumnonii](/Tarnholm/ris-wiki/wiki/factions-dumnonii) | 3 |
@@ -129,7 +130,6 @@ It is on **every region on the map**, so its presence says nothing about a regio
 | [Cantiaci](/Tarnholm/ris-wiki/wiki/factions-cantiaci) | 2 |
 | [Carpetani](/Tarnholm/ris-wiki/wiki/factions-carpetani) | 2 |
 | [Celtici](/Tarnholm/ris-wiki/wiki/factions-celtici) | 2 |
-| [Chatti](/Tarnholm/ris-wiki/wiki/factions-chatti) | 2 |
 | [Chauci](/Tarnholm/ris-wiki/wiki/factions-chauci) | 2 |
 | [Chersonesus](/Tarnholm/ris-wiki/wiki/factions-chersonesus) | 2 |
 | [Cisalpine Boii](/Tarnholm/ris-wiki/wiki/factions-cisalpine_boii) | 2 |
@@ -245,7 +245,7 @@ It is on **every region on the map**, so its presence says nothing about a regio
 | [Sidon](/Tarnholm/ris-wiki/wiki/factions-sidon) | 1 |
 | [Sinope](/Tarnholm/ris-wiki/wiki/factions-sinope) | 1 |
 | [Sotiates](/Tarnholm/ris-wiki/wiki/factions-sotiates) | 1 |
-| [Suebi](/Tarnholm/ris-wiki/wiki/factions-suebi) | 1 |
+| [Semnones](/Tarnholm/ris-wiki/wiki/factions-suebi) | 1 |
 | [Sugambri](/Tarnholm/ris-wiki/wiki/factions-sugambri) | 1 |
 | [Taras](/Tarnholm/ris-wiki/wiki/factions-taras) | 1 |
 | [Tencteri](/Tarnholm/ris-wiki/wiki/factions-tencteri) | 1 |
@@ -263,7 +263,7 @@ It is on **every region on the map**, so its presence says nothing about a regio
 </details>
 
 <details>
-<summary>Every region that has it (1311)</summary>
+<summary>Every region that has it (1312)</summary>
 
 | Region | Amount | Held at the campaign start by |
 |---|---:|---|
@@ -506,6 +506,7 @@ It is on **every region on the map**, so its presence says nothing about a regio
 | [Boreia Paphlagonia](/Tarnholm/ris-wiki/wiki/regions-Boreia_Paphlagonia) | 1 | Rebels |
 | [Boreia Sittakene](/Tarnholm/ris-wiki/wiki/regions-Boreia_Sittakene) | 1 | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) |
 | [Boreia Skordiskia](/Tarnholm/ris-wiki/wiki/regions-Boreia_Skordiskia) | 1 | [Scordisci](/Tarnholm/ris-wiki/wiki/factions-scordisci) |
+| [Boreia Tracheiotis](/Tarnholm/ris-wiki/wiki/regions-Boreia_Tracheiotis) | 1 | Rebels |
 | [Boreia Trogodytike](/Tarnholm/ris-wiki/wiki/regions-Boreia_Trogodytike) | 1 | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) |
 | [Boreia Labeataia](/Tarnholm/ris-wiki/wiki/regions-Boreios_Labeataia) | 1 | [Labeatae](/Tarnholm/ris-wiki/wiki/factions-labeatae) |
 | [Borouskia-Pagyritaia](/Tarnholm/ris-wiki/wiki/regions-Borouskia-Pagyritaia) | 1 | Rebels |
@@ -979,6 +980,7 @@ It is on **every region on the map**, so its presence says nothing about a regio
 | [Leukas](/Tarnholm/ris-wiki/wiki/regions-Leukas) | 1 | [Acarnanian League](/Tarnholm/ris-wiki/wiki/factions-acarnania) |
 | [Leuke Akte](/Tarnholm/ris-wiki/wiki/regions-Leuke_Akte) | 1 | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) |
 | [Lexovia](/Tarnholm/ris-wiki/wiki/regions-Lexovia) | 1 | Rebels |
+| [Lhabwat](/Tarnholm/ris-wiki/wiki/regions-Lhabwat) | 1 | [Hadhramaut](/Tarnholm/ris-wiki/wiki/factions-hadhramaut) |
 | [Libanophoria](/Tarnholm/ris-wiki/wiki/regions-Libanophoria) | 1 | Rebels |
 | [Liburnia](/Tarnholm/ris-wiki/wiki/regions-Liburnia) | 1 | [Liburni](/Tarnholm/ris-wiki/wiki/factions-liburni) |
 | [Liburnia Orientalis](/Tarnholm/ris-wiki/wiki/regions-Liburnia_Orientalis) | 1 | [Liburni](/Tarnholm/ris-wiki/wiki/factions-liburni) |
@@ -1041,7 +1043,7 @@ It is on **every region on the map**, so its presence says nothing about a regio
 | [Marsignia](/Tarnholm/ris-wiki/wiki/regions-Marsignia) | 1 | Rebels |
 | [Marsyas](/Tarnholm/ris-wiki/wiki/regions-Marsyas) | 1 | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) |
 | [Martenia-Orchenia](/Tarnholm/ris-wiki/wiki/regions-Martenia-Orchenia) | 1 | Rebels |
-| [Marvingia Vetus](/Tarnholm/ris-wiki/wiki/regions-Marvingia_Vetus) | 1 | Rebels |
+| [Marvingia Vetus](/Tarnholm/ris-wiki/wiki/regions-Marvingia_Vetus) | 1 | [Chatti](/Tarnholm/ris-wiki/wiki/factions-chatti) |
 | [Masaesylia Septentrionalis](/Tarnholm/ris-wiki/wiki/regions-Masaesylia_Septentrionalis) | 1 | [Masaesyli](/Tarnholm/ris-wiki/wiki/factions-masaesyli) |
 | [Massagetaia](/Tarnholm/ris-wiki/wiki/regions-Massagetaia) | 1 | Rebels |
 | [Massalike Kontestania](/Tarnholm/ris-wiki/wiki/regions-Massalike_Kontestania) | 1 | Rebels |
@@ -1109,6 +1111,7 @@ It is on **every region on the map**, so its presence says nothing about a regio
 | [Nagran](/Tarnholm/ris-wiki/wiki/regions-Nagran) | 1 | [Minaeans](/Tarnholm/ris-wiki/wiki/factions-minaeans) |
 | [Naharvalia](/Tarnholm/ris-wiki/wiki/regions-Naharvalia) | 1 | [Lugii](/Tarnholm/ris-wiki/wiki/factions-lugii) |
 | [Naissitania](/Tarnholm/ris-wiki/wiki/regions-Naissitania) | 1 | Rebels |
+| [Nalhan](/Tarnholm/ris-wiki/wiki/regions-Nalhan) | 1 | [Minaeans](/Tarnholm/ris-wiki/wiki/factions-minaeans) |
 | [Namnetia](/Tarnholm/ris-wiki/wiki/regions-Namnetia) | 1 | Rebels |
 | [Nantuatia](/Tarnholm/ris-wiki/wiki/regions-Nantuatia) | 1 | Rebels |
 | [Napa](/Tarnholm/ris-wiki/wiki/regions-Napa) | 1 | Rebels |
@@ -1117,7 +1120,6 @@ It is on **every region on the map**, so its presence says nothing about a regio
 | [Nasamonia](/Tarnholm/ris-wiki/wiki/regions-Nasamonia) | 1 | [Nasamones](/Tarnholm/ris-wiki/wiki/factions-nasamones) |
 | [Nashaq](/Tarnholm/ris-wiki/wiki/regions-Nashaq) | 1 | [Minaeans](/Tarnholm/ris-wiki/wiki/factions-minaeans) |
 | [Naskia](/Tarnholm/ris-wiki/wiki/regions-Naskia) | 1 | Rebels |
-| [Nassan](/Tarnholm/ris-wiki/wiki/regions-Nassan) | 1 | [Minaeans](/Tarnholm/ris-wiki/wiki/factions-minaeans) |
 | [Nea Ionia](/Tarnholm/ris-wiki/wiki/regions-Nea_Ionia) | 1 | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) |
 | [Nea Tektosagia](/Tarnholm/ris-wiki/wiki/regions-Nea_Tektosagia) | 1 | [Galatians](/Tarnholm/ris-wiki/wiki/factions-galatians) |
 | [Nemetia Vetus](/Tarnholm/ris-wiki/wiki/regions-Nemetia_Vetus) | 1 | Rebels |
@@ -1351,7 +1353,7 @@ It is on **every region on the map**, so its presence says nothing about a regio
 | [Segusinia](/Tarnholm/ris-wiki/wiki/regions-Segusinia) | 1 | Rebels |
 | [Seleucid Rebels 2 Region](/Tarnholm/ris-wiki/wiki/regions-Seleucid_Rebels_2_Region) | 1 | _independent_ |
 | [Seleucid Rebels Region](/Tarnholm/ris-wiki/wiki/regions-Seleucid_Rebels_Region) | 1 | _independent_ |
-| [Semnonia](/Tarnholm/ris-wiki/wiki/regions-Semnonia) | 1 | [Suebi](/Tarnholm/ris-wiki/wiki/factions-suebi) |
+| [Semnonia](/Tarnholm/ris-wiki/wiki/regions-Semnonia) | 1 | [Semnones](/Tarnholm/ris-wiki/wiki/factions-suebi) |
 | [Seniensia](/Tarnholm/ris-wiki/wiki/regions-Seniensia) | 1 | [Liburni](/Tarnholm/ris-wiki/wiki/factions-liburni) |
 | [Senonia](/Tarnholm/ris-wiki/wiki/regions-Senonia) | 1 | [Senones](/Tarnholm/ris-wiki/wiki/factions-senones) |
 | [Senonia Orientalis](/Tarnholm/ris-wiki/wiki/regions-Senonia_Orientalis) | 1 | [Senones](/Tarnholm/ris-wiki/wiki/factions-senones) |
@@ -1395,8 +1397,6 @@ It is on **every region on the map**, so its presence says nothing about a regio
 | [Sordonia](/Tarnholm/ris-wiki/wiki/regions-Sordonia) | 1 | Rebels |
 | [Sotiatia](/Tarnholm/ris-wiki/wiki/regions-Sotiatia) | 1 | [Sotiates](/Tarnholm/ris-wiki/wiki/factions-sotiates) |
 | [Sousiane](/Tarnholm/ris-wiki/wiki/regions-Sousiane) | 1 | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) |
-| [Ssabwat](/Tarnholm/ris-wiki/wiki/regions-Ssabwat) | 1 | [Hadhramaut](/Tarnholm/ris-wiki/wiki/factions-hadhramaut) |
-| [Ssirwakh](/Tarnholm/ris-wiki/wiki/regions-Ssirwakh) | 1 | [Saba](/Tarnholm/ris-wiki/wiki/factions-saba) |
 | [Statiellia-Vagiennia](/Tarnholm/ris-wiki/wiki/regions-Statiellia-Vagiennia) | 1 | Rebels |
 | [Stenopos](/Tarnholm/ris-wiki/wiki/regions-Stenopos) | 1 | [Bosporans](/Tarnholm/ris-wiki/wiki/factions-bosporan) |
 | [Sturia-Marsacia](/Tarnholm/ris-wiki/wiki/regions-Sturia-Marsacia) | 1 | Rebels |
@@ -1409,6 +1409,7 @@ It is on **every region on the map**, so its presence says nothing about a regio
 | [Suionia-Sitonia](/Tarnholm/ris-wiki/wiki/regions-Suionia-Sitonia) | 1 | Rebels |
 | [Sulky](/Tarnholm/ris-wiki/wiki/regions-Sulky) | 1 | [Carthage](/Tarnholm/ris-wiki/wiki/factions-carthage) |
 | [Sunicia-Texandria](/Tarnholm/ris-wiki/wiki/regions-Sunicia-Texandria) | 1 | Rebels |
+| [Swirwakh](/Tarnholm/ris-wiki/wiki/regions-Swirwakh) | 1 | [Saba](/Tarnholm/ris-wiki/wiki/factions-saba) |
 | [Sydrakaia](/Tarnholm/ris-wiki/wiki/regions-Sydrakaia) | 1 | [Indians](/Tarnholm/ris-wiki/wiki/factions-indians) |
 | [Synnadia](/Tarnholm/ris-wiki/wiki/regions-Synnadia) | 1 | [Lysiad Kingdom](/Tarnholm/ris-wiki/wiki/factions-lysiad) |
 | [Syrastrene](/Tarnholm/ris-wiki/wiki/regions-Syrastrene) | 1 | Rebels |

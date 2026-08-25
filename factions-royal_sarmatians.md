@@ -10,7 +10,7 @@
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/royal_sarmatians.png" alt="Royal Sarmatians" width="120" height="120" style="vertical-align:middle">
 
-**[Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/scythian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Scythian](/Tarnholm/ris-wiki/wiki/religions-scythian) · **2** settlements · capital **Basilikon Sauromaton Taphai** · **5,500** people · **2** characters · **12** faction units · **436** regional
+**[Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/scythian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Scythian](/Tarnholm/ris-wiki/wiki/religions-scythian) · **2** settlements · capital **Basilikon Sauromaton Taphai** · **6,600** people · **2** characters · **12** faction units · **436** regional
 
 </div>
 
@@ -22,19 +22,19 @@
 
 ## Starting settlements
 
-Royal Sarmatians begins with **2 settlements** and **5,500** people.
+Royal Sarmatians begins with **2 settlements** and **6,600** people.
 
 | Settlement | Region | Size | Population | Already built |
 |---|---|---|---:|---|
-| [Basilikon Sauromaton Taphai](/Tarnholm/ris-wiki/wiki/settlements-Basilikon_Sauromaton_Taphai) **(capital)** | [Basilike Sauromataia](/Tarnholm/ris-wiki/wiki/regions-Basilike_Sauromataia) | large town | 2,500 | 11 buildings |
-| [Sauromaton Taphai](/Tarnholm/ris-wiki/wiki/settlements-Sauromaton_Taphai) | [Sauromataia](/Tarnholm/ris-wiki/wiki/regions-Sauromataia) | large town | 3,000 | 11 buildings |
+| [Basilikon Sauromaton Taphai](/Tarnholm/ris-wiki/wiki/settlements-Basilikon_Sauromaton_Taphai) **(capital)** | [Basilike Sauromataia](/Tarnholm/ris-wiki/wiki/regions-Basilike_Sauromataia) | large town | 2,700 | 10 buildings |
+| [Sauromaton Taphai](/Tarnholm/ris-wiki/wiki/settlements-Sauromaton_Taphai) | [Sauromataia](/Tarnholm/ris-wiki/wiki/regions-Sauromataia) | large town | 3,900 | 10 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Basilikon Sauromaton Taphai](/Tarnholm/ris-wiki/wiki/settlements-Basilikon_Sauromaton_Taphai), in [Basilike Sauromataia](/Tarnholm/ris-wiki/wiki/regions-Basilike_Sauromataia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Hunting Grounds (Rural)](/Tarnholm/ris-wiki/wiki/buildings-hunters), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Nomad Communal Herding (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-nomadic_pastoralism), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Basilikon Sauromaton Taphai](/Tarnholm/ris-wiki/wiki/settlements-Basilikon_Sauromaton_Taphai), in [Basilike Sauromataia](/Tarnholm/ris-wiki/wiki/regions-Basilike_Sauromataia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Nomad Communal Herding (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-nomadic_pastoralism), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Hunting Grounds (Rural)](/Tarnholm/ris-wiki/wiki/buildings-hunters)
 
-**[Sauromaton Taphai](/Tarnholm/ris-wiki/wiki/settlements-Sauromaton_Taphai), in [Sauromataia](/Tarnholm/ris-wiki/wiki/regions-Sauromataia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Horse Breeder (Rural)](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Training Grounds](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Water Covenants (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-nomadic_pastoralism), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Sauromaton Taphai](/Tarnholm/ris-wiki/wiki/settlements-Sauromaton_Taphai), in [Sauromataia](/Tarnholm/ris-wiki/wiki/regions-Sauromataia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Training Grounds](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Water Covenants (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-nomadic_pastoralism), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Horse Trainer (Rural)](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer)
 
 </details>
 

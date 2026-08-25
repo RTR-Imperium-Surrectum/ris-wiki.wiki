@@ -2,7 +2,7 @@
 
 [← all traits](/Tarnholm/ris-wiki/wiki/traits) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-**122** traits whose display name begins with **A**.
+**123** traits whose display name begins with **A**.
 **A** · [B](/Tarnholm/ris-wiki/wiki/traits-b) · [C](/Tarnholm/ris-wiki/wiki/traits-c) · [D](/Tarnholm/ris-wiki/wiki/traits-d) · [E](/Tarnholm/ris-wiki/wiki/traits-e) · [F](/Tarnholm/ris-wiki/wiki/traits-f) · [G](/Tarnholm/ris-wiki/wiki/traits-g) · [H](/Tarnholm/ris-wiki/wiki/traits-h) · [I](/Tarnholm/ris-wiki/wiki/traits-i) · [J](/Tarnholm/ris-wiki/wiki/traits-j) · [K](/Tarnholm/ris-wiki/wiki/traits-k) · [L](/Tarnholm/ris-wiki/wiki/traits-l) · [M](/Tarnholm/ris-wiki/wiki/traits-m) · [N](/Tarnholm/ris-wiki/wiki/traits-n) · [O](/Tarnholm/ris-wiki/wiki/traits-o) · [P](/Tarnholm/ris-wiki/wiki/traits-p) · [Q](/Tarnholm/ris-wiki/wiki/traits-q) · [R](/Tarnholm/ris-wiki/wiki/traits-r) · [S](/Tarnholm/ris-wiki/wiki/traits-s) · [T](/Tarnholm/ris-wiki/wiki/traits-t) · [U](/Tarnholm/ris-wiki/wiki/traits-u) · [V](/Tarnholm/ris-wiki/wiki/traits-v) · [W](/Tarnholm/ris-wiki/wiki/traits-w) · [Y](/Tarnholm/ris-wiki/wiki/traits-y) · [Z](/Tarnholm/ris-wiki/wiki/traits-z)
 
 ### 'Amm Gades
@@ -589,12 +589,10 @@ Appears on family members — generals, governors, leaders · pulls against [For
 </details>
 
 <details>
-<summary>How it is gained — 6 triggers, on taking office, at the end of the character's turn, at the start of the character's turn</summary>
+<summary>How it is gained — 4 triggers, at the end of the character's turn, at the start of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| on taking office | +1 | 100% | `HasOffice Aedile and Trait notAedile = 0` |
-| on taking office | +2 | 100% | `HasOffice Aedile and Trait notAedile >= 1` |
 | at the end of the character's turn | +1 | 100% | `Trait Equestrian = 1 and Trait Plebeian = 0 and Trait Patrician = 0 and Trait Adlectus = 1 and Trait Senator = 0 and Trait Aedile = 0 and Trait Procurator_Centenarius = 1` |
 | at the start of the character's turn | +2 | 30% | `Trait Senatorial = 1 and FactionLeaderTrait Aedile_Election > 0 and Trait Patrician = 0 and Trait Civil_Career_Restriction > 2 and Trait Quaestor = 0 and Trait Former_Quaestor = 1 and Trait Aedile = 0 and Trait Former_Ae…` |
 | at the start of the character's turn | +2 | 40% | `Trait Senatorial = 1 and FactionLeaderTrait Aedile_Election > 0 and Trait Patrician = 0 and Trait Civil_Career_Restriction > 2 and Trait Quaestor = 0 and Trait Former_Quaestor = 0 and Trait Aedile = 0 and Trait Former_Ae…` |
@@ -1039,6 +1037,27 @@ Appears on family members — generals, governors, leaders · never on 16 of the
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
 | ending a turn in a settlement | +1 | 5% | `CultureType greek and not IsFactionLeader and not IsFactionHeir and Trait City_Officials = 1 and SettlementBuildingExists >= baths and not SettlementBuildingExists >= forum` |
+
+</details>
+
+---
+
+### Agrees with the Council
+
+Appears on family members — generals, governors, leaders.
+
+**Effects:** +1 Law
+
+> This General has openly expressed his consent regarding the last decision of the Council of the One Hundred and Four.
+
+<details>
+<summary>How it is gained — 3 triggers, at the end of the character's turn</summary>
+
+| When | Points | Chance | Conditions |
+|---|---|---:|---|
+| at the end of the character's turn | +1 | 15% | `Trait AgreesWithCouncil > 0` |
+| at the end of the character's turn | +1 | 100% | `Trait Punishment_Accepted > 0 and Trait LoyaltyLevel < 9 and ( Trait Corrupt > 0 or Trait Greed > 0 or Trait Pompous > 0 or Trait Insane > 0 or Trait Unjust > 0 or Trait HarshJustice > 0 or Trait Envy > 0 or Trait Brave …` |
+| at the end of the character's turn | +1 | 100% | `Trait Punishment_Refused > 0 and Trait LoyaltyLevel > 1 and Trait LoyaltyLevel < 7 and ( Trait Prim > 0 or Trait Upright > 0 or Trait Duty > 0 or Trait Coward > 0 or Trait BadGeneral > 0 or Trait BadCommander > 0 or Trai…` |
 
 </details>
 
@@ -2053,19 +2072,19 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 
 ---
 
-### Annoying Intelect
+### Annoying Intellect
 
 Appears on family members — generals, governors, leaders · **2** levels.
 
 | Level | At points | Effects |
 |---|---:|---|
-| **Annoying Intelect** | 2 | -1 Influence, +1 Management |
+| **Annoying Intellect** | 2 | -1 Influence, +1 Management |
 | **Genius** | 4 | +2 Management, +1 Health |
 
 <details>
 <summary>What the game says at each level</summary>
 
-**Annoying Intelect** — Blessed with a superior intellect, this man has the annoying habit of outperforming his peers apparently without having to do any work, frequently causing jealousy between them.
+**Annoying Intellect** — Blessed with a superior intellect, this man has the annoying habit of outperforming his peers apparently without having to do any work, frequently causing jealousy between them.
 
 **Genius** — This man has such a sharp mind that he sees through problems straight to the solution. It's a natural aptitude that affects all he does. Even his peers recognize and admire his skills!
 
@@ -2444,7 +2463,7 @@ Appears on family members — generals, governors, leaders · **3** levels · pu
 <details>
 <summary>What the game says at each level</summary>
 
-**Apraktos Athletes** — The vast majority of competitors do not leave the stadium of Olympia in glory. Having competed and lost brings no shame to this man, but it did not make the long journey home any less difficult. His traveling companions have constantly talked about the techniques and training of his successful competitors and you can be sure that he is glad the trip home is now over. Maybe he can still strive for the olive wreath in another four years if he is willing to make the journey again.
+**Apraktos Athletes** — The vast majority of competitors do not leave the stadium of Olympia in glory. Having competed and lost brings no shame to this man, but it did not make the long journey home any less difficult. His traveling companions have constantly talked about the techniques and training of his successful competitors and you can be sure that he is glad the trip home is now over.
 
 **Aprakteros Athletes** — While it is no embarrassment to compete in the Olympiad and not win, falling on ones face is mildly humiliating. He was teased by his friends, and has borne it with good humor so far, but he will probably have to be reminded of the failure for the rest of his life, and it takes a very jovial person to keep from being affected in a negative way by something like this. \nThis man has embarrassed himself by his loss in the Olympics.
 
@@ -3013,34 +3032,34 @@ Retinue whose arrival is tied to this trait: [Quartermaster](/Tarnholm/ris-wiki/
 
 ---
 
-### Army Morale: Extremely Confident
+### Army Morale: Very High
 
 Appears on family members — generals, governors, leaders · **7** levels · cannot fall back below level 1.
 
 | Level | At points | Effects |
 |---|---:|---|
-| **Army Morale: Extremely Confident** | 1 | +1 Troop Morale, +3 Line of Sight |
-| **Army Morale: Very Confident** | 3 | +2 Line of Sight |
-| **Army Morale: Confident** | 4 | +1 Line of Sight |
-| **Army Morale: Uneasy** | 6 | -1 Troop Morale, -1 Line of Sight, -40 Siege Engineering |
-| **Army Morale: Wavering** | 7 | -2 Troop Morale, -1 Line of Sight, -60 Siege Engineering |
-| **Army Morale: Crumbling** | 9 | -1 Command, -2 Troop Morale, -2 Line of Sight, -80 Siege Engineering |
+| **Army Morale: Very High** | 1 | +1 Troop Morale, +2 Line of Sight, +3 Movement Points |
+| **Army Morale: High** | 3 | +1 Line of Sight, +2 Movement Points |
+| **Army Morale: Standard** | 4 | +1 Movement Points |
+| **Army Morale: Low** | 6 | -1 Troop Morale, -1 Line of Sight, -40 Siege Engineering |
+| **Army Morale: Very Low** | 7 | -2 Troop Morale, -1 Line of Sight, -60 Siege Engineering |
+| **Army Morale: Extremely Low** | 9 | -1 Command, -2 Troop Morale, -2 Line of Sight, -80 Siege Engineering |
 | **Army Morale: Shattered** | 12 | -2 Command, -3 Troop Morale, -3 Line of Sight, -100 Siege Engineering |
 
 <details>
 <summary>What the game says at each level</summary>
 
-**Army Morale: Extremely Confident** — The troops trusts its commander, its supply train, and each other without question. To survive the horrors of combat, the soldiers must have an invincible martial spirit, which can be attained only through military victory, discipline and hardship.
+**Army Morale: Very High** — The troops trusts its commander, its supply train, and each other without question. To survive the horrors of combat, the soldiers must have an invincible martial spirit, which can be attained only through military victory, discipline and hardship.
 
-**Army Morale: Very Confident** — The troops trusts its commander, its supply train, and each other without question. This results from a combination of several factors, such as the quality of the general, the fortunes of recent campaigns, and the state of the army supply lines.
+**Army Morale: High** — The troops trusts its commander, its supply train, and each other without question. This results from a combination of several factors, such as the quality of the general, the fortunes of recent campaigns, and the state of the army supply lines.
 
-**Army Morale: Confident** — As long as the soldiers are reasonably well fed, have adequate clothing and shelter, and can expect to be paid more or less regularly, their morale might be considered adequate to the task at hand.
+**Army Morale: Standard** — As long as the soldiers are reasonably well fed, have adequate clothing and shelter, and can expect to be paid more or less regularly, their morale might be considered adequate to the task at hand.
 
-**Army Morale: Uneasy** — The soldiers are hesitant, tired of campaigning and dreaming of their home, the fields they left untended, and the children they’ve never met. Complaints have started to rise, but they're still quiet enough that the officers can pretend not to hear them.
+**Army Morale: Low** — The soldiers are hesitant, tired of campaigning and dreaming of their home, the fields they left untended, and the children they’ve never met. Complaints have started to rise, but they're still quiet enough that the officers can pretend not to hear them.
 
-**Army Morale: Wavering** — Years away from home, recent defeats in battle or just the general terrible leadership have eroded the soldiers morale and discipline to a severe extent. These conditions directly relate to the troops' courage, confidence, discipline, enthusiasm, and willingness to endure the sacrifices and hardships of military duty.
+**Army Morale: Very Low** — Years away from home, recent defeats in battle or just the general terrible leadership have eroded the soldiers morale and discipline to a severe extent. These conditions directly relate to the troops' courage, confidence, discipline, enthusiasm, and willingness to endure the sacrifices and hardships of military duty.
 
-**Army Morale: Crumbling** — The soldiers have seen enough battle or suffered enough from starvation/disease to last several lifetimes, and now they are homesick, missing their wives and children. Every good General knows that no matter how great his victories are, they can only command as far as the troops want to go.
+**Army Morale: Extremely Low** — The soldiers have seen enough battle or suffered enough from starvation/disease to last several lifetimes, and now they are homesick, missing their wives and children. Every good General knows that no matter how great his victories are, they can only command as far as the troops want to go.
 
 **Army Morale: Shattered** — The soldiers have been completely worn down by starvation/disease, loses in battle, too many years in hostile territory, ineffective leadership or lack of belief in the general capabilities among the senior officers, which has eroded their morale and discipline.
 
@@ -3178,7 +3197,7 @@ Appears on family members — generals, governors, leaders · pulls against [Heg
 
 **Effects:** no stat effects
 
-> This man dreams of uniting the whole of Sicily under his banner and becoming its hegemon. He has proclaimed it at every council meeting, banquet, and wedding: “All of Sicily must be ours!” For too long have the Sikeliote poleis figth while foreign powers intruded in our lands. A strong ruler must now bring peace by strength and join all of the island under his control.
+> This man dreams of uniting the whole of Sicily under his banner and becoming its hegemon. He has proclaimed it at every council meeting and banquet: “All of Sicily must be ours!” For too long have the Sikeliote poleis figth while foreign powers intruded in our lands. A strong ruler must now bring peace by strength and join all of the island under his control.
 
 <details>
 <summary>How it is gained — 1 trigger, at the end of the character's turn</summary>
@@ -3234,7 +3253,7 @@ Retinue whose arrival is tied to this trait: [Lucius Cornelius Balbus](/Tarnholm
 | on coming of age | +5 | 20% | `FatherTrait PoliticsSkill >= 2` |
 | on coming of age | +3 | 10% | `FatherTrait RhetoricSkill >= 1` |
 | on coming of age | +5 | 8% | `CultureType roman` |
-| on coming of age | +5 | 10% | `CultureType carthaginian and Trait Ignorance < 1 and Trait Scholarly < 1 and Trait Unschooled < 1 and Trait NaturalIntelligence > 3` |
+| on coming of age | +5 | 15% | `CultureType carthaginian and Trait Ignorance < 1 and Trait Scholarly < 1 and Trait Unschooled < 1 and Trait NaturalIntelligence > 3` |
 | on coming of age | +5 | 2% | `CultureType greek and Trait Ignorance < 1 and Trait Scholarly < 1 and Trait Unschooled < 1 and Trait NaturalIntelligence > 3` |
 | on coming of age | +5 | 2% | `CultureType greek and Trait Ignorance < 1 and Trait Scholarly < 1 and Trait Unschooled < 1 and Trait NaturalIntelligence > 3` |
 | when offered for adoption | +1 | 2% | `CultureType greek and Trait Ignorance < 1 and Trait Scholarly < 1 and Trait Unschooled < 1 and Trait NaturalIntelligence > 3` |

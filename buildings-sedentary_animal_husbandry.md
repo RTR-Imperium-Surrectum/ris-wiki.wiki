@@ -33,7 +33,9 @@ Livestock farms are available here because it is a grassland, small island/rocky
 
 Note on the effects
 
-Some levels of this building chain might have both positive and negative growth modifiers on the same building, this is due to a modding limitation. In these cases, all effects apply. So if it says +3 growth and -0.5 growth, your total growth is +2.5. Tip: put any building in the building queue (and only that one) and look at the 'Settlement income' and 'Settlement details' tabs to see its complete effects highlighted in green and red.
+Some levels of this building chain might have both positive and negative growth modifiers on the same building, this is due to a modding limitation. In these cases, all effects apply. So if it says +3 growth and -0.5 growth, your total growth is +2.5.
+
+Tip: put any building in the building queue (and only that one) and look at the 'Settlement income' and 'Settlement details' tabs to see its complete effects highlighted in green and red.
 
 | | |
 |---|---|
@@ -44,14 +46,13 @@ Some levels of this building chain might have both positive and negative growth 
 
 **What it does**
 
-- -3 population growth _(player only)_
+- +3 farming level
+- -2 population growth _(player only)_
 
 <details>
-<summary>Show 4 effects that apply only in the circumstances shown</summary>
+<summary>Show 2 effects that apply only in the circumstances shown</summary>
 
-- +4 farming level — only when `not resource livestock`
-- +5 farming level — only when `resource livestock`
-- -3 population growth — only when `not is_player and building_present_min_level sedentary_animal_husbandry open_grazing_fields`
+- -2 population growth — only when `not is_player and building_present_min_level sedentary_animal_husbandry open_grazing_fields`
 - +1 trade income — only when `sedentary_trade_animals`
 
 </details>
@@ -68,7 +69,9 @@ Livestock farms are available here because it is a grassland, small island/rocky
 
 Note on the effects
 
-Some levels of this building chain might have both positive and negative growth modifiers on the same building, this is due to a modding limitation. In these cases, all effects apply. So if it says +3 growth and -0.5 growth, your total growth is +2.5. Tip: put any building in the building queue (and only that one) and look at the 'Settlement income' and 'Settlement details' tabs to see its complete effects highlighted in green and red.
+Some levels of this building chain might have both positive and negative growth modifiers on the same building, this is due to a modding limitation. In these cases, all effects apply. So if it says +3 growth and -0.5 growth, your total growth is +2.5.
+
+Tip: put any building in the building queue (and only that one) and look at the 'Settlement income' and 'Settlement details' tabs to see its complete effects highlighted in green and red.
 
 | | |
 |---|---|
@@ -79,14 +82,14 @@ Some levels of this building chain might have both positive and negative growth 
 
 **What it does**
 
-- -4 population growth _(player only)_
+- -2 population growth _(player only)_
 
 <details>
 <summary>Show 6 effects that apply only in the circumstances shown</summary>
 
-- +6 farming level — only when `not resource livestock`
-- +7 farming level — only when `resource livestock`
-- -4 population growth — only when `not is_player and building_present_min_level sedentary_animal_husbandry enclosures`
+- +4 farming level — only when `not resource livestock`
+- +5 farming level — only when `resource livestock`
+- -2 population growth — only when `not is_player and building_present_min_level sedentary_animal_husbandry enclosures`
 - +1 trade income — only when `salt_building_supply and not sedentary_trade_animals`
 - +1 trade income — only when `not salt_building_supply and sedentary_trade_animals`
 - +2 trade income — only when `salt_building_supply and sedentary_trade_animals`
@@ -105,7 +108,9 @@ Livestock farms are available here because it is a grassland, small island/rocky
 
 Note on the effects
 
-Some levels of this building chain might have both positive and negative growth modifiers on the same building, this is due to a modding limitation. In these cases, all effects apply. So if it says +3 growth and -0.5 growth, your total growth is +2.5. Tip: put any building in the building queue (and only that one) and look at the 'Settlement income' and 'Settlement details' tabs to see its complete effects highlighted in green and red.
+Some levels of this building chain might have both positive and negative growth modifiers on the same building, this is due to a modding limitation. In these cases, all effects apply. So if it says +3 growth and -0.5 growth, your total growth is +2.5.
+
+Tip: put any building in the building queue (and only that one) and look at the 'Settlement income' and 'Settlement details' tabs to see its complete effects highlighted in green and red.
 
 | | |
 |---|---|
@@ -116,14 +121,14 @@ Some levels of this building chain might have both positive and negative growth 
 
 **What it does**
 
-- -5 population growth _(player only)_
+- -3 population growth _(player only)_
 
 <details>
 <summary>Show 6 effects that apply only in the circumstances shown</summary>
 
-- +8 farming level — only when `not resource livestock`
-- +9 farming level — only when `resource livestock`
-- -5 population growth — only when `not is_player and building_present_min_level sedentary_animal_husbandry livestock_drive`
+- +6 farming level — only when `not resource livestock`
+- +7 farming level — only when `resource livestock`
+- -3 population growth — only when `not is_player and building_present_min_level sedentary_animal_husbandry livestock_drive`
 - +1 trade income — only when `salt_building_supply and not sedentary_trade_animals`
 - +1 trade income — only when `not salt_building_supply and sedentary_trade_animals`
 - +2 trade income — only when `salt_building_supply and sedentary_trade_animals`
@@ -142,7 +147,9 @@ Livestock farms are available here because it is a grassland, small island/rocky
 
 Note on the effects
 
-Some levels of this building chain might have both positive and negative growth modifiers on the same building, this is due to a modding limitation. In these cases, all effects apply. So if it says +3 growth and -0.5 growth, your total growth is +2.5. Tip: put any building in the building queue (and only that one) and look at the 'Settlement income' and 'Settlement details' tabs to see its complete effects highlighted in green and red.
+Some levels of this building chain might have both positive and negative growth modifiers on the same building, this is due to a modding limitation. In these cases, all effects apply. So if it says +3 growth and -0.5 growth, your total growth is +2.5.
+
+Tip: put any building in the building queue (and only that one) and look at the 'Settlement income' and 'Settlement details' tabs to see its complete effects highlighted in green and red.
 
 | | |
 |---|---|
@@ -153,14 +160,14 @@ Some levels of this building chain might have both positive and negative growth 
 
 **What it does**
 
-- -8 population growth _(player only)_
+- -6 population growth _(player only)_
 
 <details>
 <summary>Show 6 effects that apply only in the circumstances shown</summary>
 
-- +11 farming level — only when `not resource livestock`
-- +12 farming level — only when `resource livestock`
-- -8 population growth — only when `not is_player and building_present_min_level sedentary_animal_husbandry stockbreeding_estate`
+- +9 farming level — only when `not resource livestock`
+- +10 farming level — only when `resource livestock`
+- -6 population growth — only when `not is_player and building_present_min_level sedentary_animal_husbandry stockbreeding_estate`
 - +1 trade income — only when `salt_building_supply and not sedentary_trade_animals`
 - +1 trade income — only when `not salt_building_supply and sedentary_trade_animals`
 - +2 trade income — only when `salt_building_supply and sedentary_trade_animals`
@@ -179,7 +186,9 @@ Livestock farms are available here because it is a grassland, small island/rocky
 
 Note on the effects
 
-Some levels of this building chain might have both positive and negative growth modifiers on the same building, this is due to a modding limitation. In these cases, all effects apply. So if it says +3 growth and -0.5 growth, your total growth is +2.5. Tip: put any building in the building queue (and only that one) and look at the 'Settlement income' and 'Settlement details' tabs to see its complete effects highlighted in green and red.
+Some levels of this building chain might have both positive and negative growth modifiers on the same building, this is due to a modding limitation. In these cases, all effects apply. So if it says +3 growth and -0.5 growth, your total growth is +2.5.
+
+Tip: put any building in the building queue (and only that one) and look at the 'Settlement income' and 'Settlement details' tabs to see its complete effects highlighted in green and red.
 
 | | |
 |---|---|
@@ -189,15 +198,15 @@ Some levels of this building chain might have both positive and negative growth 
 
 **What it does**
 
-- -10 population growth _(player only)_
+- -8 population growth _(player only)_
 - -1 public order (happiness) _(player only)_
 
 <details>
 <summary>Show 7 effects that apply only in the circumstances shown</summary>
 
-- +13 farming level — only when `not resource livestock`
-- +14 farming level — only when `resource livestock`
-- -10 population growth — only when `not is_player and building_present_min_level sedentary_animal_husbandry highborn_ranches`
+- +11 farming level — only when `not resource livestock`
+- +12 farming level — only when `resource livestock`
+- -8 population growth — only when `not is_player and building_present_min_level sedentary_animal_husbandry highborn_ranches`
 - +1 trade income — only when `salt_building_supply and not sedentary_trade_animals`
 - +2 trade income — only when `not salt_building_supply and sedentary_trade_animals`
 - +3 trade income — only when `salt_building_supply and sedentary_trade_animals`

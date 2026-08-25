@@ -10,27 +10,27 @@
 
 | | | Rank in roster |
 |---|---:|---|
-| Attack | 12 | `█████·····` 54% |
+| Attack | 12 | `██████····` 55% |
 | Charge bonus | 5 | `███·······` 26% |
 | Weapon | none | |
-| Armour | 9 | `█████·····` 50% |
-| Defence skill | 18 | `████······` 40% |
+| Armour | 9 | `█████·····` 51% |
+| Defence skill | 18 | `████······` 38% |
 | Shield | 0 | `█·········` 0% |
 | Morale | 10 | `███·······` 30% |
 | Discipline | normal | |
 | Training | untrained | |
 | Men per unit | 40 | `████······` 36% |
-| Recruitment cost | 2,113 dn | `██████····` 55% |
-| Upkeep per turn | 773 dn | `████████··` 76% |
+| Recruitment cost | 1,907 dn | `█████·····` 47% |
+| Upkeep per turn | 698 dn | `███████···` 67% |
 | Turns to recruit | 4 |  |
 
 
 **In battle:** Can hide in long grass · Very good stamina
 
 <details>
-<summary>The full attribute list, as the unit file writes it (6)</summary>
+<summary>The full attribute list, as the unit file writes it (4)</summary>
 
-`sea_faring`, `hide_forest`, `hide_long_grass`, `no_custom`, `mercenary_unit`, `very_hardy`
+`sea_faring`, `hide_forest`, `hide_long_grass`, `very_hardy`
 
 The names above are the game's own wording for these flags. A flag the mod's text never
 puts into words is left as the file writes it rather than given a meaning it never states.
@@ -39,15 +39,19 @@ puts into words is left as the file writes it rather than given a meaning it nev
 
 ## Who can recruit it
 
-No faction has this on its core roster: it can be raised only in the provinces below.
+A core roster unit for one faction, which can raise it anywhere it holds the right building:
+
+[Royal Scythians](/Tarnholm/ris-wiki/wiki/factions-royal_scythians)
 
 Any faction holding one of the provinces below can field it.
 
 <details>
-<summary>Exactly what a settlement must have, route by route (1)</summary>
+<summary>Exactly what a settlement must have, route by route (3)</summary>
 
 | Building | Also requires |
 |---|---|
+| Direct Rule | Tier 4 Military Industrial Complex · Tier 2 Colony |
+| Homeland | Tier 2 Military Industrial Complex |
 | Region Information Scroll | Tier 2 Military Industrial Complex · Scythian area of recruitment · Dependency only \| Tier 1 Colony not built |
 
 </details>

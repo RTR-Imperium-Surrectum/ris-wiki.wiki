@@ -10,7 +10,7 @@
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/rhodes.png" alt="Rhodes" width="120" height="120" style="vertical-align:middle">
 
-**[Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/dorian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Dorian](/Tarnholm/ris-wiki/wiki/religions-dorian) · **2** settlements · capital **Rhodes** · **7,500** people · **4** characters · **17** faction units · **432** regional
+**[Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/dorian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Dorian](/Tarnholm/ris-wiki/wiki/religions-dorian) · **2** settlements · capital **Rhodes** · **10,600** people · **4** characters · **17** faction units · **432** regional
 
 </div>
 
@@ -54,17 +54,17 @@
 
 ## Starting settlements
 
-Rhodes begins with **2 settlements** and **7,500** people.
+Rhodes begins with **2 settlements** and **10,600** people.
 
 | Settlement | Region | Size | Population | Already built |
 |---|---|---|---:|---|
-| [Rhodes](/Tarnholm/ris-wiki/wiki/settlements-Rhodes) **(capital)** | [Rhodos](/Tarnholm/ris-wiki/wiki/regions-Rhodos) | large city | 6,000 | 13 buildings |
-| [Lindos](/Tarnholm/ris-wiki/wiki/settlements-Lindos) | [Notios Rhodos](/Tarnholm/ris-wiki/wiki/regions-Notios_Rhodos) | town | 1,500 | 6 buildings |
+| [Rhodes](/Tarnholm/ris-wiki/wiki/settlements-Rhodes) **(capital)** | [Rhodos](/Tarnholm/ris-wiki/wiki/regions-Rhodos) | large city | 8,600 | 13 buildings |
+| [Lindos](/Tarnholm/ris-wiki/wiki/settlements-Lindos) | [Notios Rhodos](/Tarnholm/ris-wiki/wiki/regions-Notios_Rhodos) | town | 2,000 | 6 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Rhodes](/Tarnholm/ris-wiki/wiki/settlements-Rhodes), in [Rhodos](/Tarnholm/ris-wiki/wiki/regions-Rhodos)** — [Pro-Consul's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Stone Wall](/Tarnholm/ris-wiki/wiki/buildings-defenses), [Glassware Workshop (Urban)](/Tarnholm/ris-wiki/wiki/buildings-glass_production), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Forum](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Odeon (Leisure)](/Tarnholm/ris-wiki/wiki/buildings-theatres), [Canal Network (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Dockyard](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [State Mint (Civic)](/Tarnholm/ris-wiki/wiki/buildings-centralized_mint), [Large Temple](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Rhodes](/Tarnholm/ris-wiki/wiki/settlements-Rhodes), in [Rhodos](/Tarnholm/ris-wiki/wiki/regions-Rhodos)** — [Pro-Consul's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Stone Wall](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Basin Irrigation (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Forum](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Odeon (Leisure)](/Tarnholm/ris-wiki/wiki/buildings-theatres), [Dockyard](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [State Mint (Civic)](/Tarnholm/ris-wiki/wiki/buildings-centralized_mint), [Large Temple](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Large Glass Reworking Shop (Urban)](/Tarnholm/ris-wiki/wiki/buildings-glass_production)
 
 **[Lindos](/Tarnholm/ris-wiki/wiki/settlements-Lindos), in [Notios Rhodos](/Tarnholm/ris-wiki/wiki/regions-Notios_Rhodos)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Grape Orchards (Rural)](/Tarnholm/ris-wiki/wiki/buildings-wine_industry)
 

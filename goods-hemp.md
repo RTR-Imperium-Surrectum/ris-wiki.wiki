@@ -10,7 +10,7 @@
 |---|---|
 | Subtype | **Ordinary trade good** — no special engine handling; it works through trade and through what the mod conditions on it. |
 | Tier | **2** |
-| Trade value | **0** |
+| Trade value | **1** |
 | Groups | _none declared_ |
 
 ## What it does

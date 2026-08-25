@@ -13,7 +13,7 @@ The settlement of the region of **[Rhambaia](/Tarnholm/ris-wiki/wiki/regions-Rha
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/eastern__governors_house.png" alt="" width="32"> | [core building](/Tarnholm/ris-wiki/wiki/buildings-core_building) | [**Governor's House**](/Tarnholm/ris-wiki/wiki/buildings-core_building) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/libyan__region_base.png" alt="" width="32"> | [hinterland region](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [**Region Information Scroll**](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__nomadic_herding.png" alt="" width="32"> | [nomadic pastoralism](/Tarnholm/ris-wiki/wiki/buildings-nomadic_pastoralism) | [**Nomad Communal Herding (Husbandry)**](/Tarnholm/ris-wiki/wiki/buildings-nomadic_pastoralism) |
-|  | [camels trade](/Tarnholm/ris-wiki/wiki/buildings-camels_trade) | [**Camel Herd (Rural)**](/Tarnholm/ris-wiki/wiki/buildings-camels_trade) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__camels_1.png" alt="" width="32"> | [camels trade](/Tarnholm/ris-wiki/wiki/buildings-camels_trade) | [**Camel Herd (Rural)**](/Tarnholm/ris-wiki/wiki/buildings-camels_trade) |
 
 ## What can be recruited here
 

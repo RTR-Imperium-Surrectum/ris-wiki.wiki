@@ -10,7 +10,7 @@
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/boii.png" alt="Boii" width="120" height="120" style="vertical-align:middle">
 
-**[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) · **4** settlements · capital **Eburodunum-Boihaemum** · **11,500** people · **2** characters · **20** faction units · **428** regional
+**[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) · **4** settlements · capital **Eburodunum-Boihaemum** · **11,700** people · **2** characters · **20** faction units · **428** regional
 
 </div>
 
@@ -30,25 +30,25 @@
 
 ## Starting settlements
 
-Boii begins with **4 settlements** and **11,500** people.
+Boii begins with **4 settlements** and **11,700** people.
 
 | Settlement | Region | Size | Population | Already built |
 |---|---|---|---:|---|
-| [Eburodunum-Boihaemum](/Tarnholm/ris-wiki/wiki/settlements-Eburodunum-Boihaemum) **(capital)** | [Boihaemum](/Tarnholm/ris-wiki/wiki/regions-Boihaemum) | large town | 5,000 | 11 buildings |
-| [Singone](/Tarnholm/ris-wiki/wiki/settlements-Singone) | [Boihaemum Orientale](/Tarnholm/ris-wiki/wiki/regions-Boihaemum_Orientale) | large town | 2,500 | 10 buildings |
-| [Boiodurum](/Tarnholm/ris-wiki/wiki/settlements-Boiodurum) | [Boihaemum Meridionale](/Tarnholm/ris-wiki/wiki/regions-Boihaemum_Meridionale) | town | 1,500 | 3 buildings |
-| [Furgisatis](/Tarnholm/ris-wiki/wiki/settlements-Furgisatis) | [Boihaemum Occidentale](/Tarnholm/ris-wiki/wiki/regions-Boihaemum_Occidentale) | large town | 2,500 | 11 buildings |
+| [Eburodunum-Boihaemum](/Tarnholm/ris-wiki/wiki/settlements-Eburodunum-Boihaemum) **(capital)** | [Boihaemum](/Tarnholm/ris-wiki/wiki/regions-Boihaemum) | large town | 4,600 | 12 buildings |
+| [Singone](/Tarnholm/ris-wiki/wiki/settlements-Singone) | [Boihaemum Orientale](/Tarnholm/ris-wiki/wiki/regions-Boihaemum_Orientale) | large town | 2,500 | 9 buildings |
+| [Boiodurum](/Tarnholm/ris-wiki/wiki/settlements-Boiodurum) | [Boihaemum Meridionale](/Tarnholm/ris-wiki/wiki/regions-Boihaemum_Meridionale) | town | 1,900 | 5 buildings |
+| [Furgisatis](/Tarnholm/ris-wiki/wiki/settlements-Furgisatis) | [Boihaemum Occidentale](/Tarnholm/ris-wiki/wiki/regions-Boihaemum_Occidentale) | large town | 2,700 | 11 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Eburodunum-Boihaemum](/Tarnholm/ris-wiki/wiki/settlements-Eburodunum-Boihaemum), in [Boihaemum](/Tarnholm/ris-wiki/wiki/regions-Boihaemum)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Hemp Farm (Rural)](/Tarnholm/ris-wiki/wiki/buildings-hemp_cultivation), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Slash and Burn (Crops)](/Tarnholm/ris-wiki/wiki/buildings-shifting_cultivation), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Eburodunum-Boihaemum](/Tarnholm/ris-wiki/wiki/settlements-Eburodunum-Boihaemum), in [Boihaemum](/Tarnholm/ris-wiki/wiki/regions-Boihaemum)** — [Small Treasury](/Tarnholm/ris-wiki/wiki/buildings-capital_treasury), [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Slash and Burn (Crops)](/Tarnholm/ris-wiki/wiki/buildings-shifting_cultivation), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Hemp Farm (Rural)](/Tarnholm/ris-wiki/wiki/buildings-hemp_cultivation)
 
-**[Singone](/Tarnholm/ris-wiki/wiki/settlements-Singone), in [Boihaemum Orientale](/Tarnholm/ris-wiki/wiki/regions-Boihaemum_Orientale)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Slope Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Training Grounds](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Singone](/Tarnholm/ris-wiki/wiki/settlements-Singone), in [Boihaemum Orientale](/Tarnholm/ris-wiki/wiki/regions-Boihaemum_Orientale)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Slope Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Training Grounds](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
 
-**[Boiodurum](/Tarnholm/ris-wiki/wiki/settlements-Boiodurum), in [Boihaemum Meridionale](/Tarnholm/ris-wiki/wiki/regions-Boihaemum_Meridionale)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region)
+**[Boiodurum](/Tarnholm/ris-wiki/wiki/settlements-Boiodurum), in [Boihaemum Meridionale](/Tarnholm/ris-wiki/wiki/regions-Boihaemum_Meridionale)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Lumber Camp (Rural)](/Tarnholm/ris-wiki/wiki/buildings-timber_industry)
 
-**[Furgisatis](/Tarnholm/ris-wiki/wiki/settlements-Furgisatis), in [Boihaemum Occidentale](/Tarnholm/ris-wiki/wiki/regions-Boihaemum_Occidentale)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Slope Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Training Grounds](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Lumber Camp (Rural)](/Tarnholm/ris-wiki/wiki/buildings-timber_industry), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Furgisatis](/Tarnholm/ris-wiki/wiki/settlements-Furgisatis), in [Boihaemum Occidentale](/Tarnholm/ris-wiki/wiki/regions-Boihaemum_Occidentale)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Slope Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Training Grounds](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Lumber Camp (Rural)](/Tarnholm/ris-wiki/wiki/buildings-timber_industry)
 
 </details>
 

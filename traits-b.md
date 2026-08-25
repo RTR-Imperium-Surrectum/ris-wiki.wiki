@@ -333,7 +333,7 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 
 Appears on every character, agents included · never on 17 of the cultures.
 
-**Effects:** no stat effects
+**Effects:** +1 Training Units
 
 > Carthaginian history is marked by struggles between those who desire subjugation of Africa and its fertile land, versus those who desire expansion across the Mediterranean. Those who favour war and northern expansion are named after the original proponent of these tactics, Hamilqart Barca. Those who oppose him, and therefore desire peace in the north, are the anti-Barcine party. The landed aristocrats tend to side with the Hannonids, preferring to concentrate on their African holdings. However, Barcine populists tend to favour more democratic measures to weaken the power of the aristocracy.
 
@@ -929,7 +929,7 @@ Appears on every character, agents included · at most **3** characters may hold
 
 Appears on family members — generals, governors, leaders · pulls against [A Bit Too Close to Rome](/Tarnholm/ris-wiki/wiki/traits-fears-and-hatreds#the-traits) · never on 1 of the cultures.
 
-**Effects:** +1 Combat vs Rome, +1 Combat vs The House of Aemilii, +1 Combat vs The House of Cornelii
+**Effects:** +1 Combat vs Rome, +1 Combat vs Roman Rebels, +1 Combat vs Roman Rebels
 
 > By being defeated in battle, this general was publicly humiliated by the Roman arrogance, his honour stained before his men and the gods. He has sworn that Roman blood will wash away this shame, saying: "I swear this insult will be answered. Every Roman mother will weep for what I shall do to her sons".
 

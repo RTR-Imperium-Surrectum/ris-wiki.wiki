@@ -2,7 +2,7 @@
 
 [← all cultures](/Tarnholm/ris-wiki/wiki/cultures) · [all factions](/Tarnholm/ris-wiki/wiki/factions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-Internal token `eastern`, localised from `EASTERN`. **9** factions · **20** of 1,305 provinces at the campaign start · **47** building levels · **3** units
+Internal token `eastern`, localised from `EASTERN`. **9** factions · **20** of 1,306 provinces at the campaign start · **47** building levels · **3** units
 
 <details>
 <summary>Where these answers come from</summary>
@@ -13,27 +13,28 @@ Internal token `eastern`, localised from `EASTERN`. **9** factions · **20** of 
 
 ## The factions in it
 
-**9** of the 239 factions in descr_sm_factions.txt are Caucasian. Between them they hold **20** of the 1,305 settlements the campaign file places — **1.5%** of the map at turn 0.
+**9** of the 239 factions in descr_sm_factions.txt are Caucasian. Between them they hold **20** of the 1,306 settlements the campaign file places — **1.5%** of the map at turn 0.
 
 | Faction | Provinces at the start | Default belief |
 |---|---:|---|
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/armenia.png" alt="" width="24" height="24" style="vertical-align:middle"> [Armenia](/Tarnholm/ris-wiki/wiki/factions-armenia) | 5 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/armenian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [**Armenian**](/Tarnholm/ris-wiki/wiki/religions-armenian) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/sophene.png" alt="" width="24" height="24" style="vertical-align:middle"> [Sophene](/Tarnholm/ris-wiki/wiki/factions-sophene) | 4 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/armenian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [**Armenian**](/Tarnholm/ris-wiki/wiki/religions-armenian) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/armenia_minor.png" alt="" width="24" height="24" style="vertical-align:middle"> [Armenia Minor](/Tarnholm/ris-wiki/wiki/factions-armenia_minor) | 3 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/armenian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [**Armenian**](/Tarnholm/ris-wiki/wiki/religions-armenian) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/albanians.png" alt="" width="24" height="24" style="vertical-align:middle"> [Albanians](/Tarnholm/ris-wiki/wiki/factions-albanians) | 2 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/armenian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [**Armenian**](/Tarnholm/ris-wiki/wiki/religions-armenian) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/colchians.png" alt="" width="24" height="24" style="vertical-align:middle"> [Colchians](/Tarnholm/ris-wiki/wiki/factions-colchians) | 2 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/armenian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [**Armenian**](/Tarnholm/ris-wiki/wiki/religions-armenian) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/iberians.png" alt="" width="24" height="24" style="vertical-align:middle"> [Iberians](/Tarnholm/ris-wiki/wiki/factions-iberians) | 2 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/armenian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [**Armenian**](/Tarnholm/ris-wiki/wiki/religions-armenian) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/heniochi.png" alt="" width="24" height="24" style="vertical-align:middle"> [Heniochi](/Tarnholm/ris-wiki/wiki/factions-heniochi) | 1 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/armenian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [**Armenian**](/Tarnholm/ris-wiki/wiki/religions-armenian) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/mossynoeci.png" alt="" width="24" height="24" style="vertical-align:middle"> [Mossynoeci](/Tarnholm/ris-wiki/wiki/factions-mossynoeci) | 1 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/armenian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [**Armenian**](/Tarnholm/ris-wiki/wiki/religions-armenian) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/albanians.png" alt="" width="24" height="24" style="vertical-align:middle"> [Albanians](/Tarnholm/ris-wiki/wiki/factions-albanians) | 2 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/caucasian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [**Caucasian**](/Tarnholm/ris-wiki/wiki/religions-caucasian) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/colchians.png" alt="" width="24" height="24" style="vertical-align:middle"> [Colchians](/Tarnholm/ris-wiki/wiki/factions-colchians) | 2 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/caucasian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [**Caucasian**](/Tarnholm/ris-wiki/wiki/religions-caucasian) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/iberians.png" alt="" width="24" height="24" style="vertical-align:middle"> [Iberians](/Tarnholm/ris-wiki/wiki/factions-iberians) | 2 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/caucasian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [**Caucasian**](/Tarnholm/ris-wiki/wiki/religions-caucasian) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/heniochi.png" alt="" width="24" height="24" style="vertical-align:middle"> [Heniochi](/Tarnholm/ris-wiki/wiki/factions-heniochi) | 1 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/caucasian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [**Caucasian**](/Tarnholm/ris-wiki/wiki/religions-caucasian) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/mossynoeci.png" alt="" width="24" height="24" style="vertical-align:middle"> [Mossynoeci](/Tarnholm/ris-wiki/wiki/factions-mossynoeci) | 1 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/caucasian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [**Caucasian**](/Tarnholm/ris-wiki/wiki/religions-caucasian) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/commagene.png" alt="" width="24" height="24" style="vertical-align:middle"> [Commagene](/Tarnholm/ris-wiki/wiki/factions-commagene) | — | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/armenian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [**Armenian**](/Tarnholm/ris-wiki/wiki/religions-armenian) |
 
 ## What its factions believe
 
-descr_sm_factions.txt gives every faction a `default religion`. All 9 Caucasian factions carry the same one. Culture and belief are separate axes in RIS: a culture does not fix a belief.
+descr_sm_factions.txt gives every faction a `default religion`. The 9 Caucasian factions spread across **2** of them. Culture and belief are separate axes in RIS: a culture does not fix a belief.
 
 | Belief | Factions | Who |
 |---|---:|---|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/armenian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [**Armenian**](/Tarnholm/ris-wiki/wiki/religions-armenian) | 9 | Armenia, Sophene, Armenia Minor, Albanians, Colchians, Iberians, Heniochi, Mossynoeci, Commagene |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/caucasian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [**Caucasian**](/Tarnholm/ris-wiki/wiki/religions-caucasian) | 5 | Albanians, Colchians, Iberians, Heniochi, Mossynoeci |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/armenian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [**Armenian**](/Tarnholm/ris-wiki/wiki/religions-armenian) | 4 | Armenia, Sophene, Armenia Minor, Commagene |
 
 ## What its settlements look like
 
@@ -113,7 +114,7 @@ _No government level names this culture. All 4 levels of the 4 government chains
 |  | [**Purple Dye Works (Industry)**](/Tarnholm/ris-wiki/wiki/buildings-purple_dye_production) | [purple dye production](/Tarnholm/ris-wiki/wiki/buildings-purple_dye_production) |
 |  | [**Sanctuary of Asklepios**](/Tarnholm/ris-wiki/wiki/buildings-temples_unique) | [temples unique](/Tarnholm/ris-wiki/wiki/buildings-temples_unique) |
 |  | [**Small School (Civic)**](/Tarnholm/ris-wiki/wiki/buildings-academic) | [academic](/Tarnholm/ris-wiki/wiki/buildings-academic) |
-|  | [**Small Treasury**](/Tarnholm/ris-wiki/wiki/buildings-capital_treasury) | [capital treasury](/Tarnholm/ris-wiki/wiki/buildings-capital_treasury) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/eastern__treasury.png" alt="" width="32"> | [**Small Treasury**](/Tarnholm/ris-wiki/wiki/buildings-capital_treasury) | [capital treasury](/Tarnholm/ris-wiki/wiki/buildings-capital_treasury) |
 |  | [**State Mint (Civic)**](/Tarnholm/ris-wiki/wiki/buildings-centralized_mint) | [centralized mint](/Tarnholm/ris-wiki/wiki/buildings-centralized_mint) |
 |  | [**Stonehenge**](/Tarnholm/ris-wiki/wiki/buildings-temples_unique) | [temples unique](/Tarnholm/ris-wiki/wiki/buildings-temples_unique) |
 |  | [**Sulphur Fumigant Exports (Industry)**](/Tarnholm/ris-wiki/wiki/buildings-sulphur_industry) | [sulphur industry](/Tarnholm/ris-wiki/wiki/buildings-sulphur_industry) |
@@ -131,11 +132,11 @@ _No government level names this culture. All 4 levels of the 4 government chains
 
 ### What it blocks — 0
 
-_No building level in the mod excludes this culture. All 273 level blocks were checked, negated clauses included._
+_No building level in the mod excludes this culture. All 272 level blocks were checked, negated clauses included._
 
 ## What it lets you raise
 
-**3** unit types name this culture in a recruitment gate, out of the 743 distinct units the mod's 29,894 `recruit` lines name. These are the ones open to a Caucasian faction *because* it is Caucasian — a faction's own roster and the regional units it can raise where it holds the right province are on its own page.
+**3** unit types name this culture in a recruitment gate, out of the 744 distinct units the mod's 29,752 `recruit` lines name. These are the ones open to a Caucasian faction *because* it is Caucasian — a faction's own roster and the regional units it can raise where it holds the right province are on its own page.
 
 | | Unit | Raised at |
 |:-:|---|---|

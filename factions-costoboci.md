@@ -10,7 +10,7 @@
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/costoboci.png" alt="Costoboci" width="120" height="120" style="vertical-align:middle">
 
-**[Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/thracian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Thracian](/Tarnholm/ris-wiki/wiki/religions-thracian) · **3** settlements · capital **Vibantarium** · **3,800** people · **2** characters · **14** faction units · **431** regional
+**[Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/thracian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Thracian](/Tarnholm/ris-wiki/wiki/religions-thracian) · **3** settlements · capital **Vibantarium** · **5,500** people · **2** characters · **14** faction units · **431** regional
 
 </div>
 
@@ -22,18 +22,18 @@
 
 ## Starting settlements
 
-Costoboci begins with **3 settlements** and **3,800** people.
+Costoboci begins with **3 settlements** and **5,500** people.
 
 | Settlement | Region | Size | Population | Already built |
 |---|---|---|---:|---|
-| [Vibantarium](/Tarnholm/ris-wiki/wiki/settlements-Vibantarium) **(capital)** | [Coisstobocia](/Tarnholm/ris-wiki/wiki/regions-Coisstobocia) | large town | 1,500 | 10 buildings |
-| [Patridava](/Tarnholm/ris-wiki/wiki/settlements-Patridava) | [Coisstobocia Meridionalis](/Tarnholm/ris-wiki/wiki/regions-Coisstobocia_Meridionalis) | town | 1,500 | 3 buildings |
-| [Coisstobocum](/Tarnholm/ris-wiki/wiki/settlements-Coisstobocum) | [Coisstobocia Transmontana](/Tarnholm/ris-wiki/wiki/regions-Coisstobocia_Transmontana) | town | 800 | 3 buildings |
+| [Vibantarium](/Tarnholm/ris-wiki/wiki/settlements-Vibantarium) **(capital)** | [Coisstobocia](/Tarnholm/ris-wiki/wiki/regions-Coisstobocia) | large town | 2,000 | 9 buildings |
+| [Patridava](/Tarnholm/ris-wiki/wiki/settlements-Patridava) | [Coisstobocia Meridionalis](/Tarnholm/ris-wiki/wiki/regions-Coisstobocia_Meridionalis) | town | 1,900 | 3 buildings |
+| [Coisstobocum](/Tarnholm/ris-wiki/wiki/settlements-Coisstobocum) | [Coisstobocia Transmontana](/Tarnholm/ris-wiki/wiki/regions-Coisstobocia_Transmontana) | town | 1,600 | 3 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Vibantarium](/Tarnholm/ris-wiki/wiki/settlements-Vibantarium), in [Coisstobocia](/Tarnholm/ris-wiki/wiki/regions-Coisstobocia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), [Mast Pasturing (Adaptive husbandry)](/Tarnholm/ris-wiki/wiki/buildings-forest_pastoralism), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Vibantarium](/Tarnholm/ris-wiki/wiki/settlements-Vibantarium), in [Coisstobocia](/Tarnholm/ris-wiki/wiki/regions-Coisstobocia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), [Mast Pasturing (Adaptive husbandry)](/Tarnholm/ris-wiki/wiki/buildings-forest_pastoralism), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
 
 **[Patridava](/Tarnholm/ris-wiki/wiki/settlements-Patridava), in [Coisstobocia Meridionalis](/Tarnholm/ris-wiki/wiki/regions-Coisstobocia_Meridionalis)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region)
 

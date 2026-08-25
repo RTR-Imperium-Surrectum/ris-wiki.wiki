@@ -10,7 +10,7 @@
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/nasamones.png" alt="Nasamones" width="120" height="120" style="vertical-align:middle">
 
-**[Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/libyan.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Libyan](/Tarnholm/ris-wiki/wiki/religions-libyan) · **2** settlements · capital **Augila** · **3,200** people · **2** characters · **12** faction units · **432** regional
+**[Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/libyan.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Libyan](/Tarnholm/ris-wiki/wiki/religions-libyan) · **2** settlements · capital **Augila** · **3,600** people · **2** characters · **12** faction units · **432** regional
 
 </div>
 
@@ -22,17 +22,17 @@
 
 ## Starting settlements
 
-Nasamones begins with **2 settlements** and **3,200** people.
+Nasamones begins with **2 settlements** and **3,600** people.
 
 | Settlement | Region | Size | Population | Already built |
 |---|---|---|---:|---|
-| [Augila](/Tarnholm/ris-wiki/wiki/settlements-Augila) **(capital)** | [Nasamonia](/Tarnholm/ris-wiki/wiki/regions-Nasamonia) | large town | 1,700 | 10 buildings |
-| [Castrum Psyllorum](/Tarnholm/ris-wiki/wiki/settlements-Castrum_Psyllorum) | [Psyllia](/Tarnholm/ris-wiki/wiki/regions-Psyllia) | town | 1,500 | 4 buildings |
+| [Augila](/Tarnholm/ris-wiki/wiki/settlements-Augila) **(capital)** | [Nasamonia](/Tarnholm/ris-wiki/wiki/regions-Nasamonia) | large town | 2,000 | 9 buildings |
+| [Castrum Psyllorum](/Tarnholm/ris-wiki/wiki/settlements-Castrum_Psyllorum) | [Psyllia](/Tarnholm/ris-wiki/wiki/regions-Psyllia) | town | 1,600 | 4 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Augila](/Tarnholm/ris-wiki/wiki/settlements-Augila), in [Nasamonia](/Tarnholm/ris-wiki/wiki/regions-Nasamonia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Date Palm Plantation (Rural)](/Tarnholm/ris-wiki/wiki/buildings-dates_cultivation), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Irrigation Ditches (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Augila](/Tarnholm/ris-wiki/wiki/settlements-Augila), in [Nasamonia](/Tarnholm/ris-wiki/wiki/regions-Nasamonia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Irrigation Ditches (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Date Palm Plantation (Rural)](/Tarnholm/ris-wiki/wiki/buildings-dates_cultivation)
 
 **[Castrum Psyllorum](/Tarnholm/ris-wiki/wiki/settlements-Castrum_Psyllorum), in [Psyllia](/Tarnholm/ris-wiki/wiki/regions-Psyllia)** — [Small Colony](/Tarnholm/ris-wiki/wiki/buildings-colony), [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Direct Rule, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region)
 

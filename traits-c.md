@@ -2,7 +2,7 @@
 
 [← all traits](/Tarnholm/ris-wiki/wiki/traits) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-**157** traits whose display name begins with **C**.
+**161** traits whose display name begins with **C**.
 [A](/Tarnholm/ris-wiki/wiki/traits-a) · [B](/Tarnholm/ris-wiki/wiki/traits-b) · **C** · [D](/Tarnholm/ris-wiki/wiki/traits-d) · [E](/Tarnholm/ris-wiki/wiki/traits-e) · [F](/Tarnholm/ris-wiki/wiki/traits-f) · [G](/Tarnholm/ris-wiki/wiki/traits-g) · [H](/Tarnholm/ris-wiki/wiki/traits-h) · [I](/Tarnholm/ris-wiki/wiki/traits-i) · [J](/Tarnholm/ris-wiki/wiki/traits-j) · [K](/Tarnholm/ris-wiki/wiki/traits-k) · [L](/Tarnholm/ris-wiki/wiki/traits-l) · [M](/Tarnholm/ris-wiki/wiki/traits-m) · [N](/Tarnholm/ris-wiki/wiki/traits-n) · [O](/Tarnholm/ris-wiki/wiki/traits-o) · [P](/Tarnholm/ris-wiki/wiki/traits-p) · [Q](/Tarnholm/ris-wiki/wiki/traits-q) · [R](/Tarnholm/ris-wiki/wiki/traits-r) · [S](/Tarnholm/ris-wiki/wiki/traits-s) · [T](/Tarnholm/ris-wiki/wiki/traits-t) · [U](/Tarnholm/ris-wiki/wiki/traits-u) · [V](/Tarnholm/ris-wiki/wiki/traits-v) · [W](/Tarnholm/ris-wiki/wiki/traits-w) · [Y](/Tarnholm/ris-wiki/wiki/traits-y) · [Z](/Tarnholm/ris-wiki/wiki/traits-z)
 
 ### Caesar
@@ -179,6 +179,26 @@ Appears on every character, agents included · pulls against [Roman Culture](/Ta
 | lesser general offered for adoption | +1 | 5% | `FactionType pontus and Trait BeingCappadocian < 1 and Trait ReligionAssigned < 1` |
 | when offered for marriage | +1 | 5% | `FactionType pontus and Trait BeingCappadocian < 1 and Trait ReligionAssigned < 1` |
 | accept bribe | +1 | 100% | `FactionType pontus and Trait ReligionAssigned < 1` |
+
+</details>
+
+---
+
+### Captured Elephants
+
+Appears on family members — generals, governors, leaders.
+
+**Effects:** no stat effects
+
+> Following our victory against the Carthaginians, our men managed to capture several surviving war elephants along with their handlers.
+
+<details>
+<summary>How it is gained — 2 triggers, after a battle, character selected (1 remove points)</summary>
+
+| When | Points | Chance | Conditions |
+|---|---|---:|---|
+| after a battle | +1 | 40% | `IsGeneral and WonBattle and BattleSuccess = crushing and I_ConflictType Normal and PercentageOfArmyKilled > 15 and BattleOdds < 2 and Trait Captured_Elephants < 1 and GeneralFoughtFaction carthage and ( CultureType carth…` |
+| character selected | loses1 | 100% | `Trait Captured_Elephants > 0` |
 
 </details>
 
@@ -490,34 +510,26 @@ Appears on family members — generals, governors, leaders · **4** levels.
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| character selected | +1 | 100% | `IsGeneral and Trait Triumphal_Right = 1 and DistanceCapital < 2` |
+| character selected | +1 | 100% | `IsGeneral and Trait Triumphal_Right = 1 and DistanceCapital < 3` |
 
 </details>
 
 ---
 
-### Celebrated the Ptolemaia
+### Celebrated the Ptolemaieia
 
-Appears on family members — generals, governors, leaders · never on 17 of the cultures.
+Appears on family members — generals, governors, leaders.
 
-**Effects:** -1 Unrest
+**Effects:** +1 Influence, +1 Local Popularity
 
-> This man has hosted the Ptolemaia festivals, first started by Ptolemaios II Philadelphos in 279 BC to honor his father Ptolemaios I Soter. The festival games are held every four years in Alexandria, with games, competitions, processions, extravagant sacrifies, lavish banquets and other festivities befitting of the royal couple, who are hosting them.
-
-<details>
-<summary>Cultures that never receive it (17)</summary>
-
-[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) · [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) · [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) · [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) · [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) · [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) · [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian) · [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) · [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) · [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian)
-
-</details>
+> Having been part and celebrated the magnificent Ptolemaieia festival in Alexandria, this man prestige has increased, elevating his public influence!
 
 <details>
-<summary>How it is gained — 2 triggers, at the end of the character's turn, ending a turn in a settlement</summary>
+<summary>How it is gained — 1 trigger, at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| at the end of the character's turn | +1 | 100% | `Trait Ptolemaia_Festival = 1` |
-| ending a turn in a settlement | +1 | 100% | `IsFactionLeader and FactionType ptolemaic and SettlementName Alexandria and ( I_TurnNumber = 12 or I_TurnNumber = 28 or I_TurnNumber = 44 or I_TurnNumber = 60 or I_TurnNumber = 76 or I_TurnNumber = 92 or I_TurnNumber = 1…` |
+| at the end of the character's turn | +1 | 100% | `Trait Celebrated_Ptolemaieia = 1` |
 
 </details>
 
@@ -565,6 +577,26 @@ Appears on family members — generals, governors, leaders · **5** levels · ca
 |---|---|---:|---|
 | ending a turn in a settlement | +1 | 100% | `SettlementName Rome and Trait Triumphator = 1 and Trait CelebratedTriumphator < 5` |
 | character selected | +1 | 100% | `Trait Triumphator = 1 and DistanceCapital < 3 and Trait CelebratedTriumphator < 5` |
+
+</details>
+
+---
+
+### Celebrating the Ptolemaieia
+
+Appears on family members — generals, governors, leaders.
+
+**Effects:** no stat effects
+
+> This man is preparing to host the Ptolemaieia festival, first started by Ptolemaios II Philadelphos in 279 BC to honor his father Ptolemaios I Soter. The festival games are held every four years in Alexandria, with games, competitions, processions, extravagant sacrifies, lavish banquets and other festivities befitting of the royal couple, who are hosting them.
+
+<details>
+<summary>How it is gained — 2 triggers, at the end of the character's turn, ending a turn in a settlement</summary>
+
+| When | Points | Chance | Conditions |
+|---|---|---:|---|
+| at the end of the character's turn | +1 | 100% | `Trait Ptolemaia_Festival = 1` |
+| ending a turn in a settlement | +1 | 100% | `IsFactionLeader and FactionType ptolemaic and SettlementName Alexandria and ( I_TurnNumber = 1 or I_TurnNumber = 27 or I_TurnNumber = 43 or I_TurnNumber = 59 or I_TurnNumber = 75 or I_TurnNumber = 91 or I_TurnNumber = 10…` |
 
 </details>
 
@@ -756,6 +788,32 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 
 ---
 
+### Champion of the Plebs
+
+Appears on family members — generals, governors, leaders · never on 21 of the cultures.
+
+**Effects:** +1 Local Popularity
+
+> Whether from genuine affection for the people or a good understanding of how their favour is won, he has become a popular figure among the common citizens, well known for his generosity at public spectacles.
+
+<details>
+<summary>Cultures that never receive it (21)</summary>
+
+[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) · [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) · [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) · [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) · [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) · [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) · [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian) · [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) · [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) · [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian) · [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic) · [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) · [Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian) · [Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian)
+
+</details>
+
+<details>
+<summary>How it is gained — 1 trigger, when a building completes in the governed city</summary>
+
+| When | Points | Chance | Conditions |
+|---|---|---:|---|
+| when a building completes in the governed city | +1 | 60% | `SettlementBuildingFinished = great_amphitheatre and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 ) and Trait Popularis > 2` |
+
+</details>
+
+---
+
 ### Chancer
 
 Appears on family members — generals, governors, leaders · **3** levels · pulls against [Risk Taker](/Tarnholm/ris-wiki/wiki/traits-r#risk-taker), [Hesitant Attacker](/Tarnholm/ris-wiki/wiki/traits-h#hesitant-attacker) · cannot fall back below level 4.
@@ -797,8 +855,8 @@ Retinue whose arrival is tied to this trait: [Priest of Amon](/Tarnholm/ris-wiki
 | after a battle | +1 | 100% | `WasAttacker and IsGeneral and WonBattle and BattleSuccess = crushing and BattleOdds < 0.6 and BattleOdds > 0.16 and Toggled gradual trait loss and Trait BadRiskyAttacker = 0` |
 | after a battle | +1 | 60% | `WasAttacker and IsGeneral and WonBattle and BattleSuccess = crushing and BattleOdds < 0.6 and BattleOdds > 0.16 and Toggled gradual trait loss and Trait BadRiskyAttacker = 0` |
 | after a battle | loses1 | 70% | `WasAttacker and IsGeneral and not WonBattle and BattleSuccess = crushing and BattleOdds < 0.5 and BattleOdds > 0.16 and Toggled gradual trait loss and Trait GoodRiskyAttacker > 0` |
-| after a battle | +2 | 100% | `WasAttacker and IsGeneral and WonBattle and BattleSuccess = crushing and BattleOdds <= 0.16 and not Toggled gradual trait loss` |
-| after a battle | +2 | 100% | `WasAttacker and IsGeneral and WonBattle and BattleSuccess = crushing and BattleOdds <= 0.16 and Toggled gradual trait loss and Trait BadRiskyAttacker = 0` |
+| after a battle | +2 | 100% | `WasAttacker and IsGeneral and WonBattle and BattleSuccess = crushing and BattleOdds <= 0.20 and not Toggled gradual trait loss` |
+| after a battle | +2 | 100% | `WasAttacker and IsGeneral and WonBattle and BattleSuccess = crushing and BattleOdds <= 0.20 and Toggled gradual trait loss and Trait BadRiskyAttacker = 0` |
 | after a battle | loses1 | 30% | `WasAttacker and IsGeneral and not WonBattle and BattleSuccess = crushing and BattleOdds <= 0.16 and Toggled gradual trait loss and Trait GoodRiskyAttacker > 0` |
 | on coming of age | +1 | 2% | always |
 
@@ -3390,6 +3448,25 @@ Appears on family members — generals, governors, leaders.
 
 ---
 
+### Conqueror of Utica
+
+Appears on family members — generals, governors, leaders.
+
+**Effects:** +1 Influence
+
+> This man has conquered the rich and strong Phoenician city of Utica or Atig, the first colony to have been founded by the Phoenicians in North Africa. By claiming its riches and securing its port, our control over the region is now reinforced.
+
+<details>
+<summary>How it is gained — 1 trigger, on capturing a settlement</summary>
+
+| When | Points | Chance | Conditions |
+|---|---|---:|---|
+| on capturing a settlement | +1 | 100% | `SettlementName Utica and Trait Utica_Conquered < 1 and not FactionType carthage` |
+
+</details>
+
+---
+
 ### Conqueror of Volsinii
 
 Appears on family members — generals, governors, leaders.
@@ -3487,7 +3564,7 @@ Appears on family members — generals, governors, leaders · pulls against [Pro
 
 **Effects:** +2 Influence, +2 Management, +1 Command, +2 Training Units
 
-> This man has been elected as Consul, the most prestigious of all positions. Now, he is responsible for the city's political agenda, and as one of the two supreme commanders in the Roman army, he's granted two legions during his consular year, and controls important provinces. He will serve for only a year (a restriction intended to limit the concentration of power) and can only rule when the other Consul agrees, because each Consul can veto the other's decision. The Consuls alternate monthly as the chairman of the Senate, and also exercise the highest juridical power in the Republic, being the only office with the power to override the decisions of the Praetor Urbanus. Only laws and the decrees of the Senate or the People's assembly limit their powers, and only the veto of a fellow consul or a tribune of the plebs can supersede their decisions.
+> This man has been elected as Consul and is responsible for the city's political agenda. As one of the two supreme commanders in the Roman army, he's granted two legions during his consular year, and controls important provinces. He will serve for only a year (a restriction intended to limit the concentration of power) and can only rule when the other Consul agrees, because each Consul can veto the other's decision. The Consuls alternate monthly as the chairman of the Senate, and also exercise the highest juridical power in the Republic, being the only office with the power to override the decisions of the Praetor Urbanus.
 
 <details>
 <summary>Cultures that never receive it (21)</summary>
@@ -3646,11 +3723,11 @@ Appears on family members — generals, governors, leaders · **3** levels · pu
 <details>
 <summary>What the game says at each level</summary>
 
-**Corona Civica** — Made of oak leaves and acorns, the Corona Civica is awarded to a soldier who saves another's life in battle: "To have preserved the life of a Roman citizen in battle, slain his opponent, and maintained the ground on which the action took place." Receiving such an award brings many social privileges for the soldier's lifetime. He's able to wear it for the rest of his life, and the honour that comes with it is as great for a General as it is for a common soldier.
+**Corona Civica** — Made of oak leaves and acorns, the Corona Civica is awarded to a soldier who saves another's life in battle: "To have preserved the life of a Roman citizen in battle, slain his opponent, and maintained the ground on which the action took place."
 
-**Second Coronae Civicae** — Made of oak leaves and acorns, the Corona Civica is awarded to a soldier who saves another's life in battle: "To have preserved the life of a Roman citizen in battle, slain his opponent, and maintained the ground on which the action took place." Receiving such an award brings many social privileges for the soldier's lifetime. He's able to wear it for the rest of his life, and the honour that comes with it is as great for a General as it is for a common soldier.
+**Second Coronae Civicae** — Made of oak leaves and acorns, the Corona Civica is awarded to a soldier who saves another's life in battle: "To have preserved the life of a Roman citizen in battle, slain his opponent, and maintained the ground on which the action took place."
 
-**Third Coronae Civicae** — Made of oak leaves and acorns, the Corona Civica is awarded to a soldier who saves another's life in battle: "To have preserved the life of a Roman citizen in battle, slain his opponent, and maintained the ground on which the action took place." Receiving such an award brings many social privileges for the soldier's lifetime. He's able to wear it for the rest of his life, and the honour that comes with it is as great for a General as it is for a common soldier.
+**Third Coronae Civicae** — Made of oak leaves and acorns, the Corona Civica is awarded to a soldier who saves another's life in battle: "To have preserved the life of a Roman citizen in battle, slain his opponent, and maintained the ground on which the action took place."
 
 
 </details>

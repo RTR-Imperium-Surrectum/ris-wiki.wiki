@@ -21,8 +21,8 @@ The settlement of the region of **[The Road to Methora](/Tarnholm/ris-wiki/wiki/
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__slash_and_burn.png" alt="" width="32"> | [shifting cultivation](/Tarnholm/ris-wiki/wiki/buildings-shifting_cultivation) | [**Assart Clearings (Crops)**](/Tarnholm/ris-wiki/wiki/buildings-shifting_cultivation) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/eastern__academy.png" alt="" width="32"> | [academic](/Tarnholm/ris-wiki/wiki/buildings-academic) | [**Small School (Civic)**](/Tarnholm/ris-wiki/wiki/buildings-academic) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/eastern__temple.png" alt="" width="32"> | [temples standard](/Tarnholm/ris-wiki/wiki/buildings-temples_standard) | [**Temple**](/Tarnholm/ris-wiki/wiki/buildings-temples_standard) |
-|  | [spices trading](/Tarnholm/ris-wiki/wiki/buildings-spices_trading) | [**Spice Stall (Urban)**](/Tarnholm/ris-wiki/wiki/buildings-spices_trading) |
-|  | [ivory trade](/Tarnholm/ris-wiki/wiki/buildings-ivory_trade) | [**Ivory Workshop (Rural)**](/Tarnholm/ris-wiki/wiki/buildings-ivory_trade) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__spices_1.png" alt="" width="32"> | [spices trading](/Tarnholm/ris-wiki/wiki/buildings-spices_trading) | [**Spice Stall (Urban)**](/Tarnholm/ris-wiki/wiki/buildings-spices_trading) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__ivory_2.png" alt="" width="32"> | [ivory trade](/Tarnholm/ris-wiki/wiki/buildings-ivory_trade) | [**Ivory Workshop (Rural)**](/Tarnholm/ris-wiki/wiki/buildings-ivory_trade) |
 
 ## What can be recruited here
 

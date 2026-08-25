@@ -10,7 +10,7 @@
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/salassi.png" alt="Salassi" width="120" height="120" style="vertical-align:middle">
 
-**[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) · **2** settlements · capital **Salassium** · **2,500** people · **2** characters · **19** faction units · **429** regional
+**[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) · **2** settlements · capital **Salassium** · **3,900** people · **2** characters · **19** faction units · **429** regional
 
 </div>
 
@@ -22,17 +22,17 @@
 
 ## Starting settlements
 
-Salassi begins with **2 settlements** and **2,500** people.
+Salassi begins with **2 settlements** and **3,900** people.
 
 | Settlement | Region | Size | Population | Already built |
 |---|---|---|---:|---|
-| [Salassium](/Tarnholm/ris-wiki/wiki/settlements-Salassium) **(capital)** | [Salassia](/Tarnholm/ris-wiki/wiki/regions-Salassia) | large town | 1,000 | 10 buildings |
-| [Eporedia](/Tarnholm/ris-wiki/wiki/settlements-Eporedia) | [Salassia Meridionalis](/Tarnholm/ris-wiki/wiki/regions-Salassia_Meridionalis) | town | 1,500 | 3 buildings |
+| [Salassium](/Tarnholm/ris-wiki/wiki/settlements-Salassium) **(capital)** | [Salassia](/Tarnholm/ris-wiki/wiki/regions-Salassia) | large town | 2,000 | 9 buildings |
+| [Eporedia](/Tarnholm/ris-wiki/wiki/settlements-Eporedia) | [Salassia Meridionalis](/Tarnholm/ris-wiki/wiki/regions-Salassia_Meridionalis) | town | 1,900 | 3 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Salassium](/Tarnholm/ris-wiki/wiki/settlements-Salassium), in [Salassia](/Tarnholm/ris-wiki/wiki/regions-Salassia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Slope Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Salassium](/Tarnholm/ris-wiki/wiki/settlements-Salassium), in [Salassia](/Tarnholm/ris-wiki/wiki/regions-Salassia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Slope Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
 
 **[Eporedia](/Tarnholm/ris-wiki/wiki/settlements-Eporedia), in [Salassia Meridionalis](/Tarnholm/ris-wiki/wiki/regions-Salassia_Meridionalis)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region)
 

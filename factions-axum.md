@@ -10,7 +10,7 @@
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/axum.png" alt="Axum" width="120" height="120" style="vertical-align:middle">
 
-**[Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/ethiopian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Ethiopian](/Tarnholm/ris-wiki/wiki/religions-ethiopian) · **1** settlement · capital **Auxoume** · **3,500** people · **2** characters · **11** faction units · **439** regional
+**[Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/ethiopian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Ethiopian](/Tarnholm/ris-wiki/wiki/religions-ethiopian) · **1** settlement · capital **Auxoume** · **3,000** people · **2** characters · **11** faction units · **439** regional
 
 </div>
 
@@ -22,11 +22,11 @@
 
 ## Starting settlements
 
-Axum begins with **1 settlement** and **3,500** people.
+Axum begins with **1 settlement** and **3,000** people.
 
 | Settlement | Region | Size | Population | Already built |
 |---|---|---|---:|---|
-| [Auxoume](/Tarnholm/ris-wiki/wiki/settlements-Auxoume) **(capital)** | [Axoumitis](/Tarnholm/ris-wiki/wiki/regions-Axoumitis) | large town | 3,500 | 10 buildings |
+| [Auxoume](/Tarnholm/ris-wiki/wiki/settlements-Auxoume) **(capital)** | [Axoumitis](/Tarnholm/ris-wiki/wiki/regions-Axoumitis) | large town | 3,000 | 10 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>

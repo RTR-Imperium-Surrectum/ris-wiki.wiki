@@ -2,9 +2,9 @@
 
 [← all buildings](/Tarnholm/ris-wiki/wiki/buildings) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-4 levels, each replacing the one before it — you upgrade in place rather than building alongside.
+3 levels, each replacing the one before it — you upgrade in place rather than building alongside.
 
-**Nomad Communal Herding (Husbandry) → Water Covenants (Husbandry) → Breeding Stock Exchanges (Husbandry) → Warlord's Reserve Herd (Husbandry)**
+**Nomad Communal Herding (Husbandry) → Water Covenants (Husbandry) → Breeding Stock Exchanges (Husbandry)**
 
 Pictures are the game's own building art. Where a culture ships none of its own, the game falls back to another culture's, and that is what is shown here.
 
@@ -15,8 +15,7 @@ Pictures are the game's own building art. Where a culture ships none of its own,
 |:-:|---|---:|---:|---|---|
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__nomadic_herding.png" alt="" width="28"> | Nomad Communal Herding (Husbandry) | 750 | 1 | town | Water Covenants (Husbandry) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__collective_draw_rights.png" alt="" width="28"> | Water Covenants (Husbandry) | 1,500 | 2 | large town | Breeding Stock Exchanges (Husbandry) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__communal_grazing_zones.png" alt="" width="28"> | Breeding Stock Exchanges (Husbandry) | 2,500 | 3 | city | Warlord's Reserve Herd (Husbandry) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__warlords_herd_reserve.png" alt="" width="28"> | Warlord's Reserve Herd (Husbandry) | 5,000 | 4 | large city | — |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__communal_grazing_zones.png" alt="" width="28"> | Breeding Stock Exchanges (Husbandry) | 2,500 | 3 | city | — |
 
 Costs in denarii, build time in turns.
 
@@ -32,7 +31,9 @@ Nomadic pastoralism is available here because this is either a steppes or a dese
 
 Note on the effects
 
-Some levels of this building chain might have both positive and negative growth modifiers on the same building, this is due to a modding limitation. In these cases, all effects apply. So if it says +3 growth and -0.5 growth, your total growth is +2.5. Tip: put any building in the building queue (and only that one) and look at the 'Settlement income' and 'Settlement details' tabs to see its complete effects highlighted in green and red.
+Some levels of this building chain might have both positive and negative growth modifiers on the same building, this is due to a modding limitation. In these cases, all effects apply. So if it says +3 growth and -0.5 growth, your total growth is +2.5.
+
+Tip: put any building in the building queue (and only that one) and look at the 'Settlement income' and 'Settlement details' tabs to see its complete effects highlighted in green and red.
 
 | | |
 |---|---|
@@ -43,14 +44,21 @@ Some levels of this building chain might have both positive and negative growth 
 
 **What it does**
 
-- -2 population growth _(player only)_
+- -1 population growth _(player only)_
 
 <details>
-<summary>Show 4 effects that apply only in the circumstances shown</summary>
+<summary>Show 11 effects that apply only in the circumstances shown</summary>
 
-- +3 farming level — only when `not resource horses and not resource livestock and not resource camels`
-- +4 farming level — only when `resource horses or resource livestock or resource camels`
-- -2 population growth — only when `not is_player and building_present_min_level nomadic_pastoralism nomadic_herding`
+- +2 farming level — only when `faction_nomad_farming and not resource horses and not resource livestock and not resource camels`
+- +2 farming level — only when `not faction_nomad_farming`
+- +3 farming level — only when `faction_nomad_farming and resource horses and not resource livestock and not resource camels`
+- +3 farming level — only when `faction_nomad_farming and not resource horses and resource livestock and not resource camels`
+- +3 farming level — only when `faction_nomad_farming and not resource horses and not resource livestock and resource camels`
+- +3 farming level — only when `faction_nomad_farming and resource horses and resource livestock and not resource camels`
+- +3 farming level — only when `faction_nomad_farming and not resource horses and resource livestock and resource camels`
+- +3 farming level — only when `faction_nomad_farming and resource horses and not resource livestock and resource camels`
+- +3 farming level — only when `faction_nomad_farming and resource horses and resource livestock and resource camels`
+- -1 population growth — only when `not is_player and building_present_min_level nomadic_pastoralism nomadic_herding`
 - +1 trade income — only when `nomad_trade_animals`
 
 </details>
@@ -67,7 +75,9 @@ Nomadic pastoralism is available here because this is either a steppes or a dese
 
 Note on the effects
 
-Some levels of this building chain might have both positive and negative growth modifiers on the same building, this is due to a modding limitation. In these cases, all effects apply. So if it says +3 growth and -0.5 growth, your total growth is +2.5. Tip: put any building in the building queue (and only that one) and look at the 'Settlement income' and 'Settlement details' tabs to see its complete effects highlighted in green and red.
+Some levels of this building chain might have both positive and negative growth modifiers on the same building, this is due to a modding limitation. In these cases, all effects apply. So if it says +3 growth and -0.5 growth, your total growth is +2.5.
+
+Tip: put any building in the building queue (and only that one) and look at the 'Settlement income' and 'Settlement details' tabs to see its complete effects highlighted in green and red.
 
 | | |
 |---|---|
@@ -78,14 +88,27 @@ Some levels of this building chain might have both positive and negative growth 
 
 **What it does**
 
-- -3 population growth _(player only)_
+- -2 population growth _(player only)_
 
 <details>
-<summary>Show 6 effects that apply only in the circumstances shown</summary>
+<summary>Show 19 effects that apply only in the circumstances shown</summary>
 
-- +5 farming level — only when `not resource horses and not resource livestock and not resource camels`
-- +6 farming level — only when `resource horses or resource livestock or resource camels`
-- -3 population growth — only when `not is_player and building_present_min_level nomadic_pastoralism collective_draw_rights`
+- +3 farming level — only when `not faction_nomad_farming and not resource horses and not resource livestock and not resource camels`
+- +4 farming level — only when `not faction_nomad_farming and resource horses and not resource livestock and not resource camels`
+- +4 farming level — only when `not faction_nomad_farming and not resource horses and resource livestock and not resource camels`
+- +4 farming level — only when `not faction_nomad_farming and not resource horses and not resource livestock and resource camels`
+- +4 farming level — only when `not faction_nomad_farming and resource horses and resource livestock and not resource camels`
+- +4 farming level — only when `not faction_nomad_farming and not resource horses and resource livestock and resource camels`
+- +4 farming level — only when `not faction_nomad_farming and resource horses and not resource livestock and resource camels`
+- +4 farming level — only when `not faction_nomad_farming and resource horses and resource livestock and resource camels`
+- +5 farming level — only when `faction_nomad_farming and resource horses and not resource livestock and not resource camels`
+- +5 farming level — only when `faction_nomad_farming and not resource horses and resource livestock and not resource camels`
+- +5 farming level — only when `faction_nomad_farming and not resource horses and not resource livestock and resource camels`
+- +5 farming level — only when `faction_nomad_farming and resource horses and resource livestock and not resource camels`
+- +5 farming level — only when `faction_nomad_farming and not resource horses and resource livestock and resource camels`
+- +5 farming level — only when `faction_nomad_farming and resource horses and not resource livestock and resource camels`
+- +5 farming level — only when `faction_nomad_farming and resource horses and resource livestock and resource camels`
+- -2 population growth — only when `not is_player and building_present_min_level nomadic_pastoralism nomadic_herding`
 - +1 trade income — only when `salt_building_supply and not nomad_trade_animals`
 - +1 trade income — only when `not salt_building_supply and nomad_trade_animals`
 - +2 trade income — only when `salt_building_supply and nomad_trade_animals`
@@ -104,61 +127,39 @@ Nomadic pastoralism is available here because this is either a steppes or a dese
 
 Note on the effects
 
-Some levels of this building chain might have both positive and negative growth modifiers on the same building, this is due to a modding limitation. In these cases, all effects apply. So if it says +3 growth and -0.5 growth, your total growth is +2.5. Tip: put any building in the building queue (and only that one) and look at the 'Settlement income' and 'Settlement details' tabs to see its complete effects highlighted in green and red.
+Some levels of this building chain might have both positive and negative growth modifiers on the same building, this is due to a modding limitation. In these cases, all effects apply. So if it says +3 growth and -0.5 growth, your total growth is +2.5.
+
+Tip: put any building in the building queue (and only that one) and look at the 'Settlement income' and 'Settlement details' tabs to see its complete effects highlighted in green and red.
 
 | | |
 |---|---|
 | Cost | 2,500 denarii |
 | Build time | 3 turns |
 | Minimum settlement | city |
-| Upgrades to | Warlord's Reserve Herd (Husbandry) |
 
 **What it does**
 
-- -5 population growth _(player only)_
+- -3 population growth _(player only)_
 
 <details>
-<summary>Show 6 effects that apply only in the circumstances shown</summary>
+<summary>Show 19 effects that apply only in the circumstances shown</summary>
 
-- +8 farming level — only when `not resource horses and not resource livestock and not resource camels`
-- +9 farming level — only when `resource horses or resource livestock or resource camels`
-- -5 population growth — only when `not is_player and building_present_min_level nomadic_pastoralism communal_grazing_zones`
-- +1 trade income — only when `salt_building_supply and not nomad_trade_animals`
-- +1 trade income — only when `not salt_building_supply and nomad_trade_animals`
-- +2 trade income — only when `salt_building_supply and nomad_trade_animals`
-
-</details>
-
-## Warlord's Reserve Herd (Husbandry)
-
-![Warlord's Reserve Herd (Husbandry)](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/art/roman__warlords_herd_reserve.png)
-
-**The huge personal herd of the ruling warlord that also acts as the tribes reserve at need**
-
-On these steppes who owns the most animals holds the most power. Everything from our food, our clothing, our way of war and even our beloved alcoholic beverages are derived from our herds. While the tribe looks after the animals communally the animals themselves are private property and for our highest leaders to remain leaders they must ensure they have the greatest herd. They do this by levying the finest animals as tribute from subordinate tribes and taking the best spoils from raid and conquest. The warlords need it not only to provide mounts for their retinues they also gain much prestige from being able to offer prize animals as gifts to loyal followers. Yet the tribe as a whole also benefits from the warlords reserve as this hoard of living wealth is also the tribe's food reserve in times of shortage.
-
-Nomadic pastoralism is available here because this is either a steppes or a desert region. For nomadic factions it is also available in grassland regions. In deserts without sources of irrigation it may be the only farming option.
-
-Note on the effects
-
-Some levels of this building chain might have both positive and negative growth modifiers on the same building, this is due to a modding limitation. In these cases, all effects apply. So if it says +3 growth and -0.5 growth, your total growth is +2.5. Tip: put any building in the building queue (and only that one) and look at the 'Settlement income' and 'Settlement details' tabs to see its complete effects highlighted in green and red.
-
-| | |
-|---|---|
-| Cost | 5,000 denarii |
-| Build time | 4 turns |
-| Minimum settlement | large city |
-
-**What it does**
-
-- -7 population growth _(player only)_
-
-<details>
-<summary>Show 6 effects that apply only in the circumstances shown</summary>
-
-- +10 farming level — only when `not resource horses and not resource livestock and not resource camels`
-- +11 farming level — only when `resource horses or resource livestock or resource camels`
-- -7 population growth — only when `not is_player and building_present_min_level nomadic_pastoralism warlords_herd_reserve`
+- +5 farming level — only when `not faction_nomad_farming and not resource horses and not resource livestock and not resource camels`
+- +6 farming level — only when `not faction_nomad_farming and resource horses and not resource livestock and not resource camels`
+- +6 farming level — only when `not faction_nomad_farming and not resource horses and resource livestock and not resource camels`
+- +6 farming level — only when `not faction_nomad_farming and not resource horses and not resource livestock and resource camels`
+- +6 farming level — only when `not faction_nomad_farming and resource horses and resource livestock and not resource camels`
+- +6 farming level — only when `not faction_nomad_farming and not resource horses and resource livestock and resource camels`
+- +6 farming level — only when `not faction_nomad_farming and resource horses and not resource livestock and resource camels`
+- +6 farming level — only when `not faction_nomad_farming and resource horses and resource livestock and resource camels`
+- +7 farming level — only when `faction_nomad_farming and resource horses and not resource livestock and not resource camels`
+- +7 farming level — only when `faction_nomad_farming and not resource horses and resource livestock and not resource camels`
+- +7 farming level — only when `faction_nomad_farming and not resource horses and not resource livestock and resource camels`
+- +7 farming level — only when `faction_nomad_farming and resource horses and resource livestock and not resource camels`
+- +7 farming level — only when `faction_nomad_farming and not resource horses and resource livestock and resource camels`
+- +7 farming level — only when `faction_nomad_farming and resource horses and not resource livestock and resource camels`
+- +7 farming level — only when `faction_nomad_farming and resource horses and resource livestock and resource camels`
+- -3 population growth — only when `not is_player and building_present_min_level nomadic_pastoralism nomadic_herding`
 - +1 trade income — only when `salt_building_supply and not nomad_trade_animals`
 - +1 trade income — only when `not salt_building_supply and nomad_trade_animals`
 - +2 trade income — only when `salt_building_supply and nomad_trade_animals`
@@ -167,12 +168,13 @@ Some levels of this building chain might have both positive and negative growth 
 
 
 <details>
-<summary>What the shorthands in those conditions stand for (2)</summary>
+<summary>What the shorthands in those conditions stand for (3)</summary>
 
 These are the mod's own, quoted from the game files unchanged.
 
 | Shorthand | Stands for |
 |---|---|
+| `faction_nomad_farming` | any one of 1 alternatives — too long to quote here |
 | `nomad_trade_animals` | `resource camels or resource livestock or resource horses or resource sheep or resource wild_animals` |
 | `salt_building_supply` | `resource salt or hidden_resource salt_supply_built factionwide` |
 

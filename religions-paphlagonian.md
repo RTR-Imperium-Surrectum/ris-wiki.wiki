@@ -2,7 +2,7 @@
 
 [← all beliefs](/Tarnholm/ris-wiki/wiki/religions) · [all cultures](/Tarnholm/ris-wiki/wiki/cultures) · [all regions](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-Internal token `paphlagonian`, in the Anatolian group. **11** of 1,311 regions · named as a people in **11** · **1** faction default to it
+Internal token `paphlagonian`, in the Anatolian group. **11** of 1,312 regions · named as a people in **11** · **1** faction default to it
 
 <details>
 <summary>Where these answers come from</summary>
@@ -13,7 +13,7 @@ descr_beliefs.txt declares the belief, its pip and its localised name. **Where i
 
 ## Where it is on the map
 
-**11** of the 1,311 regions carry a `rel_paphlagonian_…` tag — **0.8%** of the map. What matters is whether it is the **majority** belief in the settlement or a **minority** one. The file records a finer number behind that, and it is not a percentage — the one place it shows is how much `religious_belief` a building generates, which is the table further down.
+**11** of the 1,312 regions carry a `rel_paphlagonian_…` tag — **0.8%** of the map. What matters is whether it is the **majority** belief in the settlement or a **minority** one. The file records a finer number behind that, and it is not a percentage — the one place it shows is how much `religious_belief` a building generates, which is the table further down.
 
 | Strength | Regions | Share of its regions |
 |---|---:|---:|
@@ -56,7 +56,7 @@ Every region that names this people also carries its belief tag, and every regio
 
 ## Who follows it
 
-**1** of the 239 factions in descr_sm_factions.txt carry `"default religion": "paphlagonian"`. Between them they hold **1** of the 1,305 settlements the campaign file places.
+**1** of the 239 factions in descr_sm_factions.txt carry `"default religion": "paphlagonian"`. Between them they hold **1** of the 1,306 settlements the campaign file places.
 
 | Faction | Culture | Provinces |
 |---|---|---:|
@@ -106,7 +106,7 @@ Beyond the tier table, **33** further `religious_belief paphlagonian` lines gran
 ## What it gates
 
 _**Nothing.** No building level and no recruitment line in the mod is conditioned on a belief:
-all 273 building level blocks and all 29,894 `recruit` lines were checked against every
+all 272 building level blocks and all 29,752 `recruit` lines were checked against every
 `rel_<belief>_<tier>` token, and **0** levels and **0** recruit lines came back. A belief is a
 number a settlement carries, not a key that opens anything._
 

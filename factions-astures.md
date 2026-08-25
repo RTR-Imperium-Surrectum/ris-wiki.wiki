@@ -10,7 +10,7 @@
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/astures.png" alt="Astures" width="120" height="120" style="vertical-align:middle">
 
-**[Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) · **2** settlements · capital **Lancia** · **3,600** people · **2** characters · **15** faction units · **431** regional
+**[Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) · **2** settlements · capital **Lancia** · **4,700** people · **2** characters · **15** faction units · **431** regional
 
 </div>
 
@@ -22,19 +22,19 @@
 
 ## Starting settlements
 
-Astures begins with **2 settlements** and **3,600** people.
+Astures begins with **2 settlements** and **4,700** people.
 
 | Settlement | Region | Size | Population | Already built |
 |---|---|---|---:|---|
-| [Lancia](/Tarnholm/ris-wiki/wiki/settlements-Lancia) **(capital)** | [Asturia](/Tarnholm/ris-wiki/wiki/regions-Asturia) | large town | 1,600 | 10 buildings |
-| [Noega](/Tarnholm/ris-wiki/wiki/settlements-Noega) | [Asturia Septentrionalis](/Tarnholm/ris-wiki/wiki/regions-Asturia_Septentrionalis) | town | 2,000 | 4 buildings |
+| [Lancia](/Tarnholm/ris-wiki/wiki/settlements-Lancia) **(capital)** | [Asturia](/Tarnholm/ris-wiki/wiki/regions-Asturia) | large town | 2,300 | 11 buildings |
+| [Noega](/Tarnholm/ris-wiki/wiki/settlements-Noega) | [Asturia Septentrionalis](/Tarnholm/ris-wiki/wiki/regions-Asturia_Septentrionalis) | town | 2,400 | 6 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Lancia](/Tarnholm/ris-wiki/wiki/settlements-Lancia), in [Asturia](/Tarnholm/ris-wiki/wiki/regions-Asturia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Slope Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Lancia](/Tarnholm/ris-wiki/wiki/settlements-Lancia), in [Asturia](/Tarnholm/ris-wiki/wiki/regions-Asturia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Highland Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Mines (Industry)](/Tarnholm/ris-wiki/wiki/buildings-mines), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
 
-**[Noega](/Tarnholm/ris-wiki/wiki/settlements-Noega), in [Asturia Septentrionalis](/Tarnholm/ris-wiki/wiki/regions-Asturia_Septentrionalis)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings)
+**[Noega](/Tarnholm/ris-wiki/wiki/settlements-Noega), in [Asturia Septentrionalis](/Tarnholm/ris-wiki/wiki/regions-Asturia_Septentrionalis)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Slope Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings)
 
 </details>
 

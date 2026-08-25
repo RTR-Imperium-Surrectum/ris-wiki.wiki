@@ -1240,7 +1240,7 @@ Appears on spies · **5** levels · pulls against [Poor Spy](/Tarnholm/ris-wiki/
 
 </details>
 
-Retinue whose arrival is tied to this trait: [Accomplice](/Tarnholm/ris-wiki/wiki/ancillaries-a#accomplice), [Clever Monkey](/Tarnholm/ris-wiki/wiki/ancillaries-c#clever-monkey), [Discreet Herbalist](/Tarnholm/ris-wiki/wiki/ancillaries-d#discreet-herbalist), [Silent Guide](/Tarnholm/ris-wiki/wiki/ancillaries-s#silent-guide).
+Retinue whose arrival is tied to this trait: [Accomplice](/Tarnholm/ris-wiki/wiki/ancillaries-a#accomplice), [Clever Monkey](/Tarnholm/ris-wiki/wiki/ancillaries-c#clever-monkey), [Guide](/Tarnholm/ris-wiki/wiki/ancillaries-g#guide), [Herbalist](/Tarnholm/ris-wiki/wiki/ancillaries-h#herbalist).
 
 <details>
 <summary>How it is gained — 4 triggers, spy mission, insurrection</summary>

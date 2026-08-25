@@ -17,7 +17,7 @@ The settlement of the region of **[Genuatia-Tigullia](/Tarnholm/ris-wiki/wiki/re
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/libyan__region_base.png" alt="" width="32"> | [hinterland region](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [**Region Information Scroll**](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/carthaginian__market.png" alt="" width="32"> | [market](/Tarnholm/ris-wiki/wiki/buildings-market) | [**Local Market**](/Tarnholm/ris-wiki/wiki/buildings-market) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/carthaginian__port.png" alt="" width="32"> | [port buildings](/Tarnholm/ris-wiki/wiki/buildings-port_buildings) | [**Trade Port**](/Tarnholm/ris-wiki/wiki/buildings-port_buildings) |
-|  | [smith](/Tarnholm/ris-wiki/wiki/buildings-smith) | [**Blacksmith (Industry)**](/Tarnholm/ris-wiki/wiki/buildings-smith) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/eastern__blacksmith.png" alt="" width="32"> | [smith](/Tarnholm/ris-wiki/wiki/buildings-smith) | [**Blacksmith (Industry)**](/Tarnholm/ris-wiki/wiki/buildings-smith) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__textiles_1.png" alt="" width="32"> | [textiles production](/Tarnholm/ris-wiki/wiki/buildings-textiles_production) | [**Weavery (Urban)**](/Tarnholm/ris-wiki/wiki/buildings-textiles_production) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__honey_1.png" alt="" width="32"> | [honey industry](/Tarnholm/ris-wiki/wiki/buildings-honey_industry) | [**Beekepers (Rural)**](/Tarnholm/ris-wiki/wiki/buildings-honey_industry) |
 

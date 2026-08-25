@@ -129,8 +129,8 @@ The mod calls this good `spices` internally; that is the word the conditions on 
 | [Mauretania Meridionalis](/Tarnholm/ris-wiki/wiki/regions-Mauretania_Meridionalis) | 1 | Rebels |
 | [Minoa](/Tarnholm/ris-wiki/wiki/regions-Minoa) | 1 | [Knossos](/Tarnholm/ris-wiki/wiki/factions-knossos) |
 | [Nagran](/Tarnholm/ris-wiki/wiki/regions-Nagran) | 1 | [Minaeans](/Tarnholm/ris-wiki/wiki/factions-minaeans) |
+| [Nalhan](/Tarnholm/ris-wiki/wiki/regions-Nalhan) | 1 | [Minaeans](/Tarnholm/ris-wiki/wiki/factions-minaeans) |
 | [Nashaq](/Tarnholm/ris-wiki/wiki/regions-Nashaq) | 1 | [Minaeans](/Tarnholm/ris-wiki/wiki/factions-minaeans) |
-| [Nassan](/Tarnholm/ris-wiki/wiki/regions-Nassan) | 1 | [Minaeans](/Tarnholm/ris-wiki/wiki/factions-minaeans) |
 | [Notia Lechienia](/Tarnholm/ris-wiki/wiki/regions-Notia_Lechienia) | 1 | [Lihyan](/Tarnholm/ris-wiki/wiki/factions-lihyan) |
 | [Olcadia](/Tarnholm/ris-wiki/wiki/regions-Olcadia) | 1 | Rebels |
 | [Palmyrene](/Tarnholm/ris-wiki/wiki/regions-Palmyrene) | 1 | [Palmyra](/Tarnholm/ris-wiki/wiki/factions-palmyra) |

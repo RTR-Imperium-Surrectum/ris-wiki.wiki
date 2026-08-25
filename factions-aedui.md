@@ -10,7 +10,7 @@
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/aedui.png" alt="Aedui" width="120" height="120" style="vertical-align:middle">
 
-**[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) · **3** settlements · capital **Cabillonum** · **6,690** people · **4** characters · **19** faction units · **429** regional
+**[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) · **3** settlements · capital **Cabillonum** · **8,400** people · **4** characters · **19** faction units · **429** regional
 
 </div>
 
@@ -32,22 +32,22 @@
 
 ## Starting settlements
 
-Aedui begins with **3 settlements** and **6,690** people.
+Aedui begins with **3 settlements** and **8,400** people.
 
 | Settlement | Region | Size | Population | Already built |
 |---|---|---|---:|---|
-| [Cabillonum](/Tarnholm/ris-wiki/wiki/settlements-Cabillonum) **(capital)** | [Aeduia](/Tarnholm/ris-wiki/wiki/regions-Aeduia) | large town | 3,750 | 11 buildings |
-| [Alesia](/Tarnholm/ris-wiki/wiki/settlements-Alesia) | [Mandubia-Blannovia](/Tarnholm/ris-wiki/wiki/regions-Mandubia-Blannovia) | town | 1,440 | 3 buildings |
-| [Decetia](/Tarnholm/ris-wiki/wiki/settlements-Decetia) | [Aeduia Occidentalis](/Tarnholm/ris-wiki/wiki/regions-Aeduia_Occidentalis) | town | 1,500 | 3 buildings |
+| [Cabillonum](/Tarnholm/ris-wiki/wiki/settlements-Cabillonum) **(capital)** | [Aeduia](/Tarnholm/ris-wiki/wiki/regions-Aeduia) | large town | 4,200 | 11 buildings |
+| [Alesia](/Tarnholm/ris-wiki/wiki/settlements-Alesia) | [Mandubia-Blannovia](/Tarnholm/ris-wiki/wiki/regions-Mandubia-Blannovia) | town | 2,200 | 4 buildings |
+| [Decetia](/Tarnholm/ris-wiki/wiki/settlements-Decetia) | [Aeduia Occidentalis](/Tarnholm/ris-wiki/wiki/regions-Aeduia_Occidentalis) | town | 2,000 | 4 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Cabillonum](/Tarnholm/ris-wiki/wiki/settlements-Cabillonum), in [Aeduia](/Tarnholm/ris-wiki/wiki/regions-Aeduia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), [Small Granary (Food trade)](/Tarnholm/ris-wiki/wiki/buildings-food_storage), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Basin Irrigation (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Cabillonum](/Tarnholm/ris-wiki/wiki/settlements-Cabillonum), in [Aeduia](/Tarnholm/ris-wiki/wiki/regions-Aeduia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), [Small Granary (Food trade)](/Tarnholm/ris-wiki/wiki/buildings-food_storage), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Contour Furrows (Crops)](/Tarnholm/ris-wiki/wiki/buildings-rainfed_farming), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
 
-**[Alesia](/Tarnholm/ris-wiki/wiki/settlements-Alesia), in [Mandubia-Blannovia](/Tarnholm/ris-wiki/wiki/regions-Mandubia-Blannovia)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Indirect Rule, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region)
+**[Alesia](/Tarnholm/ris-wiki/wiki/settlements-Alesia), in [Mandubia-Blannovia](/Tarnholm/ris-wiki/wiki/regions-Mandubia-Blannovia)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Indirect Rule, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Lumber Camp (Rural)](/Tarnholm/ris-wiki/wiki/buildings-timber_industry)
 
-**[Decetia](/Tarnholm/ris-wiki/wiki/settlements-Decetia), in [Aeduia Occidentalis](/Tarnholm/ris-wiki/wiki/regions-Aeduia_Occidentalis)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region)
+**[Decetia](/Tarnholm/ris-wiki/wiki/settlements-Decetia), in [Aeduia Occidentalis](/Tarnholm/ris-wiki/wiki/regions-Aeduia_Occidentalis)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market)
 
 </details>
 

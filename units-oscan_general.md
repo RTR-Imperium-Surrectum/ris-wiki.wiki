@@ -10,12 +10,12 @@
 
 | | | Rank in roster |
 |---|---:|---|
-| Attack | 11 | `████······` 44% |
+| Attack | 11 | `█████·····` 45% |
 | Charge bonus | 23 | `████████··` 79% |
 | Weapon | spear | |
 | Armour | 8 | `█████·····` 47% |
 | Defence skill | 19 | `█████·····` 45% |
-| Shield | 4 | `█████·····` 48% |
+| Shield | 4 | `█████·····` 49% |
 | Morale | 15 | `█████████·` 91% |
 | Discipline | normal | |
 | Training | highly_trained | |

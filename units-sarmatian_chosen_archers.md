@@ -10,7 +10,7 @@
 
 | | | Rank in roster |
 |---|---:|---|
-| Attack | 12 | `█████·····` 54% |
+| Attack | 12 | `██████····` 55% |
 | Charge bonus | 4 | `██········` 21% |
 | Weapon | none | |
 | Armour | 5 | `████······` 36% |
@@ -20,17 +20,17 @@
 | Discipline | normal | |
 | Training | untrained | |
 | Men per unit | 40 | `████······` 36% |
-| Recruitment cost | 2,048 dn | `█████·····` 52% |
-| Upkeep per turn | 750 dn | `███████···` 74% |
+| Recruitment cost | 1,849 dn | `████······` 44% |
+| Upkeep per turn | 677 dn | `██████····` 64% |
 | Turns to recruit | 4 |  |
 
 
-**In battle:** Can swim · Can hide in long grass · Very good stamina
+**In battle:** Can hide in long grass · Very good stamina
 
 <details>
-<summary>The full attribute list, as the unit file writes it (5)</summary>
+<summary>The full attribute list, as the unit file writes it (4)</summary>
 
-`sea_faring`, `can_swim`, `hide_forest`, `hide_long_grass`, `very_hardy`
+`sea_faring`, `hide_forest`, `hide_long_grass`, `very_hardy`
 
 The names above are the game's own wording for these flags. A flag the mod's text never
 puts into words is left as the file writes it rather than given a meaning it never states.
@@ -39,9 +39,9 @@ puts into words is left as the file writes it rather than given a meaning it nev
 
 ## Who can recruit it
 
-A core roster unit for 6 factions, each able to raise it anywhere they hold the right building:
+A core roster unit for 5 factions, each able to raise it anywhere they hold the right building:
 
-[Aorsi](/Tarnholm/ris-wiki/wiki/factions-aorsi) · [Iazyges](/Tarnholm/ris-wiki/wiki/factions-iazyges) · [Rhoxolani](/Tarnholm/ris-wiki/wiki/factions-rhoxolani) · [Royal Sarmatians](/Tarnholm/ris-wiki/wiki/factions-royal_sarmatians) · [Royal Scythians](/Tarnholm/ris-wiki/wiki/factions-royal_scythians) · [Siraces](/Tarnholm/ris-wiki/wiki/factions-siraces)
+[Aorsi](/Tarnholm/ris-wiki/wiki/factions-aorsi) · [Iazyges](/Tarnholm/ris-wiki/wiki/factions-iazyges) · [Rhoxolani](/Tarnholm/ris-wiki/wiki/factions-rhoxolani) · [Royal Sarmatians](/Tarnholm/ris-wiki/wiki/factions-royal_sarmatians) · [Siraces](/Tarnholm/ris-wiki/wiki/factions-siraces)
 
 <details>
 <summary>Exactly what a settlement must have, route by route (2)</summary>

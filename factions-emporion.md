@@ -10,7 +10,7 @@
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/emporion.png" alt="Emporion" width="120" height="120" style="vertical-align:middle">
 
-**[Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/ionian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Ionian](/Tarnholm/ris-wiki/wiki/religions-ionian) · **3** settlements · capital **Emporion** · **8,500** people · **4** characters · **12** faction units · **432** regional
+**[Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/ionian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Ionian](/Tarnholm/ris-wiki/wiki/religions-ionian) · **3** settlements · capital **Emporion** · **11,100** people · **4** characters · **12** faction units · **432** regional
 
 </div>
 
@@ -30,22 +30,22 @@
 
 ## Starting settlements
 
-Emporion begins with **3 settlements** and **8,500** people.
+Emporion begins with **3 settlements** and **11,100** people.
 
 | Settlement | Region | Size | Population | Already built |
 |---|---|---|---:|---|
-| [Emporion](/Tarnholm/ris-wiki/wiki/settlements-Emporion) **(capital)** | [Emporitia](/Tarnholm/ris-wiki/wiki/regions-Emporitia) | large town | 5,500 | 12 buildings |
-| [Rhode](/Tarnholm/ris-wiki/wiki/settlements-Rhode) | [Rhodetia](/Tarnholm/ris-wiki/wiki/regions-Rhodetia) | town | 1,500 | 4 buildings |
-| [Oppidum Indicetum](/Tarnholm/ris-wiki/wiki/settlements-Oppidum_Indicetum) | [Indicetia](/Tarnholm/ris-wiki/wiki/regions-Indicetia) | town | 1,500 | 4 buildings |
+| [Emporion](/Tarnholm/ris-wiki/wiki/settlements-Emporion) **(capital)** | [Emporitia](/Tarnholm/ris-wiki/wiki/regions-Emporitia) | large town | 5,200 | 12 buildings |
+| [Rhode](/Tarnholm/ris-wiki/wiki/settlements-Rhode) | [Rhodetia](/Tarnholm/ris-wiki/wiki/regions-Rhodetia) | town | 3,000 | 5 buildings |
+| [Oppidum Indicetum](/Tarnholm/ris-wiki/wiki/settlements-Oppidum_Indicetum) | [Indicetia](/Tarnholm/ris-wiki/wiki/regions-Indicetia) | town | 2,900 | 7 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Emporion](/Tarnholm/ris-wiki/wiki/settlements-Emporion), in [Emporitia](/Tarnholm/ris-wiki/wiki/regions-Emporitia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Marsh Drainage Channels (Crops)](/Tarnholm/ris-wiki/wiki/buildings-marsh_reclamation), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Grape Orchards (Rural)](/Tarnholm/ris-wiki/wiki/buildings-wine_industry), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Emporion](/Tarnholm/ris-wiki/wiki/settlements-Emporion), in [Emporitia](/Tarnholm/ris-wiki/wiki/regions-Emporitia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Marsh Drainage Channels (Crops)](/Tarnholm/ris-wiki/wiki/buildings-marsh_reclamation), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Weavery (Urban)](/Tarnholm/ris-wiki/wiki/buildings-textiles_production), [Grape Orchards (Rural)](/Tarnholm/ris-wiki/wiki/buildings-wine_industry)
 
-**[Rhode](/Tarnholm/ris-wiki/wiki/settlements-Rhode), in [Rhodetia](/Tarnholm/ris-wiki/wiki/regions-Rhodetia)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Dependency, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings)
+**[Rhode](/Tarnholm/ris-wiki/wiki/settlements-Rhode), in [Rhodetia](/Tarnholm/ris-wiki/wiki/regions-Rhodetia)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Dependency, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings)
 
-**[Oppidum Indicetum](/Tarnholm/ris-wiki/wiki/settlements-Oppidum_Indicetum), in [Indicetia](/Tarnholm/ris-wiki/wiki/regions-Indicetia)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Dependency, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings)
+**[Oppidum Indicetum](/Tarnholm/ris-wiki/wiki/settlements-Oppidum_Indicetum), in [Indicetia](/Tarnholm/ris-wiki/wiki/regions-Indicetia)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Dependency, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Irrigation Ditches (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Lumber Camp (Rural)](/Tarnholm/ris-wiki/wiki/buildings-timber_industry)
 
 </details>
 

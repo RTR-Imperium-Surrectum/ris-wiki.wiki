@@ -1,25 +1,25 @@
-# Legio IX Hispana
+# Karian Hoplites
 
 [← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-**Class:** heavy · **Category:** infantry
+**Class:** spearmen · **Category:** infantry
 
 ## Stats
 
 | | | Rank in roster |
 |---|---:|---|
-| Attack | 14 | `███████···` 73% |
+| Attack | 9 | `█·········` 14% |
 | Charge bonus | 13 | `█████·····` 53% |
 | Weapon | spear | |
-| Armour | 15 | `████████··` 84% |
-| Defence skill | 20 | `█████·····` 49% |
-| Shield | 7 | `█████████·` 92% |
-| Morale | 13 | `███████···` 71% |
-| Discipline | normal | |
+| Armour | 10 | `██████····` 55% |
+| Defence skill | 22 | `██████····` 59% |
+| Shield | 5 | `██████····` 58% |
+| Morale | 10 | `███·······` 30% |
+| Discipline | low | |
 | Training | highly_trained | |
-| Recruitment cost | 1,665 dn | `███·······` 29% |
-| Upkeep per turn | 609 dn | `████······` 44% |
-| Turns to recruit | 16 |  |
+| Recruitment cost | 1,561 dn | `██········` 22% |
+| Upkeep per turn | 571 dn | `███·······` 34% |
+| Turns to recruit | 2 |  |
 
 
 **In battle:** Can sap · Very good stamina
@@ -38,6 +38,8 @@ puts into words is left as the file writes it rather than given a meaning it nev
 
 _No recruitment route for this unit was found in the building files._
 
-> This unit has no written description in the mod yet.
+## Description
+
+Hoplites, but Karian.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

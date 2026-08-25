@@ -10,7 +10,7 @@
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/brigantes.png" alt="Brigantes" width="120" height="120" style="vertical-align:middle">
 
-**[Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) · **4** settlements · capital **Brigantium** · **6,000** people · **2** characters · **13** faction units · **435** regional
+**[Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) · **4** settlements · capital **Brigantium** · **8,000** people · **2** characters · **13** faction units · **435** regional
 
 </div>
 
@@ -22,25 +22,25 @@
 
 ## Starting settlements
 
-Brigantes begins with **4 settlements** and **6,000** people.
+Brigantes begins with **4 settlements** and **8,000** people.
 
 | Settlement | Region | Size | Population | Already built |
 |---|---|---|---:|---|
-| [Brigantium](/Tarnholm/ris-wiki/wiki/settlements-Brigantium) **(capital)** | [Brigantia](/Tarnholm/ris-wiki/wiki/regions-Brigantia) | large town | 1,500 | 11 buildings |
-| [Castrum Itunae](/Tarnholm/ris-wiki/wiki/settlements-Castrum_Itunae) | [Ituna Aestuarium](/Tarnholm/ris-wiki/wiki/regions-Ituna_Aestuarium) | town | 1,500 | 4 buildings |
-| [Oppidum Brigantum](/Tarnholm/ris-wiki/wiki/settlements-Oppidum_Brigantum) | [Brigantia Centralis](/Tarnholm/ris-wiki/wiki/regions-Brigantia_Centralis) | town | 1,500 | 4 buildings |
-| [Castrum Brigantum](/Tarnholm/ris-wiki/wiki/settlements-Castrum_Brigantum) | [Brigantia Orientalis](/Tarnholm/ris-wiki/wiki/regions-Brigantia_Orientalis) | town | 1,500 | 4 buildings |
+| [Brigantium](/Tarnholm/ris-wiki/wiki/settlements-Brigantium) **(capital)** | [Brigantia](/Tarnholm/ris-wiki/wiki/regions-Brigantia) | large town | 2,300 | 12 buildings |
+| [Castrum Itunae](/Tarnholm/ris-wiki/wiki/settlements-Castrum_Itunae) | [Ituna Aestuarium](/Tarnholm/ris-wiki/wiki/regions-Ituna_Aestuarium) | town | 1,800 | 6 buildings |
+| [Oppidum Brigantum](/Tarnholm/ris-wiki/wiki/settlements-Oppidum_Brigantum) | [Brigantia Centralis](/Tarnholm/ris-wiki/wiki/regions-Brigantia_Centralis) | town | 2,100 | 6 buildings |
+| [Castrum Brigantum](/Tarnholm/ris-wiki/wiki/settlements-Castrum_Brigantum) | [Brigantia Orientalis](/Tarnholm/ris-wiki/wiki/regions-Brigantia_Orientalis) | town | 1,800 | 5 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Brigantium](/Tarnholm/ris-wiki/wiki/settlements-Brigantium), in [Brigantia](/Tarnholm/ris-wiki/wiki/regions-Brigantia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Slope Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Brigantium](/Tarnholm/ris-wiki/wiki/settlements-Brigantium), in [Brigantia](/Tarnholm/ris-wiki/wiki/regions-Brigantia)** — [Small Treasury](/Tarnholm/ris-wiki/wiki/buildings-capital_treasury), [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Highland Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
 
-**[Castrum Itunae](/Tarnholm/ris-wiki/wiki/settlements-Castrum_Itunae), in [Ituna Aestuarium](/Tarnholm/ris-wiki/wiki/regions-Ituna_Aestuarium)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings)
+**[Castrum Itunae](/Tarnholm/ris-wiki/wiki/settlements-Castrum_Itunae), in [Ituna Aestuarium](/Tarnholm/ris-wiki/wiki/regions-Ituna_Aestuarium)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Hunting Grounds (Rural)](/Tarnholm/ris-wiki/wiki/buildings-hunters)
 
-**[Oppidum Brigantum](/Tarnholm/ris-wiki/wiki/settlements-Oppidum_Brigantum), in [Brigantia Centralis](/Tarnholm/ris-wiki/wiki/regions-Brigantia_Centralis)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings)
+**[Oppidum Brigantum](/Tarnholm/ris-wiki/wiki/settlements-Oppidum_Brigantum), in [Brigantia Centralis](/Tarnholm/ris-wiki/wiki/regions-Brigantia_Centralis)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Horse Trainer (Rural)](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer)
 
-**[Castrum Brigantum](/Tarnholm/ris-wiki/wiki/settlements-Castrum_Brigantum), in [Brigantia Orientalis](/Tarnholm/ris-wiki/wiki/regions-Brigantia_Orientalis)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings)
+**[Castrum Brigantum](/Tarnholm/ris-wiki/wiki/settlements-Castrum_Brigantum), in [Brigantia Orientalis](/Tarnholm/ris-wiki/wiki/regions-Brigantia_Orientalis)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings)
 
 </details>
 

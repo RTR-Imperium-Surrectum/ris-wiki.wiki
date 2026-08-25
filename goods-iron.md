@@ -33,7 +33,7 @@ The mod calls this good `iron` internally; that is the word the conditions on th
 
 ## Where it is found
 
-**137** markers on the map, 222 in total quantity, across **137** regions.
+**137** markers on the map, 224 in total quantity, across **137** regions.
 
 <details>
 <summary>Who holds those regions at the campaign start (55 factions)</summary>
@@ -103,9 +103,10 @@ The mod calls this good `iron` internally; that is the word the conditions on th
 
 | Region | Amount | Held at the campaign start by |
 |---|---:|---|
+| [Noricum](/Tarnholm/ris-wiki/wiki/regions-Noricum) | 5 | [Norici](/Tarnholm/ris-wiki/wiki/factions-norici) |
 | [Chaldaia-Pontos](/Tarnholm/ris-wiki/wiki/regions-Chaldaia-Pontos) | 4 | Rebels |
 | [Medwi](/Tarnholm/ris-wiki/wiki/regions-Medwi) | 4 | [Kush](/Tarnholm/ris-wiki/wiki/factions-kush) |
-| [Noricum](/Tarnholm/ris-wiki/wiki/regions-Noricum) | 4 | [Norici](/Tarnholm/ris-wiki/wiki/factions-norici) |
+| [Noricum Occidentale](/Tarnholm/ris-wiki/wiki/regions-Noricum_Occidentale) | 4 | [Norici](/Tarnholm/ris-wiki/wiki/factions-norici) |
 | [Reginia](/Tarnholm/ris-wiki/wiki/regions-Reginia) | 4 | Rebels |
 | [Aeduia Occidentalis](/Tarnholm/ris-wiki/wiki/regions-Aeduia_Occidentalis) | 3 | [Aedui](/Tarnholm/ris-wiki/wiki/factions-aedui) |
 | [Anatolike Dardania](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Dardania) | 3 | [Dardania](/Tarnholm/ris-wiki/wiki/factions-dardania) |
@@ -113,7 +114,6 @@ The mod calls this good `iron` internally; that is the word the conditions on th
 | [Autariataia](/Tarnholm/ris-wiki/wiki/regions-Autariataia) | 3 | Rebels |
 | [Bellia](/Tarnholm/ris-wiki/wiki/regions-Bellia) | 3 | [Belli](/Tarnholm/ris-wiki/wiki/factions-belli) |
 | [Etruria Occidentalis](/Tarnholm/ris-wiki/wiki/regions-Etruria_Occidentalis) | 3 | [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii) |
-| [Noricum Occidentale](/Tarnholm/ris-wiki/wiki/regions-Noricum_Occidentale) | 3 | [Norici](/Tarnholm/ris-wiki/wiki/factions-norici) |
 | [Siluria Orientalis](/Tarnholm/ris-wiki/wiki/regions-Siluria_Orientalis) | 3 | [Silures](/Tarnholm/ris-wiki/wiki/factions-silures) |
 | [Sugambria](/Tarnholm/ris-wiki/wiki/regions-Sugambria) | 3 | [Sugambri](/Tarnholm/ris-wiki/wiki/factions-sugambri) |
 | [Akilisene](/Tarnholm/ris-wiki/wiki/regions-Akilisene) | 2 | [Armenia Minor](/Tarnholm/ris-wiki/wiki/factions-armenia_minor) |

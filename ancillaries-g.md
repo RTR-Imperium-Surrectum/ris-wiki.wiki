@@ -2,7 +2,7 @@
 
 [← all retinue](/Tarnholm/ris-wiki/wiki/ancillaries) · [all traits](/Tarnholm/ris-wiki/wiki/traits) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-**48** retinue members whose name begins with **G**.
+**50** retinue members whose name begins with **G**.
 [A](/Tarnholm/ris-wiki/wiki/ancillaries-a) · [B](/Tarnholm/ris-wiki/wiki/ancillaries-b) · [C](/Tarnholm/ris-wiki/wiki/ancillaries-c) · [D](/Tarnholm/ris-wiki/wiki/ancillaries-d) · [E](/Tarnholm/ris-wiki/wiki/ancillaries-e) · [F](/Tarnholm/ris-wiki/wiki/ancillaries-f) · **G** · [H](/Tarnholm/ris-wiki/wiki/ancillaries-h) · [I](/Tarnholm/ris-wiki/wiki/ancillaries-i) · [J](/Tarnholm/ris-wiki/wiki/ancillaries-j) · [K](/Tarnholm/ris-wiki/wiki/ancillaries-k) · [L](/Tarnholm/ris-wiki/wiki/ancillaries-l) · [M](/Tarnholm/ris-wiki/wiki/ancillaries-m) · [N](/Tarnholm/ris-wiki/wiki/ancillaries-n) · [O](/Tarnholm/ris-wiki/wiki/ancillaries-o) · [P](/Tarnholm/ris-wiki/wiki/ancillaries-p) · [Q](/Tarnholm/ris-wiki/wiki/ancillaries-q) · [R](/Tarnholm/ris-wiki/wiki/ancillaries-r) · [S](/Tarnholm/ris-wiki/wiki/ancillaries-s) · [T](/Tarnholm/ris-wiki/wiki/ancillaries-t) · [U](/Tarnholm/ris-wiki/wiki/ancillaries-u) · [V](/Tarnholm/ris-wiki/wiki/ancillaries-v) · [W](/Tarnholm/ris-wiki/wiki/ancillaries-w) · [X](/Tarnholm/ris-wiki/wiki/ancillaries-x) · [Y](/Tarnholm/ris-wiki/wiki/ancillaries-y) · [Z](/Tarnholm/ris-wiki/wiki/ancillaries-z)
 
 ### Gaius Marius
@@ -83,9 +83,9 @@
 | When | Chance | Conditions |
 |---|---:|---|
 | after a battle | 1% | `not Routs and WonBattle and IsGeneral` |
-| at the end of the character's turn | 2% | `EndedInSettlement and RemainingMPPercentage = 100 and SettlementBuildingExists >= mic_3 and RandomPercent < 10 and IsGeneral` |
-| at the end of the character's turn | 2% | `EndedInSettlement and RemainingMPPercentage = 100 and SettlementBuildingExists >= small_stadium and RandomPercent < 10 and IsGeneral` |
-| at the end of the character's turn | 2% | `EndedInSettlement and RemainingMPPercentage = 100 and SettlementBuildingExists >= horse_1 and RandomPercent < 10 and IsGeneral` |
+| at the end of the character's turn | 2% | `EndedInSettlement and RemainingMPPercentage > 90 and SettlementBuildingExists >= mic_3 and RandomPercent < 10 and IsGeneral` |
+| at the end of the character's turn | 2% | `EndedInSettlement and RemainingMPPercentage > 90 and SettlementBuildingExists >= small_stadium and RandomPercent < 10 and IsGeneral` |
+| at the end of the character's turn | 2% | `EndedInSettlement and RemainingMPPercentage > 90 and SettlementBuildingExists >= horse_1 and RandomPercent < 10 and IsGeneral` |
 
 </details>
 
@@ -113,7 +113,7 @@ Acquisition is tied to traits: [Reverent](/Tarnholm/ris-wiki/wiki/traits-r#rever
 
 | When | Chance | Conditions |
 |---|---:|---|
-| at the end of the character's turn | 1% | `EndedInSettlement and RemainingMPPercentage = 100 and Trait Pious >= 2 and Attribute Influence >= 3 and not Trait Pragmatic >= 2 and HasResource asia_minor and ( CultureType greek or CultureType w_hellenistic or CultureT…` |
+| at the end of the character's turn | 1% | `EndedInSettlement and RemainingMPPercentage > 90 and Trait Pious >= 2 and Attribute Influence >= 3 and not Trait Pragmatic >= 2 and HasResource asia_minor and ( CultureType greek or CultureType w_hellenistic or CultureTy…` |
 
 </details>
 
@@ -141,7 +141,7 @@ Acquisition is tied to traits: [Reverent](/Tarnholm/ris-wiki/wiki/traits-r#rever
 
 | When | Chance | Conditions |
 |---|---:|---|
-| at the end of the character's turn | 1% | `EndedInSettlement and RemainingMPPercentage = 100 and Trait Pious >= 2 and Attribute Influence >= 3 and not Trait Pragmatic >= 2 and HasResource asia_minor and ( CultureType greek or CultureType w_hellenistic or CultureT…` |
+| at the end of the character's turn | 1% | `EndedInSettlement and RemainingMPPercentage > 90 and Trait Pious >= 2 and Attribute Influence >= 3 and not Trait Pragmatic >= 2 and HasResource asia_minor and ( CultureType greek or CultureType w_hellenistic or CultureTy…` |
 
 </details>
 
@@ -169,7 +169,7 @@ Acquisition is tied to traits: [Reverent](/Tarnholm/ris-wiki/wiki/traits-r#rever
 
 | When | Chance | Conditions |
 |---|---:|---|
-| at the end of the character's turn | 1% | `EndedInSettlement and RemainingMPPercentage = 100 and Trait Pious >= 2 and Attribute Influence >= 3 and not Trait Pragmatic >= 2 and HasResource asia_minor and ( CultureType greek or CultureType w_hellenistic or CultureT…` |
+| at the end of the character's turn | 1% | `EndedInSettlement and RemainingMPPercentage > 90 and Trait Pious >= 2 and Attribute Influence >= 3 and not Trait Pragmatic >= 2 and HasResource asia_minor and ( CultureType greek or CultureType w_hellenistic or CultureTy…` |
 
 </details>
 
@@ -225,16 +225,16 @@ Acquisition is tied to traits: [Lover of Beauty](/Tarnholm/ris-wiki/wiki/traits-
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 2% | `Trait Aesthetic >= 1 and RemainingMPPercentage = 100 and SettlementBuildingExists >= qanat_network and FactionType armenia` |
-| ending a turn in a settlement | 2% | `Trait Aesthetic >= 1 and RemainingMPPercentage = 100 and SettlementBuildingExists >= slash_and_burn and FactionType armenia` |
-| ending a turn in a settlement | 2% | `Trait Aesthetic >= 1 and RemainingMPPercentage = 100 and SettlementBuildingExists >= slash_and_burn and FactionType parni` |
-| ending a turn in a settlement | 2% | `Trait Aesthetic >= 1 and RemainingMPPercentage = 100 and SettlementBuildingExists >= qanat_network and FactionType parni` |
-| ending a turn in a settlement | 2% | `Trait Aesthetic >= 1 and RemainingMPPercentage = 100 and SettlementBuildingExists >= contour_furrows and FactionType armenia` |
-| ending a turn in a settlement | 2% | `Trait Aesthetic >= 1 and RemainingMPPercentage = 100 and SettlementBuildingExists >= contour_furrows and FactionType parni` |
-| ending a turn in a settlement | 2% | `Trait Aesthetic >= 1 and RemainingMPPercentage = 100 and SettlementBuildingExists >= basin_irrigation and FactionType parni` |
-| ending a turn in a settlement | 2% | `Trait Aesthetic >= 1 and RemainingMPPercentage = 100 and SettlementBuildingExists >= imperial_palace and IsFromFaction fgroup_eastern` |
-| ending a turn in a settlement | 2% | `Trait ExpensiveTastes >= 1 and RemainingMPPercentage = 100 and SettlementBuildingExists >= imperial_palace and HasResource aor_babylonian and ( CultureType greek or CultureType w_hellenistic or CultureType e_hellenistic …` |
-| ending a turn in a settlement | 2% | `Trait Wealthy >= 2 and RemainingMPPercentage = 100 and SettlementBuildingExists >= sewers and HasResource aor_babylonian` |
+| ending a turn in a settlement | 2% | `Trait Aesthetic >= 1 and RemainingMPPercentage > 90 and SettlementBuildingExists >= qanat_network and FactionType armenia` |
+| ending a turn in a settlement | 2% | `Trait Aesthetic >= 1 and RemainingMPPercentage > 90 and SettlementBuildingExists >= slash_and_burn and FactionType armenia` |
+| ending a turn in a settlement | 2% | `Trait Aesthetic >= 1 and RemainingMPPercentage > 90 and SettlementBuildingExists >= slash_and_burn and FactionType parni` |
+| ending a turn in a settlement | 2% | `Trait Aesthetic >= 1 and RemainingMPPercentage > 90 and SettlementBuildingExists >= qanat_network and FactionType parni` |
+| ending a turn in a settlement | 2% | `Trait Aesthetic >= 1 and RemainingMPPercentage > 90 and SettlementBuildingExists >= contour_furrows and FactionType armenia` |
+| ending a turn in a settlement | 2% | `Trait Aesthetic >= 1 and RemainingMPPercentage > 90 and SettlementBuildingExists >= contour_furrows and FactionType parni` |
+| ending a turn in a settlement | 2% | `Trait Aesthetic >= 1 and RemainingMPPercentage > 90 and SettlementBuildingExists >= basin_irrigation and FactionType parni` |
+| ending a turn in a settlement | 2% | `Trait Aesthetic >= 1 and RemainingMPPercentage > 90 and SettlementBuildingExists >= imperial_palace and IsFromFaction fgroup_eastern` |
+| ending a turn in a settlement | 2% | `Trait ExpensiveTastes >= 1 and RemainingMPPercentage > 90 and SettlementBuildingExists >= imperial_palace and HasResource aor_babylonian and ( CultureType greek or CultureType w_hellenistic or CultureType e_hellenistic )` |
+| ending a turn in a settlement | 2% | `Trait Wealthy >= 2 and RemainingMPPercentage > 90 and SettlementBuildingExists >= sewers and HasResource aor_babylonian` |
 
 </details>
 
@@ -248,7 +248,7 @@ Acquisition is tied to traits: [Lover of Beauty](/Tarnholm/ris-wiki/wiki/traits-
 
 > The commander of the city garrison is one of the most important persons to be allied with. This man is an expert in all aspects of training and leading infantry.
 
-Acquisition is tied to the trait: [Medium Estate](/Tarnholm/ris-wiki/wiki/traits-m#medium-estate).
+Acquisition is tied to the trait: [Estate Owner](/Tarnholm/ris-wiki/wiki/traits-e#estate-owner).
 
 <details>
 <summary>How it is gained — 1 trigger, ending a turn in a settlement</summary>
@@ -283,7 +283,7 @@ Acquisition is tied to the trait: [Wealthy](/Tarnholm/ris-wiki/wiki/traits-w#wea
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 1% | `Trait Wealthy >= 2 and RemainingMPPercentage = 100 and SettlementBuildingExists >= port and Attribute Influence >= 5` |
+| ending a turn in a settlement | 1% | `Trait Wealthy >= 2 and RemainingMPPercentage > 90 and SettlementBuildingExists >= port and Attribute Influence >= 5` |
 
 </details>
 
@@ -304,7 +304,7 @@ Acquisition is tied to the trait: [Rational Beliefs](/Tarnholm/ris-wiki/wiki/tra
 
 | When | Chance | Conditions |
 |---|---:|---|
-| at the end of the character's turn | 40% | `EndedInSettlement and RemainingMPPercentage = 100 and SettlementBuildingExists >= ludus_magnus and not CultureType barbarian and not CultureType celtiberian and not CultureType brittonic and not CultureType germanic and …` |
+| at the end of the character's turn | 40% | `EndedInSettlement and RemainingMPPercentage > 90 and SettlementBuildingExists >= ludus_magnus and not CultureType barbarian and not CultureType celtiberian and not CultureType brittonic and not CultureType germanic and n…` |
 
 </details>
 
@@ -368,10 +368,10 @@ Acquisition is tied to traits: [Curious Cartographer](/Tarnholm/ris-wiki/wiki/tr
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 2% | `IsGeneral and RemainingMPPercentage = 100 and SettlementBuildingExists = ludus_magnus` |
-| ending a turn in a settlement | 2% | `Trait Interested_Geography >= 2 and RemainingMPPercentage = 100 and SettlementBuildingExists >= academy` |
-| ending a turn in a settlement | 2% | `RemainingMPPercentage = 100 and SettlementBuildingExists = scriptorium_sp1 and Trait LogisticalSkill > 0` |
-| ending a turn in a settlement | 2% | `RemainingMPPercentage = 100 and SettlementBuildingExists = scriptorium_sp2 and Trait LogisticalSkill > 0 and IsGeneral` |
+| ending a turn in a settlement | 2% | `IsGeneral and RemainingMPPercentage > 90 and SettlementBuildingExists = ludus_magnus` |
+| ending a turn in a settlement | 2% | `Trait Interested_Geography >= 2 and RemainingMPPercentage > 90 and SettlementBuildingExists >= academy` |
+| ending a turn in a settlement | 2% | `RemainingMPPercentage > 90 and SettlementBuildingExists = scriptorium_sp1 and Trait LogisticalSkill > 0` |
+| ending a turn in a settlement | 2% | `RemainingMPPercentage > 90 and SettlementBuildingExists = scriptorium_sp2 and Trait LogisticalSkill > 0 and IsGeneral` |
 
 </details>
 
@@ -399,9 +399,9 @@ Acquisition is tied to traits: [Curious Cartographer](/Tarnholm/ris-wiki/wiki/tr
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 2% | `Trait Interested_Geography >= 2 and RemainingMPPercentage = 100 and SettlementBuildingExists >= academy` |
-| ending a turn in a settlement | 1% | `RemainingMPPercentage = 100 and SettlementBuildingExists >= ludus_magnus and SettlementBuildingExists <= scriptorium_sp3 and not FactionType antigonid and not FactionType greeks and not FactionType sparta and not Faction…` |
-| ending a turn in a settlement | 1% | `RemainingMPPercentage = 100 and SettlementBuildingExists = scriptorium_sp1 and Trait Pragmatic >= 1 and IsGeneral` |
+| ending a turn in a settlement | 2% | `Trait Interested_Geography >= 2 and RemainingMPPercentage > 90 and SettlementBuildingExists >= academy` |
+| ending a turn in a settlement | 1% | `RemainingMPPercentage > 90 and SettlementBuildingExists >= ludus_magnus and SettlementBuildingExists <= scriptorium_sp3 and not FactionType antigonid and not FactionType greeks and not FactionType sparta and not FactionT…` |
+| ending a turn in a settlement | 1% | `RemainingMPPercentage > 90 and SettlementBuildingExists = scriptorium_sp1 and Trait Pragmatic >= 1 and IsGeneral` |
 
 </details>
 
@@ -429,11 +429,11 @@ Acquisition is tied to traits: [Curious Cartographer](/Tarnholm/ris-wiki/wiki/tr
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 2% | `Trait Interested_Geography >= 2 and RemainingMPPercentage = 100 and SettlementBuildingExists >= academy` |
-| ending a turn in a settlement | 3% | `IsGeneral and RemainingMPPercentage = 100 and SettlementBuildingExists >= scriptorium and SettlementBuildingExists >= mines` |
-| ending a turn in a settlement | 3% | `Trait Interested_Sciences >= 1 and RemainingMPPercentage = 100 and SettlementBuildingExists >= scriptorium and SettlementBuildingExists >= mines` |
-| at the end of the character's turn | 2% | `EndedInSettlement and RemainingMPPercentage = 100 and SettlementBuildingExists >= scriptorium and RandomPercent < 10 and IsGeneral` |
-| ending a turn in a settlement | 2% | `RemainingMPPercentage = 100 and SettlementBuildingExists = scriptorium_sp2 and RandomPercent < 10 and IsGeneral` |
+| ending a turn in a settlement | 2% | `Trait Interested_Geography >= 2 and RemainingMPPercentage > 90 and SettlementBuildingExists >= academy` |
+| ending a turn in a settlement | 3% | `IsGeneral and RemainingMPPercentage > 90 and SettlementBuildingExists >= scriptorium and SettlementBuildingExists >= mines` |
+| ending a turn in a settlement | 3% | `Trait Interested_Sciences >= 1 and RemainingMPPercentage > 90 and SettlementBuildingExists >= scriptorium and SettlementBuildingExists >= mines` |
+| at the end of the character's turn | 2% | `EndedInSettlement and RemainingMPPercentage > 90 and SettlementBuildingExists >= scriptorium and RandomPercent < 10 and IsGeneral` |
+| ending a turn in a settlement | 2% | `RemainingMPPercentage > 90 and SettlementBuildingExists = scriptorium_sp2 and RandomPercent < 10 and IsGeneral` |
 
 </details>
 
@@ -461,10 +461,10 @@ Acquisition is tied to the trait: [Superior Builder](/Tarnholm/ris-wiki/wiki/tra
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 3% | `IsGeneral and RemainingMPPercentage = 100 and SettlementBuildingExists >= scriptorium and SettlementBuildingExists >= stone_1` |
-| at the end of the character's turn | 2% | `EndedInSettlement and RemainingMPPercentage = 100 and SettlementBuildingExists >= awesome_temple and SettlementBuildingExists >= scriptorium and RandomPercent < 10 and IsGeneral` |
-| ending a turn in a settlement | 2% | `RemainingMPPercentage = 100 and SettlementBuildingExists = scriptorium_sp1 and Trait GoodBuilder >= 1` |
-| ending a turn in a settlement | 2% | `RemainingMPPercentage = 100 and SettlementBuildingExists >= scriptorium_sp3 and Trait GoodBuilder >= 1 and IsGeneral` |
+| ending a turn in a settlement | 3% | `IsGeneral and RemainingMPPercentage > 90 and SettlementBuildingExists >= scriptorium and SettlementBuildingExists >= stone_1` |
+| at the end of the character's turn | 2% | `EndedInSettlement and RemainingMPPercentage > 90 and SettlementBuildingExists >= awesome_temple and SettlementBuildingExists >= scriptorium and RandomPercent < 10 and IsGeneral` |
+| ending a turn in a settlement | 2% | `RemainingMPPercentage > 90 and SettlementBuildingExists = scriptorium_sp1 and Trait GoodBuilder >= 1` |
+| ending a turn in a settlement | 2% | `RemainingMPPercentage > 90 and SettlementBuildingExists >= scriptorium_sp3 and Trait GoodBuilder >= 1 and IsGeneral` |
 
 </details>
 
@@ -518,7 +518,7 @@ Acquisition is tied to the trait: [Gladiatorial Fan](/Tarnholm/ris-wiki/wiki/tra
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 4% | `IsGeneral and RemainingMPPercentage = 100 and SettlementBuildingExists >= urban_amphitheatre and Trait GamesFanRomanVice >= 1` |
+| ending a turn in a settlement | 4% | `IsGeneral and RemainingMPPercentage > 90 and SettlementBuildingExists >= urban_amphitheatre and Trait GamesFanRomanVice >= 1` |
 
 </details>
 
@@ -544,7 +544,7 @@ Acquisition is tied to the trait: [Gladiatorial Fan](/Tarnholm/ris-wiki/wiki/tra
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 2% | `AgentType = diplomat and RemainingMPPercentage = 100 and SettlementBuildingExists >= urban_amphitheatre and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
+| ending a turn in a settlement | 2% | `AgentType = diplomat and RemainingMPPercentage > 90 and SettlementBuildingExists >= urban_amphitheatre and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
 
 </details>
 
@@ -572,8 +572,8 @@ Acquisition is tied to the trait: [Despises Greeks](/Tarnholm/ris-wiki/wiki/trai
 
 | When | Chance | Conditions |
 |---|---:|---|
-| at the end of the character's turn | 40% | `EndedInSettlement and RemainingMPPercentage = 100 and SettlementBuildingExists >= academy and IsGeneral and I_TurnNumber >=  64 and I_TurnNumber <=  152 and not Trait HatesGreek >= 1` |
-| at the end of the character's turn | 40% | `EndedInSettlement and RemainingMPPercentage = 100 and SettlementBuildingExists >= academy and IsGeneral and I_TurnNumber >=  64 and I_TurnNumber <=  152 and not Trait HatesGreek >= 1` |
+| at the end of the character's turn | 40% | `EndedInSettlement and RemainingMPPercentage > 90 and SettlementBuildingExists >= academy and IsGeneral and I_TurnNumber >=  64 and I_TurnNumber <=  152 and not Trait HatesGreek >= 1` |
+| at the end of the character's turn | 40% | `EndedInSettlement and RemainingMPPercentage > 90 and SettlementBuildingExists >= academy and IsGeneral and I_TurnNumber >=  64 and I_TurnNumber <=  152 and not Trait HatesGreek >= 1` |
 
 </details>
 
@@ -641,7 +641,7 @@ Acquisition is tied to the trait: [Wealthy](/Tarnholm/ris-wiki/wiki/traits-w#wea
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 1% | `IsGeneral and HasResource thracian and CultureType thracian and RemainingMPPercentage = 100 and IsFactionLeader and Attribute Influence > 2 and Trait Wealthy >= 1` |
+| ending a turn in a settlement | 1% | `IsGeneral and HasResource thracian and CultureType thracian and RemainingMPPercentage > 90 and IsFactionLeader and Attribute Influence > 2 and Trait Wealthy >= 1` |
 
 </details>
 
@@ -669,7 +669,7 @@ Acquisition is tied to the trait: [Wealthy](/Tarnholm/ris-wiki/wiki/traits-w#wea
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 1% | `IsGeneral and HasResource thracian and RemainingMPPercentage = 100 and Attribute Influence > 2 and Trait Wealthy >= 1` |
+| ending a turn in a settlement | 1% | `IsGeneral and HasResource thracian and RemainingMPPercentage > 90 and Attribute Influence > 2 and Trait Wealthy >= 1` |
 
 </details>
 
@@ -697,7 +697,7 @@ Acquisition is tied to the trait: [Wealthy](/Tarnholm/ris-wiki/wiki/traits-w#wea
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 1% | `IsGeneral and HasResource thracian and CultureType thracian and RemainingMPPercentage = 100 and Trait Wealthy >= 2 and Attribute Influence > 2` |
+| ending a turn in a settlement | 1% | `IsGeneral and HasResource thracian and CultureType thracian and RemainingMPPercentage > 90 and Trait Wealthy >= 2 and Attribute Influence > 2` |
 
 </details>
 
@@ -725,7 +725,7 @@ Acquisition is tied to the trait: [Wealthy](/Tarnholm/ris-wiki/wiki/traits-w#wea
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 1% | `IsGeneral and HasResource thracian and CultureType thracian and RemainingMPPercentage = 100 and Trait Wealthy >= 1 and Attribute Influence > 2` |
+| ending a turn in a settlement | 1% | `IsGeneral and HasResource thracian and CultureType thracian and RemainingMPPercentage > 90 and Trait Wealthy >= 1 and Attribute Influence > 2` |
 
 </details>
 
@@ -746,8 +746,8 @@ Acquisition is tied to traits: [Careful With Money](/Tarnholm/ris-wiki/wiki/trai
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 1% | `IsGeneral and RemainingMPPercentage = 100 and SettlementBuildingExists >= forum and Trait Miserly >= 1` |
-| ending a turn in a settlement | 1% | `Trait NaturalIntelligence >= 3 and RemainingMPPercentage = 100 and SettlementBuildingExists >= mines and Trait NaturalCharisma >= 3 and Attribute Influence >= 3` |
+| ending a turn in a settlement | 1% | `IsGeneral and RemainingMPPercentage > 90 and SettlementBuildingExists >= forum and Trait Miserly >= 1` |
+| ending a turn in a settlement | 1% | `Trait NaturalIntelligence >= 3 and RemainingMPPercentage > 90 and SettlementBuildingExists >= mines and Trait NaturalCharisma >= 3 and Attribute Influence >= 3` |
 
 </details>
 
@@ -775,7 +775,7 @@ Acquisition is tied to the trait: [Curious about Humanities](/Tarnholm/ris-wiki/
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 1% | `Trait Interested_Humanities > 0 and RemainingMPPercentage = 100 and SettlementBuildingExists >= academy and not FactionwideAncillaryExists Discourses02 and IsGeneral` |
+| ending a turn in a settlement | 1% | `Trait Interested_Humanities > 0 and RemainingMPPercentage > 90 and SettlementBuildingExists >= academy and not FactionwideAncillaryExists Discourses02 and IsGeneral` |
 
 </details>
 
@@ -803,7 +803,7 @@ Acquisition is tied to the trait: [Gourmand](/Tarnholm/ris-wiki/wiki/traits-g#go
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 2% | `IsGeneral and RemainingMPPercentage = 100 and SettlementBuildingExists >= salted_fish_1 and Trait ApicianRomanVice >= 1` |
+| ending a turn in a settlement | 2% | `IsGeneral and RemainingMPPercentage > 90 and SettlementBuildingExists >= salted_fish_1 and Trait ApicianRomanVice >= 1` |
 
 </details>
 
@@ -1041,9 +1041,9 @@ Acquisition is tied to traits: [Educated in Carthage](/Tarnholm/ris-wiki/wiki/tr
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 1% | `IsGeneral and RemainingMPPercentage = 100 and SettlementBuildingExists >= grain+1 and SettlementBuildingExists > port` |
-| ending a turn in a settlement | 1% | `IsGeneral and RemainingMPPercentage = 100 and HasResource grain and SettlementBuildingExists > port and Trait NaturalIntelligence >= 3` |
-| ending a turn in a settlement | 2% | `IsGeneral and RemainingMPPercentage = 100 and SettlementBuildingExists >= grain+1 and RandomPercent < 10` |
+| ending a turn in a settlement | 1% | `IsGeneral and RemainingMPPercentage > 90 and SettlementBuildingExists >= grain+1 and SettlementBuildingExists > port` |
+| ending a turn in a settlement | 1% | `IsGeneral and RemainingMPPercentage > 90 and HasResource grain and SettlementBuildingExists > port and Trait NaturalIntelligence >= 3` |
+| ending a turn in a settlement | 2% | `IsGeneral and RemainingMPPercentage > 90 and SettlementBuildingExists >= grain+1 and RandomPercent < 10` |
 | on coming of age | 5% | `Trait CarthageEducation = 1` |
 
 </details>
@@ -1065,8 +1065,8 @@ Acquisition is tied to traits: [Flexible](/Tarnholm/ris-wiki/wiki/traits-f#flexi
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 1% | `Trait GoodTrader >= 1 and RemainingMPPercentage = 100 and SettlementBuildingExists >= grain+1 and SettlementBuildingExists > port` |
-| ending a turn in a settlement | 1% | `Trait Corrupt >= 1 and RemainingMPPercentage = 100 and SettlementBuildingExists > port` |
+| ending a turn in a settlement | 1% | `Trait GoodTrader >= 1 and RemainingMPPercentage > 90 and SettlementBuildingExists >= grain+1 and SettlementBuildingExists > port` |
+| ending a turn in a settlement | 1% | `Trait Corrupt >= 1 and RemainingMPPercentage > 90 and SettlementBuildingExists > port` |
 
 </details>
 
@@ -1199,6 +1199,27 @@ Acquisition is tied to traits: NaturalIntelligence, [Wealthy](/Tarnholm/ris-wiki
 
 ---
 
+### Greek Tutor
+
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/doctor_old.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Wise Mentor](/Tarnholm/ris-wiki/wiki/ancillaries-w#wise-mentor), [Tutor](/Tarnholm/ris-wiki/wiki/ancillaries-t#tutor).
+
+**Effects:** +1 Management
+
+> By Zeus' grammar scroll! This Greek scholar has been tasked with teaching proper Hellenic pronunciation to young Carthaginian nobles. His lectures on Thucydides are frequently interrupted by students asking if the Peloponnesian War could have been won with elephants.
+
+Acquisition is tied to traits: [Ignorant](/Tarnholm/ris-wiki/wiki/traits-i#ignorant), [Wealthy](/Tarnholm/ris-wiki/wiki/traits-w#wealthy).
+
+<details>
+<summary>How it is gained — 1 trigger, on coming of age</summary>
+
+| When | Chance | Conditions |
+|---|---:|---|
+| on coming of age | 25% | `FactionType carthage and FatherTrait Ignorance < 1 and FatherTrait Wealthy > 0` |
+
+</details>
+
+---
+
 ### Grudge Holding Slave
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/slave_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Enslaved Noble](/Tarnholm/ris-wiki/wiki/ancillaries-e#enslaved-noble), [Sex Slave](/Tarnholm/ris-wiki/wiki/ancillaries-s#sex-slave), [Obligation Slave](/Tarnholm/ris-wiki/wiki/ancillaries-o#obligation-slave) · never for 2 of the cultures.
@@ -1220,6 +1241,27 @@ Acquisition is tied to traits: NaturalIntelligence, [Wealthy](/Tarnholm/ris-wiki
 | When | Chance | Conditions |
 |---|---:|---|
 | enslave population | 2% | always |
+
+</details>
+
+---
+
+### Guide
+
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/hooded_figure_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Beggar](/Tarnholm/ris-wiki/wiki/ancillaries-b#beggar), [Herbalist](/Tarnholm/ris-wiki/wiki/ancillaries-h#herbalist).
+
+**Effects:** +1 Subterfuge
+
+> This guide seems to have a map of every alley and dark corner in his mind, being able to easily slip spies through the busiest city streets.
+
+Acquisition is tied to the trait: [Sneaky](/Tarnholm/ris-wiki/wiki/traits-agents#sneaky).
+
+<details>
+<summary>How it is gained — 1 trigger, ending a turn in a settlement</summary>
+
+| When | Chance | Conditions |
+|---|---:|---|
+| ending a turn in a settlement | 1% | `SettlementBuildingExists >= market and RemainingMPPercentage > 90 and Trait GoodSpy > 2 and AgentType = spy` |
 
 </details>
 

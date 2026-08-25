@@ -20,7 +20,7 @@
 | Discipline | normal | |
 | Training | trained | |
 | Men per unit | 6 | `█·········` 0% |
-| Recruitment cost | 4,992 dn | `██████████` 97% |
+| Recruitment cost | 4,959 dn | `██████████` 97% |
 | Upkeep per turn | 75 dn | `█·········` 4% |
 | Turns to recruit | 4 |  |
 

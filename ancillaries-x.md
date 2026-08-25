@@ -46,8 +46,8 @@ Acquisition is tied to traits: [Interested in Military Arts](/Tarnholm/ris-wiki/
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 1% | `Trait Interested_Military > 0 and RemainingMPPercentage = 100 and SettlementBuildingExists >= academy and Attribute Command >= 2 and Trait Scholarly >= 2 and not FactionwideAncillaryExists Anabasis` |
-| ending a turn in a settlement | 1% | `Trait Scholarly > 1 and RemainingMPPercentage = 100 and SettlementBuildingExists >= academy and Attribute Command >= 2 and not FactionwideAncillaryExists Anabasis` |
+| ending a turn in a settlement | 1% | `Trait Interested_Military > 0 and RemainingMPPercentage > 90 and SettlementBuildingExists >= academy and Attribute Command >= 2 and Trait Scholarly >= 2 and not FactionwideAncillaryExists Anabasis` |
+| ending a turn in a settlement | 1% | `Trait Scholarly > 1 and RemainingMPPercentage > 90 and SettlementBuildingExists >= academy and Attribute Command >= 2 and not FactionwideAncillaryExists Anabasis` |
 
 </details>
 
@@ -68,7 +68,7 @@ Acquisition is tied to the trait: [Likes Sciences](/Tarnholm/ris-wiki/wiki/trait
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 1% | `Trait Interested_Sciences > 0 and RemainingMPPercentage = 100 and SettlementBuildingExists >= academy and not FactionwideAncillaryExists Oikonomikos` |
+| ending a turn in a settlement | 1% | `Trait Interested_Sciences > 0 and RemainingMPPercentage > 90 and SettlementBuildingExists >= academy and not FactionwideAncillaryExists Oikonomikos` |
 
 </details>
 
@@ -89,7 +89,7 @@ Acquisition is tied to the trait: [Interested in Military Arts](/Tarnholm/ris-wi
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 1% | `Trait Interested_Military > 0 and RemainingMPPercentage = 100 and SettlementBuildingExists >= scriptorium and not FactionwideAncillaryExists Hippikes` |
+| ending a turn in a settlement | 1% | `Trait Interested_Military > 0 and RemainingMPPercentage > 90 and SettlementBuildingExists >= scriptorium and not FactionwideAncillaryExists Hippikes` |
 
 </details>
 

@@ -10,7 +10,7 @@
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/asta.png" alt="Asta" width="120" height="120" style="vertical-align:middle">
 
-**[Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/iberian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Iberian](/Tarnholm/ris-wiki/wiki/religions-iberian) · **1** settlement · capital **Asta** · **1,500** people · **2** characters · **15** faction units · **431** regional
+**[Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/iberian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Iberian](/Tarnholm/ris-wiki/wiki/religions-iberian) · **1** settlement · capital **Asta** · **6,000** people · **2** characters · **15** faction units · **431** regional
 
 </div>
 
@@ -22,16 +22,16 @@
 
 ## Starting settlements
 
-Asta begins with **1 settlement** and **1,500** people.
+Asta begins with **1 settlement** and **6,000** people.
 
 | Settlement | Region | Size | Population | Already built |
 |---|---|---|---:|---|
-| [Asta](/Tarnholm/ris-wiki/wiki/settlements-Asta) **(capital)** | [Hasta](/Tarnholm/ris-wiki/wiki/regions-Hasta) | city | 1,500 | 15 buildings |
+| [Asta](/Tarnholm/ris-wiki/wiki/settlements-Asta) **(capital)** | [Hasta](/Tarnholm/ris-wiki/wiki/regions-Hasta) | city | 6,000 | 15 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Asta](/Tarnholm/ris-wiki/wiki/settlements-Asta), in [Hasta](/Tarnholm/ris-wiki/wiki/regions-Hasta)** — [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Small Stone Wall](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Sewers (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Tannery (Urban)](/Tarnholm/ris-wiki/wiki/buildings-hides_industry), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Paved Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Enclosures (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-sedentary_animal_husbandry), [Vineyard (Rural)](/Tarnholm/ris-wiki/wiki/buildings-wine_industry), [Magistrates' Court (Civic)](/Tarnholm/ris-wiki/wiki/buildings-justice_court), [Salt Refiner (Industry)](/Tarnholm/ris-wiki/wiki/buildings-salt_production), [Temple](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Asta](/Tarnholm/ris-wiki/wiki/settlements-Asta), in [Hasta](/Tarnholm/ris-wiki/wiki/regions-Hasta)** — [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Small Stone Wall](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Sewers (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Paved Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Enclosures (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-sedentary_animal_husbandry), [Magistrates' Court (Civic)](/Tarnholm/ris-wiki/wiki/buildings-justice_court), [Temple](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Salt Refiner (Industry)](/Tarnholm/ris-wiki/wiki/buildings-salt_production), [Tannery (Urban)](/Tarnholm/ris-wiki/wiki/buildings-hides_industry), [Vineyard (Rural)](/Tarnholm/ris-wiki/wiki/buildings-wine_industry)
 
 </details>
 

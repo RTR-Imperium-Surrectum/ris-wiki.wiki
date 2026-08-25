@@ -4,24 +4,24 @@
 
 <a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/sabaean_infantry_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/sabaean_infantry.png" alt="Sabaean Infantry unit card" width="164" align="right"></a>
 
-**Class:** heavy · **Category:** infantry · **Men per unit:** 40
+**Class:** light · **Category:** infantry · **Men per unit:** 40
 
 ## Stats
 
 | | | Rank in roster |
 |---|---:|---|
-| Attack | 12 | `█████·····` 54% |
-| Charge bonus | 21 | `████████··` 75% |
+| Attack | 9 | `█·········` 14% |
+| Charge bonus | 20 | `███████···` 74% |
 | Weapon | axe | |
-| Armour | 8 | `█████·····` 47% |
-| Defence skill | 20 | `█████·····` 49% |
-| Shield | 5 | `██████····` 57% |
+| Armour | 7 | `████······` 42% |
+| Defence skill | 20 | `█████·····` 48% |
+| Shield | 5 | `██████····` 58% |
 | Morale | 12 | `██████····` 58% |
 | Discipline | normal | |
 | Training | untrained | |
 | Men per unit | 40 | `████······` 36% |
-| Recruitment cost | 1,818 dn | `████······` 40% |
-| Upkeep per turn | 665 dn | `██████····` 58% |
+| Recruitment cost | 1,770 dn | `████······` 37% |
+| Upkeep per turn | 648 dn | `██████····` 56% |
 | Turns to recruit | 3 |  |
 
 

@@ -10,7 +10,7 @@
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/tyragetae.png" alt="Tyragetae" width="120" height="120" style="vertical-align:middle">
 
-**[Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/thracian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Thracian](/Tarnholm/ris-wiki/wiki/religions-thracian) · **1** settlement · capital **Tyragetaike Kome** · **850** people · **2** characters · **14** faction units · **439** regional
+**[Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/thracian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Thracian](/Tarnholm/ris-wiki/wiki/religions-thracian) · **1** settlement · capital **Tyragetaike Kome** · **2,300** people · **2** characters · **14** faction units · **439** regional
 
 </div>
 
@@ -22,16 +22,16 @@
 
 ## Starting settlements
 
-Tyragetae begins with **1 settlement** and **850** people.
+Tyragetae begins with **1 settlement** and **2,300** people.
 
 | Settlement | Region | Size | Population | Already built |
 |---|---|---|---:|---|
-| [Tyragetaike Kome](/Tarnholm/ris-wiki/wiki/settlements-Tyragetaike_Kome) **(capital)** | [Tyragetia](/Tarnholm/ris-wiki/wiki/regions-Tyragetia) | large town | 850 | 11 buildings |
+| [Tyragetaike Kome](/Tarnholm/ris-wiki/wiki/settlements-Tyragetaike_Kome) **(capital)** | [Tyragetia](/Tarnholm/ris-wiki/wiki/regions-Tyragetia) | large town | 2,300 | 11 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Tyragetaike Kome](/Tarnholm/ris-wiki/wiki/settlements-Tyragetaike_Kome), in [Tyragetia](/Tarnholm/ris-wiki/wiki/regions-Tyragetia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Horse Trainer (Rural)](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Open Field Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-sedentary_animal_husbandry), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Tyragetaike Kome](/Tarnholm/ris-wiki/wiki/settlements-Tyragetaike_Kome), in [Tyragetia](/Tarnholm/ris-wiki/wiki/regions-Tyragetia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Contour Furrows (Crops)](/Tarnholm/ris-wiki/wiki/buildings-rainfed_farming), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Horse Trainer (Rural)](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer)
 
 </details>
 

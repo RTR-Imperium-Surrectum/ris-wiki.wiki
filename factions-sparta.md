@@ -10,7 +10,7 @@
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/sparta.png" alt="Sparta" width="120" height="120" style="vertical-align:middle">
 
-**[Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/dorian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Dorian](/Tarnholm/ris-wiki/wiki/religions-dorian) · **3** settlements · capital **Sparta** · **6,700** people · **5** characters · **16** faction units · **439** regional
+**[Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/dorian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Dorian](/Tarnholm/ris-wiki/wiki/religions-dorian) · **3** settlements · capital **Sparta** · **8,800** people · **5** characters · **16** faction units · **439** regional
 
 </div>
 
@@ -32,22 +32,22 @@
 
 ## Starting settlements
 
-Sparta begins with **3 settlements** and **6,700** people.
+Sparta begins with **3 settlements** and **8,800** people.
 
 | Settlement | Region | Size | Population | Already built |
 |---|---|---|---:|---|
-| [Sparta](/Tarnholm/ris-wiki/wiki/settlements-Sparta) **(capital)** | [Lakonia](/Tarnholm/ris-wiki/wiki/regions-Lakonia) | large town | 3,500 | 11 buildings |
-| [Gytheion](/Tarnholm/ris-wiki/wiki/settlements-Gytheion) | [Lakonikos Kolpos](/Tarnholm/ris-wiki/wiki/regions-Lakonikos_Kolpos) | town | 1,800 | 4 buildings |
-| [Kythera](/Tarnholm/ris-wiki/wiki/settlements-Kythera) | [Kythera](/Tarnholm/ris-wiki/wiki/regions-Kythera) | town | 1,400 | 4 buildings |
+| [Sparta](/Tarnholm/ris-wiki/wiki/settlements-Sparta) **(capital)** | [Lakonia](/Tarnholm/ris-wiki/wiki/regions-Lakonia) | large town | 4,200 | 11 buildings |
+| [Gytheion](/Tarnholm/ris-wiki/wiki/settlements-Gytheion) | [Lakonikos Kolpos](/Tarnholm/ris-wiki/wiki/regions-Lakonikos_Kolpos) | town | 2,900 | 5 buildings |
+| [Kythera](/Tarnholm/ris-wiki/wiki/settlements-Kythera) | [Kythera](/Tarnholm/ris-wiki/wiki/regions-Kythera) | town | 1,700 | 5 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Sparta](/Tarnholm/ris-wiki/wiki/settlements-Sparta), in [Lakonia](/Tarnholm/ris-wiki/wiki/regions-Lakonia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Grape Orchards (Rural)](/Tarnholm/ris-wiki/wiki/buildings-wine_industry), [Irrigation Ditches (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Marble Pit (Industry)](/Tarnholm/ris-wiki/wiki/buildings-marble_production), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Sparta](/Tarnholm/ris-wiki/wiki/settlements-Sparta), in [Lakonia](/Tarnholm/ris-wiki/wiki/regions-Lakonia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Irrigation Ditches (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Marble Pit (Industry)](/Tarnholm/ris-wiki/wiki/buildings-marble_production), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Grape Orchards (Rural)](/Tarnholm/ris-wiki/wiki/buildings-wine_industry)
 
-**[Gytheion](/Tarnholm/ris-wiki/wiki/settlements-Gytheion), in [Lakonikos Kolpos](/Tarnholm/ris-wiki/wiki/regions-Lakonikos_Kolpos)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings)
+**[Gytheion](/Tarnholm/ris-wiki/wiki/settlements-Gytheion), in [Lakonikos Kolpos](/Tarnholm/ris-wiki/wiki/regions-Lakonikos_Kolpos)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings)
 
-**[Kythera](/Tarnholm/ris-wiki/wiki/settlements-Kythera)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Direct Rule, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings)
+**[Kythera](/Tarnholm/ris-wiki/wiki/settlements-Kythera)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Direct Rule, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings)
 
 </details>
 

@@ -6,32 +6,32 @@
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building. The mod already names it as one.
 
-**Class:** missile · **Category:** cavalry
+**Class:** light · **Category:** cavalry
 
 ## Stats
 
 | | | Rank in roster |
 |---|---:|---|
-| Attack | 10 | `███·······` 27% |
+| Attack | 12 | `██████····` 55% |
 | Charge bonus | 22 | `████████··` 77% |
 | Weapon | spear | |
 | Armour | 2 | `█·········` 13% |
-| Defence skill | 15 | `██········` 24% |
+| Defence skill | 18 | `████······` 38% |
 | Shield | 2 | `███·······` 26% |
 | Morale | 11 | `████······` 40% |
 | Discipline | normal | |
 | Training | highly_trained | |
-| Recruitment cost | 2,475 dn | `███████···` 70% |
-| Upkeep per turn | 664 dn | `██████····` 58% |
+| Recruitment cost | 2,688 dn | `████████··` 77% |
+| Upkeep per turn | 721 dn | `███████···` 70% |
 | Turns to recruit | 2 |  |
 
 
-**In battle:** Can form Cantabrian circle · Very good stamina
+**In battle:** Very good stamina
 
 <details>
-<summary>The full attribute list, as the unit file writes it (5)</summary>
+<summary>The full attribute list, as the unit file writes it (4)</summary>
 
-`sea_faring`, `hide_forest`, `cantabrian_circle`, `mercenary_unit`, `very_hardy`
+`sea_faring`, `hide_forest`, `mercenary_unit`, `very_hardy`
 
 The names above are the game's own wording for these flags. A flag the mod's text never
 puts into words is left as the file writes it rather than given a meaning it never states.

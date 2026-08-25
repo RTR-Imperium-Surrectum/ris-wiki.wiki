@@ -1,25 +1,25 @@
-# Legio IIII Parthica
+# Karian Thureophoroi
 
 [← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-**Class:** heavy · **Category:** infantry
+**Class:** light · **Category:** infantry
 
 ## Stats
 
 | | | Rank in roster |
 |---|---:|---|
-| Attack | 14 | `███████···` 73% |
-| Charge bonus | 12 | `████······` 43% |
+| Attack | 13 | `██████····` 64% |
+| Charge bonus | 10 | `████······` 36% |
 | Weapon | spear | |
-| Armour | 12 | `███████···` 71% |
-| Defence skill | 20 | `█████·····` 49% |
-| Shield | 7 | `█████████·` 92% |
-| Morale | 13 | `███████···` 71% |
+| Armour | 7 | `████······` 42% |
+| Defence skill | 18 | `████······` 38% |
+| Shield | 5 | `██████····` 58% |
+| Morale | 11 | `████······` 40% |
 | Discipline | normal | |
-| Training | highly_trained | |
-| Recruitment cost | 1,601 dn | `██········` 23% |
-| Upkeep per turn | 586 dn | `████······` 37% |
-| Turns to recruit | 16 |  |
+| Training | trained | |
+| Recruitment cost | 1,644 dn | `███·······` 29% |
+| Upkeep per turn | 602 dn | `████······` 44% |
+| Turns to recruit | 2 |  |
 
 
 **In battle:** Can sap · Very good stamina
@@ -38,6 +38,8 @@ puts into words is left as the file writes it rather than given a meaning it nev
 
 _No recruitment route for this unit was found in the building files._
 
-> This unit has no written description in the mod yet.
+## Description
+
+Thureophoroi, but Karian.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

@@ -10,7 +10,7 @@
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/mauri.png" alt="Mauri" width="120" height="120" style="vertical-align:middle">
 
-**[Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/libyan.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Libyan](/Tarnholm/ris-wiki/wiki/religions-libyan) · **1** settlement · capital **Volubilis** · **4,500** people · **2** characters · **12** faction units · **432** regional
+**[Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/libyan.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Libyan](/Tarnholm/ris-wiki/wiki/religions-libyan) · **1** settlement · capital **Volubilis** · **5,800** people · **2** characters · **12** faction units · **432** regional
 
 </div>
 
@@ -22,16 +22,16 @@
 
 ## Starting settlements
 
-Mauri begins with **1 settlement** and **4,500** people.
+Mauri begins with **1 settlement** and **5,800** people.
 
 | Settlement | Region | Size | Population | Already built |
 |---|---|---|---:|---|
-| [Volubilis](/Tarnholm/ris-wiki/wiki/settlements-Volubilis) **(capital)** | [Mauretania](/Tarnholm/ris-wiki/wiki/regions-Mauretania) | large town | 4,500 | 12 buildings |
+| [Volubilis](/Tarnholm/ris-wiki/wiki/settlements-Volubilis) **(capital)** | [Mauretania](/Tarnholm/ris-wiki/wiki/regions-Mauretania) | large town | 5,800 | 12 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Volubilis](/Tarnholm/ris-wiki/wiki/settlements-Volubilis), in [Mauretania](/Tarnholm/ris-wiki/wiki/regions-Mauretania)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Hunting Grounds (Rural)](/Tarnholm/ris-wiki/wiki/buildings-hunters), [Irrigation Ditches (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Volubilis](/Tarnholm/ris-wiki/wiki/settlements-Volubilis), in [Mauretania](/Tarnholm/ris-wiki/wiki/regions-Mauretania)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Basin Irrigation (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Hunting Grounds (Rural)](/Tarnholm/ris-wiki/wiki/buildings-hunters)
 
 </details>
 

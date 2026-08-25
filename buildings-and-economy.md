@@ -5,7 +5,7 @@
 | | Vanilla | RIS | Change | |
 |---|---:|---:|---:|---:|
 | Building chains | 39 | 82 | +43 | 2.1x |
-| Building levels (total) | 157 | 156 | -1 | 0.99x |
+| Building levels (total) | 157 | 155 | -2 | 0.99x |
 
 ## What this means to play
 

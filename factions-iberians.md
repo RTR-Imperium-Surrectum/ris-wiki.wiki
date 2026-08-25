@@ -10,7 +10,7 @@
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/iberians.png" alt="Iberians" width="120" height="120" style="vertical-align:middle">
 
-**[Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/armenian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Armenian](/Tarnholm/ris-wiki/wiki/religions-armenian) · **2** settlements · capital **Harmozike-Seusamora** · **3,600** people · **2** characters · **17** faction units · **429** regional
+**[Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/caucasian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Caucasian](/Tarnholm/ris-wiki/wiki/religions-caucasian) · **2** settlements · capital **Harmozike-Seusamora** · **4,600** people · **2** characters · **17** faction units · **429** regional
 
 </div>
 
@@ -22,19 +22,19 @@
 
 ## Starting settlements
 
-Iberians begins with **2 settlements** and **3,600** people.
+Iberians begins with **2 settlements** and **4,600** people.
 
 | Settlement | Region | Size | Population | Already built |
 |---|---|---|---:|---|
-| [Harmozike-Seusamora](/Tarnholm/ris-wiki/wiki/settlements-Harmozike-Seusamora) **(capital)** | [Iberia](/Tarnholm/ris-wiki/wiki/regions-Iberia) | large town | 2,100 | 10 buildings |
-| [Iberopolis](/Tarnholm/ris-wiki/wiki/settlements-Iberopolis) | [Hesperos Iberia](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Iberia) | town | 1,500 | 3 buildings |
+| [Harmozike-Seusamora](/Tarnholm/ris-wiki/wiki/settlements-Harmozike-Seusamora) **(capital)** | [Iberia](/Tarnholm/ris-wiki/wiki/regions-Iberia) | large town | 2,600 | 10 buildings |
+| [Iberopolis](/Tarnholm/ris-wiki/wiki/settlements-Iberopolis) | [Hesperos Iberia](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Iberia) | town | 2,000 | 4 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Harmozike-Seusamora](/Tarnholm/ris-wiki/wiki/settlements-Harmozike-Seusamora), in [Iberia](/Tarnholm/ris-wiki/wiki/regions-Iberia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Slope Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Harmozike-Seusamora](/Tarnholm/ris-wiki/wiki/settlements-Harmozike-Seusamora), in [Iberia](/Tarnholm/ris-wiki/wiki/regions-Iberia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Highland Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
 
-**[Iberopolis](/Tarnholm/ris-wiki/wiki/settlements-Iberopolis), in [Hesperos Iberia](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Iberia)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region)
+**[Iberopolis](/Tarnholm/ris-wiki/wiki/settlements-Iberopolis), in [Hesperos Iberia](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Iberia)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Grape Orchards (Rural)](/Tarnholm/ris-wiki/wiki/buildings-wine_industry)
 
 </details>
 

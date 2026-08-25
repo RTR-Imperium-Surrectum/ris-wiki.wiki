@@ -10,7 +10,7 @@
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/heniochi.png" alt="Heniochi" width="120" height="120" style="vertical-align:middle">
 
-**[Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/armenian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Armenian](/Tarnholm/ris-wiki/wiki/religions-armenian) · **1** settlement · capital **Heniochon Kome** · **1,000** people · **2** characters · **17** faction units · **439** regional
+**[Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/caucasian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Caucasian](/Tarnholm/ris-wiki/wiki/religions-caucasian) · **1** settlement · capital **Heniochon Kome** · **2,500** people · **2** characters · **17** faction units · **439** regional
 
 </div>
 
@@ -22,16 +22,16 @@
 
 ## Starting settlements
 
-Heniochi begins with **1 settlement** and **1,000** people.
+Heniochi begins with **1 settlement** and **2,500** people.
 
 | Settlement | Region | Size | Population | Already built |
 |---|---|---|---:|---|
-| [Heniochon Kome](/Tarnholm/ris-wiki/wiki/settlements-Heniochon_Kome) **(capital)** | [Heniochia](/Tarnholm/ris-wiki/wiki/regions-Heniochia) | large town | 1,000 | 11 buildings |
+| [Heniochon Kome](/Tarnholm/ris-wiki/wiki/settlements-Heniochon_Kome) **(capital)** | [Heniochia](/Tarnholm/ris-wiki/wiki/regions-Heniochia) | large town | 2,500 | 10 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Heniochon Kome](/Tarnholm/ris-wiki/wiki/settlements-Heniochon_Kome), in [Heniochia](/Tarnholm/ris-wiki/wiki/regions-Heniochia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Slope Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Lumber Camp (Rural)](/Tarnholm/ris-wiki/wiki/buildings-timber_industry), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings)
+**[Heniochon Kome](/Tarnholm/ris-wiki/wiki/settlements-Heniochon_Kome), in [Heniochia](/Tarnholm/ris-wiki/wiki/regions-Heniochia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Slope Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Lumber Camp (Rural)](/Tarnholm/ris-wiki/wiki/buildings-timber_industry)
 
 </details>
 

@@ -10,7 +10,7 @@
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/volcae_gallia.png" alt="Volcae (Gaul)" width="120" height="120" style="vertical-align:middle">
 
-**[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) · **2** settlements · capital **Nemausus** · **10,700** people · **2** characters · **19** faction units · **429** regional
+**[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) · **2** settlements · capital **Nemausus** · **10,200** people · **2** characters · **19** faction units · **429** regional
 
 </div>
 
@@ -22,19 +22,19 @@
 
 ## Starting settlements
 
-Volcae (Gaul) begins with **2 settlements** and **10,700** people.
+Volcae (Gaul) begins with **2 settlements** and **10,200** people.
 
 | Settlement | Region | Size | Population | Already built |
 |---|---|---|---:|---|
-| [Nemausus](/Tarnholm/ris-wiki/wiki/settlements-Nemausus) **(capital)** | [Arecomicia](/Tarnholm/ris-wiki/wiki/regions-Arecomicia) | city | 6,800 | 13 buildings |
-| [Tolosa](/Tarnholm/ris-wiki/wiki/settlements-Tolosa) | [Tectosagia](/Tarnholm/ris-wiki/wiki/regions-Tectosagia) | large town | 3,900 | 12 buildings |
+| [Nemausus](/Tarnholm/ris-wiki/wiki/settlements-Nemausus) **(capital)** | [Arecomicia](/Tarnholm/ris-wiki/wiki/regions-Arecomicia) | city | 6,000 | 13 buildings |
+| [Tolosa](/Tarnholm/ris-wiki/wiki/settlements-Tolosa) | [Tectosagia](/Tarnholm/ris-wiki/wiki/regions-Tectosagia) | large town | 4,200 | 12 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Nemausus](/Tarnholm/ris-wiki/wiki/settlements-Nemausus), in [Arecomicia](/Tarnholm/ris-wiki/wiki/regions-Arecomicia)** — [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Small Stone Wall](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Paved Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Canal Network (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shipwright](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Weavery (Urban)](/Tarnholm/ris-wiki/wiki/buildings-textiles_production), [Vineyard (Rural)](/Tarnholm/ris-wiki/wiki/buildings-wine_industry), [Blacksmith (Industry)](/Tarnholm/ris-wiki/wiki/buildings-smith), [Temple](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Nemausus](/Tarnholm/ris-wiki/wiki/settlements-Nemausus), in [Arecomicia](/Tarnholm/ris-wiki/wiki/regions-Arecomicia)** — [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Small Stone Wall](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Paved Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shipwright](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Enclosures (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-sedentary_animal_husbandry), [Temple](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Blacksmith (Industry)](/Tarnholm/ris-wiki/wiki/buildings-smith), [Textile Factory (Urban)](/Tarnholm/ris-wiki/wiki/buildings-textiles_production), [Vineyard (Rural)](/Tarnholm/ris-wiki/wiki/buildings-wine_industry)
 
-**[Tolosa](/Tarnholm/ris-wiki/wiki/settlements-Tolosa), in [Tectosagia](/Tarnholm/ris-wiki/wiki/regions-Tectosagia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), [Small Granary (Food trade)](/Tarnholm/ris-wiki/wiki/buildings-food_storage), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Basin Irrigation (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Training Grounds](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Grape Orchards (Rural)](/Tarnholm/ris-wiki/wiki/buildings-wine_industry), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Tolosa](/Tarnholm/ris-wiki/wiki/settlements-Tolosa), in [Tectosagia](/Tarnholm/ris-wiki/wiki/regions-Tectosagia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), [Small Granary (Food trade)](/Tarnholm/ris-wiki/wiki/buildings-food_storage), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Training Grounds](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Contour Furrows (Crops)](/Tarnholm/ris-wiki/wiki/buildings-rainfed_farming), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Grape Orchards (Rural)](/Tarnholm/ris-wiki/wiki/buildings-wine_industry)
 
 </details>
 

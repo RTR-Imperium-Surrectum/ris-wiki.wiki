@@ -10,7 +10,7 @@
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/delmatae.png" alt="Delmatae" width="120" height="120" style="vertical-align:middle">
 
-**[Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/delmato_pannonian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Delmato-Pannonian](/Tarnholm/ris-wiki/wiki/religions-delmato_pannonian) · **2** settlements · capital **Delmium** · **4,000** people · **3** characters · **15** faction units · **430** regional
+**[Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/delmato_pannonian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Delmato-Pannonian](/Tarnholm/ris-wiki/wiki/religions-delmato_pannonian) · **2** settlements · capital **Delmium** · **4,900** people · **3** characters · **15** faction units · **430** regional
 
 </div>
 
@@ -22,17 +22,17 @@
 
 ## Starting settlements
 
-Delmatae begins with **2 settlements** and **4,000** people.
+Delmatae begins with **2 settlements** and **4,900** people.
 
 | Settlement | Region | Size | Population | Already built |
 |---|---|---|---:|---|
-| [Delmium](/Tarnholm/ris-wiki/wiki/settlements-Delmium) **(capital)** | [Delmatia](/Tarnholm/ris-wiki/wiki/regions-Delmatia) | large town | 2,700 | 10 buildings |
-| [Promona](/Tarnholm/ris-wiki/wiki/settlements-Promona) | [Ditionia](/Tarnholm/ris-wiki/wiki/regions-Ditionia) | town | 1,300 | 4 buildings |
+| [Delmium](/Tarnholm/ris-wiki/wiki/settlements-Delmium) **(capital)** | [Delmatia](/Tarnholm/ris-wiki/wiki/regions-Delmatia) | large town | 3,100 | 10 buildings |
+| [Promona](/Tarnholm/ris-wiki/wiki/settlements-Promona) | [Ditionia](/Tarnholm/ris-wiki/wiki/regions-Ditionia) | town | 1,800 | 4 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Delmium](/Tarnholm/ris-wiki/wiki/settlements-Delmium), in [Delmatia](/Tarnholm/ris-wiki/wiki/regions-Delmatia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Highland Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Stone Quarry (Industry)](/Tarnholm/ris-wiki/wiki/buildings-stone_quarry), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Delmium](/Tarnholm/ris-wiki/wiki/settlements-Delmium), in [Delmatia](/Tarnholm/ris-wiki/wiki/regions-Delmatia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Highland Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Stone Quarry (Industry)](/Tarnholm/ris-wiki/wiki/buildings-stone_quarry), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Weavery (Urban)](/Tarnholm/ris-wiki/wiki/buildings-textiles_production)
 
 **[Promona](/Tarnholm/ris-wiki/wiki/settlements-Promona), in [Ditionia](/Tarnholm/ris-wiki/wiki/regions-Ditionia)** — [Small Colony](/Tarnholm/ris-wiki/wiki/buildings-colony), [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Direct Rule, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region)
 

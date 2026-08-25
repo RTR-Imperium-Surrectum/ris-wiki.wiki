@@ -10,7 +10,7 @@
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/cabyle.png" alt="Cabyle" width="120" height="120" style="vertical-align:middle">
 
-**[Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/thracian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Thracian](/Tarnholm/ris-wiki/wiki/religions-thracian) · **1** settlement · capital **Kabyle** · **2,500** people · **2** characters · **17** faction units · **429** regional
+**[Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/thracian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Thracian](/Tarnholm/ris-wiki/wiki/religions-thracian) · **1** settlement · capital **Kabyle** · **3,300** people · **2** characters · **17** faction units · **429** regional
 
 </div>
 
@@ -22,11 +22,11 @@
 
 ## Starting settlements
 
-Cabyle begins with **1 settlement** and **2,500** people.
+Cabyle begins with **1 settlement** and **3,300** people.
 
 | Settlement | Region | Size | Population | Already built |
 |---|---|---|---:|---|
-| [Kabyle](/Tarnholm/ris-wiki/wiki/settlements-Kabyle) **(capital)** | [Kabylia](/Tarnholm/ris-wiki/wiki/regions-Kabylia) | large town | 2,500 | 10 buildings |
+| [Kabyle](/Tarnholm/ris-wiki/wiki/settlements-Kabyle) **(capital)** | [Kabylia](/Tarnholm/ris-wiki/wiki/regions-Kabylia) | large town | 3,300 | 10 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>

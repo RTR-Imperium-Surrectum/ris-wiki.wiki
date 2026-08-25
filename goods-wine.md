@@ -10,7 +10,7 @@
 |---|---|
 | Subtype | **Ordinary trade good** — no special engine handling; it works through trade and through what the mod conditions on it. |
 | Tier | **3** |
-| Trade value | **1** |
+| Trade value | **2** |
 | Groups | [agricultural goods](/Tarnholm/ris-wiki/wiki/trade-goods#agricultural-goods), [fun](/Tarnholm/ris-wiki/wiki/trade-goods#fun) |
 
 ## What it does
@@ -29,10 +29,10 @@ The mod calls this good `wine` internally; that is the word the conditions on th
 
 ## Where it is found
 
-**172** markers on the map, 310 in total quantity, across **172** regions.
+**173** markers on the map, 313 in total quantity, across **173** regions.
 
 <details>
-<summary>Who holds those regions at the campaign start (66 factions)</summary>
+<summary>Who holds those regions at the campaign start (67 factions)</summary>
 
 | Faction | Regions |
 |---|---:|
@@ -80,6 +80,7 @@ The mod calls this good `wine` internally; that is the word the conditions on th
 | [Histri](/Tarnholm/ris-wiki/wiki/factions-histri) | 1 |
 | [Iberians](/Tarnholm/ris-wiki/wiki/factions-iberians) | 1 |
 | [Ilici](/Tarnholm/ris-wiki/wiki/factions-ilici) | 1 |
+| [Issa](/Tarnholm/ris-wiki/wiki/factions-issa) | 1 |
 | [Kydonia](/Tarnholm/ris-wiki/wiki/factions-kydonia) | 1 |
 | [Liburni](/Tarnholm/ris-wiki/wiki/factions-liburni) | 1 |
 | [Lucanians](/Tarnholm/ris-wiki/wiki/factions-lucanians) | 1 |
@@ -106,7 +107,7 @@ The mod calls this good `wine` internally; that is the word the conditions on th
 </details>
 
 <details>
-<summary>Every region that has it (172)</summary>
+<summary>Every region that has it (173)</summary>
 
 | Region | Amount | Held at the campaign start by |
 |---|---:|---|
@@ -124,6 +125,7 @@ The mod calls this good `wine` internally; that is the word the conditions on th
 | [Dorian Chersonesos](/Tarnholm/ris-wiki/wiki/regions-Dorian_Chersonesos) | 3 | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) |
 | [Gynaikopolites Nomos](/Tarnholm/ris-wiki/wiki/regions-Gynaikopolites_Nomos) | 3 | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) |
 | [Hellenike Mariandynia](/Tarnholm/ris-wiki/wiki/regions-Hellenike_Mariandynia) | 3 | [Heraclea Pontica](/Tarnholm/ris-wiki/wiki/factions-heraclea_pontica) |
+| [Issa](/Tarnholm/ris-wiki/wiki/regions-Issa) | 3 | [Issa](/Tarnholm/ris-wiki/wiki/factions-issa) |
 | [Kos](/Tarnholm/ris-wiki/wiki/regions-Kos) | 3 | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) |
 | [Lazia](/Tarnholm/ris-wiki/wiki/regions-Lazia) | 3 | Rebels |
 | [Leuke Akte](/Tarnholm/ris-wiki/wiki/regions-Leuke_Akte) | 3 | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) |

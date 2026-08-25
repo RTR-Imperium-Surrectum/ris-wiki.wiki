@@ -10,7 +10,7 @@
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/quadi.png" alt="Quadi" width="120" height="120" style="vertical-align:middle">
 
-**[Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/germanic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Germanic](/Tarnholm/ris-wiki/wiki/religions-germanic) · **1** settlement · capital **Redintuinum** · **1,450** people · **2** characters · **17** faction units · **438** regional
+**[Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/germanic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Germanic](/Tarnholm/ris-wiki/wiki/religions-germanic) · **1** settlement · capital **Redintuinum** · **2,500** people · **2** characters · **17** faction units · **438** regional
 
 </div>
 
@@ -22,16 +22,16 @@
 
 ## Starting settlements
 
-Quadi begins with **1 settlement** and **1,450** people.
+Quadi begins with **1 settlement** and **2,500** people.
 
 | Settlement | Region | Size | Population | Already built |
 |---|---|---|---:|---|
-| [Redintuinum](/Tarnholm/ris-wiki/wiki/settlements-Redintuinum) **(capital)** | [Quadia Vetus](/Tarnholm/ris-wiki/wiki/regions-Quadia_Vetus) | large town | 1,450 | 10 buildings |
+| [Redintuinum](/Tarnholm/ris-wiki/wiki/settlements-Redintuinum) **(capital)** | [Quadia Vetus](/Tarnholm/ris-wiki/wiki/regions-Quadia_Vetus) | large town | 2,500 | 9 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Redintuinum](/Tarnholm/ris-wiki/wiki/settlements-Redintuinum), in [Quadia Vetus](/Tarnholm/ris-wiki/wiki/regions-Quadia_Vetus)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Slope Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Redintuinum](/Tarnholm/ris-wiki/wiki/settlements-Redintuinum), in [Quadia Vetus](/Tarnholm/ris-wiki/wiki/regions-Quadia_Vetus)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Slope Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
 
 </details>
 

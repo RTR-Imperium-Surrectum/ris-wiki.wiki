@@ -10,7 +10,7 @@
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/saka.png" alt="Saka" width="120" height="120" style="vertical-align:middle">
 
-**[Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/scythian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Scythian](/Tarnholm/ris-wiki/wiki/religions-scythian) · **2** settlements · capital **Sakon Taphai** · **4,450** people · **4** characters · **10** faction units · **436** regional
+**[Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/scythian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Scythian](/Tarnholm/ris-wiki/wiki/religions-scythian) · **2** settlements · capital **Sakon Taphai** · **5,500** people · **4** characters · **10** faction units · **436** regional
 
 </div>
 
@@ -34,19 +34,19 @@
 
 ## Starting settlements
 
-Saka begins with **2 settlements** and **4,450** people.
+Saka begins with **2 settlements** and **5,500** people.
 
 | Settlement | Region | Size | Population | Already built |
 |---|---|---|---:|---|
-| [Sakon Taphai](/Tarnholm/ris-wiki/wiki/settlements-Sakon_Taphai) **(capital)** | [Sakaia](/Tarnholm/ris-wiki/wiki/regions-Sakaia) | large town | 2,750 | 11 buildings |
-| [Sakaraulon Taphai](/Tarnholm/ris-wiki/wiki/settlements-Sakaraulon_Taphai) | [Sakaraulia](/Tarnholm/ris-wiki/wiki/regions-Sakaraulia) | town | 1,700 | 3 buildings |
+| [Sakon Taphai](/Tarnholm/ris-wiki/wiki/settlements-Sakon_Taphai) **(capital)** | [Sakaia](/Tarnholm/ris-wiki/wiki/regions-Sakaia) | large town | 3,100 | 10 buildings |
+| [Sakaraulon Taphai](/Tarnholm/ris-wiki/wiki/settlements-Sakaraulon_Taphai) | [Sakaraulia](/Tarnholm/ris-wiki/wiki/regions-Sakaraulia) | town | 2,400 | 6 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Sakon Taphai](/Tarnholm/ris-wiki/wiki/settlements-Sakon_Taphai), in [Sakaia](/Tarnholm/ris-wiki/wiki/regions-Sakaia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Hemp Farm (Rural)](/Tarnholm/ris-wiki/wiki/buildings-hemp_cultivation), [Slope Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Sakon Taphai](/Tarnholm/ris-wiki/wiki/settlements-Sakon_Taphai), in [Sakaia](/Tarnholm/ris-wiki/wiki/regions-Sakaia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Slope Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Hemp Farm (Rural)](/Tarnholm/ris-wiki/wiki/buildings-hemp_cultivation)
 
-**[Sakaraulon Taphai](/Tarnholm/ris-wiki/wiki/settlements-Sakaraulon_Taphai), in [Sakaraulia](/Tarnholm/ris-wiki/wiki/regions-Sakaraulia)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region)
+**[Sakaraulon Taphai](/Tarnholm/ris-wiki/wiki/settlements-Sakaraulon_Taphai), in [Sakaraulia](/Tarnholm/ris-wiki/wiki/regions-Sakaraulia)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Nomad Communal Herding (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-nomadic_pastoralism), [Horse Trainer (Rural)](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer)
 
 </details>
 

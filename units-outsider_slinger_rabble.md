@@ -11,26 +11,26 @@
 | | | Rank in roster |
 |---|---:|---|
 | Attack | 5 | `█·········` 0% |
-| Charge bonus | 2 | `█·········` 8% |
+| Charge bonus | 0 | `█·········` 0% |
 | Weapon | none | |
 | Armour | 1 | `█·········` 0% |
-| Defence skill | 10 | `█·········` 4% |
+| Defence skill | 9 | `█·········` 3% |
 | Shield | 0 | `█·········` 0% |
-| Morale | 4 | `█·········` 0% |
+| Morale | 5 | `█·········` 4% |
 | Discipline | low | |
 | Training | untrained | |
 | Men per unit | 40 | `████······` 36% |
-| Recruitment cost | 1,182 dn | `█·········` 6% |
-| Upkeep per turn | 433 dn | `█·········` 14% |
+| Recruitment cost | 914 dn | `█·········` 3% |
+| Upkeep per turn | 335 dn | `█·········` 11% |
 | Turns to recruit | 2 |  |
 
 
-**In battle:** Can swim · Can hide in long grass · Very good stamina
+**In battle:** Can hide in long grass · Very good stamina
 
 <details>
-<summary>The full attribute list, as the unit file writes it (5)</summary>
+<summary>The full attribute list, as the unit file writes it (4)</summary>
 
-`sea_faring`, `can_swim`, `hide_forest`, `hide_long_grass`, `very_hardy`
+`sea_faring`, `hide_forest`, `hide_long_grass`, `very_hardy`
 
 The names above are the game's own wording for these flags. A flag the mod's text never
 puts into words is left as the file writes it rather than given a meaning it never states.
@@ -39,9 +39,9 @@ puts into words is left as the file writes it rather than given a meaning it nev
 
 ## Who can recruit it
 
-A core roster unit for 13 factions, each able to raise it anywhere they hold the right building:
+A core roster unit for 14 factions, each able to raise it anywhere they hold the right building:
 
-[Bastarnae](/Tarnholm/ris-wiki/wiki/factions-bastarnae) · [Chatti](/Tarnholm/ris-wiki/wiki/factions-chatti) · [Chauci](/Tarnholm/ris-wiki/wiki/factions-chauci) · [Cherusci](/Tarnholm/ris-wiki/wiki/factions-cherusci) · [Cimbri](/Tarnholm/ris-wiki/wiki/factions-cimbri) · [Gauts](/Tarnholm/ris-wiki/wiki/factions-gauts) · [Hermunduri](/Tarnholm/ris-wiki/wiki/factions-hermunduri) · [Langobardi](/Tarnholm/ris-wiki/wiki/factions-langobardi) · [Lugii](/Tarnholm/ris-wiki/wiki/factions-lugii) · [Marcomanni](/Tarnholm/ris-wiki/wiki/factions-marcomanni) · [Quadi](/Tarnholm/ris-wiki/wiki/factions-quadi) · [Suebi](/Tarnholm/ris-wiki/wiki/factions-suebi) · [Sugambri](/Tarnholm/ris-wiki/wiki/factions-sugambri)
+[Bastarnae](/Tarnholm/ris-wiki/wiki/factions-bastarnae) · [Chatti](/Tarnholm/ris-wiki/wiki/factions-chatti) · [Chauci](/Tarnholm/ris-wiki/wiki/factions-chauci) · [Cherusci](/Tarnholm/ris-wiki/wiki/factions-cherusci) · [Cimbri](/Tarnholm/ris-wiki/wiki/factions-cimbri) · [Frisii](/Tarnholm/ris-wiki/wiki/factions-frisii) · [Gauts](/Tarnholm/ris-wiki/wiki/factions-gauts) · [Hermunduri](/Tarnholm/ris-wiki/wiki/factions-hermunduri) · [Langobardi](/Tarnholm/ris-wiki/wiki/factions-langobardi) · [Lugii](/Tarnholm/ris-wiki/wiki/factions-lugii) · [Marcomanni](/Tarnholm/ris-wiki/wiki/factions-marcomanni) · [Quadi](/Tarnholm/ris-wiki/wiki/factions-quadi) · [Semnones](/Tarnholm/ris-wiki/wiki/factions-suebi) · [Sugambri](/Tarnholm/ris-wiki/wiki/factions-sugambri)
 
 Any faction holding one of the provinces below can field it.
 
@@ -61,7 +61,7 @@ Any faction holding one of the provinces below can field it.
 
 | Zone | Provinces |
 |---|---:|
-| [Germanic](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#germanic) | 72 |
+| [Germanic](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#germanic) | 63 |
 
 ## Description
 

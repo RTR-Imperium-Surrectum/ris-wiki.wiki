@@ -2,7 +2,7 @@
 
 [← all cultures](/Tarnholm/ris-wiki/wiki/cultures) · [all factions](/Tarnholm/ris-wiki/wiki/factions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-Internal token `roman`, localised from `ROMAN`. **14** factions · **39** of 1,305 provinces at the campaign start · **69** building levels · **3** units
+Internal token `roman`, localised from `ROMAN`. **14** factions · **39** of 1,306 provinces at the campaign start · **69** building levels · **3** units
 
 <details>
 <summary>Where these answers come from</summary>
@@ -13,7 +13,7 @@ Internal token `roman`, localised from `ROMAN`. **14** factions · **39** of 1,3
 
 ## The factions in it
 
-**14** of the 239 factions in descr_sm_factions.txt are Roman. Between them they hold **39** of the 1,305 settlements the campaign file places — **3.0%** of the map at turn 0. 3 of them cannot be played and are documented together on [factions you cannot play](/Tarnholm/ris-wiki/wiki/factions-non-playable).
+**14** of the 239 factions in descr_sm_factions.txt are Roman. Between them they hold **39** of the 1,306 settlements the campaign file places — **3.0%** of the map at turn 0. 3 of them cannot be played and are documented together on [factions you cannot play](/Tarnholm/ris-wiki/wiki/factions-non-playable).
 
 <details>
 <summary>The 14 factions</summary>
@@ -43,7 +43,7 @@ descr_sm_factions.txt gives every faction a `default religion`. All 14 Roman fac
 
 | Belief | Factions | Who |
 |---|---:|---|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/italic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [**Italic**](/Tarnholm/ris-wiki/wiki/religions-italic) | 14 | Rome, Bruttians, Lucanians, Messapians, Samnites, Capua, Mamertines, Picentes, Sarsinates, Volsinii, Italics, The House of Aemilii, The House of Cornelii, The Roman Senate |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/italic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [**Italic**](/Tarnholm/ris-wiki/wiki/religions-italic) | 14 | Rome, Bruttians, Lucanians, Messapians, Samnites, Capua, Mamertines, Picentes, Sarsinates, Volsinii, Italics, Roman Rebels, Roman Rebels, The Roman Senate |
 
 ## What its settlements look like
 
@@ -97,7 +97,7 @@ _No government level names this culture. All 4 levels of the 4 government chains
 |  | [**Crop Rotation (Crops)**](/Tarnholm/ris-wiki/wiki/buildings-rainfed_farming) | [rainfed farming](/Tarnholm/ris-wiki/wiki/buildings-rainfed_farming) |
 |  | [**Dockyard**](/Tarnholm/ris-wiki/wiki/buildings-port_buildings) | [port buildings](/Tarnholm/ris-wiki/wiki/buildings-port_buildings) |
 |  | [**Drainage Pumps (Crops)**](/Tarnholm/ris-wiki/wiki/buildings-marsh_reclamation) | [marsh reclamation](/Tarnholm/ris-wiki/wiki/buildings-marsh_reclamation) |
-|  | [**Enclosures (Husbandry)**](/Tarnholm/ris-wiki/wiki/buildings-sedentary_animal_husbandry) | [sedentary animal husbandry](/Tarnholm/ris-wiki/wiki/buildings-sedentary_animal_husbandry) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__enclosures.png" alt="" width="32"> | [**Enclosures (Husbandry)**](/Tarnholm/ris-wiki/wiki/buildings-sedentary_animal_husbandry) | [sedentary animal husbandry](/Tarnholm/ris-wiki/wiki/buildings-sedentary_animal_husbandry) |
 |  | [**Epic Stone Wall**](/Tarnholm/ris-wiki/wiki/buildings-defenses) | [defenses](/Tarnholm/ris-wiki/wiki/buildings-defenses) |
 |  | [**Extensive Sulphur Mine (Industry)**](/Tarnholm/ris-wiki/wiki/buildings-sulphur_industry) | [sulphur industry](/Tarnholm/ris-wiki/wiki/buildings-sulphur_industry) |
 |  | [**Fine Glassware Artisans (Urban)**](/Tarnholm/ris-wiki/wiki/buildings-glass_production) | [glass production](/Tarnholm/ris-wiki/wiki/buildings-glass_production) |
@@ -116,7 +116,7 @@ _No government level names this culture. All 4 levels of the 4 government chains
 |  | [**Huge Hippodrome (Leisure)**](/Tarnholm/ris-wiki/wiki/buildings-racing_stadium) | [racing stadium](/Tarnholm/ris-wiki/wiki/buildings-racing_stadium) |
 |  | [**Imperial Treasury**](/Tarnholm/ris-wiki/wiki/buildings-capital_treasury) | [capital treasury](/Tarnholm/ris-wiki/wiki/buildings-capital_treasury) |
 |  | [**Irrigated Great Estates (Crops)**](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming) | [irrigated farming](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__irrigation_aquaducts.png" alt="" width="32"> | [**Irrigation Aqueducts (Crops)**](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming) | [irrigated farming](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming) |
+|  | [**Irrigation Aqueducts (Crops)**](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming) | [irrigated farming](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming) |
 |  | [**Karahunj**](/Tarnholm/ris-wiki/wiki/buildings-temples_unique) | [temples unique](/Tarnholm/ris-wiki/wiki/buildings-temples_unique) |
 |  | [**Kogaionon**](/Tarnholm/ris-wiki/wiki/buildings-temples_unique) | [temples unique](/Tarnholm/ris-wiki/wiki/buildings-temples_unique) |
 |  | [**Large Forum**](/Tarnholm/ris-wiki/wiki/buildings-market) | [market](/Tarnholm/ris-wiki/wiki/buildings-market) |
@@ -129,7 +129,7 @@ _No government level names this culture. All 4 levels of the 4 government chains
 |  | [**Marble Quarry (Industry)**](/Tarnholm/ris-wiki/wiki/buildings-marble_production) | [marble production](/Tarnholm/ris-wiki/wiki/buildings-marble_production) |
 |  | [**Marsh Drainage Channels (Crops)**](/Tarnholm/ris-wiki/wiki/buildings-marsh_reclamation) | [marsh reclamation](/Tarnholm/ris-wiki/wiki/buildings-marsh_reclamation) |
 |  | [**Murex Snail Collectors (Industry)**](/Tarnholm/ris-wiki/wiki/buildings-purple_dye_production) | [purple dye production](/Tarnholm/ris-wiki/wiki/buildings-purple_dye_production) |
-|  | [**Open Field Pasturing (Husbandry)**](/Tarnholm/ris-wiki/wiki/buildings-sedentary_animal_husbandry) | [sedentary animal husbandry](/Tarnholm/ris-wiki/wiki/buildings-sedentary_animal_husbandry) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__open_grazing_fields.png" alt="" width="32"> | [**Open Field Pasturing (Husbandry)**](/Tarnholm/ris-wiki/wiki/buildings-sedentary_animal_husbandry) | [sedentary animal husbandry](/Tarnholm/ris-wiki/wiki/buildings-sedentary_animal_husbandry) |
 |  | [**Paradise of Daphne**](/Tarnholm/ris-wiki/wiki/buildings-temples_unique) | [temples unique](/Tarnholm/ris-wiki/wiki/buildings-temples_unique) |
 |  | [**Parchment Exports (Urban)**](/Tarnholm/ris-wiki/wiki/buildings-hides_industry) | [hides industry](/Tarnholm/ris-wiki/wiki/buildings-hides_industry) |
 |  | [**Parchment Maker (Urban)**](/Tarnholm/ris-wiki/wiki/buildings-hides_industry) | [hides industry](/Tarnholm/ris-wiki/wiki/buildings-hides_industry) |
@@ -145,7 +145,7 @@ _No government level names this culture. All 4 levels of the 4 government chains
 |  | [**Rotational Grove Fields (Crops)**](/Tarnholm/ris-wiki/wiki/buildings-shifting_cultivation) | [shifting cultivation](/Tarnholm/ris-wiki/wiki/buildings-shifting_cultivation) |
 |  | [**Sanctuary of Asklepios**](/Tarnholm/ris-wiki/wiki/buildings-temples_unique) | [temples unique](/Tarnholm/ris-wiki/wiki/buildings-temples_unique) |
 |  | [**Small School (Civic)**](/Tarnholm/ris-wiki/wiki/buildings-academic) | [academic](/Tarnholm/ris-wiki/wiki/buildings-academic) |
-|  | [**Small Treasury**](/Tarnholm/ris-wiki/wiki/buildings-capital_treasury) | [capital treasury](/Tarnholm/ris-wiki/wiki/buildings-capital_treasury) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__treasury.png" alt="" width="32"> | [**Small Treasury**](/Tarnholm/ris-wiki/wiki/buildings-capital_treasury) | [capital treasury](/Tarnholm/ris-wiki/wiki/buildings-capital_treasury) |
 |  | [**State Mint (Civic)**](/Tarnholm/ris-wiki/wiki/buildings-centralized_mint) | [centralized mint](/Tarnholm/ris-wiki/wiki/buildings-centralized_mint) |
 |  | [**Stonehenge**](/Tarnholm/ris-wiki/wiki/buildings-temples_unique) | [temples unique](/Tarnholm/ris-wiki/wiki/buildings-temples_unique) |
 |  | [**Sulphur Fumigant Exports (Industry)**](/Tarnholm/ris-wiki/wiki/buildings-sulphur_industry) | [sulphur industry](/Tarnholm/ris-wiki/wiki/buildings-sulphur_industry) |
@@ -167,7 +167,7 @@ _No government level names this culture. All 4 levels of the 4 government chains
 
 ## What it lets you raise
 
-**3** unit types name this culture in a recruitment gate, out of the 743 distinct units the mod's 29,894 `recruit` lines name. These are the ones open to a Roman faction *because* it is Roman — a faction's own roster and the regional units it can raise where it holds the right province are on its own page.
+**3** unit types name this culture in a recruitment gate, out of the 744 distinct units the mod's 29,752 `recruit` lines name. These are the ones open to a Roman faction *because* it is Roman — a faction's own roster and the regional units it can raise where it holds the right province are on its own page.
 
 | | Unit | Raised at |
 |:-:|---|---|
@@ -301,10 +301,10 @@ _No government level names this culture. All 4 levels of the 4 government chains
 
 </details>
 
-**15** further effects are granted only where the owner is *not* Roman.
+**13** further effects are granted only where the owner is *not* Roman.
 
 <details>
-<summary>The 15 effects it withholds</summary>
+<summary>The 13 effects it withholds</summary>
 
 | Effect | Where |
 |---|---|
@@ -317,10 +317,8 @@ _No government level names this culture. All 4 levels of the 4 government chains
 | trade income +1 | [**Brewing Quarter (Urban)**](/Tarnholm/ris-wiki/wiki/buildings-grain_industry) |
 | public order (happiness) +3 | [**Capitoline Temple of Jupiter Optimus Maximus**](/Tarnholm/ris-wiki/wiki/buildings-temples_unique) |
 | public order (law) +2 to +3 | [**Court of Law (Civic)**](/Tarnholm/ris-wiki/wiki/buildings-justice_court) |
-| public order (happiness) -10 | [**Direct Rule**](/Tarnholm/ris-wiki/wiki/buildings-governmentc) |
 | public order (happiness) +4 | [**Great Theatre (Leisure)**](/Tarnholm/ris-wiki/wiki/buildings-theatres) |
 | population growth +1 | [**Hunting Grounds (Rural)**](/Tarnholm/ris-wiki/wiki/buildings-hunters) |
-| public order (happiness) -7 | [**Indirect Rule**](/Tarnholm/ris-wiki/wiki/buildings-governmentb) |
 | public order (law) +1 to +2 | [**Magnificent Court of Law (Civic)**](/Tarnholm/ris-wiki/wiki/buildings-justice_court) |
 | public order (happiness) +4 | [**Theatre (Leisure)**](/Tarnholm/ris-wiki/wiki/buildings-theatres) |
 

@@ -40,7 +40,7 @@ All 8 of the ladders in descr_sm_settlements.txt include it.
 
 ### Building levels first buildable here — 1
 
-One level declares `settlement_min village`, so it is the building a settlement can first put up on reaching this size. Counting everything from the bottom of the ladder up to here, **1** of the 273 building levels in the mod is available at this size.
+One level declares `settlement_min village`, so it is the building a settlement can first put up on reaching this size. Counting everything from the bottom of the ladder up to here, **1** of the 272 building levels in the mod is available at this size.
 
 | | Level | Chain |
 |:-:|---|---|
@@ -48,20 +48,20 @@ One level declares `settlement_min village`, so it is the building a settlement 
 
 ### Units first raisable here — 0
 
-_No unit first becomes raisable at this size. All 29,894 recruit lines in the mod were resolved to the 743 distinct units they name, and each unit's minimum size taken from the smallest level that can raise it. None of them can be raised at this size at all._
+_No unit first becomes raisable at this size. All 29,752 recruit lines in the mod were resolved to the 744 distinct units they name, and each unit's minimum size taken from the smallest level that can raise it. None of them can be raised at this size at all._
 
 ### What it blocks — none
 
 _Nothing in the mod is withheld for a settlement being **this large or larger**. The size clause
 in export_descr_buildings.txt is `settlement_min`, a field on a building level rather than a
-condition, and it appears **273** times with **0** of them negated —
+condition, and it appears **272** times with **0** of them negated —
 a field cannot be. There is no `settlement_max_level` in the file (**0** occurrences) and no
 `settlement_min_level` either (**0**), and **0** `requires` expressions in the whole
 file mention a settlement size at all._
 
 ## At the campaign start
 
-**No settlement on the map begins at this size.** The campaign file places 1,305 settlements and gives every one of them a size; none of them is this one.
+**No settlement on the map begins at this size.** The campaign file places 1,306 settlements and gives every one of them a size; none of them is this one.
 
 ## The mod's picture of it
 

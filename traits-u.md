@@ -2,7 +2,7 @@
 
 [← all traits](/Tarnholm/ris-wiki/wiki/traits) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-**27** traits whose display name begins with **U**.
+**26** traits whose display name begins with **U**.
 [A](/Tarnholm/ris-wiki/wiki/traits-a) · [B](/Tarnholm/ris-wiki/wiki/traits-b) · [C](/Tarnholm/ris-wiki/wiki/traits-c) · [D](/Tarnholm/ris-wiki/wiki/traits-d) · [E](/Tarnholm/ris-wiki/wiki/traits-e) · [F](/Tarnholm/ris-wiki/wiki/traits-f) · [G](/Tarnholm/ris-wiki/wiki/traits-g) · [H](/Tarnholm/ris-wiki/wiki/traits-h) · [I](/Tarnholm/ris-wiki/wiki/traits-i) · [J](/Tarnholm/ris-wiki/wiki/traits-j) · [K](/Tarnholm/ris-wiki/wiki/traits-k) · [L](/Tarnholm/ris-wiki/wiki/traits-l) · [M](/Tarnholm/ris-wiki/wiki/traits-m) · [N](/Tarnholm/ris-wiki/wiki/traits-n) · [O](/Tarnholm/ris-wiki/wiki/traits-o) · [P](/Tarnholm/ris-wiki/wiki/traits-p) · [Q](/Tarnholm/ris-wiki/wiki/traits-q) · [R](/Tarnholm/ris-wiki/wiki/traits-r) · [S](/Tarnholm/ris-wiki/wiki/traits-s) · [T](/Tarnholm/ris-wiki/wiki/traits-t) · **U** · [V](/Tarnholm/ris-wiki/wiki/traits-v) · [W](/Tarnholm/ris-wiki/wiki/traits-w) · [Y](/Tarnholm/ris-wiki/wiki/traits-y) · [Z](/Tarnholm/ris-wiki/wiki/traits-z)
 
 ### Ugly, Ignorant Wife
@@ -206,7 +206,7 @@ Appears on family members — generals, governors, leaders · **4** levels · pu
 | **Understanding of Logistics** | 3 | +3 Movement Points, +2 Battle Surgery |
 | **Good Logistician** | 6 | +4 Movement Points, +4 Battle Surgery |
 | **Logistics Expert** | 9 | +6 Movement Points, +8 Battle Surgery |
-| **Logistician** | 12 | +8 Movement Points, +12 Battle Surgery, +1 Night Battle |
+| **Logistician** | 12 | +8 Movement Points, +12 Battle Surgery |
 
 <details>
 <summary>What the game says at each level</summary>
@@ -491,8 +491,8 @@ Retinue whose arrival is tied to this trait: [Tactician](/Tarnholm/ris-wiki/wiki
 | after a battle | +1 | 5% | `not WasAttacker and IsGeneral and WonBattle and BattleSuccess = crushing and I_ConflictType Normal and BattleOdds >= 0.5 and Toggled gradual trait loss` |
 | after a battle | +1 | 20% | `IsGeneral and WonBattle and BattleOdds >= 1.6 and BattleOdds < 2.4 and BattleSuccess >= clear and not Toggled gradual trait loss` |
 | after a battle | +1 | 20% | `IsGeneral and WonBattle and BattleOdds >= 1.2 and BattleOdds < 2.4 and BattleSuccess >= clear and Toggled gradual trait loss and Trait BadCommander = 0` |
-| after a battle | +1 | 50% | `WasAttacker and IsGeneral and WonBattle and BattleSuccess = crushing and BattleOdds <= 0.16 and not Toggled gradual trait loss` |
-| after a battle | +1 | 50% | `WasAttacker and IsGeneral and WonBattle and BattleSuccess = crushing and BattleOdds <= 0.16 and Toggled gradual trait loss and Trait BadRiskyAttacker = 0` |
+| after a battle | +1 | 50% | `WasAttacker and IsGeneral and WonBattle and BattleSuccess = crushing and BattleOdds <= 0.20 and not Toggled gradual trait loss` |
+| after a battle | +1 | 50% | `WasAttacker and IsGeneral and WonBattle and BattleSuccess = crushing and BattleOdds <= 0.20 and Toggled gradual trait loss and Trait BadRiskyAttacker = 0` |
 | after a battle | +1 | 35% | `not WasAttacker and IsGeneral and WonBattle and BattleSuccess = crushing and BattleOdds <= 0.16 and not Toggled gradual trait loss` |
 | after a battle | +1 | 30% | `not WasAttacker and IsGeneral and WonBattle and BattleSuccess = crushing and BattleOdds <= 0.16 and Toggled gradual trait loss and Trait BadRiskyDefender = 0` |
 | on coming of age | +3 | 20% | `FatherTrait TacticalSkill >= 1` |
@@ -663,55 +663,6 @@ Appears on family members — generals, governors, leaders · at most **1** char
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
 | at the end of the character's turn | +1 | 1% | `Trait TheScholar < 1 and Trait TheSick < 1 and Trait TheWise < 1 and not IsFactionLeader and Trait TheBlessed < 1 and Trait HerculesDescendant < 1 and Trait Temperament < 3 and CharacterIsLocal` |
-
-</details>
-
----
-
-### Unlucky Leader
-
-Appears on family members — generals, governors, leaders · **4** levels · pulls against [Confident Attacker](/Tarnholm/ris-wiki/wiki/traits-c#confident-attacker), [Confident in Defence](/Tarnholm/ris-wiki/wiki/traits-c#confident-in-defence), [Chancer](/Tarnholm/ris-wiki/wiki/traits-c#chancer), [Good When Outnumbered](/Tarnholm/ris-wiki/wiki/traits-g#good-when-outnumbered) · cannot fall back below level 2.
-
-| Level | At points | Effects |
-|---|---:|---|
-| **Unlucky Leader** | 1 | -1 Command, -1 Influence |
-| **Glory Hunter** | 3 | -2 Command, +1 Troop Morale, -2 Influence |
-| **Battle-Hungry Commander** | 5 | -3 Command, +2 Troop Morale, -3 Influence |
-| **Glorious Fool** · epithet _the Glorious_ | 8 | -4 Command, +3 Troop Morale, -4 Influence, +5 Personal Security |
-
-<details>
-<summary>What the game says at each level</summary>
-
-**Unlucky Leader** — This man’s enthusiasm for battle is infectious, so much so that he’s often the first to charge, whether his troops are ready or not! While his energy is commendable, his lack of restraint occasionally leads to some chaotic skirmishes. His setbacks seem more the result of bad luck than a lack of talent. But hey, he gets results… most of the time.
-
-**Glory Hunter** — This general’s zeal for leading charges is becoming legendary among his men, though some wonder if he might be a little too eager. He has a habit of leaping into the fray with an unrestrained impulsiveness, which can lead to unexpected victories… or a mess that someone else has to clean up after.
-
-**Battle-Hungry Commander** — This man is the kind of commander that would charge an enemy army single-handedly if he thought it would inspire his troops and bring him glory. His love for the thrill of battle has won him many loyal followers… and a few raised eyebrows. Still, his troops follow him with a mix of admiration and cautious optimism.
-
-**Glorious Fool** — This man is a born leader who inspires his men to follow him to almost certain death. Unfortunately, the 'almost' bit only seems to apply to him. His determined drive to be in the thick of the fight has led to some glorious victories—and many very close calls. His soldiers can’t help but be swept up in his enthusiasm, for better or worse.
-
-
-</details>
-
-<details>
-<summary>How it is gained — 14 triggers, after a battle, on coming of age</summary>
-
-| When | Points | Chance | Conditions |
-|---|---|---:|---|
-| after a battle | +1 | 2% | `WasAttacker and IsGeneral and WonBattle and BattleSuccess = crushing and I_ConflictType Normal and BattleOdds >= 0.5 and BattleOdds < 1.5 and not Toggled gradual trait loss` |
-| after a battle | +1 | 2% | `WasAttacker and IsGeneral and WonBattle and BattleSuccess = crushing and I_ConflictType Normal and BattleOdds >= 0.5 and BattleOdds < 1.5 and Toggled gradual trait loss and Trait BadAttacker = 0` |
-| after a battle | +1 | 8% | `WasAttacker and IsGeneral and WonBattle and BattleSuccess = crushing and I_ConflictType Normal and BattleOdds >= 0.5 and BattleOdds < 1.5 and Toggled gradual trait loss and Trait BadAttacker > 0` |
-| after a battle | +1 | 25% | `WasAttacker and IsGeneral and not WonBattle and BattleSuccess = crushing and I_ConflictType Normal and BattleOdds >= 0.5 and not Toggled gradual trait loss` |
-| after a battle | +1 | 25% | `WasAttacker and IsGeneral and not WonBattle and BattleSuccess = crushing and I_ConflictType Normal and BattleOdds >= 0.5 and Toggled gradual trait loss and Trait GoodAttacker = 0` |
-| after a battle | +1 | 25% | `not WasAttacker and IsGeneral and not WonBattle and BattleSuccess = crushing and I_ConflictType Normal and BattleOdds >= 0.5 and Toggled gradual trait loss and Trait BadDefender < 3` |
-| after a battle | +1 | 25% | `WasAttacker and IsGeneral and not WonBattle and BattleSuccess = clear and I_ConflictType Normal and BattleOdds >= 0.5 and not Toggled gradual trait loss` |
-| after a battle | +1 | 50% | `WasAttacker and IsGeneral and not WonBattle and BattleSuccess = clear and I_ConflictType Normal and BattleOdds >= 0.5 and Toggled gradual trait loss and Trait GoodAttacker = 0` |
-| after a battle | +1 | 25% | `not WasAttacker and IsGeneral and not WonBattle and BattleSuccess = clear and I_ConflictType Normal and BattleOdds >= 0.5 and not Toggled gradual trait loss and CharacterIsLocal` |
-| after a battle | +1 | 25% | `not WasAttacker and IsGeneral and not WonBattle and BattleSuccess = clear and I_ConflictType Normal and BattleOdds >= 0.5 and Toggled gradual trait loss and Trait GoodDefender = 0 and CharacterIsLocal` |
-| after a battle | +1 | 15% | `IsGeneral and not WonBattle and BattleOdds > 1.5 and not Toggled gradual trait loss and PercentageOfArmyKilled > 15` |
-| after a battle | +1 | 15% | `IsGeneral and not WonBattle and BattleOdds > 1.5 and Toggled gradual trait loss and Trait GoodCommander = 0 and PercentageOfArmyKilled > 15` |
-| after a battle | +1 | 15% | `IsGeneral and not WonBattle and BattleOdds > 1.5 and Toggled gradual trait loss and Trait GoodCommander > 0 and CharacterIsLocal` |
-| on coming of age | +1 | 3% | always |
 
 </details>
 
@@ -1051,7 +1002,7 @@ Appears on family members — generals, governors, leaders · at most **5** char
 
 Appears on family members — generals, governors, leaders · pulls against [Uses Good Watchwords](/Tarnholm/ris-wiki/wiki/traits-u#uses-good-watchwords), [Uses Weak Watchwords](/Tarnholm/ris-wiki/wiki/traits-u#uses-weak-watchwords), [No Watchwords](/Tarnholm/ris-wiki/wiki/traits-n#no-watchwords), [Forgets Watchwords](/Tarnholm/ris-wiki/wiki/traits-f#forgets-watchwords) · at most **10** characters may hold it.
 
-**Effects:** +3 Public Security
+**Effects:** +3 Public Security, +1 Troop Morale
 
 > 'Apollon the bright, the far-shooter.' - 'His children Asklepios and Linos'. This general's watchwords are complicated and ever-changing, with his men often struggling to even keep them straight, sometimes almost to the point of injury. Do they lift their caps when replying, or was it putting their spear on the ground? Or was that for the day before? Regardless, they appreciate the increased security provided against any enemy ruses.
 
@@ -1070,7 +1021,7 @@ Appears on family members — generals, governors, leaders · pulls against [Use
 
 Appears on family members — generals, governors, leaders · pulls against [Uses Good Watchwords](/Tarnholm/ris-wiki/wiki/traits-u#uses-good-watchwords-uses-watchwords-cart), [Uses Weak Watchwords](/Tarnholm/ris-wiki/wiki/traits-u#uses-weak-watchwords-weak-watchwords-cart), [No Watchwords](/Tarnholm/ris-wiki/wiki/traits-n#no-watchwords-no-watchwords-cart), [Forgets Watchwords](/Tarnholm/ris-wiki/wiki/traits-f#forgets-watchwords-forgets-watchwords-cart) · at most **10** characters may hold it.
 
-**Effects:** +3 Public Security
+**Effects:** +3 Public Security, +1 Troop Morale
 
 > 'Baal the shield, the protector, the gift-giver' -. This man's watchwords are complicated and ever-changing, with his men often struggling to even keep them straight, sometimes almost to the point of injury. Do they lift their caps when replying, or was it putting their spear on the ground? Or was that for the day before? Regardless, they appreciate the increased security provided against any enemy ruses.
 

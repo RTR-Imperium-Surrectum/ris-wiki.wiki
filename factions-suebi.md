@@ -1,16 +1,16 @@
-# Suebi
+# Semnones
 
 [← all factions](/Tarnholm/ris-wiki/wiki/factions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
 <div class="fhead">
 
-![Starting territory of Suebi, with its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/maps/suebi.png)
+![Starting territory of Semnones, with its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/maps/suebi.png)
 
 <div class="fmeta">
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/suebi.png" alt="Suebi" width="120" height="120" style="vertical-align:middle">
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/suebi.png" alt="Semnones" width="120" height="120" style="vertical-align:middle">
 
-**[Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/germanic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Germanic](/Tarnholm/ris-wiki/wiki/religions-germanic) · **1** settlement · capital **Susudata** · **4,500** people · **3** characters · **17** faction units · **438** regional
+**[Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/germanic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Germanic](/Tarnholm/ris-wiki/wiki/religions-germanic) · **1** settlement · capital **Susudata** · **4,600** people · **3** characters · **17** faction units · **438** regional
 
 </div>
 
@@ -40,16 +40,16 @@
 
 ## Starting settlements
 
-Suebi begins with **1 settlement** and **4,500** people.
+Semnones begins with **1 settlement** and **4,600** people.
 
 | Settlement | Region | Size | Population | Already built |
 |---|---|---|---:|---|
-| [Susudata](/Tarnholm/ris-wiki/wiki/settlements-Susudata) **(capital)** | [Semnonia](/Tarnholm/ris-wiki/wiki/regions-Semnonia) | large town | 4,500 | 11 buildings |
+| [Susudata](/Tarnholm/ris-wiki/wiki/settlements-Susudata) **(capital)** | [Semnonia](/Tarnholm/ris-wiki/wiki/regions-Semnonia) | large town | 4,600 | 11 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Susudata](/Tarnholm/ris-wiki/wiki/settlements-Susudata), in [Semnonia](/Tarnholm/ris-wiki/wiki/regions-Semnonia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), [Mast Pasturing (Adaptive husbandry)](/Tarnholm/ris-wiki/wiki/buildings-forest_pastoralism), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Hunting Grounds (Rural)](/Tarnholm/ris-wiki/wiki/buildings-hunters), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Susudata](/Tarnholm/ris-wiki/wiki/settlements-Susudata), in [Semnonia](/Tarnholm/ris-wiki/wiki/regions-Semnonia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), [Forest Gardening (Adaptive husbandry)](/Tarnholm/ris-wiki/wiki/buildings-forest_pastoralism), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Hunting Grounds (Rural)](/Tarnholm/ris-wiki/wiki/buildings-hunters)
 
 </details>
 
@@ -64,7 +64,7 @@ Suebi begins with **1 settlement** and **4,500** people.
 
 ## Units you can recruit
 
-455 unit types are available to Suebi: 17 faction units and 438 regional. The requirement column is what the mod states for the easiest route to that unit.
+455 unit types are available to Semnones: 17 faction units and 438 regional. The requirement column is what the mod states for the easiest route to that unit.
 
 ### Faction units
 

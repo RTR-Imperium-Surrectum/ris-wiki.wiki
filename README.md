@@ -12,12 +12,12 @@ that could not be established says **not determined** rather than a guess.
 |---|---:|---:|---:|---:|
 | Playable factions | 19 | 230 | +211 | 12.1x |
 | Factions in the game | 21 | 239 | +218 | 11.4x |
-| Regions on the map | 103 | 1,311 | +1,208 | 12.7x |
-| Settlements at campaign start | 96 | 1,305 | +1,209 | 13.6x |
-| Unit types in the roster | 261 | 1,697 | +1,436 | 6.5x |
+| Regions on the map | 103 | 1,312 | +1,209 | 12.7x |
+| Settlements at campaign start | 96 | 1,306 | +1,210 | 13.6x |
+| Unit types in the roster | 261 | 1,731 | +1,470 | 6.6x |
 | Cultures | 6 | 22 | +16 | 3.7x |
 | Building chains | 39 | 82 | +43 | 2.1x |
-| Building levels (total) | 157 | 156 | -1 | 0.99x |
+| Building levels (total) | 157 | 155 | -2 | 0.99x |
 
 The short version: **RIS is roughly an order of magnitude larger than vanilla in almost
 every direction a player notices — but not uniformly.** The map and the unit roster grow
@@ -37,7 +37,7 @@ page (press `/` to jump to it), a sidebar to move between
 sections, and a light/dark switch. The sortable tables below are ordinary HTML and work on
 their own if you would rather not run anything.
 
-There are **4,317** pages in total: one per faction, region,
+There are **4,332** pages in total: one per faction, region,
 unit and building chain, plus these overviews.
 
 ## Sortable tables
@@ -53,8 +53,8 @@ no server:
 
 | | Pages | What is on them |
 |---|---:|---|
-| [**All regions**](/Tarnholm/ris-wiki/wiki/regions) | 1,311 | The land: terrain, climate, fertility, water, port, and the trade goods placed inside its borders |
-| [**All settlements**](/Tarnholm/ris-wiki/wiki/settlements) | 1,311 | The cities: size, population, who holds them, what is built, what can be raised |
+| [**All regions**](/Tarnholm/ris-wiki/wiki/regions) | 1,312 | The land: terrain, climate, fertility, water, port, and the trade goods placed inside its borders |
+| [**All settlements**](/Tarnholm/ris-wiki/wiki/settlements) | 1,312 | The cities: size, population, who holds them, what is built, what can be raised |
 | [**Settlement sizes**](/Tarnholm/ris-wiki/wiki/sizes) | 6 | Each rung of the ladder: the population it takes, what it first lets you build, how many start there |
 | [**Trade goods**](/Tarnholm/ris-wiki/wiki/trade-goods) <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/marble.png" alt="" width="24"> | 46 | What each good is worth, where on the map it is, who holds it, what it unlocks |
 | [**Region tag reference**](/Tarnholm/ris-wiki/wiki/tags) | 9 | What a region's terrain, climate, water, port, recruitment zone, homeland and fertility each decide |
@@ -75,8 +75,8 @@ no server:
 
 | | Pages | What is on them |
 |---|---:|---|
-| [**All units**](/Tarnholm/ris-wiki/wiki/units) <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_bithynian_hoplites.png" alt="" width="34"> | 1,172 | Stats, cards, who can recruit each one and what they need to build first |
-| [**All buildings**](/Tarnholm/ris-wiki/wiki/buildings) <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__city_plumbing.png" alt="" width="26"> | 82 | Every chain: what each level does, what it costs, what it upgrades into |
+| [**All units**](/Tarnholm/ris-wiki/wiki/units) <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_bithynian_rhomphaiophoroi_info.png" alt="" width="34"> | 1,185 | Stats, cards, who can recruit each one and what they need to build first |
+| [**All buildings**](/Tarnholm/ris-wiki/wiki/buildings) <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__brewery.png" alt="" width="26"> | 82 | Every chain: what each level does, what it costs, what it upgrades into |
 | [Units overview](/Tarnholm/ris-wiki/wiki/units-overview) | — | How the roster compares with vanilla |
 | [Buildings and economy](/Tarnholm/ris-wiki/wiki/buildings-and-economy) | — | A wider, shallower tree than vanilla's |
 

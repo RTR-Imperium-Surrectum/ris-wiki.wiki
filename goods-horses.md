@@ -10,7 +10,7 @@
 |---|---|
 | Subtype | **Ordinary trade good** — no special engine handling; it works through trade and through what the mod conditions on it. |
 | Tier | **3** |
-| Trade value | **1** |
+| Trade value | **2** |
 | Groups | _none declared_ |
 
 ## What it does
@@ -25,8 +25,8 @@ The mod calls this good `horses` internally; that is the word the conditions on 
 </details>
 
 - **Lets you build** — 4 building levels: [Horse Trainer (Rural)](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer), [Horse Breeder (Rural)](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer), [Fine Horses Exports (Rural)](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer), [Hippodrome (Leisure)](/Tarnholm/ris-wiki/wiki/buildings-racing_stadium)
-- **Numeric effects where it is present** — trade income +1 (Open Field Pasturing (Husbandry)); trade income +1 to +2 (Enclosures (Husbandry)); trade income +1 to +2 (Breeding Farms (Husbandry)); trade income +1 to +2 (Great Droveways (Husbandry)); trade income +2 to +3 (Livestock Estates (Husbandry)); farming level +4 (Nomad Communal Herding (Husbandry)); trade income +1 (Nomad Communal Herding (Husbandry)); farming level +6 (Water Covenants (Husbandry)); trade income +1 to +2 (Water Covenants (Husbandry)); farming level +9 (Breeding Stock Exchanges (Husbandry)); trade income +1 to +2 (Breeding Stock Exchanges (Husbandry)); farming level +11 (Warlord's Reserve Herd (Husbandry)); trade income +1 to +2 (Warlord's Reserve Herd (Husbandry)); may stage races (+1) (Racing Course (Leisure)); may stage races (+1) (Stadion (Leisure)); may stage races (+1) (Hippodrome (Leisure)); may stage races (+1) (Huge Hippodrome (Leisure))
-- **Numeric effects it withholds** — these are granted only where it is absent: trade income +1 (Enclosures (Husbandry)); trade income +1 (Breeding Farms (Husbandry)); trade income +1 (Great Droveways (Husbandry)); trade income +1 (Livestock Estates (Husbandry)); farming level +3 (Nomad Communal Herding (Husbandry)); farming level +5 (Water Covenants (Husbandry)); trade income +1 (Water Covenants (Husbandry)); farming level +8 (Breeding Stock Exchanges (Husbandry)); trade income +1 (Breeding Stock Exchanges (Husbandry)); farming level +10 (Warlord's Reserve Herd (Husbandry)); trade income +1 (Warlord's Reserve Herd (Husbandry)); may stage races (+1) (Racing Course (Leisure)); may stage races (+1) (Stadion (Leisure))
+- **Numeric effects where it is present** — trade income +1 (Open Field Pasturing (Husbandry)); trade income +1 to +2 (Enclosures (Husbandry)); trade income +1 to +2 (Breeding Farms (Husbandry)); trade income +1 to +2 (Great Droveways (Husbandry)); trade income +2 to +3 (Livestock Estates (Husbandry)); farming level +3 (Nomad Communal Herding (Husbandry)); trade income +1 (Nomad Communal Herding (Husbandry)); farming level +4 to +5 (Water Covenants (Husbandry)); trade income +1 to +2 (Water Covenants (Husbandry)); farming level +6 to +7 (Breeding Stock Exchanges (Husbandry)); trade income +1 to +2 (Breeding Stock Exchanges (Husbandry)); may stage races (+1) (Racing Course (Leisure)); may stage races (+1) (Stadion (Leisure)); may stage races (+1) (Hippodrome (Leisure)); may stage races (+1) (Huge Hippodrome (Leisure))
+- **Numeric effects it withholds** — these are granted only where it is absent: trade income +1 (Enclosures (Husbandry)); trade income +1 (Breeding Farms (Husbandry)); trade income +1 (Great Droveways (Husbandry)); trade income +1 (Livestock Estates (Husbandry)); farming level +2 to +3 (Nomad Communal Herding (Husbandry)); farming level +3 to +5 (Water Covenants (Husbandry)); trade income +1 (Water Covenants (Husbandry)); farming level +5 to +7 (Breeding Stock Exchanges (Husbandry)); trade income +1 (Breeding Stock Exchanges (Husbandry)); may stage races (+1) (Racing Course (Leisure)); may stage races (+1) (Stadion (Leisure))
 
 ## What it lets you raise
 
@@ -147,7 +147,7 @@ The mod calls this good `horses` internally; that is the word the conditions on 
 
 | Faction | Regions |
 |---|---:|
-| Rebels | 41 |
+| Rebels | 40 |
 | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 12 |
 | [Antigonid Kingdom](/Tarnholm/ris-wiki/wiki/factions-antigonid) | 4 |
 | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) | 4 |
@@ -157,6 +157,7 @@ The mod calls this good `horses` internally; that is the word the conditions on 
 | [Arevaci](/Tarnholm/ris-wiki/wiki/factions-arevaci) | 2 |
 | [Armenia](/Tarnholm/ris-wiki/wiki/factions-armenia) | 2 |
 | [Cappadocia](/Tarnholm/ris-wiki/wiki/factions-cappadocia) | 2 |
+| [Carthage](/Tarnholm/ris-wiki/wiki/factions-carthage) | 2 |
 | [Veneti](/Tarnholm/ris-wiki/wiki/factions-veneti) | 2 |
 | [Vettones](/Tarnholm/ris-wiki/wiki/factions-vettones) | 2 |
 | [Acarnanian League](/Tarnholm/ris-wiki/wiki/factions-acarnania) | 1 |
@@ -171,7 +172,6 @@ The mod calls this good `horses` internally; that is the word the conditions on 
 | [Brigantes](/Tarnholm/ris-wiki/wiki/factions-brigantes) | 1 |
 | [Cantabri](/Tarnholm/ris-wiki/wiki/factions-cantabri) | 1 |
 | [Capua](/Tarnholm/ris-wiki/wiki/factions-capua) | 1 |
-| [Carthage](/Tarnholm/ris-wiki/wiki/factions-carthage) | 1 |
 | [Catuvellauni](/Tarnholm/ris-wiki/wiki/factions-catuvellauni) | 1 |
 | [Chatti](/Tarnholm/ris-wiki/wiki/factions-chatti) | 1 |
 | [Chorasmia](/Tarnholm/ris-wiki/wiki/factions-chorasmia) | 1 |
@@ -344,6 +344,7 @@ The mod calls this good `horses` internally; that is the word the conditions on 
 | [Kyrrhestike](/Tarnholm/ris-wiki/wiki/regions-Kyrrhestike) | 1 | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) |
 | [Latobicia](/Tarnholm/ris-wiki/wiki/regions-Latobicia) | 1 | Rebels |
 | [Mallia](/Tarnholm/ris-wiki/wiki/regions-Mallia) | 1 | Rebels |
+| [Maqoma Zaxyir](/Tarnholm/ris-wiki/wiki/regions-Maqoma_Zaxyir) | 1 | [Carthage](/Tarnholm/ris-wiki/wiki/factions-carthage) |
 | [Oretania Orientalis](/Tarnholm/ris-wiki/wiki/regions-Oretania_Orientalis) | 1 | Rebels |
 | [Otadinia Septentrionalis](/Tarnholm/ris-wiki/wiki/regions-Otadinia_Septentrionalis) | 1 | Rebels |
 | [Perierbidia](/Tarnholm/ris-wiki/wiki/regions-Perierbidia) | 1 | Rebels |
@@ -360,7 +361,6 @@ The mod calls this good `horses` internally; that is the word the conditions on 
 | [Turdetania Orientalis](/Tarnholm/ris-wiki/wiki/regions-Turdetania_Orientalis) | 1 | Rebels |
 | [Turmodigia](/Tarnholm/ris-wiki/wiki/regions-Turmodigia) | 1 | Rebels |
 | [Zama Meizon](/Tarnholm/ris-wiki/wiki/regions-Zama_Meizon) | 1 | [Massylii](/Tarnholm/ris-wiki/wiki/factions-massylii) |
-| [Zygantia-Zauecia](/Tarnholm/ris-wiki/wiki/regions-Zygantia-Zauecia) | 1 | Rebels |
 
 </details>
 

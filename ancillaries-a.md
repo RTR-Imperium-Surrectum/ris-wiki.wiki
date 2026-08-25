@@ -44,7 +44,7 @@
 
 | When | Chance | Conditions |
 |---|---:|---|
-| at the end of the character's turn | 40% | `EndedInSettlement and RemainingMPPercentage = 100 and SettlementBuildingExists >= scriptorium and not CultureType barbarian and not CultureType celtiberian and not CultureType brittonic and not CultureType germanic and n…` |
+| at the end of the character's turn | 40% | `EndedInSettlement and RemainingMPPercentage > 90 and SettlementBuildingExists >= scriptorium and not CultureType barbarian and not CultureType celtiberian and not CultureType brittonic and not CultureType germanic and no…` |
 
 </details>
 
@@ -93,12 +93,12 @@ Acquisition is tied to traits: [Administrator](/Tarnholm/ris-wiki/wiki/traits-a#
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 10% | `Trait Scholarly >= 2 and RemainingMPPercentage = 100 and Trait NaturalIntelligence >= 4` |
-| ending a turn in a settlement | 2% | `Trait NaturalIntelligence >= 3 and RemainingMPPercentage = 100 and Trait GoodAdministrator >= 2` |
-| ending a turn in a settlement | 2% | `Trait NaturalIntelligence >= 3 and RemainingMPPercentage = 100 and Trait Resourceful = 1` |
-| ending a turn in a settlement | 2% | `Trait MathematicsSkill >= 2 and RemainingMPPercentage = 100` |
-| ending a turn in a settlement | 2% | `Trait GoodAdministrator >= 1 and RemainingMPPercentage = 100 and SettlementBuildingExists >= large_treasury and Trait Scholarly >= 1` |
-| ending a turn in a settlement | 2% | `Trait GoodAdministrator >= 1 and RemainingMPPercentage = 100 and SettlementBuildingExists = centralized_mint and Trait Scholarly >= 1` |
+| ending a turn in a settlement | 10% | `Trait Scholarly >= 2 and RemainingMPPercentage > 90 and Trait NaturalIntelligence >= 4` |
+| ending a turn in a settlement | 2% | `Trait NaturalIntelligence >= 3 and RemainingMPPercentage > 90 and Trait GoodAdministrator >= 2` |
+| ending a turn in a settlement | 2% | `Trait NaturalIntelligence >= 3 and RemainingMPPercentage > 90 and Trait Resourceful = 1` |
+| ending a turn in a settlement | 2% | `Trait MathematicsSkill >= 2 and RemainingMPPercentage > 90` |
+| ending a turn in a settlement | 2% | `Trait GoodAdministrator >= 1 and RemainingMPPercentage > 90 and SettlementBuildingExists >= large_treasury and Trait Scholarly >= 1` |
+| ending a turn in a settlement | 2% | `Trait GoodAdministrator >= 1 and RemainingMPPercentage > 90 and SettlementBuildingExists = centralized_mint and Trait Scholarly >= 1` |
 
 </details>
 
@@ -126,7 +126,7 @@ Acquisition is tied to the trait: [Despises Greeks](/Tarnholm/ris-wiki/wiki/trai
 
 | When | Chance | Conditions |
 |---|---:|---|
-| at the end of the character's turn | 40% | `EndedInSettlement and RemainingMPPercentage = 100 and SettlementBuildingExists >= scriptorium and IsGeneral and I_TurnNumber >=  360 and I_TurnNumber <=  480 and not Trait HatesGreek >= 1` |
+| at the end of the character's turn | 40% | `EndedInSettlement and RemainingMPPercentage > 90 and SettlementBuildingExists >= scriptorium and IsGeneral and I_TurnNumber >=  360 and I_TurnNumber <=  480 and not Trait HatesGreek >= 1` |
 
 </details>
 
@@ -154,8 +154,8 @@ Acquisition is tied to the trait: [Huge Drama Fan](/Tarnholm/ris-wiki/wiki/trait
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 1% | `IsGeneral and RemainingMPPercentage = 100 and SettlementBuildingExists >= town_theatre and Trait DramasFanGreekVice > 0` |
-| ending a turn in a settlement | 2% | `Trait DramasFanGreekVice > 0 and RemainingMPPercentage = 100 and SettlementBuildingExists >= stone_amphitheatre` |
+| ending a turn in a settlement | 1% | `IsGeneral and RemainingMPPercentage > 90 and SettlementBuildingExists >= town_theatre and Trait DramasFanGreekVice > 0` |
+| ending a turn in a settlement | 2% | `Trait DramasFanGreekVice > 0 and RemainingMPPercentage > 90 and SettlementBuildingExists >= stone_amphitheatre` |
 
 </details>
 
@@ -214,7 +214,7 @@ Acquisition is tied to the trait: [Interested in Military Arts](/Tarnholm/ris-wi
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 1% | `Trait Interested_Military > 0 and RemainingMPPercentage = 100 and SettlementBuildingExists >= academy and not FactionwideAncillaryExists Aeneas and IsGeneral` |
+| ending a turn in a settlement | 1% | `Trait Interested_Military > 0 and RemainingMPPercentage > 90 and SettlementBuildingExists >= academy and not FactionwideAncillaryExists Aeneas and IsGeneral` |
 
 </details>
 
@@ -291,7 +291,7 @@ Acquisition is tied to the trait: [Casual Adulterer](/Tarnholm/ris-wiki/wiki/tra
 
 | When | Chance | Conditions |
 |---|---:|---|
-| at the end of the character's turn | 20% | `EndedInSettlement and RemainingMPPercentage = 100 and SettlementBuildingExists >= academy and not CultureType barbarian and not CultureType celtiberian and not CultureType brittonic and not CultureType germanic and not C…` |
+| at the end of the character's turn | 20% | `EndedInSettlement and RemainingMPPercentage > 90 and SettlementBuildingExists >= academy and not CultureType barbarian and not CultureType celtiberian and not CultureType brittonic and not CultureType germanic and not Cu…` |
 
 </details>
 
@@ -319,8 +319,8 @@ Acquisition is tied to the trait: [Lively](/Tarnholm/ris-wiki/wiki/traits-l#live
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 40% | `IsGeneral and RemainingMPPercentage = 100 and SettlementBuildingExists >= scriptorium and I_TurnNumber >=  220 and I_TurnNumber <=  300` |
-| at the end of the character's turn | 20% | `EndedInSettlement and RemainingMPPercentage = 100 and SettlementBuildingExists >= scriptorium and not CultureType barbarian and not CultureType celtiberian and not CultureType brittonic and not CultureType germanic and n…` |
+| ending a turn in a settlement | 40% | `IsGeneral and RemainingMPPercentage > 90 and SettlementBuildingExists >= scriptorium and I_TurnNumber >=  220 and I_TurnNumber <=  300` |
+| at the end of the character's turn | 20% | `EndedInSettlement and RemainingMPPercentage > 90 and SettlementBuildingExists >= scriptorium and not CultureType barbarian and not CultureType celtiberian and not CultureType brittonic and not CultureType germanic and no…` |
 
 </details>
 
@@ -348,7 +348,7 @@ Acquisition is tied to the trait: [Immoral](/Tarnholm/ris-wiki/wiki/traits-i#imm
 
 | When | Chance | Conditions |
 |---|---:|---|
-| at the end of the character's turn | 40% | `EndedInSettlement and RemainingMPPercentage = 100 and FactionType ptolemaic and Attribute Management < 3 and IsFactionLeader and I_TurnNumber >=  100 and I_TurnNumber <=  160 and Trait Perverted >= 2` |
+| at the end of the character's turn | 40% | `EndedInSettlement and RemainingMPPercentage > 90 and FactionType ptolemaic and Attribute Management < 3 and IsFactionLeader and I_TurnNumber >=  100 and I_TurnNumber <=  160 and Trait Perverted >= 2` |
 
 </details>
 
@@ -388,11 +388,11 @@ Acquisition is tied to traits: [Educated in Carthage](/Tarnholm/ris-wiki/wiki/tr
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 1% | `Trait GoodFarmer >= 1 and RemainingMPPercentage = 100 and SettlementBuildingExists >= basin_irrigation and SettlementBuildingExists >= academy and CultureType carthaginian` |
-| ending a turn in a settlement | 1% | `Trait GoodFarmer >= 1 and RemainingMPPercentage = 100 and SettlementBuildingExists >= contour_furrows and SettlementBuildingExists >= academy and CultureType carthaginian` |
-| ending a turn in a settlement | 1% | `Trait GoodFarmer >= 1 and RemainingMPPercentage = 100 and SettlementBuildingExists >= drainage_canals and SettlementBuildingExists >= academy and CultureType carthaginian` |
-| ending a turn in a settlement | 1% | `Trait GoodFarmer >= 1 and RemainingMPPercentage = 100 and SettlementBuildingExists >= slash_and_burn and SettlementBuildingExists >= academy and CultureType carthaginian` |
-| ending a turn in a settlement | 1% | `Trait GoodFarmer >= 1 and RemainingMPPercentage = 100 and SettlementBuildingExists >= qanat_network and SettlementBuildingExists >= academy and CultureType carthaginian` |
+| ending a turn in a settlement | 1% | `Trait GoodFarmer >= 1 and RemainingMPPercentage > 90 and SettlementBuildingExists >= basin_irrigation and SettlementBuildingExists >= academy and CultureType carthaginian` |
+| ending a turn in a settlement | 1% | `Trait GoodFarmer >= 1 and RemainingMPPercentage > 90 and SettlementBuildingExists >= contour_furrows and SettlementBuildingExists >= academy and CultureType carthaginian` |
+| ending a turn in a settlement | 1% | `Trait GoodFarmer >= 1 and RemainingMPPercentage > 90 and SettlementBuildingExists >= drainage_canals and SettlementBuildingExists >= academy and CultureType carthaginian` |
+| ending a turn in a settlement | 1% | `Trait GoodFarmer >= 1 and RemainingMPPercentage > 90 and SettlementBuildingExists >= slash_and_burn and SettlementBuildingExists >= academy and CultureType carthaginian` |
+| ending a turn in a settlement | 1% | `Trait GoodFarmer >= 1 and RemainingMPPercentage > 90 and SettlementBuildingExists >= qanat_network and SettlementBuildingExists >= academy and CultureType carthaginian` |
 | on coming of age | 20% | `Trait CarthageEducation = 1 and RandomPercent < 10` |
 
 </details>
@@ -421,18 +421,18 @@ Acquisition is tied to the trait: [Attuned Governor](/Tarnholm/ris-wiki/wiki/tra
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 1% | `IsGeneral and RemainingMPPercentage = 100 and SettlementBuildingExists >= canal_network` |
-| ending a turn in a settlement | 1% | `Trait AttunedGovernor >= 1 and RemainingMPPercentage = 100 and HasResource Farm11` |
-| ending a turn in a settlement | 1% | `Trait AttunedGovernor >= 1 and RemainingMPPercentage = 100 and HasResource Farm12` |
-| ending a turn in a settlement | 1% | `Trait AttunedGovernor >= 1 and RemainingMPPercentage = 100 and HasResource Farm13` |
-| ending a turn in a settlement | 1% | `Trait AttunedGovernor >= 1 and RemainingMPPercentage = 100 and HasResource Farm14` |
-| ending a turn in a settlement | 1% | `IsGeneral and RemainingMPPercentage = 100 and SettlementBuildingExists >= contour_furrows` |
-| ending a turn in a settlement | 1% | `IsGeneral and RemainingMPPercentage = 100 and SettlementBuildingExists >= rotational_grove_fields` |
-| ending a turn in a settlement | 2% | `IsGeneral and RemainingMPPercentage = 100 and SettlementBuildingExists >= irrigation_aquaducts and RandomPercent < 10` |
-| ending a turn in a settlement | 2% | `RemainingMPPercentage = 100 and SettlementBuildingExists >= academy and SettlementBuildingExists >= rotational_grove_fields and RandomPercent < 10 and IsGeneral` |
-| ending a turn in a settlement | 2% | `RemainingMPPercentage = 100 and SettlementBuildingExists >= academy and SettlementBuildingExists >= irrigation_ditches and RandomPercent < 10 and IsGeneral` |
-| ending a turn in a settlement | 2% | `RemainingMPPercentage = 100 and SettlementBuildingExists >= academy and SettlementBuildingExists >= slash_and_burn and RandomPercent < 10 and IsGeneral` |
-| ending a turn in a settlement | 2% | `RemainingMPPercentage = 100 and SettlementBuildingExists >= academy and SettlementBuildingExists >= drainage_canals and RandomPercent < 10 and IsGeneral` |
+| ending a turn in a settlement | 1% | `IsGeneral and RemainingMPPercentage > 90 and SettlementBuildingExists >= canal_network` |
+| ending a turn in a settlement | 1% | `Trait AttunedGovernor >= 1 and RemainingMPPercentage > 90 and HasResource Farm11` |
+| ending a turn in a settlement | 1% | `Trait AttunedGovernor >= 1 and RemainingMPPercentage > 90 and HasResource Farm12` |
+| ending a turn in a settlement | 1% | `Trait AttunedGovernor >= 1 and RemainingMPPercentage > 90 and HasResource Farm13` |
+| ending a turn in a settlement | 1% | `Trait AttunedGovernor >= 1 and RemainingMPPercentage > 90 and HasResource Farm14` |
+| ending a turn in a settlement | 1% | `IsGeneral and RemainingMPPercentage > 90 and SettlementBuildingExists >= contour_furrows` |
+| ending a turn in a settlement | 1% | `IsGeneral and RemainingMPPercentage > 90 and SettlementBuildingExists >= rotational_grove_fields` |
+| ending a turn in a settlement | 2% | `IsGeneral and RemainingMPPercentage > 90 and SettlementBuildingExists >= irrigation_aquaducts and RandomPercent < 10` |
+| ending a turn in a settlement | 2% | `RemainingMPPercentage > 90 and SettlementBuildingExists >= academy and SettlementBuildingExists >= rotational_grove_fields and RandomPercent < 10 and IsGeneral` |
+| ending a turn in a settlement | 2% | `RemainingMPPercentage > 90 and SettlementBuildingExists >= academy and SettlementBuildingExists >= irrigation_ditches and RandomPercent < 10 and IsGeneral` |
+| ending a turn in a settlement | 2% | `RemainingMPPercentage > 90 and SettlementBuildingExists >= academy and SettlementBuildingExists >= slash_and_burn and RandomPercent < 10 and IsGeneral` |
+| ending a turn in a settlement | 2% | `RemainingMPPercentage > 90 and SettlementBuildingExists >= academy and SettlementBuildingExists >= drainage_canals and RandomPercent < 10 and IsGeneral` |
 
 </details>
 
@@ -474,7 +474,7 @@ Acquisition is tied to the trait: [Curious about Humanities](/Tarnholm/ris-wiki/
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 1% | `Trait Interested_Humanities > 0 and RemainingMPPercentage = 100 and SettlementBuildingExists >= academy and not FactionwideAncillaryExists Tragedies02 and IsGeneral` |
+| ending a turn in a settlement | 1% | `Trait Interested_Humanities > 0 and RemainingMPPercentage > 90 and SettlementBuildingExists >= academy and not FactionwideAncillaryExists Tragedies02 and IsGeneral` |
 
 </details>
 
@@ -495,7 +495,7 @@ Acquisition is tied to the trait: [Lover of Beauty](/Tarnholm/ris-wiki/wiki/trai
 
 | When | Chance | Conditions |
 |---|---:|---|
-| at the end of the character's turn | 40% | `EndedInSettlement and RemainingMPPercentage = 100 and SettlementBuildingExists >= great_forum and not CultureType barbarian and not CultureType celtiberian and not CultureType brittonic and not CultureType germanic and n…` |
+| at the end of the character's turn | 40% | `EndedInSettlement and RemainingMPPercentage > 90 and SettlementBuildingExists >= great_forum and not CultureType barbarian and not CultureType celtiberian and not CultureType brittonic and not CultureType germanic and no…` |
 
 </details>
 
@@ -542,8 +542,8 @@ Acquisition is tied to the trait: [Lively](/Tarnholm/ris-wiki/wiki/traits-l#live
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 2% | `RemainingMPPercentage = 100 and SettlementBuildingExists >= forum and Trait Energetic >= 1` |
-| ending a turn in a settlement | 2% | `RemainingMPPercentage = 100 and SettlementBuildingExists >= forum and SettlementBuildingExists >= jewelry_1 and Trait Energetic >= 1` |
+| ending a turn in a settlement | 2% | `RemainingMPPercentage > 90 and SettlementBuildingExists >= forum and Trait Energetic >= 1` |
+| ending a turn in a settlement | 2% | `RemainingMPPercentage > 90 and SettlementBuildingExists >= forum and SettlementBuildingExists >= jewelry_1 and Trait Energetic >= 1` |
 
 </details>
 
@@ -595,7 +595,7 @@ Acquisition is tied to the trait: [Rational Beliefs](/Tarnholm/ris-wiki/wiki/tra
 
 | When | Chance | Conditions |
 |---|---:|---|
-| at the end of the character's turn | 40% | `EndedInSettlement and RemainingMPPercentage = 100 and SettlementBuildingExists >= ludus_magnus and not CultureType barbarian and not CultureType celtiberian and not CultureType brittonic and not CultureType germanic and …` |
+| at the end of the character's turn | 40% | `EndedInSettlement and RemainingMPPercentage > 90 and SettlementBuildingExists >= ludus_magnus and not CultureType barbarian and not CultureType celtiberian and not CultureType brittonic and not CultureType germanic and n…` |
 
 </details>
 
@@ -649,7 +649,7 @@ Acquisition is tied to the trait: [Gladiatorial Fan](/Tarnholm/ris-wiki/wiki/tra
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 2% | `Trait GamesFanRomanVice >= 1 and RemainingMPPercentage = 100 and SettlementBuildingExists >= stone_amphitheatre` |
+| ending a turn in a settlement | 2% | `Trait GamesFanRomanVice >= 1 and RemainingMPPercentage > 90 and SettlementBuildingExists >= stone_amphitheatre` |
 
 </details>
 
@@ -691,7 +691,7 @@ Acquisition is tied to the trait: [Philosophically Inclined](/Tarnholm/ris-wiki/
 
 | When | Chance | Conditions |
 |---|---:|---|
-| at the end of the character's turn | 40% | `EndedInSettlement and RemainingMPPercentage = 100 and SettlementBuildingExists >= paved_roads and SettlementBuildingExists >= port and not CultureType barbarian and not CultureType celtiberian and not CultureType britton…` |
+| at the end of the character's turn | 40% | `EndedInSettlement and RemainingMPPercentage > 90 and SettlementBuildingExists >= paved_roads and SettlementBuildingExists >= port and not CultureType barbarian and not CultureType celtiberian and not CultureType brittoni…` |
 
 </details>
 
@@ -719,8 +719,8 @@ Acquisition is tied to traits: [Judaean Roots](/Tarnholm/ris-wiki/wiki/traits-j#
 
 | When | Chance | Conditions |
 |---|---:|---|
-| at the end of the character's turn | 40% | `EndedInSettlement and RemainingMPPercentage = 100 and Trait BeingJudaean > 0 and IsGeneral and I_TurnNumber >=  1 and I_TurnNumber <=  60 and Trait Xenophilia >= 1` |
-| at the end of the character's turn | 5% | `EndedInSettlement and RemainingMPPercentage = 100 and SettlementBuildingExists >= academy and not FactionType greeks and not FactionType antigonid and IsGeneral and I_TurnNumber >=  1 and I_TurnNumber <=  60 and Trait Xe…` |
+| at the end of the character's turn | 40% | `EndedInSettlement and RemainingMPPercentage > 90 and Trait BeingJudaean > 0 and IsGeneral and I_TurnNumber >=  1 and I_TurnNumber <=  60 and Trait Xenophilia >= 1` |
+| at the end of the character's turn | 5% | `EndedInSettlement and RemainingMPPercentage > 90 and SettlementBuildingExists >= academy and not FactionType greeks and not FactionType antigonid and IsGeneral and I_TurnNumber >=  1 and I_TurnNumber <=  60 and Trait Xen…` |
 
 </details>
 
@@ -741,7 +741,7 @@ Acquisition is tied to the trait: [Rational Concerns](/Tarnholm/ris-wiki/wiki/tr
 
 | When | Chance | Conditions |
 |---|---:|---|
-| at the end of the character's turn | 20% | `EndedInSettlement and RemainingMPPercentage = 100 and SettlementBuildingExists >= academy and not CultureType barbarian and not CultureType celtiberian and not CultureType brittonic and not CultureType germanic and not C…` |
+| at the end of the character's turn | 20% | `EndedInSettlement and RemainingMPPercentage > 90 and SettlementBuildingExists >= academy and not CultureType barbarian and not CultureType celtiberian and not CultureType brittonic and not CultureType germanic and not Cu…` |
 
 </details>
 
@@ -800,7 +800,7 @@ Acquisition is tied to the trait: [Fluent Speaker](/Tarnholm/ris-wiki/wiki/trait
 
 | When | Chance | Conditions |
 |---|---:|---|
-| at the end of the character's turn | 40% | `EndedInSettlement and RemainingMPPercentage = 100 and SettlementBuildingExists >= great_forum and IsGeneral and I_TurnNumber >=  260 and I_TurnNumber <=  306 and Trait RhetoricSkill >= 1` |
+| at the end of the character's turn | 40% | `EndedInSettlement and RemainingMPPercentage > 90 and SettlementBuildingExists >= great_forum and IsGeneral and I_TurnNumber >=  260 and I_TurnNumber <=  306 and Trait RhetoricSkill >= 1` |
 
 </details>
 
@@ -821,8 +821,8 @@ Acquisition is tied to the trait: [Restrained](/Tarnholm/ris-wiki/wiki/traits-r#
 
 | When | Chance | Conditions |
 |---|---:|---|
-| at the end of the character's turn | 40% | `EndedInSettlement and RemainingMPPercentage = 100 and SettlementBuildingExists >= academy and not CultureType barbarian and not CultureType celtiberian and not CultureType brittonic and not CultureType germanic and not C…` |
-| at the end of the character's turn | 40% | `EndedInSettlement and RemainingMPPercentage = 100 and SettlementBuildingExists >= academy and not CultureType barbarian and not CultureType celtiberian and not CultureType brittonic and not CultureType germanic and not C…` |
+| at the end of the character's turn | 40% | `EndedInSettlement and RemainingMPPercentage > 90 and SettlementBuildingExists >= academy and not CultureType barbarian and not CultureType celtiberian and not CultureType brittonic and not CultureType germanic and not Cu…` |
+| at the end of the character's turn | 40% | `EndedInSettlement and RemainingMPPercentage > 90 and SettlementBuildingExists >= academy and not CultureType barbarian and not CultureType celtiberian and not CultureType brittonic and not CultureType germanic and not Cu…` |
 
 </details>
 
@@ -850,7 +850,7 @@ Acquisition is tied to the trait: [Reverent](/Tarnholm/ris-wiki/wiki/traits-r#re
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 2% | `Trait Pious >= 2 and RemainingMPPercentage = 100 and SettlementBuildingExists >= awesome_temple and FactionType parni` |
+| ending a turn in a settlement | 2% | `Trait Pious >= 2 and RemainingMPPercentage > 90 and SettlementBuildingExists >= awesome_temple and FactionType parni` |
 
 </details>
 
@@ -909,8 +909,8 @@ Acquisition is tied to the trait: [Rational Concerns](/Tarnholm/ris-wiki/wiki/tr
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 40% | `IsGeneral and RemainingMPPercentage = 100 and SettlementBuildingExists >= scriptorium and I_TurnNumber >=  50 and I_TurnNumber <=  160` |
-| at the end of the character's turn | 20% | `EndedInSettlement and RemainingMPPercentage = 100 and SettlementBuildingExists >= scriptorium and IsGeneral and I_TurnNumber >=  70 and I_TurnNumber <=  180 and not CultureType barbarian and not CultureType celtiberian a…` |
+| ending a turn in a settlement | 40% | `IsGeneral and RemainingMPPercentage > 90 and SettlementBuildingExists >= scriptorium and I_TurnNumber >=  50 and I_TurnNumber <=  160` |
+| at the end of the character's turn | 20% | `EndedInSettlement and RemainingMPPercentage > 90 and SettlementBuildingExists >= scriptorium and IsGeneral and I_TurnNumber >=  70 and I_TurnNumber <=  180 and not CultureType barbarian and not CultureType celtiberian an…` |
 
 </details>
 
@@ -936,8 +936,8 @@ Acquisition is tied to the trait: [Rational Concerns](/Tarnholm/ris-wiki/wiki/tr
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 40% | `IsGeneral and RemainingMPPercentage = 100 and SettlementBuildingExists >= scriptorium and I_TurnNumber >=  0 and I_TurnNumber <=  110` |
-| at the end of the character's turn | 20% | `EndedInSettlement and RemainingMPPercentage = 100 and SettlementBuildingExists >= scriptorium and IsGeneral and I_TurnNumber >=  10 and I_TurnNumber <=  130 and not CultureType barbarian and not CultureType celtiberian a…` |
+| ending a turn in a settlement | 40% | `IsGeneral and RemainingMPPercentage > 90 and SettlementBuildingExists >= scriptorium and I_TurnNumber >=  0 and I_TurnNumber <=  110` |
+| at the end of the character's turn | 20% | `EndedInSettlement and RemainingMPPercentage > 90 and SettlementBuildingExists >= scriptorium and IsGeneral and I_TurnNumber >=  10 and I_TurnNumber <=  130 and not CultureType barbarian and not CultureType celtiberian an…` |
 
 </details>
 
@@ -958,8 +958,8 @@ Acquisition is tied to traits: [Curious Cartographer](/Tarnholm/ris-wiki/wiki/tr
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 1% | `Trait Interested_Humanities > 0 and RemainingMPPercentage = 100 and SettlementBuildingExists >= scriptorium and not FactionwideAncillaryExists Argonautika and I_TurnNumber >=  162 and I_TurnNumber <=  920` |
-| ending a turn in a settlement | 1% | `Trait Interested_Geography > 0 and RemainingMPPercentage = 100 and SettlementBuildingExists >= scriptorium and not FactionwideAncillaryExists Argonautika and I_TurnNumber >=  162 and I_TurnNumber <=  920` |
+| ending a turn in a settlement | 1% | `Trait Interested_Humanities > 0 and RemainingMPPercentage > 90 and SettlementBuildingExists >= scriptorium and not FactionwideAncillaryExists Argonautika and I_TurnNumber >=  162 and I_TurnNumber <=  920` |
+| ending a turn in a settlement | 1% | `Trait Interested_Geography > 0 and RemainingMPPercentage > 90 and SettlementBuildingExists >= scriptorium and not FactionwideAncillaryExists Argonautika and I_TurnNumber >=  162 and I_TurnNumber <=  920` |
 
 </details>
 
@@ -1027,7 +1027,7 @@ Acquisition is tied to the trait: [Fond of Ribald Rhymes](/Tarnholm/ris-wiki/wik
 
 | When | Chance | Conditions |
 |---|---:|---|
-| at the end of the character's turn | 40% | `EndedInSettlement and RemainingMPPercentage = 100 and SettlementBuildingExists >= scriptorium and not CultureType barbarian and not CultureType celtiberian and not CultureType brittonic and not CultureType germanic and n…` |
+| at the end of the character's turn | 40% | `EndedInSettlement and RemainingMPPercentage > 90 and SettlementBuildingExists >= scriptorium and not CultureType barbarian and not CultureType celtiberian and not CultureType brittonic and not CultureType germanic and no…` |
 
 </details>
 
@@ -1067,8 +1067,8 @@ Acquisition is tied to the trait: [Understands Mathematics](/Tarnholm/ris-wiki/w
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 40% | `IsGeneral and RemainingMPPercentage = 100 and SettlementBuildingExists >= scriptorium and I_TurnNumber >=  6 and I_TurnNumber <=  116` |
-| at the end of the character's turn | 20% | `EndedInSettlement and RemainingMPPercentage = 100 and SettlementBuildingExists >= scriptorium and IsGeneral and I_TurnNumber >=  26 and I_TurnNumber <=  136 and not CultureType barbarian and not CultureType celtiberian a…` |
+| ending a turn in a settlement | 40% | `IsGeneral and RemainingMPPercentage > 90 and SettlementBuildingExists >= scriptorium and I_TurnNumber >=  6 and I_TurnNumber <=  116` |
+| at the end of the character's turn | 20% | `EndedInSettlement and RemainingMPPercentage > 90 and SettlementBuildingExists >= scriptorium and IsGeneral and I_TurnNumber >=  26 and I_TurnNumber <=  136 and not CultureType barbarian and not CultureType celtiberian an…` |
 
 </details>
 
@@ -1097,7 +1097,7 @@ Acquisition is tied to the trait: [Draughtsman](/Tarnholm/ris-wiki/wiki/traits-d
 | When | Chance | Conditions |
 |---|---:|---|
 | when a building completes in the governed city | 2% | `SettlementBuildingExists >= proconsuls_palace and Trait ArchitectSkill >= 1` |
-| ending a turn in a settlement | 2% | `RemainingMPPercentage = 100 and SettlementBuildingExists >= academy and Trait ArchitectSkill >= 1` |
+| ending a turn in a settlement | 2% | `RemainingMPPercentage > 90 and SettlementBuildingExists >= academy and Trait ArchitectSkill >= 1` |
 
 </details>
 
@@ -1125,8 +1125,8 @@ Acquisition is tied to the trait: [Rational Beliefs](/Tarnholm/ris-wiki/wiki/tra
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 40% | `IsGeneral and RemainingMPPercentage = 100 and SettlementBuildingExists >= academy and I_TurnNumber >=  160 and I_TurnNumber <=  254` |
-| at the end of the character's turn | 20% | `EndedInSettlement and RemainingMPPercentage = 100 and SettlementBuildingExists >= academy and IsGeneral and I_TurnNumber >=  0 and I_TurnNumber <=  100 and not CultureType barbarian and not CultureType celtiberian and no…` |
+| ending a turn in a settlement | 40% | `IsGeneral and RemainingMPPercentage > 90 and SettlementBuildingExists >= academy and I_TurnNumber >=  160 and I_TurnNumber <=  254` |
+| at the end of the character's turn | 20% | `EndedInSettlement and RemainingMPPercentage > 90 and SettlementBuildingExists >= academy and IsGeneral and I_TurnNumber >=  0 and I_TurnNumber <=  100 and not CultureType barbarian and not CultureType celtiberian and not…` |
 
 </details>
 
@@ -1147,7 +1147,7 @@ Acquisition is tied to the trait: [Firm Personal Morality](/Tarnholm/ris-wiki/wi
 
 | When | Chance | Conditions |
 |---|---:|---|
-| at the end of the character's turn | 40% | `EndedInSettlement and RemainingMPPercentage = 100 and SettlementBuildingExists >= scriptorium_sp1 and IsGeneral and I_TurnNumber >=  160 and I_TurnNumber <=  270 and not CultureType barbarian and not CultureType celtiber…` |
+| at the end of the character's turn | 40% | `EndedInSettlement and RemainingMPPercentage > 90 and SettlementBuildingExists >= scriptorium_sp1 and IsGeneral and I_TurnNumber >=  160 and I_TurnNumber <=  270 and not CultureType barbarian and not CultureType celtiberi…` |
 
 </details>
 
@@ -1161,7 +1161,7 @@ Acquisition is tied to the trait: [Firm Personal Morality](/Tarnholm/ris-wiki/wi
 
 > Favoured by the administrative trade, this merchant is one of the richest and the most successful businessmen from Carthage. His company manages part of the long distance trade of the city, financing its purchases, chartering ships and assuming the cost of goods and their transport.
 
-Acquisition is tied to traits: [Medium Estate](/Tarnholm/ris-wiki/wiki/traits-m#medium-estate), [Wealthy](/Tarnholm/ris-wiki/wiki/traits-w#wealthy).
+Acquisition is tied to traits: [Estate Owner](/Tarnholm/ris-wiki/wiki/traits-e#estate-owner), [Wealthy](/Tarnholm/ris-wiki/wiki/traits-w#wealthy).
 
 <details>
 <summary>How it is gained — 1 trigger, ending a turn in a settlement</summary>
@@ -1182,7 +1182,7 @@ Acquisition is tied to traits: [Medium Estate](/Tarnholm/ris-wiki/wiki/traits-m#
 
 > Favoured by the administrative trade, this merchant is one of the richest and the most successful businessmen from Carthage. His company manages part of the long distance trade of the city, financing its purchases, chartering ships and assuming the cost of goods and their transport.
 
-Acquisition is tied to traits: [Medium Estate](/Tarnholm/ris-wiki/wiki/traits-m#medium-estate), [Wealthy](/Tarnholm/ris-wiki/wiki/traits-w#wealthy).
+Acquisition is tied to traits: [Estate Owner](/Tarnholm/ris-wiki/wiki/traits-e#estate-owner), [Wealthy](/Tarnholm/ris-wiki/wiki/traits-w#wealthy).
 
 <details>
 <summary>How it is gained — 1 trigger, ending a turn in a settlement</summary>
@@ -1203,7 +1203,7 @@ Acquisition is tied to traits: [Medium Estate](/Tarnholm/ris-wiki/wiki/traits-m#
 
 > Favoured by the administrative trade, this merchant is one of the richest and the most successful businessmen from Carthage. His company manages part of the long distance trade of the city, financing its purchases, chartering ships and assuming the cost of goods and their transport.
 
-Acquisition is tied to traits: [Medium Estate](/Tarnholm/ris-wiki/wiki/traits-m#medium-estate), [Wealthy](/Tarnholm/ris-wiki/wiki/traits-w#wealthy).
+Acquisition is tied to traits: [Estate Owner](/Tarnholm/ris-wiki/wiki/traits-e#estate-owner), [Wealthy](/Tarnholm/ris-wiki/wiki/traits-w#wealthy).
 
 <details>
 <summary>How it is gained — 1 trigger, ending a turn in a settlement</summary>
@@ -1236,7 +1236,7 @@ Acquisition is tied to traits: [Medium Estate](/Tarnholm/ris-wiki/wiki/traits-m#
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 40% | `IsGeneral and RemainingMPPercentage = 100 and SettlementBuildingExists >= academy and I_TurnNumber >=  140 and I_TurnNumber <=  240` |
+| ending a turn in a settlement | 40% | `IsGeneral and RemainingMPPercentage > 90 and SettlementBuildingExists >= academy and I_TurnNumber >=  140 and I_TurnNumber <=  240` |
 
 </details>
 
@@ -1264,9 +1264,9 @@ Acquisition is tied to the trait: [Restrained](/Tarnholm/ris-wiki/wiki/traits-r#
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 40% | `IsGeneral and RemainingMPPercentage = 100 and SettlementBuildingExists >= academy and I_TurnNumber >=  100 and I_TurnNumber <=  200` |
-| at the end of the character's turn | 20% | `EndedInSettlement and RemainingMPPercentage = 100 and SettlementBuildingExists >= academy and IsGeneral and I_TurnNumber >=  0 and I_TurnNumber <=  100 and not CultureType barbarian and not CultureType celtiberian and no…` |
-| at the end of the character's turn | 20% | `EndedInSettlement and RemainingMPPercentage = 100 and SettlementBuildingExists >= academy and IsGeneral and I_TurnNumber >=  0 and I_TurnNumber <=  100 and not CultureType barbarian and not CultureType celtiberian and no…` |
+| ending a turn in a settlement | 40% | `IsGeneral and RemainingMPPercentage > 90 and SettlementBuildingExists >= academy and I_TurnNumber >=  100 and I_TurnNumber <=  200` |
+| at the end of the character's turn | 20% | `EndedInSettlement and RemainingMPPercentage > 90 and SettlementBuildingExists >= academy and IsGeneral and I_TurnNumber >=  0 and I_TurnNumber <=  100 and not CultureType barbarian and not CultureType celtiberian and not…` |
+| at the end of the character's turn | 20% | `EndedInSettlement and RemainingMPPercentage > 90 and SettlementBuildingExists >= academy and IsGeneral and I_TurnNumber >=  0 and I_TurnNumber <=  100 and not CultureType barbarian and not CultureType celtiberian and not…` |
 
 </details>
 
@@ -1323,8 +1323,8 @@ Acquisition is tied to the trait: [Firm Personal Morality](/Tarnholm/ris-wiki/wi
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 40% | `IsGeneral and RemainingMPPercentage = 100 and SettlementBuildingExists >= academy and I_TurnNumber >=  86 and I_TurnNumber <=  180` |
-| at the end of the character's turn | 20% | `EndedInSettlement and RemainingMPPercentage = 100 and SettlementBuildingExists >= academy and not CultureType barbarian and not CultureType celtiberian and not CultureType brittonic and not CultureType germanic and not C…` |
+| ending a turn in a settlement | 40% | `IsGeneral and RemainingMPPercentage > 90 and SettlementBuildingExists >= academy and I_TurnNumber >=  86 and I_TurnNumber <=  180` |
+| at the end of the character's turn | 20% | `EndedInSettlement and RemainingMPPercentage > 90 and SettlementBuildingExists >= academy and not CultureType barbarian and not CultureType celtiberian and not CultureType brittonic and not CultureType germanic and not Cu…` |
 
 </details>
 
@@ -1345,8 +1345,8 @@ Acquisition is tied to traits: [Curious about Humanities](/Tarnholm/ris-wiki/wik
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 1% | `Trait Interested_Humanities > 0 and RemainingMPPercentage = 100 and Trait Scholarly >= 2 and SettlementBuildingExists >= academy and not FactionwideAncillaryExists Comedies` |
-| ending a turn in a settlement | 1% | `Trait Scholarly > 1 and RemainingMPPercentage = 100 and SettlementBuildingExists >= academy and not FactionwideAncillaryExists Comedies` |
+| ending a turn in a settlement | 1% | `Trait Interested_Humanities > 0 and RemainingMPPercentage > 90 and Trait Scholarly >= 2 and SettlementBuildingExists >= academy and not FactionwideAncillaryExists Comedies` |
+| ending a turn in a settlement | 1% | `Trait Scholarly > 1 and RemainingMPPercentage > 90 and SettlementBuildingExists >= academy and not FactionwideAncillaryExists Comedies` |
 
 </details>
 
@@ -1367,7 +1367,7 @@ Acquisition is tied to the trait: [Curious about Humanities](/Tarnholm/ris-wiki/
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 1% | `Trait Interested_Humanities > 0 and RemainingMPPercentage = 100 and SettlementBuildingExists >= academy and not FactionwideAncillaryExists Nicomachic and IsGeneral` |
+| ending a turn in a settlement | 1% | `Trait Interested_Humanities > 0 and RemainingMPPercentage > 90 and SettlementBuildingExists >= academy and not FactionwideAncillaryExists Nicomachic and IsGeneral` |
 
 </details>
 
@@ -1388,7 +1388,7 @@ Acquisition is tied to the trait: [Curious about Humanities](/Tarnholm/ris-wiki/
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 1% | `Trait Interested_Humanities > 0 and RemainingMPPercentage = 100 and SettlementBuildingExists >= academy and not FactionwideAncillaryExists Organon and IsGeneral` |
+| ending a turn in a settlement | 1% | `Trait Interested_Humanities > 0 and RemainingMPPercentage > 90 and SettlementBuildingExists >= academy and not FactionwideAncillaryExists Organon and IsGeneral` |
 
 </details>
 
@@ -1409,9 +1409,9 @@ Acquisition is tied to the trait: [Proudly Scarred](/Tarnholm/ris-wiki/wiki/trai
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 2% | `Trait BattleScarred >= 1 and RemainingMPPercentage = 100 and SettlementBuildingExists >= foundry` |
-| ending a turn in a settlement | 2% | `RemainingMPPercentage = 100 and SettlementBuildingExists >= mic_3 and Trait BattleScarred >= 1` |
-| ending a turn in a settlement | 2% | `RemainingMPPercentage = 100 and SettlementBuildingExists = scriptorium_sp2 and Trait BattleScarred >= 1` |
+| ending a turn in a settlement | 2% | `Trait BattleScarred >= 1 and RemainingMPPercentage > 90 and SettlementBuildingExists >= foundry` |
+| ending a turn in a settlement | 2% | `RemainingMPPercentage > 90 and SettlementBuildingExists >= mic_3 and Trait BattleScarred >= 1` |
+| ending a turn in a settlement | 2% | `RemainingMPPercentage > 90 and SettlementBuildingExists = scriptorium_sp2 and Trait BattleScarred >= 1` |
 
 </details>
 
@@ -1430,7 +1430,7 @@ Acquisition is tied to the trait: [Proudly Scarred](/Tarnholm/ris-wiki/wiki/trai
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 2% | `RemainingMPPercentage = 100 and not IsGeneral and not AgentType = family and not AgentType = diplomat and not AgentType = admiral` |
+| ending a turn in a settlement | 2% | `RemainingMPPercentage > 90 and not IsGeneral and not AgentType = family and not AgentType = diplomat and not AgentType = admiral` |
 
 </details>
 
@@ -1458,8 +1458,8 @@ Acquisition is tied to traits: [Judaean Roots](/Tarnholm/ris-wiki/wiki/traits-j#
 
 | When | Chance | Conditions |
 |---|---:|---|
-| at the end of the character's turn | 40% | `EndedInSettlement and RemainingMPPercentage = 100 and Trait BeingJudaean > 0 and IsGeneral and I_TurnNumber >=  200 and I_TurnNumber <=  300 and Trait Unjust >= 1` |
-| at the end of the character's turn | 5% | `EndedInSettlement and RemainingMPPercentage = 100 and SettlementBuildingExists >= academy and not FactionType greeks and not FactionType antigonid and IsGeneral and I_TurnNumber >=  200 and I_TurnNumber <=  300 and Trait…` |
+| at the end of the character's turn | 40% | `EndedInSettlement and RemainingMPPercentage > 90 and Trait BeingJudaean > 0 and IsGeneral and I_TurnNumber >=  200 and I_TurnNumber <=  300 and Trait Unjust >= 1` |
+| at the end of the character's turn | 5% | `EndedInSettlement and RemainingMPPercentage > 90 and SettlementBuildingExists >= academy and not FactionType greeks and not FactionType antigonid and IsGeneral and I_TurnNumber >=  200 and I_TurnNumber <=  300 and Trait …` |
 
 </details>
 
@@ -1487,7 +1487,7 @@ Acquisition is tied to traits: [Proudly Scarred](/Tarnholm/ris-wiki/wiki/traits-
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 3% | `Trait ExpensiveTastes >= 1 and RemainingMPPercentage = 100 and SettlementBuildingExists >= governors_villa and Trait BattleScarred <= 1` |
+| ending a turn in a settlement | 3% | `Trait ExpensiveTastes >= 1 and RemainingMPPercentage > 90 and SettlementBuildingExists >= governors_villa and Trait BattleScarred <= 1` |
 
 </details>
 
@@ -1508,8 +1508,8 @@ Acquisition is tied to the trait: [Fluent Speaker](/Tarnholm/ris-wiki/wiki/trait
 
 | When | Chance | Conditions |
 |---|---:|---|
-| at the end of the character's turn | 40% | `EndedInSettlement and RemainingMPPercentage = 100 and SettlementBuildingExists >= scriptorium and SettlementBuildingExists >= sewers and not CultureType barbarian and not CultureType celtiberian and not CultureType britt…` |
-| at the end of the character's turn | 40% | `EndedInSettlement and RemainingMPPercentage = 100 and SettlementBuildingExists >= scriptorium and SettlementBuildingExists >= sewers and not CultureType barbarian and not CultureType celtiberian and not CultureType britt…` |
+| at the end of the character's turn | 40% | `EndedInSettlement and RemainingMPPercentage > 90 and SettlementBuildingExists >= scriptorium and SettlementBuildingExists >= sewers and not CultureType barbarian and not CultureType celtiberian and not CultureType britto…` |
+| at the end of the character's turn | 40% | `EndedInSettlement and RemainingMPPercentage > 90 and SettlementBuildingExists >= scriptorium and SettlementBuildingExists >= sewers and not CultureType barbarian and not CultureType celtiberian and not CultureType britto…` |
 
 </details>
 
@@ -1530,8 +1530,8 @@ Acquisition is tied to the trait: [Fluent Speaker](/Tarnholm/ris-wiki/wiki/trait
 
 | When | Chance | Conditions |
 |---|---:|---|
-| at the end of the character's turn | 40% | `EndedInSettlement and RemainingMPPercentage = 100 and SettlementBuildingExists >= odeon and not CultureType barbarian and not CultureType celtiberian and not CultureType brittonic and not CultureType germanic and not Cul…` |
-| at the end of the character's turn | 40% | `EndedInSettlement and RemainingMPPercentage = 100 and SettlementBuildingExists >= odeon and not CultureType barbarian and not CultureType celtiberian and not CultureType brittonic and not CultureType germanic and not Cul…` |
+| at the end of the character's turn | 40% | `EndedInSettlement and RemainingMPPercentage > 90 and SettlementBuildingExists >= odeon and not CultureType barbarian and not CultureType celtiberian and not CultureType brittonic and not CultureType germanic and not Cult…` |
+| at the end of the character's turn | 40% | `EndedInSettlement and RemainingMPPercentage > 90 and SettlementBuildingExists >= odeon and not CultureType barbarian and not CultureType celtiberian and not CultureType brittonic and not CultureType germanic and not Cult…` |
 
 </details>
 
@@ -1552,7 +1552,7 @@ Acquisition is tied to the trait: [Promising Commander](/Tarnholm/ris-wiki/wiki/
 
 | When | Chance | Conditions |
 |---|---:|---|
-| at the end of the character's turn | 40% | `EndedInSettlement and RemainingMPPercentage = 100 and SettlementBuildingExists >= ludus_magnus and not CultureType barbarian and not CultureType celtiberian and not CultureType brittonic and not CultureType germanic and …` |
+| at the end of the character's turn | 40% | `EndedInSettlement and RemainingMPPercentage > 90 and SettlementBuildingExists >= ludus_magnus and not CultureType barbarian and not CultureType celtiberian and not CultureType brittonic and not CultureType germanic and n…` |
 
 </details>
 
@@ -1580,12 +1580,12 @@ Acquisition is tied to traits: [Educated in Carthage](/Tarnholm/ris-wiki/wiki/tr
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 3% | `Trait Superstitious >= 1 and RemainingMPPercentage = 100` |
-| at the end of the character's turn | 2% | `EndedInSettlement and RemainingMPPercentage = 100 and SettlementBuildingExists >= awesome_temple and Trait Superstitious >= 1 and FactionType parni` |
-| ending a turn in a settlement | 2% | `Trait Superstitious >= 1 and RemainingMPPercentage = 100 and SettlementBuildingExists >= awesome_temple` |
-| ending a turn in a settlement | 5% | `Trait Superstitious >= 1 and RemainingMPPercentage = 100 and SettlementBuildingExists >= academy and Trait Interested_Sciences >= 1` |
-| ending a turn in a settlement | 2% | `RemainingMPPercentage = 100 and SettlementBuildingExists >= scriptorium_sp1 and Trait Superstitious >= 1 and IsGeneral` |
-| ending a turn in a settlement | 2% | `RemainingMPPercentage = 100 and SettlementBuildingExists = scriptorium_sp2 and Trait Superstitious >= 1 and IsGeneral` |
+| ending a turn in a settlement | 3% | `Trait Superstitious >= 1 and RemainingMPPercentage > 90` |
+| at the end of the character's turn | 2% | `EndedInSettlement and RemainingMPPercentage > 90 and SettlementBuildingExists >= awesome_temple and Trait Superstitious >= 1 and FactionType parni` |
+| ending a turn in a settlement | 2% | `Trait Superstitious >= 1 and RemainingMPPercentage > 90 and SettlementBuildingExists >= awesome_temple` |
+| ending a turn in a settlement | 5% | `Trait Superstitious >= 1 and RemainingMPPercentage > 90 and SettlementBuildingExists >= academy and Trait Interested_Sciences >= 1` |
+| ending a turn in a settlement | 2% | `RemainingMPPercentage > 90 and SettlementBuildingExists >= scriptorium_sp1 and Trait Superstitious >= 1 and IsGeneral` |
+| ending a turn in a settlement | 2% | `RemainingMPPercentage > 90 and SettlementBuildingExists = scriptorium_sp2 and Trait Superstitious >= 1 and IsGeneral` |
 | on coming of age | 2% | `Trait CarthageEducation = 1 and RandomPercent < 10` |
 
 </details>
@@ -1614,11 +1614,11 @@ Acquisition is tied to traits: [Likes Sciences](/Tarnholm/ris-wiki/wiki/traits-l
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 1% | `RemainingMPPercentage = 100 and SettlementBuildingExists >= ludus_magnus and SettlementBuildingExists <= scriptorium_sp3 and not FactionType antigonid and not FactionType greeks and not FactionType sparta and not Faction…` |
-| ending a turn in a settlement | 1% | `RemainingMPPercentage = 100 and SettlementBuildingExists >= awesome_temple and Trait Superstitious > 0` |
-| ending a turn in a settlement | 1% | `Trait Interested_Sciences >= 2 and RemainingMPPercentage = 100 and SettlementBuildingExists >= academy and RandomPercent < 10` |
-| at the end of the character's turn | 1% | `EndedInSettlement and RemainingMPPercentage = 100 and SettlementBuildingExists >= large_temple and Trait Superstitious >= 1 and IsGeneral` |
-| ending a turn in a settlement | 1% | `RemainingMPPercentage = 100 and SettlementBuildingExists = scriptorium_sp1 and Trait Superstitious >= 1 and IsGeneral` |
+| ending a turn in a settlement | 1% | `RemainingMPPercentage > 90 and SettlementBuildingExists >= ludus_magnus and SettlementBuildingExists <= scriptorium_sp3 and not FactionType antigonid and not FactionType greeks and not FactionType sparta and not FactionT…` |
+| ending a turn in a settlement | 1% | `RemainingMPPercentage > 90 and SettlementBuildingExists >= awesome_temple and Trait Superstitious > 0` |
+| ending a turn in a settlement | 1% | `Trait Interested_Sciences >= 2 and RemainingMPPercentage > 90 and SettlementBuildingExists >= academy and RandomPercent < 10` |
+| at the end of the character's turn | 1% | `EndedInSettlement and RemainingMPPercentage > 90 and SettlementBuildingExists >= large_temple and Trait Superstitious >= 1 and IsGeneral` |
+| ending a turn in a settlement | 1% | `RemainingMPPercentage > 90 and SettlementBuildingExists = scriptorium_sp1 and Trait Superstitious >= 1 and IsGeneral` |
 
 </details>
 
@@ -1644,7 +1644,7 @@ Acquisition is tied to traits: [Likes Sciences](/Tarnholm/ris-wiki/wiki/traits-l
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 4% | `AgentType = diplomat and RemainingMPPercentage = 100 and SettlementBuildingExists >= ludus_magnus and ( CultureType e_hellenistic or CultureType w_hellenistic or CultureType greek )` |
+| ending a turn in a settlement | 4% | `AgentType = diplomat and RemainingMPPercentage > 90 and SettlementBuildingExists >= ludus_magnus and ( CultureType e_hellenistic or CultureType w_hellenistic or CultureType greek )` |
 
 </details>
 
@@ -1665,7 +1665,7 @@ Acquisition is tied to the trait: [Rational Beliefs](/Tarnholm/ris-wiki/wiki/tra
 
 | When | Chance | Conditions |
 |---|---:|---|
-| at the end of the character's turn | 40% | `EndedInSettlement and RemainingMPPercentage = 100 and SettlementBuildingExists >= scriptorium and not CultureType barbarian and not CultureType celtiberian and not CultureType brittonic and not CultureType germanic and n…` |
+| at the end of the character's turn | 40% | `EndedInSettlement and RemainingMPPercentage > 90 and SettlementBuildingExists >= scriptorium and not CultureType barbarian and not CultureType celtiberian and not CultureType brittonic and not CultureType germanic and no…` |
 
 </details>
 
@@ -1693,7 +1693,7 @@ Acquisition is tied to the trait: [War Chief](/Tarnholm/ris-wiki/wiki/traits-w#w
 
 | When | Chance | Conditions |
 |---|---:|---|
-| at the end of the character's turn | 20% | `EndedInSettlement and RemainingMPPercentage = 100 and FactionType arevaci and I_TurnNumber >=  280 and I_TurnNumber <=  330 and Trait Warlord >= 3` |
+| at the end of the character's turn | 20% | `EndedInSettlement and RemainingMPPercentage > 90 and FactionType arevaci and I_TurnNumber >=  280 and I_TurnNumber <=  330 and Trait Warlord >= 3` |
 
 </details>
 

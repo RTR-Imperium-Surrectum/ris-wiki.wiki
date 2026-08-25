@@ -10,7 +10,7 @@
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/sophene.png" alt="Sophene" width="120" height="120" style="vertical-align:middle">
 
-**[Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/armenian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Armenian](/Tarnholm/ris-wiki/wiki/religions-armenian) · **4** settlements · capital **Karkathiokerta** · **6,800** people · **2** characters · **17** faction units · **429** regional
+**[Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/armenian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Armenian](/Tarnholm/ris-wiki/wiki/religions-armenian) · **4** settlements · capital **Karkathiokerta** · **9,300** people · **2** characters · **17** faction units · **429** regional
 
 </div>
 
@@ -22,25 +22,25 @@
 
 ## Starting settlements
 
-Sophene begins with **4 settlements** and **6,800** people.
+Sophene begins with **4 settlements** and **9,300** people.
 
 | Settlement | Region | Size | Population | Already built |
 |---|---|---|---:|---|
-| [Karkathiokerta](/Tarnholm/ris-wiki/wiki/settlements-Karkathiokerta) **(capital)** | [Sophene](/Tarnholm/ris-wiki/wiki/regions-Sophene) | large town | 2,000 | 11 buildings |
-| [Tomisa](/Tarnholm/ris-wiki/wiki/settlements-Tomisa) | [Hesperos Sophene](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Sophene) | town | 1,500 | 3 buildings |
-| [Nymphaios](/Tarnholm/ris-wiki/wiki/settlements-Nymphaios) | [Kommagene](/Tarnholm/ris-wiki/wiki/regions-Kommagene) | town | 1,800 | 3 buildings |
-| [Zeugma-Kommagene](/Tarnholm/ris-wiki/wiki/settlements-Zeugma-Kommagene) | [Kato Kommagene](/Tarnholm/ris-wiki/wiki/regions-Kato_Kommagene) | town | 1,500 | 3 buildings |
+| [Karkathiokerta](/Tarnholm/ris-wiki/wiki/settlements-Karkathiokerta) **(capital)** | [Sophene](/Tarnholm/ris-wiki/wiki/regions-Sophene) | large town | 3,000 | 12 buildings |
+| [Tomisa](/Tarnholm/ris-wiki/wiki/settlements-Tomisa) | [Hesperos Sophene](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Sophene) | town | 2,500 | 3 buildings |
+| [Nymphaios](/Tarnholm/ris-wiki/wiki/settlements-Nymphaios) | [Kommagene](/Tarnholm/ris-wiki/wiki/regions-Kommagene) | town | 2,000 | 6 buildings |
+| [Zeugma-Kommagene](/Tarnholm/ris-wiki/wiki/settlements-Zeugma-Kommagene) | [Kato Kommagene](/Tarnholm/ris-wiki/wiki/regions-Kato_Kommagene) | town | 1,800 | 6 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Karkathiokerta](/Tarnholm/ris-wiki/wiki/settlements-Karkathiokerta), in [Sophene](/Tarnholm/ris-wiki/wiki/regions-Sophene)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Irrigation Ditches (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Stone Quarry (Industry)](/Tarnholm/ris-wiki/wiki/buildings-stone_quarry), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Karkathiokerta](/Tarnholm/ris-wiki/wiki/settlements-Karkathiokerta), in [Sophene](/Tarnholm/ris-wiki/wiki/regions-Sophene)** — [Small Treasury](/Tarnholm/ris-wiki/wiki/buildings-capital_treasury), [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Basin Irrigation (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Stone Quarry (Industry)](/Tarnholm/ris-wiki/wiki/buildings-stone_quarry), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
 
 **[Tomisa](/Tarnholm/ris-wiki/wiki/settlements-Tomisa), in [Hesperos Sophene](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Sophene)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region)
 
-**[Nymphaios](/Tarnholm/ris-wiki/wiki/settlements-Nymphaios), in [Kommagene](/Tarnholm/ris-wiki/wiki/regions-Kommagene)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Direct Rule, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region)
+**[Nymphaios](/Tarnholm/ris-wiki/wiki/settlements-Nymphaios), in [Kommagene](/Tarnholm/ris-wiki/wiki/regions-Kommagene)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Direct Rule, [Slope Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Orchards (Rural)](/Tarnholm/ris-wiki/wiki/buildings-agroforestry)
 
-**[Zeugma-Kommagene](/Tarnholm/ris-wiki/wiki/settlements-Zeugma-Kommagene), in [Kato Kommagene](/Tarnholm/ris-wiki/wiki/regions-Kato_Kommagene)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Direct Rule, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region)
+**[Zeugma-Kommagene](/Tarnholm/ris-wiki/wiki/settlements-Zeugma-Kommagene), in [Kato Kommagene](/Tarnholm/ris-wiki/wiki/regions-Kato_Kommagene)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Direct Rule, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Irrigation Ditches (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Grape Orchards (Rural)](/Tarnholm/ris-wiki/wiki/buildings-wine_industry)
 
 </details>
 

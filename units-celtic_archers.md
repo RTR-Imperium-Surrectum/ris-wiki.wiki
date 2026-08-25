@@ -10,27 +10,27 @@
 
 | | | Rank in roster |
 |---|---:|---|
-| Attack | 7 | `█·········` 8% |
-| Charge bonus | 2 | `█·········` 8% |
+| Attack | 7 | `█·········` 9% |
+| Charge bonus | 0 | `█·········` 0% |
 | Weapon | none | |
 | Armour | 1 | `█·········` 0% |
-| Defence skill | 15 | `██········` 24% |
+| Defence skill | 14 | `██········` 18% |
 | Shield | 0 | `█·········` 0% |
 | Morale | 4 | `█·········` 0% |
 | Discipline | low | |
 | Training | untrained | |
 | Men per unit | 40 | `████······` 36% |
-| Recruitment cost | 1,213 dn | `█·········` 7% |
-| Upkeep per turn | 444 dn | `██········` 15% |
+| Recruitment cost | 1,095 dn | `█·········` 6% |
+| Upkeep per turn | 401 dn | `██········` 15% |
 | Turns to recruit | 2 |  |
 
 
-**In battle:** Can swim · Can hide in long grass · Very good stamina
+**In battle:** Can hide in long grass · Very good stamina
 
 <details>
-<summary>The full attribute list, as the unit file writes it (5)</summary>
+<summary>The full attribute list, as the unit file writes it (4)</summary>
 
-`sea_faring`, `can_swim`, `hide_forest`, `hide_long_grass`, `very_hardy`
+`sea_faring`, `hide_forest`, `hide_long_grass`, `very_hardy`
 
 The names above are the game's own wording for these flags. A flag the mod's text never
 puts into words is left as the file writes it rather than given a meaning it never states.
@@ -39,11 +39,9 @@ puts into words is left as the file writes it rather than given a meaning it nev
 
 ## Who can recruit it
 
-A core roster unit for 41 factions, each able to raise it anywhere they hold the right building:
+A core roster unit for 40 factions, each able to raise it anywhere they hold the right building:
 
-[Aedui](/Tarnholm/ris-wiki/wiki/factions-aedui) · [Allobroges](/Tarnholm/ris-wiki/wiki/factions-allobroges) · [Ambrones](/Tarnholm/ris-wiki/wiki/factions-ambrones) · [Anartes](/Tarnholm/ris-wiki/wiki/factions-anartes) · [Apuani](/Tarnholm/ris-wiki/wiki/factions-apuani) · [Arverni](/Tarnholm/ris-wiki/wiki/factions-arverni) · [Aulerci](/Tarnholm/ris-wiki/wiki/factions-aulerci) · [Belgae](/Tarnholm/ris-wiki/wiki/factions-belgae) · [Bituriges](/Tarnholm/ris-wiki/wiki/factions-bituriges) · [Boii](/Tarnholm/ris-wiki/wiki/factions-boii) · [Breuni](/Tarnholm/ris-wiki/wiki/factions-breuni) · [Cadurci](/Tarnholm/ris-wiki/wiki/factions-cadurci) · [Cenomani](/Tarnholm/ris-wiki/wiki/factions-cenomani) · [Cimbri](/Tarnholm/ris-wiki/wiki/factions-cimbri) · [Cisalpine Boii](/Tarnholm/ris-wiki/wiki/factions-cisalpine_boii) · [Corsi](/Tarnholm/ris-wiki/wiki/factions-corsi) · [Eburones](/Tarnholm/ris-wiki/wiki/factions-eburones) · [Eravisci](/Tarnholm/ris-wiki/wiki/factions-eravisci) · [Frisii](/Tarnholm/ris-wiki/wiki/factions-frisii) · [Helvetii](/Tarnholm/ris-wiki/wiki/factions-helvetii) · [Ingauni](/Tarnholm/ris-wiki/wiki/factions-ingauni) · [Insubres](/Tarnholm/ris-wiki/wiki/factions-insubres) · [Nervii](/Tarnholm/ris-wiki/wiki/factions-nervii) · [Norici](/Tarnholm/ris-wiki/wiki/factions-norici) · [Osismii](/Tarnholm/ris-wiki/wiki/factions-osismii) · [Salassi](/Tarnholm/ris-wiki/wiki/factions-salassi) · [Salluvii](/Tarnholm/ris-wiki/wiki/factions-salluvii) · [Senones](/Tarnholm/ris-wiki/wiki/factions-senones) · [Sequani](/Tarnholm/ris-wiki/wiki/factions-sequani) · [Sotiates](/Tarnholm/ris-wiki/wiki/factions-sotiates) · [Taurisci](/Tarnholm/ris-wiki/wiki/factions-taurisci) · [Tencteri](/Tarnholm/ris-wiki/wiki/factions-tencteri) · [Teurisci](/Tarnholm/ris-wiki/wiki/factions-teurisci) · [Treveri](/Tarnholm/ris-wiki/wiki/factions-treveri) · [Ubii](/Tarnholm/ris-wiki/wiki/factions-ubii) · [Usipetes](/Tarnholm/ris-wiki/wiki/factions-usipetes) · [Veneti](/Tarnholm/ris-wiki/wiki/factions-veneti) · [Veneti (Gauls)](/Tarnholm/ris-wiki/wiki/factions-veneti_gallia) · [Vindelici](/Tarnholm/ris-wiki/wiki/factions-vindelici) · [Volcae](/Tarnholm/ris-wiki/wiki/factions-volcae)
-
-_…and 1 more._
+[Aedui](/Tarnholm/ris-wiki/wiki/factions-aedui) · [Allobroges](/Tarnholm/ris-wiki/wiki/factions-allobroges) · [Ambrones](/Tarnholm/ris-wiki/wiki/factions-ambrones) · [Anartes](/Tarnholm/ris-wiki/wiki/factions-anartes) · [Apuani](/Tarnholm/ris-wiki/wiki/factions-apuani) · [Arverni](/Tarnholm/ris-wiki/wiki/factions-arverni) · [Aulerci](/Tarnholm/ris-wiki/wiki/factions-aulerci) · [Belgae](/Tarnholm/ris-wiki/wiki/factions-belgae) · [Bituriges](/Tarnholm/ris-wiki/wiki/factions-bituriges) · [Boii](/Tarnholm/ris-wiki/wiki/factions-boii) · [Breuni](/Tarnholm/ris-wiki/wiki/factions-breuni) · [Cadurci](/Tarnholm/ris-wiki/wiki/factions-cadurci) · [Cenomani](/Tarnholm/ris-wiki/wiki/factions-cenomani) · [Cimbri](/Tarnholm/ris-wiki/wiki/factions-cimbri) · [Cisalpine Boii](/Tarnholm/ris-wiki/wiki/factions-cisalpine_boii) · [Corsi](/Tarnholm/ris-wiki/wiki/factions-corsi) · [Eburones](/Tarnholm/ris-wiki/wiki/factions-eburones) · [Eravisci](/Tarnholm/ris-wiki/wiki/factions-eravisci) · [Helvetii](/Tarnholm/ris-wiki/wiki/factions-helvetii) · [Ingauni](/Tarnholm/ris-wiki/wiki/factions-ingauni) · [Insubres](/Tarnholm/ris-wiki/wiki/factions-insubres) · [Nervii](/Tarnholm/ris-wiki/wiki/factions-nervii) · [Norici](/Tarnholm/ris-wiki/wiki/factions-norici) · [Osismii](/Tarnholm/ris-wiki/wiki/factions-osismii) · [Salassi](/Tarnholm/ris-wiki/wiki/factions-salassi) · [Salluvii](/Tarnholm/ris-wiki/wiki/factions-salluvii) · [Senones](/Tarnholm/ris-wiki/wiki/factions-senones) · [Sequani](/Tarnholm/ris-wiki/wiki/factions-sequani) · [Sotiates](/Tarnholm/ris-wiki/wiki/factions-sotiates) · [Taurisci](/Tarnholm/ris-wiki/wiki/factions-taurisci) · [Tencteri](/Tarnholm/ris-wiki/wiki/factions-tencteri) · [Teurisci](/Tarnholm/ris-wiki/wiki/factions-teurisci) · [Treveri](/Tarnholm/ris-wiki/wiki/factions-treveri) · [Ubii](/Tarnholm/ris-wiki/wiki/factions-ubii) · [Usipetes](/Tarnholm/ris-wiki/wiki/factions-usipetes) · [Veneti](/Tarnholm/ris-wiki/wiki/factions-veneti) · [Veneti (Gauls)](/Tarnholm/ris-wiki/wiki/factions-veneti_gallia) · [Vindelici](/Tarnholm/ris-wiki/wiki/factions-vindelici) · [Volcae](/Tarnholm/ris-wiki/wiki/factions-volcae) · [Volcae (Gaul)](/Tarnholm/ris-wiki/wiki/factions-volcae_gallia)
 
 <details>
 <summary>Exactly what a settlement must have, route by route (3)</summary>

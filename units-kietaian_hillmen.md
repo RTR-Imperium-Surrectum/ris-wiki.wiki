@@ -11,25 +11,25 @@
 | | | Rank in roster |
 |---|---:|---|
 | Attack | 6 | `█·········` 5% |
-| Charge bonus | 1 | `█·········` 1% |
+| Charge bonus | 1 | `█·········` 4% |
 | Weapon | none | |
 | Armour | 2 | `█·········` 13% |
-| Defence skill | 10 | `█·········` 4% |
+| Defence skill | 10 | `█·········` 5% |
 | Shield | 2 | `███·······` 26% |
-| Morale | 6 | `█·········` 6% |
+| Morale | 7 | `█·········` 11% |
 | Discipline | low | |
 | Training | untrained | |
-| Recruitment cost | 1,408 dn | `█·········` 13% |
-| Upkeep per turn | 515 dn | `██········` 21% |
+| Recruitment cost | 1,287 dn | `█·········` 10% |
+| Upkeep per turn | 471 dn | `██········` 19% |
 | Turns to recruit | 2 |  |
 
 
-**In battle:** Can swim · Very good stamina
+**In battle:** Very good stamina
 
 <details>
-<summary>The full attribute list, as the unit file writes it (4)</summary>
+<summary>The full attribute list, as the unit file writes it (3)</summary>
 
-`sea_faring`, `can_swim`, `hide_forest`, `very_hardy`
+`sea_faring`, `hide_forest`, `very_hardy`
 
 The names above are the game's own wording for these flags. A flag the mod's text never
 puts into words is left as the file writes it rather than given a meaning it never states.
@@ -60,7 +60,7 @@ Any faction holding one of the provinces below can field it.
 
 | Zone | Provinces |
 |---|---:|
-| [Cilician](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#cilician) | 9 |
+| [Cilician](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#cilician) | 10 |
 
 ## Description
 

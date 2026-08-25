@@ -66,14 +66,14 @@ The mod calls this good `dates` internally; that is the word the conditions on t
 | [Babylonia](/Tarnholm/ris-wiki/wiki/regions-Babylonia) | 3 | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) |
 | [Elymais](/Tarnholm/ris-wiki/wiki/regions-Elymais) | 3 | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) |
 | [Gerrhaia](/Tarnholm/ris-wiki/wiki/regions-Gerrhaia) | 3 | [Gerrha](/Tarnholm/ris-wiki/wiki/factions-gerrha) |
+| [Lhabwat](/Tarnholm/ris-wiki/wiki/regions-Lhabwat) | 3 | [Hadhramaut](/Tarnholm/ris-wiki/wiki/factions-hadhramaut) |
 | [Musulamia](/Tarnholm/ris-wiki/wiki/regions-Musulamia) | 3 | Rebels |
+| [Nalhan](/Tarnholm/ris-wiki/wiki/regions-Nalhan) | 3 | [Minaeans](/Tarnholm/ris-wiki/wiki/factions-minaeans) |
 | [Nasamonia](/Tarnholm/ris-wiki/wiki/regions-Nasamonia) | 3 | [Nasamones](/Tarnholm/ris-wiki/wiki/factions-nasamones) |
-| [Nassan](/Tarnholm/ris-wiki/wiki/regions-Nassan) | 3 | [Minaeans](/Tarnholm/ris-wiki/wiki/factions-minaeans) |
 | [Notia Omanitis](/Tarnholm/ris-wiki/wiki/regions-Notia_Omanitis) | 3 | Rebels |
 | [Orchoe](/Tarnholm/ris-wiki/wiki/regions-Orchoe) | 3 | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) |
 | [Portikania](/Tarnholm/ris-wiki/wiki/regions-Portikania) | 3 | Rebels |
 | [Sousiane](/Tarnholm/ris-wiki/wiki/regions-Sousiane) | 3 | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) |
-| [Ssabwat](/Tarnholm/ris-wiki/wiki/regions-Ssabwat) | 3 | [Hadhramaut](/Tarnholm/ris-wiki/wiki/factions-hadhramaut) |
 | [Taokene](/Tarnholm/ris-wiki/wiki/regions-Taokene) | 3 | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) |
 | [Yathrib](/Tarnholm/ris-wiki/wiki/regions-Yathrib) | 3 | Rebels |
 | [Abastania](/Tarnholm/ris-wiki/wiki/regions-Abastania) | 2 | Rebels |

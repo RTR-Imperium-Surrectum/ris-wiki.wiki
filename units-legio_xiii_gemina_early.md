@@ -12,13 +12,13 @@
 | Charge bonus | 13 | `█████·····` 53% |
 | Weapon | spear | |
 | Armour | 15 | `████████··` 84% |
-| Defence skill | 20 | `█████·····` 49% |
+| Defence skill | 20 | `█████·····` 48% |
 | Shield | 7 | `█████████·` 92% |
 | Morale | 13 | `███████···` 71% |
 | Discipline | normal | |
 | Training | highly_trained | |
-| Recruitment cost | 1,665 dn | `███·······` 29% |
-| Upkeep per turn | 609 dn | `████······` 44% |
+| Recruitment cost | 1,665 dn | `███·······` 31% |
+| Upkeep per turn | 609 dn | `█████·····` 47% |
 | Turns to recruit | 16 |  |
 
 

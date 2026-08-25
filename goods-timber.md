@@ -98,7 +98,7 @@ The mod calls this good `timber` internally; that is the word the conditions on 
 | [Selge](/Tarnholm/ris-wiki/wiki/factions-selge) | 1 |
 | [Sequani](/Tarnholm/ris-wiki/wiki/factions-sequani) | 1 |
 | [Silures](/Tarnholm/ris-wiki/wiki/factions-silures) | 1 |
-| [Suebi](/Tarnholm/ris-wiki/wiki/factions-suebi) | 1 |
+| [Semnones](/Tarnholm/ris-wiki/wiki/factions-suebi) | 1 |
 | [Taurisci](/Tarnholm/ris-wiki/wiki/factions-taurisci) | 1 |
 | [Trapezus](/Tarnholm/ris-wiki/wiki/factions-trapezus) | 1 |
 | [Tylis](/Tarnholm/ris-wiki/wiki/factions-tylis) | 1 |
@@ -279,7 +279,7 @@ The mod calls this good `timber` internally; that is the word the conditions on 
 | [Sabinia-Aequia](/Tarnholm/ris-wiki/wiki/regions-Sabinia-Aequia) | 1 | [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii) |
 | [Salassia](/Tarnholm/ris-wiki/wiki/regions-Salassia) | 1 | [Salassi](/Tarnholm/ris-wiki/wiki/factions-salassi) |
 | [Samothrake](/Tarnholm/ris-wiki/wiki/regions-Samothrake) | 1 | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) |
-| [Semnonia](/Tarnholm/ris-wiki/wiki/regions-Semnonia) | 1 | [Suebi](/Tarnholm/ris-wiki/wiki/factions-suebi) |
+| [Semnonia](/Tarnholm/ris-wiki/wiki/regions-Semnonia) | 1 | [Semnones](/Tarnholm/ris-wiki/wiki/factions-suebi) |
 | [Sequania](/Tarnholm/ris-wiki/wiki/regions-Sequania) | 1 | [Sequani](/Tarnholm/ris-wiki/wiki/factions-sequani) |
 | [Sudenia](/Tarnholm/ris-wiki/wiki/regions-Sudenia) | 1 | Rebels |
 | [Suessionia](/Tarnholm/ris-wiki/wiki/regions-Suessionia) | 1 | [Belgae](/Tarnholm/ris-wiki/wiki/factions-belgae) |

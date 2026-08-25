@@ -10,7 +10,7 @@
 
 | | | Rank in roster |
 |---|---:|---|
-| Attack | 11 | `████······` 44% |
+| Attack | 11 | `█████·····` 45% |
 | Charge bonus | 3 | `██········` 16% |
 | Weapon | none | |
 | Armour | 3 | `██········` 22% |
@@ -20,17 +20,17 @@
 | Discipline | normal | |
 | Training | untrained | |
 | Men per unit | 40 | `████······` 36% |
-| Recruitment cost | 1,809 dn | `████······` 38% |
-| Upkeep per turn | 662 dn | `██████····` 57% |
+| Recruitment cost | 1,632 dn | `███·······` 29% |
+| Upkeep per turn | 597 dn | `████······` 42% |
 | Turns to recruit | 3 |  |
 
 
-**In battle:** Can swim · Can hide in long grass · Very good stamina
+**In battle:** Can hide in long grass · Very good stamina
 
 <details>
-<summary>The full attribute list, as the unit file writes it (7)</summary>
+<summary>The full attribute list, as the unit file writes it (4)</summary>
 
-`sea_faring`, `can_swim`, `hide_forest`, `hide_long_grass`, `no_custom`, `mercenary_unit`, `very_hardy`
+`sea_faring`, `hide_forest`, `hide_long_grass`, `very_hardy`
 
 The names above are the game's own wording for these flags. A flag the mod's text never
 puts into words is left as the file writes it rather than given a meaning it never states.
@@ -39,15 +39,19 @@ puts into words is left as the file writes it rather than given a meaning it nev
 
 ## Who can recruit it
 
-No faction has this on its core roster: it can be raised only in the provinces below.
+A core roster unit for one faction, which can raise it anywhere it holds the right building:
+
+[Royal Scythians](/Tarnholm/ris-wiki/wiki/factions-royal_scythians)
 
 Any faction holding one of the provinces below can field it.
 
 <details>
-<summary>Exactly what a settlement must have, route by route (1)</summary>
+<summary>Exactly what a settlement must have, route by route (3)</summary>
 
 | Building | Also requires |
 |---|---|
+| Direct Rule | Tier 3 Military Industrial Complex · Tier 2 Colony |
+| Homeland | Tier 2 Military Industrial Complex |
 | Region Information Scroll | Tier 2 Military Industrial Complex · Scythian area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built |
 
 </details>

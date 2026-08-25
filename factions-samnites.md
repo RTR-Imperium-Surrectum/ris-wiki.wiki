@@ -10,7 +10,7 @@
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/samnites.png" alt="Samnites" width="120" height="120" style="vertical-align:middle">
 
-**[Roman](/Tarnholm/ris-wiki/wiki/cultures-roman)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/italic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Italic](/Tarnholm/ris-wiki/wiki/religions-italic) · **2** settlements · capital **Bovianum** · **3,300** people · **2** characters · **11** faction units · **432** regional
+**[Roman](/Tarnholm/ris-wiki/wiki/cultures-roman)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/italic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Italic](/Tarnholm/ris-wiki/wiki/religions-italic) · **2** settlements · capital **Bovianum** · **4,100** people · **2** characters · **11** faction units · **432** regional
 
 </div>
 
@@ -22,17 +22,17 @@
 
 ## Starting settlements
 
-Samnites begins with **2 settlements** and **3,300** people.
+Samnites begins with **2 settlements** and **4,100** people.
 
 | Settlement | Region | Size | Population | Already built |
 |---|---|---|---:|---|
-| [Bovianum](/Tarnholm/ris-wiki/wiki/settlements-Bovianum) **(capital)** | [Pentria-Carricinia](/Tarnholm/ris-wiki/wiki/regions-Pentria-Carricinia) | large town | 1,800 | 9 buildings |
-| [Compsa](/Tarnholm/ris-wiki/wiki/settlements-Compsa) | [Hirpinia](/Tarnholm/ris-wiki/wiki/regions-Hirpinia) | town | 1,500 | 3 buildings |
+| [Bovianum](/Tarnholm/ris-wiki/wiki/settlements-Bovianum) **(capital)** | [Pentria-Carricinia](/Tarnholm/ris-wiki/wiki/regions-Pentria-Carricinia) | large town | 2,300 | 9 buildings |
+| [Compsa](/Tarnholm/ris-wiki/wiki/settlements-Compsa) | [Hirpinia](/Tarnholm/ris-wiki/wiki/regions-Hirpinia) | town | 1,800 | 3 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Bovianum](/Tarnholm/ris-wiki/wiki/settlements-Bovianum), in [Pentria-Carricinia](/Tarnholm/ris-wiki/wiki/regions-Pentria-Carricinia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Slope Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Bovianum](/Tarnholm/ris-wiki/wiki/settlements-Bovianum), in [Pentria-Carricinia](/Tarnholm/ris-wiki/wiki/regions-Pentria-Carricinia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Highland Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
 
 **[Compsa](/Tarnholm/ris-wiki/wiki/settlements-Compsa), in [Hirpinia](/Tarnholm/ris-wiki/wiki/regions-Hirpinia)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region)
 

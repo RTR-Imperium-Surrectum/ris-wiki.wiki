@@ -10,7 +10,7 @@
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/crobyzi.png" alt="Crobyzi" width="120" height="120" style="vertical-align:middle">
 
-**[Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/thracian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Thracian](/Tarnholm/ris-wiki/wiki/religions-thracian) · **1** settlement · capital **Kapidaua** · **1,500** people · **2** characters · **14** faction units · **431** regional
+**[Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/thracian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Thracian](/Tarnholm/ris-wiki/wiki/religions-thracian) · **1** settlement · capital **Kapidaua** · **2,700** people · **2** characters · **14** faction units · **431** regional
 
 </div>
 
@@ -22,16 +22,16 @@
 
 ## Starting settlements
 
-Crobyzi begins with **1 settlement** and **1,500** people.
+Crobyzi begins with **1 settlement** and **2,700** people.
 
 | Settlement | Region | Size | Population | Already built |
 |---|---|---|---:|---|
-| [Kapidaua](/Tarnholm/ris-wiki/wiki/settlements-Kapidaua) **(capital)** | [Krobyzia](/Tarnholm/ris-wiki/wiki/regions-Krobyzia) | large town | 1,500 | 9 buildings |
+| [Kapidaua](/Tarnholm/ris-wiki/wiki/settlements-Kapidaua) **(capital)** | [Krobyzia](/Tarnholm/ris-wiki/wiki/regions-Krobyzia) | large town | 2,700 | 10 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Kapidaua](/Tarnholm/ris-wiki/wiki/settlements-Kapidaua), in [Krobyzia](/Tarnholm/ris-wiki/wiki/regions-Krobyzia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Hemp Farm (Rural)](/Tarnholm/ris-wiki/wiki/buildings-hemp_cultivation), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Kapidaua](/Tarnholm/ris-wiki/wiki/settlements-Kapidaua), in [Krobyzia](/Tarnholm/ris-wiki/wiki/regions-Krobyzia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Contour Furrows (Crops)](/Tarnholm/ris-wiki/wiki/buildings-rainfed_farming), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Hemp Farm (Rural)](/Tarnholm/ris-wiki/wiki/buildings-hemp_cultivation)
 
 </details>
 

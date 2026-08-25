@@ -10,7 +10,7 @@
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/scordisci.png" alt="Scordisci" width="120" height="120" style="vertical-align:middle">
 
-**[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) · **4** settlements · capital **Singidounon** · **6,200** people · **2** characters · **21** faction units · **428** regional
+**[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) · **4** settlements · capital **Singidounon** · **7,800** people · **2** characters · **21** faction units · **428** regional
 
 </div>
 
@@ -34,23 +34,23 @@
 
 ## Starting settlements
 
-Scordisci begins with **4 settlements** and **6,200** people.
+Scordisci begins with **4 settlements** and **7,800** people.
 
 | Settlement | Region | Size | Population | Already built |
 |---|---|---|---:|---|
-| [Singidounon](/Tarnholm/ris-wiki/wiki/settlements-Singidounon) **(capital)** | [Skordiskia](/Tarnholm/ris-wiki/wiki/regions-Skordiskia) | large town | 2,000 | 11 buildings |
-| [Akouminkon](/Tarnholm/ris-wiki/wiki/settlements-Akouminkon) | [Boreia Skordiskia](/Tarnholm/ris-wiki/wiki/regions-Boreia_Skordiskia) | town | 1,500 | 3 buildings |
-| [Kapedounon](/Tarnholm/ris-wiki/wiki/settlements-Kapedounon) | [Hesperos Skordiskia](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Skordiskia) | town | 1,300 | 3 buildings |
-| [Sirmion](/Tarnholm/ris-wiki/wiki/settlements-Sirmion) | [Amantinia](/Tarnholm/ris-wiki/wiki/regions-Amantinia) | town | 1,400 | 4 buildings |
+| [Singidounon](/Tarnholm/ris-wiki/wiki/settlements-Singidounon) **(capital)** | [Skordiskia](/Tarnholm/ris-wiki/wiki/regions-Skordiskia) | large town | 2,500 | 12 buildings |
+| [Akouminkon](/Tarnholm/ris-wiki/wiki/settlements-Akouminkon) | [Boreia Skordiskia](/Tarnholm/ris-wiki/wiki/regions-Boreia_Skordiskia) | town | 1,800 | 5 buildings |
+| [Kapedounon](/Tarnholm/ris-wiki/wiki/settlements-Kapedounon) | [Hesperos Skordiskia](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Skordiskia) | town | 1,600 | 4 buildings |
+| [Sirmion](/Tarnholm/ris-wiki/wiki/settlements-Sirmion) | [Amantinia](/Tarnholm/ris-wiki/wiki/regions-Amantinia) | town | 1,900 | 4 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Singidounon](/Tarnholm/ris-wiki/wiki/settlements-Singidounon), in [Skordiskia](/Tarnholm/ris-wiki/wiki/regions-Skordiskia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Horse Trainer (Rural)](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Contour Furrows (Crops)](/Tarnholm/ris-wiki/wiki/buildings-rainfed_farming), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Singidounon](/Tarnholm/ris-wiki/wiki/settlements-Singidounon), in [Skordiskia](/Tarnholm/ris-wiki/wiki/regions-Skordiskia)** — [Small Treasury](/Tarnholm/ris-wiki/wiki/buildings-capital_treasury), [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Contour Furrows (Crops)](/Tarnholm/ris-wiki/wiki/buildings-rainfed_farming), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Horse Trainer (Rural)](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer)
 
-**[Akouminkon](/Tarnholm/ris-wiki/wiki/settlements-Akouminkon), in [Boreia Skordiskia](/Tarnholm/ris-wiki/wiki/regions-Boreia_Skordiskia)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region)
+**[Akouminkon](/Tarnholm/ris-wiki/wiki/settlements-Akouminkon), in [Boreia Skordiskia](/Tarnholm/ris-wiki/wiki/regions-Boreia_Skordiskia)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Reedland Pasturing (Adaptive husbandry)](/Tarnholm/ris-wiki/wiki/buildings-wetland_pastoralism)
 
-**[Kapedounon](/Tarnholm/ris-wiki/wiki/settlements-Kapedounon), in [Hesperos Skordiskia](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Skordiskia)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Direct Rule, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region)
+**[Kapedounon](/Tarnholm/ris-wiki/wiki/settlements-Kapedounon), in [Hesperos Skordiskia](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Skordiskia)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Direct Rule, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market)
 
 **[Sirmion](/Tarnholm/ris-wiki/wiki/settlements-Sirmion), in [Amantinia](/Tarnholm/ris-wiki/wiki/regions-Amantinia)** — [Small Colony](/Tarnholm/ris-wiki/wiki/buildings-colony), [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Direct Rule, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region)
 

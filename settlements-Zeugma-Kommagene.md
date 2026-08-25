@@ -15,7 +15,7 @@ The settlement of the region of **[Kato Kommagene](/Tarnholm/ris-wiki/wiki/regio
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/eastern__region_base.png" alt="" width="32"> | [hinterland region](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [**Region Information Scroll**](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__irrigation_ditches.png" alt="" width="32"> | [irrigated farming](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming) | [**Irrigation Ditches (Crops)**](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/eastern__trader.png" alt="" width="32"> | [market](/Tarnholm/ris-wiki/wiki/buildings-market) | [**Local Barter**](/Tarnholm/ris-wiki/wiki/buildings-market) |
-|  | [wine industry](/Tarnholm/ris-wiki/wiki/buildings-wine_industry) | [**Grape Orchards (Rural)**](/Tarnholm/ris-wiki/wiki/buildings-wine_industry) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__wine_1.png" alt="" width="32"> | [wine industry](/Tarnholm/ris-wiki/wiki/buildings-wine_industry) | [**Grape Orchards (Rural)**](/Tarnholm/ris-wiki/wiki/buildings-wine_industry) |
 
 ## What can be recruited here
 

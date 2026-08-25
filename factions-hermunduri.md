@@ -10,7 +10,7 @@
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/hermunduri.png" alt="Hermunduri" width="120" height="120" style="vertical-align:middle">
 
-**[Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/germanic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Germanic](/Tarnholm/ris-wiki/wiki/religions-germanic) · **1** settlement · capital **Mersovium** · **1,550** people · **2** characters · **17** faction units · **438** regional
+**[Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/germanic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Germanic](/Tarnholm/ris-wiki/wiki/religions-germanic) · **1** settlement · capital **Mersovium** · **2,400** people · **2** characters · **17** faction units · **438** regional
 
 </div>
 
@@ -22,16 +22,16 @@
 
 ## Starting settlements
 
-Hermunduri begins with **1 settlement** and **1,550** people.
+Hermunduri begins with **1 settlement** and **2,400** people.
 
 | Settlement | Region | Size | Population | Already built |
 |---|---|---|---:|---|
-| [Mersovium](/Tarnholm/ris-wiki/wiki/settlements-Mersovium) **(capital)** | [Hermunduria](/Tarnholm/ris-wiki/wiki/regions-Hermunduria) | large town | 1,550 | 10 buildings |
+| [Mersovium](/Tarnholm/ris-wiki/wiki/settlements-Mersovium) **(capital)** | [Hermunduria](/Tarnholm/ris-wiki/wiki/regions-Hermunduria) | large town | 2,400 | 8 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Mersovium](/Tarnholm/ris-wiki/wiki/settlements-Mersovium), in [Hermunduria](/Tarnholm/ris-wiki/wiki/regions-Hermunduria)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Reedland Pasturing (Adaptive husbandry)](/Tarnholm/ris-wiki/wiki/buildings-wetland_pastoralism), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Mersovium](/Tarnholm/ris-wiki/wiki/settlements-Mersovium), in [Hermunduria](/Tarnholm/ris-wiki/wiki/regions-Hermunduria)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Reedland Pasturing (Adaptive husbandry)](/Tarnholm/ris-wiki/wiki/buildings-wetland_pastoralism)
 
 </details>
 

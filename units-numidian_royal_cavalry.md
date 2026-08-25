@@ -14,9 +14,9 @@
 | Charge bonus | 36 | `██████████` 97% |
 | Weapon | spear | |
 | Armour | 10 | `██████····` 55% |
-| Defence skill | 22 | `██████····` 60% |
-| Shield | 4 | `█████·····` 48% |
-| Morale | 14 | `████████··` 80% |
+| Defence skill | 22 | `██████····` 59% |
+| Shield | 4 | `█████·····` 49% |
+| Morale | 14 | `████████··` 79% |
 | Discipline | normal | |
 | Training | highly_trained | |
 | Men per unit | 32 | `██········` 18% |

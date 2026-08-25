@@ -2,7 +2,7 @@
 
 [← all traits](/Tarnholm/ris-wiki/wiki/traits) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-**103** traits whose display name begins with **S**.
+**105** traits whose display name begins with **S**.
 [A](/Tarnholm/ris-wiki/wiki/traits-a) · [B](/Tarnholm/ris-wiki/wiki/traits-b) · [C](/Tarnholm/ris-wiki/wiki/traits-c) · [D](/Tarnholm/ris-wiki/wiki/traits-d) · [E](/Tarnholm/ris-wiki/wiki/traits-e) · [F](/Tarnholm/ris-wiki/wiki/traits-f) · [G](/Tarnholm/ris-wiki/wiki/traits-g) · [H](/Tarnholm/ris-wiki/wiki/traits-h) · [I](/Tarnholm/ris-wiki/wiki/traits-i) · [J](/Tarnholm/ris-wiki/wiki/traits-j) · [K](/Tarnholm/ris-wiki/wiki/traits-k) · [L](/Tarnholm/ris-wiki/wiki/traits-l) · [M](/Tarnholm/ris-wiki/wiki/traits-m) · [N](/Tarnholm/ris-wiki/wiki/traits-n) · [O](/Tarnholm/ris-wiki/wiki/traits-o) · [P](/Tarnholm/ris-wiki/wiki/traits-p) · [Q](/Tarnholm/ris-wiki/wiki/traits-q) · [R](/Tarnholm/ris-wiki/wiki/traits-r) · **S** · [T](/Tarnholm/ris-wiki/wiki/traits-t) · [U](/Tarnholm/ris-wiki/wiki/traits-u) · [V](/Tarnholm/ris-wiki/wiki/traits-v) · [W](/Tarnholm/ris-wiki/wiki/traits-w) · [Y](/Tarnholm/ris-wiki/wiki/traits-y) · [Z](/Tarnholm/ris-wiki/wiki/traits-z)
 
 ### Sacker of Cirta
@@ -45,6 +45,58 @@ Appears on family members — generals, governors, leaders.
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
 | enslave population | +1 | 100% | `SettlementName Delphoi and Trait Delphoi_Sacker < 1 and not CultureType barbarian` |
+
+</details>
+
+---
+
+### Salinator
+
+Appears on family members — generals, governors, leaders · at most **1** character may hold it · never on 21 of the cultures.
+
+**Effects:** +2 Tax Collection · grants the epithet _Salinator_
+
+> During his time as a Censor, this man found himself often quarrelling with the other Censor, particularly concerning a salt tax which made him known by most as Salinator.
+
+<details>
+<summary>Cultures that never receive it (21)</summary>
+
+[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) · [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian) · [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) · [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) · [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) · [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) · [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) · [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) · [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) · [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian) · [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic) · [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) · [Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian) · [Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian)
+
+</details>
+
+<details>
+<summary>How it is gained — 1 trigger, at the end of the character's turn</summary>
+
+| When | Points | Chance | Conditions |
+|---|---|---:|---|
+| at the end of the character's turn | +1 | 5% | `Trait Censor_Term > 0 and CultureType roman and Trait Salinator_Dynasty < 1 and I_TurnNumber >=  100 and I_TurnNumber <  280` |
+
+</details>
+
+---
+
+### Salinator (Salinator Dynasty)
+
+Appears on family members — generals, governors, leaders · sons inherit it 1% of the time · never on 21 of the cultures.
+
+**Effects:** no stat effects · grants the epithet _Salinator_
+
+> This man is descended from a famous Roman who during his time as a Censor, found himself often quarrelling with the other Censor, particularly concerning a salt tax which made him known by most as Salinator.
+
+<details>
+<summary>Cultures that never receive it (21)</summary>
+
+[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) · [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian) · [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) · [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) · [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) · [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) · [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) · [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) · [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) · [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian) · [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic) · [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) · [Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian) · [Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian)
+
+</details>
+
+<details>
+<summary>How it is gained — 1 trigger, on coming of age</summary>
+
+| When | Points | Chance | Conditions |
+|---|---|---:|---|
+| on coming of age | +1 | 100% | `FatherTrait Salinator > 0 and Trait Salinator_Dynasty < 1` |
 
 </details>
 
@@ -2081,7 +2133,7 @@ Appears on family members — generals, governors, leaders · **4** levels · pu
 </details>
 
 <details>
-<summary>How it is gained — 13 triggers, at the end of the character's turn, when offered for adoption, lesser general offered for adoption, brother adopted</summary>
+<summary>How it is gained — 14 triggers, at the end of the character's turn, when offered for adoption, lesser general offered for adoption, brother adopted</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -2098,6 +2150,7 @@ Appears on family members — generals, governors, leaders · **4** levels · pu
 | ending a turn in a settlement | +1 | 10% | `CultureType roman and Trait Estates > 0 and Trait Corrupt > 1` |
 | ending a turn in a settlement | +1 | 10% | `CultureType roman and Trait Estates > 0 and Trait Greed > 1` |
 | ending a turn in a settlement | +1 | 10% | `CultureType roman and Trait Estates > 0 and Trait GoodAdministrator > 1` |
+| when a building completes in the governed city | +3 | 100% | `SettlementBuildingFinished >= slave_trader and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 ) and Trait Optimate > 2` |
 
 </details>
 
@@ -2171,10 +2224,10 @@ Appears on family members — generals, governors, leaders · **6** levels · pu
 
 </details>
 
-Retinue whose arrival is tied to this trait: [Brewer](/Tarnholm/ris-wiki/wiki/ancillaries-b#brewer), [Cupbearer](/Tarnholm/ris-wiki/wiki/ancillaries-c#cupbearer), [Drinking Companion](/Tarnholm/ris-wiki/wiki/ancillaries-d#drinking-companion), [Drunken "Uncle"](/Tarnholm/ris-wiki/wiki/ancillaries-d#drunken-uncle), [Evil Mother-in-Law](/Tarnholm/ris-wiki/wiki/ancillaries-e#evil-mother-in-law), [Falernian Winemaker](/Tarnholm/ris-wiki/wiki/ancillaries-f#falernian-winemaker), [Porcius Cato](/Tarnholm/ris-wiki/wiki/ancillaries-p#porcius-cato), [Slubberdegullion](/Tarnholm/ris-wiki/wiki/ancillaries-s#slubberdegullion), [Terrible Poet](/Tarnholm/ris-wiki/wiki/ancillaries-t#terrible-poet), [Thracian Musicians](/Tarnholm/ris-wiki/wiki/ancillaries-t#thracian-musicians), [Wine Horn](/Tarnholm/ris-wiki/wiki/ancillaries-w#wine-horn), [Wine Horn](/Tarnholm/ris-wiki/wiki/ancillaries-w#wine-horn-wine-horn2), and 3 more.
+Retinue whose arrival is tied to this trait: [Brewer](/Tarnholm/ris-wiki/wiki/ancillaries-b#brewer), [Cupbearer](/Tarnholm/ris-wiki/wiki/ancillaries-c#cupbearer), [Drinking Companion](/Tarnholm/ris-wiki/wiki/ancillaries-d#drinking-companion), [Drunken "Uncle"](/Tarnholm/ris-wiki/wiki/ancillaries-d#drunken-uncle), [Evil Mother-in-Law](/Tarnholm/ris-wiki/wiki/ancillaries-e#evil-mother-in-law), [Falernian Winemaker](/Tarnholm/ris-wiki/wiki/ancillaries-f#falernian-winemaker), [Porcius Cato](/Tarnholm/ris-wiki/wiki/ancillaries-p#porcius-cato), [Slubberdegullion](/Tarnholm/ris-wiki/wiki/ancillaries-s#slubberdegullion), [Terrible Poet](/Tarnholm/ris-wiki/wiki/ancillaries-t#terrible-poet), [Thracian Musicians](/Tarnholm/ris-wiki/wiki/ancillaries-t#thracian-musicians), [Water-Drinking Servant](/Tarnholm/ris-wiki/wiki/ancillaries-w#water-drinking-servant), [Wine Horn](/Tarnholm/ris-wiki/wiki/ancillaries-w#wine-horn), and 4 more.
 
 <details>
-<summary>How it is gained — 53 triggers, after a battle, when offered for adoption, when offered for marriage, ending a turn in a settlement</summary>
+<summary>How it is gained — 54 triggers, after a battle, when offered for adoption, when offered for marriage, ending a turn in a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -2207,6 +2260,7 @@ Retinue whose arrival is tied to this trait: [Brewer](/Tarnholm/ris-wiki/wiki/an
 | ending a turn in a settlement | +1 | 1% | `Trait Capuan_Luxury < 2 and Trait Disciplinarian < 2 and Trait Stoic < 1 and Trait Austere < 1 and not FactionType capua and SettlementName Capua` |
 | ending a turn in a settlement | +1 | 2% | `RemainingMPPercentage > 85 and Trait Austere < 1 and Trait NaturalIntelligence < 5 and Trait Stoic < 1 and Trait Wealthy > 0 and Trait Drink > 1` |
 | ending a turn in a settlement | +1 | 2% | `RemainingMPPercentage > 85 and Trait Austere < 1 and Trait NaturalIntelligence < 5 and Trait Stoic < 1 and Trait Wealthy_Barbarian > 0 and Trait Drink > 1` |
+| at the end of the character's turn | +1 | 10% | `IsGeneral and FactionLeaderTrait Artemis_Patron > 0` |
 | when offered for marriage | +1 | 100% | `FactionType athens and Trait GreekCityAssigned < 1 and I_SettlementOwner Leontinoi = athens and RandomPercent < 3` |
 | when offered for adoption | +1 | 100% | `FactionType athens and Trait GreekCityAssigned < 1 and I_SettlementOwner Leontinoi = athens and RandomPercent < 3` |
 | lesser general offered for adoption | +1 | 100% | `FactionType athens and Trait GreekCityAssigned < 1 and I_SettlementOwner Leontinoi = athens and RandomPercent < 3` |
@@ -2551,7 +2605,7 @@ Appears on family members — generals, governors, leaders · pulls against [Dou
 
 **Effects:** +1 Influence
 
-> Spoils collected on the battlefield after an engagement, or found in a captured town are used to decorate the temples of the gods, triumphal arches, porticoes, and other places of public resort, and sometimes serve to arm the people in the hour of extreme need, but those which are gained by individual prowess are considered the undoubted property of the successful combatant, and are exhibited in the most conspicuous part of his dwelling, being hung up in the atrium, suspended from the door-posts, or arranged in the vestibulum, with appropriate inscriptions. Of all spoils, the most important is the Spolia Opima, a term applied to those only which the commander-in-chief of a Roman army stripped in a field of battle from the leader of the foe.
+> Spoils collected on the battlefield after an engagement, or found in a captured town are used to decorate the temples of the gods, triumphal arches, porticoes, and other places of public resort, and sometimes serve to arm the people in the hour of extreme need, but those which are gained by individual prowess are considered the undoubted property of the successful combatant, and are exhibited in the most conspicuous part of his dwelling, being hung up in the atrium, suspended from the door-posts, or arranged in the vestibulum, with appropriate inscriptions.
 
 <details>
 <summary>Cultures that never receive it (21)</summary>
@@ -2691,8 +2745,8 @@ Appears on family members — generals, governors, leaders · **8** levels · ca
 | ending a turn in a settlement | loses1 | 80% | `Trait Supplies > 1 and IsUnderSiege and Trait LogisticalSkill < 2 and Trait Resourceful < 2 and Trait GeneralExperience < 5` |
 | ending a turn in a settlement | loses1 | 50% | `Trait Supplies > 1 and IsUnderSiege and not SettlementBuildingExists > granary and Trait Under_Siege > 3` |
 | ending a turn in a settlement | loses1 | 40% | `Trait Supplies > 1 and IsUnderSiege and Trait Bad_Logistics > 1 and Trait Under_Siege > 3` |
-| at the end of the character's turn | loses1 | 100% | `Trait Foraging = 3 and InEnemyLands and not AtSea and Trait Supplies > 1 and Trait LogisticalSkill < 2` |
-| at the end of the character's turn | loses1 | 10% | `Trait Foraging = 3 and InEnemyLands and not AtSea and Trait Supplies > 1 and Trait LogisticalSkill < 2` |
+| at the end of the character's turn | loses1 | 100% | `Trait Foraging = 3 and InEnemyLands and not AtSea and Trait Supplies > 1 and Trait LogisticalSkill < 2 and not CultureType scythian and not CultureType eastern` |
+| at the end of the character's turn | loses1 | 15% | `Trait Foraging = 3 and InEnemyLands and not AtSea and Trait Supplies > 1 and Trait LogisticalSkill < 2` |
 | at the end of the character's turn | loses1 | 5% | `Trait Foraging = 3 and InEnemyLands and not AtSea and Trait Supplies > 1 and Trait LogisticalSkill < 2` |
 | at the end of the character's turn | loses1 | 20% | `EndedInEnemyZOC and not EndedInSettlement and Trait Supplies > 1` |
 | at the end of the character's turn | loses1 | 40% | `Trait Supplies > 1 and InEnemyLands and not AtSea and Trait Foraging = 3 and Trait LogisticalSkill >= 2` |
@@ -2888,7 +2942,7 @@ Appears on family members — generals, governors, leaders · **3** levels · pu
 Retinue whose arrival is tied to this trait: [Carnifex](/Tarnholm/ris-wiki/wiki/ancillaries-c#carnifex), [Lictor](/Tarnholm/ris-wiki/wiki/ancillaries-l#lictor), [Nosy Mother](/Tarnholm/ris-wiki/wiki/ancillaries-n#nosy-mother), [Overseer](/Tarnholm/ris-wiki/wiki/ancillaries-o#overseer).
 
 <details>
-<summary>How it is gained — 7 triggers, on coming of age, when the governed city riots, when the governed city rebels, ending a turn in a settlement</summary>
+<summary>How it is gained — 10 triggers, on coming of age, when the governed city riots, when the governed city rebels, ending a turn in a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -2899,6 +2953,9 @@ Retinue whose arrival is tied to this trait: [Carnifex](/Tarnholm/ris-wiki/wiki/
 | when the governed city rebels | +1 | 5% | `not CultureType roman` |
 | ending a turn in a settlement | +1 | 1% | `CharacterIsLocal and SettlementOrderLevel law <= 4 and RandomPercent < 11` |
 | at the end of the character's turn | +1 | 1% | `Trait Authoritarian >= 1` |
+| when a building completes in the governed city | +2 | 70% | `SettlementBuildingFinished = secret_police_hq and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
+| when a building completes in the governed city | +3 | 80% | `SettlementBuildingFinished = secret_police_network and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
+| when a building completes in the governed city | +2 | 70% | `SettlementBuildingFinished = execution_square and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
 
 </details>
 

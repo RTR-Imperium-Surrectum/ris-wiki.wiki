@@ -10,7 +10,7 @@
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/carpetani.png" alt="Carpetani" width="120" height="120" style="vertical-align:middle">
 
-**[Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) · **2** settlements · capital **Toletum** · **5,500** people · **2** characters · **15** faction units · **431** regional
+**[Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) · **2** settlements · capital **Toletum** · **5,900** people · **2** characters · **15** faction units · **431** regional
 
 </div>
 
@@ -22,17 +22,17 @@
 
 ## Starting settlements
 
-Carpetani begins with **2 settlements** and **5,500** people.
+Carpetani begins with **2 settlements** and **5,900** people.
 
 | Settlement | Region | Size | Population | Already built |
 |---|---|---|---:|---|
-| [Toletum](/Tarnholm/ris-wiki/wiki/settlements-Toletum) **(capital)** | [Carpetania](/Tarnholm/ris-wiki/wiki/regions-Carpetania) | large town | 4,000 | 11 buildings |
-| [Consabura](/Tarnholm/ris-wiki/wiki/settlements-Consabura) | [Carpetania Meridionalis](/Tarnholm/ris-wiki/wiki/regions-Carpetania_Meridionalis) | town | 1,500 | 3 buildings |
+| [Toletum](/Tarnholm/ris-wiki/wiki/settlements-Toletum) **(capital)** | [Carpetania](/Tarnholm/ris-wiki/wiki/regions-Carpetania) | large town | 4,000 | 12 buildings |
+| [Consabura](/Tarnholm/ris-wiki/wiki/settlements-Consabura) | [Carpetania Meridionalis](/Tarnholm/ris-wiki/wiki/regions-Carpetania_Meridionalis) | town | 1,900 | 3 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Toletum](/Tarnholm/ris-wiki/wiki/settlements-Toletum), in [Carpetania](/Tarnholm/ris-wiki/wiki/regions-Carpetania)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Highland Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Saltworks (Industry)](/Tarnholm/ris-wiki/wiki/buildings-salt_production), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Toletum](/Tarnholm/ris-wiki/wiki/settlements-Toletum), in [Carpetania](/Tarnholm/ris-wiki/wiki/regions-Carpetania)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Highland Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Saltworks (Industry)](/Tarnholm/ris-wiki/wiki/buildings-salt_production), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Weavery (Urban)](/Tarnholm/ris-wiki/wiki/buildings-textiles_production)
 
 **[Consabura](/Tarnholm/ris-wiki/wiki/settlements-Consabura), in [Carpetania Meridionalis](/Tarnholm/ris-wiki/wiki/regions-Carpetania_Meridionalis)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region)
 

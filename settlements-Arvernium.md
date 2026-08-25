@@ -21,7 +21,7 @@ The settlement of the region of **[Arvernia](/Tarnholm/ris-wiki/wiki/regions-Arv
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/barbarian__mic_2.png" alt="" width="32"> | [military industrial complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) | [**Basic Armoury**](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/barbarian__temple.png" alt="" width="32"> | [temples standard](/Tarnholm/ris-wiki/wiki/buildings-temples_standard) | [**Temple**](/Tarnholm/ris-wiki/wiki/buildings-temples_standard) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/barbarian__mines.png" alt="" width="32"> | [mines](/Tarnholm/ris-wiki/wiki/buildings-mines) | [**Mines (Industry)**](/Tarnholm/ris-wiki/wiki/buildings-mines) |
-|  | [pottery production](/Tarnholm/ris-wiki/wiki/buildings-pottery_production) | [**Amphora Maker (Urban)**](/Tarnholm/ris-wiki/wiki/buildings-pottery_production) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__pottery_factory.png" alt="" width="32"> | [pottery production](/Tarnholm/ris-wiki/wiki/buildings-pottery_production) | [**Amphora Maker (Urban)**](/Tarnholm/ris-wiki/wiki/buildings-pottery_production) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__lumber_camp.png" alt="" width="32"> | [timber industry](/Tarnholm/ris-wiki/wiki/buildings-timber_industry) | [**Sawmill (Rural)**](/Tarnholm/ris-wiki/wiki/buildings-timber_industry) |
 
 ## What can be recruited here

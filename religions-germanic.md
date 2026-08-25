@@ -2,7 +2,7 @@
 
 [← all beliefs](/Tarnholm/ris-wiki/wiki/religions) · [all cultures](/Tarnholm/ris-wiki/wiki/cultures) · [all regions](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-Internal token `germanic`, in the Germanic group. **83** of 1,311 regions · named as a people in **84** · **15** factions default to it
+Internal token `germanic`, in the Germanic group. **83** of 1,312 regions · named as a people in **84** · **16** factions default to it
 
 <details>
 <summary>Where these answers come from</summary>
@@ -13,30 +13,30 @@ descr_beliefs.txt declares the belief, its pip and its localised name. **Where i
 
 ## Where it is on the map
 
-**83** of the 1,311 regions carry a `rel_germanic_…` tag — **6.3%** of the map. What matters is whether it is the **majority** belief in the settlement or a **minority** one. The file records a finer number behind that, and it is not a percentage — the one place it shows is how much `religious_belief` a building generates, which is the table further down.
+**83** of the 1,312 regions carry a `rel_germanic_…` tag — **6.3%** of the map. What matters is whether it is the **majority** belief in the settlement or a **minority** one. The file records a finer number behind that, and it is not a percentage — the one place it shows is how much `religious_belief` a building generates, which is the table further down.
 
 | Strength | Regions | Share of its regions |
 |---|---:|---:|
-| Majority | 55 | 66% |
-| Minority | 28 | 34% |
+| Majority | 56 | 67% |
+| Minority | 27 | 33% |
 
 <details>
-<summary>Majority — 55 regions</summary>
+<summary>Majority — 56 regions</summary>
 
-[Ampsivaria](/Tarnholm/ris-wiki/wiki/regions-Ampsivaria) · [Anglia](/Tarnholm/ris-wiki/wiki/regions-Anglia) · [Angrivaria](/Tarnholm/ris-wiki/wiki/regions-Angrivaria) · [Atmonia Vetus](/Tarnholm/ris-wiki/wiki/regions-Atmonia_Vetus) · [Avionia](/Tarnholm/ris-wiki/wiki/regions-Avionia) · [Bastarnia Vetus](/Tarnholm/ris-wiki/wiki/regions-Bastarnia_Vetus) · [Bructeria Maior](/Tarnholm/ris-wiki/wiki/regions-Bructeria_Maior) · [Bructeria Minor](/Tarnholm/ris-wiki/wiki/regions-Bructeria_Minor) · [Burgundia](/Tarnholm/ris-wiki/wiki/regions-Burgundia) · [Buria](/Tarnholm/ris-wiki/wiki/regions-Buria) · [Canninefatia Vetus](/Tarnholm/ris-wiki/wiki/regions-Canninefatia_Vetus) · [Caulcia-Campsiania](/Tarnholm/ris-wiki/wiki/regions-Caulcia-Campsiania) · [Chaedinia](/Tarnholm/ris-wiki/wiki/regions-Chaedinia) · [Chamavia](/Tarnholm/ris-wiki/wiki/regions-Chamavia) · [Chasuaria-Dulgubnia](/Tarnholm/ris-wiki/wiki/regions-Chasuaria-Dulgubnia) · [Chattia](/Tarnholm/ris-wiki/wiki/regions-Chattia) · [Chattuaria](/Tarnholm/ris-wiki/wiki/regions-Chattuaria) · [Chaucia Maior](/Tarnholm/ris-wiki/wiki/regions-Chaucia_Maior) · [Chaucia Minor](/Tarnholm/ris-wiki/wiki/regions-Chaucia_Minor) · [Cheruscia](/Tarnholm/ris-wiki/wiki/regions-Cheruscia) · [Cimbria](/Tarnholm/ris-wiki/wiki/regions-Cimbria) · [Daucionia](/Tarnholm/ris-wiki/wiki/regions-Daucionia) · [Didunia](/Tarnholm/ris-wiki/wiki/regions-Didunia) · [Eudosia](/Tarnholm/ris-wiki/wiki/regions-Eudosia) · [Favonaea-Firaesia](/Tarnholm/ris-wiki/wiki/regions-Favonaea-Firaesia) · [Fosia](/Tarnholm/ris-wiki/wiki/regions-Fosia) · [Gutia](/Tarnholm/ris-wiki/wiki/regions-Gutia) · [Gutia Orientalis](/Tarnholm/ris-wiki/wiki/regions-Gutia_Orientalis) · [Haria](/Tarnholm/ris-wiki/wiki/regions-Haria) · [Harudia](/Tarnholm/ris-wiki/wiki/regions-Harudia) · [Helisia](/Tarnholm/ris-wiki/wiki/regions-Helisia) · [Helveconia](/Tarnholm/ris-wiki/wiki/regions-Helveconia) · [Hermunduria](/Tarnholm/ris-wiki/wiki/regions-Hermunduria) · [Hillevionia](/Tarnholm/ris-wiki/wiki/regions-Hillevionia) · [Hirria](/Tarnholm/ris-wiki/wiki/regions-Hirria) · [Insula Gutarum](/Tarnholm/ris-wiki/wiki/regions-Insula_Gutarum) · [Langobardia](/Tarnholm/ris-wiki/wiki/regions-Langobardia) · [Manimia](/Tarnholm/ris-wiki/wiki/regions-Manimia) · [Marcomannia Vetus](/Tarnholm/ris-wiki/wiki/regions-Marcomannia_Vetus) · [Marvingia Vetus](/Tarnholm/ris-wiki/wiki/regions-Marvingia_Vetus) · [Mugilonia-Sibinia](/Tarnholm/ris-wiki/wiki/regions-Mugilonia-Sibinia) · [Naharvalia](/Tarnholm/ris-wiki/wiki/regions-Naharvalia) · [Nuithonia](/Tarnholm/ris-wiki/wiki/regions-Nuithonia) · [Quadia Vetus](/Tarnholm/ris-wiki/wiki/regions-Quadia_Vetus) · [Reudignia](/Tarnholm/ris-wiki/wiki/regions-Reudignia) · [Rugia](/Tarnholm/ris-wiki/wiki/regions-Rugia) · [Sciria](/Tarnholm/ris-wiki/wiki/regions-Sciria) · [Semnonia](/Tarnholm/ris-wiki/wiki/regions-Semnonia) · [Sidonia Vetus](/Tarnholm/ris-wiki/wiki/regions-Sidonia_Vetus) · [Suardonia](/Tarnholm/ris-wiki/wiki/regions-Suardonia) · [Suionia-Sitonia](/Tarnholm/ris-wiki/wiki/regions-Suionia-Sitonia) · [Teutonia](/Tarnholm/ris-wiki/wiki/regions-Teutonia) · [Varinia](/Tarnholm/ris-wiki/wiki/regions-Varinia) · [Variscia](/Tarnholm/ris-wiki/wiki/regions-Variscia) · [Zumia](/Tarnholm/ris-wiki/wiki/regions-Zumia)
+[Ampsivaria](/Tarnholm/ris-wiki/wiki/regions-Ampsivaria) · [Anglia](/Tarnholm/ris-wiki/wiki/regions-Anglia) · [Angrivaria](/Tarnholm/ris-wiki/wiki/regions-Angrivaria) · [Atmonia Vetus](/Tarnholm/ris-wiki/wiki/regions-Atmonia_Vetus) · [Avionia](/Tarnholm/ris-wiki/wiki/regions-Avionia) · [Bastarnia Vetus](/Tarnholm/ris-wiki/wiki/regions-Bastarnia_Vetus) · [Bructeria Maior](/Tarnholm/ris-wiki/wiki/regions-Bructeria_Maior) · [Bructeria Minor](/Tarnholm/ris-wiki/wiki/regions-Bructeria_Minor) · [Burgundia](/Tarnholm/ris-wiki/wiki/regions-Burgundia) · [Buria](/Tarnholm/ris-wiki/wiki/regions-Buria) · [Canninefatia Vetus](/Tarnholm/ris-wiki/wiki/regions-Canninefatia_Vetus) · [Caulcia-Campsiania](/Tarnholm/ris-wiki/wiki/regions-Caulcia-Campsiania) · [Chaedinia](/Tarnholm/ris-wiki/wiki/regions-Chaedinia) · [Chamavia](/Tarnholm/ris-wiki/wiki/regions-Chamavia) · [Chasuaria-Dulgubnia](/Tarnholm/ris-wiki/wiki/regions-Chasuaria-Dulgubnia) · [Chattia](/Tarnholm/ris-wiki/wiki/regions-Chattia) · [Chattuaria](/Tarnholm/ris-wiki/wiki/regions-Chattuaria) · [Chaucia Maior](/Tarnholm/ris-wiki/wiki/regions-Chaucia_Maior) · [Chaucia Minor](/Tarnholm/ris-wiki/wiki/regions-Chaucia_Minor) · [Cheruscia](/Tarnholm/ris-wiki/wiki/regions-Cheruscia) · [Cimbria](/Tarnholm/ris-wiki/wiki/regions-Cimbria) · [Daucionia](/Tarnholm/ris-wiki/wiki/regions-Daucionia) · [Didunia](/Tarnholm/ris-wiki/wiki/regions-Didunia) · [Eudosia](/Tarnholm/ris-wiki/wiki/regions-Eudosia) · [Favonaea-Firaesia](/Tarnholm/ris-wiki/wiki/regions-Favonaea-Firaesia) · [Fosia](/Tarnholm/ris-wiki/wiki/regions-Fosia) · [Frisia](/Tarnholm/ris-wiki/wiki/regions-Frisia) · [Gutia](/Tarnholm/ris-wiki/wiki/regions-Gutia) · [Gutia Orientalis](/Tarnholm/ris-wiki/wiki/regions-Gutia_Orientalis) · [Haria](/Tarnholm/ris-wiki/wiki/regions-Haria) · [Harudia](/Tarnholm/ris-wiki/wiki/regions-Harudia) · [Helisia](/Tarnholm/ris-wiki/wiki/regions-Helisia) · [Helveconia](/Tarnholm/ris-wiki/wiki/regions-Helveconia) · [Hermunduria](/Tarnholm/ris-wiki/wiki/regions-Hermunduria) · [Hillevionia](/Tarnholm/ris-wiki/wiki/regions-Hillevionia) · [Hirria](/Tarnholm/ris-wiki/wiki/regions-Hirria) · [Insula Gutarum](/Tarnholm/ris-wiki/wiki/regions-Insula_Gutarum) · [Langobardia](/Tarnholm/ris-wiki/wiki/regions-Langobardia) · [Manimia](/Tarnholm/ris-wiki/wiki/regions-Manimia) · [Marcomannia Vetus](/Tarnholm/ris-wiki/wiki/regions-Marcomannia_Vetus) · [Marvingia Vetus](/Tarnholm/ris-wiki/wiki/regions-Marvingia_Vetus) · [Mugilonia-Sibinia](/Tarnholm/ris-wiki/wiki/regions-Mugilonia-Sibinia) · [Naharvalia](/Tarnholm/ris-wiki/wiki/regions-Naharvalia) · [Nuithonia](/Tarnholm/ris-wiki/wiki/regions-Nuithonia) · [Quadia Vetus](/Tarnholm/ris-wiki/wiki/regions-Quadia_Vetus) · [Reudignia](/Tarnholm/ris-wiki/wiki/regions-Reudignia) · [Rugia](/Tarnholm/ris-wiki/wiki/regions-Rugia) · [Sciria](/Tarnholm/ris-wiki/wiki/regions-Sciria) · [Semnonia](/Tarnholm/ris-wiki/wiki/regions-Semnonia) · [Sidonia Vetus](/Tarnholm/ris-wiki/wiki/regions-Sidonia_Vetus) · [Suardonia](/Tarnholm/ris-wiki/wiki/regions-Suardonia) · [Suionia-Sitonia](/Tarnholm/ris-wiki/wiki/regions-Suionia-Sitonia) · [Teutonia](/Tarnholm/ris-wiki/wiki/regions-Teutonia) · [Varinia](/Tarnholm/ris-wiki/wiki/regions-Varinia) · [Variscia](/Tarnholm/ris-wiki/wiki/regions-Variscia) · [Zumia](/Tarnholm/ris-wiki/wiki/regions-Zumia)
 
 </details>
 
 <details>
-<summary>Minority — 28 regions</summary>
+<summary>Minority — 27 regions</summary>
 
-[Betasia](/Tarnholm/ris-wiki/wiki/regions-Betasia) · [Boihaemum](/Tarnholm/ris-wiki/wiki/regions-Boihaemum) · [Caeracatia-Triboccia](/Tarnholm/ris-wiki/wiki/regions-Caeracatia-Triboccia) · [Caerosia-Paemania](/Tarnholm/ris-wiki/wiki/regions-Caerosia-Paemania) · [Ceutronia-Levacia](/Tarnholm/ris-wiki/wiki/regions-Ceutronia-Levacia) · [Condrusia-Segnia](/Tarnholm/ris-wiki/wiki/regions-Condrusia-Segnia) · [Cotinia](/Tarnholm/ris-wiki/wiki/regions-Cotinia) · [Cugernia Vetus](/Tarnholm/ris-wiki/wiki/regions-Cugernia_Vetus) · [Eburonia](/Tarnholm/ris-wiki/wiki/regions-Eburonia) · [Eburonia Orientalis](/Tarnholm/ris-wiki/wiki/regions-Eburonia_Orientalis) · [Frisia](/Tarnholm/ris-wiki/wiki/regions-Frisia) · [Geidumnia](/Tarnholm/ris-wiki/wiki/regions-Geidumnia) · [Marsia Vetus](/Tarnholm/ris-wiki/wiki/regions-Marsia_Vetus) · [Mattiaca](/Tarnholm/ris-wiki/wiki/regions-Mattiaca) · [Nemetia Vetus](/Tarnholm/ris-wiki/wiki/regions-Nemetia_Vetus) · [Nervia](/Tarnholm/ris-wiki/wiki/regions-Nervia) · [Pleumoxia-Grudia](/Tarnholm/ris-wiki/wiki/regions-Pleumoxia-Grudia) · [Sturia-Marsacia](/Tarnholm/ris-wiki/wiki/regions-Sturia-Marsacia) · [Sugambria](/Tarnholm/ris-wiki/wiki/regions-Sugambria) · [Sunicia-Texandria](/Tarnholm/ris-wiki/wiki/regions-Sunicia-Texandria) · [Tencteria Vetus](/Tarnholm/ris-wiki/wiki/regions-Tencteria_Vetus) · [Teuriohaemum](/Tarnholm/ris-wiki/wiki/regions-Teuriohaemum) · [Treveria](/Tarnholm/ris-wiki/wiki/regions-Treveria) · [Treveria Orientalis](/Tarnholm/ris-wiki/wiki/regions-Treveria_Orientalis) · [Tubantia](/Tarnholm/ris-wiki/wiki/regions-Tubantia) · [Ubia Vetus](/Tarnholm/ris-wiki/wiki/regions-Ubia_Vetus) · [Usipetia Vetus](/Tarnholm/ris-wiki/wiki/regions-Usipetia_Vetus) · [Vangionia Vetus](/Tarnholm/ris-wiki/wiki/regions-Vangionia_Vetus)
+[Betasia](/Tarnholm/ris-wiki/wiki/regions-Betasia) · [Boihaemum](/Tarnholm/ris-wiki/wiki/regions-Boihaemum) · [Caeracatia-Triboccia](/Tarnholm/ris-wiki/wiki/regions-Caeracatia-Triboccia) · [Caerosia-Paemania](/Tarnholm/ris-wiki/wiki/regions-Caerosia-Paemania) · [Ceutronia-Levacia](/Tarnholm/ris-wiki/wiki/regions-Ceutronia-Levacia) · [Condrusia-Segnia](/Tarnholm/ris-wiki/wiki/regions-Condrusia-Segnia) · [Cotinia](/Tarnholm/ris-wiki/wiki/regions-Cotinia) · [Cugernia Vetus](/Tarnholm/ris-wiki/wiki/regions-Cugernia_Vetus) · [Eburonia](/Tarnholm/ris-wiki/wiki/regions-Eburonia) · [Eburonia Orientalis](/Tarnholm/ris-wiki/wiki/regions-Eburonia_Orientalis) · [Geidumnia](/Tarnholm/ris-wiki/wiki/regions-Geidumnia) · [Marsia Vetus](/Tarnholm/ris-wiki/wiki/regions-Marsia_Vetus) · [Mattiaca](/Tarnholm/ris-wiki/wiki/regions-Mattiaca) · [Nemetia Vetus](/Tarnholm/ris-wiki/wiki/regions-Nemetia_Vetus) · [Nervia](/Tarnholm/ris-wiki/wiki/regions-Nervia) · [Pleumoxia-Grudia](/Tarnholm/ris-wiki/wiki/regions-Pleumoxia-Grudia) · [Sturia-Marsacia](/Tarnholm/ris-wiki/wiki/regions-Sturia-Marsacia) · [Sugambria](/Tarnholm/ris-wiki/wiki/regions-Sugambria) · [Sunicia-Texandria](/Tarnholm/ris-wiki/wiki/regions-Sunicia-Texandria) · [Tencteria Vetus](/Tarnholm/ris-wiki/wiki/regions-Tencteria_Vetus) · [Teuriohaemum](/Tarnholm/ris-wiki/wiki/regions-Teuriohaemum) · [Treveria](/Tarnholm/ris-wiki/wiki/regions-Treveria) · [Treveria Orientalis](/Tarnholm/ris-wiki/wiki/regions-Treveria_Orientalis) · [Tubantia](/Tarnholm/ris-wiki/wiki/regions-Tubantia) · [Ubia Vetus](/Tarnholm/ris-wiki/wiki/regions-Ubia_Vetus) · [Usipetia Vetus](/Tarnholm/ris-wiki/wiki/regions-Usipetia_Vetus) · [Vangionia Vetus](/Tarnholm/ris-wiki/wiki/regions-Vangionia_Vetus)
 
 </details>
 
 ## The people it belongs to
 
-descr_regions.txt names **Germanic** as a people living in **84** regions, 55 of them as the majority. Those shares come from the region's own ancestry field, which sums to 100 — they are a different measurement from the strength tier above and are not comparable with it.
+descr_regions.txt names **Germanic** as a people living in **84** regions, 56 of them as the majority. Those shares come from the region's own ancestry field, which sums to 100 — they are a different measurement from the strength tier above and are not comparable with it.
 
 <details>
 <summary>Where its people live (84)</summary>
@@ -97,13 +97,13 @@ descr_regions.txt names **Germanic** as a people living in **84** regions, 55 of
 | [Canninefatia Vetus](/Tarnholm/ris-wiki/wiki/regions-Canninefatia_Vetus) | 75% |
 | [Chattia](/Tarnholm/ris-wiki/wiki/regions-Chattia) | 75% |
 | [Chattuaria](/Tarnholm/ris-wiki/wiki/regions-Chattuaria) | 70% |
+| [Frisia](/Tarnholm/ris-wiki/wiki/regions-Frisia) | 65% |
 | [Variscia](/Tarnholm/ris-wiki/wiki/regions-Variscia) | 60% |
 | [Nemetia Vetus](/Tarnholm/ris-wiki/wiki/regions-Nemetia_Vetus) | 45% |
 | [Marsia Vetus](/Tarnholm/ris-wiki/wiki/regions-Marsia_Vetus) | 40% |
 | [Teuriohaemum](/Tarnholm/ris-wiki/wiki/regions-Teuriohaemum) | 40% |
 | [Ubia Vetus](/Tarnholm/ris-wiki/wiki/regions-Ubia_Vetus) | 40% |
 | [Vangionia Vetus](/Tarnholm/ris-wiki/wiki/regions-Vangionia_Vetus) | 40% |
-| [Frisia](/Tarnholm/ris-wiki/wiki/regions-Frisia) | 35% |
 | [Caeracatia-Triboccia](/Tarnholm/ris-wiki/wiki/regions-Caeracatia-Triboccia) | 30% |
 | [Cugernia Vetus](/Tarnholm/ris-wiki/wiki/regions-Cugernia_Vetus) | 30% |
 | [Treveria Orientalis](/Tarnholm/ris-wiki/wiki/regions-Treveria_Orientalis) | 30% |
@@ -134,32 +134,33 @@ The two vocabularies do not line up exactly. **1** region names this people but 
 
 ## Who follows it
 
-**15** of the 239 factions in descr_sm_factions.txt carry `"default religion": "germanic"`. Between them they hold **22** of the 1,305 settlements the campaign file places.
+**16** of the 239 factions in descr_sm_factions.txt carry `"default religion": "germanic"`. Between them they hold **24** of the 1,306 settlements the campaign file places.
 
 <details>
-<summary>The 15 factions</summary>
+<summary>The 16 factions</summary>
 
 | Faction | Culture | Provinces |
 |---|---|---:|
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/lugii.png" alt="" width="24" height="24" style="vertical-align:middle"> [Lugii](/Tarnholm/ris-wiki/wiki/factions-lugii) | [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) | 5 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/chatti.png" alt="" width="24" height="24" style="vertical-align:middle"> [Chatti](/Tarnholm/ris-wiki/wiki/factions-chatti) | [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) | 3 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/gauts.png" alt="" width="24" height="24" style="vertical-align:middle"> [Gauts](/Tarnholm/ris-wiki/wiki/factions-gauts) | [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) | 3 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/chatti.png" alt="" width="24" height="24" style="vertical-align:middle"> [Chatti](/Tarnholm/ris-wiki/wiki/factions-chatti) | [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) | 2 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/chauci.png" alt="" width="24" height="24" style="vertical-align:middle"> [Chauci](/Tarnholm/ris-wiki/wiki/factions-chauci) | [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) | 2 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/bastarnae.png" alt="" width="24" height="24" style="vertical-align:middle"> [Bastarnae](/Tarnholm/ris-wiki/wiki/factions-bastarnae) | [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) | 1 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/cherusci.png" alt="" width="24" height="24" style="vertical-align:middle"> [Cherusci](/Tarnholm/ris-wiki/wiki/factions-cherusci) | [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) | 1 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/cimbri.png" alt="" width="24" height="24" style="vertical-align:middle"> [Cimbri](/Tarnholm/ris-wiki/wiki/factions-cimbri) | [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) | 1 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/frisii.png" alt="" width="24" height="24" style="vertical-align:middle"> [Frisii](/Tarnholm/ris-wiki/wiki/factions-frisii) | [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) | 1 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/hermunduri.png" alt="" width="24" height="24" style="vertical-align:middle"> [Hermunduri](/Tarnholm/ris-wiki/wiki/factions-hermunduri) | [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) | 1 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/langobardi.png" alt="" width="24" height="24" style="vertical-align:middle"> [Langobardi](/Tarnholm/ris-wiki/wiki/factions-langobardi) | [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) | 1 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/marcomanni.png" alt="" width="24" height="24" style="vertical-align:middle"> [Marcomanni](/Tarnholm/ris-wiki/wiki/factions-marcomanni) | [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) | 1 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/quadi.png" alt="" width="24" height="24" style="vertical-align:middle"> [Quadi](/Tarnholm/ris-wiki/wiki/factions-quadi) | [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) | 1 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/suebi.png" alt="" width="24" height="24" style="vertical-align:middle"> [Suebi](/Tarnholm/ris-wiki/wiki/factions-suebi) | [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) | 1 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/suebi.png" alt="" width="24" height="24" style="vertical-align:middle"> [Semnones](/Tarnholm/ris-wiki/wiki/factions-suebi) | [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) | 1 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/sugambri.png" alt="" width="24" height="24" style="vertical-align:middle"> [Sugambri](/Tarnholm/ris-wiki/wiki/factions-sugambri) | [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) | 1 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/venedae.png" alt="" width="24" height="24" style="vertical-align:middle"> [Venedae](/Tarnholm/ris-wiki/wiki/factions-venedae) | [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) | 1 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/germanics.png" alt="" width="24" height="24" style="vertical-align:middle"> [Germanics](/Tarnholm/ris-wiki/wiki/factions-germanics) | [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) | — |
 
 </details>
 
-export_descr_buildings.txt answers the same question separately, with `alias faction_religion_germanic`, and that alias is what the temples and government levels actually test. It names **13** entries.
+export_descr_buildings.txt answers the same question separately, with `alias faction_religion_germanic`, and that alias is what the temples and government levels actually test. It names **14** entries.
 
 **The two files disagree, and this page does not resolve it.** [Germanics](/Tarnholm/ris-wiki/wiki/factions-germanics), [Venedae](/Tarnholm/ris-wiki/wiki/factions-venedae) declare this as their default religion but are not in the alias, so the buildings file will not treat them as Germanic.
 
@@ -202,7 +203,7 @@ Beyond the tier table, **29** further `religious_belief germanic` lines grant it
 ## What it gates
 
 _**Nothing.** No building level and no recruitment line in the mod is conditioned on a belief:
-all 273 building level blocks and all 29,894 `recruit` lines were checked against every
+all 272 building level blocks and all 29,752 `recruit` lines were checked against every
 `rel_<belief>_<tier>` token, and **0** levels and **0** recruit lines came back. A belief is a
 number a settlement carries, not a key that opens anything._
 

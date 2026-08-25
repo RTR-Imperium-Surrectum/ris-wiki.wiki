@@ -10,7 +10,7 @@
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/issa.png" alt="Issa" width="120" height="120" style="vertical-align:middle">
 
-**[Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/dorian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Dorian](/Tarnholm/ris-wiki/wiki/religions-dorian) · **4** settlements · capital **Issa** · **6,700** people · **6** characters · **17** faction units · **428** regional
+**[Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/dorian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Dorian](/Tarnholm/ris-wiki/wiki/religions-dorian) · **4** settlements · capital **Issa** · **8,500** people · **6** characters · **17** faction units · **428** regional
 
 </div>
 
@@ -22,25 +22,25 @@
 
 ## Starting settlements
 
-Issa begins with **4 settlements** and **6,700** people.
+Issa begins with **4 settlements** and **8,500** people.
 
 | Settlement | Region | Size | Population | Already built |
 |---|---|---|---:|---|
-| [Issa](/Tarnholm/ris-wiki/wiki/settlements-Issa) **(capital)** | [Issa](/Tarnholm/ris-wiki/wiki/regions-Issa) | large town | 2,200 | 10 buildings |
-| [Epetion-Salona](/Tarnholm/ris-wiki/wiki/settlements-Epetion-Salona) | [Epetia-Salonitis](/Tarnholm/ris-wiki/wiki/regions-Epetia-Salonitis) | town | 1,500 | 5 buildings |
-| [Melaina Korkyra](/Tarnholm/ris-wiki/wiki/settlements-Melaina_Korkyra) | [Melaina Korkyra](/Tarnholm/ris-wiki/wiki/regions-Melaina_Korkyra) | town | 1,500 | 5 buildings |
-| [Tragourion](/Tarnholm/ris-wiki/wiki/settlements-Tragourion) | [Tragouria](/Tarnholm/ris-wiki/wiki/regions-Tragouria) | town | 1,500 | 5 buildings |
+| [Issa](/Tarnholm/ris-wiki/wiki/settlements-Issa) **(capital)** | [Issa](/Tarnholm/ris-wiki/wiki/regions-Issa) | large town | 3,100 | 11 buildings |
+| [Epetion-Salona](/Tarnholm/ris-wiki/wiki/settlements-Epetion-Salona) | [Epetia-Salonitis](/Tarnholm/ris-wiki/wiki/regions-Epetia-Salonitis) | town | 2,000 | 7 buildings |
+| [Melaina Korkyra](/Tarnholm/ris-wiki/wiki/settlements-Melaina_Korkyra) | [Melaina Korkyra](/Tarnholm/ris-wiki/wiki/regions-Melaina_Korkyra) | town | 1,800 | 7 buildings |
+| [Tragourion](/Tarnholm/ris-wiki/wiki/settlements-Tragourion) | [Tragouria](/Tarnholm/ris-wiki/wiki/regions-Tragouria) | town | 1,600 | 6 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Issa](/Tarnholm/ris-wiki/wiki/settlements-Issa)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Open Field Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-sedentary_animal_husbandry), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Issa](/Tarnholm/ris-wiki/wiki/settlements-Issa)** — [Small Treasury](/Tarnholm/ris-wiki/wiki/buildings-capital_treasury), [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Open Field Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-sedentary_animal_husbandry), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
 
-**[Epetion-Salona](/Tarnholm/ris-wiki/wiki/settlements-Epetion-Salona), in [Epetia-Salonitis](/Tarnholm/ris-wiki/wiki/regions-Epetia-Salonitis)** — [Small Colony](/Tarnholm/ris-wiki/wiki/buildings-colony), [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Direct Rule, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings)
+**[Epetion-Salona](/Tarnholm/ris-wiki/wiki/settlements-Epetion-Salona), in [Epetia-Salonitis](/Tarnholm/ris-wiki/wiki/regions-Epetia-Salonitis)** — [Small Colony](/Tarnholm/ris-wiki/wiki/buildings-colony), [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Direct Rule, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Olive Grove (Rural)](/Tarnholm/ris-wiki/wiki/buildings-olive_cultivation)
 
-**[Melaina Korkyra](/Tarnholm/ris-wiki/wiki/settlements-Melaina_Korkyra)** — [Small Colony](/Tarnholm/ris-wiki/wiki/buildings-colony), [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Direct Rule, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings)
+**[Melaina Korkyra](/Tarnholm/ris-wiki/wiki/settlements-Melaina_Korkyra)** — [Small Colony](/Tarnholm/ris-wiki/wiki/buildings-colony), [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Direct Rule, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Orchards (Rural)](/Tarnholm/ris-wiki/wiki/buildings-agroforestry)
 
-**[Tragourion](/Tarnholm/ris-wiki/wiki/settlements-Tragourion), in [Tragouria](/Tarnholm/ris-wiki/wiki/regions-Tragouria)** — [Small Colony](/Tarnholm/ris-wiki/wiki/buildings-colony), [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Direct Rule, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings)
+**[Tragourion](/Tarnholm/ris-wiki/wiki/settlements-Tragourion), in [Tragouria](/Tarnholm/ris-wiki/wiki/regions-Tragouria)** — [Small Colony](/Tarnholm/ris-wiki/wiki/buildings-colony), [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Direct Rule, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings)
 
 </details>
 

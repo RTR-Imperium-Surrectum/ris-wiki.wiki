@@ -13,14 +13,14 @@
 | Attack | 13 | `██████····` 64% |
 | Charge bonus | 16 | `███████···` 69% |
 | Weapon | spear | |
-| Armour | 9 | `█████·····` 50% |
-| Defence skill | 23 | `███████···` 67% |
-| Shield | 5 | `██████····` 57% |
+| Armour | 9 | `█████·····` 51% |
+| Defence skill | 23 | `███████···` 66% |
+| Shield | 5 | `██████····` 58% |
 | Morale | 12 | `██████····` 58% |
 | Discipline | impetuous | |
 | Training | highly_trained | |
-| Recruitment cost | 1,341 dn | `█·········` 9% |
-| Upkeep per turn | 491 dn | `██········` 17% |
+| Recruitment cost | 1,341 dn | `█·········` 12% |
+| Upkeep per turn | 491 dn | `██········` 20% |
 | Turns to recruit | 2 |  |
 
 
@@ -40,7 +40,7 @@ puts into words is left as the file writes it rather than given a meaning it nev
 
 A core roster unit for 4 factions, each able to raise it anywhere they hold the right building:
 
-[Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii) · [The House of Aemilii](/Tarnholm/ris-wiki/wiki/factions-non-playable) _(not playable)_ · [The House of Cornelii](/Tarnholm/ris-wiki/wiki/factions-non-playable) _(not playable)_ · [The Roman Senate](/Tarnholm/ris-wiki/wiki/factions-non-playable) _(not playable)_
+[Roman Rebels `roman_rebels_1`](/Tarnholm/ris-wiki/wiki/factions-non-playable) _(not playable)_ · [Roman Rebels `roman_rebels_2`](/Tarnholm/ris-wiki/wiki/factions-non-playable) _(not playable)_ · [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii) · [The Roman Senate](/Tarnholm/ris-wiki/wiki/factions-non-playable) _(not playable)_
 
 <details>
 <summary>Exactly what a settlement must have, route by route (2)</summary>

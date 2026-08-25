@@ -10,7 +10,7 @@
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/dardania.png" alt="Dardania" width="120" height="120" style="vertical-align:middle">
 
-**[Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/dardanian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Dardanian](/Tarnholm/ris-wiki/wiki/religions-dardanian) · **3** settlements · capital **Dardanopolis** · **5,700** people · **5** characters · **13** faction units · **434** regional
+**[Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/dardanian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Dardanian](/Tarnholm/ris-wiki/wiki/religions-dardanian) · **3** settlements · capital **Dardanopolis** · **7,100** people · **5** characters · **13** faction units · **434** regional
 
 </div>
 
@@ -22,20 +22,20 @@
 
 ## Starting settlements
 
-Dardania begins with **3 settlements** and **5,700** people.
+Dardania begins with **3 settlements** and **7,100** people.
 
 | Settlement | Region | Size | Population | Already built |
 |---|---|---|---:|---|
-| [Dardanopolis](/Tarnholm/ris-wiki/wiki/settlements-Dardanopolis) **(capital)** | [Dardania](/Tarnholm/ris-wiki/wiki/regions-Dardania) | large town | 2,800 | 10 buildings |
-| [Dardanon Teichos](/Tarnholm/ris-wiki/wiki/settlements-Dardanon_Teichos) | [Anatolike Dardania](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Dardania) | town | 1,400 | 3 buildings |
-| [Galabrion Teichos](/Tarnholm/ris-wiki/wiki/settlements-Galabrion_Teichos) | [Galabria](/Tarnholm/ris-wiki/wiki/regions-Galabria) | town | 1,500 | 3 buildings |
+| [Dardanopolis](/Tarnholm/ris-wiki/wiki/settlements-Dardanopolis) **(capital)** | [Dardania](/Tarnholm/ris-wiki/wiki/regions-Dardania) | large town | 3,000 | 9 buildings |
+| [Dardanon Teichos](/Tarnholm/ris-wiki/wiki/settlements-Dardanon_Teichos) | [Anatolike Dardania](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Dardania) | town | 2,100 | 4 buildings |
+| [Galabrion Teichos](/Tarnholm/ris-wiki/wiki/settlements-Galabrion_Teichos) | [Galabria](/Tarnholm/ris-wiki/wiki/regions-Galabria) | town | 2,000 | 3 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Dardanopolis](/Tarnholm/ris-wiki/wiki/settlements-Dardanopolis), in [Dardania](/Tarnholm/ris-wiki/wiki/regions-Dardania)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Slope Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Dardanopolis](/Tarnholm/ris-wiki/wiki/settlements-Dardanopolis), in [Dardania](/Tarnholm/ris-wiki/wiki/regions-Dardania)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Slope Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
 
-**[Dardanon Teichos](/Tarnholm/ris-wiki/wiki/settlements-Dardanon_Teichos), in [Anatolike Dardania](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Dardania)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region)
+**[Dardanon Teichos](/Tarnholm/ris-wiki/wiki/settlements-Dardanon_Teichos), in [Anatolike Dardania](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Dardania)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market)
 
 **[Galabrion Teichos](/Tarnholm/ris-wiki/wiki/settlements-Galabrion_Teichos), in [Galabria](/Tarnholm/ris-wiki/wiki/regions-Galabria)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region)
 

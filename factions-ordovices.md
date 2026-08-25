@@ -10,7 +10,7 @@
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/ordovices.png" alt="Ordovices" width="120" height="120" style="vertical-align:middle">
 
-**[Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) · **2** settlements · capital **Castrum Ordovicum** · **2,900** people · **2** characters · **13** faction units · **435** regional
+**[Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) · **2** settlements · capital **Castrum Ordovicum** · **3,700** people · **2** characters · **13** faction units · **435** regional
 
 </div>
 
@@ -22,19 +22,19 @@
 
 ## Starting settlements
 
-Ordovices begins with **2 settlements** and **2,900** people.
+Ordovices begins with **2 settlements** and **3,700** people.
 
 | Settlement | Region | Size | Population | Already built |
 |---|---|---|---:|---|
-| [Castrum Ordovicum](/Tarnholm/ris-wiki/wiki/settlements-Castrum_Ordovicum) **(capital)** | [Ordovicia](/Tarnholm/ris-wiki/wiki/regions-Ordovicia) | large town | 1,400 | 11 buildings |
-| [Oppidum Ordovicum](/Tarnholm/ris-wiki/wiki/settlements-Oppidum_Ordovicum) | [Ordovicia Meridionalis](/Tarnholm/ris-wiki/wiki/regions-Ordovicia_Meridionalis) | town | 1,500 | 4 buildings |
+| [Castrum Ordovicum](/Tarnholm/ris-wiki/wiki/settlements-Castrum_Ordovicum) **(capital)** | [Ordovicia](/Tarnholm/ris-wiki/wiki/regions-Ordovicia) | large town | 1,700 | 10 buildings |
+| [Oppidum Ordovicum](/Tarnholm/ris-wiki/wiki/settlements-Oppidum_Ordovicum) | [Ordovicia Meridionalis](/Tarnholm/ris-wiki/wiki/regions-Ordovicia_Meridionalis) | town | 2,000 | 6 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Castrum Ordovicum](/Tarnholm/ris-wiki/wiki/settlements-Castrum_Ordovicum), in [Ordovicia](/Tarnholm/ris-wiki/wiki/regions-Ordovicia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Slope Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Castrum Ordovicum](/Tarnholm/ris-wiki/wiki/settlements-Castrum_Ordovicum), in [Ordovicia](/Tarnholm/ris-wiki/wiki/regions-Ordovicia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Highland Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
 
-**[Oppidum Ordovicum](/Tarnholm/ris-wiki/wiki/settlements-Oppidum_Ordovicum), in [Ordovicia Meridionalis](/Tarnholm/ris-wiki/wiki/regions-Ordovicia_Meridionalis)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings)
+**[Oppidum Ordovicum](/Tarnholm/ris-wiki/wiki/settlements-Oppidum_Ordovicum), in [Ordovicia Meridionalis](/Tarnholm/ris-wiki/wiki/regions-Ordovicia_Meridionalis)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Beekepers (Rural)](/Tarnholm/ris-wiki/wiki/buildings-honey_industry)
 
 </details>
 

@@ -23,7 +23,7 @@ The settlement of the region of **[Sogdiane](/Tarnholm/ris-wiki/wiki/regions-Sog
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/e_hellenistic__academy.png" alt="" width="32"> | [autonomous mint](/Tarnholm/ris-wiki/wiki/buildings-autonomous_mint) | [**Local Mint (Civic)**](/Tarnholm/ris-wiki/wiki/buildings-autonomous_mint) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__large_temple.png" alt="" width="32"> | [temples standard](/Tarnholm/ris-wiki/wiki/buildings-temples_standard) | [**Large Temple**](/Tarnholm/ris-wiki/wiki/buildings-temples_standard) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/e_hellenistic__market.png" alt="" width="32"> | [sulphur industry](/Tarnholm/ris-wiki/wiki/buildings-sulphur_industry) | [**Extensive Sulphur Mine (Industry)**](/Tarnholm/ris-wiki/wiki/buildings-sulphur_industry) |
-|  | [silk trader](/Tarnholm/ris-wiki/wiki/buildings-silk_trader) | [**Silk Caravan (Urban)**](/Tarnholm/ris-wiki/wiki/buildings-silk_trader) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__silk_2.png" alt="" width="32"> | [silk trader](/Tarnholm/ris-wiki/wiki/buildings-silk_trader) | [**Silk Caravan (Urban)**](/Tarnholm/ris-wiki/wiki/buildings-silk_trader) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__horse_2.png" alt="" width="32"> | [horse trainer](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer) | [**Horse Breeder (Rural)**](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer) |
 
 ## What can be recruited here

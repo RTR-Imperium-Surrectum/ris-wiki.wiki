@@ -15,7 +15,7 @@ script hands it out.
 | Priesthood | Effects | Triggers |
 |---|---|---:|
 | **High Priest of Astarte** | -1 Unrest, +5 Trading, +1 Farming | 1 |
-| **High Priest of Baal** | +2 Law | — |
+| **High Priest of Baal** | +2 Law, +1 Influence | — |
 | **High Priestess of Astarte** | +1 Influence, +5 Tax Collection, -1 Unrest | 1 |
 | **Priest of Abgal** | +2 Cavalry Command, -2 Naval Command | — |
 | **Priest of Abnoba** | +1 Management, +2 Ambush, +1 Line of Sight | 4 |
@@ -60,7 +60,7 @@ script hands it out.
 | **Priest of Atlas** | +1 Management, +1 Hit Points, +3 Movement Points | 1 |
 | **Priest of Attis** | +4 Training Agents, -2 Unrest | 2 |
 | **Priest of Aveta** | +1 Fertility, +1 Management, +4 Training Agents | 1 |
-| **Priest of Baal** | +4 Training Agents, +1 Law | 3 |
+| **Priest of Baal** | +4 Training Agents, +1 Law, +1 Influence | 3 |
 | **Priest of Baal Hammon** | +1 Law | 2 |
 | **Priest of Bacchus** | +1 Influence | 2 |
 | **Priest of Bandua** | +1 Command, +1 Siege Defence, +2 Naval Command | 1 |

@@ -10,7 +10,7 @@
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/chauci.png" alt="Chauci" width="120" height="120" style="vertical-align:middle">
 
-**[Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/germanic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Germanic](/Tarnholm/ris-wiki/wiki/religions-germanic) · **2** settlements · capital **Fabiranum** · **4,800** people · **2** characters · **17** faction units · **438** regional
+**[Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/germanic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Germanic](/Tarnholm/ris-wiki/wiki/religions-germanic) · **2** settlements · capital **Fabiranum** · **4,600** people · **2** characters · **17** faction units · **438** regional
 
 </div>
 
@@ -22,19 +22,19 @@
 
 ## Starting settlements
 
-Chauci begins with **2 settlements** and **4,800** people.
+Chauci begins with **2 settlements** and **4,600** people.
 
 | Settlement | Region | Size | Population | Already built |
 |---|---|---|---:|---|
-| [Fabiranum](/Tarnholm/ris-wiki/wiki/settlements-Fabiranum) **(capital)** | [Chaucia Maior](/Tarnholm/ris-wiki/wiki/regions-Chaucia_Maior) | large town | 3,500 | 11 buildings |
-| [Tecelia](/Tarnholm/ris-wiki/wiki/settlements-Tecelia) | [Chaucia Minor](/Tarnholm/ris-wiki/wiki/regions-Chaucia_Minor) | town | 1,300 | 4 buildings |
+| [Fabiranum](/Tarnholm/ris-wiki/wiki/settlements-Fabiranum) **(capital)** | [Chaucia Maior](/Tarnholm/ris-wiki/wiki/regions-Chaucia_Maior) | large town | 2,900 | 10 buildings |
+| [Tecelia](/Tarnholm/ris-wiki/wiki/settlements-Tecelia) | [Chaucia Minor](/Tarnholm/ris-wiki/wiki/regions-Chaucia_Minor) | town | 1,700 | 5 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Fabiranum](/Tarnholm/ris-wiki/wiki/settlements-Fabiranum), in [Chaucia Maior](/Tarnholm/ris-wiki/wiki/regions-Chaucia_Maior)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Reedland Pasturing (Adaptive husbandry)](/Tarnholm/ris-wiki/wiki/buildings-wetland_pastoralism), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Fabiranum](/Tarnholm/ris-wiki/wiki/settlements-Fabiranum), in [Chaucia Maior](/Tarnholm/ris-wiki/wiki/regions-Chaucia_Maior)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Reedland Pasturing (Adaptive husbandry)](/Tarnholm/ris-wiki/wiki/buildings-wetland_pastoralism)
 
-**[Tecelia](/Tarnholm/ris-wiki/wiki/settlements-Tecelia), in [Chaucia Minor](/Tarnholm/ris-wiki/wiki/regions-Chaucia_Minor)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings)
+**[Tecelia](/Tarnholm/ris-wiki/wiki/settlements-Tecelia), in [Chaucia Minor](/Tarnholm/ris-wiki/wiki/regions-Chaucia_Minor)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings)
 
 </details>
 

@@ -10,7 +10,7 @@
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/aorsi.png" alt="Aorsi" width="120" height="120" style="vertical-align:middle">
 
-**[Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/scythian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Scythian](/Tarnholm/ris-wiki/wiki/religions-scythian) · **2** settlements · capital **Hexapolis** · **7,300** people · **2** characters · **12** faction units · **436** regional
+**[Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/scythian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Scythian](/Tarnholm/ris-wiki/wiki/religions-scythian) · **2** settlements · capital **Hexapolis** · **6,600** people · **2** characters · **12** faction units · **436** regional
 
 </div>
 
@@ -22,19 +22,19 @@
 
 ## Starting settlements
 
-Aorsi begins with **2 settlements** and **7,300** people.
+Aorsi begins with **2 settlements** and **6,600** people.
 
 | Settlement | Region | Size | Population | Already built |
 |---|---|---|---:|---|
-| [Hexapolis](/Tarnholm/ris-wiki/wiki/settlements-Hexapolis) **(capital)** | [Aorsia](/Tarnholm/ris-wiki/wiki/regions-Aorsia) | large town | 4,500 | 11 buildings |
-| [Aorson Taphai](/Tarnholm/ris-wiki/wiki/settlements-Aorson_Taphai) | [Ano Aorsia](/Tarnholm/ris-wiki/wiki/regions-Ano_Aorsia) | large town | 2,800 | 12 buildings |
+| [Hexapolis](/Tarnholm/ris-wiki/wiki/settlements-Hexapolis) **(capital)** | [Aorsia](/Tarnholm/ris-wiki/wiki/regions-Aorsia) | large town | 3,800 | 10 buildings |
+| [Aorson Taphai](/Tarnholm/ris-wiki/wiki/settlements-Aorson_Taphai) | [Ano Aorsia](/Tarnholm/ris-wiki/wiki/regions-Ano_Aorsia) | large town | 2,800 | 11 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Hexapolis](/Tarnholm/ris-wiki/wiki/settlements-Hexapolis), in [Aorsia](/Tarnholm/ris-wiki/wiki/regions-Aorsia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Horse Trainer (Rural)](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Water Covenants (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-nomadic_pastoralism), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Hexapolis](/Tarnholm/ris-wiki/wiki/settlements-Hexapolis), in [Aorsia](/Tarnholm/ris-wiki/wiki/regions-Aorsia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Water Covenants (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-nomadic_pastoralism), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Horse Trainer (Rural)](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer)
 
-**[Aorson Taphai](/Tarnholm/ris-wiki/wiki/settlements-Aorson_Taphai), in [Ano Aorsia](/Tarnholm/ris-wiki/wiki/regions-Ano_Aorsia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Horse Trainer (Rural)](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Training Grounds](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Nomad Communal Herding (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-nomadic_pastoralism), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Aorson Taphai](/Tarnholm/ris-wiki/wiki/settlements-Aorson_Taphai), in [Ano Aorsia](/Tarnholm/ris-wiki/wiki/regions-Ano_Aorsia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Training Grounds](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Water Covenants (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-nomadic_pastoralism), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Horse Trainer (Rural)](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer)
 
 </details>
 

@@ -2,7 +2,7 @@
 
 [← all beliefs](/Tarnholm/ris-wiki/wiki/religions) · [all cultures](/Tarnholm/ris-wiki/wiki/cultures) · [all regions](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-Internal token `anatolian`, in the Anatolian group. **0** of 1,311 regions · **0** factions default to it
+Internal token `anatolian`, in the Anatolian group. **0** of 1,312 regions · **0** factions default to it
 
 <details>
 <summary>Where these answers come from</summary>
@@ -13,11 +13,11 @@ descr_beliefs.txt declares the belief, its pip and its localised name. **Where i
 
 ## Where it is on the map
 
-_No region on the map carries a `rel_anatolian_…` tag. All 1,311 region blocks in descr_regions.txt were read, and 1,922 belief tags found on them._
+_No region on the map carries a `rel_anatolian_…` tag. All 1,312 region blocks in descr_regions.txt were read, and 1,923 belief tags found on them._
 
 ## The people it belongs to
 
-_No region's ancestry field names `anatolian` as a people. All 1,311 ancestry fields were read._
+_No region's ancestry field names `anatolian` as a people. All 1,312 ancestry fields were read._
 
 ## Who follows it
 
@@ -27,16 +27,16 @@ _export_descr_buildings.txt declares no `faction_religion_anatolian` alias, so n
 
 ## What builds it
 
-_No building level scales anything on this belief's strength tier. All 4,459 conditional effect lines in export_descr_buildings.txt were checked against `rel_anatolian_1` through `rel_anatolian_4`._
+_No building level scales anything on this belief's strength tier. All 4,329 conditional effect lines in export_descr_buildings.txt were checked against `rel_anatolian_1` through `rel_anatolian_4`._
 
 ### Spread by conversion — none
 
-_Nothing outside the tier table grants this belief. All 4,459 conditional effect lines were checked for a `religious_belief anatolian` grant._
+_Nothing outside the tier table grants this belief. All 4,329 conditional effect lines were checked for a `religious_belief anatolian` grant._
 
 ## What it gates
 
 _**Nothing.** No building level and no recruitment line in the mod is conditioned on a belief:
-all 273 building level blocks and all 29,894 `recruit` lines were checked against every
+all 272 building level blocks and all 29,752 `recruit` lines were checked against every
 `rel_<belief>_<tier>` token, and **0** levels and **0** recruit lines came back. A belief is a
 number a settlement carries, not a key that opens anything._
 

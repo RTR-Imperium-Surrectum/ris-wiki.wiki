@@ -12,7 +12,7 @@
 |---|---|
 | Subtype | **Ordinary trade good** — no special engine handling; it works through trade and through what the mod conditions on it. |
 | Tier | **4** |
-| Trade value | **1** |
+| Trade value | **2** |
 | Groups | _none declared_ |
 
 ## What it does
@@ -27,8 +27,8 @@ The mod calls this good `elephants` internally; that is the word the conditions 
 </details>
 
 - **Lets you build** — 3 building levels: [Elephant Hunters (Rural)](/Tarnholm/ris-wiki/wiki/buildings-ivory_trade), [Ivory Workshop (Rural)](/Tarnholm/ris-wiki/wiki/buildings-ivory_trade), [Ivory Trader (Rural)](/Tarnholm/ris-wiki/wiki/buildings-ivory_trade)
-- **Numeric effects where it is present** — farming level +2 (Slash and Burn (Crops)); farming level +3 (Assart Clearings (Crops)); farming level +5 (Rotational Grove Fields (Crops)); farming level +5 to +6 (Lowland Deforestation (Crops)); farming level +8 to +9 (Reclaimed Woodland Estates (Crops)); farming level +4 (Mast Pasturing (Adaptive husbandry)); farming level +5 (Forest Gardening (Adaptive husbandry)); farming level +8 (Managed Woodland Pastures (Adaptive husbandry)); trade income +1 to +2 (Jewellery Crafter (Industry)); trade income +3 to +4 (Artisan Jeweller (Industry)); trade income +4 to +5 (Jewellers Quarter (Industry)); trade income +5 to +7 (Jewellery Exports (Industry)); public order (happiness) +4 to +6 (Amphitheatre (Leisure)); public order (happiness) +6 to +9 (Colosseum (Leisure))
-- **Numeric effects it withholds** — these are granted only where it is absent: farming level +1 (Slash and Burn (Crops)); farming level +2 (Assart Clearings (Crops)); farming level +4 (Rotational Grove Fields (Crops)); farming level +3 (Mast Pasturing (Adaptive husbandry)); farming level +4 (Forest Gardening (Adaptive husbandry)); farming level +7 (Managed Woodland Pastures (Adaptive husbandry)); trade income +1 (Jewellery Crafter (Industry)); trade income +3 (Artisan Jeweller (Industry)); trade income +4 (Jewellers Quarter (Industry)); trade income +5 (Jewellery Exports (Industry)); public order (happiness) +3 to +5 (Amphitheatre (Leisure)); public order (happiness) +4 to +7 (Colosseum (Leisure))
+- **Numeric effects where it is present** — farming level +3 (Assart Clearings (Crops)); farming level +4 (Rotational Grove Fields (Crops)); farming level +5 to +6 (Lowland Deforestation (Crops)); farming level +7 to +8 (Reclaimed Woodland Estates (Crops)); farming level +3 (Mast Pasturing (Adaptive husbandry)); farming level +4 (Forest Gardening (Adaptive husbandry)); farming level +7 (Managed Woodland Pastures (Adaptive husbandry)); trade income +1 to +2 (Jewellery Crafter (Industry)); trade income +3 to +4 (Artisan Jeweller (Industry)); trade income +4 to +5 (Jewellers Quarter (Industry)); trade income +5 to +7 (Jewellery Exports (Industry)); public order (happiness) +4 to +6 (Amphitheatre (Leisure)); public order (happiness) +6 to +9 (Colosseum (Leisure))
+- **Numeric effects it withholds** — these are granted only where it is absent: farming level +2 (Assart Clearings (Crops)); farming level +3 (Rotational Grove Fields (Crops)); farming level +2 (Mast Pasturing (Adaptive husbandry)); farming level +3 (Forest Gardening (Adaptive husbandry)); farming level +6 (Managed Woodland Pastures (Adaptive husbandry)); trade income +1 (Jewellery Crafter (Industry)); trade income +3 (Artisan Jeweller (Industry)); trade income +4 (Jewellers Quarter (Industry)); trade income +5 (Jewellery Exports (Industry)); public order (happiness) +3 to +5 (Amphitheatre (Leisure)); public order (happiness) +4 to +7 (Colosseum (Leisure))
 
 ## What it lets you raise
 

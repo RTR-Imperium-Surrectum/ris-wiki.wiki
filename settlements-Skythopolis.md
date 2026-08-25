@@ -10,13 +10,13 @@ The settlement of the region of **[Basilike Skythia](/Tarnholm/ris-wiki/wiki/reg
 
 | | Building chain | Level |
 |:-:|---|---|
-|  | [capital treasury](/Tarnholm/ris-wiki/wiki/buildings-capital_treasury) | [**Small Treasury**](/Tarnholm/ris-wiki/wiki/buildings-capital_treasury) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__treasury.png" alt="" width="32"> | [capital treasury](/Tarnholm/ris-wiki/wiki/buildings-capital_treasury) | [**Small Treasury**](/Tarnholm/ris-wiki/wiki/buildings-capital_treasury) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/barbarian__governors_villa.png" alt="" width="32"> | [core building](/Tarnholm/ris-wiki/wiki/buildings-core_building) | [**Governor's Villa**](/Tarnholm/ris-wiki/wiki/buildings-core_building) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/barbarian__wooden_pallisade.png" alt="" width="32"> | [defenses](/Tarnholm/ris-wiki/wiki/buildings-defenses) | [**Wooden Palisade**](/Tarnholm/ris-wiki/wiki/buildings-defenses) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/barbarian__gov4.png" alt="" width="32"> | [governmentD](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | [**Homeland**](/Tarnholm/ris-wiki/wiki/buildings-governmentd) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/barbarian__cisterns.png" alt="" width="32"> | [health](/Tarnholm/ris-wiki/wiki/buildings-health) | [**Cisterns (Sanitation)**](/Tarnholm/ris-wiki/wiki/buildings-health) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/scythian__region_base.png" alt="" width="32"> | [hinterland region](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [**Region Information Scroll**](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) |
-|  | [market](/Tarnholm/ris-wiki/wiki/buildings-market) | [**Local Market**](/Tarnholm/ris-wiki/wiki/buildings-market) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/barbarian__market.png" alt="" width="32"> | [market](/Tarnholm/ris-wiki/wiki/buildings-market) | [**Local Market**](/Tarnholm/ris-wiki/wiki/buildings-market) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/barbarian__mic_2.png" alt="" width="32"> | [military industrial complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) | [**Basic Armoury**](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__collective_draw_rights.png" alt="" width="32"> | [nomadic pastoralism](/Tarnholm/ris-wiki/wiki/buildings-nomadic_pastoralism) | [**Water Covenants (Husbandry)**](/Tarnholm/ris-wiki/wiki/buildings-nomadic_pastoralism) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/barbarian__shrine.png" alt="" width="32"> | [temples standard](/Tarnholm/ris-wiki/wiki/buildings-temples_standard) | [**Shrine**](/Tarnholm/ris-wiki/wiki/buildings-temples_standard) |
@@ -27,7 +27,7 @@ The settlement of the region of **[Basilike Skythia](/Tarnholm/ris-wiki/wiki/reg
 | | Unit | Raised at | Cost | Upkeep |
 |:-:|---|---|---:|---:|
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/scythian_archers.png" alt="" width="41" height="56"> | [**Scythian Archers**](/Tarnholm/ris-wiki/wiki/units-scythian_archers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,632 | 597 |
-|  | **Scythian General** | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 4,933 | 74 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/scythian_general.png" alt="" width="41" height="56"> | [**Scythian General**](/Tarnholm/ris-wiki/wiki/units-scythian_general) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 4,933 | 74 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/scythian_horse_archers.png" alt="" width="41" height="56"> | [**Scythian Horse Archers**](/Tarnholm/ris-wiki/wiki/units-scythian_horse_archers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,766 | 711 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/scythian_royal_cavalry.png" alt="" width="41" height="56"> | [**Scythian Noble Cavalry**](/Tarnholm/ris-wiki/wiki/units-scythian_royal_cavalry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 3,176 | 1,279 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/scythian_royal_infantry.png" alt="" width="41" height="56"> | [**Scythian Royal Infantry**](/Tarnholm/ris-wiki/wiki/units-scythian_royal_infantry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,907 | 698 |

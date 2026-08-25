@@ -10,7 +10,7 @@
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/aetolia.png" alt="Aetolian League" width="120" height="120" style="vertical-align:middle">
 
-**[Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/northwest_greek.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Northwest Greek](/Tarnholm/ris-wiki/wiki/religions-northwest_greek) · **4** settlements · capital **Thermon** · **8,850** people · **6** characters · **15** faction units · **431** regional
+**[Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/northwest_greek.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Northwest Greek](/Tarnholm/ris-wiki/wiki/religions-northwest_greek) · **4** settlements · capital **Thermon** · **10,100** people · **6** characters · **15** faction units · **431** regional
 
 </div>
 
@@ -32,25 +32,25 @@
 
 ## Starting settlements
 
-Aetolian League begins with **4 settlements** and **8,850** people.
+Aetolian League begins with **4 settlements** and **10,100** people.
 
 | Settlement | Region | Size | Population | Already built |
 |---|---|---|---:|---|
-| [Thermon](/Tarnholm/ris-wiki/wiki/settlements-Thermon) **(capital)** | [Aitolia](/Tarnholm/ris-wiki/wiki/regions-Aitolia) | large town | 1,800 | 11 buildings |
-| [Delphoi](/Tarnholm/ris-wiki/wiki/settlements-Delphoi) | [Pytho](/Tarnholm/ris-wiki/wiki/regions-Pytho) | town | 1,800 | 5 buildings |
-| [Naupaktos](/Tarnholm/ris-wiki/wiki/settlements-Naupaktos) | [Ozolia Lokris](/Tarnholm/ris-wiki/wiki/regions-Ozolia_Lokris) | large town | 3,500 | 12 buildings |
-| [Zakynthos](/Tarnholm/ris-wiki/wiki/settlements-Zakynthos) | [Zakynthos](/Tarnholm/ris-wiki/wiki/regions-Zakynthos) | large town | 1,750 | 11 buildings |
+| [Thermon](/Tarnholm/ris-wiki/wiki/settlements-Thermon) **(capital)** | [Aitolia](/Tarnholm/ris-wiki/wiki/regions-Aitolia) | large town | 2,500 | 11 buildings |
+| [Delphoi](/Tarnholm/ris-wiki/wiki/settlements-Delphoi) | [Pytho](/Tarnholm/ris-wiki/wiki/regions-Pytho) | town | 2,100 | 6 buildings |
+| [Naupaktos](/Tarnholm/ris-wiki/wiki/settlements-Naupaktos) | [Ozolia Lokris](/Tarnholm/ris-wiki/wiki/regions-Ozolia_Lokris) | large town | 3,700 | 11 buildings |
+| [Zakynthos](/Tarnholm/ris-wiki/wiki/settlements-Zakynthos) | [Zakynthos](/Tarnholm/ris-wiki/wiki/regions-Zakynthos) | large town | 1,800 | 11 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Thermon](/Tarnholm/ris-wiki/wiki/settlements-Thermon), in [Aitolia](/Tarnholm/ris-wiki/wiki/regions-Aitolia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Slope Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Horse Trainer (Rural)](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings)
+**[Thermon](/Tarnholm/ris-wiki/wiki/settlements-Thermon), in [Aitolia](/Tarnholm/ris-wiki/wiki/regions-Aitolia)** — [Small Treasury](/Tarnholm/ris-wiki/wiki/buildings-capital_treasury), [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Highland Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Horse Trainer (Rural)](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer)
 
-**[Delphoi](/Tarnholm/ris-wiki/wiki/settlements-Delphoi), in [Pytho](/Tarnholm/ris-wiki/wiki/regions-Pytho)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Dependency, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [The Oracle of Delphi](/Tarnholm/ris-wiki/wiki/buildings-temples_unique), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings)
+**[Delphoi](/Tarnholm/ris-wiki/wiki/settlements-Delphoi), in [Pytho](/Tarnholm/ris-wiki/wiki/regions-Pytho)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Dependency, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [The Oracle of Delphi](/Tarnholm/ris-wiki/wiki/buildings-temples_unique)
 
-**[Naupaktos](/Tarnholm/ris-wiki/wiki/settlements-Naupaktos), in [Ozolia Lokris](/Tarnholm/ris-wiki/wiki/regions-Ozolia_Lokris)** — [Small Colony](/Tarnholm/ris-wiki/wiki/buildings-colony), [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Direct Rule, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Slope Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Training Grounds](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Naupaktos](/Tarnholm/ris-wiki/wiki/settlements-Naupaktos), in [Ozolia Lokris](/Tarnholm/ris-wiki/wiki/regions-Ozolia_Lokris)** — [Small Colony](/Tarnholm/ris-wiki/wiki/buildings-colony), [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Direct Rule, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Slope Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Training Grounds](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
 
-**[Zakynthos](/Tarnholm/ris-wiki/wiki/settlements-Zakynthos)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), [Local Garrisons](/Tarnholm/ris-wiki/wiki/buildings-garrison), Dependency, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Slash and Burn (Crops)](/Tarnholm/ris-wiki/wiki/buildings-shifting_cultivation), [Tar Gatherer (Industry)](/Tarnholm/ris-wiki/wiki/buildings-pitch_gathering), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Zakynthos](/Tarnholm/ris-wiki/wiki/settlements-Zakynthos)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), [Local Garrisons](/Tarnholm/ris-wiki/wiki/buildings-garrison), Dependency, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Tar Gatherer (Industry)](/Tarnholm/ris-wiki/wiki/buildings-pitch_gathering), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Slash and Burn (Crops)](/Tarnholm/ris-wiki/wiki/buildings-shifting_cultivation), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
 
 </details>
 

@@ -32,7 +32,9 @@ Highland pastoralism is available here because it is a mountains, hills, mountai
 
 Note on the effects
 
-Some levels of this building chain might have both positive and negative growth modifiers on the same building, this is due to a modding limitation. In these cases, all effects apply. So if it says +3 growth and -0.5 growth, your total growth is +2.5. Tip: put any building in the building queue (and only that one) and look at the 'Settlement income' and 'Settlement details' tabs to see its complete effects highlighted in green and red.
+Some levels of this building chain might have both positive and negative growth modifiers on the same building, this is due to a modding limitation. In these cases, all effects apply. So if it says +3 growth and -0.5 growth, your total growth is +2.5.
+
+Tip: put any building in the building queue (and only that one) and look at the 'Settlement income' and 'Settlement details' tabs to see its complete effects highlighted in green and red.
 
 | | |
 |---|---|
@@ -43,14 +45,14 @@ Some levels of this building chain might have both positive and negative growth 
 
 **What it does**
 
-- -2 population growth _(player only)_
+- -1 population growth _(player only)_
 
 <details>
 <summary>Show 4 effects that apply only in the circumstances shown</summary>
 
-- +3 farming level — only when `not resource sheep and not resource livestock`
-- +4 farming level — only when `resource sheep or resource livestock`
-- -2 population growth — only when `not is_player and building_present_min_level highland_pastoralism slope_herding`
+- +2 farming level — only when `not resource sheep and not resource livestock`
+- +3 farming level — only when `resource sheep or resource livestock`
+- -1 population growth — only when `not is_player and building_present_min_level highland_pastoralism slope_herding`
 - +1 trade income — only when `highland_trade_animals`
 
 </details>
@@ -67,7 +69,9 @@ Highland pastoralism is available here because it is a mountains, hills, mountai
 
 Note on the effects
 
-Some levels of this building chain might have both positive and negative growth modifiers on the same building, this is due to a modding limitation. In these cases, all effects apply. So if it says +3 growth and -0.5 growth, your total growth is +2.5. Tip: put any building in the building queue (and only that one) and look at the 'Settlement income' and 'Settlement details' tabs to see its complete effects highlighted in green and red.
+Some levels of this building chain might have both positive and negative growth modifiers on the same building, this is due to a modding limitation. In these cases, all effects apply. So if it says +3 growth and -0.5 growth, your total growth is +2.5.
+
+Tip: put any building in the building queue (and only that one) and look at the 'Settlement income' and 'Settlement details' tabs to see its complete effects highlighted in green and red.
 
 | | |
 |---|---|
@@ -78,14 +82,14 @@ Some levels of this building chain might have both positive and negative growth 
 
 **What it does**
 
-- -3 population growth _(player only)_
+- -1 population growth _(player only)_
 
 <details>
 <summary>Show 6 effects that apply only in the circumstances shown</summary>
 
-- +5 farming level — only when `not resource sheep and not resource livestock`
-- +6 farming level — only when `resource sheep or resource livestock`
-- -3 population growth — only when `not is_player and building_present_min_level highland_pastoralism highland_pasturing`
+- +3 farming level — only when `not resource sheep and not resource livestock`
+- +4 farming level — only when `resource sheep or resource livestock`
+- -1 population growth — only when `not is_player and building_present_min_level highland_pastoralism highland_pasturing`
 - +1 trade income — only when `salt_building_supply and not highland_trade_animals`
 - +1 trade income — only when `not salt_building_supply and highland_trade_animals`
 - +2 trade income — only when `salt_building_supply and highland_trade_animals`
@@ -104,7 +108,9 @@ Highland pastoralism is available here because it is a mountains, hills, mountai
 
 Note on the effects
 
-Some levels of this building chain might have both positive and negative growth modifiers on the same building, this is due to a modding limitation. In these cases, all effects apply. So if it says +3 growth and -0.5 growth, your total growth is +2.5. Tip: put any building in the building queue (and only that one) and look at the 'Settlement income' and 'Settlement details' tabs to see its complete effects highlighted in green and red.
+Some levels of this building chain might have both positive and negative growth modifiers on the same building, this is due to a modding limitation. In these cases, all effects apply. So if it says +3 growth and -0.5 growth, your total growth is +2.5.
+
+Tip: put any building in the building queue (and only that one) and look at the 'Settlement income' and 'Settlement details' tabs to see its complete effects highlighted in green and red.
 
 | | |
 |---|---|
@@ -115,14 +121,14 @@ Some levels of this building chain might have both positive and negative growth 
 
 **What it does**
 
-- -4 population growth _(player only)_
+- -2 population growth _(player only)_
 
 <details>
 <summary>Show 6 effects that apply only in the circumstances shown</summary>
 
-- +7 farming level — only when `not resource sheep and not resource livestock`
-- +8 farming level — only when `resource sheep or resource livestock`
-- -4 population growth — only when `not is_player and building_present_min_level highland_pastoralism transhumance`
+- +5 farming level — only when `not resource sheep and not resource livestock`
+- +6 farming level — only when `resource sheep or resource livestock`
+- -2 population growth — only when `not is_player and building_present_min_level highland_pastoralism transhumance`
 - +1 trade income — only when `salt_building_supply and not highland_trade_animals`
 - +1 trade income — only when `not salt_building_supply and highland_trade_animals`
 - +2 trade income — only when `salt_building_supply and highland_trade_animals`
@@ -141,7 +147,9 @@ Highland pastoralism is available here because it is a mountains, hills, mountai
 
 Note on the effects
 
-Some levels of this building chain might have both positive and negative growth modifiers on the same building, this is due to a modding limitation. In these cases, all effects apply. So if it says +3 growth and -0.5 growth, your total growth is +2.5. Tip: put any building in the building queue (and only that one) and look at the 'Settlement income' and 'Settlement details' tabs to see its complete effects highlighted in green and red.
+Some levels of this building chain might have both positive and negative growth modifiers on the same building, this is due to a modding limitation. In these cases, all effects apply. So if it says +3 growth and -0.5 growth, your total growth is +2.5.
+
+Tip: put any building in the building queue (and only that one) and look at the 'Settlement income' and 'Settlement details' tabs to see its complete effects highlighted in green and red.
 
 | | |
 |---|---|
@@ -151,14 +159,14 @@ Some levels of this building chain might have both positive and negative growth 
 
 **What it does**
 
-- -7 population growth _(player only)_
+- -3 population growth _(player only)_
 
 <details>
 <summary>Show 6 effects that apply only in the circumstances shown</summary>
 
-- +10 farming level — only when `not resource sheep and not resource livestock`
-- +11 farming level — only when `resource sheep or resource livestock`
-- -7 population growth — only when `not is_player and building_present_min_level highland_pastoralism great_droveways`
+- +7 farming level — only when `not resource sheep and not resource livestock`
+- +8 farming level — only when `resource sheep or resource livestock`
+- -3 population growth — only when `not is_player and building_present_min_level highland_pastoralism great_droveways`
 - +1 trade income — only when `salt_building_supply and not highland_trade_animals`
 - +1 trade income — only when `not salt_building_supply and highland_trade_animals`
 - +2 trade income — only when `salt_building_supply and highland_trade_animals`

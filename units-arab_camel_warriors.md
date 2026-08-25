@@ -4,24 +4,24 @@
 
 <a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/arab_camel_warriors_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/arab_camel_warriors.png" alt="Arab Camel Warriors unit card" width="164" align="right"></a>
 
-**Class:** heavy · **Category:** cavalry · **Men per unit:** 32
+**Class:** light · **Category:** cavalry · **Men per unit:** 32
 
 ## Stats
 
 | | | Rank in roster |
 |---|---:|---|
 | Attack | 9 | `█·········` 14% |
-| Charge bonus | 20 | `███████···` 74% |
+| Charge bonus | 19 | `███████···` 73% |
 | Weapon | spear | |
-| Armour | 11 | `███████···` 65% |
-| Defence skill | 23 | `███████···` 67% |
+| Armour | 8 | `█████·····` 47% |
+| Defence skill | 25 | `███████···` 74% |
 | Shield | 0 | `█·········` 0% |
 | Morale | 10 | `███·······` 30% |
 | Discipline | normal | |
 | Training | untrained | |
 | Men per unit | 32 | `██········` 18% |
-| Recruitment cost | 1,634 dn | `███·······` 27% |
-| Upkeep per turn | 658 dn | `██████····` 56% |
+| Recruitment cost | 1,595 dn | `███·······` 25% |
+| Upkeep per turn | 642 dn | `█████·····` 54% |
 | Turns to recruit | 4 |  |
 
 

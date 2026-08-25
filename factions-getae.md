@@ -10,7 +10,7 @@
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/getae.png" alt="Getae" width="120" height="120" style="vertical-align:middle">
 
-**[Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/thracian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Thracian](/Tarnholm/ris-wiki/wiki/religions-thracian) · **2** settlements · capital **Dourostoron** · **5,500** people · **3** characters · **14** faction units · **431** regional
+**[Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/thracian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Thracian](/Tarnholm/ris-wiki/wiki/religions-thracian) · **2** settlements · capital **Dourostoron** · **6,400** people · **3** characters · **14** faction units · **431** regional
 
 </div>
 
@@ -28,19 +28,19 @@
 
 ## Starting settlements
 
-Getae begins with **2 settlements** and **5,500** people.
+Getae begins with **2 settlements** and **6,400** people.
 
 | Settlement | Region | Size | Population | Already built |
 |---|---|---|---:|---|
-| [Dourostoron](/Tarnholm/ris-wiki/wiki/settlements-Dourostoron) **(capital)** | [Getaia](/Tarnholm/ris-wiki/wiki/regions-Getaia) | large town | 2,500 | 10 buildings |
-| [Helis](/Tarnholm/ris-wiki/wiki/settlements-Helis) | [Hesperos Getaia](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Getaia) | large town | 3,000 | 11 buildings |
+| [Dourostoron](/Tarnholm/ris-wiki/wiki/settlements-Dourostoron) **(capital)** | [Getaia](/Tarnholm/ris-wiki/wiki/regions-Getaia) | large town | 3,000 | 9 buildings |
+| [Helis](/Tarnholm/ris-wiki/wiki/settlements-Helis) | [Hesperos Getaia](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Getaia) | large town | 3,400 | 11 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Dourostoron](/Tarnholm/ris-wiki/wiki/settlements-Dourostoron), in [Getaia](/Tarnholm/ris-wiki/wiki/regions-Getaia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Basin Irrigation (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Dourostoron](/Tarnholm/ris-wiki/wiki/settlements-Dourostoron), in [Getaia](/Tarnholm/ris-wiki/wiki/regions-Getaia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Basin Irrigation (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
 
-**[Helis](/Tarnholm/ris-wiki/wiki/settlements-Helis), in [Hesperos Getaia](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Getaia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Hunting Grounds (Rural)](/Tarnholm/ris-wiki/wiki/buildings-hunters), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Training Grounds](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Slash and Burn (Crops)](/Tarnholm/ris-wiki/wiki/buildings-shifting_cultivation), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Helis](/Tarnholm/ris-wiki/wiki/settlements-Helis), in [Hesperos Getaia](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Getaia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Training Grounds](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Slash and Burn (Crops)](/Tarnholm/ris-wiki/wiki/buildings-shifting_cultivation), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Hunting Grounds (Rural)](/Tarnholm/ris-wiki/wiki/buildings-hunters)
 
 </details>
 

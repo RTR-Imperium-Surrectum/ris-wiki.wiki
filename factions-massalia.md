@@ -10,7 +10,7 @@
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/massalia.png" alt="Massalia" width="120" height="120" style="vertical-align:middle">
 
-**[Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/ionian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Ionian](/Tarnholm/ris-wiki/wiki/religions-ionian) · **3** settlements · capital **Massalia** · **7,250** people · **5** characters · **16** faction units · **429** regional
+**[Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/ionian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Ionian](/Tarnholm/ris-wiki/wiki/religions-ionian) · **3** settlements · capital **Massalia** · **9,700** people · **5** characters · **16** faction units · **429** regional
 
 </div>
 
@@ -30,22 +30,22 @@
 
 ## Starting settlements
 
-Massalia begins with **3 settlements** and **7,250** people.
+Massalia begins with **3 settlements** and **9,700** people.
 
 | Settlement | Region | Size | Population | Already built |
 |---|---|---|---:|---|
-| [Massalia](/Tarnholm/ris-wiki/wiki/settlements-Massalia) **(capital)** | [Segobrigia](/Tarnholm/ris-wiki/wiki/regions-Segobrigia) | city | 5,000 | 13 buildings |
-| [Antipolis](/Tarnholm/ris-wiki/wiki/settlements-Antipolis) | [Hellenike Dekiataia](/Tarnholm/ris-wiki/wiki/regions-Hellenike_Dekiataia) | town | 950 | 4 buildings |
-| [Agathe](/Tarnholm/ris-wiki/wiki/settlements-Agathe) | [Hellenike Arekomikia](/Tarnholm/ris-wiki/wiki/regions-Hellenike_Arekomikia) | town | 1,300 | 4 buildings |
+| [Massalia](/Tarnholm/ris-wiki/wiki/settlements-Massalia) **(capital)** | [Segobrigia](/Tarnholm/ris-wiki/wiki/regions-Segobrigia) | city | 6,200 | 13 buildings |
+| [Antipolis](/Tarnholm/ris-wiki/wiki/settlements-Antipolis) | [Hellenike Dekiataia](/Tarnholm/ris-wiki/wiki/regions-Hellenike_Dekiataia) | town | 1,800 | 5 buildings |
+| [Agathe](/Tarnholm/ris-wiki/wiki/settlements-Agathe) | [Hellenike Arekomikia](/Tarnholm/ris-wiki/wiki/regions-Hellenike_Arekomikia) | town | 1,700 | 6 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Massalia](/Tarnholm/ris-wiki/wiki/settlements-Massalia), in [Segobrigia](/Tarnholm/ris-wiki/wiki/regions-Segobrigia)** — [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Small Stone Wall](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Paved Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shipwright](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Contour Furrows (Crops)](/Tarnholm/ris-wiki/wiki/buildings-rainfed_farming), [Fish Salter (Urban)](/Tarnholm/ris-wiki/wiki/buildings-salted_fish), [Vineyard (Rural)](/Tarnholm/ris-wiki/wiki/buildings-wine_industry), [Small School (Civic)](/Tarnholm/ris-wiki/wiki/buildings-academic), [Temple](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Massalia](/Tarnholm/ris-wiki/wiki/settlements-Massalia), in [Segobrigia](/Tarnholm/ris-wiki/wiki/regions-Segobrigia)** — [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Small Stone Wall](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Paved Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shipwright](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Contour Furrows (Crops)](/Tarnholm/ris-wiki/wiki/buildings-rainfed_farming), [Small School (Civic)](/Tarnholm/ris-wiki/wiki/buildings-academic), [Temple](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Salted Fish Market (Urban)](/Tarnholm/ris-wiki/wiki/buildings-salted_fish), [Vineyard (Rural)](/Tarnholm/ris-wiki/wiki/buildings-wine_industry)
 
-**[Antipolis](/Tarnholm/ris-wiki/wiki/settlements-Antipolis), in [Hellenike Dekiataia](/Tarnholm/ris-wiki/wiki/regions-Hellenike_Dekiataia)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings)
+**[Antipolis](/Tarnholm/ris-wiki/wiki/settlements-Antipolis), in [Hellenike Dekiataia](/Tarnholm/ris-wiki/wiki/regions-Hellenike_Dekiataia)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings)
 
-**[Agathe](/Tarnholm/ris-wiki/wiki/settlements-Agathe), in [Hellenike Arekomikia](/Tarnholm/ris-wiki/wiki/regions-Hellenike_Arekomikia)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings)
+**[Agathe](/Tarnholm/ris-wiki/wiki/settlements-Agathe), in [Hellenike Arekomikia](/Tarnholm/ris-wiki/wiki/regions-Hellenike_Arekomikia)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Grape Orchards (Rural)](/Tarnholm/ris-wiki/wiki/buildings-wine_industry)
 
 </details>
 

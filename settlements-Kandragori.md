@@ -20,7 +20,7 @@ The settlement of the region of **[Notia Meroitis](/Tarnholm/ris-wiki/wiki/regio
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/ethiopian__market.png" alt="" width="32"> | [market](/Tarnholm/ris-wiki/wiki/buildings-market) | [**Local Market**](/Tarnholm/ris-wiki/wiki/buildings-market) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/egyptian__mic_1.png" alt="" width="32"> | [military industrial complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) | [**Training Grounds**](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/egyptian__shrine.png" alt="" width="32"> | [temples standard](/Tarnholm/ris-wiki/wiki/buildings-temples_standard) | [**Shrine**](/Tarnholm/ris-wiki/wiki/buildings-temples_standard) |
-|  | [perfumes industry](/Tarnholm/ris-wiki/wiki/buildings-perfumes_industry) | [**Herb gatherer (Urban)**](/Tarnholm/ris-wiki/wiki/buildings-perfumes_industry) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/egyptian__trader.png" alt="" width="32"> | [perfumes industry](/Tarnholm/ris-wiki/wiki/buildings-perfumes_industry) | [**Herb gatherer (Urban)**](/Tarnholm/ris-wiki/wiki/buildings-perfumes_industry) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__horse_1.png" alt="" width="32"> | [horse trainer](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer) | [**Horse Trainer (Rural)**](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer) |
 
 ## What can be recruited here

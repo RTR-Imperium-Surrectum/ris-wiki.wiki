@@ -15,7 +15,7 @@ per-city flavour text, read in game rather than reprinted 259 times here.
 
 | Trait | Effects | Triggers |
 |---|---|---:|
-| **A Bit Too Close to Rome** | **A Bit Too Close to Rome:** -1 Combat vs Rome, -1 Combat vs The House of Aemilii, -1 Combat vs The House of Cornelii · **Fears Rome:** -2 Combat vs Rome, -2 Combat vs The House of Aemilii, -2 Combat vs The House of Cornelii · **Terrified by Rome:** -3 Combat vs Rome, -3 Combat vs The House of Aemilii, -3 Combat vs The House of Cornelii, -1 Troop Morale | 7 |
+| **A Bit Too Close to Rome** | **A Bit Too Close to Rome:** -1 Combat vs Rome, -1 Combat vs Roman Rebels, -1 Combat vs Roman Rebels · **Fears Rome:** -2 Combat vs Rome, -2 Combat vs Roman Rebels, -2 Combat vs Roman Rebels · **Terrified by Rome:** -3 Combat vs Rome, -3 Combat vs Roman Rebels, -3 Combat vs Roman Rebels, -1 Troop Morale | 7 |
 | **Afraid of the Bessi** | **Afraid of the Bessi:** -1 Combat vs Bessi · **Fears the Bessi:** -2 Combat vs Bessi · **Terrified by Bessi Ways:** -3 Combat vs Bessi, -1 Troop Morale | 3 |
 | **Avoids Dardanians** | **Avoids Dardanians:** -1 Combat vs Dardania · **Fearful of Dardanians:** -2 Combat vs Dardania · **Terrorized by Dardanians:** -3 Combat vs Dardania, -1 Troop Morale | 3 |
 | **Avoids Liburnians** | **Avoids Liburnians:** -1 Combat vs Liburni · **Fearful of Liburnians:** -2 Combat vs Liburni · **Terrified by Liburnians:** -3 Combat vs Liburni, -1 Troop Morale | 2 |
@@ -111,7 +111,7 @@ per-city flavour text, read in game rather than reprinted 259 times here.
 | **Despises Pontus** | **Despises Pontus:** +1 Combat vs Pontus · **Hates Pontus:** +2 Combat vs Pontus · **Loathes Vile Pontus:** +3 Combat vs Pontus | 4 |
 | **Despises Priene Ways** | **Despises Priene Ways:** +1 Combat vs Priene · **Hates Priene:** +2 Combat vs Priene · **Loathes Vile Priene:** +3 Combat vs Priene | 1 |
 | **Despises Ptolemaic Ways** | **Despises Ptolemaic Ways:** +1 Combat vs Ptolemaic Empire · **Hates Ptolemies:** +2 Combat vs Ptolemaic Empire · **Sworn Enemy of the Ptolemies:** +3 Combat vs Ptolemaic Empire | 4 |
-| **Despises Roman Ways** | **Despises Roman Ways:** +1 Combat vs Rome, +1 Combat vs The House of Aemilii, +1 Combat vs The House of Cornelii · **Hates Romans:** +2 Combat vs Rome, +2 Combat vs The House of Aemilii, +2 Combat vs The House of Cornelii · **Sworn Enemy of the Romans:** +3 Combat vs Rome, +3 Combat vs The House of Aemilii, +3 Combat vs The House of Cornelii | 7 |
+| **Despises Roman Ways** | **Despises Roman Ways:** +1 Combat vs Rome, +1 Combat vs Roman Rebels, +1 Combat vs Roman Rebels · **Hates Romans:** +2 Combat vs Rome, +2 Combat vs Roman Rebels, +2 Combat vs Roman Rebels · **Sworn Enemy of the Romans:** +3 Combat vs Rome, +3 Combat vs Roman Rebels, +3 Combat vs Roman Rebels | 7 |
 | **Despises Sabean Treachery** | **Despises Sabean Treachery:** +1 Combat vs Saba · **Mocks the Sabean Kings:** +2 Combat vs Saba · **Craves Saba’s Plunder:** +3 Combat vs Saba | 2 |
 | **Despises Saka Ways** | **Despises Saka Ways:** +1 Combat vs Saka · **Hates Saka:** +2 Combat vs Saka · **Lives to kill Sakans:** +3 Combat vs Saka | 2 |
 | **Despises Samnites** | **Despises Samnites:** +1 Combat vs Samnites · **Hates Samnites:** +2 Combat vs Samnites · **Sworn Enemy of the Samnites:** +3 Combat vs Samnites | 3 |
@@ -123,7 +123,7 @@ per-city flavour text, read in game rather than reprinted 259 times here.
 | **Despises Slaves** | **Despises Slaves:** -1 Personal Security, +1 Combat vs Free Peoples · **Hates Revolting Slaves:** +1 Personal Security, +2 Combat vs Free Peoples · **Loathes Rebellious Slaves:** -1 Troop Morale, +2 Personal Security, +3 Combat vs Free Peoples | 3 |
 | **Despises Smelly Boii** | **Despises Smelly Boii:** +1 Combat vs Boii · **Hates Boii:** +2 Combat vs Boii · **Loathes Disgusting Boii:** +3 Combat vs Boii | 4 |
 | **Despises Spartan Ways** | **Despises Spartan Ways:** +1 Combat vs Sparta · **Hates Spartans:** +2 Combat vs Sparta · **Loathes Vile Spartans:** +3 Combat vs Sparta | 4 |
-| **Despises Suebi Ways** | **Despises Suebi Ways:** +1 Combat vs Suebi · **Hates Suebi:** +2 Combat vs Suebi · **Loathes Vile Suebi:** +3 Combat vs Suebi | 4 |
+| **Despises Suebi Ways** | **Despises Suebi Ways:** +1 Combat vs Semnones · **Hates Suebi:** +2 Combat vs Semnones · **Loathes Vile Suebi:** +3 Combat vs Semnones | 4 |
 | **Despises Syracusan Ways** | **Despises Syracusan Ways:** +1 Combat vs Syracuse · **Hates Pompous Syracusans:** +2 Combat vs Syracuse · **Loathes Vile Syracusans:** +3 Combat vs Syracuse | 4 |
 | **Despises Tarentines** | **Despises Tarentines:** +1 Combat vs Taras · **Hates Tarentines:** +2 Combat vs Taras · **Loathes Vile Tarentines:** +3 Combat vs Taras | 1 |
 | **Despises the Ardiaei** | **Despises the Ardiaei:** +1 Combat vs Ardiaei · **Hates Grasping Ardiaei:** +2 Combat vs Ardiaei · **Loathes Vile Ardiaei:** +3 Combat vs Ardiaei | 2 |
@@ -251,7 +251,7 @@ per-city flavour text, read in game rather than reprinted 259 times here.
 | **Uncomfortable Near Sinopians** | **Uncomfortable Near Sinopians:** -1 Combat vs Sinope · **Fears Sinope:** -2 Combat vs Sinope · **Terrified of Sinopians:** -3 Combat vs Sinope, -1 Troop Morale | 1 |
 | **Uncomfortable Near Siraces** | **Uncomfortable Near Siraces:** -1 Combat vs Siraces · **Fears Siraces:** -2 Combat vs Siraces · **Terrified by Siraces Ways:** -3 Combat vs Siraces, -1 Troop Morale | 2 |
 | **Uncomfortable Near Sparta** | **Uncomfortable Near Sparta:** -1 Combat vs Sparta · **Fears Sparta:** -2 Combat vs Sparta · **Terrified of Spartans:** -3 Combat vs Sparta, -1 Troop Morale | 3 |
-| **Uncomfortable Near Suebi** | **Uncomfortable Near Suebi:** -1 Combat vs Suebi · **Fears Suebi:** -2 Combat vs Suebi · **Terrified by Suebi Ways:** -3 Combat vs Suebi, -1 Troop Morale | 3 |
+| **Uncomfortable Near Suebi** | **Uncomfortable Near Suebi:** -1 Combat vs Semnones · **Fears Suebi:** -2 Combat vs Semnones · **Terrified by Suebi Ways:** -3 Combat vs Semnones, -1 Troop Morale | 3 |
 | **Uncomfortable Near Tarentines** | **Uncomfortable Near Tarentines:** -1 Combat vs Taras · **Fears Tarentines:** -2 Combat vs Taras · **Terrified by Tarentines:** -3 Combat vs Taras, -1 Troop Morale | 1 |
 | **Uncomfortable Near the Delmatae** | **Uncomfortable Near the Delmatae:** -1 Combat vs Delmatae · **Shaken by the Delmatae:** -2 Combat vs Delmatae · **Horrified by Delmatae Practices:** -3 Combat vs Delmatae, -1 Troop Morale | 2 |
 | **Uncomfortable Near the Saka** | **Uncomfortable Near the Saka:** -1 Combat vs Saka · **Fears Saka:** -2 Combat vs Saka · **Terrified by Saka Ways:** -3 Combat vs Saka, -1 Troop Morale | 3 |

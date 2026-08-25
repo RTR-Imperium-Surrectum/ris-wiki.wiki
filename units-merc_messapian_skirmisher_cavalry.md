@@ -4,7 +4,7 @@
 
 <a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_messapian_skirmisher_cavalry_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_messapian_skirmisher_cavalry.png" alt="Mercenary Messapian Skirmisher Cavalry unit card" width="164" align="right"></a>
 
-> **Mercenary.** Hired from a regional pool, not recruited from a building. The mod calls it "Messapian Skirmisher Cavalry"; this wiki prefixes "Mercenary" so the roster reads unambiguously.
+> **Mercenary.** Hired from a regional pool, not recruited from a building. The mod already names it as one.
 
 **Class:** missile · **Category:** cavalry
 
@@ -16,13 +16,13 @@
 | Charge bonus | 15 | `██████····` 64% |
 | Weapon | spear | |
 | Armour | 2 | `█·········` 13% |
-| Defence skill | 11 | `█·········` 5% |
-| Shield | 4 | `█████·····` 48% |
+| Defence skill | 11 | `█·········` 7% |
+| Shield | 4 | `█████·····` 49% |
 | Morale | 8 | `██········` 19% |
 | Discipline | normal | |
 | Training | highly_trained | |
-| Recruitment cost | 2,016 dn | `█████·····` 51% |
-| Upkeep per turn | 541 dn | `██········` 24% |
+| Recruitment cost | 2,210 dn | `██████····` 58% |
+| Upkeep per turn | 593 dn | `████······` 41% |
 | Turns to recruit | 2 |  |
 
 

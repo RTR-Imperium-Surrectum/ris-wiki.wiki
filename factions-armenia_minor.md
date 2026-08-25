@@ -10,7 +10,7 @@
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/armenia_minor.png" alt="Armenia Minor" width="120" height="120" style="vertical-align:middle">
 
-**[Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/armenian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Armenian](/Tarnholm/ris-wiki/wiki/religions-armenian) · **3** settlements · capital **Kamakh** · **4,700** people · **2** characters · **17** faction units · **429** regional
+**[Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/armenian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Armenian](/Tarnholm/ris-wiki/wiki/religions-armenian) · **3** settlements · capital **Kamakh** · **6,300** people · **2** characters · **17** faction units · **429** regional
 
 </div>
 
@@ -22,18 +22,18 @@
 
 ## Starting settlements
 
-Armenia Minor begins with **3 settlements** and **4,700** people.
+Armenia Minor begins with **3 settlements** and **6,300** people.
 
 | Settlement | Region | Size | Population | Already built |
 |---|---|---|---:|---|
-| [Kamakh](/Tarnholm/ris-wiki/wiki/settlements-Kamakh) **(capital)** | [Mikra Armenia](/Tarnholm/ris-wiki/wiki/regions-Mikra_Armenia) | large town | 1,600 | 10 buildings |
-| [Karana](/Tarnholm/ris-wiki/wiki/settlements-Karana) | [Karanitis](/Tarnholm/ris-wiki/wiki/regions-Karanitis) | town | 1,300 | 3 buildings |
-| [Erez](/Tarnholm/ris-wiki/wiki/settlements-Erez) | [Akilisene](/Tarnholm/ris-wiki/wiki/regions-Akilisene) | town | 1,800 | 3 buildings |
+| [Kamakh](/Tarnholm/ris-wiki/wiki/settlements-Kamakh) **(capital)** | [Mikra Armenia](/Tarnholm/ris-wiki/wiki/regions-Mikra_Armenia) | large town | 2,600 | 9 buildings |
+| [Karana](/Tarnholm/ris-wiki/wiki/settlements-Karana) | [Karanitis](/Tarnholm/ris-wiki/wiki/regions-Karanitis) | town | 1,700 | 3 buildings |
+| [Erez](/Tarnholm/ris-wiki/wiki/settlements-Erez) | [Akilisene](/Tarnholm/ris-wiki/wiki/regions-Akilisene) | town | 2,000 | 3 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Kamakh](/Tarnholm/ris-wiki/wiki/settlements-Kamakh), in [Mikra Armenia](/Tarnholm/ris-wiki/wiki/regions-Mikra_Armenia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Slope Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Kamakh](/Tarnholm/ris-wiki/wiki/settlements-Kamakh), in [Mikra Armenia](/Tarnholm/ris-wiki/wiki/regions-Mikra_Armenia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Slope Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
 
 **[Karana](/Tarnholm/ris-wiki/wiki/settlements-Karana), in [Karanitis](/Tarnholm/ris-wiki/wiki/regions-Karanitis)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region)
 

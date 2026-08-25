@@ -2,7 +2,7 @@
 
 [← all traits](/Tarnholm/ris-wiki/wiki/traits) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-**42** traits whose display name begins with **R**.
+**43** traits whose display name begins with **R**.
 [A](/Tarnholm/ris-wiki/wiki/traits-a) · [B](/Tarnholm/ris-wiki/wiki/traits-b) · [C](/Tarnholm/ris-wiki/wiki/traits-c) · [D](/Tarnholm/ris-wiki/wiki/traits-d) · [E](/Tarnholm/ris-wiki/wiki/traits-e) · [F](/Tarnholm/ris-wiki/wiki/traits-f) · [G](/Tarnholm/ris-wiki/wiki/traits-g) · [H](/Tarnholm/ris-wiki/wiki/traits-h) · [I](/Tarnholm/ris-wiki/wiki/traits-i) · [J](/Tarnholm/ris-wiki/wiki/traits-j) · [K](/Tarnholm/ris-wiki/wiki/traits-k) · [L](/Tarnholm/ris-wiki/wiki/traits-l) · [M](/Tarnholm/ris-wiki/wiki/traits-m) · [N](/Tarnholm/ris-wiki/wiki/traits-n) · [O](/Tarnholm/ris-wiki/wiki/traits-o) · [P](/Tarnholm/ris-wiki/wiki/traits-p) · [Q](/Tarnholm/ris-wiki/wiki/traits-q) · **R** · [S](/Tarnholm/ris-wiki/wiki/traits-s) · [T](/Tarnholm/ris-wiki/wiki/traits-t) · [U](/Tarnholm/ris-wiki/wiki/traits-u) · [V](/Tarnholm/ris-wiki/wiki/traits-v) · [W](/Tarnholm/ris-wiki/wiki/traits-w) · [Y](/Tarnholm/ris-wiki/wiki/traits-y) · [Z](/Tarnholm/ris-wiki/wiki/traits-z)
 
 ### Race Goer
@@ -47,6 +47,25 @@ Retinue whose arrival is tied to this trait: [Famous Charioteer](/Tarnholm/ris-w
 | on holding races | +1 | 5% | `Trait RacesFanRomanVice < 3 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
 
 </details>
+
+---
+
+### Radicalised
+
+Appears on family members — generals, governors, leaders · never on 21 of the cultures.
+
+**Effects:** +2 Unrest
+
+> This man has watched political violence claim someone whose cause he shared, and it has hardened something in him. He no longer believes that patience, precedent, or the goodwill of his opponents will secure what he wants. He sees only a choice between winning and being destroyed, and he has decided not to be destroyed.
+
+<details>
+<summary>Cultures that never receive it (21)</summary>
+
+[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) · [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) · [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) · [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) · [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) · [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) · [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian) · [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) · [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) · [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian) · [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic) · [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) · [Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian) · [Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian)
+
+</details>
+
+_No trigger in the file grants this trait. It comes from the campaign script, from birth, or from inheritance — the trait file itself does not say which._
 
 ---
 
@@ -218,7 +237,7 @@ Appears on family members — generals, governors, leaders · **9** levels · pu
 Retinue whose arrival is tied to this trait: [Dioiketes](/Tarnholm/ris-wiki/wiki/ancillaries-d#dioiketes), [Epistates](/Tarnholm/ris-wiki/wiki/ancillaries-e#epistates), [Epistates](/Tarnholm/ris-wiki/wiki/ancillaries-e#epistates-epistates2), [Epistates](/Tarnholm/ris-wiki/wiki/ancillaries-e#epistates-epistates3), [Epistates](/Tarnholm/ris-wiki/wiki/ancillaries-e#epistates-epistates4), [Loyal Retainer](/Tarnholm/ris-wiki/wiki/ancillaries-l#loyal-retainer), [Nomarch](/Tarnholm/ris-wiki/wiki/ancillaries-n#nomarch), [Nomarch](/Tarnholm/ris-wiki/wiki/ancillaries-n#nomarch-nomarch2), [Nomarch](/Tarnholm/ris-wiki/wiki/ancillaries-n#nomarch-nomarch3), [Nomarch](/Tarnholm/ris-wiki/wiki/ancillaries-n#nomarch-nomarch4), [Palatine Guard](/Tarnholm/ris-wiki/wiki/ancillaries-p#palatine-guard), [Priest of Eacus](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods), and 15 more.
 
 <details>
-<summary>How it is gained — 51 triggers, on coming of age, when offered for marriage, when offered for adoption, lesser general offered for adoption</summary>
+<summary>How it is gained — 57 triggers, on coming of age, when offered for marriage, when offered for adoption, lesser general offered for adoption</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -272,6 +291,12 @@ Retinue whose arrival is tied to this trait: [Dioiketes](/Tarnholm/ris-wiki/wiki
 | at the start of the character's turn | +1 | 25% | `Trait LoyaltyLevel < 1 and AgentType = family and Trait STRating < 1` |
 | at the start of the character's turn | +2 | 100% | `Trait LoyaltyLevel < 7 and IsFactionLeader` |
 | at the end of the character's turn | +1 | 10% | `Trait Denied_Triumph = 1 and Trait LoyaltyLevel > 1` |
+| at the end of the character's turn | +1 | 25% | `IsGeneral and FactionLeaderTrait Artemis_Patron > 0` |
+| at the end of the character's turn | +1 | 15% | `IsGeneral and FactionLeaderTrait Neglects_Artemis > 0` |
+| at the end of the character's turn | +1 | 50% | `Trait Punishment_Accepted > 0 and Trait LoyaltyLevel > 1 and Trait LoyaltyLevel < 7 and ( Trait Prim > 0 or Trait Upright > 0 or Trait Duty > 0 or Trait Coward > 0 or Trait Just > 0 or Trait LenientJustice > 0 or Trait B…` |
+| at the end of the character's turn | +1 | 50% | `Trait Punishment_Accepted > 0 and Trait LoyaltyLevel < 9 and ( Trait Corrupt > 0 or Trait Greed > 0 or Trait Pompous > 0 or Trait Insane > 0 or Trait Unjust > 0 or Trait HarshJustice > 0 or Trait Envy > 0 or Trait Brave …` |
+| at the end of the character's turn | +1 | 50% | `Trait Punishment_Refused > 0 and Trait LoyaltyLevel > 1 and Trait LoyaltyLevel < 7 and ( Trait Prim > 0 or Trait Upright > 0 or Trait Duty > 0 or Trait Coward > 0 or Trait BadGeneral > 0 or Trait BadCommander > 0 or Trai…` |
+| at the end of the character's turn | +1 | 50% | `Trait Punishment_Refused > 0 and Trait LoyaltyLevel < 9 and ( Trait Corrupt > 0 or Trait Greed > 0 or Trait Pompous > 0 or Trait Insane > 0 or Trait Envy > 0 or Trait Brave > 0 or Trait GoodGeneral > 0 or Trait GoodComma…` |
 | at the end of the character's turn | +1 | 1% | `Trait LoyaltyLevel < 7 and Trait Upright > 1 and Trait Selflessness > 3` |
 
 </details>
@@ -536,7 +561,7 @@ Retinue whose arrival is tied to this trait: [Barbarian Hostage](/Tarnholm/ris-w
 | at the end of the character's turn | +1 | 5% | `IsGeneral and Trait PublicAtheism < 1 and Trait VictorRomanVirtue > 1 and Trait HarshJustice < 1 and Trait HarshRuler < 1 and Trait Unjust < 1 and Trait BadAdministrator < 1 and Trait ICERating > 5` |
 | at the end of the character's turn | +1 | 35% | `IsGeneral and Trait SpoilsPopular > 0` |
 | at the end of the character's turn | +1 | 30% | `IsGeneral and Trait SpoilsPopular > 0` |
-| character selected | +3 | 100% | `IsGeneral and Trait Triumphal_Right = 1 and DistanceCapital < 2` |
+| character selected | +3 | 100% | `IsGeneral and Trait Triumphal_Right = 1 and DistanceCapital < 3` |
 
 </details>
 
@@ -1108,7 +1133,7 @@ Appears on family members — generals, governors, leaders · **4** levels · pu
 Retinue whose arrival is tied to this trait: [Apocalyptic Preacher](/Tarnholm/ris-wiki/wiki/ancillaries-a#apocalyptic-preacher), [Aramaic Ascetic](/Tarnholm/ris-wiki/wiki/ancillaries-a#aramaic-ascetic), [Augur](/Tarnholm/ris-wiki/wiki/ancillaries-a#augur), [Barber of the Gods](/Tarnholm/ris-wiki/wiki/ancillaries-b#barber-of-the-gods), [Carthaginian High Priest](/Tarnholm/ris-wiki/wiki/ancillaries-c#carthaginian-high-priest), [Carthaginian High Priestess](/Tarnholm/ris-wiki/wiki/ancillaries-c#carthaginian-high-priestess), [Carthaginian Priestess](/Tarnholm/ris-wiki/wiki/ancillaries-c#carthaginian-priestess), [Druid](/Tarnholm/ris-wiki/wiki/ancillaries-d#druid), [Druid](/Tarnholm/ris-wiki/wiki/ancillaries-d#druid-druid2), [Etruscan Chief Priest](/Tarnholm/ris-wiki/wiki/ancillaries-e#etruscan-chief-priest), [Etruscan Chief Priest](/Tarnholm/ris-wiki/wiki/ancillaries-e#etruscan-chief-priest-etruscan-chief-priest2), [Etruscan Chief Priest](/Tarnholm/ris-wiki/wiki/ancillaries-e#etruscan-chief-priest-etruscan-chief-priest3), and 76 more.
 
 <details>
-<summary>How it is gained — 36 triggers, when offered for marriage, when offered for adoption, lesser general offered for adoption, ending a turn in a settlement</summary>
+<summary>How it is gained — 37 triggers, when offered for marriage, when offered for adoption, lesser general offered for adoption, ending a turn in a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1120,7 +1145,7 @@ Retinue whose arrival is tied to this trait: [Apocalyptic Preacher](/Tarnholm/ri
 | on coming of age | +1 | 3% | `Trait NaturalIntelligence < 4` |
 | on coming of age | +1 | 4% | `CultureType egyptian` |
 | on coming of age | +1 | 10% | `CultureType carthaginian` |
-| on coming of age | +1 | 10% | `CultureType carthaginian and Trait Ignorance < 1 and Trait Scholarly < 1 and Trait Unschooled < 1 and Trait NaturalIntelligence > 3` |
+| on coming of age | +2 | 15% | `CultureType carthaginian and Trait Ignorance < 1 and Trait Scholarly < 1 and Trait Unschooled < 1 and Trait NaturalIntelligence > 3` |
 | character damaged by disaster | +1 | 80% | `RandomPercent < 5` |
 | on surviving an assassination attempt | +1 | 3% | always |
 | when a building completes in the governed city | +1 | 100% | `GovernorInResidence and SettlementBuildingFinished >= temple` |
@@ -1145,6 +1170,7 @@ Retinue whose arrival is tied to this trait: [Apocalyptic Preacher](/Tarnholm/ri
 | at the start of the character's turn | +2 | 5% | `FactionType dardania and Trait ReligionAssigned < 1` |
 | accept bribe | +2 | 5% | `( FactionType delmatae or FactionType daesitiates or FactionType iapodes ) and Trait ReligionAssigned < 1` |
 | at the start of the character's turn | +2 | 5% | `( FactionType delmatae or FactionType daesitiates or FactionType iapodes ) and Trait ReligionAssigned < 1` |
+| at the end of the character's turn | +1 | 20% | `IsGeneral and FactionLeaderTrait Artemis_Patron > 0` |
 | on coming of age | +2 | 15% | `FactionType carthage and FatherTrait Carthaginian_Aristocrat = 1` |
 | ending a turn in a settlement | +1 | 80% | `FactionType carthage and Trait Astarte_Officer = 1` |
 | at the end of the character's turn | +1 | 2% | `Trait TurnsAlive > 5 and RandomPercent < 20` |
@@ -1333,7 +1359,7 @@ Appears on family members — generals, governors, leaders · pulls against [Tri
 | on capturing a settlement | +1 | 100% | `SettlementName Rome and FactionType carthage and Trait CarthageCapturedRoma < 1` |
 | on capturing a settlement | +1 | 100% | `SettlementName Athens and FactionType carthage and Trait CapturedAthenai < 1` |
 | on capturing a settlement | +1 | 100% | `SettlementName Tyre and FactionType carthage and Trait CapturedPhoenicia < 1` |
-| character selected | loses1 | 100% | `IsGeneral and Trait Triumphal_Right = 1 and DistanceCapital < 2` |
+| character selected | loses1 | 100% | `IsGeneral and Trait Triumphal_Right = 1 and DistanceCapital < 3` |
 
 </details>
 
@@ -1369,7 +1395,7 @@ Appears on family members — generals, governors, leaders · **3** levels · pu
 | after a battle | loses1 | 100% | `WasAttacker and IsGeneral and WonBattle and BattleSuccess = crushing and BattleOdds < 0.5 and BattleOdds > 0.16 and Toggled gradual trait loss and Trait BadRiskyAttacker > 0` |
 | after a battle | +1 | 25% | `WasAttacker and IsGeneral and not WonBattle and BattleSuccess = crushing and BattleOdds < 0.5 and BattleOdds > 0.16 and not Toggled gradual trait loss` |
 | after a battle | +1 | 25% | `WasAttacker and IsGeneral and not WonBattle and BattleSuccess = crushing and BattleOdds < 0.5 and BattleOdds > 0.16 and Toggled gradual trait loss and Trait GoodRiskyAttacker = 0` |
-| after a battle | loses2 | 100% | `WasAttacker and IsGeneral and WonBattle and BattleSuccess = crushing and BattleOdds <= 0.16 and Toggled gradual trait loss and Trait BadRiskyAttacker > 0` |
+| after a battle | loses2 | 100% | `WasAttacker and IsGeneral and WonBattle and BattleSuccess = crushing and BattleOdds <= 0.20 and Toggled gradual trait loss and Trait BadRiskyAttacker > 0` |
 | after a battle | +1 | 30% | `WasAttacker and IsGeneral and not WonBattle and BattleSuccess = crushing and BattleOdds <= 0.16 and not Toggled gradual trait loss` |
 | after a battle | +1 | 20% | `WasAttacker and IsGeneral and not WonBattle and BattleSuccess = crushing and BattleOdds <= 0.16 and Toggled gradual trait loss and Trait GoodRiskyAttacker = 0` |
 | on coming of age | +1 | 5% | always |
@@ -1506,7 +1532,7 @@ Retinue whose arrival is tied to this trait: [Iunius Pennus](/Tarnholm/ris-wiki/
 
 Appears on family members — generals, governors, leaders · at most **2** characters may hold it · never on 18 of the cultures.
 
-**Effects:** -2 Combat vs Rome, -2 Combat vs The House of Aemilii, -2 Combat vs The House of Cornelii, -1 Influence
+**Effects:** -2 Combat vs Rome, -2 Combat vs Roman Rebels, -2 Combat vs Roman Rebels, -1 Influence
 
 > This man sees the future belongs to Rome, not with the twelve cities of the Etruscan League. He believes that in order to survive, the Etruscans should submit and willingly mix with the Romans, though not many share his views...
 
@@ -1534,7 +1560,7 @@ Appears on family members — generals, governors, leaders · at most **2** char
 
 Appears on family members — generals, governors, leaders · at most **3** characters may hold it · never on 18 of the cultures.
 
-**Effects:** -2 Combat vs Rome, -2 Combat vs The House of Aemilii, -2 Combat vs The House of Cornelii, -1 Influence
+**Effects:** -2 Combat vs Rome, -2 Combat vs Roman Rebels, -2 Combat vs Roman Rebels, -1 Influence
 
 > This man believes that the Latin wolf will devour all Italia, and in order to survive, the Oscans must willingly submit and mix with the Romans. Few share his vision and most see him as a man who would sell his own people's for the promise of Roman citizenship.
 

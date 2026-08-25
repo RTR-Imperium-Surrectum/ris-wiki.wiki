@@ -2,7 +2,7 @@
 
 [← all beliefs](/Tarnholm/ris-wiki/wiki/religions) · [all cultures](/Tarnholm/ris-wiki/wiki/cultures) · [all regions](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-Internal token `caucasian`, in the Caucasian group. **35** of 1,311 regions · named as a people in **35** · **0** factions default to it
+Internal token `caucasian`, in the Caucasian group. **35** of 1,312 regions · named as a people in **35** · **5** factions default to it
 
 <details>
 <summary>Where these answers come from</summary>
@@ -13,7 +13,7 @@ descr_beliefs.txt declares the belief, its pip and its localised name. **Where i
 
 ## Where it is on the map
 
-**35** of the 1,311 regions carry a `rel_caucasian_…` tag — **2.7%** of the map. What matters is whether it is the **majority** belief in the settlement or a **minority** one. The file records a finer number behind that, and it is not a percentage — the one place it shows is how much `religious_belief` a building generates, which is the table further down.
+**35** of the 1,312 regions carry a `rel_caucasian_…` tag — **2.7%** of the map. What matters is whether it is the **majority** belief in the settlement or a **minority** one. The file records a finer number behind that, and it is not a percentage — the one place it shows is how much `religious_belief` a building generates, which is the table further down.
 
 | Strength | Regions | Share of its regions |
 |---|---:|---:|
@@ -85,11 +85,19 @@ Every region that names this people also carries its belief tag, and every regio
 
 ## Who follows it
 
-_No faction states this as its default religion. All 239 faction blocks were read and 239 `default religion` lines found._
+**5** of the 239 factions in descr_sm_factions.txt carry `"default religion": "caucasian"`. Between them they hold **8** of the 1,306 settlements the campaign file places.
 
-export_descr_buildings.txt answers the same question separately, with `alias faction_religion_caucasian`, and that alias is what the temples and government levels actually test. It names **2** entries.
+| Faction | Culture | Provinces |
+|---|---|---:|
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/albanians.png" alt="" width="24" height="24" style="vertical-align:middle"> [Albanians](/Tarnholm/ris-wiki/wiki/factions-albanians) | [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) | 2 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/colchians.png" alt="" width="24" height="24" style="vertical-align:middle"> [Colchians](/Tarnholm/ris-wiki/wiki/factions-colchians) | [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) | 2 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/iberians.png" alt="" width="24" height="24" style="vertical-align:middle"> [Iberians](/Tarnholm/ris-wiki/wiki/factions-iberians) | [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) | 2 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/heniochi.png" alt="" width="24" height="24" style="vertical-align:middle"> [Heniochi](/Tarnholm/ris-wiki/wiki/factions-heniochi) | [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) | 1 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/mossynoeci.png" alt="" width="24" height="24" style="vertical-align:middle"> [Mossynoeci](/Tarnholm/ris-wiki/wiki/factions-mossynoeci) | [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) | 1 |
 
-**The two files disagree, and this page does not resolve it.** The alias names [Heniochi](/Tarnholm/ris-wiki/wiki/factions-heniochi), [Mossynoeci](/Tarnholm/ris-wiki/wiki/factions-mossynoeci), whose faction blocks give a different default religion.
+export_descr_buildings.txt answers the same question separately, with `alias faction_religion_caucasian`, and that alias is what the temples and government levels actually test. It names **5** entries.
+
+The two agree exactly on who follows this belief.
 
 ## What builds it
 
@@ -129,7 +137,7 @@ Beyond the tier table, **28** further `religious_belief caucasian` lines grant i
 ## What it gates
 
 _**Nothing.** No building level and no recruitment line in the mod is conditioned on a belief:
-all 273 building level blocks and all 29,894 `recruit` lines were checked against every
+all 272 building level blocks and all 29,752 `recruit` lines were checked against every
 `rel_<belief>_<tier>` token, and **0** levels and **0** recruit lines came back. A belief is a
 number a settlement carries, not a key that opens anything._
 

@@ -2,7 +2,7 @@
 
 [← all beliefs](/Tarnholm/ris-wiki/wiki/religions) · [all cultures](/Tarnholm/ris-wiki/wiki/cultures) · [all regions](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-Internal token `arab`, in the Arab group. **83** of 1,311 regions · named as a people in **83** · **10** factions default to it
+Internal token `arab`, in the Arab group. **83** of 1,312 regions · named as a people in **83** · **10** factions default to it
 
 <details>
 <summary>Where these answers come from</summary>
@@ -13,7 +13,7 @@ descr_beliefs.txt declares the belief, its pip and its localised name. **Where i
 
 ## Where it is on the map
 
-**83** of the 1,311 regions carry a `rel_arab_…` tag — **6.3%** of the map. What matters is whether it is the **majority** belief in the settlement or a **minority** one. The file records a finer number behind that, and it is not a percentage — the one place it shows is how much `religious_belief` a building generates, which is the table further down.
+**83** of the 1,312 regions carry a `rel_arab_…` tag — **6.3%** of the map. What matters is whether it is the **majority** belief in the settlement or a **minority** one. The file records a finer number behind that, and it is not a percentage — the one place it shows is how much `religious_belief` a building generates, which is the table further down.
 
 | Strength | Regions | Share of its regions |
 |---|---:|---:|
@@ -23,7 +23,7 @@ descr_beliefs.txt declares the belief, its pip and its localised name. **Where i
 <details>
 <summary>Majority — 70 regions</summary>
 
-[Aboukaia-Leanitaia](/Tarnholm/ris-wiki/wiki/regions-Aboukaia-Leanitaia) · [Adramitia](/Tarnholm/ris-wiki/wiki/regions-Adramitia) · [Agraia-Agoubenia](/Tarnholm/ris-wiki/wiki/regions-Agraia-Agoubenia) · [Aidaia](/Tarnholm/ris-wiki/wiki/regions-Aidaia) · [Ailanitos Kolpos](/Tarnholm/ris-wiki/wiki/regions-Ailanitos_Kolpos) · [Aisitaia](/Tarnholm/ris-wiki/wiki/regions-Aisitaia) · [Anatolike Chatramonitaia](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Chatramonitaia) · [Anatolike Homeritis](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Homeritis) · [Anatolike Omanitis](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Omanitis) · [Arabike Aigyptos](/Tarnholm/ris-wiki/wiki/regions-Arabike_Aigyptos) · [Auranitis](/Tarnholm/ris-wiki/wiki/regions-Auranitis) · [Banizomeneia](/Tarnholm/ris-wiki/wiki/regions-Banizomeneia) · [Boreia Minaia](/Tarnholm/ris-wiki/wiki/regions-Boreia_Minaia) · [Chaldaia](/Tarnholm/ris-wiki/wiki/regions-Chaldaia) · [Chattenia](/Tarnholm/ris-wiki/wiki/regions-Chattenia) · [Chrysorrhoas](/Tarnholm/ris-wiki/wiki/regions-Chrysorrhoas) · [Dioskoridou Nesos](/Tarnholm/ris-wiki/wiki/regions-Dioskoridou_Nesos) · [Elisaria](/Tarnholm/ris-wiki/wiki/regions-Elisaria) · [Entos Smyrnophoros](/Tarnholm/ris-wiki/wiki/regions-Entos_Smyrnophoros) · [Erythra Thalassa](/Tarnholm/ris-wiki/wiki/regions-Erythra_Thalassa) · [Eudaimon Arabia](/Tarnholm/ris-wiki/wiki/regions-Eudaimon_Arabia) · [Gazaia](/Tarnholm/ris-wiki/wiki/regions-Gazaia) · [Gerrhaia](/Tarnholm/ris-wiki/wiki/regions-Gerrhaia) · [Haribut](/Tarnholm/ris-wiki/wiki/regions-Haribut) · [Hesperos Arabia](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Arabia) · [Hesperos Chattenia](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Chattenia) · [Homeritis](/Tarnholm/ris-wiki/wiki/regions-Homeritis) · [Ikaros](/Tarnholm/ris-wiki/wiki/regions-Ikaros) · [Iobaritaia](/Tarnholm/ris-wiki/wiki/regions-Iobaritaia) · [Kassanitis](/Tarnholm/ris-wiki/wiki/regions-Kassanitis) · [Katharrheia](/Tarnholm/ris-wiki/wiki/regions-Katharrheia) · [Kattabaneia](/Tarnholm/ris-wiki/wiki/regions-Kattabaneia) · [Kauchabenia](/Tarnholm/ris-wiki/wiki/regions-Kauchabenia) · [Lechienia](/Tarnholm/ris-wiki/wiki/regions-Lechienia) · [Libanophoria](/Tarnholm/ris-wiki/wiki/regions-Libanophoria) · [Manahiytim](/Tarnholm/ris-wiki/wiki/regions-Manahiytim) · [Mapharitis](/Tarnholm/ris-wiki/wiki/regions-Mapharitis) · [Marda](/Tarnholm/ris-wiki/wiki/regions-Marda) · [Martenia-Orchenia](/Tarnholm/ris-wiki/wiki/regions-Martenia-Orchenia) · [Massyas](/Tarnholm/ris-wiki/wiki/regions-Massyas) · [Nagran](/Tarnholm/ris-wiki/wiki/regions-Nagran) · [Nashaq](/Tarnholm/ris-wiki/wiki/regions-Nashaq) · [Nassan](/Tarnholm/ris-wiki/wiki/regions-Nassan) · [Notia Elisaria](/Tarnholm/ris-wiki/wiki/regions-Notia_Elisaria) · [Notia Lechienia](/Tarnholm/ris-wiki/wiki/regions-Notia_Lechienia) · [Notia Omanitis](/Tarnholm/ris-wiki/wiki/regions-Notia_Omanitis) · [Notia Sarakenia](/Tarnholm/ris-wiki/wiki/regions-Notia_Sarakenia) · [Omana Kolpos](/Tarnholm/ris-wiki/wiki/regions-Omana_Kolpos) · [Omanitis](/Tarnholm/ris-wiki/wiki/regions-Omanitis) · [Palmyrene](/Tarnholm/ris-wiki/wiki/regions-Palmyrene) · [Pharanitaia](/Tarnholm/ris-wiki/wiki/regions-Pharanitaia) · [Qarnawu](/Tarnholm/ris-wiki/wiki/regions-Qarnawu) · [Raqemo](/Tarnholm/ris-wiki/wiki/regions-Raqemo) · [Raybun](/Tarnholm/ris-wiki/wiki/regions-Raybun) · [Rhaabenia-Masania](/Tarnholm/ris-wiki/wiki/regions-Rhaabenia-Masania) · [Rhambaia](/Tarnholm/ris-wiki/wiki/regions-Rhambaia) · [Sabaia](/Tarnholm/ris-wiki/wiki/regions-Sabaia) · [Sabaike Aithiopia](/Tarnholm/ris-wiki/wiki/regions-Sabaike_Aithiopia) · [Sachalites Kolpos](/Tarnholm/ris-wiki/wiki/regions-Sachalites_Kolpos) · [Sarakenia](/Tarnholm/ris-wiki/wiki/regions-Sarakenia) · [Skenitaia](/Tarnholm/ris-wiki/wiki/regions-Skenitaia) · [Ssabwat](/Tarnholm/ris-wiki/wiki/regions-Ssabwat) · [Ssirwakh](/Tarnholm/ris-wiki/wiki/regions-Ssirwakh) · [Thamoudaia](/Tarnholm/ris-wiki/wiki/regions-Thamoudaia) · [Tingene](/Tarnholm/ris-wiki/wiki/regions-Tingene) · [Trachonitis](/Tarnholm/ris-wiki/wiki/regions-Trachonitis) · [Tylos](/Tarnholm/ris-wiki/wiki/regions-Tylos) · [Yathil](/Tarnholm/ris-wiki/wiki/regions-Yathil) · [Yathrib](/Tarnholm/ris-wiki/wiki/regions-Yathrib) · [Zabadaia](/Tarnholm/ris-wiki/wiki/regions-Zabadaia)
+[Aboukaia-Leanitaia](/Tarnholm/ris-wiki/wiki/regions-Aboukaia-Leanitaia) · [Adramitia](/Tarnholm/ris-wiki/wiki/regions-Adramitia) · [Agraia-Agoubenia](/Tarnholm/ris-wiki/wiki/regions-Agraia-Agoubenia) · [Aidaia](/Tarnholm/ris-wiki/wiki/regions-Aidaia) · [Ailanitos Kolpos](/Tarnholm/ris-wiki/wiki/regions-Ailanitos_Kolpos) · [Aisitaia](/Tarnholm/ris-wiki/wiki/regions-Aisitaia) · [Anatolike Chatramonitaia](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Chatramonitaia) · [Anatolike Homeritis](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Homeritis) · [Anatolike Omanitis](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Omanitis) · [Arabike Aigyptos](/Tarnholm/ris-wiki/wiki/regions-Arabike_Aigyptos) · [Auranitis](/Tarnholm/ris-wiki/wiki/regions-Auranitis) · [Banizomeneia](/Tarnholm/ris-wiki/wiki/regions-Banizomeneia) · [Boreia Minaia](/Tarnholm/ris-wiki/wiki/regions-Boreia_Minaia) · [Chaldaia](/Tarnholm/ris-wiki/wiki/regions-Chaldaia) · [Chattenia](/Tarnholm/ris-wiki/wiki/regions-Chattenia) · [Chrysorrhoas](/Tarnholm/ris-wiki/wiki/regions-Chrysorrhoas) · [Dioskoridou Nesos](/Tarnholm/ris-wiki/wiki/regions-Dioskoridou_Nesos) · [Elisaria](/Tarnholm/ris-wiki/wiki/regions-Elisaria) · [Entos Smyrnophoros](/Tarnholm/ris-wiki/wiki/regions-Entos_Smyrnophoros) · [Erythra Thalassa](/Tarnholm/ris-wiki/wiki/regions-Erythra_Thalassa) · [Eudaimon Arabia](/Tarnholm/ris-wiki/wiki/regions-Eudaimon_Arabia) · [Gazaia](/Tarnholm/ris-wiki/wiki/regions-Gazaia) · [Gerrhaia](/Tarnholm/ris-wiki/wiki/regions-Gerrhaia) · [Haribut](/Tarnholm/ris-wiki/wiki/regions-Haribut) · [Hesperos Arabia](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Arabia) · [Hesperos Chattenia](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Chattenia) · [Homeritis](/Tarnholm/ris-wiki/wiki/regions-Homeritis) · [Ikaros](/Tarnholm/ris-wiki/wiki/regions-Ikaros) · [Iobaritaia](/Tarnholm/ris-wiki/wiki/regions-Iobaritaia) · [Kassanitis](/Tarnholm/ris-wiki/wiki/regions-Kassanitis) · [Katharrheia](/Tarnholm/ris-wiki/wiki/regions-Katharrheia) · [Kattabaneia](/Tarnholm/ris-wiki/wiki/regions-Kattabaneia) · [Kauchabenia](/Tarnholm/ris-wiki/wiki/regions-Kauchabenia) · [Lechienia](/Tarnholm/ris-wiki/wiki/regions-Lechienia) · [Lhabwat](/Tarnholm/ris-wiki/wiki/regions-Lhabwat) · [Libanophoria](/Tarnholm/ris-wiki/wiki/regions-Libanophoria) · [Manahiytim](/Tarnholm/ris-wiki/wiki/regions-Manahiytim) · [Mapharitis](/Tarnholm/ris-wiki/wiki/regions-Mapharitis) · [Marda](/Tarnholm/ris-wiki/wiki/regions-Marda) · [Martenia-Orchenia](/Tarnholm/ris-wiki/wiki/regions-Martenia-Orchenia) · [Massyas](/Tarnholm/ris-wiki/wiki/regions-Massyas) · [Nagran](/Tarnholm/ris-wiki/wiki/regions-Nagran) · [Nalhan](/Tarnholm/ris-wiki/wiki/regions-Nalhan) · [Nashaq](/Tarnholm/ris-wiki/wiki/regions-Nashaq) · [Notia Elisaria](/Tarnholm/ris-wiki/wiki/regions-Notia_Elisaria) · [Notia Lechienia](/Tarnholm/ris-wiki/wiki/regions-Notia_Lechienia) · [Notia Omanitis](/Tarnholm/ris-wiki/wiki/regions-Notia_Omanitis) · [Notia Sarakenia](/Tarnholm/ris-wiki/wiki/regions-Notia_Sarakenia) · [Omana Kolpos](/Tarnholm/ris-wiki/wiki/regions-Omana_Kolpos) · [Omanitis](/Tarnholm/ris-wiki/wiki/regions-Omanitis) · [Palmyrene](/Tarnholm/ris-wiki/wiki/regions-Palmyrene) · [Pharanitaia](/Tarnholm/ris-wiki/wiki/regions-Pharanitaia) · [Qarnawu](/Tarnholm/ris-wiki/wiki/regions-Qarnawu) · [Raqemo](/Tarnholm/ris-wiki/wiki/regions-Raqemo) · [Raybun](/Tarnholm/ris-wiki/wiki/regions-Raybun) · [Rhaabenia-Masania](/Tarnholm/ris-wiki/wiki/regions-Rhaabenia-Masania) · [Rhambaia](/Tarnholm/ris-wiki/wiki/regions-Rhambaia) · [Sabaia](/Tarnholm/ris-wiki/wiki/regions-Sabaia) · [Sabaike Aithiopia](/Tarnholm/ris-wiki/wiki/regions-Sabaike_Aithiopia) · [Sachalites Kolpos](/Tarnholm/ris-wiki/wiki/regions-Sachalites_Kolpos) · [Sarakenia](/Tarnholm/ris-wiki/wiki/regions-Sarakenia) · [Skenitaia](/Tarnholm/ris-wiki/wiki/regions-Skenitaia) · [Swirwakh](/Tarnholm/ris-wiki/wiki/regions-Swirwakh) · [Thamoudaia](/Tarnholm/ris-wiki/wiki/regions-Thamoudaia) · [Tingene](/Tarnholm/ris-wiki/wiki/regions-Tingene) · [Trachonitis](/Tarnholm/ris-wiki/wiki/regions-Trachonitis) · [Tylos](/Tarnholm/ris-wiki/wiki/regions-Tylos) · [Yathil](/Tarnholm/ris-wiki/wiki/regions-Yathil) · [Yathrib](/Tarnholm/ris-wiki/wiki/regions-Yathrib) · [Zabadaia](/Tarnholm/ris-wiki/wiki/regions-Zabadaia)
 
 </details>
 
@@ -67,14 +67,15 @@ descr_regions.txt names **Arab** as a people living in **83** regions, 67 of the
 | [Katharrheia](/Tarnholm/ris-wiki/wiki/regions-Katharrheia) | 100% |
 | [Kattabaneia](/Tarnholm/ris-wiki/wiki/regions-Kattabaneia) | 100% |
 | [Lechienia](/Tarnholm/ris-wiki/wiki/regions-Lechienia) | 100% |
+| [Lhabwat](/Tarnholm/ris-wiki/wiki/regions-Lhabwat) | 100% |
 | [Libanophoria](/Tarnholm/ris-wiki/wiki/regions-Libanophoria) | 100% |
 | [Manahiytim](/Tarnholm/ris-wiki/wiki/regions-Manahiytim) | 100% |
 | [Mapharitis](/Tarnholm/ris-wiki/wiki/regions-Mapharitis) | 100% |
 | [Marda](/Tarnholm/ris-wiki/wiki/regions-Marda) | 100% |
 | [Martenia-Orchenia](/Tarnholm/ris-wiki/wiki/regions-Martenia-Orchenia) | 100% |
 | [Nagran](/Tarnholm/ris-wiki/wiki/regions-Nagran) | 100% |
+| [Nalhan](/Tarnholm/ris-wiki/wiki/regions-Nalhan) | 100% |
 | [Nashaq](/Tarnholm/ris-wiki/wiki/regions-Nashaq) | 100% |
-| [Nassan](/Tarnholm/ris-wiki/wiki/regions-Nassan) | 100% |
 | [Notia Elisaria](/Tarnholm/ris-wiki/wiki/regions-Notia_Elisaria) | 100% |
 | [Notia Lechienia](/Tarnholm/ris-wiki/wiki/regions-Notia_Lechienia) | 100% |
 | [Notia Omanitis](/Tarnholm/ris-wiki/wiki/regions-Notia_Omanitis) | 100% |
@@ -91,8 +92,7 @@ descr_regions.txt names **Arab** as a people living in **83** regions, 67 of the
 | [Sachalites Kolpos](/Tarnholm/ris-wiki/wiki/regions-Sachalites_Kolpos) | 100% |
 | [Sarakenia](/Tarnholm/ris-wiki/wiki/regions-Sarakenia) | 100% |
 | [Skenitaia](/Tarnholm/ris-wiki/wiki/regions-Skenitaia) | 100% |
-| [Ssabwat](/Tarnholm/ris-wiki/wiki/regions-Ssabwat) | 100% |
-| [Ssirwakh](/Tarnholm/ris-wiki/wiki/regions-Ssirwakh) | 100% |
+| [Swirwakh](/Tarnholm/ris-wiki/wiki/regions-Swirwakh) | 100% |
 | [Thamoudaia](/Tarnholm/ris-wiki/wiki/regions-Thamoudaia) | 100% |
 | [Tylos](/Tarnholm/ris-wiki/wiki/regions-Tylos) | 100% |
 | [Yathil](/Tarnholm/ris-wiki/wiki/regions-Yathil) | 100% |
@@ -133,7 +133,7 @@ Every region that names this people also carries its belief tag, and every regio
 
 ## Who follows it
 
-**10** of the 239 factions in descr_sm_factions.txt carry `"default religion": "arab"`. Between them they hold **31** of the 1,305 settlements the campaign file places.
+**10** of the 239 factions in descr_sm_factions.txt carry `"default religion": "arab"`. Between them they hold **31** of the 1,306 settlements the campaign file places.
 
 | Faction | Culture | Provinces |
 |---|---|---:|
@@ -191,7 +191,7 @@ Beyond the tier table, **31** further `religious_belief arab` lines grant it on 
 ## What it gates
 
 _**Nothing.** No building level and no recruitment line in the mod is conditioned on a belief:
-all 273 building level blocks and all 29,894 `recruit` lines were checked against every
+all 272 building level blocks and all 29,752 `recruit` lines were checked against every
 `rel_<belief>_<tier>` token, and **0** levels and **0** recruit lines came back. A belief is a
 number a settlement carries, not a key that opens anything._
 

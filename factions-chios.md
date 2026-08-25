@@ -10,7 +10,7 @@
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/chios.png" alt="Chios" width="120" height="120" style="vertical-align:middle">
 
-**[Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/ionian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Ionian](/Tarnholm/ris-wiki/wiki/religions-ionian) · **1** settlement · capital **Chios** · **2,500** people · **3** characters · **16** faction units · **429** regional
+**[Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/ionian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Ionian](/Tarnholm/ris-wiki/wiki/religions-ionian) · **1** settlement · capital **Chios** · **4,200** people · **3** characters · **16** faction units · **429** regional
 
 </div>
 
@@ -22,16 +22,16 @@
 
 ## Starting settlements
 
-Chios begins with **1 settlement** and **2,500** people.
+Chios begins with **1 settlement** and **4,200** people.
 
 | Settlement | Region | Size | Population | Already built |
 |---|---|---|---:|---|
-| [Chios](/Tarnholm/ris-wiki/wiki/settlements-Chios) **(capital)** | [Chios](/Tarnholm/ris-wiki/wiki/regions-Chios) | large town | 2,500 | 13 buildings |
+| [Chios](/Tarnholm/ris-wiki/wiki/settlements-Chios) **(capital)** | [Chios](/Tarnholm/ris-wiki/wiki/regions-Chios) | large town | 4,200 | 14 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Chios](/Tarnholm/ris-wiki/wiki/settlements-Chios)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Healer (Healing)](/Tarnholm/ris-wiki/wiki/buildings-hospitals), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Herb gatherer (Urban)](/Tarnholm/ris-wiki/wiki/buildings-perfumes_industry), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Vineyard (Rural)](/Tarnholm/ris-wiki/wiki/buildings-wine_industry), [Marble Pit (Industry)](/Tarnholm/ris-wiki/wiki/buildings-marble_production), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Chios](/Tarnholm/ris-wiki/wiki/settlements-Chios)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Healer (Healing)](/Tarnholm/ris-wiki/wiki/buildings-hospitals), [Marble Pit (Industry)](/Tarnholm/ris-wiki/wiki/buildings-marble_production), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Contour Furrows (Crops)](/Tarnholm/ris-wiki/wiki/buildings-rainfed_farming), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Herb gatherer (Urban)](/Tarnholm/ris-wiki/wiki/buildings-perfumes_industry), [Vineyard (Rural)](/Tarnholm/ris-wiki/wiki/buildings-wine_industry)
 
 </details>
 

@@ -13,7 +13,7 @@ The settlement of the region of **[Nigiria Meridionalis](/Tarnholm/ris-wiki/wiki
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/eastern__governors_house.png" alt="" width="32"> | [core building](/Tarnholm/ris-wiki/wiki/buildings-core_building) | [**Governor's House**](/Tarnholm/ris-wiki/wiki/buildings-core_building) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/libyan__region_base.png" alt="" width="32"> | [hinterland region](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [**Region Information Scroll**](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/eastern__trader.png" alt="" width="32"> | [market](/Tarnholm/ris-wiki/wiki/buildings-market) | [**Local Barter**](/Tarnholm/ris-wiki/wiki/buildings-market) |
-|  | [ivory trade](/Tarnholm/ris-wiki/wiki/buildings-ivory_trade) | [**Elephant Hunters (Rural)**](/Tarnholm/ris-wiki/wiki/buildings-ivory_trade) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__ivory_1.png" alt="" width="32"> | [ivory trade](/Tarnholm/ris-wiki/wiki/buildings-ivory_trade) | [**Elephant Hunters (Rural)**](/Tarnholm/ris-wiki/wiki/buildings-ivory_trade) |
 
 ## What can be recruited here
 

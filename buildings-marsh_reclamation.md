@@ -33,7 +33,9 @@ Marshland reclamation farming is available here because this is a wetlands regio
 
 Note on the effects
 
-Some levels of this building chain might have both positive and negative growth modifiers on the same building, this is due to a modding limitation. In these cases, all effects apply. So if it says +3 growth and -0.5 growth, your total growth is +2.5. Tip: put any building in the building queue (and only that one) and look at the 'Settlement income' and 'Settlement details' tabs to see its complete effects highlighted in green and red.
+Some levels of this building chain might have both positive and negative growth modifiers on the same building, this is due to a modding limitation. In these cases, all effects apply. So if it says +3 growth and -0.5 growth, your total growth is +2.5.
+
+Tip: put any building in the building queue (and only that one) and look at the 'Settlement income' and 'Settlement details' tabs to see its complete effects highlighted in green and red.
 
 | | |
 |---|---|
@@ -44,13 +46,12 @@ Some levels of this building chain might have both positive and negative growth 
 
 **What it does**
 
+- +1 farming level
 - -2 taxable income _(player only)_
 
 <details>
-<summary>Show 4 effects that apply only in the circumstances shown</summary>
+<summary>Show 2 effects that apply only in the circumstances shown</summary>
 
-- +2 farming level — only when `not resource grain`
-- +3 farming level — only when `resource grain`
 - +1 trade income — only when `resource fruits or resource hemp or resource flax or resource papyrus or resource wine or resource olive_oil or resource cotton`
 - -2 taxable income — only when `not is_player and building_present_min_level marsh_reclamation drainage_canals`
 
@@ -68,7 +69,9 @@ Marshland reclamation farming is available here because this is a wetlands regio
 
 Note on the effects
 
-Some levels of this building chain might have both positive and negative growth modifiers on the same building, this is due to a modding limitation. In these cases, all effects apply. So if it says +3 growth and -0.5 growth, your total growth is +2.5. Tip: put any building in the building queue (and only that one) and look at the 'Settlement income' and 'Settlement details' tabs to see its complete effects highlighted in green and red.
+Some levels of this building chain might have both positive and negative growth modifiers on the same building, this is due to a modding limitation. In these cases, all effects apply. So if it says +3 growth and -0.5 growth, your total growth is +2.5.
+
+Tip: put any building in the building queue (and only that one) and look at the 'Settlement income' and 'Settlement details' tabs to see its complete effects highlighted in green and red.
 
 | | |
 |---|---|
@@ -79,15 +82,15 @@ Some levels of this building chain might have both positive and negative growth 
 
 **What it does**
 
-- -2 population growth _(player only)_
+- -1 population growth _(player only)_
 - -4 taxable income _(player only)_
 
 <details>
 <summary>Show 5 effects that apply only in the circumstances shown</summary>
 
-- +5 farming level — only when `not resource grain`
-- +6 farming level — only when `resource grain`
-- -2 population growth — only when `not is_player and building_present_min_level marsh_reclamation reclamation_dike`
+- +3 farming level — only when `not resource grain`
+- +4 farming level — only when `resource grain`
+- -1 population growth — only when `not is_player and building_present_min_level marsh_reclamation reclamation_dike`
 - +1 trade income — only when `resource fruits or resource hemp or resource flax or resource papyrus or resource wine or resource olive_oil or resource cotton`
 - -4 taxable income — only when `not is_player and building_present_min_level marsh_reclamation reclamation_dike`
 
@@ -105,7 +108,9 @@ Marshland reclamation farming is available here because this is a wetlands regio
 
 Note on the effects
 
-Some levels of this building chain might have both positive and negative growth modifiers on the same building, this is due to a modding limitation. In these cases, all effects apply. So if it says +3 growth and -0.5 growth, your total growth is +2.5. Tip: put any building in the building queue (and only that one) and look at the 'Settlement income' and 'Settlement details' tabs to see its complete effects highlighted in green and red.
+Some levels of this building chain might have both positive and negative growth modifiers on the same building, this is due to a modding limitation. In these cases, all effects apply. So if it says +3 growth and -0.5 growth, your total growth is +2.5.
+
+Tip: put any building in the building queue (and only that one) and look at the 'Settlement income' and 'Settlement details' tabs to see its complete effects highlighted in green and red.
 
 | | |
 |---|---|
@@ -116,15 +121,15 @@ Some levels of this building chain might have both positive and negative growth 
 
 **What it does**
 
-- -2 population growth _(player only)_
+- -1 population growth _(player only)_
 - -6 taxable income _(player only)_
 
 <details>
 <summary>Show 5 effects that apply only in the circumstances shown</summary>
 
-- +7 farming level — only when `not resource grain and not sulphur_building_supply`
-- +8 farming level — only when `resource grain or sulphur_building_supply`
-- -2 population growth — only when `not is_player and building_present_min_level marsh_reclamation polder_system`
+- +5 farming level — only when `not resource grain and not sulphur_building_supply`
+- +6 farming level — only when `resource grain or sulphur_building_supply`
+- -1 population growth — only when `not is_player and building_present_min_level marsh_reclamation polder_system`
 - +1 trade income — only when `resource fruits or resource hemp or resource flax or resource papyrus or resource wine or resource olive_oil or resource cotton`
 - -6 taxable income — only when `not is_player and building_present_min_level marsh_reclamation polder_system`
 
@@ -142,7 +147,9 @@ Marshland reclamation farming is available here because this is a wetlands regio
 
 Note on the effects
 
-Some levels of this building chain might have both positive and negative growth modifiers on the same building, this is due to a modding limitation. In these cases, all effects apply. So if it says +3 growth and -0.5 growth, your total growth is +2.5. Tip: put any building in the building queue (and only that one) and look at the 'Settlement income' and 'Settlement details' tabs to see its complete effects highlighted in green and red.
+Some levels of this building chain might have both positive and negative growth modifiers on the same building, this is due to a modding limitation. In these cases, all effects apply. So if it says +3 growth and -0.5 growth, your total growth is +2.5.
+
+Tip: put any building in the building queue (and only that one) and look at the 'Settlement income' and 'Settlement details' tabs to see its complete effects highlighted in green and red.
 
 | | |
 |---|---|
@@ -153,16 +160,15 @@ Some levels of this building chain might have both positive and negative growth 
 
 **What it does**
 
-- +1 population health
-- -4 population growth _(player only)_
+- -2 population growth _(player only)_
 - -8 taxable income _(player only)_
 
 <details>
 <summary>Show 6 effects that apply only in the circumstances shown</summary>
 
-- +11 farming level — only when `not resource grain and not sulphur_building_supply`
-- +12 farming level — only when `resource grain or sulphur_building_supply`
-- -4 population growth — only when `is_player and building_present_min_level marsh_reclamation imperial_drainage`
+- +9 farming level — only when `not resource grain and not sulphur_building_supply`
+- +10 farming level — only when `resource grain or sulphur_building_supply`
+- -2 population growth — only when `is_player and building_present_min_level marsh_reclamation imperial_drainage`
 - +1 trade income — only when `resource fruits or resource hemp or resource flax or resource papyrus or resource wine or resource olive_oil or resource cotton`
 - -8 taxable income — only when `not is_player and building_present_min_level marsh_reclamation imperial_drainage`
 - +5 taxable income — only when `slave_trade_building_supply`
@@ -181,7 +187,9 @@ Marshland reclamation farming is available here because this is a wetlands regio
 
 Note on the effects
 
-Some levels of this building chain might have both positive and negative growth modifiers on the same building, this is due to a modding limitation. In these cases, all effects apply. So if it says +3 growth and -0.5 growth, your total growth is +2.5. Tip: put any building in the building queue (and only that one) and look at the 'Settlement income' and 'Settlement details' tabs to see its complete effects highlighted in green and red.
+Some levels of this building chain might have both positive and negative growth modifiers on the same building, this is due to a modding limitation. In these cases, all effects apply. So if it says +3 growth and -0.5 growth, your total growth is +2.5.
+
+Tip: put any building in the building queue (and only that one) and look at the 'Settlement income' and 'Settlement details' tabs to see its complete effects highlighted in green and red.
 
 | | |
 |---|---|
@@ -191,17 +199,17 @@ Some levels of this building chain might have both positive and negative growth 
 
 **What it does**
 
-- +2 population health
-- -7 population growth _(player only)_
+- +1 population health
+- -5 population growth _(player only)_
 - -8 taxable income _(player only)_
 - -2 public order (happiness) _(player only)_
 
 <details>
 <summary>Show 7 effects that apply only in the circumstances shown</summary>
 
-- +15 farming level — only when `not resource grain and not sulphur_building_supply`
-- +16 farming level — only when `resource grain or sulphur_building_supply`
-- -7 population growth — only when `not is_player and building_present_min_level marsh_reclamation great_polders`
+- +12 farming level — only when `not resource grain and not sulphur_building_supply`
+- +13 farming level — only when `resource grain or sulphur_building_supply`
+- -5 population growth — only when `not is_player and building_present_min_level marsh_reclamation great_polders`
 - +2 trade income — only when `resource fruits or resource hemp or resource flax or resource papyrus or resource wine or resource olive_oil or resource cotton`
 - -8 taxable income — only when `not is_player and building_present_min_level marsh_reclamation imperial_drainage`
 - -2 public order (happiness) — only when `not is_player and building_present_min_level marsh_reclamation imperial_drainage`
@@ -218,7 +226,7 @@ These are the mod's own, quoted from the game files unchanged.
 | Shorthand | Stands for |
 |---|---|
 | `slave_trade_building_supply` | `resource slave_trade or hidden_resource slave_supply_built factionwide` |
-| `sulphur_building_supply` | `resource sulphur or hidden_resource sulphur_supply_built factionwide` |
+| `sulphur_building_supply` | `hidden_resource sulphur_supply_built factionwide` |
 
 </details>
 

@@ -10,7 +10,7 @@
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/lucanians.png" alt="Lucanians" width="120" height="120" style="vertical-align:middle">
 
-**[Roman](/Tarnholm/ris-wiki/wiki/cultures-roman)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/italic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Italic](/Tarnholm/ris-wiki/wiki/religions-italic) · **2** settlements · capital **Grumentum** · **3,750** people · **2** characters · **13** faction units · **430** regional
+**[Roman](/Tarnholm/ris-wiki/wiki/cultures-roman)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/italic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Italic](/Tarnholm/ris-wiki/wiki/religions-italic) · **2** settlements · capital **Grumentum** · **4,300** people · **2** characters · **13** faction units · **430** regional
 
 </div>
 
@@ -22,19 +22,19 @@
 
 ## Starting settlements
 
-Lucanians begins with **2 settlements** and **3,750** people.
+Lucanians begins with **2 settlements** and **4,300** people.
 
 | Settlement | Region | Size | Population | Already built |
 |---|---|---|---:|---|
-| [Grumentum](/Tarnholm/ris-wiki/wiki/settlements-Grumentum) **(capital)** | [Lucania](/Tarnholm/ris-wiki/wiki/regions-Lucania) | large town | 2,250 | 11 buildings |
-| [Potentia](/Tarnholm/ris-wiki/wiki/settlements-Potentia) | [Lucania Vetus](/Tarnholm/ris-wiki/wiki/regions-Lucania_Vetus) | town | 1,500 | 3 buildings |
+| [Grumentum](/Tarnholm/ris-wiki/wiki/settlements-Grumentum) **(capital)** | [Lucania](/Tarnholm/ris-wiki/wiki/regions-Lucania) | large town | 2,500 | 10 buildings |
+| [Potentia](/Tarnholm/ris-wiki/wiki/settlements-Potentia) | [Lucania Vetus](/Tarnholm/ris-wiki/wiki/regions-Lucania_Vetus) | town | 1,800 | 5 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Grumentum](/Tarnholm/ris-wiki/wiki/settlements-Grumentum), in [Lucania](/Tarnholm/ris-wiki/wiki/regions-Lucania)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Slope Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Grumentum](/Tarnholm/ris-wiki/wiki/settlements-Grumentum), in [Lucania](/Tarnholm/ris-wiki/wiki/regions-Lucania)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Slope Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
 
-**[Potentia](/Tarnholm/ris-wiki/wiki/settlements-Potentia), in [Lucania Vetus](/Tarnholm/ris-wiki/wiki/regions-Lucania_Vetus)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region)
+**[Potentia](/Tarnholm/ris-wiki/wiki/settlements-Potentia), in [Lucania Vetus](/Tarnholm/ris-wiki/wiki/regions-Lucania_Vetus)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Slope Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market)
 
 </details>
 

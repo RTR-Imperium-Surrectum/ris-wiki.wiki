@@ -11,7 +11,7 @@
 | | |
 |---|---|
 | Subtype | **Ordinary trade good** — no special engine handling; it works through trade and through what the mod conditions on it. |
-| Tier | **3** |
+| Tier | **4** |
 | Trade value | **2** |
 | Groups | _none declared_ |
 
@@ -27,19 +27,19 @@ The mod calls this good `salt` internally; that is the word the conditions on th
 </details>
 
 - **Lets you build** — 4 building levels: [Garum Factory (Urban)](/Tarnholm/ris-wiki/wiki/buildings-salted_fish), [Saltworks (Industry)](/Tarnholm/ris-wiki/wiki/buildings-salt_production), [Salt Refiner (Industry)](/Tarnholm/ris-wiki/wiki/buildings-salt_production), [Salt Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-salt_production)
-- **Numeric effects where it is present** — trade income +1 to +2 (Enclosures (Husbandry)); trade income +1 to +2 (Breeding Farms (Husbandry)); trade income +1 to +2 (Great Droveways (Husbandry)); trade income +1 to +3 (Livestock Estates (Husbandry)); trade income +1 to +2 (Highland Pasturing (Husbandry)); trade income +1 to +2 (Transhumance (Husbandry)); trade income +1 to +2 (Great Transhumance Roads (Husbandry)); trade income +1 to +2 (Water Covenants (Husbandry)); trade income +1 to +2 (Breeding Stock Exchanges (Husbandry)); trade income +1 to +2 (Warlord's Reserve Herd (Husbandry)); trade income +1 to +2 (Forest Gardening (Adaptive husbandry)); trade income +1 to +2 (Managed Woodland Pastures (Adaptive husbandry)); trade income +1 to +2 (Seasonal Pasture Rotation (Adaptive husbandry)); trade income +1 to +2 (Managed Wetland Pastures (Adaptive husbandry)); trade income +1 (Fish Salter (Urban)); trade income +2 (Salted Fish Market (Urban))
-- **Numeric effects it withholds** — these are granted only where it is absent: trade income +1 (Enclosures (Husbandry)); trade income +1 (Breeding Farms (Husbandry)); trade income +1 (Great Droveways (Husbandry)); trade income +2 (Livestock Estates (Husbandry)); trade income +1 (Highland Pasturing (Husbandry)); trade income +1 (Transhumance (Husbandry)); trade income +1 (Great Transhumance Roads (Husbandry)); trade income +1 (Water Covenants (Husbandry)); trade income +1 (Breeding Stock Exchanges (Husbandry)); trade income +1 (Warlord's Reserve Herd (Husbandry)); trade income +1 (Forest Gardening (Adaptive husbandry)); trade income +1 (Managed Woodland Pastures (Adaptive husbandry)); trade income +1 (Seasonal Pasture Rotation (Adaptive husbandry)); trade income +1 (Managed Wetland Pastures (Adaptive husbandry)); trade income +1 (Salted Fish Market (Urban))
+- **Numeric effects where it is present** — trade income +1 to +2 (Enclosures (Husbandry)); trade income +1 to +2 (Breeding Farms (Husbandry)); trade income +1 to +2 (Great Droveways (Husbandry)); trade income +1 to +3 (Livestock Estates (Husbandry)); trade income +1 to +2 (Highland Pasturing (Husbandry)); trade income +1 to +2 (Transhumance (Husbandry)); trade income +1 to +2 (Great Transhumance Roads (Husbandry)); trade income +1 to +2 (Water Covenants (Husbandry)); trade income +1 to +2 (Breeding Stock Exchanges (Husbandry)); trade income +1 to +2 (Forest Gardening (Adaptive husbandry)); trade income +1 to +2 (Managed Woodland Pastures (Adaptive husbandry)); trade income +1 to +2 (Seasonal Pasture Rotation (Adaptive husbandry)); trade income +1 to +2 (Managed Wetland Pastures (Adaptive husbandry)); trade income +1 (Fish Salter (Urban)); trade income +2 (Salted Fish Market (Urban))
+- **Numeric effects it withholds** — these are granted only where it is absent: trade income +1 (Enclosures (Husbandry)); trade income +1 (Breeding Farms (Husbandry)); trade income +1 (Great Droveways (Husbandry)); trade income +2 (Livestock Estates (Husbandry)); trade income +1 (Highland Pasturing (Husbandry)); trade income +1 (Transhumance (Husbandry)); trade income +1 (Great Transhumance Roads (Husbandry)); trade income +1 (Water Covenants (Husbandry)); trade income +1 (Breeding Stock Exchanges (Husbandry)); trade income +1 (Forest Gardening (Adaptive husbandry)); trade income +1 (Managed Woodland Pastures (Adaptive husbandry)); trade income +1 (Seasonal Pasture Rotation (Adaptive husbandry)); trade income +1 (Managed Wetland Pastures (Adaptive husbandry)); trade income +1 (Salted Fish Market (Urban))
 
 ## Where it is found
 
 **157** markers on the map, 289 in total quantity, across **157** regions.
 
 <details>
-<summary>Who holds those regions at the campaign start (59 factions)</summary>
+<summary>Who holds those regions at the campaign start (60 factions)</summary>
 
 | Faction | Regions |
 |---|---:|
-| Rebels | 63 |
+| Rebels | 62 |
 | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 11 |
 | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) | 10 |
 | [Carthage](/Tarnholm/ris-wiki/wiki/factions-carthage) | 6 |
@@ -66,6 +66,7 @@ The mod calls this good `salt` internally; that is the word the conditions on th
 | [Cappadocia](/Tarnholm/ris-wiki/wiki/factions-cappadocia) | 1 |
 | [Carpetani](/Tarnholm/ris-wiki/wiki/factions-carpetani) | 1 |
 | [Catuvellauni](/Tarnholm/ris-wiki/wiki/factions-catuvellauni) | 1 |
+| [Chatti](/Tarnholm/ris-wiki/wiki/factions-chatti) | 1 |
 | [Chersonesus](/Tarnholm/ris-wiki/wiki/factions-chersonesus) | 1 |
 | [Cimbri](/Tarnholm/ris-wiki/wiki/factions-cimbri) | 1 |
 | [Epirus](/Tarnholm/ris-wiki/wiki/factions-epirus) | 1 |
@@ -119,7 +120,7 @@ The mod calls this good `salt` internally; that is the word the conditions on th
 | [Hasta](/Tarnholm/ris-wiki/wiki/regions-Hasta) | 3 | [Asta](/Tarnholm/ris-wiki/wiki/factions-asta) |
 | [Kitiy](/Tarnholm/ris-wiki/wiki/regions-Kitiy) | 3 | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) |
 | [Lacetania](/Tarnholm/ris-wiki/wiki/regions-Lacetania) | 3 | [Lacetani](/Tarnholm/ris-wiki/wiki/factions-lacetani) |
-| [Marvingia Vetus](/Tarnholm/ris-wiki/wiki/regions-Marvingia_Vetus) | 3 | Rebels |
+| [Marvingia Vetus](/Tarnholm/ris-wiki/wiki/regions-Marvingia_Vetus) | 3 | [Chatti](/Tarnholm/ris-wiki/wiki/factions-chatti) |
 | [Namnetia](/Tarnholm/ris-wiki/wiki/regions-Namnetia) | 3 | Rebels |
 | [Parthia](/Tarnholm/ris-wiki/wiki/regions-Parthia) | 3 | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) |
 | [Pedias Atropatene](/Tarnholm/ris-wiki/wiki/regions-Pedias_Atropatene) | 3 | [Atropatene](/Tarnholm/ris-wiki/wiki/factions-atropatene) |

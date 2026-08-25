@@ -8,12 +8,12 @@
 
 | | | Rank in roster |
 |---|---:|---|
-| Attack | 12 | `█████·····` 54% |
+| Attack | 12 | `██████····` 55% |
 | Charge bonus | 28 | `█████████·` 86% |
 | Weapon | spear | |
 | Armour | 13 | `████████··` 77% |
 | Defence skill | 19 | `█████·····` 45% |
-| Shield | 4 | `█████·····` 48% |
+| Shield | 4 | `█████·····` 49% |
 | Morale | 15 | `█████████·` 91% |
 | Discipline | normal | |
 | Training | highly_trained | |
@@ -22,12 +22,12 @@
 | Turns to recruit | 4 |  |
 
 
-**In battle:** A unit suitable for a general · Very good stamina · Powerful charge
+**In battle:** Very good stamina · Powerful charge
 
 <details>
 <summary>The full attribute list, as the unit file writes it (5)</summary>
 
-`sea_faring`, `hide_forest`, `general_unit`, `very_hardy`, `power_charge`
+`sea_faring`, `hide_forest`, `general_unit_upgrade "late_republican_reforms"`, `very_hardy`, `power_charge`
 
 The names above are the game's own wording for these flags. A flag the mod's text never
 puts into words is left as the file writes it rather than given a meaning it never states.

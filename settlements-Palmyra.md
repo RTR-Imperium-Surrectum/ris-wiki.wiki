@@ -20,7 +20,7 @@ The settlement of the region of **[Palmyrene](/Tarnholm/ris-wiki/wiki/regions-Pa
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/eastern__mic_2.png" alt="" width="32"> | [military industrial complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) | [**Basic Armoury**](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/eastern__trader.png" alt="" width="32"> | [pitch gathering](/Tarnholm/ris-wiki/wiki/buildings-pitch_gathering) | [**Tar Gatherer (Industry)**](/Tarnholm/ris-wiki/wiki/buildings-pitch_gathering) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/eastern__shrine.png" alt="" width="32"> | [temples standard](/Tarnholm/ris-wiki/wiki/buildings-temples_standard) | [**Shrine**](/Tarnholm/ris-wiki/wiki/buildings-temples_standard) |
-|  | [silk trader](/Tarnholm/ris-wiki/wiki/buildings-silk_trader) | [**Silk Trader (Urban)**](/Tarnholm/ris-wiki/wiki/buildings-silk_trader) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__silk_1.png" alt="" width="32"> | [silk trader](/Tarnholm/ris-wiki/wiki/buildings-silk_trader) | [**Silk Trader (Urban)**](/Tarnholm/ris-wiki/wiki/buildings-silk_trader) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/eastern__farms_1.png" alt="" width="32"> | [dates cultivation](/Tarnholm/ris-wiki/wiki/buildings-dates_cultivation) | [**Date Palm Plantation (Rural)**](/Tarnholm/ris-wiki/wiki/buildings-dates_cultivation) |
 
 ## What can be recruited here

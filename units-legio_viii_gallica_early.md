@@ -1,4 +1,4 @@
-# Legio VII Paterna
+# Legio VIII Gallica
 
 [← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
@@ -11,14 +11,14 @@
 | Attack | 14 | `███████···` 73% |
 | Charge bonus | 13 | `█████·····` 53% |
 | Weapon | spear | |
-| Armour | 13 | `████████··` 77% |
-| Defence skill | 21 | `█████·····` 54% |
-| Shield | 6 | `█████████·` 90% |
+| Armour | 15 | `████████··` 84% |
+| Defence skill | 20 | `█████·····` 48% |
+| Shield | 7 | `█████████·` 92% |
 | Morale | 13 | `███████···` 71% |
 | Discipline | normal | |
 | Training | highly_trained | |
-| Recruitment cost | 1,621 dn | `███·······` 26% |
-| Upkeep per turn | 593 dn | `████······` 39% |
+| Recruitment cost | 1,665 dn | `███·······` 31% |
+| Upkeep per turn | 609 dn | `█████·····` 47% |
 | Turns to recruit | 16 |  |
 
 

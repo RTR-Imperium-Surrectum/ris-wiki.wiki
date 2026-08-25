@@ -10,7 +10,7 @@
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/megalopolis.png" alt="Megalopolis" width="120" height="120" style="vertical-align:middle">
 
-**[Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/arcadian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Arcadian](/Tarnholm/ris-wiki/wiki/religions-arcadian) · **1** settlement · capital **Megalopolis** · **4,000** people · **1** character · **15** faction units · **431** regional
+**[Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/arcadian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Arcadian](/Tarnholm/ris-wiki/wiki/religions-arcadian) · **1** settlement · capital **Megalopolis** · **4,400** people · **1** character · **15** faction units · **431** regional
 
 </div>
 
@@ -22,16 +22,16 @@
 
 ## Starting settlements
 
-Megalopolis begins with **1 settlement** and **4,000** people.
+Megalopolis begins with **1 settlement** and **4,400** people.
 
 | Settlement | Region | Size | Population | Already built |
 |---|---|---|---:|---|
-| [Megalopolis](/Tarnholm/ris-wiki/wiki/settlements-Megalopolis) **(capital)** | [Arkadia](/Tarnholm/ris-wiki/wiki/regions-Arkadia) | city | 4,000 | 13 buildings |
+| [Megalopolis](/Tarnholm/ris-wiki/wiki/settlements-Megalopolis) **(capital)** | [Arkadia](/Tarnholm/ris-wiki/wiki/regions-Arkadia) | city | 4,400 | 13 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Megalopolis](/Tarnholm/ris-wiki/wiki/settlements-Megalopolis), in [Arkadia](/Tarnholm/ris-wiki/wiki/regions-Arkadia)** — [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Small Stone Wall](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Sewers (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Tannery (Urban)](/Tarnholm/ris-wiki/wiki/buildings-hides_industry), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Paved Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Horse Breeder (Rural)](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer), [Basin Irrigation (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Odeon (Leisure)](/Tarnholm/ris-wiki/wiki/buildings-theatres), [Temple](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Megalopolis](/Tarnholm/ris-wiki/wiki/settlements-Megalopolis), in [Arkadia](/Tarnholm/ris-wiki/wiki/regions-Arkadia)** — [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Small Stone Wall](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Sewers (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Paved Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Basin Irrigation (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Odeon (Leisure)](/Tarnholm/ris-wiki/wiki/buildings-theatres), [Temple](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Leatherworker (Urban)](/Tarnholm/ris-wiki/wiki/buildings-hides_industry), [Horse Breeder (Rural)](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer)
 
 </details>
 

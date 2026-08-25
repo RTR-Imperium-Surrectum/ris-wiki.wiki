@@ -10,7 +10,7 @@
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/minaeans.png" alt="Minaeans" width="120" height="120" style="vertical-align:middle">
 
-**[Arab](/Tarnholm/ris-wiki/wiki/cultures-arab)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/arab.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Arab](/Tarnholm/ris-wiki/wiki/religions-arab) · **5** settlements · capital **Karna** · **10,320** people · **2** characters · **20** faction units · **430** regional
+**[Arab](/Tarnholm/ris-wiki/wiki/cultures-arab)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/arab.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Arab](/Tarnholm/ris-wiki/wiki/religions-arab) · **5** settlements · capital **Karna** · **11,800** people · **2** characters · **20** faction units · **430** regional
 
 </div>
 
@@ -22,28 +22,28 @@
 
 ## Starting settlements
 
-Minaeans begins with **5 settlements** and **10,320** people.
+Minaeans begins with **5 settlements** and **11,800** people.
 
 | Settlement | Region | Size | Population | Already built |
 |---|---|---|---:|---|
-| [Karna](/Tarnholm/ris-wiki/wiki/settlements-Karna) **(capital)** | [Qarnawu](/Tarnholm/ris-wiki/wiki/regions-Qarnawu) | large town | 2,650 | 10 buildings |
-| [Nestos-Arabia](/Tarnholm/ris-wiki/wiki/settlements-Nestos-Arabia) | [Nassan](/Tarnholm/ris-wiki/wiki/regions-Nassan) | town | 1,500 | 3 buildings |
-| [Naskos](/Tarnholm/ris-wiki/wiki/settlements-Naskos) | [Nashaq](/Tarnholm/ris-wiki/wiki/regions-Nashaq) | large town | 2,100 | 10 buildings |
-| [Negrana](/Tarnholm/ris-wiki/wiki/settlements-Negrana) | [Nagran](/Tarnholm/ris-wiki/wiki/regions-Nagran) | town | 1,820 | 3 buildings |
-| [Thoumata](/Tarnholm/ris-wiki/wiki/settlements-Thoumata) | [Boreia Minaia](/Tarnholm/ris-wiki/wiki/regions-Boreia_Minaia) | large town | 2,250 | 10 buildings |
+| [Karna](/Tarnholm/ris-wiki/wiki/settlements-Karna) **(capital)** | [Qarnawu](/Tarnholm/ris-wiki/wiki/regions-Qarnawu) | large town | 3,000 | 10 buildings |
+| [Nestos-Arabia](/Tarnholm/ris-wiki/wiki/settlements-Nestos-Arabia) | [Nalhan](/Tarnholm/ris-wiki/wiki/regions-Nalhan) | town | 1,800 | 5 buildings |
+| [Naskos](/Tarnholm/ris-wiki/wiki/settlements-Naskos) | [Nashaq](/Tarnholm/ris-wiki/wiki/regions-Nashaq) | large town | 2,300 | 9 buildings |
+| [Negrana](/Tarnholm/ris-wiki/wiki/settlements-Negrana) | [Nagran](/Tarnholm/ris-wiki/wiki/regions-Nagran) | town | 2,300 | 6 buildings |
+| [Thoumata](/Tarnholm/ris-wiki/wiki/settlements-Thoumata) | [Boreia Minaia](/Tarnholm/ris-wiki/wiki/regions-Boreia_Minaia) | large town | 2,400 | 9 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Karna](/Tarnholm/ris-wiki/wiki/settlements-Karna), in [Qarnawu](/Tarnholm/ris-wiki/wiki/regions-Qarnawu)** — [Camel Herd (Rural)](/Tarnholm/ris-wiki/wiki/buildings-camels_trade), [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Irrigation Ditches (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Karna](/Tarnholm/ris-wiki/wiki/settlements-Karna), in [Qarnawu](/Tarnholm/ris-wiki/wiki/regions-Qarnawu)** — [Small Treasury](/Tarnholm/ris-wiki/wiki/buildings-capital_treasury), [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Irrigation Ditches (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Camel Herd (Rural)](/Tarnholm/ris-wiki/wiki/buildings-camels_trade)
 
-**[Nestos-Arabia](/Tarnholm/ris-wiki/wiki/settlements-Nestos-Arabia), in [Nassan](/Tarnholm/ris-wiki/wiki/regions-Nassan)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region)
+**[Nestos-Arabia](/Tarnholm/ris-wiki/wiki/settlements-Nestos-Arabia), in [Nalhan](/Tarnholm/ris-wiki/wiki/regions-Nalhan)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Date Palm Plantation (Rural)](/Tarnholm/ris-wiki/wiki/buildings-dates_cultivation)
 
-**[Naskos](/Tarnholm/ris-wiki/wiki/settlements-Naskos), in [Nashaq](/Tarnholm/ris-wiki/wiki/regions-Nashaq)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Healer (Healing)](/Tarnholm/ris-wiki/wiki/buildings-hospitals), [Irrigation Ditches (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Training Grounds](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Naskos](/Tarnholm/ris-wiki/wiki/settlements-Naskos), in [Nashaq](/Tarnholm/ris-wiki/wiki/regions-Nashaq)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Healer (Healing)](/Tarnholm/ris-wiki/wiki/buildings-hospitals), [Irrigation Ditches (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Training Grounds](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
 
-**[Negrana](/Tarnholm/ris-wiki/wiki/settlements-Negrana), in [Nagran](/Tarnholm/ris-wiki/wiki/regions-Nagran)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region)
+**[Negrana](/Tarnholm/ris-wiki/wiki/settlements-Negrana), in [Nagran](/Tarnholm/ris-wiki/wiki/regions-Nagran)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Qanat Well (Crops)](/Tarnholm/ris-wiki/wiki/buildings-qanat_farming), [Date Palm Plantation (Rural)](/Tarnholm/ris-wiki/wiki/buildings-dates_cultivation)
 
-**[Thoumata](/Tarnholm/ris-wiki/wiki/settlements-Thoumata), in [Boreia Minaia](/Tarnholm/ris-wiki/wiki/regions-Boreia_Minaia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Date Palm Plantation (Rural)](/Tarnholm/ris-wiki/wiki/buildings-dates_cultivation), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Irrigation Ditches (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Training Grounds](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Thoumata](/Tarnholm/ris-wiki/wiki/settlements-Thoumata), in [Boreia Minaia](/Tarnholm/ris-wiki/wiki/regions-Boreia_Minaia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Irrigation Ditches (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Training Grounds](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Date Palm Plantation (Rural)](/Tarnholm/ris-wiki/wiki/buildings-dates_cultivation)
 
 </details>
 

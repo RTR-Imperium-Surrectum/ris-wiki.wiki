@@ -104,7 +104,7 @@ These are the mod's own, quoted from the game files unchanged.
 
 | Shorthand | Stands for |
 |---|---|
-| `disabling_in_winter` | `not_extreme_cold or not major_event "winter" or not is_player` |
+| `disabling_in_winter` | `not_extreme_cold or not major_event "winter"` |
 | `not_extreme_cold` | `not hidden_resource sub_artic and not hidden_resource alpine` |
 | `river_bulk_resource` | `resource grain or resource timber or resource stone or resource marble` |
 | `size1` | `major_event "empire_size1"` |

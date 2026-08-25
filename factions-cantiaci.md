@@ -10,7 +10,7 @@
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/cantiaci.png" alt="Cantiaci" width="120" height="120" style="vertical-align:middle">
 
-**[Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) · **2** settlements · capital **Castrum Cantiacorum** · **3,700** people · **2** characters · **13** faction units · **435** regional
+**[Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) · **2** settlements · capital **Castrum Cantiacorum** · **4,550** people · **2** characters · **13** faction units · **435** regional
 
 </div>
 
@@ -22,19 +22,19 @@
 
 ## Starting settlements
 
-Cantiaci begins with **2 settlements** and **3,700** people.
+Cantiaci begins with **2 settlements** and **4,550** people.
 
 | Settlement | Region | Size | Population | Already built |
 |---|---|---|---:|---|
-| [Castrum Cantiacorum](/Tarnholm/ris-wiki/wiki/settlements-Castrum_Cantiacorum) **(capital)** | [Cantiacia](/Tarnholm/ris-wiki/wiki/regions-Cantiacia) | large town | 2,200 | 11 buildings |
-| [Oppidum Cantiacorum](/Tarnholm/ris-wiki/wiki/settlements-Oppidum_Cantiacorum) | [Cantiacia Orientalis](/Tarnholm/ris-wiki/wiki/regions-Cantiacia_Orientalis) | town | 1,500 | 4 buildings |
+| [Castrum Cantiacorum](/Tarnholm/ris-wiki/wiki/settlements-Castrum_Cantiacorum) **(capital)** | [Cantiacia](/Tarnholm/ris-wiki/wiki/regions-Cantiacia) | large town | 2,250 | 11 buildings |
+| [Oppidum Cantiacorum](/Tarnholm/ris-wiki/wiki/settlements-Oppidum_Cantiacorum) | [Cantiacia Orientalis](/Tarnholm/ris-wiki/wiki/regions-Cantiacia_Orientalis) | town | 2,300 | 5 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
 **[Castrum Cantiacorum](/Tarnholm/ris-wiki/wiki/settlements-Castrum_Cantiacorum), in [Cantiacia](/Tarnholm/ris-wiki/wiki/regions-Cantiacia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Slash and Burn (Crops)](/Tarnholm/ris-wiki/wiki/buildings-shifting_cultivation), [Stone Quarry (Industry)](/Tarnholm/ris-wiki/wiki/buildings-stone_quarry), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
 
-**[Oppidum Cantiacorum](/Tarnholm/ris-wiki/wiki/settlements-Oppidum_Cantiacorum), in [Cantiacia Orientalis](/Tarnholm/ris-wiki/wiki/regions-Cantiacia_Orientalis)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings)
+**[Oppidum Cantiacorum](/Tarnholm/ris-wiki/wiki/settlements-Oppidum_Cantiacorum), in [Cantiacia Orientalis](/Tarnholm/ris-wiki/wiki/regions-Cantiacia_Orientalis)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings)
 
 </details>
 

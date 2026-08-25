@@ -14,13 +14,13 @@
 | Charge bonus | 0 | `█·········` 0% |
 | Weapon | none | |
 | Armour | 3 | `██········` 22% |
-| Defence skill | 5 | `█·········` 0% |
+| Defence skill | 5 | `█·········` 1% |
 | Shield | 0 | `█·········` 0% |
 | Morale | 8 | `██········` 19% |
 | Discipline | normal | |
 | Training | highly_trained | |
 | Men per unit | 6 | `█·········` 0% |
-| Recruitment cost | 756 dn | `█·········` 0% |
+| Recruitment cost | 756 dn | `█·········` 1% |
 | Upkeep per turn | 188 dn | `█·········` 6% |
 | Turns to recruit | 3 |  |
 
@@ -35,11 +35,21 @@ puts into words is left as the file writes it rather than given a meaning it nev
 
 </details>
 
+> **The mod gives this unit more than one set of numbers.** The figures above are one of
+> them, so check in-game if the exact values matter.
+
 ## Who can recruit it
 
 _No recruitment route for this unit was found in the building files._
 
-_The mod states no player recruitment route for this unit._
+<details>
+<summary>Exactly what a settlement must have, route by route (1)</summary>
+
+| Building | Also requires |
+|---|---|
+| Trade Port | Government Building · `disabling_in_winter` · Garrison Building or Tier 1 Military Industrial Complex |
+
+</details>
 
 ## Description
 

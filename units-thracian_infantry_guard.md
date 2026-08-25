@@ -4,7 +4,7 @@
 
 <a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/thracian_infantry_guard_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/thracian_infantry_guard.png" alt="Thracian Infantry Guard unit card" width="164" align="right"></a>
 
-**Class:** heavy · **Category:** infantry
+**Class:** light · **Category:** infantry
 
 ## Stats
 
@@ -14,12 +14,12 @@
 | Charge bonus | 38 | `██████████` 98% |
 | Weapon | sword | |
 | Armour | 12 | `███████···` 71% |
-| Defence skill | 16 | `███·······` 29% |
+| Defence skill | 16 | `███·······` 28% |
 | Shield | 2 | `███·······` 26% |
 | Morale | 15 | `█████████·` 91% |
 | Discipline | normal | |
 | Training | untrained | |
-| Recruitment cost | 2,079 dn | `█████·····` 53% |
+| Recruitment cost | 2,079 dn | `█████·····` 54% |
 | Upkeep per turn | 761 dn | `████████··` 75% |
 | Turns to recruit | 3 |  |
 

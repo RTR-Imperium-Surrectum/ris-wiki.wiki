@@ -10,7 +10,7 @@
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/carmo.png" alt="Carmo" width="120" height="120" style="vertical-align:middle">
 
-**[Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/iberian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Iberian](/Tarnholm/ris-wiki/wiki/religions-iberian) · **1** settlement · capital **Carmo** · **4,500** people · **2** characters · **15** faction units · **431** regional
+**[Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/iberian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Iberian](/Tarnholm/ris-wiki/wiki/religions-iberian) · **1** settlement · capital **Carmo** · **6,400** people · **2** characters · **15** faction units · **431** regional
 
 </div>
 
@@ -22,16 +22,16 @@
 
 ## Starting settlements
 
-Carmo begins with **1 settlement** and **4,500** people.
+Carmo begins with **1 settlement** and **6,400** people.
 
 | Settlement | Region | Size | Population | Already built |
 |---|---|---|---:|---|
-| [Carmo](/Tarnholm/ris-wiki/wiki/settlements-Carmo) **(capital)** | [Turdetania Centralis](/Tarnholm/ris-wiki/wiki/regions-Turdetania_Centralis) | city | 4,500 | 13 buildings |
+| [Carmo](/Tarnholm/ris-wiki/wiki/settlements-Carmo) **(capital)** | [Turdetania Centralis](/Tarnholm/ris-wiki/wiki/regions-Turdetania_Centralis) | city | 6,400 | 13 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Carmo](/Tarnholm/ris-wiki/wiki/settlements-Carmo), in [Turdetania Centralis](/Tarnholm/ris-wiki/wiki/regions-Turdetania_Centralis)** — [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Small Stone Wall](/Tarnholm/ris-wiki/wiki/buildings-defenses), [Grain Silos (Food trade)](/Tarnholm/ris-wiki/wiki/buildings-food_storage), Homeland, [Milling District (Urban)](/Tarnholm/ris-wiki/wiki/buildings-grain_industry), [Sewers (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Paved Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Canal Network (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Olive Oil Mill (Rural)](/Tarnholm/ris-wiki/wiki/buildings-olive_cultivation), [Temple](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Carmo](/Tarnholm/ris-wiki/wiki/settlements-Carmo), in [Turdetania Centralis](/Tarnholm/ris-wiki/wiki/regions-Turdetania_Centralis)** — [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Small Stone Wall](/Tarnholm/ris-wiki/wiki/buildings-defenses), [Grain Silos (Food trade)](/Tarnholm/ris-wiki/wiki/buildings-food_storage), Homeland, [Sewers (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Paved Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Basin Irrigation (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Temple](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Milling District (Urban)](/Tarnholm/ris-wiki/wiki/buildings-grain_industry), [Olive Press (Rural)](/Tarnholm/ris-wiki/wiki/buildings-olive_cultivation)
 
 </details>
 

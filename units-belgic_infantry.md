@@ -10,18 +10,18 @@
 
 | | | Rank in roster |
 |---|---:|---|
-| Attack | 11 | `████······` 44% |
-| Charge bonus | 14 | `██████····` 59% |
+| Attack | 11 | `█████·····` 45% |
+| Charge bonus | 14 | `██████····` 60% |
 | Weapon | spear | |
 | Armour | 8 | `█████·····` 47% |
 | Defence skill | 26 | `████████··` 78% |
-| Shield | 4 | `█████·····` 48% |
+| Shield | 4 | `█████·····` 49% |
 | Morale | 10 | `███·······` 30% |
 | Discipline | normal | |
 | Training | untrained | |
 | Men per unit | 40 | `████······` 36% |
-| Recruitment cost | 1,571 dn | `██········` 21% |
-| Upkeep per turn | 575 dn | `███·······` 34% |
+| Recruitment cost | 1,571 dn | `██········` 23% |
+| Upkeep per turn | 575 dn | `████······` 35% |
 | Turns to recruit | 2 |  |
 
 
@@ -61,7 +61,7 @@ Any faction holding one of the provinces below can field it.
 
 | Zone | Provinces |
 |---|---:|
-| [Belgic](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#belgic) | 26 |
+| [Belgic](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#belgic) | 27 |
 
 ## Description
 

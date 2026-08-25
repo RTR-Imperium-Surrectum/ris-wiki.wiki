@@ -10,7 +10,7 @@
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/paphlagonia.png" alt="Paphlagonia" width="120" height="120" style="vertical-align:middle">
 
-**[Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/paphlagonian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Paphlagonian](/Tarnholm/ris-wiki/wiki/religions-paphlagonian) · **1** settlement · capital **Gangra** · **2,000** people · **2** characters · **11** faction units · **432** regional
+**[Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/paphlagonian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Paphlagonian](/Tarnholm/ris-wiki/wiki/religions-paphlagonian) · **1** settlement · capital **Gangra** · **3,200** people · **2** characters · **11** faction units · **432** regional
 
 </div>
 
@@ -22,16 +22,16 @@
 
 ## Starting settlements
 
-Paphlagonia begins with **1 settlement** and **2,000** people.
+Paphlagonia begins with **1 settlement** and **3,200** people.
 
 | Settlement | Region | Size | Population | Already built |
 |---|---|---|---:|---|
-| [Gangra](/Tarnholm/ris-wiki/wiki/settlements-Gangra) **(capital)** | [Paphlagonia](/Tarnholm/ris-wiki/wiki/regions-Paphlagonia) | large town | 2,000 | 9 buildings |
+| [Gangra](/Tarnholm/ris-wiki/wiki/settlements-Gangra) **(capital)** | [Paphlagonia](/Tarnholm/ris-wiki/wiki/regions-Paphlagonia) | large town | 3,200 | 9 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Gangra](/Tarnholm/ris-wiki/wiki/settlements-Gangra), in [Paphlagonia](/Tarnholm/ris-wiki/wiki/regions-Paphlagonia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Gangra](/Tarnholm/ris-wiki/wiki/settlements-Gangra), in [Paphlagonia](/Tarnholm/ris-wiki/wiki/regions-Paphlagonia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Slope Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
 
 </details>
 

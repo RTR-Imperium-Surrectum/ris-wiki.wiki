@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Subtype | **Ordinary trade good** — no special engine handling; it works through trade and through what the mod conditions on it. |
-| Tier | **2** |
+| Tier | **3** |
 | Trade value | **1** |
 | Groups | _none declared_ |
 
@@ -25,8 +25,8 @@ The mod calls this good `sulphur` internally; that is the word the conditions on
 </details>
 
 - **Lets you build** — 3 building levels: [Sulphur Mine (Industry)](/Tarnholm/ris-wiki/wiki/buildings-sulphur_industry), [Extensive Sulphur Mine (Industry)](/Tarnholm/ris-wiki/wiki/buildings-sulphur_industry), [Sulphur Fumigant Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-sulphur_industry)
-- **Numeric effects where it is present** — farming level +2 (Farms); farming level +3 (Farms+1); farming level +4 (Farms+2); farming level +5 (Farms+3); farming level +6 (Farms+4); farming level +7 (Canal Network (Crops)); farming level +9 (Irrigation Aqueducts (Crops)); farming level +11 (Irrigated Great Estates (Crops)); farming level +5 to +6 (Runoff Water Collection (Crops)); farming level +7 to +8 (Crop Rotation (Crops)); farming level +8 to +9 (Great Estates (Crops)); farming level +5 (Rotational Grove Fields (Crops)); farming level +6 (Lowland Deforestation (Crops)); farming level +9 (Reclaimed Woodland Estates (Crops)); farming level +7 (Subterranean Aquaducts (Crops)); farming level +8 (Drainage Pumps (Crops)); farming level +12 (River Diversion Dyke (Crops)); farming level +16 (Reclaimed land Estates (Crops)); population health +3 (Physician's Clinics (Healing)); population health +4 to +5 (Healing Sanctuary (Healing))
-- **Numeric effects it withholds** — these are granted only where it is absent: farming level +1 (Farms); farming level +2 (Farms+1); farming level +3 (Farms+2); farming level +4 (Farms+3); farming level +5 (Farms+4); farming level +6 (Canal Network (Crops)); farming level +8 (Irrigation Aqueducts (Crops)); farming level +10 (Irrigated Great Estates (Crops)); farming level +4 to +6 (Runoff Water Collection (Crops)); farming level +6 to +8 (Crop Rotation (Crops)); farming level +7 to +9 (Great Estates (Crops)); farming level +4 (Rotational Grove Fields (Crops)); farming level +5 (Lowland Deforestation (Crops)); farming level +8 (Reclaimed Woodland Estates (Crops)); farming level +6 (Subterranean Aquaducts (Crops)); farming level +7 (Drainage Pumps (Crops)); farming level +11 (River Diversion Dyke (Crops)); farming level +15 (Reclaimed land Estates (Crops)); population health +2 (Physician's Clinics (Healing)); population health +3 to +4 (Healing Sanctuary (Healing))
+- **Numeric effects where it is present** — farming level +2 (Farms); farming level +3 (Farms+1); farming level +4 (Farms+2); farming level +5 (Farms+3); farming level +6 (Farms+4); population health +3 (Physician's Clinics (Healing)); population health +4 to +5 (Healing Sanctuary (Healing))
+- **Numeric effects it withholds** — these are granted only where it is absent: farming level +1 (Farms); farming level +2 (Farms+1); farming level +3 (Farms+2); farming level +4 (Farms+3); farming level +5 (Farms+4); population health +2 (Physician's Clinics (Healing)); population health +3 to +4 (Healing Sanctuary (Healing))
 
 ## Where it is found
 

@@ -10,7 +10,7 @@
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/aulerci.png" alt="Aulerci" width="120" height="120" style="vertical-align:middle">
 
-**[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) · **3** settlements · capital **Diablintium** · **4,150** people · **2** characters · **19** faction units · **429** regional
+**[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) · **3** settlements · capital **Diablintium** · **6,300** people · **2** characters · **19** faction units · **429** regional
 
 </div>
 
@@ -22,20 +22,20 @@
 
 ## Starting settlements
 
-Aulerci begins with **3 settlements** and **4,150** people.
+Aulerci begins with **3 settlements** and **6,300** people.
 
 | Settlement | Region | Size | Population | Already built |
 |---|---|---|---:|---|
-| [Diablintium](/Tarnholm/ris-wiki/wiki/settlements-Diablintium) **(capital)** | [Diablintia](/Tarnholm/ris-wiki/wiki/regions-Diablintia) | large town | 1,400 | 11 buildings |
-| [Vindinum](/Tarnholm/ris-wiki/wiki/settlements-Vindinum) | [Cenomania-Eburovicia](/Tarnholm/ris-wiki/wiki/regions-Cenomania-Eburovicia) | town | 1,250 | 3 buildings |
-| [Scoliva](/Tarnholm/ris-wiki/wiki/settlements-Scoliva) | [Brannovicia](/Tarnholm/ris-wiki/wiki/regions-Brannovicia) | town | 1,500 | 4 buildings |
+| [Diablintium](/Tarnholm/ris-wiki/wiki/settlements-Diablintium) **(capital)** | [Diablintia](/Tarnholm/ris-wiki/wiki/regions-Diablintia) | large town | 2,000 | 11 buildings |
+| [Vindinum](/Tarnholm/ris-wiki/wiki/settlements-Vindinum) | [Cenomania-Eburovicia](/Tarnholm/ris-wiki/wiki/regions-Cenomania-Eburovicia) | town | 2,200 | 4 buildings |
+| [Scoliva](/Tarnholm/ris-wiki/wiki/settlements-Scoliva) | [Brannovicia](/Tarnholm/ris-wiki/wiki/regions-Brannovicia) | town | 2,100 | 4 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Diablintium](/Tarnholm/ris-wiki/wiki/settlements-Diablintium), in [Diablintia](/Tarnholm/ris-wiki/wiki/regions-Diablintia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), [Mast Pasturing (Adaptive husbandry)](/Tarnholm/ris-wiki/wiki/buildings-forest_pastoralism), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Beekepers (Rural)](/Tarnholm/ris-wiki/wiki/buildings-honey_industry), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Diablintium](/Tarnholm/ris-wiki/wiki/settlements-Diablintium), in [Diablintia](/Tarnholm/ris-wiki/wiki/regions-Diablintia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), [Mast Pasturing (Adaptive husbandry)](/Tarnholm/ris-wiki/wiki/buildings-forest_pastoralism), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Beekepers (Rural)](/Tarnholm/ris-wiki/wiki/buildings-honey_industry)
 
-**[Vindinum](/Tarnholm/ris-wiki/wiki/settlements-Vindinum), in [Cenomania-Eburovicia](/Tarnholm/ris-wiki/wiki/regions-Cenomania-Eburovicia)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region)
+**[Vindinum](/Tarnholm/ris-wiki/wiki/settlements-Vindinum), in [Cenomania-Eburovicia](/Tarnholm/ris-wiki/wiki/regions-Cenomania-Eburovicia)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Open Field Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-sedentary_animal_husbandry)
 
 **[Scoliva](/Tarnholm/ris-wiki/wiki/settlements-Scoliva), in [Brannovicia](/Tarnholm/ris-wiki/wiki/regions-Brannovicia)** — [Small Colony](/Tarnholm/ris-wiki/wiki/buildings-colony), [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Direct Rule, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region)
 

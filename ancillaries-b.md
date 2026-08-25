@@ -27,8 +27,8 @@ Acquisition is tied to traits: [Ignorant](/Tarnholm/ris-wiki/wiki/traits-i#ignor
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 3% | `Trait NaturalIntelligence >= 3 and RemainingMPPercentage = 100 and SettlementBuildingExists >= scriptorium and Trait Ignorance = 0 and HasResource aor_babylonian` |
-| ending a turn in a settlement | 3% | `Trait NaturalIntelligence >= 3 and RemainingMPPercentage = 100 and SettlementBuildingExists >= scriptorium and Trait Ignorance = 0 and HasResource mesopotamian` |
+| ending a turn in a settlement | 3% | `Trait NaturalIntelligence >= 3 and RemainingMPPercentage > 90 and SettlementBuildingExists >= scriptorium and Trait Ignorance = 0 and HasResource aor_babylonian` |
+| ending a turn in a settlement | 3% | `Trait NaturalIntelligence >= 3 and RemainingMPPercentage > 90 and SettlementBuildingExists >= scriptorium and Trait Ignorance = 0 and HasResource mesopotamian` |
 
 </details>
 
@@ -56,7 +56,7 @@ Acquisition is tied to traits: [Poor Trader](/Tarnholm/ris-wiki/wiki/traits-p#po
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 1% | `RemainingMPPercentage = 100 and Trait BadTrader >= 1 and SettlementBuildingExists >= forum and Trait NaturalIntelligence < 4` |
+| ending a turn in a settlement | 1% | `RemainingMPPercentage > 90 and Trait BadTrader >= 1 and SettlementBuildingExists >= forum and Trait NaturalIntelligence < 4` |
 
 </details>
 
@@ -77,8 +77,8 @@ Acquisition is tied to traits: [Flexible](/Tarnholm/ris-wiki/wiki/traits-f#flexi
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 1% | `RemainingMPPercentage = 100 and GovernorLoyaltyLevel < loyalty_disillusioned and Trait Lewd >= 1` |
-| ending a turn in a settlement | 1% | `RemainingMPPercentage = 100 and GovernorLoyaltyLevel < loyalty_disillusioned and Trait Corrupt >= 2` |
+| ending a turn in a settlement | 1% | `RemainingMPPercentage > 90 and GovernorLoyaltyLevel < loyalty_disillusioned and Trait Lewd >= 1` |
+| ending a turn in a settlement | 1% | `RemainingMPPercentage > 90 and GovernorLoyaltyLevel < loyalty_disillusioned and Trait Corrupt >= 2` |
 
 </details>
 
@@ -106,7 +106,7 @@ Acquisition is tied to the trait: [Renowned](/Tarnholm/ris-wiki/wiki/traits-r#re
 
 | When | Chance | Conditions |
 |---|---:|---|
-| at the end of the character's turn | 2% | `EndedInSettlement and RemainingMPPercentage = 100 and SettlementBuildingExists >= governors_palace and Trait VictorOthersVirtue >= 2 and ( CultureType barbarian or CultureType celtiberian or CultureType brittonic or Cult…` |
+| at the end of the character's turn | 2% | `EndedInSettlement and RemainingMPPercentage > 90 and SettlementBuildingExists >= governors_palace and Trait VictorOthersVirtue >= 2 and ( CultureType barbarian or CultureType celtiberian or CultureType brittonic or Cultu…` |
 
 </details>
 
@@ -195,7 +195,7 @@ Acquisition is tied to the trait: [Stern](/Tarnholm/ris-wiki/wiki/traits-s#stern
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 2% | `Trait Austere >= 1 and RemainingMPPercentage = 100 and FactionType trinovantes` |
+| ending a turn in a settlement | 2% | `Trait Austere >= 1 and RemainingMPPercentage > 90 and FactionType trinovantes` |
 
 </details>
 
@@ -244,7 +244,7 @@ Acquisition is tied to the trait: NaturalCharisma.
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 2% | `Trait NaturalCharisma >= 4 and RemainingMPPercentage = 100 and SettlementBuildingExists >= bardic_circle and Trait NaturalCharisma >= 3` |
+| ending a turn in a settlement | 2% | `Trait NaturalCharisma >= 4 and RemainingMPPercentage > 90 and SettlementBuildingExists >= bardic_circle and Trait NaturalCharisma >= 3` |
 
 </details>
 
@@ -265,9 +265,9 @@ Acquisition is tied to the trait: [Likes the Dark](/Tarnholm/ris-wiki/wiki/trait
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 1% | `Trait Noctophilia >= 1 and RemainingMPPercentage = 100 and SettlementBuildingExists >= hunters and Trait Noctophilia >= 1` |
-| at the end of the character's turn | 1% | `EndedInSettlement and RemainingMPPercentage = 100 and SettlementBuildingExists >= horse_1 and Trait Noctophilia >= 1 and IsGeneral` |
-| ending a turn in a settlement | 2% | `RemainingMPPercentage = 100 and SettlementBuildingExists >= mic_3 and Trait Noctophilia >= 1 and IsGeneral` |
+| ending a turn in a settlement | 1% | `Trait Noctophilia >= 1 and RemainingMPPercentage > 90 and SettlementBuildingExists >= hunters and Trait Noctophilia >= 1` |
+| at the end of the character's turn | 1% | `EndedInSettlement and RemainingMPPercentage > 90 and SettlementBuildingExists >= horse_1 and Trait Noctophilia >= 1 and IsGeneral` |
+| ending a turn in a settlement | 2% | `RemainingMPPercentage > 90 and SettlementBuildingExists >= mic_3 and Trait Noctophilia >= 1 and IsGeneral` |
 
 </details>
 
@@ -295,11 +295,11 @@ Acquisition is tied to the trait: [Lover of Beauty](/Tarnholm/ris-wiki/wiki/trai
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 4% | `Trait Aesthetic >= 1 and RemainingMPPercentage = 100 and SettlementBuildingExists >= great_forum` |
-| ending a turn in a settlement | 4% | `Trait Aesthetic >= 1 and RemainingMPPercentage = 100 and SettlementBuildingExists >= great_forum and FactionType ptolemaic` |
-| ending a turn in a settlement | 4% | `Trait Aesthetic >= 1 and RemainingMPPercentage = 100 and SettlementBuildingExists >= awesome_temple` |
-| ending a turn in a settlement | 2% | `Trait Aesthetic >= 1 and RemainingMPPercentage = 100 and SettlementBuildingExists >= hospital_1` |
-| ending a turn in a settlement | 2% | `Trait Aesthetic >= 1 and RemainingMPPercentage = 100 and SettlementBuildingExists >= baths` |
+| ending a turn in a settlement | 4% | `Trait Aesthetic >= 1 and RemainingMPPercentage > 90 and SettlementBuildingExists >= great_forum` |
+| ending a turn in a settlement | 4% | `Trait Aesthetic >= 1 and RemainingMPPercentage > 90 and SettlementBuildingExists >= great_forum and FactionType ptolemaic` |
+| ending a turn in a settlement | 4% | `Trait Aesthetic >= 1 and RemainingMPPercentage > 90 and SettlementBuildingExists >= awesome_temple` |
+| ending a turn in a settlement | 2% | `Trait Aesthetic >= 1 and RemainingMPPercentage > 90 and SettlementBuildingExists >= hospital_1` |
+| ending a turn in a settlement | 2% | `Trait Aesthetic >= 1 and RemainingMPPercentage > 90 and SettlementBuildingExists >= baths` |
 
 </details>
 
@@ -307,7 +307,7 @@ Acquisition is tied to the trait: [Lover of Beauty](/Tarnholm/ris-wiki/wiki/trai
 
 ### Beggar
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/hooded_figure_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Silent Guide](/Tarnholm/ris-wiki/wiki/ancillaries-s#silent-guide), [Discreet Herbalist](/Tarnholm/ris-wiki/wiki/ancillaries-d#discreet-herbalist), [Potter's Apprentice](/Tarnholm/ris-wiki/wiki/ancillaries-p#potter-s-apprentice).
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/hooded_figure_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Guide](/Tarnholm/ris-wiki/wiki/ancillaries-g#guide), [Herbalist](/Tarnholm/ris-wiki/wiki/ancillaries-h#herbalist).
 
 **Effects:** +1 Subterfuge
 
@@ -318,7 +318,7 @@ Acquisition is tied to the trait: [Lover of Beauty](/Tarnholm/ris-wiki/wiki/trai
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 1% | `SettlementBuildingExists >= market and RemainingMPPercentage = 100 and AgentType = spy` |
+| ending a turn in a settlement | 1% | `SettlementBuildingExists >= market and RemainingMPPercentage > 90 and AgentType = spy` |
 
 </details>
 
@@ -401,7 +401,7 @@ Acquisition is tied to the trait: [Philosophically Inclined](/Tarnholm/ris-wiki/
 
 | When | Chance | Conditions |
 |---|---:|---|
-| at the end of the character's turn | 40% | `EndedInSettlement and RemainingMPPercentage = 100 and SettlementBuildingExists >= academy and IsGeneral and I_TurnNumber >=  1 and I_TurnNumber <=  10 and Trait PhilosophySkill >= 1` |
+| at the end of the character's turn | 40% | `EndedInSettlement and RemainingMPPercentage > 90 and SettlementBuildingExists >= academy and IsGeneral and I_TurnNumber >=  1 and I_TurnNumber <=  10 and Trait PhilosophySkill >= 1` |
 
 </details>
 
@@ -483,11 +483,11 @@ Acquisition is tied to traits: [Confident Attacker](/Tarnholm/ris-wiki/wiki/trai
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 1% | `Trait GoodAttacker >= 2 and RemainingMPPercentage = 100 and Trait GoodAttacker >= 2` |
-| ending a turn in a settlement | 1% | `Trait NaturalIntelligence >= 3 and RemainingMPPercentage = 100 and Attribute Influence >= 7` |
-| ending a turn in a settlement | 1% | `Trait Pompous >= 1 and RemainingMPPercentage = 100 and Attribute Influence >= 5` |
-| ending a turn in a settlement | 2% | `Trait Interested_Languages >= 2 and RemainingMPPercentage = 100 and SettlementBuildingExists >= academy` |
-| ending a turn in a settlement | 1% | `RemainingMPPercentage = 100 and SettlementBuildingExists >= academy and Attribute Influence >= 7 and IsGeneral` |
+| ending a turn in a settlement | 1% | `Trait GoodAttacker >= 2 and RemainingMPPercentage > 90 and Trait GoodAttacker >= 2` |
+| ending a turn in a settlement | 1% | `Trait NaturalIntelligence >= 3 and RemainingMPPercentage > 90 and Attribute Influence >= 7` |
+| ending a turn in a settlement | 1% | `Trait Pompous >= 1 and RemainingMPPercentage > 90 and Attribute Influence >= 5` |
+| ending a turn in a settlement | 2% | `Trait Interested_Languages >= 2 and RemainingMPPercentage > 90 and SettlementBuildingExists >= academy` |
+| ending a turn in a settlement | 1% | `RemainingMPPercentage > 90 and SettlementBuildingExists >= academy and Attribute Influence >= 7 and IsGeneral` |
 
 </details>
 
@@ -513,7 +513,7 @@ Acquisition is tied to traits: [Confident Attacker](/Tarnholm/ris-wiki/wiki/trai
 
 | When | Chance | Conditions |
 |---|---:|---|
-| at the end of the character's turn | 40% | `EndedInSettlement and RemainingMPPercentage = 100 and SettlementBuildingExists >= academy and not CultureType barbarian and not CultureType celtiberian and not CultureType brittonic and not CultureType germanic and not C…` |
+| at the end of the character's turn | 40% | `EndedInSettlement and RemainingMPPercentage > 90 and SettlementBuildingExists >= academy and not CultureType barbarian and not CultureType celtiberian and not CultureType brittonic and not CultureType germanic and not Cu…` |
 
 </details>
 
@@ -532,8 +532,8 @@ Acquisition is tied to traits: [Confident Attacker](/Tarnholm/ris-wiki/wiki/trai
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 2% | `RemainingMPPercentage = 100 and SettlementBuildingExists >= blacksmith and RandomPercent < 10 and IsGeneral` |
-| ending a turn in a settlement | 2% | `RemainingMPPercentage = 100 and SettlementBuildingExists = scriptorium_sp2 and SettlementBuildingExists >= blacksmith and RandomPercent < 10 and IsGeneral` |
+| ending a turn in a settlement | 2% | `RemainingMPPercentage > 90 and SettlementBuildingExists >= blacksmith and RandomPercent < 10 and IsGeneral` |
+| ending a turn in a settlement | 2% | `RemainingMPPercentage > 90 and SettlementBuildingExists = scriptorium_sp2 and SettlementBuildingExists >= blacksmith and RandomPercent < 10 and IsGeneral` |
 
 </details>
 
@@ -559,7 +559,7 @@ Acquisition is tied to traits: [Confident Attacker](/Tarnholm/ris-wiki/wiki/trai
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 1% | `SettlementBuildingExists >= market and RemainingMPPercentage = 100 and not IsGeneral and not AgentType = family and not AgentType = diplomat and not AgentType = admiral and not AgentType = merchant` |
+| ending a turn in a settlement | 1% | `SettlementBuildingExists >= market and RemainingMPPercentage > 90 and not IsGeneral and not AgentType = family and not AgentType = diplomat and not AgentType = admiral and not AgentType = merchant` |
 
 </details>
 
@@ -580,7 +580,7 @@ Acquisition is tied to the trait: [Pawn of the Gods](/Tarnholm/ris-wiki/wiki/tra
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 1% | `Trait TouchedByTheGods > 0 and RemainingMPPercentage = 100` |
+| ending a turn in a settlement | 1% | `Trait TouchedByTheGods > 0 and RemainingMPPercentage > 90` |
 
 </details>
 
@@ -640,8 +640,8 @@ Acquisition is tied to the trait: [Watchful](/Tarnholm/ris-wiki/wiki/traits-w#wa
 | When | Chance | Conditions |
 |---|---:|---|
 | on surviving an assassination attempt | 30% | `Trait HighPersonalSecurity >= 1 and Attribute Command >= 3 and IsGeneral` |
-| ending a turn in a settlement | 2% | `IsGeneral and RemainingMPPercentage = 100 and Attribute Command >= 3 and RandomPercent < 10` |
-| at the end of the character's turn | 2% | `EndedInSettlement and RemainingMPPercentage = 100 and SettlementBuildingExists >= mic_3 and Attribute Command >= 3 and IsGeneral` |
+| ending a turn in a settlement | 2% | `IsGeneral and RemainingMPPercentage > 90 and Attribute Command >= 3 and RandomPercent < 10` |
+| at the end of the character's turn | 2% | `EndedInSettlement and RemainingMPPercentage > 90 and SettlementBuildingExists >= mic_3 and Attribute Command >= 3 and IsGeneral` |
 
 </details>
 
@@ -667,14 +667,14 @@ Acquisition is tied to the trait: [Watchful](/Tarnholm/ris-wiki/wiki/traits-w#wa
 
 | When | Chance | Conditions |
 |---|---:|---|
-| at the end of the character's turn | 2% | `EndedInSettlement and RemainingMPPercentage = 100 and SettlementBuildingExists >= governors_palace and Attribute Influence > 5 and FactionType arverni and IsGeneral` |
-| at the end of the character's turn | 2% | `EndedInSettlement and RemainingMPPercentage = 100 and SettlementBuildingExists >= awesome_temple and Attribute Influence > 5 and FactionType arverni and IsGeneral` |
-| at the end of the character's turn | 2% | `EndedInSettlement and RemainingMPPercentage = 100 and SettlementBuildingExists >= magistrate_court and Attribute Influence > 5 and FactionType arverni and IsGeneral` |
-| at the end of the character's turn | 2% | `EndedInSettlement and RemainingMPPercentage = 100 and SettlementBuildingExists >= awesome_temple and Attribute Influence > 5 and FactionType arverni and IsGeneral` |
-| at the end of the character's turn | 2% | `EndedInSettlement and RemainingMPPercentage = 100 and SettlementBuildingExists >= governors_palace and Attribute Influence > 5 and FactionType trinovantes and IsGeneral` |
-| at the end of the character's turn | 2% | `EndedInSettlement and RemainingMPPercentage = 100 and SettlementBuildingExists >= hospital_2 and Attribute Influence > 5 and FactionType trinovantes and IsGeneral` |
-| at the end of the character's turn | 2% | `EndedInSettlement and RemainingMPPercentage = 100 and SettlementBuildingExists >= awesome_temple and Attribute Influence > 5 and FactionType trinovantes and IsGeneral` |
-| at the end of the character's turn | 2% | `EndedInSettlement and RemainingMPPercentage = 100 and SettlementBuildingExists >= awesome_temple and Attribute Influence > 5 and FactionType trinovantes and IsGeneral` |
+| at the end of the character's turn | 2% | `EndedInSettlement and RemainingMPPercentage > 90 and SettlementBuildingExists >= governors_palace and Attribute Influence > 5 and FactionType arverni and IsGeneral` |
+| at the end of the character's turn | 2% | `EndedInSettlement and RemainingMPPercentage > 90 and SettlementBuildingExists >= awesome_temple and Attribute Influence > 5 and FactionType arverni and IsGeneral` |
+| at the end of the character's turn | 2% | `EndedInSettlement and RemainingMPPercentage > 90 and SettlementBuildingExists >= magistrate_court and Attribute Influence > 5 and FactionType arverni and IsGeneral` |
+| at the end of the character's turn | 2% | `EndedInSettlement and RemainingMPPercentage > 90 and SettlementBuildingExists >= awesome_temple and Attribute Influence > 5 and FactionType arverni and IsGeneral` |
+| at the end of the character's turn | 2% | `EndedInSettlement and RemainingMPPercentage > 90 and SettlementBuildingExists >= governors_palace and Attribute Influence > 5 and FactionType trinovantes and IsGeneral` |
+| at the end of the character's turn | 2% | `EndedInSettlement and RemainingMPPercentage > 90 and SettlementBuildingExists >= hospital_2 and Attribute Influence > 5 and FactionType trinovantes and IsGeneral` |
+| at the end of the character's turn | 2% | `EndedInSettlement and RemainingMPPercentage > 90 and SettlementBuildingExists >= awesome_temple and Attribute Influence > 5 and FactionType trinovantes and IsGeneral` |
+| at the end of the character's turn | 2% | `EndedInSettlement and RemainingMPPercentage > 90 and SettlementBuildingExists >= awesome_temple and Attribute Influence > 5 and FactionType trinovantes and IsGeneral` |
 
 </details>
 
@@ -695,10 +695,10 @@ Acquisition is tied to the trait: [Social Drinker](/Tarnholm/ris-wiki/wiki/trait
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 4% | `RemainingMPPercentage = 100 and SettlementBuildingExists >= irrigation_ditches and SettlementBuildingExists <= wine_1 and Trait Drink >= 1` |
-| ending a turn in a settlement | 4% | `RemainingMPPercentage = 100 and SettlementBuildingExists >= amphora_maker and Trait Drink >= 1` |
-| ending a turn in a settlement | 4% | `RemainingMPPercentage = 100 and SettlementBuildingExists >= wine_1 and Trait Drink >= 1` |
-| ending a turn in a settlement | 2% | `IsGeneral and RemainingMPPercentage = 100 and SettlementBuildingExists >= brewery and RandomPercent < 10` |
+| ending a turn in a settlement | 4% | `RemainingMPPercentage > 90 and SettlementBuildingExists >= irrigation_ditches and SettlementBuildingExists <= wine_1 and Trait Drink >= 1` |
+| ending a turn in a settlement | 4% | `RemainingMPPercentage > 90 and SettlementBuildingExists >= amphora_maker and Trait Drink >= 1` |
+| ending a turn in a settlement | 4% | `RemainingMPPercentage > 90 and SettlementBuildingExists >= wine_1 and Trait Drink >= 1` |
+| ending a turn in a settlement | 2% | `IsGeneral and RemainingMPPercentage > 90 and SettlementBuildingExists >= brewery and RandomPercent < 10` |
 
 </details>
 

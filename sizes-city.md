@@ -40,7 +40,7 @@ All 8 of the ladders in descr_sm_settlements.txt include it.
 
 ### Building levels first buildable here — 75
 
-**75** levels declare `settlement_min city`, so they are the buildings a settlement can first put up on reaching this size. Counting everything from the bottom of the ladder up to here, **204** of the 273 building levels in the mod are available at this size.
+**75** levels declare `settlement_min city`, so they are the buildings a settlement can first put up on reaching this size. Counting everything from the bottom of the ladder up to here, **203** of the 272 building levels in the mod are available at this size.
 
 <details>
 <summary>The 75 levels</summary>
@@ -54,7 +54,7 @@ All 8 of the ladders in descr_sm_settlements.txt include it.
 |  | [**Aromas Market (Urban)**](/Tarnholm/ris-wiki/wiki/buildings-spices_trading) | [spices trading](/Tarnholm/ris-wiki/wiki/buildings-spices_trading) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/carthaginian__market.png" alt="" width="32"> | [**Artisan Jeweller (Industry)**](/Tarnholm/ris-wiki/wiki/buildings-jewelry) | [jewelry](/Tarnholm/ris-wiki/wiki/buildings-jewelry) |
 |  | [**Barracks and Armoury**](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) | [military industrial complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/barbarian__livestock_drive.png" alt="" width="32"> | [**Breeding Farms (Husbandry)**](/Tarnholm/ris-wiki/wiki/buildings-sedentary_animal_husbandry) | [sedentary animal husbandry](/Tarnholm/ris-wiki/wiki/buildings-sedentary_animal_husbandry) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__livestock_drive.png" alt="" width="32"> | [**Breeding Farms (Husbandry)**](/Tarnholm/ris-wiki/wiki/buildings-sedentary_animal_husbandry) | [sedentary animal husbandry](/Tarnholm/ris-wiki/wiki/buildings-sedentary_animal_husbandry) |
 |  | [**Breeding Stock Exchanges (Husbandry)**](/Tarnholm/ris-wiki/wiki/buildings-nomadic_pastoralism) | [nomadic pastoralism](/Tarnholm/ris-wiki/wiki/buildings-nomadic_pastoralism) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__brewery.png" alt="" width="32"> | [**Brewing Quarter (Urban)**](/Tarnholm/ris-wiki/wiki/buildings-grain_industry) | [grain industry](/Tarnholm/ris-wiki/wiki/buildings-grain_industry) |
 |  | [**Camels Supply (Rural)**](/Tarnholm/ris-wiki/wiki/buildings-camels_trade) | [camels trade](/Tarnholm/ris-wiki/wiki/buildings-camels_trade) |
@@ -72,14 +72,13 @@ All 8 of the ladders in descr_sm_settlements.txt include it.
 |  | [**Fine Horses Exports (Rural)**](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer) | [horse trainer](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__forum.png" alt="" width="32"> | [**Forum**](/Tarnholm/ris-wiki/wiki/buildings-market) | [market](/Tarnholm/ris-wiki/wiki/buildings-market) |
 |  | [**Grain Import Network (Food trade)**](/Tarnholm/ris-wiki/wiki/buildings-grain_imports) | [grain imports](/Tarnholm/ris-wiki/wiki/buildings-grain_imports) |
-|  | [**Great Treasury**](/Tarnholm/ris-wiki/wiki/buildings-capital_treasury) | [capital treasury](/Tarnholm/ris-wiki/wiki/buildings-capital_treasury) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/greek__great_treasury.png" alt="" width="32"> | [**Great Treasury**](/Tarnholm/ris-wiki/wiki/buildings-capital_treasury) | [capital treasury](/Tarnholm/ris-wiki/wiki/buildings-capital_treasury) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/e_hellenistic__hospital_3.png" alt="" width="32"> | [**Healing Sanctuary (Healing)**](/Tarnholm/ris-wiki/wiki/buildings-hospitals) | [hospitals](/Tarnholm/ris-wiki/wiki/buildings-hospitals) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__highways.png" alt="" width="32"> | [**Highways**](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads) | [hinterland roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__granary_2.png" alt="" width="32"> | [**Huge Granary (Food trade)**](/Tarnholm/ris-wiki/wiki/buildings-food_storage) | [food storage](/Tarnholm/ris-wiki/wiki/buildings-food_storage) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__incense_2.png" alt="" width="32"> | [**Incense Trader (Urban)**](/Tarnholm/ris-wiki/wiki/buildings-incense_trader) | [incense trader](/Tarnholm/ris-wiki/wiki/buildings-incense_trader) |
 |  | [**Inland Trade centre**](/Tarnholm/ris-wiki/wiki/buildings-river_port) | [river port](/Tarnholm/ris-wiki/wiki/buildings-river_port) |
 |  | [**Iron Exports (Special exports)**](/Tarnholm/ris-wiki/wiki/buildings-iron_industry) | [iron industry](/Tarnholm/ris-wiki/wiki/buildings-iron_industry) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__ivory_3.png" alt="" width="32"> | [**Ivory Trader (Rural)**](/Tarnholm/ris-wiki/wiki/buildings-ivory_trade) | [ivory trade](/Tarnholm/ris-wiki/wiki/buildings-ivory_trade) |
+|  | [**Ivory Trader (Rural)**](/Tarnholm/ris-wiki/wiki/buildings-ivory_trade) | [ivory trade](/Tarnholm/ris-wiki/wiki/buildings-ivory_trade) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__glass_production_2.png" alt="" width="32"> | [**Large Glass Reworking Shop (Urban)**](/Tarnholm/ris-wiki/wiki/buildings-glass_production) | [glass production](/Tarnholm/ris-wiki/wiki/buildings-glass_production) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__large_temple.png" alt="" width="32"> | [**Large Temple**](/Tarnholm/ris-wiki/wiki/buildings-temples_standard) | [temples standard](/Tarnholm/ris-wiki/wiki/buildings-temples_standard) |
 |  | [**Lead Exports (Special exports)**](/Tarnholm/ris-wiki/wiki/buildings-lead_industry) | [lead industry](/Tarnholm/ris-wiki/wiki/buildings-lead_industry) |
@@ -95,8 +94,9 @@ All 8 of the ladders in descr_sm_settlements.txt include it.
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/greek__odeon.png" alt="" width="32"> | [**Odeon (Leisure)**](/Tarnholm/ris-wiki/wiki/buildings-theatres) | [theatres](/Tarnholm/ris-wiki/wiki/buildings-theatres) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__olive_3.png" alt="" width="32"> | [**Olive Oil Mill (Rural)**](/Tarnholm/ris-wiki/wiki/buildings-olive_cultivation) | [olive cultivation](/Tarnholm/ris-wiki/wiki/buildings-olive_cultivation) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__papyrus_3.png" alt="" width="32"> | [**Papyrus Press (Rural)**](/Tarnholm/ris-wiki/wiki/buildings-papyrus_maker) | [papyrus maker](/Tarnholm/ris-wiki/wiki/buildings-papyrus_maker) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__paved_roads.png" alt="" width="32"> | [**Paved Roads**](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads) | [hinterland roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/e_hellenistic__market.png" alt="" width="32"> | [**Perfume Maker (Urban)**](/Tarnholm/ris-wiki/wiki/buildings-perfumes_industry) | [perfumes industry](/Tarnholm/ris-wiki/wiki/buildings-perfumes_industry) |
-|  | [**Permanent Military Garrisons**](/Tarnholm/ris-wiki/wiki/buildings-garrison) | [garrison](/Tarnholm/ris-wiki/wiki/buildings-garrison) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__garrison_2.png" alt="" width="32"> | [**Permanent Military Garrisons**](/Tarnholm/ris-wiki/wiki/buildings-garrison) | [garrison](/Tarnholm/ris-wiki/wiki/buildings-garrison) |
 |  | [**Pitch Exports (Industry)**](/Tarnholm/ris-wiki/wiki/buildings-pitch_gathering) | [pitch gathering](/Tarnholm/ris-wiki/wiki/buildings-pitch_gathering) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/greek__scriptorium_sp3.png" alt="" width="32"> | [**Plato's Academy**](/Tarnholm/ris-wiki/wiki/buildings-academic) | [academic](/Tarnholm/ris-wiki/wiki/buildings-academic) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__proconsuls_palace.png" alt="" width="32"> | [**Pro-Consul's Palace**](/Tarnholm/ris-wiki/wiki/buildings-core_building) | [core building](/Tarnholm/ris-wiki/wiki/buildings-core_building) |
@@ -107,7 +107,7 @@ All 8 of the ladders in descr_sm_settlements.txt include it.
 |  | [**Salt Exports (Industry)**](/Tarnholm/ris-wiki/wiki/buildings-salt_production) | [salt production](/Tarnholm/ris-wiki/wiki/buildings-salt_production) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/greek__salted_fish_2.png" alt="" width="32"> | [**Salted Fish Market (Urban)**](/Tarnholm/ris-wiki/wiki/buildings-salted_fish) | [salted fish](/Tarnholm/ris-wiki/wiki/buildings-salted_fish) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__shipwright.png" alt="" width="32"> | [**Shipwright**](/Tarnholm/ris-wiki/wiki/buildings-port_buildings) | [port buildings](/Tarnholm/ris-wiki/wiki/buildings-port_buildings) |
-|  | [**Silk Caravan (Urban)**](/Tarnholm/ris-wiki/wiki/buildings-silk_trader) | [silk trader](/Tarnholm/ris-wiki/wiki/buildings-silk_trader) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__silk_2.png" alt="" width="32"> | [**Silk Caravan (Urban)**](/Tarnholm/ris-wiki/wiki/buildings-silk_trader) | [silk trader](/Tarnholm/ris-wiki/wiki/buildings-silk_trader) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__slave_market.png" alt="" width="32"> | [**Slave Auction (Urban)**](/Tarnholm/ris-wiki/wiki/buildings-slave_market) | [slave market](/Tarnholm/ris-wiki/wiki/buildings-slave_market) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/greek__academy.png" alt="" width="32"> | [**Small School (Civic)**](/Tarnholm/ris-wiki/wiki/buildings-academic) | [academic](/Tarnholm/ris-wiki/wiki/buildings-academic) |
 |  | [**Stadion (Leisure)**](/Tarnholm/ris-wiki/wiki/buildings-racing_stadium) | [racing stadium](/Tarnholm/ris-wiki/wiki/buildings-racing_stadium) |
@@ -127,7 +127,7 @@ All 8 of the ladders in descr_sm_settlements.txt include it.
 
 ### Units first raisable here — 3
 
-**3** units cannot be raised in a smaller settlement — the smallest building level that lists them needs this size. Cumulatively **742** of the 743 distinct units the recruitment file names are raisable at this size.
+**3** units cannot be raised in a smaller settlement — the smallest building level that lists them needs this size. Cumulatively **743** of the 744 distinct units the recruitment file names are raisable at this size.
 
 | | Unit | Raised at |
 |:-:|---|---|
@@ -139,14 +139,14 @@ All 8 of the ladders in descr_sm_settlements.txt include it.
 
 _Nothing in the mod is withheld for a settlement being **this large or larger**. The size clause
 in export_descr_buildings.txt is `settlement_min`, a field on a building level rather than a
-condition, and it appears **273** times with **0** of them negated —
+condition, and it appears **272** times with **0** of them negated —
 a field cannot be. There is no `settlement_max_level` in the file (**0** occurrences) and no
 `settlement_min_level` either (**0**), and **0** `requires` expressions in the whole
 file mention a settlement size at all._
 
 ## At the campaign start
 
-**89** of the 1,305 settlements the campaign file places begin at this size — 6.8% of them. 31 of those are a faction's capital.
+**89** of the 1,306 settlements the campaign file places begin at this size — 6.8% of them. 31 of those are a faction's capital.
 
 <details>
 <summary>Who holds them (38 factions)</summary>
@@ -199,94 +199,94 @@ file mention a settlement size at all._
 
 | Settlement | Held by | Population | Buildings |
 |---|---|---:|---:|
-| [Acragas](/Tarnholm/ris-wiki/wiki/settlements-Acragas) ★ | [Acragas](/Tarnholm/ris-wiki/wiki/factions-acragas) | 3,000 | 15 |
-| [Agedincum](/Tarnholm/ris-wiki/wiki/settlements-Agedincum) ★ | [Senones](/Tarnholm/ris-wiki/wiki/factions-senones) | 5,040 | 12 |
-| [Alexandreia-Arachosia](/Tarnholm/ris-wiki/wiki/settlements-Alexandreia-Arachosia) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 2,150 | 9 |
-| [Alexandreia-Ariane](/Tarnholm/ris-wiki/wiki/settlements-Alexandreia-Ariane) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 4,000 | 13 |
-| [Alexandreia-Kaukasia](/Tarnholm/ris-wiki/wiki/settlements-Alexandreia-Kaukasia) | [Indians](/Tarnholm/ris-wiki/wiki/factions-indians) | 2,100 | 13 |
-| [Alexandreia-Troas](/Tarnholm/ris-wiki/wiki/settlements-Alexandreia-Troas) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 4,000 | 14 |
-| [Amphipolis](/Tarnholm/ris-wiki/wiki/settlements-Amphipolis) | [Antigonid Kingdom](/Tarnholm/ris-wiki/wiki/factions-antigonid) | 6,000 | 15 |
-| [Antiocheia-Mygdonia](/Tarnholm/ris-wiki/wiki/settlements-Antiocheia-Mygdonia) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 3,300 | 13 |
-| [Antiocheia-Persis](/Tarnholm/ris-wiki/wiki/settlements-Antiocheia-Persis) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 2,500 | 15 |
-| [Apollonia-Epeiros](/Tarnholm/ris-wiki/wiki/settlements-Apollonia-Epeiros) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 5,000 | 10 |
-| [Arados-Marathos](/Tarnholm/ris-wiki/wiki/settlements-Arados-Marathos) ★ | [Arados](/Tarnholm/ris-wiki/wiki/factions-arados) | 3,000 | 12 |
-| [Argos](/Tarnholm/ris-wiki/wiki/settlements-Argos) ★ | [Argos](/Tarnholm/ris-wiki/wiki/factions-argos) | 4,000 | 14 |
-| [Aristobathra](/Tarnholm/ris-wiki/wiki/settlements-Aristobathra) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 4,500 | 9 |
-| [Arsinoe-Krokodeilon Polis](/Tarnholm/ris-wiki/wiki/settlements-Arsinoe-Krokodeilon_Polis) | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) | 5,000 | 13 |
-| [Arvernium](/Tarnholm/ris-wiki/wiki/settlements-Arvernium) ★ | [Arverni](/Tarnholm/ris-wiki/wiki/factions-arverni) | 6,300 | 13 |
-| [Asta](/Tarnholm/ris-wiki/wiki/settlements-Asta) ★ | [Asta](/Tarnholm/ris-wiki/wiki/factions-asta) | 1,500 | 15 |
-| [Athribis](/Tarnholm/ris-wiki/wiki/settlements-Athribis) | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) | 1,800 | 13 |
-| [Baktra-Zariaspa](/Tarnholm/ris-wiki/wiki/settlements-Baktra-Zariaspa) ★ | [Bactria](/Tarnholm/ris-wiki/wiki/factions-bactria) | 3,950 | 14 |
-| [Baktrias Basileion](/Tarnholm/ris-wiki/wiki/settlements-Baktrias_Basileion) | [Bactria](/Tarnholm/ris-wiki/wiki/factions-bactria) | 2,300 | 12 |
-| [Bononia](/Tarnholm/ris-wiki/wiki/settlements-Bononia) ★ | [Cisalpine Boii](/Tarnholm/ris-wiki/wiki/factions-cisalpine_boii) | 7,000 | 13 |
-| [Boubastis](/Tarnholm/ris-wiki/wiki/settlements-Boubastis) | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) | 1,400 | 13 |
-| [Buridava](/Tarnholm/ris-wiki/wiki/settlements-Buridava) ★ | [Buri](/Tarnholm/ris-wiki/wiki/factions-buri) | 5,500 | 12 |
-| [Capua](/Tarnholm/ris-wiki/wiki/settlements-Capua) ★ | [Capua](/Tarnholm/ris-wiki/wiki/factions-capua) | 6,750 | 15 |
-| [Carmo](/Tarnholm/ris-wiki/wiki/settlements-Carmo) ★ | [Carmo](/Tarnholm/ris-wiki/wiki/factions-carmo) | 4,500 | 13 |
-| [Castulo](/Tarnholm/ris-wiki/wiki/settlements-Castulo) ★ | [Oretani](/Tarnholm/ris-wiki/wiki/factions-oretani) | 2,500 | 12 |
-| [Corinth](/Tarnholm/ris-wiki/wiki/settlements-Corinth) | [Antigonid Kingdom](/Tarnholm/ris-wiki/wiki/factions-antigonid) | 6,000 | 15 |
-| [Cuphe](/Tarnholm/ris-wiki/wiki/settlements-Cuphe) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 4,550 | 8 |
-| [Damascus](/Tarnholm/ris-wiki/wiki/settlements-Damascus) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 2,900 | 12 |
-| [Darapsa](/Tarnholm/ris-wiki/wiki/settlements-Darapsa) | [Bactria](/Tarnholm/ris-wiki/wiki/factions-bactria) | 2,000 | 13 |
-| [Durocortorum](/Tarnholm/ris-wiki/wiki/settlements-Durocortorum) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 6,500 | 9 |
-| [Ebusus](/Tarnholm/ris-wiki/wiki/settlements-Ebusus) | [Carthage](/Tarnholm/ris-wiki/wiki/factions-carthage) | 1,000 | 14 |
-| [Ekbatana](/Tarnholm/ris-wiki/wiki/settlements-Ekbatana) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 7,500 | 15 |
-| [Gades](/Tarnholm/ris-wiki/wiki/settlements-Gades) ★ | [Gades](/Tarnholm/ris-wiki/wiki/factions-gades) | 6,500 | 14 |
-| [Gaza](/Tarnholm/ris-wiki/wiki/settlements-Gaza) | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) | 2,500 | 12 |
-| [Hadrumetum](/Tarnholm/ris-wiki/wiki/settlements-Hadrumetum) | [Carthage](/Tarnholm/ris-wiki/wiki/factions-carthage) | 5,000 | 15 |
-| [Halikarnassos](/Tarnholm/ris-wiki/wiki/settlements-Halikarnassos) | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) | 4,100 | 14 |
-| [Hekatompylos](/Tarnholm/ris-wiki/wiki/settlements-Hekatompylos) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 2,000 | 13 |
-| [Herakleia-Pontos](/Tarnholm/ris-wiki/wiki/settlements-Herakleia-Pontos) ★ | [Heraclea Pontica](/Tarnholm/ris-wiki/wiki/factions-heraclea_pontica) | 4,500 | 12 |
-| [Hermou Polis](/Tarnholm/ris-wiki/wiki/settlements-Hermou_Polis) | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) | 4,000 | 14 |
-| [Jerusalem](/Tarnholm/ris-wiki/wiki/settlements-Jerusalem) | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) | 4,000 | 12 |
-| [Kallatis](/Tarnholm/ris-wiki/wiki/settlements-Kallatis) ★ | [Pontic Pentapolis](/Tarnholm/ris-wiki/wiki/factions-pentapolis) | 4,000 | 11 |
-| [Kassandreia](/Tarnholm/ris-wiki/wiki/settlements-Kassandreia) | [Antigonid Kingdom](/Tarnholm/ris-wiki/wiki/factions-antigonid) | 4,500 | 14 |
-| [Kaunos](/Tarnholm/ris-wiki/wiki/settlements-Kaunos) | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) | 2,500 | 14 |
-| [Kyzikos](/Tarnholm/ris-wiki/wiki/settlements-Kyzikos) ★ | [Cyzicus](/Tarnholm/ris-wiki/wiki/factions-cyzicus) | 4,000 | 14 |
-| [Lampsakos](/Tarnholm/ris-wiki/wiki/settlements-Lampsakos) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 3,500 | 14 |
-| [Laodikeia-Paralos](/Tarnholm/ris-wiki/wiki/settlements-Laodikeia-Paralos) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 4,000 | 13 |
-| [Larissa](/Tarnholm/ris-wiki/wiki/settlements-Larissa) | [Antigonid Kingdom](/Tarnholm/ris-wiki/wiki/factions-antigonid) | 4,500 | 15 |
-| [Lilybaion](/Tarnholm/ris-wiki/wiki/settlements-Lilybaion) | [Carthage](/Tarnholm/ris-wiki/wiki/factions-carthage) | 5,000 | 14 |
-| [Lysimacheia](/Tarnholm/ris-wiki/wiki/settlements-Lysimacheia) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 2,900 | 15 |
-| [Marib](/Tarnholm/ris-wiki/wiki/settlements-Marib) ★ | [Saba](/Tarnholm/ris-wiki/wiki/factions-saba) | 3,500 | 12 |
-| [Massalia](/Tarnholm/ris-wiki/wiki/settlements-Massalia) ★ | [Massalia](/Tarnholm/ris-wiki/wiki/factions-massalia) | 5,000 | 13 |
-| [Mediolanum](/Tarnholm/ris-wiki/wiki/settlements-Mediolanum) ★ | [Insubres](/Tarnholm/ris-wiki/wiki/factions-insubres) | 6,000 | 13 |
-| [Megalopolis](/Tarnholm/ris-wiki/wiki/settlements-Megalopolis) ★ | [Megalopolis](/Tarnholm/ris-wiki/wiki/factions-megalopolis) | 4,000 | 13 |
-| [Mendes-Thmouis](/Tarnholm/ris-wiki/wiki/settlements-Mendes-Thmouis) | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) | 2,000 | 13 |
-| [Mytilene](/Tarnholm/ris-wiki/wiki/settlements-Mytilene) | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) | 2,500 | 13 |
-| [Nagara-Nysa](/Tarnholm/ris-wiki/wiki/settlements-Nagara-Nysa) | [Indians](/Tarnholm/ris-wiki/wiki/factions-indians) | 1,850 | 13 |
+| [Acragas](/Tarnholm/ris-wiki/wiki/settlements-Acragas) ★ | [Acragas](/Tarnholm/ris-wiki/wiki/factions-acragas) | 5,200 | 15 |
+| [Agedincum](/Tarnholm/ris-wiki/wiki/settlements-Agedincum) ★ | [Senones](/Tarnholm/ris-wiki/wiki/factions-senones) | 5,100 | 12 |
+| [Alexandreia-Arachosia](/Tarnholm/ris-wiki/wiki/settlements-Alexandreia-Arachosia) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 3,300 | 9 |
+| [Alexandreia-Ariane](/Tarnholm/ris-wiki/wiki/settlements-Alexandreia-Ariane) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 4,800 | 12 |
+| [Alexandreia-Kaukasia](/Tarnholm/ris-wiki/wiki/settlements-Alexandreia-Kaukasia) | [Indians](/Tarnholm/ris-wiki/wiki/factions-indians) | 3,200 | 12 |
+| [Alexandreia-Troas](/Tarnholm/ris-wiki/wiki/settlements-Alexandreia-Troas) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 4,600 | 14 |
+| [Amphipolis](/Tarnholm/ris-wiki/wiki/settlements-Amphipolis) | [Antigonid Kingdom](/Tarnholm/ris-wiki/wiki/factions-antigonid) | 6,000 | 14 |
+| [Antiocheia-Mygdonia](/Tarnholm/ris-wiki/wiki/settlements-Antiocheia-Mygdonia) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 3,500 | 12 |
+| [Antiocheia-Persis](/Tarnholm/ris-wiki/wiki/settlements-Antiocheia-Persis) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 2,600 | 14 |
+| [Apollonia-Epeiros](/Tarnholm/ris-wiki/wiki/settlements-Apollonia-Epeiros) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 5,100 | 9 |
+| [Arados-Marathos](/Tarnholm/ris-wiki/wiki/settlements-Arados-Marathos) ★ | [Arados](/Tarnholm/ris-wiki/wiki/factions-arados) | 3,600 | 12 |
+| [Argos](/Tarnholm/ris-wiki/wiki/settlements-Argos) ★ | [Argos](/Tarnholm/ris-wiki/wiki/factions-argos) | 4,400 | 14 |
+| [Aristobathra](/Tarnholm/ris-wiki/wiki/settlements-Aristobathra) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 4,900 | 9 |
+| [Arsinoe-Krokodeilon Polis](/Tarnholm/ris-wiki/wiki/settlements-Arsinoe-Krokodeilon_Polis) | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) | 8,000 | 12 |
+| [Arvernium](/Tarnholm/ris-wiki/wiki/settlements-Arvernium) ★ | [Arverni](/Tarnholm/ris-wiki/wiki/factions-arverni) | 6,100 | 13 |
+| [Asta](/Tarnholm/ris-wiki/wiki/settlements-Asta) ★ | [Asta](/Tarnholm/ris-wiki/wiki/factions-asta) | 6,000 | 15 |
+| [Athribis](/Tarnholm/ris-wiki/wiki/settlements-Athribis) | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) | 4,800 | 12 |
+| [Baktra-Zariaspa](/Tarnholm/ris-wiki/wiki/settlements-Baktra-Zariaspa) ★ | [Bactria](/Tarnholm/ris-wiki/wiki/factions-bactria) | 4,400 | 15 |
+| [Baktrias Basileion](/Tarnholm/ris-wiki/wiki/settlements-Baktrias_Basileion) | [Bactria](/Tarnholm/ris-wiki/wiki/factions-bactria) | 2,900 | 11 |
+| [Bononia](/Tarnholm/ris-wiki/wiki/settlements-Bononia) ★ | [Cisalpine Boii](/Tarnholm/ris-wiki/wiki/factions-cisalpine_boii) | 6,800 | 13 |
+| [Boubastis](/Tarnholm/ris-wiki/wiki/settlements-Boubastis) | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) | 3,100 | 12 |
+| [Buridava](/Tarnholm/ris-wiki/wiki/settlements-Buridava) ★ | [Buri](/Tarnholm/ris-wiki/wiki/factions-buri) | 5,600 | 12 |
+| [Capua](/Tarnholm/ris-wiki/wiki/settlements-Capua) ★ | [Capua](/Tarnholm/ris-wiki/wiki/factions-capua) | 9,000 | 15 |
+| [Carmo](/Tarnholm/ris-wiki/wiki/settlements-Carmo) ★ | [Carmo](/Tarnholm/ris-wiki/wiki/factions-carmo) | 6,400 | 13 |
+| [Castulo](/Tarnholm/ris-wiki/wiki/settlements-Castulo) ★ | [Oretani](/Tarnholm/ris-wiki/wiki/factions-oretani) | 5,600 | 12 |
+| [Corinth](/Tarnholm/ris-wiki/wiki/settlements-Corinth) | [Antigonid Kingdom](/Tarnholm/ris-wiki/wiki/factions-antigonid) | 7,500 | 15 |
+| [Cuphe](/Tarnholm/ris-wiki/wiki/settlements-Cuphe) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 4,800 | 7 |
+| [Damascus](/Tarnholm/ris-wiki/wiki/settlements-Damascus) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 4,400 | 12 |
+| [Darapsa](/Tarnholm/ris-wiki/wiki/settlements-Darapsa) | [Bactria](/Tarnholm/ris-wiki/wiki/factions-bactria) | 2,400 | 13 |
+| [Durocortorum](/Tarnholm/ris-wiki/wiki/settlements-Durocortorum) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 6,200 | 9 |
+| [Ebusus](/Tarnholm/ris-wiki/wiki/settlements-Ebusus) | [Carthage](/Tarnholm/ris-wiki/wiki/factions-carthage) | 4,800 | 14 |
+| [Ekbatana](/Tarnholm/ris-wiki/wiki/settlements-Ekbatana) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 5,500 | 15 |
+| [Gades](/Tarnholm/ris-wiki/wiki/settlements-Gades) ★ | [Gades](/Tarnholm/ris-wiki/wiki/factions-gades) | 7,800 | 13 |
+| [Gaza](/Tarnholm/ris-wiki/wiki/settlements-Gaza) | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) | 2,600 | 11 |
+| [Hadrumetum](/Tarnholm/ris-wiki/wiki/settlements-Hadrumetum) | [Carthage](/Tarnholm/ris-wiki/wiki/factions-carthage) | 6,400 | 15 |
+| [Halikarnassos](/Tarnholm/ris-wiki/wiki/settlements-Halikarnassos) | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) | 4,500 | 14 |
+| [Hekatompylos](/Tarnholm/ris-wiki/wiki/settlements-Hekatompylos) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 3,800 | 12 |
+| [Herakleia-Pontos](/Tarnholm/ris-wiki/wiki/settlements-Herakleia-Pontos) ★ | [Heraclea Pontica](/Tarnholm/ris-wiki/wiki/factions-heraclea_pontica) | 6,200 | 12 |
+| [Hermou Polis](/Tarnholm/ris-wiki/wiki/settlements-Hermou_Polis) | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) | 6,400 | 14 |
+| [Jerusalem](/Tarnholm/ris-wiki/wiki/settlements-Jerusalem) | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) | 7,000 | 12 |
+| [Kallatis](/Tarnholm/ris-wiki/wiki/settlements-Kallatis) ★ | [Pontic Pentapolis](/Tarnholm/ris-wiki/wiki/factions-pentapolis) | 4,200 | 12 |
+| [Kassandreia](/Tarnholm/ris-wiki/wiki/settlements-Kassandreia) | [Antigonid Kingdom](/Tarnholm/ris-wiki/wiki/factions-antigonid) | 4,200 | 14 |
+| [Kaunos](/Tarnholm/ris-wiki/wiki/settlements-Kaunos) | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) | 3,000 | 13 |
+| [Kyzikos](/Tarnholm/ris-wiki/wiki/settlements-Kyzikos) ★ | [Cyzicus](/Tarnholm/ris-wiki/wiki/factions-cyzicus) | 4,500 | 14 |
+| [Lampsakos](/Tarnholm/ris-wiki/wiki/settlements-Lampsakos) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 3,600 | 14 |
+| [Laodikeia-Paralos](/Tarnholm/ris-wiki/wiki/settlements-Laodikeia-Paralos) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 6,000 | 13 |
+| [Larissa](/Tarnholm/ris-wiki/wiki/settlements-Larissa) | [Antigonid Kingdom](/Tarnholm/ris-wiki/wiki/factions-antigonid) | 4,100 | 15 |
+| [Lilybaion](/Tarnholm/ris-wiki/wiki/settlements-Lilybaion) | [Carthage](/Tarnholm/ris-wiki/wiki/factions-carthage) | 6,000 | 14 |
+| [Lysimacheia](/Tarnholm/ris-wiki/wiki/settlements-Lysimacheia) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 4,300 | 15 |
+| [Marib](/Tarnholm/ris-wiki/wiki/settlements-Marib) ★ | [Saba](/Tarnholm/ris-wiki/wiki/factions-saba) | 5,800 | 13 |
+| [Massalia](/Tarnholm/ris-wiki/wiki/settlements-Massalia) ★ | [Massalia](/Tarnholm/ris-wiki/wiki/factions-massalia) | 6,200 | 13 |
+| [Mediolanum](/Tarnholm/ris-wiki/wiki/settlements-Mediolanum) ★ | [Insubres](/Tarnholm/ris-wiki/wiki/factions-insubres) | 6,400 | 13 |
+| [Megalopolis](/Tarnholm/ris-wiki/wiki/settlements-Megalopolis) ★ | [Megalopolis](/Tarnholm/ris-wiki/wiki/factions-megalopolis) | 4,400 | 13 |
+| [Mendes-Thmouis](/Tarnholm/ris-wiki/wiki/settlements-Mendes-Thmouis) | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) | 2,400 | 11 |
+| [Mytilene](/Tarnholm/ris-wiki/wiki/settlements-Mytilene) | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) | 3,000 | 13 |
+| [Nagara-Nysa](/Tarnholm/ris-wiki/wiki/settlements-Nagara-Nysa) | [Indians](/Tarnholm/ris-wiki/wiki/factions-indians) | 2,100 | 13 |
 | [Napata](/Tarnholm/ris-wiki/wiki/settlements-Napata) | [Kush](/Tarnholm/ris-wiki/wiki/factions-kush) | 3,000 | 12 |
-| [Narbo](/Tarnholm/ris-wiki/wiki/settlements-Narbo) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 6,300 | 10 |
-| [Nemausus](/Tarnholm/ris-wiki/wiki/settlements-Nemausus) ★ | [Volcae (Gaul)](/Tarnholm/ris-wiki/wiki/factions-volcae_gallia) | 6,800 | 13 |
-| [Osismium](/Tarnholm/ris-wiki/wiki/settlements-Osismium) ★ | [Osismii](/Tarnholm/ris-wiki/wiki/factions-osismii) | 6,600 | 12 |
-| [Oxyrhynchos](/Tarnholm/ris-wiki/wiki/settlements-Oxyrhynchos) | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) | 4,000 | 15 |
-| [Pantikapaion](/Tarnholm/ris-wiki/wiki/settlements-Pantikapaion) ★ | [Bosporans](/Tarnholm/ris-wiki/wiki/factions-bosporan) | 5,000 | 13 |
-| [Paphos](/Tarnholm/ris-wiki/wiki/settlements-Paphos) | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) | 3,500 | 13 |
-| [Patala](/Tarnholm/ris-wiki/wiki/settlements-Patala) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 6,100 | 11 |
-| [Pella](/Tarnholm/ris-wiki/wiki/settlements-Pella) ★ | [Antigonid Kingdom](/Tarnholm/ris-wiki/wiki/factions-antigonid) | 4,500 | 15 |
-| [Pergamon](/Tarnholm/ris-wiki/wiki/settlements-Pergamon) ★ | [Pergamon](/Tarnholm/ris-wiki/wiki/factions-pergamon) | 3,500 | 15 |
-| [Persepolis](/Tarnholm/ris-wiki/wiki/settlements-Persepolis) ★ | [Persis](/Tarnholm/ris-wiki/wiki/factions-persis) | 2,750 | 14 |
-| [Pimprama](/Tarnholm/ris-wiki/wiki/settlements-Pimprama) | [Maurya Empire](/Tarnholm/ris-wiki/wiki/factions-mauryan) | 2,350 | 12 |
-| [Prophthasia](/Tarnholm/ris-wiki/wiki/settlements-Prophthasia) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 2,250 | 12 |
-| [Ptolemais-Hermeiou](/Tarnholm/ris-wiki/wiki/settlements-Ptolemais-Hermeiou) | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) | 3,000 | 13 |
-| [Ptolemais-Kyrenaike](/Tarnholm/ris-wiki/wiki/settlements-Ptolemais-Kyrenaike) | [Cyrene](/Tarnholm/ris-wiki/wiki/factions-cyrene) | 3,000 | 14 |
-| [Salamis](/Tarnholm/ris-wiki/wiki/settlements-Salamis) | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) | 3,250 | 16 |
-| [Seleukeia-Pieria](/Tarnholm/ris-wiki/wiki/settlements-Seleukeia-Pieria) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 6,000 | 15 |
-| [Sidon](/Tarnholm/ris-wiki/wiki/settlements-Sidon) ★ | [Sidon](/Tarnholm/ris-wiki/wiki/factions-sidon) | 6,500 | 12 |
-| [Sinope](/Tarnholm/ris-wiki/wiki/settlements-Sinope) ★ | [Sinope](/Tarnholm/ris-wiki/wiki/factions-sinope) | 3,900 | 12 |
-| [Sirynx-Tambrax](/Tarnholm/ris-wiki/wiki/settlements-Sirynx-Tambrax) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 3,200 | 14 |
-| [Sittake](/Tarnholm/ris-wiki/wiki/settlements-Sittake) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 1,400 | 12 |
-| [Smyrna](/Tarnholm/ris-wiki/wiki/settlements-Smyrna) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 3,300 | 13 |
-| [Soloi](/Tarnholm/ris-wiki/wiki/settlements-Soloi) | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) | 2,300 | 13 |
-| [Tarentum](/Tarnholm/ris-wiki/wiki/settlements-Tarentum) ★ | [Taras](/Tarnholm/ris-wiki/wiki/factions-taras) | 2,250 | 15 |
-| [Tarsos](/Tarnholm/ris-wiki/wiki/settlements-Tarsos) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 4,900 | 15 |
-| [Tegea](/Tarnholm/ris-wiki/wiki/settlements-Tegea) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 2,300 | 7 |
-| [The Road to Methora](/Tarnholm/ris-wiki/wiki/settlements-The_Road_to_Methora) | [Maurya Empire](/Tarnholm/ris-wiki/wiki/factions-mauryan) | 8,500 | 13 |
-| [The Road to Palibothra](/Tarnholm/ris-wiki/wiki/settlements-The_Road_to_Palibothra) ★ | [Maurya Empire](/Tarnholm/ris-wiki/wiki/factions-mauryan) | 10,500 | 12 |
-| [Thebes-Megale Diospolis](/Tarnholm/ris-wiki/wiki/settlements-Thebes-Megale_Diospolis) | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) | 4,000 | 16 |
-| [Thessalonike](/Tarnholm/ris-wiki/wiki/settlements-Thessalonike) | [Antigonid Kingdom](/Tarnholm/ris-wiki/wiki/factions-antigonid) | 4,500 | 15 |
-| [Tyre](/Tarnholm/ris-wiki/wiki/settlements-Tyre) ★ | [Tyre](/Tarnholm/ris-wiki/wiki/factions-tyre) | 6,250 | 14 |
-| [Utica](/Tarnholm/ris-wiki/wiki/settlements-Utica) | [Carthage](/Tarnholm/ris-wiki/wiki/factions-carthage) | 4,500 | 14 |
+| [Narbo](/Tarnholm/ris-wiki/wiki/settlements-Narbo) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 6,100 | 10 |
+| [Nemausus](/Tarnholm/ris-wiki/wiki/settlements-Nemausus) ★ | [Volcae (Gaul)](/Tarnholm/ris-wiki/wiki/factions-volcae_gallia) | 6,000 | 13 |
+| [Osismium](/Tarnholm/ris-wiki/wiki/settlements-Osismium) ★ | [Osismii](/Tarnholm/ris-wiki/wiki/factions-osismii) | 6,900 | 12 |
+| [Oxyrhynchos](/Tarnholm/ris-wiki/wiki/settlements-Oxyrhynchos) | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) | 4,600 | 15 |
+| [Pantikapaion](/Tarnholm/ris-wiki/wiki/settlements-Pantikapaion) ★ | [Bosporans](/Tarnholm/ris-wiki/wiki/factions-bosporan) | 5,000 | 14 |
+| [Paphos](/Tarnholm/ris-wiki/wiki/settlements-Paphos) | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) | 3,900 | 13 |
+| [Patala](/Tarnholm/ris-wiki/wiki/settlements-Patala) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 6,700 | 10 |
+| [Pella](/Tarnholm/ris-wiki/wiki/settlements-Pella) ★ | [Antigonid Kingdom](/Tarnholm/ris-wiki/wiki/factions-antigonid) | 4,100 | 16 |
+| [Pergamon](/Tarnholm/ris-wiki/wiki/settlements-Pergamon) ★ | [Pergamon](/Tarnholm/ris-wiki/wiki/factions-pergamon) | 4,800 | 15 |
+| [Persepolis](/Tarnholm/ris-wiki/wiki/settlements-Persepolis) ★ | [Persis](/Tarnholm/ris-wiki/wiki/factions-persis) | 3,200 | 14 |
+| [Pimprama](/Tarnholm/ris-wiki/wiki/settlements-Pimprama) | [Maurya Empire](/Tarnholm/ris-wiki/wiki/factions-mauryan) | 8,000 | 12 |
+| [Prophthasia](/Tarnholm/ris-wiki/wiki/settlements-Prophthasia) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 2,600 | 11 |
+| [Ptolemais-Hermeiou](/Tarnholm/ris-wiki/wiki/settlements-Ptolemais-Hermeiou) | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) | 8,000 | 13 |
+| [Ptolemais-Kyrenaike](/Tarnholm/ris-wiki/wiki/settlements-Ptolemais-Kyrenaike) | [Cyrene](/Tarnholm/ris-wiki/wiki/factions-cyrene) | 4,000 | 14 |
+| [Salamis](/Tarnholm/ris-wiki/wiki/settlements-Salamis) | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) | 3,600 | 16 |
+| [Seleukeia-Pieria](/Tarnholm/ris-wiki/wiki/settlements-Seleukeia-Pieria) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 6,600 | 15 |
+| [Sidon](/Tarnholm/ris-wiki/wiki/settlements-Sidon) ★ | [Sidon](/Tarnholm/ris-wiki/wiki/factions-sidon) | 6,400 | 12 |
+| [Sinope](/Tarnholm/ris-wiki/wiki/settlements-Sinope) ★ | [Sinope](/Tarnholm/ris-wiki/wiki/factions-sinope) | 6,800 | 12 |
+| [Sirynx-Tambrax](/Tarnholm/ris-wiki/wiki/settlements-Sirynx-Tambrax) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 4,100 | 14 |
+| [Sittake](/Tarnholm/ris-wiki/wiki/settlements-Sittake) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 1,800 | 11 |
+| [Smyrna](/Tarnholm/ris-wiki/wiki/settlements-Smyrna) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 3,600 | 13 |
+| [Soloi](/Tarnholm/ris-wiki/wiki/settlements-Soloi) | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) | 2,800 | 13 |
+| [Tarentum](/Tarnholm/ris-wiki/wiki/settlements-Tarentum) ★ | [Taras](/Tarnholm/ris-wiki/wiki/factions-taras) | 6,400 | 15 |
+| [Tarsos](/Tarnholm/ris-wiki/wiki/settlements-Tarsos) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 5,000 | 15 |
+| [Tegea](/Tarnholm/ris-wiki/wiki/settlements-Tegea) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 2,800 | 6 |
+| [The Road to Methora](/Tarnholm/ris-wiki/wiki/settlements-The_Road_to_Methora) | [Maurya Empire](/Tarnholm/ris-wiki/wiki/factions-mauryan) | 9,500 | 13 |
+| [The Road to Palibothra](/Tarnholm/ris-wiki/wiki/settlements-The_Road_to_Palibothra) ★ | [Maurya Empire](/Tarnholm/ris-wiki/wiki/factions-mauryan) | 11,000 | 13 |
+| [Thebes-Megale Diospolis](/Tarnholm/ris-wiki/wiki/settlements-Thebes-Megale_Diospolis) | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) | 8,200 | 16 |
+| [Thessalonike](/Tarnholm/ris-wiki/wiki/settlements-Thessalonike) | [Antigonid Kingdom](/Tarnholm/ris-wiki/wiki/factions-antigonid) | 4,400 | 15 |
+| [Tyre](/Tarnholm/ris-wiki/wiki/settlements-Tyre) ★ | [Tyre](/Tarnholm/ris-wiki/wiki/factions-tyre) | 6,000 | 14 |
+| [Utica](/Tarnholm/ris-wiki/wiki/settlements-Utica) | [Carthage](/Tarnholm/ris-wiki/wiki/factions-carthage) | 5,900 | 14 |
 | [Venellium](/Tarnholm/ris-wiki/wiki/settlements-Venellium) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 6,100 | 7 |
 
 </details>

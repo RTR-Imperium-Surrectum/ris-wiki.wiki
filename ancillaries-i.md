@@ -18,7 +18,7 @@
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 1% | `FactionType carthage and IsGeneral and HasResource aor_iberian and RemainingMPPercentage = 100 and Attribute Influence > 2 and Attribute Command >= 2 and RandomPercent < 5` |
+| ending a turn in a settlement | 1% | `FactionType carthage and IsGeneral and HasResource aor_iberian and RemainingMPPercentage > 90 and Attribute Influence > 2 and Attribute Command >= 2 and RandomPercent < 5` |
 
 </details>
 
@@ -39,8 +39,8 @@ Acquisition is tied to traits: [Attuned Governor](/Tarnholm/ris-wiki/wiki/traits
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 1% | `Attribute Influence > 4 and HasResource aor_iberian and RemainingMPPercentage = 100 and Trait Wealthy >= 1 and Trait AttunedGovernor = 1 and Trait NaturalCharisma > 2 and RandomPercent < 5` |
-| ending a turn in a settlement | 1% | `Attribute Influence > 4 and HasResource aor_iberian and RemainingMPPercentage = 100 and Trait Wealthy >= 1 and Trait NaturalCharisma > 2 and RandomPercent < 5` |
+| ending a turn in a settlement | 1% | `Attribute Influence > 4 and HasResource aor_iberian and RemainingMPPercentage > 90 and Trait Wealthy >= 1 and Trait AttunedGovernor = 1 and Trait NaturalCharisma > 2 and RandomPercent < 5` |
+| ending a turn in a settlement | 1% | `Attribute Influence > 4 and HasResource aor_iberian and RemainingMPPercentage > 90 and Trait Wealthy >= 1 and Trait NaturalCharisma > 2 and RandomPercent < 5` |
 
 </details>
 
@@ -61,8 +61,8 @@ Acquisition is tied to traits: [Attuned Governor](/Tarnholm/ris-wiki/wiki/traits
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 1% | `Trait NaturalCharisma > 2 and HasResource aor_iberian and RemainingMPPercentage = 100 and Trait Wealthy >= 1 and Trait AttunedGovernor = 1 and Attribute Influence > 3` |
-| ending a turn in a settlement | 1% | `Attribute Influence > 4 and HasResource aor_iberian and RemainingMPPercentage = 100 and Trait Wealthy >= 1 and Trait NaturalCharisma > 2` |
+| ending a turn in a settlement | 1% | `Trait NaturalCharisma > 2 and HasResource aor_iberian and RemainingMPPercentage > 90 and Trait Wealthy >= 1 and Trait AttunedGovernor = 1 and Attribute Influence > 3` |
+| ending a turn in a settlement | 1% | `Attribute Influence > 4 and HasResource aor_iberian and RemainingMPPercentage > 90 and Trait Wealthy >= 1 and Trait NaturalCharisma > 2` |
 
 </details>
 
@@ -81,7 +81,7 @@ Acquisition is tied to traits: [Attuned Governor](/Tarnholm/ris-wiki/wiki/traits
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 1% | `FactionType carthage and IsGeneral and HasResource aor_iberian and RemainingMPPercentage = 100 and Attribute Influence > 2 and RandomPercent < 5` |
+| ending a turn in a settlement | 1% | `FactionType carthage and IsGeneral and HasResource aor_iberian and RemainingMPPercentage > 90 and Attribute Influence > 2 and RandomPercent < 5` |
 
 </details>
 
@@ -109,10 +109,10 @@ Acquisition is tied to the trait: [Welcoming To Foreigners](/Tarnholm/ris-wiki/w
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 2% | `IsGeneral and RemainingMPPercentage = 100 and SettlementBuildingExists >= smiths_workshop and HasResource aor_iberian and not FactionType arverni and not FactionType trinovantes` |
-| ending a turn in a settlement | 1% | `IsGeneral and RemainingMPPercentage = 100 and SettlementBuildingExists >= smiths_workshop and HasResource aor_iberian and Trait Xenophilia >= 1 and not FactionType arverni and not FactionType trinovantes` |
-| ending a turn in a settlement | 2% | `IsGeneral and RemainingMPPercentage = 100 and SettlementBuildingExists >= awesome_temple and HasResource aor_iberian and FactionType arevaci` |
-| ending a turn in a settlement | 2% | `IsGeneral and RemainingMPPercentage = 100 and SettlementBuildingExists >= awesome_temple and HasResource aor_iberian and FactionType arevaci` |
+| ending a turn in a settlement | 2% | `IsGeneral and RemainingMPPercentage > 90 and SettlementBuildingExists >= smiths_workshop and HasResource aor_iberian and not FactionType arverni and not FactionType trinovantes` |
+| ending a turn in a settlement | 1% | `IsGeneral and RemainingMPPercentage > 90 and SettlementBuildingExists >= smiths_workshop and HasResource aor_iberian and Trait Xenophilia >= 1 and not FactionType arverni and not FactionType trinovantes` |
+| ending a turn in a settlement | 2% | `IsGeneral and RemainingMPPercentage > 90 and SettlementBuildingExists >= awesome_temple and HasResource aor_iberian and FactionType arevaci` |
+| ending a turn in a settlement | 2% | `IsGeneral and RemainingMPPercentage > 90 and SettlementBuildingExists >= awesome_temple and HasResource aor_iberian and FactionType arevaci` |
 
 </details>
 
@@ -131,7 +131,7 @@ Acquisition is tied to the trait: [Welcoming To Foreigners](/Tarnholm/ris-wiki/w
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 1% | `FactionType carthage and IsGeneral and HasResource aor_iberian and RemainingMPPercentage = 100 and Attribute Influence > 2 and RandomPercent < 5` |
+| ending a turn in a settlement | 1% | `FactionType carthage and IsGeneral and HasResource aor_iberian and RemainingMPPercentage > 90 and Attribute Influence > 2 and RandomPercent < 5` |
 
 </details>
 
@@ -173,7 +173,7 @@ Acquisition is tied to the trait: NaturalCharisma.
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 1% | `Trait NaturalCharisma >= 3 and HasResource aor_iberian and RemainingMPPercentage = 100 and Attribute Influence > 2 and Attribute Command >= 2 and RandomPercent < 5` |
+| ending a turn in a settlement | 1% | `Trait NaturalCharisma >= 3 and HasResource aor_iberian and RemainingMPPercentage > 90 and Attribute Influence > 2 and Attribute Command >= 2 and RandomPercent < 5` |
 
 </details>
 
@@ -181,7 +181,7 @@ Acquisition is tied to the trait: NaturalCharisma.
 
 ### Iberian Noble Wife
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/iberianwife.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Turdetanian Noble Wife](/Tarnholm/ris-wiki/wiki/ancillaries-t#turdetanian-noble-wife-turdetanian-wife-celt), [Iberian Noble Wife](/Tarnholm/ris-wiki/wiki/ancillaries-i#iberian-noble-wife-iberian-wife), [Iberian Noble Wife](/Tarnholm/ris-wiki/wiki/ancillaries-i#iberian-noble-wife-iberian-wife).
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/iberianwife.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Turdetanian Noble Wife](/Tarnholm/ris-wiki/wiki/ancillaries-t#turdetanian-noble-wife-turdetanian-wife-celt), [Iberian Noble Wife](/Tarnholm/ris-wiki/wiki/ancillaries-i#iberian-noble-wife-iberian-wife), [Turdetanian Noble Wife](/Tarnholm/ris-wiki/wiki/ancillaries-t#turdetanian-noble-wife).
 
 **Effects:** +1 Influence, +1 Law, +1 Fertility
 
@@ -291,7 +291,7 @@ _No trigger in the file grants this — it comes from the campaign script or an 
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 1% | `IsGeneral and RemainingMPPercentage = 100 and SettlementBuildingExists >= governors_palace and SettlementBuildingExists >= brewery` |
+| ending a turn in a settlement | 1% | `IsGeneral and RemainingMPPercentage > 90 and SettlementBuildingExists >= governors_palace and SettlementBuildingExists >= brewery` |
 
 </details>
 
@@ -337,7 +337,7 @@ _No trigger in the file grants this — it comes from the campaign script or an 
 
 ### Illyrian Herbalist
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/older_woman_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Herbalist](/Tarnholm/ris-wiki/wiki/ancillaries-h#herbalist).
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/older_woman_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Herbalist](/Tarnholm/ris-wiki/wiki/ancillaries-h#herbalist-herbalist).
 
 **Effects:** +1 Fertility, +10 Battle Surgery
 
@@ -350,7 +350,7 @@ Acquisition is tied to the trait: [Feeling Poorly](/Tarnholm/ris-wiki/wiki/trait
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 1% | `Trait Hypochondriac >= 1 and RemainingMPPercentage = 100 and IsGeneral and HasResource aor_southern_illyrian` |
+| ending a turn in a settlement | 1% | `Trait Hypochondriac >= 1 and RemainingMPPercentage > 90 and IsGeneral and HasResource aor_southern_illyrian` |
 
 </details>
 
@@ -360,7 +360,7 @@ Acquisition is tied to the trait: [Feeling Poorly](/Tarnholm/ris-wiki/wiki/trait
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/illyrian_bodyguard.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Illyrian Turncoat](/Tarnholm/ris-wiki/wiki/ancillaries-i#illyrian-turncoat).
 
-**Effects:** +2 Personal Security, +2 Bodyguard Valour, +1 Combat vs Illyrian
+**Effects:** +2 Personal Security, +1 Combat vs Illyrian
 
 > Following a less-than-glorious defeat, this Illyrian noble, along with his loyal entourage, decided to switch allegiances to the victorious general, pledging their swords in return for future protection and favour.
 
@@ -463,8 +463,8 @@ Acquisition is tied to the trait: [Apprentice Trader](/Tarnholm/ris-wiki/wiki/tr
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 1% | `RemainingMPPercentage = 100 and Trait GoodTrader >= 2 and HasResource incense` |
-| ending a turn in a settlement | 1% | `RemainingMPPercentage = 100 and SettlementBuildingExists >= incense_1` |
+| ending a turn in a settlement | 1% | `RemainingMPPercentage > 90 and Trait GoodTrader >= 2 and HasResource incense` |
+| ending a turn in a settlement | 1% | `RemainingMPPercentage > 90 and SettlementBuildingExists >= incense_1` |
 
 </details>
 
@@ -493,7 +493,7 @@ _No trigger in the file grants this — it comes from the campaign script or an 
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/melis.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">
 
-**Effects:** +1 Law
+**Effects:** +1 Law, +5 Tax Collection
 
 > This man is one of the most important translators in the service of Carthage. He is in charge of performing crucial functions during negotiations, in hopes of reaching agreements during negotiations with the foreign powers of the Mediterranean basin.
 
@@ -531,7 +531,7 @@ Acquisition is tied to the trait: [Wealthy](/Tarnholm/ris-wiki/wiki/traits-w#wea
 | When | Chance | Conditions |
 |---|---:|---|
 | at the end of the character's turn | 2% | `not EndedInSettlement and RemainingMPPercentage <= 15 and InBarbarianLands and IsGeneral` |
-| ending a turn in a settlement | 1% | `IsGeneral and RemainingMPPercentage = 100 and SettlementBuildingExists >= forum and RandomPercent < 10` |
+| ending a turn in a settlement | 1% | `IsGeneral and RemainingMPPercentage > 90 and SettlementBuildingExists >= forum and RandomPercent < 10` |
 
 </details>
 
@@ -559,10 +559,10 @@ Acquisition is tied to traits: [Engineer](/Tarnholm/ris-wiki/wiki/traits-e#engin
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 2% | `Trait GoodEngineer >= 1 and RemainingMPPercentage = 100 and SettlementBuildingExists >= scriptorium` |
-| ending a turn in a settlement | 2% | `Trait Wealthy >= 1 and RemainingMPPercentage = 100 and SettlementBuildingExists = scriptorium_sp1 and Trait Scholarly >= 2` |
-| ending a turn in a settlement | 2% | `Trait Interested_Sciences >= 2 and RemainingMPPercentage = 100 and SettlementBuildingExists = scriptorium and Trait Scholarly >= 1` |
-| ending a turn in a settlement | 2% | `RemainingMPPercentage = 100 and SettlementBuildingExists = scriptorium_sp1 and Trait GoodEngineer >= 1` |
+| ending a turn in a settlement | 2% | `Trait GoodEngineer >= 1 and RemainingMPPercentage > 90 and SettlementBuildingExists >= scriptorium` |
+| ending a turn in a settlement | 2% | `Trait Wealthy >= 1 and RemainingMPPercentage > 90 and SettlementBuildingExists = scriptorium_sp1 and Trait Scholarly >= 2` |
+| ending a turn in a settlement | 2% | `Trait Interested_Sciences >= 2 and RemainingMPPercentage > 90 and SettlementBuildingExists = scriptorium and Trait Scholarly >= 1` |
+| ending a turn in a settlement | 2% | `RemainingMPPercentage > 90 and SettlementBuildingExists = scriptorium_sp1 and Trait GoodEngineer >= 1` |
 
 </details>
 
@@ -590,7 +590,7 @@ Acquisition is tied to the trait: [Good Scout](/Tarnholm/ris-wiki/wiki/traits-g#
 
 | When | Chance | Conditions |
 |---|---:|---|
-| at the end of the character's turn | 40% | `EndedInSettlement and RemainingMPPercentage = 100 and SettlementBuildingExists >= scriptorium and IsGeneral and I_TurnNumber >=  480 and I_TurnNumber <=  540 and Trait Scout >= 1` |
+| at the end of the character's turn | 40% | `EndedInSettlement and RemainingMPPercentage > 90 and SettlementBuildingExists >= scriptorium and IsGeneral and I_TurnNumber >=  480 and I_TurnNumber <=  540 and Trait Scout >= 1` |
 
 </details>
 
@@ -660,8 +660,8 @@ Acquisition is tied to the trait: [Roman Culture](/Tarnholm/ris-wiki/wiki/traits
 
 | When | Chance | Conditions |
 |---|---:|---|
-| at the end of the character's turn | 20% | `EndedInSettlement and RemainingMPPercentage = 100 and SettlementBuildingExists >= aqueduct and CultureType roman and IsGeneral and I_TurnNumber >=  360 and I_TurnNumber <=  460 and Trait BeingItalic >= 2` |
-| at the end of the character's turn | 20% | `EndedInSettlement and RemainingMPPercentage = 100 and SettlementBuildingExists >= aqueduct and CultureType roman and IsGeneral and I_TurnNumber >=  360 and I_TurnNumber <=  460 and Trait BeingItalic >= 2` |
+| at the end of the character's turn | 20% | `EndedInSettlement and RemainingMPPercentage > 90 and SettlementBuildingExists >= aqueduct and CultureType roman and IsGeneral and I_TurnNumber >=  360 and I_TurnNumber <=  460 and Trait BeingItalic >= 2` |
+| at the end of the character's turn | 20% | `EndedInSettlement and RemainingMPPercentage > 90 and SettlementBuildingExists >= aqueduct and CultureType roman and IsGeneral and I_TurnNumber >=  360 and I_TurnNumber <=  460 and Trait BeingItalic >= 2` |
 
 </details>
 

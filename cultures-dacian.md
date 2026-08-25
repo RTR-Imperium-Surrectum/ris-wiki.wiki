@@ -2,7 +2,7 @@
 
 [← all cultures](/Tarnholm/ris-wiki/wiki/cultures) · [all factions](/Tarnholm/ris-wiki/wiki/factions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-Internal token `dacian`, localised from `DACIAN`. **5** factions · **9** of 1,305 provinces at the campaign start · **18** building levels · **2** units
+Internal token `dacian`, localised from `DACIAN`. **5** factions · **9** of 1,306 provinces at the campaign start · **18** building levels · **2** units
 
 <details>
 <summary>Where these answers come from</summary>
@@ -13,7 +13,7 @@ Internal token `dacian`, localised from `DACIAN`. **5** factions · **9** of 1,3
 
 ## The factions in it
 
-**5** of the 239 factions in descr_sm_factions.txt are Dacian. Between them they hold **9** of the 1,305 settlements the campaign file places — **0.7%** of the map at turn 0.
+**5** of the 239 factions in descr_sm_factions.txt are Dacian. Between them they hold **9** of the 1,306 settlements the campaign file places — **0.7%** of the map at turn 0.
 
 | Faction | Provinces at the start | Default belief |
 |---|---:|---|
@@ -86,7 +86,7 @@ _No government level names this culture. All 4 levels of the 4 government chains
 
 ## What it lets you raise
 
-**2** unit types name this culture in a recruitment gate, out of the 743 distinct units the mod's 29,894 `recruit` lines name. These are the ones open to a Dacian faction *because* it is Dacian — a faction's own roster and the regional units it can raise where it holds the right province are on its own page.
+**2** unit types name this culture in a recruitment gate, out of the 744 distinct units the mod's 29,752 `recruit` lines name. These are the ones open to a Dacian faction *because* it is Dacian — a faction's own roster and the regional units it can raise where it holds the right province are on its own page.
 
 | | Unit | Raised at |
 |:-:|---|---|

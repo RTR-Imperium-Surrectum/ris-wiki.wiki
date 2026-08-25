@@ -2,7 +2,7 @@
 
 [← all beliefs](/Tarnholm/ris-wiki/wiki/religions) · [all cultures](/Tarnholm/ris-wiki/wiki/cultures) · [all regions](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-Internal token `cilician`, in the Anatolian group. **10** of 1,311 regions · named as a people in **12** · **1** faction default to it
+Internal token `cilician`, in the Anatolian group. **11** of 1,312 regions · named as a people in **13** · **1** faction default to it
 
 <details>
 <summary>Where these answers come from</summary>
@@ -13,17 +13,17 @@ descr_beliefs.txt declares the belief, its pip and its localised name. **Where i
 
 ## Where it is on the map
 
-**10** of the 1,311 regions carry a `rel_cilician_…` tag — **0.8%** of the map. What matters is whether it is the **majority** belief in the settlement or a **minority** one. The file records a finer number behind that, and it is not a percentage — the one place it shows is how much `religious_belief` a building generates, which is the table further down.
+**11** of the 1,312 regions carry a `rel_cilician_…` tag — **0.8%** of the map. What matters is whether it is the **majority** belief in the settlement or a **minority** one. The file records a finer number behind that, and it is not a percentage — the one place it shows is how much `religious_belief` a building generates, which is the table further down.
 
 | Strength | Regions | Share of its regions |
 |---|---:|---:|
-| Majority | 9 | 90% |
-| Minority | 1 | 10% |
+| Majority | 10 | 91% |
+| Minority | 1 | 9% |
 
 <details>
-<summary>Majority — 9 regions</summary>
+<summary>Majority — 10 regions</summary>
 
-[Anatolike Tracheiotis](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Tracheiotis) · [Dolicheia](/Tarnholm/ris-wiki/wiki/regions-Dolicheia) · [Hesperos Tracheiotis](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Tracheiotis) · [Issikos Kolpos](/Tarnholm/ris-wiki/wiki/regions-Issikos_Kolpos) · [Kilikia](/Tarnholm/ris-wiki/wiki/regions-Kilikia) · [Mallotis](/Tarnholm/ris-wiki/wiki/regions-Mallotis) · [Notia Tracheiotis](/Tarnholm/ris-wiki/wiki/regions-Notia_Tracheiotis) · [Pyramos](/Tarnholm/ris-wiki/wiki/regions-Pyramos) · [Tracheiotis](/Tarnholm/ris-wiki/wiki/regions-Tracheiotis)
+[Anatolike Tracheiotis](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Tracheiotis) · [Boreia Tracheiotis](/Tarnholm/ris-wiki/wiki/regions-Boreia_Tracheiotis) · [Dolicheia](/Tarnholm/ris-wiki/wiki/regions-Dolicheia) · [Hesperos Tracheiotis](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Tracheiotis) · [Issikos Kolpos](/Tarnholm/ris-wiki/wiki/regions-Issikos_Kolpos) · [Kilikia](/Tarnholm/ris-wiki/wiki/regions-Kilikia) · [Mallotis](/Tarnholm/ris-wiki/wiki/regions-Mallotis) · [Notia Tracheiotis](/Tarnholm/ris-wiki/wiki/regions-Notia_Tracheiotis) · [Pyramos](/Tarnholm/ris-wiki/wiki/regions-Pyramos) · [Tracheiotis](/Tarnholm/ris-wiki/wiki/regions-Tracheiotis)
 
 </details>
 
@@ -36,10 +36,14 @@ descr_beliefs.txt declares the belief, its pip and its localised name. **Where i
 
 ## The people it belongs to
 
-descr_regions.txt names **Cilician** as a people living in **12** regions, 10 of them as the majority. Those shares come from the region's own ancestry field, which sums to 100 — they are a different measurement from the strength tier above and are not comparable with it.
+descr_regions.txt names **Cilician** as a people living in **13** regions, 11 of them as the majority. Those shares come from the region's own ancestry field, which sums to 100 — they are a different measurement from the strength tier above and are not comparable with it.
+
+<details>
+<summary>Where its people live (13)</summary>
 
 | Region | Share |
 |---|---:|
+| [Boreia Tracheiotis](/Tarnholm/ris-wiki/wiki/regions-Boreia_Tracheiotis) | 100% |
 | [Cilicians Region](/Tarnholm/ris-wiki/wiki/regions-Cilicians_Region) | 100% |
 | [Hesperos Tracheiotis](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Tracheiotis) | 95% |
 | [Tracheiotis](/Tarnholm/ris-wiki/wiki/regions-Tracheiotis) | 85% |
@@ -53,11 +57,13 @@ descr_regions.txt names **Cilician** as a people living in **12** regions, 10 of
 | [Mese Kilikia](/Tarnholm/ris-wiki/wiki/regions-Mese_Kilikia) | 10% |
 | [Khalab](/Tarnholm/ris-wiki/wiki/regions-Khalab) | 5% |
 
+</details>
+
 The two vocabularies do not line up exactly. **2** regions name this people but carry no belief tag for it — [Khalab](/Tarnholm/ris-wiki/wiki/regions-Khalab), [Cilicians Region](/Tarnholm/ris-wiki/wiki/regions-Cilicians_Region). **0** carry the tag without naming the people. Which of the two the mod means as authoritative is **not determined**; both are shown.
 
 ## Who follows it
 
-**1** of the 239 factions in descr_sm_factions.txt carry `"default religion": "cilician"`. Between them they hold **0** of the 1,305 settlements the campaign file places.
+**1** of the 239 factions in descr_sm_factions.txt carry `"default religion": "cilician"`. Between them they hold **0** of the 1,306 settlements the campaign file places.
 
 | Faction | Culture | Provinces |
 |---|---|---:|
@@ -107,7 +113,7 @@ Beyond the tier table, **33** further `religious_belief cilician` lines grant it
 ## What it gates
 
 _**Nothing.** No building level and no recruitment line in the mod is conditioned on a belief:
-all 273 building level blocks and all 29,894 `recruit` lines were checked against every
+all 272 building level blocks and all 29,752 `recruit` lines were checked against every
 `rel_<belief>_<tier>` token, and **0** levels and **0** recruit lines came back. A belief is a
 number a settlement carries, not a key that opens anything._
 

@@ -15,12 +15,12 @@
 | Weapon | spear | |
 | Armour | 1 | `█·········` 0% |
 | Defence skill | 21 | `█████·····` 54% |
-| Shield | 4 | `█████·····` 48% |
-| Morale | 7 | `█·········` 12% |
+| Shield | 4 | `█████·····` 49% |
+| Morale | 7 | `█·········` 11% |
 | Discipline | low | |
 | Training | untrained | |
-| Recruitment cost | 1,479 dn | `██········` 15% |
-| Upkeep per turn | 541 dn | `██········` 24% |
+| Recruitment cost | 1,479 dn | `██········` 16% |
+| Upkeep per turn | 541 dn | `███·······` 25% |
 | Turns to recruit | 2 |  |
 
 

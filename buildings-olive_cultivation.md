@@ -117,7 +117,8 @@ _Wording varies by culture: 2 versions of this description exist in the game fil
 
 **What it does**
 
-- +3 farming level
+- +2 farming level
 - +2 trade income
+- +4 taxable income
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

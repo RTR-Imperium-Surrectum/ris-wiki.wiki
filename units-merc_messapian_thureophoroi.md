@@ -4,7 +4,7 @@
 
 <a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_messapian_thureophoroi_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_messapian_thureophoroi.png" alt="Mercenary Messapian Thureophoroi unit card" width="164" align="right"></a>
 
-> **Mercenary.** Hired from a regional pool, not recruited from a building. The mod calls it "Messapian Thureophoroi"; this wiki prefixes "Mercenary" so the roster reads unambiguously.
+> **Mercenary.** Hired from a regional pool, not recruited from a building. The mod already names it as one.
 
 **Class:** spearmen · **Category:** infantry
 
@@ -17,12 +17,12 @@
 | Weapon | spear | |
 | Armour | 8 | `█████·····` 47% |
 | Defence skill | 24 | `███████···` 70% |
-| Shield | 5 | `██████····` 57% |
+| Shield | 5 | `██████····` 58% |
 | Morale | 11 | `████······` 40% |
 | Discipline | normal | |
 | Training | highly_trained | |
 | Recruitment cost | 2,344 dn | `██████····` 64% |
-| Upkeep per turn | 572 dn | `███·······` 34% |
+| Upkeep per turn | 572 dn | `████······` 35% |
 | Turns to recruit | 2 |  |
 
 

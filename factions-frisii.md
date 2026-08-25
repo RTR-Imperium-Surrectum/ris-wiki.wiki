@@ -10,7 +10,7 @@
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/frisii.png" alt="Frisii" width="120" height="120" style="vertical-align:middle">
 
-**[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) · **1** settlement · capital **Frisium** · **1,250** people · **2** characters · **19** faction units · **429** regional
+**[Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/germanic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Germanic](/Tarnholm/ris-wiki/wiki/religions-germanic) · **1** settlement · capital **Frisium** · **2,400** people · **2** characters · **17** faction units · **439** regional
 
 </div>
 
@@ -22,16 +22,16 @@
 
 ## Starting settlements
 
-Frisii begins with **1 settlement** and **1,250** people.
+Frisii begins with **1 settlement** and **2,400** people.
 
 | Settlement | Region | Size | Population | Already built |
 |---|---|---|---:|---|
-| [Frisium](/Tarnholm/ris-wiki/wiki/settlements-Frisium) **(capital)** | [Frisia](/Tarnholm/ris-wiki/wiki/regions-Frisia) | large town | 1,250 | 11 buildings |
+| [Frisium](/Tarnholm/ris-wiki/wiki/settlements-Frisium) **(capital)** | [Frisia](/Tarnholm/ris-wiki/wiki/regions-Frisia) | large town | 2,400 | 10 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Frisium](/Tarnholm/ris-wiki/wiki/settlements-Frisium), in [Frisia](/Tarnholm/ris-wiki/wiki/regions-Frisia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Horse Trainer (Rural)](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Reedland Pasturing (Adaptive husbandry)](/Tarnholm/ris-wiki/wiki/buildings-wetland_pastoralism), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Frisium](/Tarnholm/ris-wiki/wiki/settlements-Frisium), in [Frisia](/Tarnholm/ris-wiki/wiki/regions-Frisia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Seasonal Pasture Rotation (Adaptive husbandry)](/Tarnholm/ris-wiki/wiki/buildings-wetland_pastoralism), [Horse Trainer (Rural)](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer)
 
 </details>
 
@@ -40,41 +40,39 @@ Frisii begins with **1 settlement** and **1,250** people.
 
 | Name | Role | Age |
 |---|---|---:|
-| Bolgios | General | 46 |
-| Catuuolcus | General | 20 |
+| Inguo | General | 46 |
+| Wallia | General | 20 |
 
 ## Units you can recruit
 
-448 unit types are available to Frisii: 19 faction units and 429 regional. The requirement column is what the mod states for the easiest route to that unit.
+456 unit types are available to Frisii: 17 faction units and 439 regional. The requirement column is what the mod states for the easiest route to that unit.
 
 ### Faction units
 
 | Unit | Requires |
 |---|---|
-| [Ambacti](/Tarnholm/ris-wiki/wiki/units-arvernian_ambacti) | Tier 2 Military Industrial Complex |
-| [Celtic Dismounted General](/Tarnholm/ris-wiki/wiki/units-arvernian_champions) | Tier 2 Military Industrial Complex |
-| [Celtic Noble Cavalry](/Tarnholm/ris-wiki/wiki/units-arvernian_noble_cavalry) | Tier 2 Military Industrial Complex |
 | [Ballistas](/Tarnholm/ris-wiki/wiki/units-ballistas) | Government Building · not [Small School (Civic)](/Tarnholm/ris-wiki/wiki/buildings-academic) |
-| [Celtic Spearmen](/Tarnholm/ris-wiki/wiki/units-bellovacian_infantry) | Garrison Building or Tier 1 Military Industrial Complex |
-| [Celtic Archers](/Tarnholm/ris-wiki/wiki/units-celtic_archers) | Garrison Building or Tier 1 Military Industrial Complex |
-| [Celtic Skirmishers](/Tarnholm/ris-wiki/wiki/units-celtic_skirmishers) | Garrison Building or Tier 1 Military Industrial Complex |
-| [Celtic Slingers](/Tarnholm/ris-wiki/wiki/units-celtic_slingers) | Garrison Building or Tier 1 Military Industrial Complex |
-| [Spear Warband](/Tarnholm/ris-wiki/wiki/units-celtic_spearmen) | Garrison Building or Tier 1 Military Industrial Complex |
-| [Sword Warband](/Tarnholm/ris-wiki/wiki/units-celtic_swordsmen) | Garrison Building or Tier 1 Military Industrial Complex |
-| [Celtic Naked Warriors](/Tarnholm/ris-wiki/wiki/units-gaesatae) | Tier 2 Military Industrial Complex |
-| [Celtic Heavy Swordsmen](/Tarnholm/ris-wiki/wiki/units-gallic_ambacti) | Tier 2 Military Industrial Complex |
-| [Celtic Heavy Spearmen](/Tarnholm/ris-wiki/wiki/units-gallic_heavy_spearmen) | Tier 2 Military Industrial Complex |
-| [Celtic Light Cavalry](/Tarnholm/ris-wiki/wiki/units-gallic_light_cavalry) | Garrison Building or Tier 1 Military Industrial Complex |
-| [Celtic General's Bodyguard](/Tarnholm/ris-wiki/wiki/units-gallic_royal_bodyguards) | Tier 2 Military Industrial Complex |
+| [Bodyguard (Angons and Swords)](/Tarnholm/ris-wiki/wiki/units-bodyguard_angon_sword) | Tier 2 Military Industrial Complex · Suebi reforms 2 |
+| [Bodyguard (Frameae and Swords)](/Tarnholm/ris-wiki/wiki/units-bodyguard_frameae_sword) | Tier 2 Military Industrial Complex |
+| [Dismounted Bodyguard (Swords and Angons)](/Tarnholm/ris-wiki/wiki/units-dismounted_bodyguard_angon_sword) | Tier 2 Military Industrial Complex · Suebi reforms 2 |
+| [Flying Warband (Angons and Spears)](/Tarnholm/ris-wiki/wiki/units-flying_warband_angon_spear) | Tier 2 Military Industrial Complex · Suebi reforms 2 |
+| [Freemen](/Tarnholm/ris-wiki/wiki/units-freemen) | Garrison Building or Tier 1 Military Industrial Complex |
+| [Freemen Cavalry](/Tarnholm/ris-wiki/wiki/units-freemen_cavalry) | Tier 2 Military Industrial Complex |
+| [Freemen Hundred](/Tarnholm/ris-wiki/wiki/units-freemen_hundred) | Garrison Building or Tier 1 Military Industrial Complex |
+| [Freemen Vanguard](/Tarnholm/ris-wiki/wiki/units-freemen_vanguard) | Garrison Building or Tier 1 Military Industrial Complex |
 | [Large Lithoboloi](/Tarnholm/ris-wiki/wiki/units-large_lithoboloi) | Government Building · not [Small School (Civic)](/Tarnholm/ris-wiki/wiki/buildings-academic) |
 | [Lithoboloi](/Tarnholm/ris-wiki/wiki/units-lithoboloi) | Government Building · not [Small School (Civic)](/Tarnholm/ris-wiki/wiki/buildings-academic) |
-| [Celtic Swordsmen](/Tarnholm/ris-wiki/wiki/units-scordiscian_infantry) | Tier 2 Military Industrial Complex |
-| [Celtic Cavalry](/Tarnholm/ris-wiki/wiki/units-treverian_noble_cavalry) | Tier 2 Military Industrial Complex |
+| [Mounted Warband (Frameae)](/Tarnholm/ris-wiki/wiki/units-mounted_warband_frameae) | Tier 2 Military Industrial Complex · Suebi reforms 1 |
+| [Mounted Warband (Angons and Swords)](/Tarnholm/ris-wiki/wiki/units-mounter_warband_angon_sword) | Tier 2 Military Industrial Complex · Suebi reforms 2 |
+| [Outsider Skirmish Rabble](/Tarnholm/ris-wiki/wiki/units-outsider_skirmisher_rabble) | Garrison Building or Tier 1 Military Industrial Complex |
+| [Outsider Slinger Rabble](/Tarnholm/ris-wiki/wiki/units-outsider_slinger_rabble) | Garrison Building or Tier 1 Military Industrial Complex · Suebi reforms 1 |
+| [Warband (Angons and Swords)](/Tarnholm/ris-wiki/wiki/units-warband_angon_sword) | Tier 2 Military Industrial Complex · Suebi reforms 2 |
+| [Warband (Frameae)](/Tarnholm/ris-wiki/wiki/units-warband_frameae) | Tier 2 Military Industrial Complex · Suebi reforms 1 |
 
 ### Regional units (AOR)
 
 <details>
-<summary><strong>Show all 429 regional units</strong></summary>
+<summary><strong>Show all 439 regional units</strong></summary>
 
 | Unit | Requires |
 |---|---|
@@ -117,6 +115,7 @@ Frisii begins with **1 settlement** and **1,250** people.
 | [Armenian Thureophoroi](/Tarnholm/ris-wiki/wiki/units-armenian_thureophoroi) | Tier 2 Military Industrial Complex · Armenian area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built |
 | [Arvernian Elite Skirmisher](/Tarnholm/ris-wiki/wiki/units-arvernian_elite_skirmishers) | Tier 2 Military Industrial Complex · Arvernian area of recruitment · Dependency only \| Tier 1 Colony not built |
 | [Arvernian Heavy Spearmen](/Tarnholm/ris-wiki/wiki/units-arvernian_heavy_spearmen) | Tier 2 Military Industrial Complex · Arvernian area of recruitment · Dependency only \| Tier 1 Colony not built |
+| [Celtic Noble Cavalry](/Tarnholm/ris-wiki/wiki/units-arvernian_noble_cavalry) | Tier 2 Military Industrial Complex · Gallic area of recruitment · not Aeduian area of recruitment · Dependency only \| Tier 1 Colony not built |
 | [Asascenian Cavalry](/Tarnholm/ris-wiki/wiki/units-asascenian_cavalry) | Tier 2 Military Industrial Complex · Asascenian area of recruitment · Dependency only \| Tier 1 Colony not built |
 | [Asian Light Spearmen](/Tarnholm/ris-wiki/wiki/units-asian_light_spearmen) | Garrison Building or Tier 1 Military Industrial Complex · Asian area of recruitment · not Cilician area of recruitment · not Isaurian area of recruitment · not Median area of recruitment · not Persian area of recruitment · not Phrygian area of recruitment · not Greco bactrian area of recruitment · not Paphlagonian area of recruitment · not Greek area of recruitment · not Armenian area of recruitment · not Judaean area of recruitment · not Cappadocian area of recruitment · Any Government \| Tier 2 Colony not built |
 | [Asian Skirmishers](/Tarnholm/ris-wiki/wiki/units-asian_skirmishers) | Garrison Building or Tier 1 Military Industrial Complex · Asian area of recruitment · not Isaurian area of recruitment · not Persian area of recruitment · not Phrygian area of recruitment · not Greco bactrian area of recruitment · not Greek area of recruitment · not Cilician area of recruitment · not Cappadocian area of recruitment · Any Government \| Tier 2 Colony not built |
@@ -136,6 +135,7 @@ Frisii begins with **1 settlement** and **1,250** people.
 | [Bastarnian Swordsmen](/Tarnholm/ris-wiki/wiki/units-bastarnian_swordsmen) | Tier 2 Military Industrial Complex · Bastarnian area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built |
 | [Belgic Champions](/Tarnholm/ris-wiki/wiki/units-belgic_champions) | Tier 2 Military Industrial Complex · Belgic area of recruitment · Dependency only \| Tier 1 Colony not built |
 | [Belgic Infantry](/Tarnholm/ris-wiki/wiki/units-belgic_infantry) | Garrison Building or Tier 1 Military Industrial Complex · Belgic area of recruitment · Any Government \| Tier 2 Colony not built |
+| [Celtic Spearmen](/Tarnholm/ris-wiki/wiki/units-bellovacian_infantry) | Garrison Building or Tier 1 Military Industrial Complex · Gallic area of recruitment or Galatian area of recruitment or Belgic area of recruitment · Any Government \| Tier 2 Colony not built |
 | [Bessian Swordsmen](/Tarnholm/ris-wiki/wiki/units-bessian_swordsmen) | Garrison Building or Tier 1 Military Industrial Complex · Bessian area of recruitment · Any Government \| Tier 2 Colony not built |
 | [Bithynian Cavalry](/Tarnholm/ris-wiki/wiki/units-bithynian_cavalry) | Tier 2 Military Industrial Complex · Bithynian area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built |
 | [Bithynian Epibatai](/Tarnholm/ris-wiki/wiki/units-bithynian_epibatai) | Trade Port · Reforms 2 · Bithynian area of recruitment · not Phrygian area of recruitment · Any Government \| Tier 2 Colony not built |
@@ -174,6 +174,10 @@ Frisii begins with **1 settlement** and **1,250** people.
 | [Cappadocian Thureophoroi](/Tarnholm/ris-wiki/wiki/units-cappadocian_thureophoroi) | Tier 2 Military Industrial Complex · Reforms · Cappadocian area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built |
 | [Caucasian Hillmen](/Tarnholm/ris-wiki/wiki/units-caucasian_hillmen) | Garrison Building or Tier 1 Military Industrial Complex · Caucasian area of recruitment · Any Government \| Tier 2 Colony not built |
 | [Caucasian Slingers](/Tarnholm/ris-wiki/wiki/units-caucasian_slingers) | Garrison Building or Tier 1 Military Industrial Complex · Caucasian area of recruitment · Any Government \| Tier 2 Colony not built |
+| [Celtic Skirmishers](/Tarnholm/ris-wiki/wiki/units-celtic_skirmishers) | Garrison Building or Tier 1 Military Industrial Complex · Gallic area of recruitment · not Boian area of recruitment · Any Government \| Tier 2 Colony not built |
+| [Celtic Slingers](/Tarnholm/ris-wiki/wiki/units-celtic_slingers) | Garrison Building or Tier 1 Military Industrial Complex · Gallic area of recruitment · Any Government \| Tier 2 Colony not built |
+| [Spear Warband](/Tarnholm/ris-wiki/wiki/units-celtic_spearmen) | Garrison Building or Tier 1 Military Industrial Complex · Gallic area of recruitment · not Belgic area of recruitment · not Sugambrian area of recruitment · Any Government \| Tier 2 Colony not built |
+| [Sword Warband](/Tarnholm/ris-wiki/wiki/units-celtic_swordsmen) | Garrison Building or Tier 1 Military Industrial Complex · Gallic area of recruitment · Any Government \| Tier 2 Colony not built |
 | [Chattian Freemen](/Tarnholm/ris-wiki/wiki/units-chattian_freemen) | Garrison Building or Tier 1 Military Industrial Complex · Chattian area of recruitment · Any Government \| Tier 2 Colony not built |
 | [Chaucian Fardimen](/Tarnholm/ris-wiki/wiki/units-chaucian_fardimen) | Garrison Building or Tier 1 Military Industrial Complex · Chaucian area of recruitment · Any Government \| Tier 2 Colony not built |
 | [Chersonesian Hoplites](/Tarnholm/ris-wiki/wiki/units-chersonesian_hoplites) | Garrison Building or Tier 1 Military Industrial Complex · Chersonesian area of recruitment · Any Government \| Tier 2 Colony not built |
@@ -229,6 +233,8 @@ Frisii begins with **1 settlement** and **1,250** people.
 | [Galatian Swordsmen](/Tarnholm/ris-wiki/wiki/units-galatian_swordsmen) | Garrison Building or Tier 1 Military Industrial Complex · Galatian area of recruitment · Any Government \| Tier 2 Colony not built |
 | [Galatian Warband](/Tarnholm/ris-wiki/wiki/units-galatian_warbands) | Garrison Building or Tier 1 Military Industrial Complex · Galatian area of recruitment · Any Government \| Tier 2 Colony not built |
 | [Galato-Thracian Warband](/Tarnholm/ris-wiki/wiki/units-galato_thracian_warband) | Garrison Building or Tier 1 Military Industrial Complex · Galato-thracian area of recruitment · Any Government \| Tier 2 Colony not built |
+| [Celtic Heavy Swordsmen](/Tarnholm/ris-wiki/wiki/units-gallic_ambacti) | Tier 2 Military Industrial Complex · Gallic area of recruitment · not Allobrogian area of recruitment · not Belgic area of recruitment · not Salluvian area of recruitment · not Volcaean area of recruitment · Dependency only \| Tier 1 Colony not built |
+| [Celtic Light Cavalry](/Tarnholm/ris-wiki/wiki/units-gallic_light_cavalry) | Garrison Building or Tier 1 Military Industrial Complex · Gallic area of recruitment or Galatian area of recruitment or Belgic area of recruitment · not Aeduian area of recruitment · Any Government \| Tier 2 Colony not built |
 | [Gautic Freemen](/Tarnholm/ris-wiki/wiki/units-gautic_freemen) | Tier 2 Military Industrial Complex · Gothonic area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built |
 | [Getic Archers](/Tarnholm/ris-wiki/wiki/units-getic_archers) | Garrison Building or Tier 1 Military Industrial Complex · Getic area of recruitment · not Galatian area of recruitment · Any Government \| Tier 2 Colony not built |
 | [Getic Heavy Infantry](/Tarnholm/ris-wiki/wiki/units-getic_heavy_infantry) | Tier 2 Military Industrial Complex · Getic area of recruitment · not Tylisian area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built |
@@ -441,6 +447,7 @@ Frisii begins with **1 settlement** and **1,250** people.
 | [Samnite Thureophoroi](/Tarnholm/ris-wiki/wiki/units-samnite_thureophoroi) | Tier 2 Military Industrial Complex · Samnite area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built |
 | [Sardinian Archers](/Tarnholm/ris-wiki/wiki/units-sardinian_archers) | Tier 2 Military Industrial Complex · Sardinian area of recruitment · Dependency only \| Tier 1 Colony not built |
 | [Steppe Archers](/Tarnholm/ris-wiki/wiki/units-sarmatian_archers) | Garrison Building or Tier 1 Military Industrial Complex · Scythian area of recruitment · Any Government \| Tier 2 Colony not built |
+| [Celtic Swordsmen](/Tarnholm/ris-wiki/wiki/units-scordiscian_infantry) | Tier 2 Military Industrial Complex · Gallic area of recruitment or Galatian area of recruitment or Belgic area of recruitment · not Scordiscian area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built |
 | [Scordiscian Noble Cavalry](/Tarnholm/ris-wiki/wiki/units-scordiscian_noble_cavalry) | Tier 2 Military Industrial Complex · Scordiscian area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built |
 | [Scythian Archers](/Tarnholm/ris-wiki/wiki/units-scythian_archers) | Tier 2 Military Industrial Complex · Scythian area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built |
 | [Steppe Axemen](/Tarnholm/ris-wiki/wiki/units-scythian_axemen) | Garrison Building or Tier 1 Military Industrial Complex · Scythian area of recruitment · Any Government \| Tier 2 Colony not built |
@@ -494,6 +501,7 @@ Frisii begins with **1 settlement** and **1,250** people.
 | [Thureophoroi Cavalry](/Tarnholm/ris-wiki/wiki/units-thureophoroi_cavalry) | Garrison Building or Tier 1 Military Industrial Complex · Reforms · Greek area of recruitment · not Tarentine area of recruitment · not Cypriot area of recruitment · Any Government \| Tier 2 Colony not built |
 | [Thynoi Clubmen](/Tarnholm/ris-wiki/wiki/units-thynoi_clubmen) | Garrison Building or Tier 1 Military Industrial Complex · Thynian area of recruitment · Any Government \| Tier 2 Colony not built |
 | [Towered Forest Elephants](/Tarnholm/ris-wiki/wiki/units-towered_forest_elephants) | Tier 2 Military Industrial Complex · Elephants · not Indian area of recruitment · not Greco bactrian area of recruitment · not Seleucid · not Babylonian area of recruitment · not Syrian area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built |
+| [Celtic Cavalry](/Tarnholm/ris-wiki/wiki/units-treverian_noble_cavalry) | Tier 2 Military Industrial Complex · Gallic area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built |
 | [Umbrian Heavy Cavalry](/Tarnholm/ris-wiki/wiki/units-umbrian_heavy_cavalry) | Tier 3 Military Industrial Complex · Umbrian area of recruitment · Requires horses resource, if not available locally you can build Fine Horse Exports to supply it · Dependency only \| Tier 1 Colony not built |
 | [Umbrian Heavy Spearmen](/Tarnholm/ris-wiki/wiki/units-umbrian_heavy_spearmen) | Tier 2 Military Industrial Complex · Umbrian area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built |
 | [Umbrian Hoplites](/Tarnholm/ris-wiki/wiki/units-umbrian_hoplites) | Tier 3 Military Industrial Complex · Umbrian area of recruitment · Dependency only \| Tier 1 Colony not built |

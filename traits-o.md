@@ -142,15 +142,7 @@ Appears on family members — generals, governors, leaders · pulls against [Ex 
 
 > This man holds the office of Pontifex Maximvs, "Great Bridge-Builder". He is the chief religious officer of the state, and most senior of all Rome's priests. His primary duty is to maintain the pax deorvm, or "peace of the Gods". Historically, the position was an invention of the early Republic, assuming the duties the King once held as "Rex Sacorvm, or King of all things Sacred. In a typically Roman solution, the new rulers of the Senate simply created a position that was superior to the Rex Sacorvm. He was called Pontifex Maximvs, and he was elected like any other office. He supervised all the various members of the priestly colleges, pontifices, augurs, fetials, and other minor priests, and was also responsible for the Vestal Virgins. His home was at the Domus Publicvs, a state-owned mansion, which he shared with the Vestals. His official headquarters, though, was the small temple of the Regia within the Forvm Romanvm.
 
-<details>
-<summary>How it is gained — 2 triggers, on taking office</summary>
-
-| When | Points | Chance | Conditions |
-|---|---|---:|---|
-| on taking office | +1 | 100% | `HasOffice PontifexMaximus and Trait PontifexMaximus = 0` |
-| on taking office | +2 | 100% | `HasOffice PontifexMaximus and Trait notPontifexMaximus >= 1` |
-
-</details>
+_No trigger in the file grants this trait. It comes from the campaign script, from birth, or from inheritance — the trait file itself does not say which._
 
 ---
 
@@ -160,7 +152,7 @@ Appears on family members — generals, governors, leaders · pulls against [Str
 
 **Effects:** +1 Influence, +1 Management
 
-> The Oikonomos was the assistant of the Strategos in the Antigonid, Seleucid, Ptolemaic kingdom, and probably also in Pergamon, Bactria and Kyrene. It would have the same function as Hipparchos in the Leagues.
+> The Oikonomos is the assistant of the Strategos in the Antigonid, Seleucid, Ptolemaic kingdom, and probably also in Pergamon, Bactria and Kyrene. It has the same function as Hipparchos in the Leagues.
 
 <details>
 <summary>Cultures that never receive it (17)</summary>
@@ -531,7 +523,7 @@ Appears on family members — generals, governors, leaders · **4** levels · pu
 </details>
 
 <details>
-<summary>How it is gained — 6 triggers, at the end of the character's turn</summary>
+<summary>How it is gained — 7 triggers, at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -541,6 +533,7 @@ Appears on family members — generals, governors, leaders · **4** levels · pu
 | at the end of the character's turn | +1 | 5% | `not IsFactionLeader and FactionLeaderTrait Just > 1 and Trait Just > 1 and Trait LoyaltyLevel > 4 and Trait Approval_Good < 4` |
 | at the end of the character's turn | +1 | 5% | `not IsFactionLeader and FactionLeaderTrait Generous > 1 and Trait Generous > 1 and Trait Approval_Good < 4` |
 | at the end of the character's turn | +1 | 10% | `FactionLeaderTrait Leader_Rating > 2 and FactionLeaderTrait KindRuler > 1 and Trait KindRuler > 1 and Trait Approval_Good < 4` |
+| at the end of the character's turn | +1 | 100% | `IsGeneral and FactionLeaderTrait Artemis_Patron > 0` |
 
 </details>
 
@@ -644,13 +637,30 @@ Appears on family members — generals, governors, leaders · pulls against [Lea
 
 ---
 
-### Optimas
+### Optimate Sympathiser
 
-Appears on family members — generals, governors, leaders · pulls against [Popularis](/Tarnholm/ris-wiki/wiki/traits-p#popularis) · never on 21 of the cultures.
+Appears on family members — generals, governors, leaders · **4** levels · pulls against [Popularis Sympathiser](/Tarnholm/ris-wiki/wiki/traits-p#popularis-sympathiser) · cannot fall back below level 3 · never on 21 of the cultures.
 
-**Effects:** no stat effects
+| Level | At points | Effects |
+|---|---:|---|
+| **Optimate Sympathiser** | 2 | no stat effects |
+| **Optimate** | 5 | no stat effects |
+| **Staunch Optimate** | 9 | +1 Influence, -1 Local Popularity |
+| **Diehard Optimate** | 14 | +2 Influence, -2 Local Popularity |
 
-> This man is a "good man", one of the boni, who wants the stable and responsible Senate to retain or increase its power, at the expense of the fickle, selfish mob of the popular assemblies. Power should be kept in the hands of the best members of a society, not its lowest and basest. Those with the proper breeding, whose families possess generations of experience with rule, are best suited to govern, not upstart novi homines, plebeians, and provincials.
+<details>
+<summary>What the game says at each level</summary>
+
+**Optimate Sympathiser** — This man looks favourably on the old families and the authority of the Senate. He has said little on the matter in public, but in private conversation he speaks approvingly of tradition, of restraint, and of the wisdom of one's elders and betters.
+
+**Optimate** — This man is a "good man", one of the boni, who wants the stable and responsible Senate to retain or increase its power, at the expense of the fickle, selfish mob of the popular assemblies. Power should be kept in the hands of the best members of a society, not its lowest and basest. Those with the proper breeding, whose families possess generations of experience with rule, are best suited to govern, not upstart novi homines, plebeians, and provincials.
+
+**Staunch Optimate** — This man is a "good man", a committed defender of the established order, who wants the stable and responsible Senate to retain or increase its power, at the expense of the fickle, selfish mob of the popular assemblies. Power should be kept in the hands of the best members of a society, not its lowest and basest. Those with the proper breeding, whose families possess generations of experience with rule, are best suited to govern, not upstart novi homines, plebeians, and provincials.
+
+**Diehard Optimate** — This man is a "good man", a committed defender of the established order, who wants the stable and responsible Senate to retain or increase its power, at the expense of the fickle, selfish mob of the popular assemblies. Power should be kept in the hands of the best members of a society, not its lowest and basest. Those with the proper breeding, whose families possess generations of experience with rule, are best suited to govern, not upstart novi homines, plebeians, and provincials.
+
+
+</details>
 
 <details>
 <summary>Cultures that never receive it (21)</summary>
@@ -660,12 +670,67 @@ Appears on family members — generals, governors, leaders · pulls against [Pop
 </details>
 
 <details>
-<summary>How it is gained — 2 triggers, at the end of the character's turn</summary>
+<summary>How it is gained — 57 triggers, at the end of the character's turn, on coming of age, when offered for marriage, when offered for adoption</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
 | at the end of the character's turn | +1 | 15% | `Trait Patrician > 0 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 ) and Trait Selflessness < 4 and Trait Popularis < 1 and Trait Optimate < 1` |
-| at the end of the character's turn | +1 | 15% | `Trait Xenophobia > 0 and Attribute Influence > 4 and Trait Optimate < 1 and Trait Popularis < 1 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
+| at the end of the character's turn | +1 | 15% | `Trait Xenophobia > 0 and Attribute Influence > 4 and Trait Optimate < 4 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
+| on coming of age | +2 | 50% | `Trait Optimate < 1 and Trait Popularis < 1 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
+| when offered for marriage | +2 | 50% | `Trait Optimate < 1 and Trait Popularis < 1 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
+| when offered for adoption | +2 | 50% | `Trait Optimate < 1 and Trait Popularis < 1 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
+| lesser general offered for adoption | +2 | 50% | `Trait Optimate < 1 and Trait Popularis < 1 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
+| when a building completes in the governed city | +2 | 100% | `SettlementBuildingFinished = gov3 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 ) and Trait Popularis < 3` |
+| when a building completes in the governed city | +1 | 25% | `SettlementBuildingFinished = gov3 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 ) and Trait Popularis < 3` |
+| when a building completes in the governed city | +1 | 100% | `SettlementBuildingFinished = gov1 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 ) and Trait Popularis < 3` |
+| when a building completes in the governed city | +1 | 25% | `SettlementBuildingFinished = gov1 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 ) and Trait Popularis < 3` |
+| when a building completes in the governed city | +1 | 100% | `SettlementBuildingFinished = treasury and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 ) and Trait Popularis < 3` |
+| when a building completes in the governed city | +1 | 25% | `SettlementBuildingFinished = treasury and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 ) and Trait Popularis < 3` |
+| when a building completes in the governed city | +2 | 100% | `SettlementBuildingFinished = imperial_treasury and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 ) and Trait Popularis < 3` |
+| when a building completes in the governed city | +1 | 25% | `SettlementBuildingFinished = imperial_treasury and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 ) and Trait Popularis < 3` |
+| when a building completes in the governed city | +2 | 100% | `SettlementBuildingFinished = slave_trader and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 ) and Trait Popularis < 3` |
+| when a building completes in the governed city | +2 | 100% | `SettlementBuildingFinished = slave_supply and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 ) and Trait Popularis < 3` |
+| when a building completes in the governed city | +1 | 25% | `SettlementBuildingFinished = slave_supply and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 ) and Trait Popularis < 3` |
+| when a building completes in the governed city | +2 | 100% | `SettlementBuildingFinished = farms+3 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 ) and Trait Popularis < 3` |
+| when a building completes in the governed city | +1 | 25% | `SettlementBuildingFinished = farms+3 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 ) and Trait Popularis < 3` |
+| when a building completes in the governed city | +2 | 100% | `SettlementBuildingFinished = farms+4 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 ) and Trait Popularis < 3` |
+| when a building completes in the governed city | +1 | 25% | `SettlementBuildingFinished = farms+4 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 ) and Trait Popularis < 3` |
+| when a building completes in the governed city | +2 | 100% | `SettlementBuildingFinished = silk_supply and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
+| when a building completes in the governed city | +1 | 25% | `SettlementBuildingFinished = silk_supply and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
+| when a building completes in the governed city | +2 | 100% | `SettlementBuildingFinished = incense_supply and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
+| when a building completes in the governed city | +1 | 25% | `SettlementBuildingFinished = incense_supply and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
+| when a building completes in the governed city | +1 | 100% | `SettlementBuildingFinished = amber_supply and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
+| when a building completes in the governed city | +1 | 25% | `SettlementBuildingFinished = amber_supply and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
+| when a building completes in the governed city | +1 | 100% | `SettlementBuildingFinished = perfumes_supply and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
+| when a building completes in the governed city | +1 | 25% | `SettlementBuildingFinished = perfumes_supply and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
+| when a building completes in the governed city | +1 | 100% | `SettlementBuildingFinished = spices_supply and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
+| when a building completes in the governed city | +1 | 25% | `SettlementBuildingFinished = spices_supply and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
+| when a building completes in the governed city | +1 | 100% | `SettlementBuildingFinished = jewelry_supply and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
+| when a building completes in the governed city | +1 | 25% | `SettlementBuildingFinished = jewelry_supply and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
+| when a building completes in the governed city | +1 | 100% | `SettlementBuildingFinished = marble_supply and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
+| when a building completes in the governed city | +1 | 25% | `SettlementBuildingFinished = marble_supply and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
+| when a building completes in the governed city | +1 | 100% | `SettlementBuildingFinished = purple_dye_supply and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
+| when a building completes in the governed city | +1 | 25% | `SettlementBuildingFinished = purple_dye_supply and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
+| when a building completes in the governed city | +1 | 100% | `SettlementBuildingFinished = ivory_3 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
+| when a building completes in the governed city | +1 | 25% | `SettlementBuildingFinished = ivory_3 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
+| when a building completes in the governed city | +1 | 40% | `SettlementBuildingFinished >= temple and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
+| when a building completes in the governed city | +1 | 40% | `SettlementBuildingFinished = centralized_mint and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
+| when a building completes in the governed city | +2 | 50% | `SettlementBuildingFinished = royal_mint and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
+| when a building completes in the governed city | +1 | 50% | `SettlementBuildingFinished = mic_3 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
+| when a building completes in the governed city | +2 | 60% | `SettlementBuildingFinished = mic_4 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
+| when a building completes in the governed city | +1 | 40% | `SettlementBuildingFinished >= garrison and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
+| when a building completes in the governed city | +2 | 50% | `SettlementBuildingFinished = garrison+2 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
+| when a building completes in the governed city | +1 | 25% | `SettlementBuildingFinished >= stone_wall and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
+| when a building completes in the governed city | +1 | 30% | `SettlementBuildingFinished >= magistrate_court and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
+| when a building completes in the governed city | +1 | 30% | `SettlementBuildingFinished >= proconsuls_palace and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
+| when a building completes in the governed city | +1 | 100% | `SettlementBuildingFinished = imperial_palace and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
+| when a building completes in the governed city | +1 | 25% | `SettlementBuildingFinished = imperial_palace and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
+| ending a turn in a settlement | +1 | 10% | `GovernorLoyaltyLevel < loyalty_content and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
+| at the end of the character's turn | +1 | 70% | `FatherTrait Optimate > 0 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 ) and Trait Popularis = 0 and Trait Optimate = 0` |
+| at the end of the character's turn | +2 | 15% | `FatherTrait Popularis > 2 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 ) and Trait Popularis = 0 and Trait Optimate = 0` |
+| at the end of the character's turn | +1 | 5% | `FactionLeaderTrait Optimate > 1 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 ) and Trait Popularis < 2` |
+| when a building completes in the governed city | +1 | 60% | `SettlementBuildingFinished >= slave_trader and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 ) and Trait Optimate > 2` |
+| when a building completes in the governed city | +1 | 40% | `SettlementBuildingFinished = pantheon and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 ) and Trait Optimate > 2` |
 
 </details>
 

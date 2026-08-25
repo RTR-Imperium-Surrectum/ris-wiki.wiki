@@ -10,7 +10,7 @@
 |---|---|
 | Subtype | **Ordinary trade good** — no special engine handling; it works through trade and through what the mod conditions on it. |
 | Tier | **2** |
-| Trade value | **0** |
+| Trade value | **1** |
 | Groups | _none declared_ |
 
 ## What it does
@@ -157,9 +157,9 @@ The mod calls this good `pitch` internally; that is the word the conditions on t
 | [Rauracia-Latobrigia](/Tarnholm/ris-wiki/wiki/regions-Rauracia-Latobrigia) | 1 | [Helvetii](/Tarnholm/ris-wiki/wiki/factions-helvetii) |
 | [Rhegion](/Tarnholm/ris-wiki/wiki/regions-Rhegion) | 1 | Rebels |
 | [Rhodos](/Tarnholm/ris-wiki/wiki/regions-Rhodos) | 1 | [Rhodes](/Tarnholm/ris-wiki/wiki/factions-rhodes) |
-| [Ssirwakh](/Tarnholm/ris-wiki/wiki/regions-Ssirwakh) | 1 | [Saba](/Tarnholm/ris-wiki/wiki/factions-saba) |
 | [Sudenia](/Tarnholm/ris-wiki/wiki/regions-Sudenia) | 1 | Rebels |
 | [Sugambria](/Tarnholm/ris-wiki/wiki/regions-Sugambria) | 1 | [Sugambri](/Tarnholm/ris-wiki/wiki/factions-sugambri) |
+| [Swirwakh](/Tarnholm/ris-wiki/wiki/regions-Swirwakh) | 1 | [Saba](/Tarnholm/ris-wiki/wiki/factions-saba) |
 | [Tauriscia Occidentalis](/Tarnholm/ris-wiki/wiki/regions-Tauriscia_Occidentalis) | 1 | [Taurisci](/Tarnholm/ris-wiki/wiki/factions-taurisci) |
 | [Tibarenia](/Tarnholm/ris-wiki/wiki/regions-Tibarenia) | 1 | Rebels |
 | [Varinia](/Tarnholm/ris-wiki/wiki/regions-Varinia) | 1 | Rebels |

@@ -33,7 +33,9 @@ Wetland pastoralism is available here because this is a wetlands region.
 
 Note on the effects
 
-Some levels of this building chain might have both positive and negative growth modifiers on the same building, this is due to a modding limitation. In these cases, all effects apply. So if it says +3 growth and -0.5 growth, your total growth is +2.5. Tip: put any building in the building queue (and only that one) and look at the 'Settlement income' and 'Settlement details' tabs to see its complete effects highlighted in green and red.
+Some levels of this building chain might have both positive and negative growth modifiers on the same building, this is due to a modding limitation. In these cases, all effects apply. So if it says +3 growth and -0.5 growth, your total growth is +2.5.
+
+Tip: put any building in the building queue (and only that one) and look at the 'Settlement income' and 'Settlement details' tabs to see its complete effects highlighted in green and red.
 
 | | |
 |---|---|
@@ -44,14 +46,11 @@ Some levels of this building chain might have both positive and negative growth 
 
 **What it does**
 
-- -1 population growth _(player only)_
-
 <details>
-<summary>Show 4 effects that apply only in the circumstances shown</summary>
+<summary>Show 3 effects that apply only in the circumstances shown</summary>
 
-- +2 farming level — only when `not resource livestock and not resource fish`
-- +3 farming level — only when `resource livestock or resource fish`
-- -1 population growth — only when `not is_player and building_present_min_level wetland_pastoralism reed_harvesting`
+- +1 farming level — only when `not resource livestock and not resource fish`
+- +2 farming level — only when `resource livestock or resource fish`
 - +1 trade income — only when `marsh_trade_animals`
 
 </details>
@@ -70,7 +69,9 @@ Wetland pastoralism is available here because this is a wetlands region.
 
 Note on the effects
 
-Some levels of this building chain might have both positive and negative growth modifiers on the same building, this is due to a modding limitation. In these cases, all effects apply. So if it says +3 growth and -0.5 growth, your total growth is +2.5. Tip: put any building in the building queue (and only that one) and look at the 'Settlement income' and 'Settlement details' tabs to see its complete effects highlighted in green and red.
+Some levels of this building chain might have both positive and negative growth modifiers on the same building, this is due to a modding limitation. In these cases, all effects apply. So if it says +3 growth and -0.5 growth, your total growth is +2.5.
+
+Tip: put any building in the building queue (and only that one) and look at the 'Settlement income' and 'Settlement details' tabs to see its complete effects highlighted in green and red.
 
 | | |
 |---|---|
@@ -81,14 +82,14 @@ Some levels of this building chain might have both positive and negative growth 
 
 **What it does**
 
-- -2 population growth _(player only)_
+- -1 population growth _(player only)_
 
 <details>
 <summary>Show 6 effects that apply only in the circumstances shown</summary>
 
-- +4 farming level — only when `not resource livestock and not resource fish`
-- +5 farming level — only when `resource livestock or resource fish`
-- -2 population growth — only when `not is_player and building_present_min_level wetland_pastoralism seasonal_pastures`
+- +3 farming level — only when `not resource livestock and not resource fish`
+- +4 farming level — only when `resource livestock or resource fish`
+- -1 population growth — only when `not is_player and building_present_min_level wetland_pastoralism seasonal_pastures`
 - +1 trade income — only when `salt_building_supply and not marsh_trade_animals`
 - +1 trade income — only when `not salt_building_supply and marsh_trade_animals`
 - +2 trade income — only when `salt_building_supply and marsh_trade_animals`
@@ -109,7 +110,9 @@ Wetland pastoralism is available here because this is a wetlands region.
 
 Note on the effects
 
-Some levels of this building chain might have both positive and negative growth modifiers on the same building, this is due to a modding limitation. In these cases, all effects apply. So if it says +3 growth and -0.5 growth, your total growth is +2.5. Tip: put any building in the building queue (and only that one) and look at the 'Settlement income' and 'Settlement details' tabs to see its complete effects highlighted in green and red.
+Some levels of this building chain might have both positive and negative growth modifiers on the same building, this is due to a modding limitation. In these cases, all effects apply. So if it says +3 growth and -0.5 growth, your total growth is +2.5.
+
+Tip: put any building in the building queue (and only that one) and look at the 'Settlement income' and 'Settlement details' tabs to see its complete effects highlighted in green and red.
 
 | | |
 |---|---|
@@ -119,14 +122,14 @@ Some levels of this building chain might have both positive and negative growth 
 
 **What it does**
 
-- -5 population growth _(player only)_
+- -1 population growth _(player only)_
 
 <details>
 <summary>Show 6 effects that apply only in the circumstances shown</summary>
 
-- +7 farming level — only when `not resource livestock and not resource fish`
-- +8 farming level — only when `resource livestock or resource fish`
-- -5 population growth — only when `not is_player and building_present_min_level wetland_pastoralism managed_marshlands`
+- +4 farming level — only when `not resource livestock and not resource fish`
+- +5 farming level — only when `resource livestock or resource fish`
+- -1 population growth — only when `not is_player and building_present_min_level wetland_pastoralism managed_marshlands`
 - +1 trade income — only when `salt_building_supply and not marsh_trade_animals`
 - +1 trade income — only when `not salt_building_supply and marsh_trade_animals`
 - +2 trade income — only when `salt_building_supply and marsh_trade_animals`

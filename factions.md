@@ -19,9 +19,9 @@ holds a settlement. It does not count regional units, which are gated on holding
 province rather than on being anyone in particular: every faction has between 424 and 443 of
 those, so the number tells you nothing about the faction. Each faction's page lists its own.
 
-**Jump to:** [Gallic](#gallic-44-factions-43-hold-territory-at-the-start) 44 · [Greek](#greek-37-factions-34-hold-territory-at-the-start) 37 · [Germanic](#germanic-15-factions-14-hold-territory-at-the-start) 15 · [Celtiberian](#celtiberian-11-factions-11-hold-territory-at-the-start) 11 · [Roman](#roman-11-factions-10-hold-territory-at-the-start) 11 · [Scythian](#scythian-11-factions-10-hold-territory-at-the-start) 11 · [Arab](#arab-10-factions-10-hold-territory-at-the-start) 10 · [Brittonic](#brittonic-10-factions-10-hold-territory-at-the-start) 10 · [Iberian](#iberian-10-factions-10-hold-territory-at-the-start) 10 · [Caucasian](#caucasian-9-factions-8-hold-territory-at-the-start) 9 · [Illyrian](#illyrian-9-factions-9-hold-territory-at-the-start) 9 · [Thracian](#thracian-9-factions-9-hold-territory-at-the-start) 9 · [Iranian](#iranian-7-factions-6-hold-territory-at-the-start) 7 · [Libyan](#libyan-7-factions-6-hold-territory-at-the-start) 7 · [Anatolian](#anatolian-5-factions-2-hold-territory-at-the-start) 5 · [Dacian](#dacian-5-factions-5-hold-territory-at-the-start) 5 · [Eastern Hellenistic](#eastern-hellenistic-5-factions-4-hold-territory-at-the-start) 5 · [Phoenician](#phoenician-5-factions-5-hold-territory-at-the-start) 5 · [Western Hellenistic](#western-hellenistic-4-factions-4-hold-territory-at-the-start) 4 · [Ethiopian](#ethiopian-3-factions-3-hold-territory-at-the-start) 3 · [Indian](#indian-2-factions-2-hold-territory-at-the-start) 2 · [Egyptian](#egyptian-1-faction-0-hold-territory-at-the-start) 1
+**Jump to:** [Gallic](#gallic-43-factions-42-hold-territory-at-the-start) 43 · [Greek](#greek-37-factions-34-hold-territory-at-the-start) 37 · [Germanic](#germanic-16-factions-15-hold-territory-at-the-start) 16 · [Celtiberian](#celtiberian-11-factions-11-hold-territory-at-the-start) 11 · [Roman](#roman-11-factions-10-hold-territory-at-the-start) 11 · [Scythian](#scythian-11-factions-10-hold-territory-at-the-start) 11 · [Arab](#arab-10-factions-10-hold-territory-at-the-start) 10 · [Brittonic](#brittonic-10-factions-10-hold-territory-at-the-start) 10 · [Iberian](#iberian-10-factions-10-hold-territory-at-the-start) 10 · [Caucasian](#caucasian-9-factions-8-hold-territory-at-the-start) 9 · [Illyrian](#illyrian-9-factions-9-hold-territory-at-the-start) 9 · [Thracian](#thracian-9-factions-9-hold-territory-at-the-start) 9 · [Iranian](#iranian-7-factions-6-hold-territory-at-the-start) 7 · [Libyan](#libyan-7-factions-6-hold-territory-at-the-start) 7 · [Anatolian](#anatolian-5-factions-2-hold-territory-at-the-start) 5 · [Dacian](#dacian-5-factions-5-hold-territory-at-the-start) 5 · [Eastern Hellenistic](#eastern-hellenistic-5-factions-4-hold-territory-at-the-start) 5 · [Phoenician](#phoenician-5-factions-5-hold-territory-at-the-start) 5 · [Western Hellenistic](#western-hellenistic-4-factions-4-hold-territory-at-the-start) 4 · [Ethiopian](#ethiopian-3-factions-3-hold-territory-at-the-start) 3 · [Indian](#indian-2-factions-2-hold-territory-at-the-start) 2 · [Egyptian](#egyptian-1-faction-0-hold-territory-at-the-start) 1
 
-### Gallic · 44 factions · 43 hold territory at the start
+### Gallic · 43 factions · 42 hold territory at the start
 
 [What being Gallic decides](/Tarnholm/ris-wiki/wiki/cultures-barbarian)
 
@@ -61,7 +61,6 @@ those, so the number tells you nothing about the faction. Each faction's page li
 | [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/breuni.png" alt="" width="24" height="24" style="vertical-align:middle"> Breuni](/Tarnholm/ris-wiki/wiki/factions-breuni) | 1 | 2 | 18 |
 | [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/cadurci.png" alt="" width="24" height="24" style="vertical-align:middle"> Cadurci](/Tarnholm/ris-wiki/wiki/factions-cadurci) | 1 | 2 | 18 |
 | [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/corsi.png" alt="" width="24" height="24" style="vertical-align:middle"> Corsi](/Tarnholm/ris-wiki/wiki/factions-corsi) | 1 | 2 | 18 |
-| [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/frisii.png" alt="" width="24" height="24" style="vertical-align:middle"> Frisii](/Tarnholm/ris-wiki/wiki/factions-frisii) | 1 | 2 | 19 |
 | [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/ingauni.png" alt="" width="24" height="24" style="vertical-align:middle"> Ingauni](/Tarnholm/ris-wiki/wiki/factions-ingauni) | 1 | 2 | 19 |
 | [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/nervii.png" alt="" width="24" height="24" style="vertical-align:middle"> Nervii](/Tarnholm/ris-wiki/wiki/factions-nervii) | 1 | 2 | 20 |
 | [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/osismii.png" alt="" width="24" height="24" style="vertical-align:middle"> Osismii](/Tarnholm/ris-wiki/wiki/factions-osismii) | 1 | 2 | 19 |
@@ -116,24 +115,25 @@ those, so the number tells you nothing about the faction. Each faction's page li
 | [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/miletus.png" alt="" width="24" height="24" style="vertical-align:middle"> Miletus](/Tarnholm/ris-wiki/wiki/factions-miletus) | 0 | 0 | 16 |
 | [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/thessaly.png" alt="" width="24" height="24" style="vertical-align:middle"> Thessalian League](/Tarnholm/ris-wiki/wiki/factions-thessaly) | 0 | 0 | 16 |
 
-### Germanic · 15 factions · 14 hold territory at the start
+### Germanic · 16 factions · 15 hold territory at the start
 
 [What being Germanic decides](/Tarnholm/ris-wiki/wiki/cultures-germanic)
 
 | Faction | Provinces | Characters | Units |
 |---|---:|---:|---:|
 | [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/lugii.png" alt="" width="24" height="24" style="vertical-align:middle"> Lugii](/Tarnholm/ris-wiki/wiki/factions-lugii) | 5 | 3 | 18 |
+| [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/chatti.png" alt="" width="24" height="24" style="vertical-align:middle"> Chatti](/Tarnholm/ris-wiki/wiki/factions-chatti) | 3 | 3 | 17 |
 | [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/gauts.png" alt="" width="24" height="24" style="vertical-align:middle"> Gauts](/Tarnholm/ris-wiki/wiki/factions-gauts) | 3 | 2 | 17 |
-| [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/chatti.png" alt="" width="24" height="24" style="vertical-align:middle"> Chatti](/Tarnholm/ris-wiki/wiki/factions-chatti) | 2 | 3 | 17 |
 | [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/chauci.png" alt="" width="24" height="24" style="vertical-align:middle"> Chauci](/Tarnholm/ris-wiki/wiki/factions-chauci) | 2 | 2 | 17 |
 | [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/bastarnae.png" alt="" width="24" height="24" style="vertical-align:middle"> Bastarnae](/Tarnholm/ris-wiki/wiki/factions-bastarnae) | 1 | 2 | 18 |
 | [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/cherusci.png" alt="" width="24" height="24" style="vertical-align:middle"> Cherusci](/Tarnholm/ris-wiki/wiki/factions-cherusci) | 1 | 2 | 17 |
 | [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/cimbri.png" alt="" width="24" height="24" style="vertical-align:middle"> Cimbri](/Tarnholm/ris-wiki/wiki/factions-cimbri) | 1 | 3 | 16 |
+| [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/frisii.png" alt="" width="24" height="24" style="vertical-align:middle"> Frisii](/Tarnholm/ris-wiki/wiki/factions-frisii) | 1 | 2 | 17 |
 | [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/hermunduri.png" alt="" width="24" height="24" style="vertical-align:middle"> Hermunduri](/Tarnholm/ris-wiki/wiki/factions-hermunduri) | 1 | 2 | 17 |
 | [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/langobardi.png" alt="" width="24" height="24" style="vertical-align:middle"> Langobardi](/Tarnholm/ris-wiki/wiki/factions-langobardi) | 1 | 2 | 17 |
 | [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/marcomanni.png" alt="" width="24" height="24" style="vertical-align:middle"> Marcomanni](/Tarnholm/ris-wiki/wiki/factions-marcomanni) | 1 | 2 | 17 |
 | [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/quadi.png" alt="" width="24" height="24" style="vertical-align:middle"> Quadi](/Tarnholm/ris-wiki/wiki/factions-quadi) | 1 | 2 | 17 |
-| [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/suebi.png" alt="" width="24" height="24" style="vertical-align:middle"> Suebi](/Tarnholm/ris-wiki/wiki/factions-suebi) | 1 | 3 | 17 |
+| [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/suebi.png" alt="" width="24" height="24" style="vertical-align:middle"> Semnones](/Tarnholm/ris-wiki/wiki/factions-suebi) | 1 | 3 | 17 |
 | [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/sugambri.png" alt="" width="24" height="24" style="vertical-align:middle"> Sugambri](/Tarnholm/ris-wiki/wiki/factions-sugambri) | 1 | 2 | 18 |
 | [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/venedae.png" alt="" width="24" height="24" style="vertical-align:middle"> Venedae](/Tarnholm/ris-wiki/wiki/factions-venedae) | 1 | 2 | 4 |
 | [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/germanics.png" alt="" width="24" height="24" style="vertical-align:middle"> Germanics](/Tarnholm/ris-wiki/wiki/factions-germanics) | 0 | 0 | 3 |
@@ -162,7 +162,7 @@ those, so the number tells you nothing about the faction. Each faction's page li
 
 | Faction | Provinces | Characters | Units |
 |---|---:|---:|---:|
-| [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/romans_julii.png" alt="" width="24" height="24" style="vertical-align:middle"> Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii) | 26 | 30 | 25 |
+| [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/romans_julii.png" alt="" width="24" height="24" style="vertical-align:middle"> Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii) | 26 | 30 | 24 |
 | [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/bruttians.png" alt="" width="24" height="24" style="vertical-align:middle"> Bruttians](/Tarnholm/ris-wiki/wiki/factions-bruttians) | 2 | 2 | 12 |
 | [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/lucanians.png" alt="" width="24" height="24" style="vertical-align:middle"> Lucanians](/Tarnholm/ris-wiki/wiki/factions-lucanians) | 2 | 2 | 13 |
 | [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/messapians.png" alt="" width="24" height="24" style="vertical-align:middle"> Messapians](/Tarnholm/ris-wiki/wiki/factions-messapians) | 2 | 2 | 12 |
@@ -181,7 +181,7 @@ those, so the number tells you nothing about the faction. Each faction's page li
 | Faction | Provinces | Characters | Units |
 |---|---:|---:|---:|
 | [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/chorasmia.png" alt="" width="24" height="24" style="vertical-align:middle"> Chorasmia](/Tarnholm/ris-wiki/wiki/factions-chorasmia) | 4 | 2 | 10 |
-| [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/royal_scythians.png" alt="" width="24" height="24" style="vertical-align:middle"> Royal Scythians](/Tarnholm/ris-wiki/wiki/factions-royal_scythians) | 4 | 2 | 12 |
+| [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/royal_scythians.png" alt="" width="24" height="24" style="vertical-align:middle"> Royal Scythians](/Tarnholm/ris-wiki/wiki/factions-royal_scythians) | 4 | 2 | 11 |
 | [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/aorsi.png" alt="" width="24" height="24" style="vertical-align:middle"> Aorsi](/Tarnholm/ris-wiki/wiki/factions-aorsi) | 2 | 2 | 12 |
 | [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/royal_sarmatians.png" alt="" width="24" height="24" style="vertical-align:middle"> Royal Sarmatians](/Tarnholm/ris-wiki/wiki/factions-royal_sarmatians) | 2 | 2 | 12 |
 | [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/saka.png" alt="" width="24" height="24" style="vertical-align:middle"> Saka](/Tarnholm/ris-wiki/wiki/factions-saka) | 2 | 4 | 10 |

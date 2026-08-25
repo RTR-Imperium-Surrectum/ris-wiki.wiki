@@ -87,7 +87,7 @@ _No trigger in the file grants this trait. It comes from the campaign script, fr
 
 Appears on every character, agents included · never on 17 of the cultures.
 
-**Effects:** no stat effects
+**Effects:** +5 Trading
 
 > The self-proclaimed "voice of reason" in Carthaginian politics! They are staunch defenders of the old ways, vouching for a cautious expansion around Africa, naval superiority, and centralized Carthaginian authority. The landed aristocrats tend to side with them versus the Barcids, preferring to concentrate on their African holdings. This man would desire to appease or even ally with northern states, in order to focus on expanding in Africa.
 
@@ -231,11 +231,11 @@ Appears on family members — generals, governors, leaders · **3** levels · pu
 <details>
 <summary>What the game says at each level</summary>
 
-**Hasta Pura** — This man has been awarded the Hasta Pura, a spear, possibly with a silver shaft, but without the iron tip for use in combat. This is a decoration for merit, but can also be rewarded to a soldier for the first time that he conquers in battle. Later it came to be awarded to soldiers who have struck down an enemy in a sally or skirmish.
+**Hasta Pura** — This man has been awarded the Hasta Pura, a spear, possibly with a silver shaft, but without the iron tip for use in combat. This is a decoration for merit, but can also be rewarded to a soldier for the first time that he conquers in battle.
 
-**Second Hastae Purae** — This man has been awarded the Hasta Pura, a spear, possibly with a silver shaft, but without the iron tip for use in combat. This is a decoration for merit, but can also be rewarded to a soldier for the first time that he conquers in battle. Later it came to be awarded to soldiers who have struck down an enemy in a sally or skirmish.
+**Second Hastae Purae** — This man has been awarded the Hasta Pura, a spear, possibly with a silver shaft, but without the iron tip for use in combat. This is a decoration for merit, but can also be rewarded to a soldier for the first time that he conquers in battle.
 
-**Third Hastae Purae** — This man has been awarded the Hasta Pura, a spear, possibly with a silver shaft, but without the iron tip for use in combat. This is a decoration for merit, but can also be rewarded to a soldier for the first time that he conquers in battle. Later it came to be awarded to soldiers who have struck down an enemy in a sally or skirmish.
+**Third Hastae Purae** — This man has been awarded the Hasta Pura, a spear, possibly with a silver shaft, but without the iron tip for use in combat. This is a decoration for merit, but can also be rewarded to a soldier for the first time that he conquers in battle.
 
 
 </details>
@@ -1371,7 +1371,7 @@ Appears on family members — generals, governors, leaders.
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| after a battle | +1 | 20% | `IsGeneral and Trait Hostages_Ransomed < 1 and ( Trait Selflessness > 2 or Trait Generous > 0 or Trait LenientJustice > 0 or Trait Upright > 0 or Trait Prim > 0 or Trait Just > 0 ) and WonBattle and CharacterIsLocal` |
+| after a battle | +1 | 15% | `IsGeneral and Trait Hostages_Ransomed < 1 and ( Trait Selflessness > 2 or Trait Generous > 0 or Trait LenientJustice > 0 or Trait Upright > 0 or Trait Prim > 0 or Trait Just > 0 ) and WonBattle and not GeneralFoughtFacti…` |
 | character selected | loses1 | 100% | `Trait Hostages_Ransomed = 1` |
 
 </details>

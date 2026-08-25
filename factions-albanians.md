@@ -10,7 +10,7 @@
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/albanians.png" alt="Albanians" width="120" height="120" style="vertical-align:middle">
 
-**[Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/armenian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Armenian](/Tarnholm/ris-wiki/wiki/religions-armenian) · **2** settlements · capital **Chabala** · **3,300** people · **2** characters · **17** faction units · **429** regional
+**[Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/caucasian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Caucasian](/Tarnholm/ris-wiki/wiki/religions-caucasian) · **2** settlements · capital **Chabala** · **4,300** people · **2** characters · **17** faction units · **429** regional
 
 </div>
 
@@ -22,19 +22,19 @@
 
 ## Starting settlements
 
-Albanians begins with **2 settlements** and **3,300** people.
+Albanians begins with **2 settlements** and **4,300** people.
 
 | Settlement | Region | Size | Population | Already built |
 |---|---|---|---:|---|
-| [Chabala](/Tarnholm/ris-wiki/wiki/settlements-Chabala) **(capital)** | [Albania](/Tarnholm/ris-wiki/wiki/regions-Albania) | large town | 1,800 | 10 buildings |
-| [Chadacha](/Tarnholm/ris-wiki/wiki/settlements-Chadacha) | [Anatolike Albania](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Albania) | town | 1,500 | 4 buildings |
+| [Chabala](/Tarnholm/ris-wiki/wiki/settlements-Chabala) **(capital)** | [Albania](/Tarnholm/ris-wiki/wiki/regions-Albania) | large town | 2,300 | 11 buildings |
+| [Chadacha](/Tarnholm/ris-wiki/wiki/settlements-Chadacha) | [Anatolike Albania](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Albania) | town | 2,000 | 5 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Chabala](/Tarnholm/ris-wiki/wiki/settlements-Chabala), in [Albania](/Tarnholm/ris-wiki/wiki/regions-Albania)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Horse Trainer (Rural)](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Chabala](/Tarnholm/ris-wiki/wiki/settlements-Chabala), in [Albania](/Tarnholm/ris-wiki/wiki/regions-Albania)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Contour Furrows (Crops)](/Tarnholm/ris-wiki/wiki/buildings-rainfed_farming), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Horse Trainer (Rural)](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer)
 
-**[Chadacha](/Tarnholm/ris-wiki/wiki/settlements-Chadacha), in [Anatolike Albania](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Albania)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings)
+**[Chadacha](/Tarnholm/ris-wiki/wiki/settlements-Chadacha), in [Anatolike Albania](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Albania)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings)
 
 </details>
 

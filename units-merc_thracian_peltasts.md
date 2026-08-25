@@ -12,26 +12,26 @@
 
 | | | Rank in roster |
 |---|---:|---|
-| Attack | 10 | `███·······` 27% |
+| Attack | 10 | `███·······` 28% |
 | Charge bonus | 3 | `██········` 16% |
 | Weapon | spear | |
 | Armour | 2 | `█·········` 13% |
-| Defence skill | 10 | `█·········` 4% |
+| Defence skill | 10 | `█·········` 5% |
 | Shield | 3 | `████······` 37% |
 | Morale | 6 | `█·········` 6% |
 | Discipline | low | |
 | Training | untrained | |
-| Recruitment cost | 1,712 dn | `███·······` 33% |
-| Upkeep per turn | 418 dn | `█·········` 13% |
+| Recruitment cost | 1,542 dn | `██········` 21% |
+| Upkeep per turn | 376 dn | `█·········` 13% |
 | Turns to recruit | 2 |  |
 
 
-**In battle:** Can swim · Can hide in long grass · Very good stamina
+**In battle:** Can hide in long grass · Very good stamina
 
 <details>
-<summary>The full attribute list, as the unit file writes it (6)</summary>
+<summary>The full attribute list, as the unit file writes it (5)</summary>
 
-`sea_faring`, `can_swim`, `hide_forest`, `hide_long_grass`, `mercenary_unit`, `very_hardy`
+`sea_faring`, `hide_forest`, `hide_long_grass`, `mercenary_unit`, `very_hardy`
 
 The names above are the game's own wording for these flags. A flag the mod's text never
 puts into words is left as the file writes it rather than given a meaning it never states.
@@ -41,18 +41,18 @@ puts into words is left as the file writes it rather than given a meaning it nev
 ## Where to hire it
 
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
-offered by **10 pools** covering **77 regions**, at **2,826–3,165 dn** to hire and **0–1 experience**.
+offered by **10 pools** covering **78 regions**, at **2,826–3,165 dn** to hire and **0–1 experience**.
 
 At least one of those pools sells to **any faction** that has an army in range — no faction restriction.
 
 Some pools additionally restrict it to [Bosporans](/Tarnholm/ris-wiki/wiki/factions-bosporan) · [Syracuse](/Tarnholm/ris-wiki/wiki/factions-syracuse).
 
 <details>
-<summary>The 77 regions where this unit appears in a mercenary pool</summary>
+<summary>The 78 regions where this unit appears in a mercenary pool</summary>
 
-[Agriania](/Tarnholm/ris-wiki/wiki/regions-Agriania) · [Aigyssia](/Tarnholm/ris-wiki/wiki/regions-Aigyssia) · [Anatolike Tracheiotis](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Tracheiotis) · [Ano Troias](/Tarnholm/ris-wiki/wiki/regions-Ano_Troias) · [Antheia](/Tarnholm/ris-wiki/wiki/regions-Antheia) · [Arktonnesos](/Tarnholm/ris-wiki/wiki/regions-Arktonnesos) · [Artakia](/Tarnholm/ris-wiki/wiki/regions-Artakia) · [Astia](/Tarnholm/ris-wiki/wiki/regions-Astia) · [Attike](/Tarnholm/ris-wiki/wiki/regions-Attike) · [Axios](/Tarnholm/ris-wiki/wiki/regions-Axios) · [Bessike](/Tarnholm/ris-wiki/wiki/regions-Bessike) · [Bithynia](/Tarnholm/ris-wiki/wiki/regions-Bithynia) · [Bosporos](/Tarnholm/ris-wiki/wiki/regions-Bosporos) · [Brenaia](/Tarnholm/ris-wiki/wiki/regions-Brenaia) · [Briantike-Korpilike](/Tarnholm/ris-wiki/wiki/regions-Briantike-Korpilike) · [Chalkedonia](/Tarnholm/ris-wiki/wiki/regions-Chalkedonia) · [Datos](/Tarnholm/ris-wiki/wiki/regions-Datos) · [Denthelentike](/Tarnholm/ris-wiki/wiki/regions-Denthelentike) · [Deuriopos-Pelagonia](/Tarnholm/ris-wiki/wiki/regions-Deuriopos-Pelagonia) · [Diotike](/Tarnholm/ris-wiki/wiki/regions-Diotike) · [Dirphysia](/Tarnholm/ris-wiki/wiki/regions-Dirphysia) · [Edonis](/Tarnholm/ris-wiki/wiki/regions-Edonis) · [Elaiousa](/Tarnholm/ris-wiki/wiki/regions-Elaiousa) · [Erigonia](/Tarnholm/ris-wiki/wiki/regions-Erigonia) · [Euboia](/Tarnholm/ris-wiki/wiki/regions-Euboia) · [Eumolpia](/Tarnholm/ris-wiki/wiki/regions-Eumolpia) · [Halmyris](/Tarnholm/ris-wiki/wiki/regions-Halmyris) · [Hebros](/Tarnholm/ris-wiki/wiki/regions-Hebros) · [Hellenike Bistonia](/Tarnholm/ris-wiki/wiki/regions-Hellenike_Bistonia) · [Hellenike Mariandynia](/Tarnholm/ris-wiki/wiki/regions-Hellenike_Mariandynia) · [Hesperos Tracheiotis](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Tracheiotis) · [Hesperos Triballia](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Triballia) · [Histiaia](/Tarnholm/ris-wiki/wiki/regions-Histiaia) · [Hypios](/Tarnholm/ris-wiki/wiki/regions-Hypios) · [Kabylia](/Tarnholm/ris-wiki/wiki/regions-Kabylia) · [Kaikia](/Tarnholm/ris-wiki/wiki/regions-Kaikia) · [Kainia](/Tarnholm/ris-wiki/wiki/regions-Kainia) · [Kallatia](/Tarnholm/ris-wiki/wiki/regions-Kallatia) · [Kardia](/Tarnholm/ris-wiki/wiki/regions-Kardia) · [Kephallenia](/Tarnholm/ris-wiki/wiki/regions-Kephallenia)
+[Agriania](/Tarnholm/ris-wiki/wiki/regions-Agriania) · [Aigyssia](/Tarnholm/ris-wiki/wiki/regions-Aigyssia) · [Anatolike Tracheiotis](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Tracheiotis) · [Ano Troias](/Tarnholm/ris-wiki/wiki/regions-Ano_Troias) · [Antheia](/Tarnholm/ris-wiki/wiki/regions-Antheia) · [Arktonnesos](/Tarnholm/ris-wiki/wiki/regions-Arktonnesos) · [Artakia](/Tarnholm/ris-wiki/wiki/regions-Artakia) · [Astia](/Tarnholm/ris-wiki/wiki/regions-Astia) · [Attike](/Tarnholm/ris-wiki/wiki/regions-Attike) · [Axios](/Tarnholm/ris-wiki/wiki/regions-Axios) · [Bessike](/Tarnholm/ris-wiki/wiki/regions-Bessike) · [Bithynia](/Tarnholm/ris-wiki/wiki/regions-Bithynia) · [Boreia Tracheiotis](/Tarnholm/ris-wiki/wiki/regions-Boreia_Tracheiotis) · [Bosporos](/Tarnholm/ris-wiki/wiki/regions-Bosporos) · [Brenaia](/Tarnholm/ris-wiki/wiki/regions-Brenaia) · [Briantike-Korpilike](/Tarnholm/ris-wiki/wiki/regions-Briantike-Korpilike) · [Chalkedonia](/Tarnholm/ris-wiki/wiki/regions-Chalkedonia) · [Datos](/Tarnholm/ris-wiki/wiki/regions-Datos) · [Denthelentike](/Tarnholm/ris-wiki/wiki/regions-Denthelentike) · [Deuriopos-Pelagonia](/Tarnholm/ris-wiki/wiki/regions-Deuriopos-Pelagonia) · [Diotike](/Tarnholm/ris-wiki/wiki/regions-Diotike) · [Dirphysia](/Tarnholm/ris-wiki/wiki/regions-Dirphysia) · [Edonis](/Tarnholm/ris-wiki/wiki/regions-Edonis) · [Elaiousa](/Tarnholm/ris-wiki/wiki/regions-Elaiousa) · [Erigonia](/Tarnholm/ris-wiki/wiki/regions-Erigonia) · [Euboia](/Tarnholm/ris-wiki/wiki/regions-Euboia) · [Eumolpia](/Tarnholm/ris-wiki/wiki/regions-Eumolpia) · [Halmyris](/Tarnholm/ris-wiki/wiki/regions-Halmyris) · [Hebros](/Tarnholm/ris-wiki/wiki/regions-Hebros) · [Hellenike Bistonia](/Tarnholm/ris-wiki/wiki/regions-Hellenike_Bistonia) · [Hellenike Mariandynia](/Tarnholm/ris-wiki/wiki/regions-Hellenike_Mariandynia) · [Hesperos Tracheiotis](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Tracheiotis) · [Hesperos Triballia](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Triballia) · [Histiaia](/Tarnholm/ris-wiki/wiki/regions-Histiaia) · [Hypios](/Tarnholm/ris-wiki/wiki/regions-Hypios) · [Kabylia](/Tarnholm/ris-wiki/wiki/regions-Kabylia) · [Kaikia](/Tarnholm/ris-wiki/wiki/regions-Kaikia) · [Kainia](/Tarnholm/ris-wiki/wiki/regions-Kainia) · [Kallatia](/Tarnholm/ris-wiki/wiki/regions-Kallatia) · [Kardia](/Tarnholm/ris-wiki/wiki/regions-Kardia)
 
-_…and 37 more._
+_…and 38 more._
 
 </details>
 

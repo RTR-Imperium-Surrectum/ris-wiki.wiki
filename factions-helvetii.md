@@ -10,7 +10,7 @@
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/helvetii.png" alt="Helvetii" width="120" height="120" style="vertical-align:middle">
 
-**[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) · **3** settlements · capital **Helvetium** · **5,200** people · **2** characters · **19** faction units · **429** regional
+**[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) · **3** settlements · capital **Helvetium** · **6,100** people · **2** characters · **19** faction units · **429** regional
 
 </div>
 
@@ -22,22 +22,22 @@
 
 ## Starting settlements
 
-Helvetii begins with **3 settlements** and **5,200** people.
+Helvetii begins with **3 settlements** and **6,100** people.
 
 | Settlement | Region | Size | Population | Already built |
 |---|---|---|---:|---|
-| [Helvetium](/Tarnholm/ris-wiki/wiki/settlements-Helvetium) **(capital)** | [Helvetia Vetus](/Tarnholm/ris-wiki/wiki/regions-Helvetia_Vetus) | large town | 2,200 | 11 buildings |
-| [Riusiava](/Tarnholm/ris-wiki/wiki/settlements-Riusiava) | [Rauracia-Latobrigia](/Tarnholm/ris-wiki/wiki/regions-Rauracia-Latobrigia) | town | 1,500 | 4 buildings |
-| [Alcimoennis](/Tarnholm/ris-wiki/wiki/settlements-Alcimoennis) | [Tulingia-Verbigenia](/Tarnholm/ris-wiki/wiki/regions-Tulingia-Verbigenia) | town | 1,500 | 4 buildings |
+| [Helvetium](/Tarnholm/ris-wiki/wiki/settlements-Helvetium) **(capital)** | [Helvetia Vetus](/Tarnholm/ris-wiki/wiki/regions-Helvetia_Vetus) | large town | 2,300 | 11 buildings |
+| [Riusiava](/Tarnholm/ris-wiki/wiki/settlements-Riusiava) | [Rauracia-Latobrigia](/Tarnholm/ris-wiki/wiki/regions-Rauracia-Latobrigia) | town | 1,800 | 4 buildings |
+| [Alcimoennis](/Tarnholm/ris-wiki/wiki/settlements-Alcimoennis) | [Tulingia-Verbigenia](/Tarnholm/ris-wiki/wiki/regions-Tulingia-Verbigenia) | town | 2,000 | 5 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Helvetium](/Tarnholm/ris-wiki/wiki/settlements-Helvetium), in [Helvetia Vetus](/Tarnholm/ris-wiki/wiki/regions-Helvetia_Vetus)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), [Mast Pasturing (Adaptive husbandry)](/Tarnholm/ris-wiki/wiki/buildings-forest_pastoralism), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Lumber Camp (Rural)](/Tarnholm/ris-wiki/wiki/buildings-timber_industry), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Helvetium](/Tarnholm/ris-wiki/wiki/settlements-Helvetium), in [Helvetia Vetus](/Tarnholm/ris-wiki/wiki/regions-Helvetia_Vetus)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), [Mast Pasturing (Adaptive husbandry)](/Tarnholm/ris-wiki/wiki/buildings-forest_pastoralism), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Lumber Camp (Rural)](/Tarnholm/ris-wiki/wiki/buildings-timber_industry)
 
 **[Riusiava](/Tarnholm/ris-wiki/wiki/settlements-Riusiava), in [Rauracia-Latobrigia](/Tarnholm/ris-wiki/wiki/regions-Rauracia-Latobrigia)** — [Small Colony](/Tarnholm/ris-wiki/wiki/buildings-colony), [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Direct Rule, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region)
 
-**[Alcimoennis](/Tarnholm/ris-wiki/wiki/settlements-Alcimoennis), in [Tulingia-Verbigenia](/Tarnholm/ris-wiki/wiki/regions-Tulingia-Verbigenia)** — [Small Colony](/Tarnholm/ris-wiki/wiki/buildings-colony), [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Direct Rule, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region)
+**[Alcimoennis](/Tarnholm/ris-wiki/wiki/settlements-Alcimoennis), in [Tulingia-Verbigenia](/Tarnholm/ris-wiki/wiki/regions-Tulingia-Verbigenia)** — [Small Colony](/Tarnholm/ris-wiki/wiki/buildings-colony), [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Direct Rule, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Hunting Grounds (Rural)](/Tarnholm/ris-wiki/wiki/buildings-hunters)
 
 </details>
 

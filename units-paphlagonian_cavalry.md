@@ -4,32 +4,32 @@
 
 <a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/paphlagonian_cavalry_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/paphlagonian_cavalry.png" alt="Paphlagonian Skirmisher Cavalry unit card" width="164" align="right"></a>
 
-**Class:** missile · **Category:** cavalry
+**Class:** light · **Category:** cavalry
 
 ## Stats
 
 | | | Rank in roster |
 |---|---:|---|
-| Attack | 10 | `███·······` 27% |
+| Attack | 12 | `██████····` 55% |
 | Charge bonus | 22 | `████████··` 77% |
 | Weapon | spear | |
 | Armour | 2 | `█·········` 13% |
-| Defence skill | 15 | `██········` 24% |
+| Defence skill | 18 | `████······` 38% |
 | Shield | 2 | `███·······` 26% |
 | Morale | 11 | `████······` 40% |
 | Discipline | normal | |
 | Training | highly_trained | |
-| Recruitment cost | 1,650 dn | `███·······` 28% |
-| Upkeep per turn | 664 dn | `██████····` 58% |
+| Recruitment cost | 1,792 dn | `████······` 39% |
+| Upkeep per turn | 721 dn | `███████···` 70% |
 | Turns to recruit | 2 |  |
 
 
-**In battle:** Can form Cantabrian circle · Very good stamina
+**In battle:** Very good stamina
 
 <details>
-<summary>The full attribute list, as the unit file writes it (4)</summary>
+<summary>The full attribute list, as the unit file writes it (3)</summary>
 
-`sea_faring`, `hide_forest`, `cantabrian_circle`, `very_hardy`
+`sea_faring`, `hide_forest`, `very_hardy`
 
 The names above are the game's own wording for these flags. A flag the mod's text never
 puts into words is left as the file writes it rather than given a meaning it never states.

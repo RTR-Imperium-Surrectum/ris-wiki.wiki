@@ -10,7 +10,7 @@
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/sarsinates.png" alt="Sarsinates" width="120" height="120" style="vertical-align:middle">
 
-**[Roman](/Tarnholm/ris-wiki/wiki/cultures-roman)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/italic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Italic](/Tarnholm/ris-wiki/wiki/religions-italic) · **1** settlement · capital **Sarsina** · **2,800** people · **2** characters · **11** faction units · **432** regional
+**[Roman](/Tarnholm/ris-wiki/wiki/cultures-roman)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/italic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Italic](/Tarnholm/ris-wiki/wiki/religions-italic) · **1** settlement · capital **Sarsina** · **3,200** people · **2** characters · **11** faction units · **432** regional
 
 </div>
 
@@ -22,16 +22,16 @@
 
 ## Starting settlements
 
-Sarsinates begins with **1 settlement** and **2,800** people.
+Sarsinates begins with **1 settlement** and **3,200** people.
 
 | Settlement | Region | Size | Population | Already built |
 |---|---|---|---:|---|
-| [Sarsina](/Tarnholm/ris-wiki/wiki/settlements-Sarsina) **(capital)** | [Sassinia](/Tarnholm/ris-wiki/wiki/regions-Sassinia) | large town | 2,800 | 12 buildings |
+| [Sarsina](/Tarnholm/ris-wiki/wiki/settlements-Sarsina) **(capital)** | [Sassinia](/Tarnholm/ris-wiki/wiki/regions-Sassinia) | large town | 3,200 | 12 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Sarsina](/Tarnholm/ris-wiki/wiki/settlements-Sarsina), in [Sassinia](/Tarnholm/ris-wiki/wiki/regions-Sassinia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Slash and Burn (Crops)](/Tarnholm/ris-wiki/wiki/buildings-shifting_cultivation), [Lumber Camp (Rural)](/Tarnholm/ris-wiki/wiki/buildings-timber_industry), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Sarsina](/Tarnholm/ris-wiki/wiki/settlements-Sarsina), in [Sassinia](/Tarnholm/ris-wiki/wiki/regions-Sassinia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Slash and Burn (Crops)](/Tarnholm/ris-wiki/wiki/buildings-shifting_cultivation), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Lumber Camp (Rural)](/Tarnholm/ris-wiki/wiki/buildings-timber_industry)
 
 </details>
 
@@ -54,7 +54,7 @@ Sarsinates begins with **1 settlement** and **2,800** people.
 | [Ballistas](/Tarnholm/ris-wiki/wiki/units-ballistas) | Government Building · not [Small School (Civic)](/Tarnholm/ris-wiki/wiki/buildings-academic) |
 | [Large Lithoboloi](/Tarnholm/ris-wiki/wiki/units-large_lithoboloi) | Government Building · not [Small School (Civic)](/Tarnholm/ris-wiki/wiki/buildings-academic) |
 | [Lithoboloi](/Tarnholm/ris-wiki/wiki/units-lithoboloi) | Government Building · not [Small School (Civic)](/Tarnholm/ris-wiki/wiki/buildings-academic) |
-| [Umbrian General](/Tarnholm/ris-wiki/wiki/units-umbrian_general) | Tier 2 Military Industrial Complex |
+| [Umbrian General's Bodyguard](/Tarnholm/ris-wiki/wiki/units-umbrian_general) | Tier 2 Military Industrial Complex |
 | [Umbrian Heavy Cavalry](/Tarnholm/ris-wiki/wiki/units-umbrian_heavy_cavalry) | Tier 2 Military Industrial Complex |
 | [Umbrian Heavy Spearmen](/Tarnholm/ris-wiki/wiki/units-umbrian_heavy_spearmen) | Garrison Building or Tier 1 Military Industrial Complex |
 | [Umbrian Hoplites](/Tarnholm/ris-wiki/wiki/units-umbrian_hoplites) | Tier 2 Military Industrial Complex |

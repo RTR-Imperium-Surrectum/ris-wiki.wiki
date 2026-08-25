@@ -11,7 +11,7 @@
 | | |
 |---|---|
 | Subtype | **Mineable** — the mines chain can be built at the settlement that holds it. |
-| Tier | **3** |
+| Tier | **4** |
 | Trade value | **2** |
 | Groups | [base minerals](/Tarnholm/ris-wiki/wiki/trade-goods#base-minerals), [all minerals](/Tarnholm/ris-wiki/wiki/trade-goods#all-minerals) |
 | When mined | Copper Mine: A valuable source of income |
@@ -33,7 +33,7 @@ The mod calls this good `copper` internally; that is the word the conditions on 
 
 ## Where it is found
 
-**125** markers on the map, 208 in total quantity, across **125** regions.
+**125** markers on the map, 211 in total quantity, across **125** regions.
 
 <details>
 <summary>Who holds those regions at the campaign start (52 factions)</summary>
@@ -100,13 +100,13 @@ The mod calls this good `copper` internally; that is the word the conditions on 
 
 | Region | Amount | Held at the campaign start by |
 |---|---:|---|
-| [Aipeia](/Tarnholm/ris-wiki/wiki/regions-Aipeia) | 4 | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) |
+| [Aipeia](/Tarnholm/ris-wiki/wiki/regions-Aipeia) | 5 | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) |
 | [Hesperos Arabia](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Arabia) | 4 | [Nabataea](/Tarnholm/ris-wiki/wiki/factions-nabataea) |
+| [Kitiy](/Tarnholm/ris-wiki/wiki/regions-Kitiy) | 4 | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) |
 | [Turdetania Occidentalis](/Tarnholm/ris-wiki/wiki/regions-Turdetania_Occidentalis) | 4 | Rebels |
 | [Ambisontia](/Tarnholm/ris-wiki/wiki/regions-Ambisontia) | 3 | Rebels |
 | [Ano Troias](/Tarnholm/ris-wiki/wiki/regions-Ano_Troias) | 3 | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) |
 | [Karmania](/Tarnholm/ris-wiki/wiki/regions-Karmania) | 3 | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) |
-| [Kitiy](/Tarnholm/ris-wiki/wiki/regions-Kitiy) | 3 | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) |
 | [Libanophoria](/Tarnholm/ris-wiki/wiki/regions-Libanophoria) | 3 | Rebels |
 | [Lychnitis](/Tarnholm/ris-wiki/wiki/regions-Lychnitis) | 3 | [Armenia](/Tarnholm/ris-wiki/wiki/factions-armenia) |
 | [Notia Parthia](/Tarnholm/ris-wiki/wiki/regions-Notia_Parthia) | 3 | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) |
@@ -119,6 +119,7 @@ The mod calls this good `copper` internally; that is the word the conditions on 
 | [Arevacia Occidentalis](/Tarnholm/ris-wiki/wiki/regions-Arevacia_Occidentalis) | 2 | Rebels |
 | [Argippaia](/Tarnholm/ris-wiki/wiki/regions-Argippaia) | 2 | Rebels |
 | [Ariane](/Tarnholm/ris-wiki/wiki/regions-Ariane) | 2 | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) |
+| [Asturia](/Tarnholm/ris-wiki/wiki/regions-Asturia) | 2 | [Astures](/Tarnholm/ris-wiki/wiki/factions-astures) |
 | [Ay-Khol](/Tarnholm/ris-wiki/wiki/regions-Ay-Khol) | 2 | [Carthage](/Tarnholm/ris-wiki/wiki/factions-carthage) |
 | [Biephia](/Tarnholm/ris-wiki/wiki/regions-Biephia) | 2 | Rebels |
 | [Boihaemum Meridionale](/Tarnholm/ris-wiki/wiki/regions-Boihaemum_Meridionale) | 2 | [Boii](/Tarnholm/ris-wiki/wiki/factions-boii) |
@@ -149,6 +150,7 @@ The mod calls this good `copper` internally; that is the word the conditions on 
 | [Karaly](/Tarnholm/ris-wiki/wiki/regions-Karaly) | 2 | [Carthage](/Tarnholm/ris-wiki/wiki/factions-carthage) |
 | [Koilaletia](/Tarnholm/ris-wiki/wiki/regions-Koilaletia) | 2 | Rebels |
 | [Kolchis](/Tarnholm/ris-wiki/wiki/regions-Kolchis) | 2 | [Colchians](/Tarnholm/ris-wiki/wiki/factions-colchians) |
+| [Lhabwat](/Tarnholm/ris-wiki/wiki/regions-Lhabwat) | 2 | [Hadhramaut](/Tarnholm/ris-wiki/wiki/factions-hadhramaut) |
 | [Mona](/Tarnholm/ris-wiki/wiki/regions-Mona) | 2 | Rebels |
 | [Moschia](/Tarnholm/ris-wiki/wiki/regions-Moschia) | 2 | Rebels |
 | [Naissitania](/Tarnholm/ris-wiki/wiki/regions-Naissitania) | 2 | Rebels |
@@ -164,7 +166,6 @@ The mod calls this good `copper` internally; that is the word the conditions on 
 | [Segusinia](/Tarnholm/ris-wiki/wiki/regions-Segusinia) | 2 | Rebels |
 | [Sirakene](/Tarnholm/ris-wiki/wiki/regions-Sirakene) | 2 | [Siraces](/Tarnholm/ris-wiki/wiki/factions-siraces) |
 | [Sophene](/Tarnholm/ris-wiki/wiki/regions-Sophene) | 2 | [Sophene](/Tarnholm/ris-wiki/wiki/factions-sophene) |
-| [Ssabwat](/Tarnholm/ris-wiki/wiki/regions-Ssabwat) | 2 | [Hadhramaut](/Tarnholm/ris-wiki/wiki/factions-hadhramaut) |
 | [Tracheia Atropatene](/Tarnholm/ris-wiki/wiki/regions-Tracheia_Atropatene) | 2 | [Atropatene](/Tarnholm/ris-wiki/wiki/factions-atropatene) |
 | [Tsatsene](/Tarnholm/ris-wiki/wiki/regions-Tsatsene) | 2 | Rebels |
 | [Achaia Phthiotis](/Tarnholm/ris-wiki/wiki/regions-Achaia_Phthiotis) | 1 | [Antigonid Kingdom](/Tarnholm/ris-wiki/wiki/factions-antigonid) |
@@ -177,7 +178,6 @@ The mod calls this good `copper` internally; that is the word the conditions on 
 | [Anatolike Sogdiane](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Sogdiane) | 1 | [Bactria](/Tarnholm/ris-wiki/wiki/factions-bactria) |
 | [Apauarktikene](/Tarnholm/ris-wiki/wiki/regions-Apauarktikene) | 1 | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) |
 | [Asaia](/Tarnholm/ris-wiki/wiki/regions-Asaia) | 1 | Rebels |
-| [Asturia](/Tarnholm/ris-wiki/wiki/regions-Asturia) | 1 | [Astures](/Tarnholm/ris-wiki/wiki/factions-astures) |
 | [Balaria](/Tarnholm/ris-wiki/wiki/regions-Balaria) | 1 | [Sardinians](/Tarnholm/ris-wiki/wiki/factions-sardinians) |
 | [Bellia Orientalis](/Tarnholm/ris-wiki/wiki/regions-Bellia_Orientalis) | 1 | [Belli](/Tarnholm/ris-wiki/wiki/factions-belli) |
 | [Boia](/Tarnholm/ris-wiki/wiki/regions-Boia) | 1 | [Cisalpine Boii](/Tarnholm/ris-wiki/wiki/factions-cisalpine_boii) |

@@ -24,99 +24,7 @@ _Wording varies by culture: 4 versions of this description exist in the game fil
 
 **What it does**
 
-- -10 taxable income
-- -3 public order (happiness)
-
-<details>
-<summary>Show 85 effects that apply only in the circumstances shown</summary>
-
-- -6 public order (happiness) — only when `not faction_religion_cappadocian and not faction_religion_group_anatolian and majority_religion cappadocian`
-- -6 public order (happiness) — only when `not faction_religion_carian and not faction_religion_group_anatolian and majority_religion carian`
-- -6 public order (happiness) — only when `not faction_religion_cilician and not faction_religion_group_anatolian and majority_religion cilician`
-- -6 public order (happiness) — only when `not faction_religion_group_anatolian and majority_religion isaurian`
-- -6 public order (happiness) — only when `not faction_religion_group_anatolian and majority_religion lycaonian`
-- -6 public order (happiness) — only when `not faction_religion_lycian and not faction_religion_group_anatolian and majority_religion lycian`
-- -6 public order (happiness) — only when `not faction_religion_group_anatolian and majority_religion lydian`
-- -6 public order (happiness) — only when `not faction_religion_group_anatolian and majority_religion mysian`
-- -6 public order (happiness) — only when `not faction_religion_group_anatolian and majority_religion pamphylian`
-- -6 public order (happiness) — only when `not faction_religion_paphlagonian and not faction_religion_group_anatolian and majority_religion paphlagonian`
-- -6 public order (happiness) — only when `not faction_religion_group_anatolian and majority_religion phrygian`
-- -6 public order (happiness) — only when `not faction_religion_pisidian and not faction_religion_group_anatolian and majority_religion pisidian`
-- -12 public order (happiness) — only when `not faction_religion_arab and majority_religion arab`
-- -7 public order (happiness) — only when `not faction_religion_armenian and majority_religion armenian`
-- -6 public order (happiness) — only when `majority_religion assyrian`
-- -10 public order (happiness) — only when `not faction_religion_baltic and majority_religion baltic`
-- -10 public order (happiness) — only when `not faction_religion_caucasian and majority_religion caucasian`
-- -12 public order (happiness) — only when `not faction_religion_celtic and majority_religion celtic`
-- -7 public order (happiness) — only when `not faction_religion_egyptian and majority_religion egyptian`
-- -7 public order (happiness) — only when `not faction_religion_ethiopian and majority_religion ethiopian`
-- -12 public order (happiness) — only when `not faction_religion_germanic and majority_religion germanic`
-- -10 public order (happiness) — only when `not faction_religion_aeolian and not faction_religion_group_hellenic and majority_religion aeolian`
-- -10 public order (happiness) — only when `not faction_religion_arcadian and not faction_religion_group_hellenic and majority_religion arcadian`
-- -10 public order (happiness) — only when `not faction_religion_bosporan and not faction_religion_group_hellenic and majority_religion bosporan`
-- -10 public order (happiness) — only when `not faction_religion_group_hellenic and majority_religion cypriot_greek`
-- -10 public order (happiness) — only when `not faction_religion_dorian and not faction_religion_group_hellenic and majority_religion dorian`
-- -10 public order (happiness) — only when `not faction_religion_epirote and not faction_religion_group_hellenic and majority_religion epirote`
-- -10 public order (happiness) — only when `not faction_religion_greco_bactrian and not faction_religion_group_hellenic and majority_religion greco_bactrian`
-- -10 public order (happiness) — only when `not faction_religion_group_hellenic and majority_religion indo_greek`
-- -10 public order (happiness) — only when `not faction_religion_ionian and not faction_religion_group_hellenic and majority_religion ionian`
-- -10 public order (happiness) — only when `not faction_religion_macedonian and not faction_religion_group_hellenic and majority_religion macedonian`
-- -10 public order (happiness) — only when `not faction_religion_northwest_greek and not faction_religion_group_hellenic and majority_religion northwest_greek`
-- -10 public order (happiness) — only when `not faction_religion_group_hellenic and majority_religion pamphylian_greek`
-- -10 public order (happiness) — only when `not faction_religion_iberian and majority_religion iberian`
-- -7 public order (happiness) — only when `not faction_religion_dardanian and not faction_religion_group_illyrian and majority_religion dardanian`
-- -7 public order (happiness) — only when `not faction_religion_delmato_pannonian and not faction_religion_group_illyrian and majority_religion delmato_pannonian`
-- -7 public order (happiness) — only when `not faction_religion_illyrian and not faction_religion_group_illyrian and majority_religion illyrian`
-- -7 public order (happiness) — only when `not faction_religion_liburnian and not faction_religion_group_illyrian and majority_religion liburnian`
-- -7 public order (happiness) — only when `not faction_religion_venetic and not faction_religion_group_illyrian and majority_religion venetic`
-- -7 public order (happiness) — only when `not faction_religion_indian and majority_religion indian`
-- -7 public order (happiness) — only when `not faction_religion_iranian and majority_religion iranian`
-- -10 public order (happiness) — only when `not faction_religion_italic and majority_religion italic`
-- -13 public order (happiness) — only when `not faction_religion_judaean and majority_religion judaean`
-- -10 public order (happiness) — only when `not faction_religion_libyan and majority_religion libyan`
-- -6 public order (happiness) — only when `not faction_religion_mesopotamian and majority_religion mesopotamian`
-- -6 public order (happiness) — only when `not faction_religion_assyrian and majority_religion assyrian`
-- -6 public order (happiness) — only when `not faction_religion_phoenician and majority_religion phoenician`
-- -13 public order (happiness) — only when `not faction_religion_scythian and majority_religion scythian`
-- -10 public order (happiness) — only when `not faction_religion_bithynian and not faction_religion_group_thracian and majority_religion bithynian`
-- -10 public order (happiness) — only when `not faction_religion_paeonian and not faction_religion_group_thracian and majority_religion paeonian`
-- -10 public order (happiness) — only when `not faction_religion_thracian and not faction_religion_group_thracian and majority_religion thracian`
-- -10 public order (happiness) — only when `not faction_religion_triballian and not faction_religion_group_thracian and majority_religion triballian`
-- -3 public order (happiness) — only when `not faction_religion_cappadocian and faction_religion_group_anatolian and majority_religion cappadocian`
-- -3 public order (happiness) — only when `not faction_religion_carian and faction_religion_group_anatolian and majority_religion carian`
-- -3 public order (happiness) — only when `not faction_religion_cilician and faction_religion_group_anatolian and majority_religion cilician`
-- -3 public order (happiness) — only when `faction_religion_group_anatolian and majority_religion isaurian`
-- -3 public order (happiness) — only when `faction_religion_group_anatolian and majority_religion lycaonian`
-- -3 public order (happiness) — only when `not faction_religion_lycian and faction_religion_group_anatolian and majority_religion lycian`
-- -3 public order (happiness) — only when `faction_religion_group_anatolian and majority_religion lydian`
-- -3 public order (happiness) — only when `faction_religion_group_anatolian and majority_religion mysian`
-- -3 public order (happiness) — only when `faction_religion_group_anatolian and majority_religion pamphylian`
-- -3 public order (happiness) — only when `not faction_religion_paphlagonian and faction_religion_group_anatolian and majority_religion paphlagonian`
-- -3 public order (happiness) — only when `faction_religion_group_anatolian and majority_religion phrygian`
-- -3 public order (happiness) — only when `not faction_religion_pisidian and faction_religion_group_anatolian and majority_religion pisidian`
-- -6 public order (happiness) — only when `not faction_religion_aeolian and faction_religion_group_hellenic and majority_religion aeolian`
-- -6 public order (happiness) — only when `not faction_religion_arcadian and faction_religion_group_hellenic and majority_religion arcadian`
-- -6 public order (happiness) — only when `not faction_religion_bosporan and faction_religion_group_hellenic and majority_religion bosporan`
-- -6 public order (happiness) — only when `faction_religion_group_hellenic and majority_religion cypriot_greek`
-- -6 public order (happiness) — only when `not faction_religion_dorian and faction_religion_group_hellenic and majority_religion dorian`
-- -6 public order (happiness) — only when `not faction_religion_epirote and faction_religion_group_hellenic and majority_religion epirote`
-- -6 public order (happiness) — only when `not faction_religion_greco_bactrian and faction_religion_group_hellenic and majority_religion greco_bactrian`
-- -6 public order (happiness) — only when `faction_religion_group_hellenic and majority_religion indo_greek`
-- -6 public order (happiness) — only when `not faction_religion_ionian and faction_religion_group_hellenic and majority_religion ionian`
-- -6 public order (happiness) — only when `not faction_religion_macedonian and faction_religion_group_hellenic and majority_religion macedonian`
-- -6 public order (happiness) — only when `not faction_religion_northwest_greek and faction_religion_group_hellenic and majority_religion northwest_greek`
-- -6 public order (happiness) — only when `faction_religion_group_hellenic and majority_religion pamphylian_greek`
-- -3 public order (happiness) — only when `not faction_religion_dardanian and faction_religion_group_illyrian and majority_religion dardanian`
-- -3 public order (happiness) — only when `not faction_religion_delmato_pannonian and faction_religion_group_illyrian and majority_religion delmato_pannonian`
-- -3 public order (happiness) — only when `not faction_religion_illyrian and faction_religion_group_illyrian and majority_religion illyrian`
-- -3 public order (happiness) — only when `not faction_religion_liburnian and faction_religion_group_illyrian and majority_religion liburnian`
-- -3 public order (happiness) — only when `not faction_religion_venetic and faction_religion_group_illyrian and majority_religion venetic`
-- -4 public order (happiness) — only when `not faction_religion_bithynian and faction_religion_group_thracian and majority_religion bithynian`
-- -4 public order (happiness) — only when `not faction_religion_paeonian and faction_religion_group_thracian and majority_religion paeonian`
-- -4 public order (happiness) — only when `not faction_religion_thracian and faction_religion_group_thracian and majority_religion thracian`
-- -4 public order (happiness) — only when `not faction_religion_triballian and faction_religion_group_thracian and majority_religion triballian`
-
-</details>
+- +1 public order (law)
 
 **Religious belief** — spreads 51 beliefs, by how much depending on what the region already believes.
 
@@ -177,10 +85,10 @@ _Wording varies by culture: 4 versions of this description exist in the game fil
 
 </details>
 
-**Recruitment** — unlocks 679 units. Which of them you can actually raise depends on your faction, your government and the region, exactly as the game files state it.
+**Recruitment** — unlocks 684 units. Which of them you can actually raise depends on your faction, your government and the region, exactly as the game files state it.
 
 <details>
-<summary>Show the 679 units</summary>
+<summary>Show the 684 units</summary>
 
 - Achaian Epilektoi
 - Achaian Epilektoi Phalangites
@@ -324,8 +232,8 @@ _Wording varies by culture: 4 versions of this description exist in the game fil
 - Cappadocian Cataphracts
 - Cappadocian Cavalry
 - Cappadocian Chariots
-- Cappadocian General
-- Cappadocian General (Late)
+- Cappadocian General's Bodyguard
+- Cappadocian General's Bodyguard (Late)
 - Cappadocian Heavy Skirmisher Cavalry
 - Cappadocian Javelinmen
 - Cappadocian Levy Spearmen
@@ -759,6 +667,11 @@ _Wording varies by culture: 4 versions of this description exist in the game fil
 - Scordiscian Noble Cavalry
 - Scutarii Cavalry
 - Scutarii Spearmen
+- Scythian Archers
+- Scythian General
+- Scythian Horse Archers
+- Scythian Noble Cavalry
+- Scythian Royal Infantry
 - Scytho-Bosporan Archers
 - Scytho-Bosporan Horse Archers
 - Scytho-Bosporan Infantry
@@ -848,7 +761,7 @@ _Wording varies by culture: 4 versions of this description exist in the game fil
 - Triarii (Early)
 - Triarii (Polybian)
 - Tylisian Heavy Spearmen
-- Umbrian General
+- Umbrian General's Bodyguard
 - Umbrian Heavy Cavalry
 - Umbrian Heavy Spearmen
 - Umbrian Hoplites
@@ -865,62 +778,5 @@ _Wording varies by culture: 4 versions of this description exist in the game fil
 </details>
 
 > **Excludes:** building this rules out Homeland at Homeland or above. Choose deliberately — this is not reversible by demolition in every case.
-
-
-<details>
-<summary>What the shorthands in those conditions stand for (46)</summary>
-
-These are the mod's own, quoted from the game files unchanged.
-
-| Shorthand | Stands for |
-|---|---|
-| `faction_religion_aeolian` | `factions { boeotia, thessaly, }` |
-| `faction_religion_arab` | `factions { nabataea, saba, thamud, lihyan, minaeans, qataban, himyar, hadhramaut, gerrha, palmyra, }` |
-| `faction_religion_arcadian` | `factions { megalopolis, }` |
-| `faction_religion_armenian` | `factions { armenia, armenia_minor, colchians, iberians, albanians, sophene, commagene, }` |
-| `faction_religion_assyrian` | `factions { osrhoene, }` |
-| `faction_religion_baltic` | `factions { venedae, }` |
-| `faction_religion_bithynian` | `factions { bithynia, }` |
-| `faction_religion_bosporan` | `factions { bosporan, }` |
-| `faction_religion_cappadocian` | `factions { cappadocia, pontus, }` |
-| `faction_religion_carian` | `factions { chrysaoria, }` |
-| `faction_religion_caucasian` | `factions { heniochi, mossynoeci, }` |
-| `faction_religion_celtic` | any one of 1 alternatives — too long to quote here |
-| `faction_religion_cilician` | `factions { cilicians, }` |
-| `faction_religion_dardanian` | `factions { dardania, }` |
-| `faction_religion_delmato_pannonian` | `factions { iapodes, delmatae, daesitiates, }` |
-| `faction_religion_dorian` | `factions { acarnania, achaea, acragas, argos, byzantium, chersonesus, gortyn, heraclea_pontica, issa, knossos, kydonia, lyttos, messene, rhodes, sparta, syracuse, taras, }` |
-| `faction_religion_egyptian` | `factions { egypt, }` |
-| `faction_religion_epirote` | `factions { epirus, }` |
-| `faction_religion_ethiopian` | `factions { kush, axum, timbuktu, }` |
-| `faction_religion_germanic` | `factions { chatti, cimbri, lugii, suebi, sugambri, chauci, cherusci, gauts, bastarnae, langobardi, marcomanni, quadi, hermunduri, }` |
-| `faction_religion_greco_bactrian` | `factions { bactria, }` |
-| `faction_religion_group_anatolian` | `factions { pontus, cappadocia, chrysaoria, cilicians, lycia, paphlagonia, selge, }` |
-| `faction_religion_group_hellenic` | any one of 1 alternatives — too long to quote here |
-| `faction_religion_group_illyrian` | `factions { dardania, iapodes, delmatae, daesitiates, ardiaei, labeatae, illyrian_kingdom, liburni, histri, veneti, }` |
-| `faction_religion_group_thracian` | `factions { bithynia, paeonia, asti, dentheletae, getae, cabyle, maedi, odrysians, bessi, costoboci, buri, crobyzi, tyragetae, triballi, }` |
-| `faction_religion_iberian` | `factions { edeta, basti, ilici, ilergetes, lacetani, oretani, asta, carmo, arse, }` |
-| `faction_religion_illyrian` | `factions { ardiaei, labeatae, illyrian_kingdom, }` |
-| `faction_religion_indian` | `factions { mauryan, }` |
-| `faction_religion_ionian` | `factions { athens, chios, cius, cyzicus, emporion, histria, massalia, miletus, olbia, pentapolis, priene, sinope, trapezus, }` |
-| `faction_religion_iranian` | `factions { atropatene, parni, osrhoene, persis, }` |
-| `faction_religion_italic` | `factions { roman, volsinii, picentes, sarsinates, capua, samnites, lucanians, messapians, bruttians, italics, mamertines, sardinians, romans_julii, roman_rebels_1, roman_rebels_2, roman_senate, }` |
-| `faction_religion_judaean` | `factions { hasmonean, }` |
-| `faction_religion_liburnian` | `factions { liburni, }` |
-| `faction_religion_libyan` | `factions { masaesyli, massylii, mauri, musulamii, garamantes, nasamones, libyans, }` |
-| `faction_religion_lycian` | `factions { lycia, }` |
-| `faction_religion_macedonian` | `factions { antigonid, cyrene, lysiad, pergamon, ptolemaic, ptolemaic_rebels, seleucid, seleucid_rebels, seleucid_rebels2, }` |
-| `faction_religion_mesopotamian` | `factions { characene, }` |
-| `faction_religion_northwest_greek` | `factions { aetolia, elis, }` |
-| `faction_religion_paeonian` | `factions { paeonia, }` |
-| `faction_religion_paphlagonian` | `factions { paphlagonia, }` |
-| `faction_religion_phoenician` | `factions { carthage, arados, tyre, gades, sidon, }` |
-| `faction_religion_pisidian` | `factions { selge, }` |
-| `faction_religion_scythian` | `factions { saka, siraces, royal_scythians, royal_sarmatians, aorsi, iazyges, rhoxolani, arshi, kucha, chorasmia, }` |
-| `faction_religion_thracian` | `factions { asti, dentheletae, getae, cabyle, maedi, odrysians, bessi, costoboci, buri, crobyzi, tyragetae, }` |
-| `faction_religion_triballian` | `factions { triballi, }` |
-| `faction_religion_venetic` | `factions { histri, veneti, }` |
-
-</details>
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

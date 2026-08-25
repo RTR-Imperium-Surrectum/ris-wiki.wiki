@@ -10,7 +10,7 @@
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/nabataea.png" alt="Nabataea" width="120" height="120" style="vertical-align:middle">
 
-**[Arab](/Tarnholm/ris-wiki/wiki/cultures-arab)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/arab.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Arab](/Tarnholm/ris-wiki/wiki/religions-arab) · **3** settlements · capital **Petra** · **4,700** people · **4** characters · **21** faction units · **430** regional
+**[Arab](/Tarnholm/ris-wiki/wiki/cultures-arab)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/arab.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Arab](/Tarnholm/ris-wiki/wiki/religions-arab) · **3** settlements · capital **Petra** · **7,600** people · **4** characters · **21** faction units · **430** regional
 
 </div>
 
@@ -38,22 +38,22 @@
 
 ## Starting settlements
 
-Nabataea begins with **3 settlements** and **4,700** people.
+Nabataea begins with **3 settlements** and **7,600** people.
 
 | Settlement | Region | Size | Population | Already built |
 |---|---|---|---:|---|
-| [Petra](/Tarnholm/ris-wiki/wiki/settlements-Petra) **(capital)** | [Raqemo](/Tarnholm/ris-wiki/wiki/regions-Raqemo) | large town | 1,500 | 11 buildings |
-| [Eboda](/Tarnholm/ris-wiki/wiki/settlements-Eboda) | [Hesperos Arabia](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Arabia) | town | 1,500 | 4 buildings |
-| [Ailana](/Tarnholm/ris-wiki/wiki/settlements-Ailana) | [Ailanitos Kolpos](/Tarnholm/ris-wiki/wiki/regions-Ailanitos_Kolpos) | town | 1,700 | 5 buildings |
+| [Petra](/Tarnholm/ris-wiki/wiki/settlements-Petra) **(capital)** | [Raqemo](/Tarnholm/ris-wiki/wiki/regions-Raqemo) | large town | 3,800 | 10 buildings |
+| [Eboda](/Tarnholm/ris-wiki/wiki/settlements-Eboda) | [Hesperos Arabia](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Arabia) | town | 1,800 | 6 buildings |
+| [Ailana](/Tarnholm/ris-wiki/wiki/settlements-Ailana) | [Ailanitos Kolpos](/Tarnholm/ris-wiki/wiki/regions-Ailanitos_Kolpos) | town | 2,000 | 6 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Petra](/Tarnholm/ris-wiki/wiki/settlements-Petra), in [Raqemo](/Tarnholm/ris-wiki/wiki/regions-Raqemo)** — [Camel Herd (Rural)](/Tarnholm/ris-wiki/wiki/buildings-camels_trade), [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Incense Resin Collectors (Urban)](/Tarnholm/ris-wiki/wiki/buildings-incense_trader), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Qanat Well (Crops)](/Tarnholm/ris-wiki/wiki/buildings-qanat_farming), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Petra](/Tarnholm/ris-wiki/wiki/settlements-Petra), in [Raqemo](/Tarnholm/ris-wiki/wiki/regions-Raqemo)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Qanat Well (Crops)](/Tarnholm/ris-wiki/wiki/buildings-qanat_farming), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Incense Resin Collectors (Urban)](/Tarnholm/ris-wiki/wiki/buildings-incense_trader), [Camel Herd (Rural)](/Tarnholm/ris-wiki/wiki/buildings-camels_trade)
 
-**[Eboda](/Tarnholm/ris-wiki/wiki/settlements-Eboda), in [Hesperos Arabia](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Arabia)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market)
+**[Eboda](/Tarnholm/ris-wiki/wiki/settlements-Eboda), in [Hesperos Arabia](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Arabia)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Nomad Communal Herding (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-nomadic_pastoralism), [Camel Herd (Rural)](/Tarnholm/ris-wiki/wiki/buildings-camels_trade)
 
-**[Ailana](/Tarnholm/ris-wiki/wiki/settlements-Ailana), in [Ailanitos Kolpos](/Tarnholm/ris-wiki/wiki/regions-Ailanitos_Kolpos)** — [Small Colony](/Tarnholm/ris-wiki/wiki/buildings-colony), [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Indirect Rule, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings)
+**[Ailana](/Tarnholm/ris-wiki/wiki/settlements-Ailana), in [Ailanitos Kolpos](/Tarnholm/ris-wiki/wiki/regions-Ailanitos_Kolpos)** — [Small Colony](/Tarnholm/ris-wiki/wiki/buildings-colony), [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Indirect Rule, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings)
 
 </details>
 

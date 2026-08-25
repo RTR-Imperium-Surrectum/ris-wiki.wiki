@@ -10,7 +10,7 @@
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/edeta.png" alt="Edeta" width="120" height="120" style="vertical-align:middle">
 
-**[Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/iberian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Iberian](/Tarnholm/ris-wiki/wiki/religions-iberian) · **1** settlement · capital **Edeta** · **2,500** people · **3** characters · **15** faction units · **431** regional
+**[Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/iberian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Iberian](/Tarnholm/ris-wiki/wiki/religions-iberian) · **1** settlement · capital **Edeta** · **3,700** people · **3** characters · **15** faction units · **431** regional
 
 </div>
 
@@ -34,16 +34,16 @@
 
 ## Starting settlements
 
-Edeta begins with **1 settlement** and **2,500** people.
+Edeta begins with **1 settlement** and **3,700** people.
 
 | Settlement | Region | Size | Population | Already built |
 |---|---|---|---:|---|
-| [Edeta](/Tarnholm/ris-wiki/wiki/settlements-Edeta) **(capital)** | [Edetania](/Tarnholm/ris-wiki/wiki/regions-Edetania) | large town | 2,500 | 11 buildings |
+| [Edeta](/Tarnholm/ris-wiki/wiki/settlements-Edeta) **(capital)** | [Edetania](/Tarnholm/ris-wiki/wiki/regions-Edetania) | large town | 3,700 | 11 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Edeta](/Tarnholm/ris-wiki/wiki/settlements-Edeta), in [Edetania](/Tarnholm/ris-wiki/wiki/regions-Edetania)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Beekepers (Rural)](/Tarnholm/ris-wiki/wiki/buildings-honey_industry), [Irrigation Ditches (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Edeta](/Tarnholm/ris-wiki/wiki/settlements-Edeta), in [Edetania](/Tarnholm/ris-wiki/wiki/regions-Edetania)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Irrigation Ditches (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Beekepers (Rural)](/Tarnholm/ris-wiki/wiki/buildings-honey_industry)
 
 </details>
 

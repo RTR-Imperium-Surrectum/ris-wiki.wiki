@@ -10,17 +10,17 @@
 
 | | | Rank in roster |
 |---|---:|---|
-| Attack | 16 | `█████████·` 90% |
+| Attack | 16 | `█████████·` 89% |
 | Charge bonus | 15 | `██████····` 64% |
 | Weapon | spear | |
 | Armour | 8 | `█████·····` 47% |
 | Defence skill | 31 | `██████████` 95% |
-| Shield | 5 | `██████····` 57% |
-| Morale | 14 | `████████··` 80% |
+| Shield | 5 | `██████····` 58% |
+| Morale | 14 | `████████··` 79% |
 | Discipline | normal | |
 | Training | trained | |
 | Men per unit | 40 | `████······` 36% |
-| Recruitment cost | 2,199 dn | `██████····` 57% |
+| Recruitment cost | 2,199 dn | `██████····` 58% |
 | Upkeep per turn | 805 dn | `████████··` 79% |
 | Turns to recruit | 3 |  |
 
@@ -39,9 +39,9 @@ puts into words is left as the file writes it rather than given a meaning it nev
 
 ## Who can recruit it
 
-A core roster unit for 12 factions, each able to raise it anywhere they hold the right building:
+A core roster unit for 13 factions, each able to raise it anywhere they hold the right building:
 
-[Bastarnae](/Tarnholm/ris-wiki/wiki/factions-bastarnae) · [Chatti](/Tarnholm/ris-wiki/wiki/factions-chatti) · [Chauci](/Tarnholm/ris-wiki/wiki/factions-chauci) · [Cherusci](/Tarnholm/ris-wiki/wiki/factions-cherusci) · [Gauts](/Tarnholm/ris-wiki/wiki/factions-gauts) · [Hermunduri](/Tarnholm/ris-wiki/wiki/factions-hermunduri) · [Langobardi](/Tarnholm/ris-wiki/wiki/factions-langobardi) · [Lugii](/Tarnholm/ris-wiki/wiki/factions-lugii) · [Marcomanni](/Tarnholm/ris-wiki/wiki/factions-marcomanni) · [Quadi](/Tarnholm/ris-wiki/wiki/factions-quadi) · [Suebi](/Tarnholm/ris-wiki/wiki/factions-suebi) · [Sugambri](/Tarnholm/ris-wiki/wiki/factions-sugambri)
+[Bastarnae](/Tarnholm/ris-wiki/wiki/factions-bastarnae) · [Chatti](/Tarnholm/ris-wiki/wiki/factions-chatti) · [Chauci](/Tarnholm/ris-wiki/wiki/factions-chauci) · [Cherusci](/Tarnholm/ris-wiki/wiki/factions-cherusci) · [Frisii](/Tarnholm/ris-wiki/wiki/factions-frisii) · [Gauts](/Tarnholm/ris-wiki/wiki/factions-gauts) · [Hermunduri](/Tarnholm/ris-wiki/wiki/factions-hermunduri) · [Langobardi](/Tarnholm/ris-wiki/wiki/factions-langobardi) · [Lugii](/Tarnholm/ris-wiki/wiki/factions-lugii) · [Marcomanni](/Tarnholm/ris-wiki/wiki/factions-marcomanni) · [Quadi](/Tarnholm/ris-wiki/wiki/factions-quadi) · [Semnones](/Tarnholm/ris-wiki/wiki/factions-suebi) · [Sugambri](/Tarnholm/ris-wiki/wiki/factions-sugambri)
 
 <details>
 <summary>Exactly what a settlement must have, route by route (2)</summary>

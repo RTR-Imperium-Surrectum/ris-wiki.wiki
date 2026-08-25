@@ -4,32 +4,30 @@
 
 <a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/numidian_cavalry_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/numidian_cavalry.png" alt="Numidian Cavalry unit card" width="164" align="right"></a>
 
-**Class:** missile · **Category:** cavalry
+**Class:** light · **Category:** cavalry
 
 ## Stats
 
 | | | Rank in roster |
 |---|---:|---|
-| Attack | 11 | `████······` 44% |
-| Charge bonus | 21 | `████████··` 75% |
+| Attack | 11 | `█████·····` 45% |
+| Charge bonus | 21 | `████████··` 76% |
 | Weapon | spear | |
 | Armour | 1 | `█·········` 0% |
-| Defence skill | 15 | `██········` 24% |
+| Defence skill | 18 | `████······` 38% |
 | Shield | 3 | `████······` 37% |
 | Morale | 10 | `███·······` 30% |
 | Discipline | normal | |
 | Training | trained | |
-| Recruitment cost | 1,582 dn | `██········` 22% |
-| Upkeep per turn | 637 dn | `█████·····` 51% |
+| Recruitment cost | 1,667 dn | `███·······` 32% |
+| Upkeep per turn | 671 dn | `██████····` 63% |
 | Turns to recruit | 2 |  |
 
 
-**In battle:** Can form Cantabrian circle
-
 <details>
-<summary>The full attribute list, as the unit file writes it (4)</summary>
+<summary>The full attribute list, as the unit file writes it (3)</summary>
 
-`sea_faring`, `hide_forest`, `cantabrian_circle`, `extremely_hardy`
+`sea_faring`, `hide_forest`, `extremely_hardy`
 
 The names above are the game's own wording for these flags. A flag the mod's text never
 puts into words is left as the file writes it rather than given a meaning it never states.

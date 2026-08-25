@@ -10,7 +10,7 @@
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/parni.png" alt="Parni" width="120" height="120" style="vertical-align:middle">
 
-**[Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/iranian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Iranian](/Tarnholm/ris-wiki/wiki/religions-iranian) · **1** settlement · capital **Parnon Taphai** · **2,500** people · **3** characters · **16** faction units · **430** regional
+**[Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/iranian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Iranian](/Tarnholm/ris-wiki/wiki/religions-iranian) · **1** settlement · capital **Parnon Taphai** · **4,400** people · **3** characters · **16** faction units · **430** regional
 
 </div>
 
@@ -28,16 +28,16 @@
 
 ## Starting settlements
 
-Parni begins with **1 settlement** and **2,500** people.
+Parni begins with **1 settlement** and **4,400** people.
 
 | Settlement | Region | Size | Population | Already built |
 |---|---|---|---:|---|
-| [Parnon Taphai](/Tarnholm/ris-wiki/wiki/settlements-Parnon_Taphai) **(capital)** | [Parnia](/Tarnholm/ris-wiki/wiki/regions-Parnia) | large town | 2,500 | 10 buildings |
+| [Parnon Taphai](/Tarnholm/ris-wiki/wiki/settlements-Parnon_Taphai) **(capital)** | [Parnia](/Tarnholm/ris-wiki/wiki/regions-Parnia) | large town | 4,400 | 9 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Parnon Taphai](/Tarnholm/ris-wiki/wiki/settlements-Parnon_Taphai), in [Parnia](/Tarnholm/ris-wiki/wiki/regions-Parnia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Horse Trainer (Rural)](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Nomad Communal Herding (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-nomadic_pastoralism), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Parnon Taphai](/Tarnholm/ris-wiki/wiki/settlements-Parnon_Taphai), in [Parnia](/Tarnholm/ris-wiki/wiki/regions-Parnia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Water Covenants (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-nomadic_pastoralism), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Horse Trainer (Rural)](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer)
 
 </details>
 
@@ -47,8 +47,8 @@ Parni begins with **1 settlement** and **2,500** people.
 | Name | Role | Age |
 |---|---|---:|
 | Arsakes | General | 18 |
-| Phraotes | General | 60 |
 | Arsames | General | 35 |
+| Phraotes | General | 60 |
 
 ## Units you can recruit
 

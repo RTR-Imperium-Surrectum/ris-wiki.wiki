@@ -4,7 +4,7 @@
 
 <a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_etruscan_thureophoroi_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_etruscan_thureophoroi.png" alt="Mercenary Etruscan Thureophoroi unit card" width="164" align="right"></a>
 
-> **Mercenary.** Hired from a regional pool, not recruited from a building. The mod calls it "Etruscan Thureophoroi"; this wiki prefixes "Mercenary" so the roster reads unambiguously.
+> **Mercenary.** Hired from a regional pool, not recruited from a building. The mod already names it as one.
 
 **Class:** spearmen · **Category:** infantry
 
@@ -13,16 +13,16 @@
 | | | Rank in roster |
 |---|---:|---|
 | Attack | 14 | `███████···` 73% |
-| Charge bonus | 8 | `███·······` 31% |
+| Charge bonus | 8 | `███·······` 32% |
 | Weapon | spear | |
 | Armour | 7 | `████······` 42% |
 | Defence skill | 28 | `█████████·` 88% |
-| Shield | 5 | `██████····` 57% |
+| Shield | 5 | `██████····` 58% |
 | Morale | 12 | `██████····` 58% |
 | Discipline | normal | |
 | Training | highly_trained | |
-| Recruitment cost | 2,538 dn | `███████···` 72% |
-| Upkeep per turn | 619 dn | `█████·····` 48% |
+| Recruitment cost | 2,538 dn | `███████···` 73% |
+| Upkeep per turn | 619 dn | `█████·····` 50% |
 | Turns to recruit | 2 |  |
 
 

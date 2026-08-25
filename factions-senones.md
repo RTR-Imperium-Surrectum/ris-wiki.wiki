@@ -10,7 +10,7 @@
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/senones.png" alt="Senones" width="120" height="120" style="vertical-align:middle">
 
-**[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) · **3** settlements · capital **Agedincum** · **8,040** people · **2** characters · **19** faction units · **429** regional
+**[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) · **3** settlements · capital **Agedincum** · **8,900** people · **2** characters · **19** faction units · **429** regional
 
 </div>
 
@@ -22,20 +22,20 @@
 
 ## Starting settlements
 
-Senones begins with **3 settlements** and **8,040** people.
+Senones begins with **3 settlements** and **8,900** people.
 
 | Settlement | Region | Size | Population | Already built |
 |---|---|---|---:|---|
-| [Agedincum](/Tarnholm/ris-wiki/wiki/settlements-Agedincum) **(capital)** | [Senonia](/Tarnholm/ris-wiki/wiki/regions-Senonia) | city | 5,040 | 12 buildings |
-| [Senonium](/Tarnholm/ris-wiki/wiki/settlements-Senonium) | [Senonia Septentrionalis](/Tarnholm/ris-wiki/wiki/regions-Senonia_Septentrionalis) | town | 1,500 | 4 buildings |
-| [Eburobriga](/Tarnholm/ris-wiki/wiki/settlements-Eburobriga) | [Senonia Orientalis](/Tarnholm/ris-wiki/wiki/regions-Senonia_Orientalis) | town | 1,500 | 3 buildings |
+| [Agedincum](/Tarnholm/ris-wiki/wiki/settlements-Agedincum) **(capital)** | [Senonia](/Tarnholm/ris-wiki/wiki/regions-Senonia) | city | 5,100 | 12 buildings |
+| [Senonium](/Tarnholm/ris-wiki/wiki/settlements-Senonium) | [Senonia Septentrionalis](/Tarnholm/ris-wiki/wiki/regions-Senonia_Septentrionalis) | town | 2,000 | 3 buildings |
+| [Eburobriga](/Tarnholm/ris-wiki/wiki/settlements-Eburobriga) | [Senonia Orientalis](/Tarnholm/ris-wiki/wiki/regions-Senonia_Orientalis) | town | 1,800 | 3 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Agedincum](/Tarnholm/ris-wiki/wiki/settlements-Agedincum), in [Senonia](/Tarnholm/ris-wiki/wiki/regions-Senonia)** — [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Small Stone Wall](/Tarnholm/ris-wiki/wiki/buildings-defenses), [Grain Silos (Food trade)](/Tarnholm/ris-wiki/wiki/buildings-food_storage), Homeland, [Milling District (Urban)](/Tarnholm/ris-wiki/wiki/buildings-grain_industry), [Sewers (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Paved Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Runoff Water Collection (Crops)](/Tarnholm/ris-wiki/wiki/buildings-rainfed_farming), [Temple](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Agedincum](/Tarnholm/ris-wiki/wiki/settlements-Agedincum), in [Senonia](/Tarnholm/ris-wiki/wiki/regions-Senonia)** — [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Small Stone Wall](/Tarnholm/ris-wiki/wiki/buildings-defenses), [Grain Silos (Food trade)](/Tarnholm/ris-wiki/wiki/buildings-food_storage), Homeland, [Sewers (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Paved Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Contour Furrows (Crops)](/Tarnholm/ris-wiki/wiki/buildings-rainfed_farming), [Temple](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Brewing Quarter (Urban)](/Tarnholm/ris-wiki/wiki/buildings-grain_industry)
 
-**[Senonium](/Tarnholm/ris-wiki/wiki/settlements-Senonium), in [Senonia Septentrionalis](/Tarnholm/ris-wiki/wiki/regions-Senonia_Septentrionalis)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Irrigation Ditches (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming)
+**[Senonium](/Tarnholm/ris-wiki/wiki/settlements-Senonium), in [Senonia Septentrionalis](/Tarnholm/ris-wiki/wiki/regions-Senonia_Septentrionalis)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region)
 
 **[Eburobriga](/Tarnholm/ris-wiki/wiki/settlements-Eburobriga), in [Senonia Orientalis](/Tarnholm/ris-wiki/wiki/regions-Senonia_Orientalis)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region)
 

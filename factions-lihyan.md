@@ -10,7 +10,7 @@
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/lihyan.png" alt="Lihyan" width="120" height="120" style="vertical-align:middle">
 
-**[Arab](/Tarnholm/ris-wiki/wiki/cultures-arab)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/arab.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Arab](/Tarnholm/ris-wiki/wiki/religions-arab) · **2** settlements · capital **Egra** · **3,500** people · **2** characters · **21** faction units · **430** regional
+**[Arab](/Tarnholm/ris-wiki/wiki/cultures-arab)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/arab.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Arab](/Tarnholm/ris-wiki/wiki/religions-arab) · **2** settlements · capital **Egra** · **3,800** people · **2** characters · **21** faction units · **430** regional
 
 </div>
 
@@ -22,19 +22,19 @@
 
 ## Starting settlements
 
-Lihyan begins with **2 settlements** and **3,500** people.
+Lihyan begins with **2 settlements** and **3,800** people.
 
 | Settlement | Region | Size | Population | Already built |
 |---|---|---|---:|---|
-| [Egra](/Tarnholm/ris-wiki/wiki/settlements-Egra) **(capital)** | [Lechienia](/Tarnholm/ris-wiki/wiki/regions-Lechienia) | large town | 2,000 | 10 buildings |
-| [Ausara](/Tarnholm/ris-wiki/wiki/settlements-Ausara) | [Notia Lechienia](/Tarnholm/ris-wiki/wiki/regions-Notia_Lechienia) | town | 1,500 | 3 buildings |
+| [Egra](/Tarnholm/ris-wiki/wiki/settlements-Egra) **(capital)** | [Lechienia](/Tarnholm/ris-wiki/wiki/regions-Lechienia) | large town | 2,200 | 9 buildings |
+| [Ausara](/Tarnholm/ris-wiki/wiki/settlements-Ausara) | [Notia Lechienia](/Tarnholm/ris-wiki/wiki/regions-Notia_Lechienia) | town | 1,600 | 4 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Egra](/Tarnholm/ris-wiki/wiki/settlements-Egra), in [Lechienia](/Tarnholm/ris-wiki/wiki/regions-Lechienia)** — [Camel Herd (Rural)](/Tarnholm/ris-wiki/wiki/buildings-camels_trade), [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Qanat Well (Crops)](/Tarnholm/ris-wiki/wiki/buildings-qanat_farming), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Egra](/Tarnholm/ris-wiki/wiki/settlements-Egra), in [Lechienia](/Tarnholm/ris-wiki/wiki/regions-Lechienia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Qanat Well (Crops)](/Tarnholm/ris-wiki/wiki/buildings-qanat_farming), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Camel Herd (Rural)](/Tarnholm/ris-wiki/wiki/buildings-camels_trade)
 
-**[Ausara](/Tarnholm/ris-wiki/wiki/settlements-Ausara), in [Notia Lechienia](/Tarnholm/ris-wiki/wiki/regions-Notia_Lechienia)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region)
+**[Ausara](/Tarnholm/ris-wiki/wiki/settlements-Ausara), in [Notia Lechienia](/Tarnholm/ris-wiki/wiki/regions-Notia_Lechienia)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market)
 
 </details>
 

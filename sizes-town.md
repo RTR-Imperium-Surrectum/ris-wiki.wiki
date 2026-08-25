@@ -40,7 +40,7 @@ All 8 of the ladders in descr_sm_settlements.txt include it.
 
 ### Building levels first buildable here — 47
 
-**47** levels declare `settlement_min town`, so they are the buildings a settlement can first put up on reaching this size. Counting everything from the bottom of the ladder up to here, **48** of the 273 building levels in the mod are available at this size.
+**47** levels declare `settlement_min town`, so they are the buildings a settlement can first put up on reaching this size. Counting everything from the bottom of the ladder up to here, **48** of the 272 building levels in the mod are available at this size.
 
 <details>
 <summary>The 47 levels</summary>
@@ -53,7 +53,7 @@ All 8 of the ladders in descr_sm_settlements.txt include it.
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/e_hellenistic__farms_1.png" alt="" width="32"> | [**Date Palm Plantation (Rural)**](/Tarnholm/ris-wiki/wiki/buildings-dates_cultivation) | [dates cultivation](/Tarnholm/ris-wiki/wiki/buildings-dates_cultivation) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__gov1.png" alt="" width="32"> | [**Dependency**](/Tarnholm/ris-wiki/wiki/buildings-governmenta) | [governmentA](/Tarnholm/ris-wiki/wiki/buildings-governmenta) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__gov3.png" alt="" width="32"> | [**Direct Rule**](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | [governmentC](/Tarnholm/ris-wiki/wiki/buildings-governmentc) |
-|  | [**Elephant Hunters (Rural)**](/Tarnholm/ris-wiki/wiki/buildings-ivory_trade) | [ivory trade](/Tarnholm/ris-wiki/wiki/buildings-ivory_trade) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__ivory_1.png" alt="" width="32"> | [**Elephant Hunters (Rural)**](/Tarnholm/ris-wiki/wiki/buildings-ivory_trade) | [ivory trade](/Tarnholm/ris-wiki/wiki/buildings-ivory_trade) |
 |  | [**Farms**](/Tarnholm/ris-wiki/wiki/buildings-farms) | [farms](/Tarnholm/ris-wiki/wiki/buildings-farms) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__governors_villa.png" alt="" width="32"> | [**Governor's Villa**](/Tarnholm/ris-wiki/wiki/buildings-core_building) | [core building](/Tarnholm/ris-wiki/wiki/buildings-core_building) |
 |  | [**Grain Imports (Food trade)**](/Tarnholm/ris-wiki/wiki/buildings-grain_imports) | [grain imports](/Tarnholm/ris-wiki/wiki/buildings-grain_imports) |
@@ -88,7 +88,7 @@ All 8 of the ladders in descr_sm_settlements.txt include it.
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__colony_1.png" alt="" width="32"> | [**Small Colony**](/Tarnholm/ris-wiki/wiki/buildings-colony) | [colony](/Tarnholm/ris-wiki/wiki/buildings-colony) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__granary.png" alt="" width="32"> | [**Small Granary (Food trade)**](/Tarnholm/ris-wiki/wiki/buildings-food_storage) | [food storage](/Tarnholm/ris-wiki/wiki/buildings-food_storage) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__papyrus_1.png" alt="" width="32"> | [**Small Papyrus Plantation (Rural)**](/Tarnholm/ris-wiki/wiki/buildings-papyrus_maker) | [papyrus maker](/Tarnholm/ris-wiki/wiki/buildings-papyrus_maker) |
-|  | [**Small Treasury**](/Tarnholm/ris-wiki/wiki/buildings-capital_treasury) | [capital treasury](/Tarnholm/ris-wiki/wiki/buildings-capital_treasury) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__treasury.png" alt="" width="32"> | [**Small Treasury**](/Tarnholm/ris-wiki/wiki/buildings-capital_treasury) | [capital treasury](/Tarnholm/ris-wiki/wiki/buildings-capital_treasury) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__stone_1.png" alt="" width="32"> | [**Stone Quarry (Industry)**](/Tarnholm/ris-wiki/wiki/buildings-stone_quarry) | [stone quarry](/Tarnholm/ris-wiki/wiki/buildings-stone_quarry) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__trader.png" alt="" width="32"> | [**Tar Gatherer (Industry)**](/Tarnholm/ris-wiki/wiki/buildings-pitch_gathering) | [pitch gathering](/Tarnholm/ris-wiki/wiki/buildings-pitch_gathering) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__port.png" alt="" width="32"> | [**Trade Port**](/Tarnholm/ris-wiki/wiki/buildings-port_buildings) | [port buildings](/Tarnholm/ris-wiki/wiki/buildings-port_buildings) |
@@ -97,14 +97,14 @@ All 8 of the ladders in descr_sm_settlements.txt include it.
 
 </details>
 
-### Units first raisable here — 739
+### Units first raisable here — 740
 
-**739** units cannot be raised in a smaller settlement — the smallest building level that lists them needs this size. Cumulatively **739** of the 743 distinct units the recruitment file names are raisable at this size.
+**740** units cannot be raised in a smaller settlement — the smallest building level that lists them needs this size. Cumulatively **740** of the 744 distinct units the recruitment file names are raisable at this size.
 
-The roster cards are left off this table on purpose: at 739 rows they would be 739 images on one page. Each unit's own page has its card.
+The roster cards are left off this table on purpose: at 740 rows they would be 740 images on one page. Each unit's own page has its card.
 
 <details>
-<summary>The 739 units</summary>
+<summary>The 740 units</summary>
 
 | Unit | Raised at |
 |---|---|
@@ -261,8 +261,8 @@ The roster cards are left off this table on purpose: at 739 rows they would be 7
 | [**Cappadocian Cataphracts**](/Tarnholm/ris-wiki/wiki/units-cappadocian_cataphracts) | [**Direct Rule**](/Tarnholm/ris-wiki/wiki/buildings-governmentc), [**Homeland**](/Tarnholm/ris-wiki/wiki/buildings-governmentd), [**Training Grounds**](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [**Local Garrisons**](/Tarnholm/ris-wiki/wiki/buildings-garrison) |
 | [**Cappadocian Cavalry**](/Tarnholm/ris-wiki/wiki/units-cappadocian_cavalry) | [**Region Information Scroll**](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [**Indirect Rule**](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [**Direct Rule**](/Tarnholm/ris-wiki/wiki/buildings-governmentc), [**Homeland**](/Tarnholm/ris-wiki/wiki/buildings-governmentd), [**Training Grounds**](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [**Local Garrisons**](/Tarnholm/ris-wiki/wiki/buildings-garrison) |
 | [**Cappadocian Chariots**](/Tarnholm/ris-wiki/wiki/units-cappadocian_chariots) | [**Indirect Rule**](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [**Direct Rule**](/Tarnholm/ris-wiki/wiki/buildings-governmentc), [**Homeland**](/Tarnholm/ris-wiki/wiki/buildings-governmentd), [**Training Grounds**](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [**Local Garrisons**](/Tarnholm/ris-wiki/wiki/buildings-garrison) |
-| [**Cappadocian General**](/Tarnholm/ris-wiki/wiki/units-cappadocian_general) | [**Direct Rule**](/Tarnholm/ris-wiki/wiki/buildings-governmentc), [**Homeland**](/Tarnholm/ris-wiki/wiki/buildings-governmentd) |
-| [**Cappadocian General (Late)**](/Tarnholm/ris-wiki/wiki/units-cappadocian_general_late) | [**Direct Rule**](/Tarnholm/ris-wiki/wiki/buildings-governmentc), [**Homeland**](/Tarnholm/ris-wiki/wiki/buildings-governmentd) |
+| [**Cappadocian General's Bodyguard**](/Tarnholm/ris-wiki/wiki/units-cappadocian_general) | [**Direct Rule**](/Tarnholm/ris-wiki/wiki/buildings-governmentc), [**Homeland**](/Tarnholm/ris-wiki/wiki/buildings-governmentd) |
+| [**Cappadocian General's Bodyguard (Late)**](/Tarnholm/ris-wiki/wiki/units-cappadocian_general_late) | [**Direct Rule**](/Tarnholm/ris-wiki/wiki/buildings-governmentc), [**Homeland**](/Tarnholm/ris-wiki/wiki/buildings-governmentd) |
 | [**Cappadocian Heavy Skirmisher Cavalry**](/Tarnholm/ris-wiki/wiki/units-cappadocian_heavy_skirmisher_cavalry) | [**Indirect Rule**](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [**Direct Rule**](/Tarnholm/ris-wiki/wiki/buildings-governmentc), [**Homeland**](/Tarnholm/ris-wiki/wiki/buildings-governmentd), [**Training Grounds**](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [**Local Garrisons**](/Tarnholm/ris-wiki/wiki/buildings-garrison) |
 | [**Cappadocian Javelinmen**](/Tarnholm/ris-wiki/wiki/units-cappadocian_javelinmen) | [**Region Information Scroll**](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [**Indirect Rule**](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [**Direct Rule**](/Tarnholm/ris-wiki/wiki/buildings-governmentc), [**Homeland**](/Tarnholm/ris-wiki/wiki/buildings-governmentd), [**Training Grounds**](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [**Local Garrisons**](/Tarnholm/ris-wiki/wiki/buildings-garrison) |
 | [**Cappadocian Levy Spearmen**](/Tarnholm/ris-wiki/wiki/units-cappadocian_levy_spearmen) | [**Region Information Scroll**](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [**Indirect Rule**](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [**Direct Rule**](/Tarnholm/ris-wiki/wiki/buildings-governmentc), [**Homeland**](/Tarnholm/ris-wiki/wiki/buildings-governmentd), [**Training Grounds**](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [**Local Garrisons**](/Tarnholm/ris-wiki/wiki/buildings-garrison) |
@@ -733,11 +733,12 @@ The roster cards are left off this table on purpose: at 739 rows they would be 7
 | [**Scordiscian Noble Cavalry**](/Tarnholm/ris-wiki/wiki/units-scordiscian_noble_cavalry) | [**Region Information Scroll**](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [**Indirect Rule**](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [**Direct Rule**](/Tarnholm/ris-wiki/wiki/buildings-governmentc), [**Homeland**](/Tarnholm/ris-wiki/wiki/buildings-governmentd), [**Training Grounds**](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [**Local Garrisons**](/Tarnholm/ris-wiki/wiki/buildings-garrison) |
 | [**Scutarii Cavalry**](/Tarnholm/ris-wiki/wiki/units-iberian_heavy_cavalry) | [**Region Information Scroll**](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [**Indirect Rule**](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [**Direct Rule**](/Tarnholm/ris-wiki/wiki/buildings-governmentc), [**Homeland**](/Tarnholm/ris-wiki/wiki/buildings-governmentd), [**Training Grounds**](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [**Local Garrisons**](/Tarnholm/ris-wiki/wiki/buildings-garrison) |
 | [**Scutarii Spearmen**](/Tarnholm/ris-wiki/wiki/units-iberian_heavy_swordsmen) | [**Region Information Scroll**](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [**Indirect Rule**](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [**Direct Rule**](/Tarnholm/ris-wiki/wiki/buildings-governmentc), [**Homeland**](/Tarnholm/ris-wiki/wiki/buildings-governmentd), [**Training Grounds**](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [**Local Garrisons**](/Tarnholm/ris-wiki/wiki/buildings-garrison) |
-| [**Scythian Archers**](/Tarnholm/ris-wiki/wiki/units-scythian_archers) | [**Region Information Scroll**](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [**Training Grounds**](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [**Local Garrisons**](/Tarnholm/ris-wiki/wiki/buildings-garrison) |
+| [**Scythian Archers**](/Tarnholm/ris-wiki/wiki/units-scythian_archers) | [**Region Information Scroll**](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [**Direct Rule**](/Tarnholm/ris-wiki/wiki/buildings-governmentc), [**Homeland**](/Tarnholm/ris-wiki/wiki/buildings-governmentd), [**Training Grounds**](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [**Local Garrisons**](/Tarnholm/ris-wiki/wiki/buildings-garrison) |
 | [**Scythian Cataphracts**](/Tarnholm/ris-wiki/wiki/units-scythian_heavy_cavalry) | [**Region Information Scroll**](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [**Training Grounds**](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [**Local Garrisons**](/Tarnholm/ris-wiki/wiki/buildings-garrison) |
-| [**Scythian Horse Archers**](/Tarnholm/ris-wiki/wiki/units-scythian_horse_archers) | [**Region Information Scroll**](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [**Training Grounds**](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [**Local Garrisons**](/Tarnholm/ris-wiki/wiki/buildings-garrison) |
-| [**Scythian Noble Cavalry**](/Tarnholm/ris-wiki/wiki/units-scythian_royal_cavalry) | [**Region Information Scroll**](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [**Training Grounds**](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [**Local Garrisons**](/Tarnholm/ris-wiki/wiki/buildings-garrison) |
-| [**Scythian Royal Infantry**](/Tarnholm/ris-wiki/wiki/units-scythian_royal_infantry) | [**Region Information Scroll**](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [**Training Grounds**](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [**Local Garrisons**](/Tarnholm/ris-wiki/wiki/buildings-garrison) |
+| [**Scythian General**](/Tarnholm/ris-wiki/wiki/units-scythian_general) | [**Direct Rule**](/Tarnholm/ris-wiki/wiki/buildings-governmentc), [**Homeland**](/Tarnholm/ris-wiki/wiki/buildings-governmentd) |
+| [**Scythian Horse Archers**](/Tarnholm/ris-wiki/wiki/units-scythian_horse_archers) | [**Region Information Scroll**](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [**Indirect Rule**](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [**Direct Rule**](/Tarnholm/ris-wiki/wiki/buildings-governmentc), [**Homeland**](/Tarnholm/ris-wiki/wiki/buildings-governmentd), [**Training Grounds**](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [**Local Garrisons**](/Tarnholm/ris-wiki/wiki/buildings-garrison) |
+| [**Scythian Noble Cavalry**](/Tarnholm/ris-wiki/wiki/units-scythian_royal_cavalry) | [**Region Information Scroll**](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [**Direct Rule**](/Tarnholm/ris-wiki/wiki/buildings-governmentc), [**Homeland**](/Tarnholm/ris-wiki/wiki/buildings-governmentd), [**Training Grounds**](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [**Local Garrisons**](/Tarnholm/ris-wiki/wiki/buildings-garrison) |
+| [**Scythian Royal Infantry**](/Tarnholm/ris-wiki/wiki/units-scythian_royal_infantry) | [**Region Information Scroll**](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [**Direct Rule**](/Tarnholm/ris-wiki/wiki/buildings-governmentc), [**Homeland**](/Tarnholm/ris-wiki/wiki/buildings-governmentd), [**Training Grounds**](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [**Local Garrisons**](/Tarnholm/ris-wiki/wiki/buildings-garrison) |
 | [**Scytho-Bosporan Archers**](/Tarnholm/ris-wiki/wiki/units-scytho_bosporan_archers) | [**Region Information Scroll**](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [**Indirect Rule**](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [**Direct Rule**](/Tarnholm/ris-wiki/wiki/buildings-governmentc), [**Homeland**](/Tarnholm/ris-wiki/wiki/buildings-governmentd), [**Training Grounds**](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [**Local Garrisons**](/Tarnholm/ris-wiki/wiki/buildings-garrison) |
 | [**Scytho-Bosporan Horse Archers**](/Tarnholm/ris-wiki/wiki/units-scytho_bosporan_horse_archers) | [**Region Information Scroll**](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [**Indirect Rule**](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [**Direct Rule**](/Tarnholm/ris-wiki/wiki/buildings-governmentc), [**Homeland**](/Tarnholm/ris-wiki/wiki/buildings-governmentd), [**Training Grounds**](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [**Local Garrisons**](/Tarnholm/ris-wiki/wiki/buildings-garrison) |
 | [**Scytho-Bosporan Infantry**](/Tarnholm/ris-wiki/wiki/units-scytho_bosporan_infantry) | [**Region Information Scroll**](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [**Indirect Rule**](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [**Direct Rule**](/Tarnholm/ris-wiki/wiki/buildings-governmentc), [**Homeland**](/Tarnholm/ris-wiki/wiki/buildings-governmentd), [**Training Grounds**](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [**Local Garrisons**](/Tarnholm/ris-wiki/wiki/buildings-garrison) |
@@ -832,7 +833,7 @@ The roster cards are left off this table on purpose: at 739 rows they would be 7
 | [**Triarii (Polybian)**](/Tarnholm/ris-wiki/wiki/units-roman_polybian_triarii) | [**Direct Rule**](/Tarnholm/ris-wiki/wiki/buildings-governmentc), [**Homeland**](/Tarnholm/ris-wiki/wiki/buildings-governmentd) |
 | [**Triremes**](/Tarnholm/ris-wiki/wiki/units-naval_trireme) | [**Trade Port**](/Tarnholm/ris-wiki/wiki/buildings-port_buildings) |
 | [**Tylisian Heavy Spearmen**](/Tarnholm/ris-wiki/wiki/units-segobrigian_heavy_spearmen) | [**Region Information Scroll**](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [**Direct Rule**](/Tarnholm/ris-wiki/wiki/buildings-governmentc), [**Homeland**](/Tarnholm/ris-wiki/wiki/buildings-governmentd), [**Training Grounds**](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [**Local Garrisons**](/Tarnholm/ris-wiki/wiki/buildings-garrison) |
-| [**Umbrian General**](/Tarnholm/ris-wiki/wiki/units-umbrian_general) | [**Direct Rule**](/Tarnholm/ris-wiki/wiki/buildings-governmentc), [**Homeland**](/Tarnholm/ris-wiki/wiki/buildings-governmentd) |
+| [**Umbrian General's Bodyguard**](/Tarnholm/ris-wiki/wiki/units-umbrian_general) | [**Direct Rule**](/Tarnholm/ris-wiki/wiki/buildings-governmentc), [**Homeland**](/Tarnholm/ris-wiki/wiki/buildings-governmentd) |
 | [**Umbrian Heavy Cavalry**](/Tarnholm/ris-wiki/wiki/units-umbrian_heavy_cavalry) | [**Region Information Scroll**](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [**Direct Rule**](/Tarnholm/ris-wiki/wiki/buildings-governmentc), [**Homeland**](/Tarnholm/ris-wiki/wiki/buildings-governmentd) |
 | [**Umbrian Heavy Spearmen**](/Tarnholm/ris-wiki/wiki/units-umbrian_heavy_spearmen) | [**Region Information Scroll**](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [**Direct Rule**](/Tarnholm/ris-wiki/wiki/buildings-governmentc), [**Homeland**](/Tarnholm/ris-wiki/wiki/buildings-governmentd), [**Training Grounds**](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [**Local Garrisons**](/Tarnholm/ris-wiki/wiki/buildings-garrison) |
 | [**Umbrian Hoplites**](/Tarnholm/ris-wiki/wiki/units-umbrian_hoplites) | [**Region Information Scroll**](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [**Direct Rule**](/Tarnholm/ris-wiki/wiki/buildings-governmentc), [**Homeland**](/Tarnholm/ris-wiki/wiki/buildings-governmentd) |
@@ -854,14 +855,14 @@ The roster cards are left off this table on purpose: at 739 rows they would be 7
 
 _Nothing in the mod is withheld for a settlement being **this large or larger**. The size clause
 in export_descr_buildings.txt is `settlement_min`, a field on a building level rather than a
-condition, and it appears **273** times with **0** of them negated —
+condition, and it appears **272** times with **0** of them negated —
 a field cannot be. There is no `settlement_max_level` in the file (**0** occurrences) and no
 `settlement_min_level` either (**0**), and **0** `requires` expressions in the whole
 file mention a settlement size at all._
 
 ## At the campaign start
 
-**716** of the 1,305 settlements the campaign file places begin at this size — 54.9% of them. 2 of those are a faction's capital.
+**717** of the 1,306 settlements the campaign file places begin at this size — 54.9% of them. 2 of those are a faction's capital.
 
 <details>
 <summary>Who holds them (122 factions)</summary>
@@ -907,6 +908,7 @@ file mention a settlement size at all._
 | [Bactria](/Tarnholm/ris-wiki/wiki/factions-bactria) | e_hellenistic | 2 |
 | [Bituriges](/Tarnholm/ris-wiki/wiki/factions-bituriges) | barbarian | 2 |
 | [Catuvellauni](/Tarnholm/ris-wiki/wiki/factions-catuvellauni) | brittonic | 2 |
+| [Chatti](/Tarnholm/ris-wiki/wiki/factions-chatti) | germanic | 2 |
 | [Chorasmia](/Tarnholm/ris-wiki/wiki/factions-chorasmia) | scythian | 2 |
 | [Costoboci](/Tarnholm/ris-wiki/wiki/factions-costoboci) | dacian | 2 |
 | [Dardania](/Tarnholm/ris-wiki/wiki/factions-dardania) | illyrian | 2 |
@@ -942,7 +944,6 @@ file mention a settlement size at all._
 | [Carpetani](/Tarnholm/ris-wiki/wiki/factions-carpetani) | celtiberian | 1 |
 | [Celtici](/Tarnholm/ris-wiki/wiki/factions-celtici) | celtiberian | 1 |
 | [Cenomani](/Tarnholm/ris-wiki/wiki/factions-cenomani) | barbarian | 1 |
-| [Chatti](/Tarnholm/ris-wiki/wiki/factions-chatti) | germanic | 1 |
 | [Chauci](/Tarnholm/ris-wiki/wiki/factions-chauci) | germanic | 1 |
 | [Chersonesus](/Tarnholm/ris-wiki/wiki/factions-chersonesus) | greek | 1 |
 | [Colchians](/Tarnholm/ris-wiki/wiki/factions-colchians) | eastern | 1 |
@@ -994,726 +995,727 @@ file mention a settlement size at all._
 </details>
 
 <details>
-<summary>Every settlement that begins at this size (716)</summary>
+<summary>Every settlement that begins at this size (717)</summary>
 
 | Settlement | Held by | Population | Buildings |
 |---|---|---:|---:|
-| [Abai](/Tarnholm/ris-wiki/wiki/settlements-Abai) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,400 | 2 |
-| [Abastaniopolis](/Tarnholm/ris-wiki/wiki/settlements-Abastaniopolis) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,750 | 4 |
-| [Abila](/Tarnholm/ris-wiki/wiki/settlements-Abila) | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) | 1,300 | 3 |
-| [Acervo](/Tarnholm/ris-wiki/wiki/settlements-Acervo) | [Taurisci](/Tarnholm/ris-wiki/wiki/factions-taurisci) | 1,500 | 3 |
-| [Achaia Polis](/Tarnholm/ris-wiki/wiki/settlements-Achaia_Polis) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 1,000 | 4 |
-| [Acidava](/Tarnholm/ris-wiki/wiki/settlements-Acidava) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,100 | 2 |
-| [Adaboulopolis](/Tarnholm/ris-wiki/wiki/settlements-Adaboulopolis) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,700 | 2 |
-| [Adoulis](/Tarnholm/ris-wiki/wiki/settlements-Adoulis) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,500 | 3 |
-| [Aegitna](/Tarnholm/ris-wiki/wiki/settlements-Aegitna) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,500 | 3 |
-| [Aestium](/Tarnholm/ris-wiki/wiki/settlements-Aestium) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 420 | 5 |
-| [Agalassopolis](/Tarnholm/ris-wiki/wiki/settlements-Agalassopolis) | [Indians](/Tarnholm/ris-wiki/wiki/factions-indians) | 950 | 5 |
-| [Agathe](/Tarnholm/ris-wiki/wiki/settlements-Agathe) | [Massalia](/Tarnholm/ris-wiki/wiki/factions-massalia) | 1,300 | 4 |
-| [Agathyrson Taphai](/Tarnholm/ris-wiki/wiki/settlements-Agathyrson_Taphai) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,200 | 2 |
-| [Agrianon Teichos](/Tarnholm/ris-wiki/wiki/settlements-Agrianon_Teichos) | [Antigonid Kingdom](/Tarnholm/ris-wiki/wiki/factions-antigonid) | 1,000 | 3 |
-| [Aiginion](/Tarnholm/ris-wiki/wiki/settlements-Aiginion) | [Antigonid Kingdom](/Tarnholm/ris-wiki/wiki/factions-antigonid) | 1,000 | 4 |
-| [Ailana](/Tarnholm/ris-wiki/wiki/settlements-Ailana) | [Nabataea](/Tarnholm/ris-wiki/wiki/factions-nabataea) | 1,700 | 5 |
-| [Aithiopikon Kome](/Tarnholm/ris-wiki/wiki/settlements-Aithiopikon_Kome) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 800 | 4 |
-| [Aizanoi](/Tarnholm/ris-wiki/wiki/settlements-Aizanoi) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 1,600 | 3 |
-| [Akanthos](/Tarnholm/ris-wiki/wiki/settlements-Akanthos) | [Antigonid Kingdom](/Tarnholm/ris-wiki/wiki/factions-antigonid) | 1,200 | 4 |
-| [Akibiopolis](/Tarnholm/ris-wiki/wiki/settlements-Akibiopolis) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 400 | 2 |
-| [Akouminkon](/Tarnholm/ris-wiki/wiki/settlements-Akouminkon) | [Scordisci](/Tarnholm/ris-wiki/wiki/factions-scordisci) | 1,500 | 3 |
-| [Alcimoennis](/Tarnholm/ris-wiki/wiki/settlements-Alcimoennis) | [Helvetii](/Tarnholm/ris-wiki/wiki/factions-helvetii) | 1,500 | 4 |
-| [Aleria](/Tarnholm/ris-wiki/wiki/settlements-Aleria) | [Carthage](/Tarnholm/ris-wiki/wiki/factions-carthage) | 1,500 | 5 |
-| [Alesia](/Tarnholm/ris-wiki/wiki/settlements-Alesia) | [Aedui](/Tarnholm/ris-wiki/wiki/factions-aedui) | 1,440 | 3 |
-| [Alexandreia-Boukephala](/Tarnholm/ris-wiki/wiki/settlements-Alexandreia-Boukephala) | [Indians](/Tarnholm/ris-wiki/wiki/factions-indians) | 1,600 | 7 |
-| [Alexandreia-Oreitaia](/Tarnholm/ris-wiki/wiki/settlements-Alexandreia-Oreitaia) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,100 | 3 |
-| [Alexandreia-Oxeiane](/Tarnholm/ris-wiki/wiki/settlements-Alexandreia-Oxeiane) | [Bactria](/Tarnholm/ris-wiki/wiki/factions-bactria) | 1,500 | 3 |
-| [Alexandreia-Sogdia](/Tarnholm/ris-wiki/wiki/settlements-Alexandreia-Sogdia) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,450 | 3 |
-| [Alexandrou Limen](/Tarnholm/ris-wiki/wiki/settlements-Alexandrou_Limen) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,500 | 3 |
-| [Alexandrou Parembole](/Tarnholm/ris-wiki/wiki/settlements-Alexandrou_Parembole) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 400 | 3 |
-| [Alikodra](/Tarnholm/ris-wiki/wiki/settlements-Alikodra) | [Chorasmia](/Tarnholm/ris-wiki/wiki/factions-chorasmia) | 1,500 | 3 |
-| [Althaea](/Tarnholm/ris-wiki/wiki/settlements-Althaea) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,500 | 2 |
-| [Althiburos](/Tarnholm/ris-wiki/wiki/settlements-Althiburos) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,500 | 2 |
-| [Altinum](/Tarnholm/ris-wiki/wiki/settlements-Altinum) | [Veneti](/Tarnholm/ris-wiki/wiki/factions-veneti) | 1,500 | 4 |
-| [Amakatis](/Tarnholm/ris-wiki/wiki/settlements-Amakatis) | [Indians](/Tarnholm/ris-wiki/wiki/factions-indians) | 1,200 | 5 |
-| [Amardion Phrourion](/Tarnholm/ris-wiki/wiki/settlements-Amardion_Phrourion) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 1,000 | 3 |
-| [Amathe](/Tarnholm/ris-wiki/wiki/settlements-Amathe) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 1,600 | 3 |
-| [Ambiacum](/Tarnholm/ris-wiki/wiki/settlements-Ambiacum) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,200 | 2 |
-| [Ambilatrium](/Tarnholm/ris-wiki/wiki/settlements-Ambilatrium) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,500 | 4 |
-| [Ambisontium](/Tarnholm/ris-wiki/wiki/settlements-Ambisontium) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,500 | 2 |
-| [Ammonion](/Tarnholm/ris-wiki/wiki/settlements-Ammonion) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 400 | 3 |
-| [Ampsivarium](/Tarnholm/ris-wiki/wiki/settlements-Ampsivarium) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 800 | 3 |
-| [Amyrgion Kome](/Tarnholm/ris-wiki/wiki/settlements-Amyrgion_Kome) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,200 | 6 |
-| [Amyrgon Taphai](/Tarnholm/ris-wiki/wiki/settlements-Amyrgon_Taphai) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,200 | 2 |
-| [Anatolon Skython Taphai](/Tarnholm/ris-wiki/wiki/settlements-Anatolon_Skython_Taphai) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,100 | 2 |
-| [Andelos](/Tarnholm/ris-wiki/wiki/settlements-Andelos) | [Vascones](/Tarnholm/ris-wiki/wiki/factions-vascones) | 1,500 | 3 |
-| [Andemantunnum](/Tarnholm/ris-wiki/wiki/settlements-Andemantunnum) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,400 | 2 |
-| [Andosinium](/Tarnholm/ris-wiki/wiki/settlements-Andosinium) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,500 | 2 |
-| [Androphagon Kome](/Tarnholm/ris-wiki/wiki/settlements-Androphagon_Kome) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 800 | 2 |
-| [Anglium](/Tarnholm/ris-wiki/wiki/settlements-Anglium) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 550 | 3 |
-| [Anisa](/Tarnholm/ris-wiki/wiki/settlements-Anisa) | [Cappadocia](/Tarnholm/ris-wiki/wiki/factions-cappadocia) | 2,200 | 3 |
-| [Ankyra](/Tarnholm/ris-wiki/wiki/settlements-Ankyra) | [Galatians](/Tarnholm/ris-wiki/wiki/factions-galatians) | 1,000 | 5 |
-| [Antachara](/Tarnholm/ris-wiki/wiki/settlements-Antachara) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,850 | 2 |
-| [Anthemousias-Batnai](/Tarnholm/ris-wiki/wiki/settlements-Anthemousias-Batnai) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 1,400 | 4 |
-| [Antigoneia-Chaonia](/Tarnholm/ris-wiki/wiki/settlements-Antigoneia-Chaonia) | [Epirus](/Tarnholm/ris-wiki/wiki/factions-epirus) | 1,500 | 4 |
-| [Antiocheia-Alabanda](/Tarnholm/ris-wiki/wiki/settlements-Antiocheia-Alabanda) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 1,600 | 3 |
-| [Antiocheia-Pisidia](/Tarnholm/ris-wiki/wiki/settlements-Antiocheia-Pisidia) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 1,000 | 4 |
-| [Antipolis](/Tarnholm/ris-wiki/wiki/settlements-Antipolis) | [Massalia](/Tarnholm/ris-wiki/wiki/factions-massalia) | 950 | 4 |
-| [Antunnacum](/Tarnholm/ris-wiki/wiki/settlements-Antunnacum) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,250 | 2 |
-| [Aornos-Embolima](/Tarnholm/ris-wiki/wiki/settlements-Aornos-Embolima) | [Indians](/Tarnholm/ris-wiki/wiki/factions-indians) | 1,500 | 4 |
-| [Apasiakon Taphai](/Tarnholm/ris-wiki/wiki/settlements-Apasiakon_Taphai) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,200 | 2 |
-| [Apauarktike](/Tarnholm/ris-wiki/wiki/settlements-Apauarktike) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 1,200 | 3 |
-| [Aphrodisias](/Tarnholm/ris-wiki/wiki/settlements-Aphrodisias) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 1,400 | 3 |
-| [Apokopa](/Tarnholm/ris-wiki/wiki/settlements-Apokopa) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,450 | 3 |
-| [Apros](/Tarnholm/ris-wiki/wiki/settlements-Apros) | [Seleucid Rebels](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 2,200 | 4 |
-| [Ara Bona](/Tarnholm/ris-wiki/wiki/settlements-Ara_Bona) | [Taurisci](/Tarnholm/ris-wiki/wiki/factions-taurisci) | 1,500 | 3 |
-| [Araba](/Tarnholm/ris-wiki/wiki/settlements-Araba) | [Kush](/Tarnholm/ris-wiki/wiki/factions-kush) | 1,200 | 4 |
-| [Arabias Emporion](/Tarnholm/ris-wiki/wiki/settlements-Arabias_Emporion) | [Himyar](/Tarnholm/ris-wiki/wiki/factions-himyar) | 1,500 | 4 |
-| [Arachotos](/Tarnholm/ris-wiki/wiki/settlements-Arachotos) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,400 | 2 |
-| [Aramaua](/Tarnholm/ris-wiki/wiki/settlements-Aramaua) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,500 | 2 |
-| [Aratis](/Tarnholm/ris-wiki/wiki/settlements-Aratis) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,500 | 2 |
-| [Arcinna](/Tarnholm/ris-wiki/wiki/settlements-Arcinna) | [Buri](/Tarnholm/ris-wiki/wiki/factions-buri) | 1,500 | 3 |
-| [Arethousa](/Tarnholm/ris-wiki/wiki/settlements-Arethousa) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 1,500 | 4 |
-| [Argentomagus](/Tarnholm/ris-wiki/wiki/settlements-Argentomagus) | [Bituriges](/Tarnholm/ris-wiki/wiki/factions-bituriges) | 1,500 | 3 |
-| [Argippon Taphai](/Tarnholm/ris-wiki/wiki/settlements-Argippon_Taphai) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,700 | 2 |
-| [Argithea](/Tarnholm/ris-wiki/wiki/settlements-Argithea) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 800 | 2 |
-| [Argos-Amphilochia](/Tarnholm/ris-wiki/wiki/settlements-Argos-Amphilochia) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 800 | 3 |
-| [Argyruntum](/Tarnholm/ris-wiki/wiki/settlements-Argyruntum) | [Iapodes](/Tarnholm/ris-wiki/wiki/factions-iapodes) | 1,600 | 5 |
+| [Abai](/Tarnholm/ris-wiki/wiki/settlements-Abai) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,600 | 3 |
+| [Abastaniopolis](/Tarnholm/ris-wiki/wiki/settlements-Abastaniopolis) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,900 | 5 |
+| [Abila](/Tarnholm/ris-wiki/wiki/settlements-Abila) | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) | 1,800 | 3 |
+| [Acervo](/Tarnholm/ris-wiki/wiki/settlements-Acervo) | [Taurisci](/Tarnholm/ris-wiki/wiki/factions-taurisci) | 2,000 | 3 |
+| [Achaia Polis](/Tarnholm/ris-wiki/wiki/settlements-Achaia_Polis) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 1,400 | 4 |
+| [Acidava](/Tarnholm/ris-wiki/wiki/settlements-Acidava) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,700 | 2 |
+| [Adaboulopolis](/Tarnholm/ris-wiki/wiki/settlements-Adaboulopolis) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 2,000 | 2 |
+| [Adoulis](/Tarnholm/ris-wiki/wiki/settlements-Adoulis) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 2,400 | 5 |
+| [Aegitna](/Tarnholm/ris-wiki/wiki/settlements-Aegitna) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,900 | 4 |
+| [Aestium](/Tarnholm/ris-wiki/wiki/settlements-Aestium) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,500 | 5 |
+| [Agalassopolis](/Tarnholm/ris-wiki/wiki/settlements-Agalassopolis) | [Indians](/Tarnholm/ris-wiki/wiki/factions-indians) | 1,900 | 6 |
+| [Agathe](/Tarnholm/ris-wiki/wiki/settlements-Agathe) | [Massalia](/Tarnholm/ris-wiki/wiki/factions-massalia) | 1,700 | 6 |
+| [Agathyrson Taphai](/Tarnholm/ris-wiki/wiki/settlements-Agathyrson_Taphai) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,400 | 3 |
+| [Agrianon Teichos](/Tarnholm/ris-wiki/wiki/settlements-Agrianon_Teichos) | [Antigonid Kingdom](/Tarnholm/ris-wiki/wiki/factions-antigonid) | 2,000 | 4 |
+| [Aiginion](/Tarnholm/ris-wiki/wiki/settlements-Aiginion) | [Antigonid Kingdom](/Tarnholm/ris-wiki/wiki/factions-antigonid) | 1,600 | 5 |
+| [Ailana](/Tarnholm/ris-wiki/wiki/settlements-Ailana) | [Nabataea](/Tarnholm/ris-wiki/wiki/factions-nabataea) | 2,000 | 6 |
+| [Aithiopikon Kome](/Tarnholm/ris-wiki/wiki/settlements-Aithiopikon_Kome) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,100 | 4 |
+| [Aizanoi](/Tarnholm/ris-wiki/wiki/settlements-Aizanoi) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 1,800 | 3 |
+| [Akanthos](/Tarnholm/ris-wiki/wiki/settlements-Akanthos) | [Antigonid Kingdom](/Tarnholm/ris-wiki/wiki/factions-antigonid) | 1,400 | 6 |
+| [Akibiopolis](/Tarnholm/ris-wiki/wiki/settlements-Akibiopolis) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,200 | 2 |
+| [Akouminkon](/Tarnholm/ris-wiki/wiki/settlements-Akouminkon) | [Scordisci](/Tarnholm/ris-wiki/wiki/factions-scordisci) | 1,800 | 5 |
+| [Alcimoennis](/Tarnholm/ris-wiki/wiki/settlements-Alcimoennis) | [Helvetii](/Tarnholm/ris-wiki/wiki/factions-helvetii) | 2,000 | 5 |
+| [Aleria](/Tarnholm/ris-wiki/wiki/settlements-Aleria) | [Carthage](/Tarnholm/ris-wiki/wiki/factions-carthage) | 1,700 | 7 |
+| [Alesia](/Tarnholm/ris-wiki/wiki/settlements-Alesia) | [Aedui](/Tarnholm/ris-wiki/wiki/factions-aedui) | 2,200 | 4 |
+| [Alexandreia-Boukephala](/Tarnholm/ris-wiki/wiki/settlements-Alexandreia-Boukephala) | [Indians](/Tarnholm/ris-wiki/wiki/factions-indians) | 2,800 | 8 |
+| [Alexandreia-Oreitaia](/Tarnholm/ris-wiki/wiki/settlements-Alexandreia-Oreitaia) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,400 | 4 |
+| [Alexandreia-Oxeiane](/Tarnholm/ris-wiki/wiki/settlements-Alexandreia-Oxeiane) | [Bactria](/Tarnholm/ris-wiki/wiki/factions-bactria) | 1,800 | 5 |
+| [Alexandreia-Sogdia](/Tarnholm/ris-wiki/wiki/settlements-Alexandreia-Sogdia) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 2,000 | 4 |
+| [Alexandrou Limen](/Tarnholm/ris-wiki/wiki/settlements-Alexandrou_Limen) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 2,100 | 5 |
+| [Alexandrou Parembole](/Tarnholm/ris-wiki/wiki/settlements-Alexandrou_Parembole) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,200 | 3 |
+| [Alikodra](/Tarnholm/ris-wiki/wiki/settlements-Alikodra) | [Chorasmia](/Tarnholm/ris-wiki/wiki/factions-chorasmia) | 1,800 | 5 |
+| [Althaea](/Tarnholm/ris-wiki/wiki/settlements-Althaea) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 2,000 | 4 |
+| [Althiburos](/Tarnholm/ris-wiki/wiki/settlements-Althiburos) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,700 | 3 |
+| [Altinum](/Tarnholm/ris-wiki/wiki/settlements-Altinum) | [Veneti](/Tarnholm/ris-wiki/wiki/factions-veneti) | 2,100 | 5 |
+| [Amakatis](/Tarnholm/ris-wiki/wiki/settlements-Amakatis) | [Indians](/Tarnholm/ris-wiki/wiki/factions-indians) | 2,200 | 5 |
+| [Amardion Phrourion](/Tarnholm/ris-wiki/wiki/settlements-Amardion_Phrourion) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 1,400 | 4 |
+| [Amathe](/Tarnholm/ris-wiki/wiki/settlements-Amathe) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 1,800 | 6 |
+| [Ambiacum](/Tarnholm/ris-wiki/wiki/settlements-Ambiacum) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,900 | 3 |
+| [Ambilatrium](/Tarnholm/ris-wiki/wiki/settlements-Ambilatrium) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 2,100 | 4 |
+| [Ambisontium](/Tarnholm/ris-wiki/wiki/settlements-Ambisontium) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,700 | 3 |
+| [Ammonion](/Tarnholm/ris-wiki/wiki/settlements-Ammonion) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,600 | 5 |
+| [Ampsivarium](/Tarnholm/ris-wiki/wiki/settlements-Ampsivarium) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,200 | 4 |
+| [Amyrgion Kome](/Tarnholm/ris-wiki/wiki/settlements-Amyrgion_Kome) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 2,000 | 6 |
+| [Amyrgon Taphai](/Tarnholm/ris-wiki/wiki/settlements-Amyrgon_Taphai) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,500 | 5 |
+| [Anatolon Skython Taphai](/Tarnholm/ris-wiki/wiki/settlements-Anatolon_Skython_Taphai) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,400 | 2 |
+| [Andelos](/Tarnholm/ris-wiki/wiki/settlements-Andelos) | [Vascones](/Tarnholm/ris-wiki/wiki/factions-vascones) | 2,000 | 3 |
+| [Andemantunnum](/Tarnholm/ris-wiki/wiki/settlements-Andemantunnum) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,600 | 4 |
+| [Andosinium](/Tarnholm/ris-wiki/wiki/settlements-Andosinium) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 2,000 | 3 |
+| [Androphagon Kome](/Tarnholm/ris-wiki/wiki/settlements-Androphagon_Kome) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,300 | 3 |
+| [Anglium](/Tarnholm/ris-wiki/wiki/settlements-Anglium) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,300 | 4 |
+| [Anisa](/Tarnholm/ris-wiki/wiki/settlements-Anisa) | [Cappadocia](/Tarnholm/ris-wiki/wiki/factions-cappadocia) | 2,200 | 6 |
+| [Ankyra](/Tarnholm/ris-wiki/wiki/settlements-Ankyra) | [Galatians](/Tarnholm/ris-wiki/wiki/factions-galatians) | 3,000 | 6 |
+| [Antachara](/Tarnholm/ris-wiki/wiki/settlements-Antachara) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,900 | 3 |
+| [Anthemousias-Batnai](/Tarnholm/ris-wiki/wiki/settlements-Anthemousias-Batnai) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 1,800 | 6 |
+| [Antigoneia-Chaonia](/Tarnholm/ris-wiki/wiki/settlements-Antigoneia-Chaonia) | [Epirus](/Tarnholm/ris-wiki/wiki/factions-epirus) | 1,600 | 5 |
+| [Antiocheia-Alabanda](/Tarnholm/ris-wiki/wiki/settlements-Antiocheia-Alabanda) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 1,900 | 5 |
+| [Antiocheia-Pisidia](/Tarnholm/ris-wiki/wiki/settlements-Antiocheia-Pisidia) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 1,500 | 5 |
+| [Antipolis](/Tarnholm/ris-wiki/wiki/settlements-Antipolis) | [Massalia](/Tarnholm/ris-wiki/wiki/factions-massalia) | 1,800 | 5 |
+| [Antunnacum](/Tarnholm/ris-wiki/wiki/settlements-Antunnacum) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,600 | 3 |
+| [Aornos-Embolima](/Tarnholm/ris-wiki/wiki/settlements-Aornos-Embolima) | [Indians](/Tarnholm/ris-wiki/wiki/factions-indians) | 1,600 | 6 |
+| [Apasiakon Taphai](/Tarnholm/ris-wiki/wiki/settlements-Apasiakon_Taphai) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,200 | 5 |
+| [Apauarktike](/Tarnholm/ris-wiki/wiki/settlements-Apauarktike) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 1,500 | 5 |
+| [Aphrodisias](/Tarnholm/ris-wiki/wiki/settlements-Aphrodisias) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 1,900 | 5 |
+| [Apokopa](/Tarnholm/ris-wiki/wiki/settlements-Apokopa) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,600 | 5 |
+| [Apros](/Tarnholm/ris-wiki/wiki/settlements-Apros) | [Seleucid Rebels](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 2,000 | 5 |
+| [Ara Bona](/Tarnholm/ris-wiki/wiki/settlements-Ara_Bona) | [Taurisci](/Tarnholm/ris-wiki/wiki/factions-taurisci) | 2,200 | 3 |
+| [Araba](/Tarnholm/ris-wiki/wiki/settlements-Araba) | [Kush](/Tarnholm/ris-wiki/wiki/factions-kush) | 2,000 | 5 |
+| [Arabias Emporion](/Tarnholm/ris-wiki/wiki/settlements-Arabias_Emporion) | [Himyar](/Tarnholm/ris-wiki/wiki/factions-himyar) | 1,900 | 5 |
+| [Arachotos](/Tarnholm/ris-wiki/wiki/settlements-Arachotos) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,800 | 4 |
+| [Aramaua](/Tarnholm/ris-wiki/wiki/settlements-Aramaua) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,900 | 5 |
+| [Aratis](/Tarnholm/ris-wiki/wiki/settlements-Aratis) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,900 | 3 |
+| [Arcinna](/Tarnholm/ris-wiki/wiki/settlements-Arcinna) | [Buri](/Tarnholm/ris-wiki/wiki/factions-buri) | 1,900 | 3 |
+| [Arethousa](/Tarnholm/ris-wiki/wiki/settlements-Arethousa) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 1,800 | 7 |
+| [Argentomagus](/Tarnholm/ris-wiki/wiki/settlements-Argentomagus) | [Bituriges](/Tarnholm/ris-wiki/wiki/factions-bituriges) | 1,800 | 4 |
+| [Argippon Taphai](/Tarnholm/ris-wiki/wiki/settlements-Argippon_Taphai) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 2,100 | 3 |
+| [Argithea](/Tarnholm/ris-wiki/wiki/settlements-Argithea) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,400 | 2 |
+| [Argos-Amphilochia](/Tarnholm/ris-wiki/wiki/settlements-Argos-Amphilochia) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,200 | 4 |
+| [Argyruntum](/Tarnholm/ris-wiki/wiki/settlements-Argyruntum) | [Iapodes](/Tarnholm/ris-wiki/wiki/factions-iapodes) | 2,000 | 8 |
 | [Armenian Rebels Settlement](/Tarnholm/ris-wiki/wiki/settlements-Armenian_Rebels_Settlement) ★ | [Dummies](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 400 | 2 |
-| [Aromaton Emporion](/Tarnholm/ris-wiki/wiki/settlements-Aromaton_Emporion) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,500 | 3 |
-| [Arpis](/Tarnholm/ris-wiki/wiki/settlements-Arpis) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 800 | 3 |
-| [Arsarata](/Tarnholm/ris-wiki/wiki/settlements-Arsarata) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,550 | 3 |
-| [Arsinoe](/Tarnholm/ris-wiki/wiki/settlements-Arsinoe) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,100 | 3 |
-| [Arsinoe-Klysma](/Tarnholm/ris-wiki/wiki/settlements-Arsinoe-Klysma) | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) | 1,400 | 4 |
-| [Artageira](/Tarnholm/ris-wiki/wiki/settlements-Artageira) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,500 | 2 |
-| [Artakon Teichos](/Tarnholm/ris-wiki/wiki/settlements-Artakon_Teichos) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 400 | 2 |
-| [Asaiopolis](/Tarnholm/ris-wiki/wiki/settlements-Asaiopolis) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 400 | 2 |
-| [Asanca](/Tarnholm/ris-wiki/wiki/settlements-Asanca) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,000 | 2 |
-| [Ascaucalis](/Tarnholm/ris-wiki/wiki/settlements-Ascaucalis) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,550 | 2 |
-| [Asciburgium](/Tarnholm/ris-wiki/wiki/settlements-Asciburgium) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,250 | 2 |
-| [Ateste](/Tarnholm/ris-wiki/wiki/settlements-Ateste) | [Veneti](/Tarnholm/ris-wiki/wiki/factions-veneti) | 1,500 | 3 |
-| [Athloula](/Tarnholm/ris-wiki/wiki/settlements-Athloula) | [Saba](/Tarnholm/ris-wiki/wiki/factions-saba) | 1,500 | 3 |
-| [Athyinites](/Tarnholm/ris-wiki/wiki/settlements-Athyinites) | [Liburni](/Tarnholm/ris-wiki/wiki/factions-liburni) | 1,300 | 4 |
-| [Atintanopolis](/Tarnholm/ris-wiki/wiki/settlements-Atintanopolis) | [Epirus](/Tarnholm/ris-wiki/wiki/factions-epirus) | 1,000 | 3 |
-| [Atmonium](/Tarnholm/ris-wiki/wiki/settlements-Atmonium) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 800 | 3 |
-| [Atrebatium](/Tarnholm/ris-wiki/wiki/settlements-Atrebatium) | [Belgae](/Tarnholm/ris-wiki/wiki/factions-belgae) | 1,440 | 3 |
-| [Attason Taphai](/Tarnholm/ris-wiki/wiki/settlements-Attason_Taphai) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,200 | 2 |
-| [Attena](/Tarnholm/ris-wiki/wiki/settlements-Attena) | [Kush](/Tarnholm/ris-wiki/wiki/factions-kush) | 800 | 4 |
-| [Aualites](/Tarnholm/ris-wiki/wiki/settlements-Aualites) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,500 | 3 |
-| [Audoumbara](/Tarnholm/ris-wiki/wiki/settlements-Audoumbara) | [Maurya Empire](/Tarnholm/ris-wiki/wiki/factions-mauryan) | 1,800 | 4 |
-| [Ausara](/Tarnholm/ris-wiki/wiki/settlements-Ausara) | [Lihyan](/Tarnholm/ris-wiki/wiki/factions-lihyan) | 1,500 | 3 |
-| [Auso](/Tarnholm/ris-wiki/wiki/settlements-Auso) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,500 | 2 |
-| [Automala](/Tarnholm/ris-wiki/wiki/settlements-Automala) | [Cyrene](/Tarnholm/ris-wiki/wiki/factions-cyrene) | 1,800 | 5 |
-| [Auxakia](/Tarnholm/ris-wiki/wiki/settlements-Auxakia) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,600 | 2 |
-| [Auzea](/Tarnholm/ris-wiki/wiki/settlements-Auzea) | [Masaesyli](/Tarnholm/ris-wiki/wiki/factions-masaesyli) | 1,600 | 3 |
-| [Avaticium](/Tarnholm/ris-wiki/wiki/settlements-Avaticium) | [Salluvii](/Tarnholm/ris-wiki/wiki/factions-salluvii) | 1,500 | 4 |
-| [Avionium](/Tarnholm/ris-wiki/wiki/settlements-Avionium) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 585 | 3 |
-| [Axima](/Tarnholm/ris-wiki/wiki/settlements-Axima) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,500 | 2 |
-| [Badeo](/Tarnholm/ris-wiki/wiki/settlements-Badeo) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,100 | 3 |
-| [Bakchia](/Tarnholm/ris-wiki/wiki/settlements-Bakchia) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,500 | 2 |
-| [Balagala](/Tarnholm/ris-wiki/wiki/settlements-Balagala) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 400 | 2 |
-| [Barathena](/Tarnholm/ris-wiki/wiki/settlements-Barathena) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,500 | 2 |
-| [Baraza](/Tarnholm/ris-wiki/wiki/settlements-Baraza) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,500 | 2 |
-| [Bardaxema](/Tarnholm/ris-wiki/wiki/settlements-Bardaxema) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,750 | 5 |
-| [Baria](/Tarnholm/ris-wiki/wiki/settlements-Baria) | [Carthage](/Tarnholm/ris-wiki/wiki/factions-carthage) | 1,500 | 4 |
-| [Bariyqok](/Tarnholm/ris-wiki/wiki/settlements-Bariyqok) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,500 | 2 |
-| [Barkeno](/Tarnholm/ris-wiki/wiki/settlements-Barkeno) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,500 | 3 |
-| [Basilikon Skython Taphai](/Tarnholm/ris-wiki/wiki/settlements-Basilikon_Skython_Taphai) | [Royal Scythians](/Tarnholm/ris-wiki/wiki/factions-royal_scythians) | 1,800 | 4 |
-| [Batrasauaue](/Tarnholm/ris-wiki/wiki/settlements-Batrasauaue) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,500 | 2 |
-| [Bazira-Ora](/Tarnholm/ris-wiki/wiki/settlements-Bazira-Ora) | [Indians](/Tarnholm/ris-wiki/wiki/factions-indians) | 1,500 | 6 |
-| [Bedirum](/Tarnholm/ris-wiki/wiki/settlements-Bedirum) | [Garamantes](/Tarnholm/ris-wiki/wiki/factions-garamantes) | 1,500 | 3 |
-| [Beleia](/Tarnholm/ris-wiki/wiki/settlements-Beleia) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,500 | 2 |
-| [Bellovacium](/Tarnholm/ris-wiki/wiki/settlements-Bellovacium) | [Belgae](/Tarnholm/ris-wiki/wiki/factions-belgae) | 1,800 | 3 |
-| [Berenike-Deire](/Tarnholm/ris-wiki/wiki/settlements-Berenike-Deire) | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) | 920 | 4 |
-| [Berenike-Panchrysos](/Tarnholm/ris-wiki/wiki/settlements-Berenike-Panchrysos) | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) | 900 | 4 |
-| [Berge](/Tarnholm/ris-wiki/wiki/settlements-Berge) | [Antigonid Kingdom](/Tarnholm/ris-wiki/wiki/factions-antigonid) | 1,000 | 5 |
-| [Bergida](/Tarnholm/ris-wiki/wiki/settlements-Bergida) | [Cantabri](/Tarnholm/ris-wiki/wiki/factions-cantabri) | 1,500 | 3 |
-| [Beroia-Thraike](/Tarnholm/ris-wiki/wiki/settlements-Beroia-Thraike) | [Odrysian Kingdom](/Tarnholm/ris-wiki/wiki/factions-odrysians) | 1,000 | 3 |
-| [Berytos](/Tarnholm/ris-wiki/wiki/settlements-Berytos) | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) | 1,400 | 4 |
-| [Betasium](/Tarnholm/ris-wiki/wiki/settlements-Betasium) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,250 | 2 |
-| [Bicurgium](/Tarnholm/ris-wiki/wiki/settlements-Bicurgium) | [Chatti](/Tarnholm/ris-wiki/wiki/factions-chatti) | 585 | 3 |
-| [Bithynion](/Tarnholm/ris-wiki/wiki/settlements-Bithynion) | [Galatians](/Tarnholm/ris-wiki/wiki/factions-galatians) | 1,500 | 3 |
-| [Blaundos](/Tarnholm/ris-wiki/wiki/settlements-Blaundos) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 1,300 | 4 |
-| [Bocchoris](/Tarnholm/ris-wiki/wiki/settlements-Bocchoris) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,500 | 3 |
-| [Boiodurum](/Tarnholm/ris-wiki/wiki/settlements-Boiodurum) | [Boii](/Tarnholm/ris-wiki/wiki/factions-boii) | 1,500 | 3 |
-| [Bolskan](/Tarnholm/ris-wiki/wiki/settlements-Bolskan) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 2,000 | 2 |
-| [Borbetomagus](/Tarnholm/ris-wiki/wiki/settlements-Borbetomagus) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,400 | 2 |
-| [Bormanum](/Tarnholm/ris-wiki/wiki/settlements-Bormanum) | [Eravisci](/Tarnholm/ris-wiki/wiki/factions-eravisci) | 1,600 | 3 |
-| [Boron](/Tarnholm/ris-wiki/wiki/settlements-Boron) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 500 | 2 |
-| [Boruskopolis](/Tarnholm/ris-wiki/wiki/settlements-Boruskopolis) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 400 | 2 |
-| [Bostra](/Tarnholm/ris-wiki/wiki/settlements-Bostra) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 800 | 2 |
-| [Bremenium](/Tarnholm/ris-wiki/wiki/settlements-Bremenium) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 800 | 3 |
-| [Brigantium-Alpes](/Tarnholm/ris-wiki/wiki/settlements-Brigantium-Alpes) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,000 | 2 |
-| [Brigantium-Artabria](/Tarnholm/ris-wiki/wiki/settlements-Brigantium-Artabria) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 3,000 | 3 |
-| [Brioratis](/Tarnholm/ris-wiki/wiki/settlements-Brioratis) | [Allobroges](/Tarnholm/ris-wiki/wiki/factions-allobroges) | 1,500 | 5 |
-| [Budorgis](/Tarnholm/ris-wiki/wiki/settlements-Budorgis) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,400 | 2 |
-| [Budoris](/Tarnholm/ris-wiki/wiki/settlements-Budoris) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 400 | 2 |
-| [Bulla](/Tarnholm/ris-wiki/wiki/settlements-Bulla) | [Carthage](/Tarnholm/ris-wiki/wiki/factions-carthage) | 1,200 | 4 |
-| [Bunitium](/Tarnholm/ris-wiki/wiki/settlements-Bunitium) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 880 | 3 |
-| [Burgundium](/Tarnholm/ris-wiki/wiki/settlements-Burgundium) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 440 | 3 |
-| [Caerosium](/Tarnholm/ris-wiki/wiki/settlements-Caerosium) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,250 | 2 |
-| [Calagurris](/Tarnholm/ris-wiki/wiki/settlements-Calagurris) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,500 | 2 |
-| [Caletium](/Tarnholm/ris-wiki/wiki/settlements-Caletium) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,500 | 3 |
-| [Calisia](/Tarnholm/ris-wiki/wiki/settlements-Calisia) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 400 | 2 |
-| [Camerinum](/Tarnholm/ris-wiki/wiki/settlements-Camerinum) | [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii) | 1,500 | 3 |
+| [Aromaton Emporion](/Tarnholm/ris-wiki/wiki/settlements-Aromaton_Emporion) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 2,100 | 4 |
+| [Arpis](/Tarnholm/ris-wiki/wiki/settlements-Arpis) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,300 | 5 |
+| [Arsarata](/Tarnholm/ris-wiki/wiki/settlements-Arsarata) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,800 | 5 |
+| [Arsinoe](/Tarnholm/ris-wiki/wiki/settlements-Arsinoe) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,600 | 4 |
+| [Arsinoe-Klysma](/Tarnholm/ris-wiki/wiki/settlements-Arsinoe-Klysma) | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) | 1,800 | 5 |
+| [Artageira](/Tarnholm/ris-wiki/wiki/settlements-Artageira) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,700 | 3 |
+| [Artakon Teichos](/Tarnholm/ris-wiki/wiki/settlements-Artakon_Teichos) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,200 | 2 |
+| [Asaiopolis](/Tarnholm/ris-wiki/wiki/settlements-Asaiopolis) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,100 | 4 |
+| [Asanca](/Tarnholm/ris-wiki/wiki/settlements-Asanca) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,400 | 2 |
+| [Ascaucalis](/Tarnholm/ris-wiki/wiki/settlements-Ascaucalis) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,900 | 3 |
+| [Asciburgium](/Tarnholm/ris-wiki/wiki/settlements-Asciburgium) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,400 | 2 |
+| [Ateste](/Tarnholm/ris-wiki/wiki/settlements-Ateste) | [Veneti](/Tarnholm/ris-wiki/wiki/factions-veneti) | 1,900 | 5 |
+| [Athloula](/Tarnholm/ris-wiki/wiki/settlements-Athloula) | [Saba](/Tarnholm/ris-wiki/wiki/factions-saba) | 1,900 | 5 |
+| [Athyinites](/Tarnholm/ris-wiki/wiki/settlements-Athyinites) | [Liburni](/Tarnholm/ris-wiki/wiki/factions-liburni) | 2,000 | 5 |
+| [Atintanopolis](/Tarnholm/ris-wiki/wiki/settlements-Atintanopolis) | [Epirus](/Tarnholm/ris-wiki/wiki/factions-epirus) | 1,600 | 4 |
+| [Atmonium](/Tarnholm/ris-wiki/wiki/settlements-Atmonium) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,200 | 5 |
+| [Atrebatium](/Tarnholm/ris-wiki/wiki/settlements-Atrebatium) | [Belgae](/Tarnholm/ris-wiki/wiki/factions-belgae) | 1,800 | 4 |
+| [Attason Taphai](/Tarnholm/ris-wiki/wiki/settlements-Attason_Taphai) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,200 | 4 |
+| [Attena](/Tarnholm/ris-wiki/wiki/settlements-Attena) | [Kush](/Tarnholm/ris-wiki/wiki/factions-kush) | 1,800 | 5 |
+| [Aualites](/Tarnholm/ris-wiki/wiki/settlements-Aualites) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,800 | 5 |
+| [Audoumbara](/Tarnholm/ris-wiki/wiki/settlements-Audoumbara) | [Maurya Empire](/Tarnholm/ris-wiki/wiki/factions-mauryan) | 2,200 | 7 |
+| [Ausara](/Tarnholm/ris-wiki/wiki/settlements-Ausara) | [Lihyan](/Tarnholm/ris-wiki/wiki/factions-lihyan) | 1,600 | 4 |
+| [Auso](/Tarnholm/ris-wiki/wiki/settlements-Auso) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,700 | 2 |
+| [Automala](/Tarnholm/ris-wiki/wiki/settlements-Automala) | [Cyrene](/Tarnholm/ris-wiki/wiki/factions-cyrene) | 1,800 | 6 |
+| [Auxakia](/Tarnholm/ris-wiki/wiki/settlements-Auxakia) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,700 | 2 |
+| [Auzea](/Tarnholm/ris-wiki/wiki/settlements-Auzea) | [Masaesyli](/Tarnholm/ris-wiki/wiki/factions-masaesyli) | 1,800 | 5 |
+| [Avaticium](/Tarnholm/ris-wiki/wiki/settlements-Avaticium) | [Salluvii](/Tarnholm/ris-wiki/wiki/factions-salluvii) | 1,900 | 6 |
+| [Avionium](/Tarnholm/ris-wiki/wiki/settlements-Avionium) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,200 | 4 |
+| [Axima](/Tarnholm/ris-wiki/wiki/settlements-Axima) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,600 | 3 |
+| [Badeo](/Tarnholm/ris-wiki/wiki/settlements-Badeo) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,500 | 4 |
+| [Bakchia](/Tarnholm/ris-wiki/wiki/settlements-Bakchia) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,600 | 2 |
+| [Balagala](/Tarnholm/ris-wiki/wiki/settlements-Balagala) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,100 | 3 |
+| [Barathena](/Tarnholm/ris-wiki/wiki/settlements-Barathena) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,000 | 5 |
+| [Baraza](/Tarnholm/ris-wiki/wiki/settlements-Baraza) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 2,000 | 3 |
+| [Bardaxema](/Tarnholm/ris-wiki/wiki/settlements-Bardaxema) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 2,800 | 6 |
+| [Baria](/Tarnholm/ris-wiki/wiki/settlements-Baria) | [Carthage](/Tarnholm/ris-wiki/wiki/factions-carthage) | 2,300 | 7 |
+| [Bariyqok](/Tarnholm/ris-wiki/wiki/settlements-Bariyqok) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,200 | 2 |
+| [Barkeno](/Tarnholm/ris-wiki/wiki/settlements-Barkeno) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 2,000 | 5 |
+| [Basilikon Skython Taphai](/Tarnholm/ris-wiki/wiki/settlements-Basilikon_Skython_Taphai) | [Royal Scythians](/Tarnholm/ris-wiki/wiki/factions-royal_scythians) | 2,400 | 7 |
+| [Batrasauaue](/Tarnholm/ris-wiki/wiki/settlements-Batrasauaue) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 2,000 | 5 |
+| [Bazira-Ora](/Tarnholm/ris-wiki/wiki/settlements-Bazira-Ora) | [Indians](/Tarnholm/ris-wiki/wiki/factions-indians) | 1,900 | 6 |
+| [Bedirum](/Tarnholm/ris-wiki/wiki/settlements-Bedirum) | [Garamantes](/Tarnholm/ris-wiki/wiki/factions-garamantes) | 2,200 | 6 |
+| [Beleia](/Tarnholm/ris-wiki/wiki/settlements-Beleia) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,600 | 2 |
+| [Bellovacium](/Tarnholm/ris-wiki/wiki/settlements-Bellovacium) | [Belgae](/Tarnholm/ris-wiki/wiki/factions-belgae) | 2,000 | 4 |
+| [Berenike-Deire](/Tarnholm/ris-wiki/wiki/settlements-Berenike-Deire) | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) | 1,600 | 7 |
+| [Berenike-Panchrysos](/Tarnholm/ris-wiki/wiki/settlements-Berenike-Panchrysos) | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) | 1,500 | 6 |
+| [Berge](/Tarnholm/ris-wiki/wiki/settlements-Berge) | [Antigonid Kingdom](/Tarnholm/ris-wiki/wiki/factions-antigonid) | 1,900 | 7 |
+| [Bergida](/Tarnholm/ris-wiki/wiki/settlements-Bergida) | [Cantabri](/Tarnholm/ris-wiki/wiki/factions-cantabri) | 2,500 | 4 |
+| [Beroia-Thraike](/Tarnholm/ris-wiki/wiki/settlements-Beroia-Thraike) | [Odrysian Kingdom](/Tarnholm/ris-wiki/wiki/factions-odrysians) | 2,000 | 3 |
+| [Berytos](/Tarnholm/ris-wiki/wiki/settlements-Berytos) | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) | 1,900 | 7 |
+| [Betasium](/Tarnholm/ris-wiki/wiki/settlements-Betasium) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,500 | 2 |
+| [Bicurgium](/Tarnholm/ris-wiki/wiki/settlements-Bicurgium) | [Chatti](/Tarnholm/ris-wiki/wiki/factions-chatti) | 1,800 | 4 |
+| [Bithynion](/Tarnholm/ris-wiki/wiki/settlements-Bithynion) | [Galatians](/Tarnholm/ris-wiki/wiki/factions-galatians) | 1,900 | 5 |
+| [Blaundos](/Tarnholm/ris-wiki/wiki/settlements-Blaundos) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 1,600 | 5 |
+| [Bocchoris](/Tarnholm/ris-wiki/wiki/settlements-Bocchoris) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 2,700 | 4 |
+| [Boiodurum](/Tarnholm/ris-wiki/wiki/settlements-Boiodurum) | [Boii](/Tarnholm/ris-wiki/wiki/factions-boii) | 1,900 | 5 |
+| [Bolskan](/Tarnholm/ris-wiki/wiki/settlements-Bolskan) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 2,200 | 2 |
+| [Borbetomagus](/Tarnholm/ris-wiki/wiki/settlements-Borbetomagus) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,600 | 4 |
+| [Bormanum](/Tarnholm/ris-wiki/wiki/settlements-Bormanum) | [Eravisci](/Tarnholm/ris-wiki/wiki/factions-eravisci) | 2,000 | 5 |
+| [Boron](/Tarnholm/ris-wiki/wiki/settlements-Boron) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,100 | 3 |
+| [Boruskopolis](/Tarnholm/ris-wiki/wiki/settlements-Boruskopolis) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,100 | 2 |
+| [Bostra](/Tarnholm/ris-wiki/wiki/settlements-Bostra) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,400 | 5 |
+| [Bremenium](/Tarnholm/ris-wiki/wiki/settlements-Bremenium) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,400 | 4 |
+| [Brigantium-Alpes](/Tarnholm/ris-wiki/wiki/settlements-Brigantium-Alpes) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,500 | 2 |
+| [Brigantium-Artabria](/Tarnholm/ris-wiki/wiki/settlements-Brigantium-Artabria) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 3,200 | 4 |
+| [Brioratis](/Tarnholm/ris-wiki/wiki/settlements-Brioratis) | [Allobroges](/Tarnholm/ris-wiki/wiki/factions-allobroges) | 1,800 | 5 |
+| [Budorgis](/Tarnholm/ris-wiki/wiki/settlements-Budorgis) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,500 | 2 |
+| [Budoris](/Tarnholm/ris-wiki/wiki/settlements-Budoris) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,000 | 3 |
+| [Bulla](/Tarnholm/ris-wiki/wiki/settlements-Bulla) | [Carthage](/Tarnholm/ris-wiki/wiki/factions-carthage) | 2,200 | 6 |
+| [Bunitium](/Tarnholm/ris-wiki/wiki/settlements-Bunitium) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,500 | 4 |
+| [Burgundium](/Tarnholm/ris-wiki/wiki/settlements-Burgundium) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,100 | 4 |
+| [Caerosium](/Tarnholm/ris-wiki/wiki/settlements-Caerosium) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,500 | 3 |
+| [Calagurris](/Tarnholm/ris-wiki/wiki/settlements-Calagurris) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,700 | 3 |
+| [Caletium](/Tarnholm/ris-wiki/wiki/settlements-Caletium) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,600 | 4 |
+| [Calisia](/Tarnholm/ris-wiki/wiki/settlements-Calisia) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,000 | 2 |
+| [Camerinum](/Tarnholm/ris-wiki/wiki/settlements-Camerinum) | [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii) | 1,800 | 3 |
 | [Camunnium](/Tarnholm/ris-wiki/wiki/settlements-Camunnium) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,500 | 2 |
-| [Carbonium](/Tarnholm/ris-wiki/wiki/settlements-Carbonium) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 400 | 2 |
-| [Careotaeum](/Tarnholm/ris-wiki/wiki/settlements-Careotaeum) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 400 | 2 |
-| [Carnium](/Tarnholm/ris-wiki/wiki/settlements-Carnium) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,500 | 2 |
-| [Carystum](/Tarnholm/ris-wiki/wiki/settlements-Carystum) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,000 | 2 |
-| [Castrum Anartorum](/Tarnholm/ris-wiki/wiki/settlements-Castrum_Anartorum) | [Anartes](/Tarnholm/ris-wiki/wiki/factions-anartes) | 1,500 | 3 |
-| [Castrum Atarantorum](/Tarnholm/ris-wiki/wiki/settlements-Castrum_Atarantorum) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,500 | 2 |
-| [Castrum Autololum](/Tarnholm/ris-wiki/wiki/settlements-Castrum_Autololum) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,500 | 6 |
-| [Castrum Baniurarum](/Tarnholm/ris-wiki/wiki/settlements-Castrum_Baniurarum) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,500 | 2 |
-| [Castrum Bardyetarum](/Tarnholm/ris-wiki/wiki/settlements-Castrum_Bardyetarum) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,500 | 3 |
-| [Castrum Bergium](/Tarnholm/ris-wiki/wiki/settlements-Castrum_Bergium) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,500 | 2 |
-| [Castrum Bigerrorum](/Tarnholm/ris-wiki/wiki/settlements-Castrum_Bigerrorum) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,500 | 2 |
-| [Castrum Brigantum](/Tarnholm/ris-wiki/wiki/settlements-Castrum_Brigantum) | [Brigantes](/Tarnholm/ris-wiki/wiki/factions-brigantes) | 1,500 | 4 |
-| [Castrum Carnonacarum](/Tarnholm/ris-wiki/wiki/settlements-Castrum_Carnonacarum) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,500 | 3 |
-| [Castrum Catuvellaunorum](/Tarnholm/ris-wiki/wiki/settlements-Castrum_Catuvellaunorum) | [Catuvellauni](/Tarnholm/ris-wiki/wiki/factions-catuvellauni) | 1,500 | 3 |
-| [Castrum Corieltauviorum](/Tarnholm/ris-wiki/wiki/settlements-Castrum_Corieltauviorum) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,000 | 3 |
-| [Castrum Cornaviorum](/Tarnholm/ris-wiki/wiki/settlements-Castrum_Cornaviorum) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,500 | 3 |
-| [Castrum Cornoviorum](/Tarnholm/ris-wiki/wiki/settlements-Castrum_Cornoviorum) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 800 | 3 |
-| [Castrum Damnoniorum](/Tarnholm/ris-wiki/wiki/settlements-Castrum_Damnoniorum) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,500 | 3 |
-| [Castrum Dararum](/Tarnholm/ris-wiki/wiki/settlements-Castrum_Dararum) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,500 | 2 |
-| [Castrum Deceanglorum](/Tarnholm/ris-wiki/wiki/settlements-Castrum_Deceanglorum) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,400 | 3 |
-| [Castrum Demetarum](/Tarnholm/ris-wiki/wiki/settlements-Castrum_Demetarum) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,000 | 4 |
-| [Castrum Dobunnorum](/Tarnholm/ris-wiki/wiki/settlements-Castrum_Dobunnorum) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,600 | 3 |
-| [Castrum Ecenorum](/Tarnholm/ris-wiki/wiki/settlements-Castrum_Ecenorum) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,000 | 3 |
-| [Castrum Epidiorum](/Tarnholm/ris-wiki/wiki/settlements-Castrum_Epidiorum) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,500 | 3 |
-| [Castrum Gutarum](/Tarnholm/ris-wiki/wiki/settlements-Castrum_Gutarum) | [Gauts](/Tarnholm/ris-wiki/wiki/factions-gauts) | 875 | 4 |
-| [Castrum Haemodaeorum](/Tarnholm/ris-wiki/wiki/settlements-Castrum_Haemodaeorum) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,500 | 3 |
-| [Castrum Hebudum](/Tarnholm/ris-wiki/wiki/settlements-Castrum_Hebudum) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,500 | 3 |
-| [Castrum Itunae](/Tarnholm/ris-wiki/wiki/settlements-Castrum_Itunae) | [Brigantes](/Tarnholm/ris-wiki/wiki/factions-brigantes) | 1,500 | 4 |
-| [Castrum Lugiorum](/Tarnholm/ris-wiki/wiki/settlements-Castrum_Lugiorum) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,500 | 3 |
-| [Castrum Macaeorum](/Tarnholm/ris-wiki/wiki/settlements-Castrum_Macaeorum) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,500 | 2 |
-| [Castrum Monae](/Tarnholm/ris-wiki/wiki/settlements-Castrum_Monae) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,500 | 3 |
-| [Castrum Monaodum](/Tarnholm/ris-wiki/wiki/settlements-Castrum_Monaodum) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,500 | 3 |
-| [Castrum Nicivorum](/Tarnholm/ris-wiki/wiki/settlements-Castrum_Nicivorum) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,500 | 2 |
-| [Castrum Novantarum](/Tarnholm/ris-wiki/wiki/settlements-Castrum_Novantarum) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,500 | 3 |
-| [Castrum Orcadum](/Tarnholm/ris-wiki/wiki/settlements-Castrum_Orcadum) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,500 | 3 |
-| [Castrum Osiorum](/Tarnholm/ris-wiki/wiki/settlements-Castrum_Osiorum) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 400 | 3 |
-| [Castrum Otadinorum](/Tarnholm/ris-wiki/wiki/settlements-Castrum_Otadinorum) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,500 | 3 |
-| [Castrum Perorsorum](/Tarnholm/ris-wiki/wiki/settlements-Castrum_Perorsorum) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,500 | 2 |
-| [Castrum Pharusiorum](/Tarnholm/ris-wiki/wiki/settlements-Castrum_Pharusiorum) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,500 | 4 |
-| [Castrum Psyllorum](/Tarnholm/ris-wiki/wiki/settlements-Castrum_Psyllorum) | [Nasamones](/Tarnholm/ris-wiki/wiki/factions-nasamones) | 1,500 | 4 |
-| [Castrum Reginorum](/Tarnholm/ris-wiki/wiki/settlements-Castrum_Reginorum) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,000 | 5 |
-| [Castrum Smertarum](/Tarnholm/ris-wiki/wiki/settlements-Castrum_Smertarum) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,500 | 3 |
-| [Castrum Suburporium](/Tarnholm/ris-wiki/wiki/settlements-Castrum_Suburporium) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 600 | 2 |
-| [Castrum Taexalorum](/Tarnholm/ris-wiki/wiki/settlements-Castrum_Taexalorum) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,500 | 3 |
-| [Castrum Vacomagorum](/Tarnholm/ris-wiki/wiki/settlements-Castrum_Vacomagorum) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,500 | 3 |
-| [Catenatium](/Tarnholm/ris-wiki/wiki/settlements-Catenatium) | [Vindelici](/Tarnholm/ris-wiki/wiki/factions-vindelici) | 1,500 | 3 |
-| [Cenabum](/Tarnholm/ris-wiki/wiki/settlements-Cenabum) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,850 | 2 |
-| [Cerretanium](/Tarnholm/ris-wiki/wiki/settlements-Cerretanium) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,500 | 5 |
-| [Chadacha](/Tarnholm/ris-wiki/wiki/settlements-Chadacha) | [Albanians](/Tarnholm/ris-wiki/wiki/factions-albanians) | 1,500 | 4 |
-| [Chaedinium](/Tarnholm/ris-wiki/wiki/settlements-Chaedinium) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 400 | 5 |
-| [Chala](/Tarnholm/ris-wiki/wiki/settlements-Chala) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 1,500 | 4 |
-| [Chaldaikon Phrourion](/Tarnholm/ris-wiki/wiki/settlements-Chaldaikon_Phrourion) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,500 | 3 |
-| [Chalkis-Belos](/Tarnholm/ris-wiki/wiki/settlements-Chalkis-Belos) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 1,800 | 4 |
-| [Chalkis-Libanos](/Tarnholm/ris-wiki/wiki/settlements-Chalkis-Libanos) | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) | 2,100 | 3 |
-| [Chalybikon Phrourion](/Tarnholm/ris-wiki/wiki/settlements-Chalybikon_Phrourion) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,500 | 2 |
-| [Charmande](/Tarnholm/ris-wiki/wiki/settlements-Charmande) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 1,100 | 4 |
-| [Chasuarium](/Tarnholm/ris-wiki/wiki/settlements-Chasuarium) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 800 | 2 |
-| [Chattuarium](/Tarnholm/ris-wiki/wiki/settlements-Chattuarium) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 800 | 2 |
-| [Chaurana](/Tarnholm/ris-wiki/wiki/settlements-Chaurana) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,100 | 4 |
-| [Chomara](/Tarnholm/ris-wiki/wiki/settlements-Chomara) | [Chorasmia](/Tarnholm/ris-wiki/wiki/factions-chorasmia) | 1,500 | 3 |
-| [Cibalae](/Tarnholm/ris-wiki/wiki/settlements-Cibalae) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,200 | 2 |
-| [Cidamus](/Tarnholm/ris-wiki/wiki/settlements-Cidamus) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 800 | 2 |
+| [Carbonium](/Tarnholm/ris-wiki/wiki/settlements-Carbonium) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,200 | 3 |
+| [Careotaeum](/Tarnholm/ris-wiki/wiki/settlements-Careotaeum) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,000 | 3 |
+| [Carnium](/Tarnholm/ris-wiki/wiki/settlements-Carnium) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,800 | 2 |
+| [Carystum](/Tarnholm/ris-wiki/wiki/settlements-Carystum) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,900 | 2 |
+| [Castrum Anartorum](/Tarnholm/ris-wiki/wiki/settlements-Castrum_Anartorum) | [Anartes](/Tarnholm/ris-wiki/wiki/factions-anartes) | 1,800 | 3 |
+| [Castrum Atarantorum](/Tarnholm/ris-wiki/wiki/settlements-Castrum_Atarantorum) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,600 | 3 |
+| [Castrum Autololum](/Tarnholm/ris-wiki/wiki/settlements-Castrum_Autololum) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 2,100 | 6 |
+| [Castrum Baniurarum](/Tarnholm/ris-wiki/wiki/settlements-Castrum_Baniurarum) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,600 | 4 |
+| [Castrum Bardyetarum](/Tarnholm/ris-wiki/wiki/settlements-Castrum_Bardyetarum) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,600 | 4 |
+| [Castrum Bergium](/Tarnholm/ris-wiki/wiki/settlements-Castrum_Bergium) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,700 | 2 |
+| [Castrum Bigerrorum](/Tarnholm/ris-wiki/wiki/settlements-Castrum_Bigerrorum) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,800 | 2 |
+| [Castrum Brigantum](/Tarnholm/ris-wiki/wiki/settlements-Castrum_Brigantum) | [Brigantes](/Tarnholm/ris-wiki/wiki/factions-brigantes) | 1,800 | 5 |
+| [Castrum Carnonacarum](/Tarnholm/ris-wiki/wiki/settlements-Castrum_Carnonacarum) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,100 | 4 |
+| [Castrum Catuvellaunorum](/Tarnholm/ris-wiki/wiki/settlements-Castrum_Catuvellaunorum) | [Catuvellauni](/Tarnholm/ris-wiki/wiki/factions-catuvellauni) | 1,800 | 4 |
+| [Castrum Corieltauviorum](/Tarnholm/ris-wiki/wiki/settlements-Castrum_Corieltauviorum) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 2,200 | 3 |
+| [Castrum Cornaviorum](/Tarnholm/ris-wiki/wiki/settlements-Castrum_Cornaviorum) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,100 | 4 |
+| [Castrum Cornoviorum](/Tarnholm/ris-wiki/wiki/settlements-Castrum_Cornoviorum) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,600 | 5 |
+| [Castrum Damnoniorum](/Tarnholm/ris-wiki/wiki/settlements-Castrum_Damnoniorum) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,700 | 5 |
+| [Castrum Dararum](/Tarnholm/ris-wiki/wiki/settlements-Castrum_Dararum) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,600 | 2 |
+| [Castrum Deceanglorum](/Tarnholm/ris-wiki/wiki/settlements-Castrum_Deceanglorum) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,900 | 4 |
+| [Castrum Demetarum](/Tarnholm/ris-wiki/wiki/settlements-Castrum_Demetarum) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,700 | 5 |
+| [Castrum Dobunnorum](/Tarnholm/ris-wiki/wiki/settlements-Castrum_Dobunnorum) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 2,100 | 5 |
+| [Castrum Ecenorum](/Tarnholm/ris-wiki/wiki/settlements-Castrum_Ecenorum) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 2,100 | 5 |
+| [Castrum Epidiorum](/Tarnholm/ris-wiki/wiki/settlements-Castrum_Epidiorum) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,500 | 4 |
+| [Castrum Gutarum](/Tarnholm/ris-wiki/wiki/settlements-Castrum_Gutarum) | [Gauts](/Tarnholm/ris-wiki/wiki/factions-gauts) | 1,800 | 5 |
+| [Castrum Haemodaeorum](/Tarnholm/ris-wiki/wiki/settlements-Castrum_Haemodaeorum) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,000 | 4 |
+| [Castrum Hebudum](/Tarnholm/ris-wiki/wiki/settlements-Castrum_Hebudum) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,100 | 4 |
+| [Castrum Itunae](/Tarnholm/ris-wiki/wiki/settlements-Castrum_Itunae) | [Brigantes](/Tarnholm/ris-wiki/wiki/factions-brigantes) | 1,800 | 6 |
+| [Castrum Lugiorum](/Tarnholm/ris-wiki/wiki/settlements-Castrum_Lugiorum) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,000 | 4 |
+| [Castrum Macaeorum](/Tarnholm/ris-wiki/wiki/settlements-Castrum_Macaeorum) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,700 | 2 |
+| [Castrum Monae](/Tarnholm/ris-wiki/wiki/settlements-Castrum_Monae) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,900 | 4 |
+| [Castrum Monaodum](/Tarnholm/ris-wiki/wiki/settlements-Castrum_Monaodum) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,500 | 4 |
+| [Castrum Nicivorum](/Tarnholm/ris-wiki/wiki/settlements-Castrum_Nicivorum) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,800 | 3 |
+| [Castrum Novantarum](/Tarnholm/ris-wiki/wiki/settlements-Castrum_Novantarum) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,600 | 4 |
+| [Castrum Orcadum](/Tarnholm/ris-wiki/wiki/settlements-Castrum_Orcadum) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,100 | 4 |
+| [Castrum Osiorum](/Tarnholm/ris-wiki/wiki/settlements-Castrum_Osiorum) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,000 | 4 |
+| [Castrum Otadinorum](/Tarnholm/ris-wiki/wiki/settlements-Castrum_Otadinorum) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,800 | 4 |
+| [Castrum Perorsorum](/Tarnholm/ris-wiki/wiki/settlements-Castrum_Perorsorum) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,700 | 3 |
+| [Castrum Pharusiorum](/Tarnholm/ris-wiki/wiki/settlements-Castrum_Pharusiorum) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,600 | 4 |
+| [Castrum Psyllorum](/Tarnholm/ris-wiki/wiki/settlements-Castrum_Psyllorum) | [Nasamones](/Tarnholm/ris-wiki/wiki/factions-nasamones) | 1,600 | 4 |
+| [Castrum Reginorum](/Tarnholm/ris-wiki/wiki/settlements-Castrum_Reginorum) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 2,400 | 7 |
+| [Castrum Smertarum](/Tarnholm/ris-wiki/wiki/settlements-Castrum_Smertarum) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,000 | 4 |
+| [Castrum Suburporium](/Tarnholm/ris-wiki/wiki/settlements-Castrum_Suburporium) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,000 | 2 |
+| [Castrum Taexalorum](/Tarnholm/ris-wiki/wiki/settlements-Castrum_Taexalorum) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,600 | 4 |
+| [Castrum Vacomagorum](/Tarnholm/ris-wiki/wiki/settlements-Castrum_Vacomagorum) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,200 | 4 |
+| [Catenatium](/Tarnholm/ris-wiki/wiki/settlements-Catenatium) | [Vindelici](/Tarnholm/ris-wiki/wiki/factions-vindelici) | 1,800 | 3 |
+| [Cenabum](/Tarnholm/ris-wiki/wiki/settlements-Cenabum) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 3,400 | 5 |
+| [Cerretanium](/Tarnholm/ris-wiki/wiki/settlements-Cerretanium) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 2,100 | 5 |
+| [Chadacha](/Tarnholm/ris-wiki/wiki/settlements-Chadacha) | [Albanians](/Tarnholm/ris-wiki/wiki/factions-albanians) | 2,000 | 5 |
+| [Chaedinium](/Tarnholm/ris-wiki/wiki/settlements-Chaedinium) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,100 | 5 |
+| [Chala](/Tarnholm/ris-wiki/wiki/settlements-Chala) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 1,700 | 6 |
+| [Chaldaikon Phrourion](/Tarnholm/ris-wiki/wiki/settlements-Chaldaikon_Phrourion) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,900 | 3 |
+| [Chalkis-Belos](/Tarnholm/ris-wiki/wiki/settlements-Chalkis-Belos) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 2,000 | 5 |
+| [Chalkis-Libanos](/Tarnholm/ris-wiki/wiki/settlements-Chalkis-Libanos) | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) | 2,200 | 7 |
+| [Chalybikon Phrourion](/Tarnholm/ris-wiki/wiki/settlements-Chalybikon_Phrourion) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,400 | 2 |
+| [Charmande](/Tarnholm/ris-wiki/wiki/settlements-Charmande) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 1,300 | 4 |
+| [Chasuarium](/Tarnholm/ris-wiki/wiki/settlements-Chasuarium) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,300 | 2 |
+| [Chattuarium](/Tarnholm/ris-wiki/wiki/settlements-Chattuarium) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,200 | 2 |
+| [Chaurana](/Tarnholm/ris-wiki/wiki/settlements-Chaurana) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,800 | 4 |
+| [Chomara](/Tarnholm/ris-wiki/wiki/settlements-Chomara) | [Chorasmia](/Tarnholm/ris-wiki/wiki/factions-chorasmia) | 1,600 | 5 |
+| [Cibalae](/Tarnholm/ris-wiki/wiki/settlements-Cibalae) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,700 | 4 |
+| [Cidamus](/Tarnholm/ris-wiki/wiki/settlements-Cidamus) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,200 | 2 |
 | [Cilicians Settlement](/Tarnholm/ris-wiki/wiki/settlements-Cilicians_Settlement) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 400 | 1 |
-| [Cistuia](/Tarnholm/ris-wiki/wiki/settlements-Cistuia) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 800 | 3 |
-| [Clastidium](/Tarnholm/ris-wiki/wiki/settlements-Clastidium) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,500 | 3 |
-| [Clepidava](/Tarnholm/ris-wiki/wiki/settlements-Clepidava) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,500 | 2 |
-| [Coeonoenum](/Tarnholm/ris-wiki/wiki/settlements-Coeonoenum) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 525 | 3 |
-| [Coequosa](/Tarnholm/ris-wiki/wiki/settlements-Coequosa) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,500 | 3 |
-| [Coisstobocum](/Tarnholm/ris-wiki/wiki/settlements-Coisstobocum) | [Costoboci](/Tarnholm/ris-wiki/wiki/factions-costoboci) | 800 | 3 |
-| [Complutum](/Tarnholm/ris-wiki/wiki/settlements-Complutum) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,500 | 2 |
-| [Compsa](/Tarnholm/ris-wiki/wiki/settlements-Compsa) | [Samnites](/Tarnholm/ris-wiki/wiki/factions-samnites) | 1,500 | 3 |
-| [Condate](/Tarnholm/ris-wiki/wiki/settlements-Condate) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,300 | 3 |
-| [Condevincum](/Tarnholm/ris-wiki/wiki/settlements-Condevincum) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,700 | 3 |
-| [Conimbriga](/Tarnholm/ris-wiki/wiki/settlements-Conimbriga) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 2,000 | 3 |
-| [Consabura](/Tarnholm/ris-wiki/wiki/settlements-Consabura) | [Carpetani](/Tarnholm/ris-wiki/wiki/factions-carpetani) | 1,500 | 3 |
-| [Contestanium](/Tarnholm/ris-wiki/wiki/settlements-Contestanium) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,000 | 3 |
-| [Contrebia Leucada](/Tarnholm/ris-wiki/wiki/settlements-Contrebia_Leucada) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,500 | 2 |
-| [Corfinium](/Tarnholm/ris-wiki/wiki/settlements-Corfinium) | [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii) | 1,500 | 3 |
-| [Corsiolitum](/Tarnholm/ris-wiki/wiki/settlements-Corsiolitum) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 960 | 3 |
-| [Croton](/Tarnholm/ris-wiki/wiki/settlements-Croton) | [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii) | 1,800 | 3 |
-| [Cumidava](/Tarnholm/ris-wiki/wiki/settlements-Cumidava) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,500 | 3 |
-| [Darada](/Tarnholm/ris-wiki/wiki/settlements-Darada) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,600 | 6 |
-| [Dardanon Teichos](/Tarnholm/ris-wiki/wiki/settlements-Dardanon_Teichos) | [Dardania](/Tarnholm/ris-wiki/wiki/factions-dardania) | 1,400 | 3 |
-| [Daucionum](/Tarnholm/ris-wiki/wiki/settlements-Daucionum) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 400 | 3 |
-| [Decetia](/Tarnholm/ris-wiki/wiki/settlements-Decetia) | [Aedui](/Tarnholm/ris-wiki/wiki/factions-aedui) | 1,500 | 3 |
-| [Delos](/Tarnholm/ris-wiki/wiki/settlements-Delos) | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) | 1,300 | 6 |
-| [Delphoi](/Tarnholm/ris-wiki/wiki/settlements-Delphoi) | [Aetolian League](/Tarnholm/ris-wiki/wiki/factions-aetolia) | 1,800 | 5 |
-| [Derbikon Taphai](/Tarnholm/ris-wiki/wiki/settlements-Derbikon_Taphai) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 400 | 3 |
-| [Didouron Taphai](/Tarnholm/ris-wiki/wiki/settlements-Didouron_Taphai) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 900 | 2 |
-| [Didunium](/Tarnholm/ris-wiki/wiki/settlements-Didunium) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 540 | 2 |
-| [Dion](/Tarnholm/ris-wiki/wiki/settlements-Dion) | [Antigonid Kingdom](/Tarnholm/ris-wiki/wiki/factions-antigonid) | 1,800 | 5 |
-| [Dion Teichos](/Tarnholm/ris-wiki/wiki/settlements-Dion_Teichos) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,400 | 2 |
-| [Dioskoridous Kome](/Tarnholm/ris-wiki/wiki/settlements-Dioskoridous_Kome) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 420 | 3 |
-| [Divodurum](/Tarnholm/ris-wiki/wiki/settlements-Divodurum) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,300 | 2 |
-| [Dodona](/Tarnholm/ris-wiki/wiki/settlements-Dodona) | [Epirus](/Tarnholm/ris-wiki/wiki/factions-epirus) | 1,400 | 4 |
-| [Doliche](/Tarnholm/ris-wiki/wiki/settlements-Doliche) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 1,500 | 4 |
-| [Dora](/Tarnholm/ris-wiki/wiki/settlements-Dora) | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) | 1,300 | 4 |
-| [Dorylaion](/Tarnholm/ris-wiki/wiki/settlements-Dorylaion) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 1,000 | 4 |
-| [Doumaitha](/Tarnholm/ris-wiki/wiki/settlements-Doumaitha) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,300 | 2 |
-| [Dournion](/Tarnholm/ris-wiki/wiki/settlements-Dournion) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,000 | 2 |
-| [Drilaikon Phrourion](/Tarnholm/ris-wiki/wiki/settlements-Drilaikon_Phrourion) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,500 | 2 |
+| [Cistuia](/Tarnholm/ris-wiki/wiki/settlements-Cistuia) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,200 | 4 |
+| [Clastidium](/Tarnholm/ris-wiki/wiki/settlements-Clastidium) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 2,100 | 4 |
+| [Clepidava](/Tarnholm/ris-wiki/wiki/settlements-Clepidava) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,600 | 3 |
+| [Coeonoenum](/Tarnholm/ris-wiki/wiki/settlements-Coeonoenum) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,200 | 5 |
+| [Coequosa](/Tarnholm/ris-wiki/wiki/settlements-Coequosa) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,900 | 6 |
+| [Coisstobocum](/Tarnholm/ris-wiki/wiki/settlements-Coisstobocum) | [Costoboci](/Tarnholm/ris-wiki/wiki/factions-costoboci) | 1,600 | 3 |
+| [Complutum](/Tarnholm/ris-wiki/wiki/settlements-Complutum) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,700 | 3 |
+| [Compsa](/Tarnholm/ris-wiki/wiki/settlements-Compsa) | [Samnites](/Tarnholm/ris-wiki/wiki/factions-samnites) | 1,800 | 3 |
+| [Condate](/Tarnholm/ris-wiki/wiki/settlements-Condate) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,400 | 4 |
+| [Condevincum](/Tarnholm/ris-wiki/wiki/settlements-Condevincum) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 2,100 | 4 |
+| [Conimbriga](/Tarnholm/ris-wiki/wiki/settlements-Conimbriga) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 2,200 | 5 |
+| [Consabura](/Tarnholm/ris-wiki/wiki/settlements-Consabura) | [Carpetani](/Tarnholm/ris-wiki/wiki/factions-carpetani) | 1,900 | 3 |
+| [Contestanium](/Tarnholm/ris-wiki/wiki/settlements-Contestanium) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,600 | 5 |
+| [Contrebia Leucada](/Tarnholm/ris-wiki/wiki/settlements-Contrebia_Leucada) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,600 | 3 |
+| [Corfinium](/Tarnholm/ris-wiki/wiki/settlements-Corfinium) | [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii) | 2,100 | 5 |
+| [Corsiolitum](/Tarnholm/ris-wiki/wiki/settlements-Corsiolitum) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,400 | 4 |
+| [Croton](/Tarnholm/ris-wiki/wiki/settlements-Croton) | [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii) | 2,400 | 5 |
+| [Cumidava](/Tarnholm/ris-wiki/wiki/settlements-Cumidava) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,800 | 5 |
+| [Darada](/Tarnholm/ris-wiki/wiki/settlements-Darada) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 2,000 | 6 |
+| [Dardanon Teichos](/Tarnholm/ris-wiki/wiki/settlements-Dardanon_Teichos) | [Dardania](/Tarnholm/ris-wiki/wiki/factions-dardania) | 2,100 | 4 |
+| [Daucionum](/Tarnholm/ris-wiki/wiki/settlements-Daucionum) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,700 | 4 |
+| [Decetia](/Tarnholm/ris-wiki/wiki/settlements-Decetia) | [Aedui](/Tarnholm/ris-wiki/wiki/factions-aedui) | 2,000 | 4 |
+| [Delos](/Tarnholm/ris-wiki/wiki/settlements-Delos) | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) | 1,900 | 6 |
+| [Delphoi](/Tarnholm/ris-wiki/wiki/settlements-Delphoi) | [Aetolian League](/Tarnholm/ris-wiki/wiki/factions-aetolia) | 2,100 | 6 |
+| [Derbikon Taphai](/Tarnholm/ris-wiki/wiki/settlements-Derbikon_Taphai) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 1,000 | 5 |
+| [Didouron Taphai](/Tarnholm/ris-wiki/wiki/settlements-Didouron_Taphai) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,400 | 2 |
+| [Didunium](/Tarnholm/ris-wiki/wiki/settlements-Didunium) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,300 | 3 |
+| [Dion](/Tarnholm/ris-wiki/wiki/settlements-Dion) | [Antigonid Kingdom](/Tarnholm/ris-wiki/wiki/factions-antigonid) | 1,900 | 7 |
+| [Dion Teichos](/Tarnholm/ris-wiki/wiki/settlements-Dion_Teichos) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,900 | 4 |
+| [Dioskoridous Kome](/Tarnholm/ris-wiki/wiki/settlements-Dioskoridous_Kome) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,100 | 5 |
+| [Divodurum](/Tarnholm/ris-wiki/wiki/settlements-Divodurum) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,700 | 4 |
+| [Dodona](/Tarnholm/ris-wiki/wiki/settlements-Dodona) | [Epirus](/Tarnholm/ris-wiki/wiki/factions-epirus) | 1,800 | 5 |
+| [Doliche](/Tarnholm/ris-wiki/wiki/settlements-Doliche) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 1,600 | 6 |
+| [Dora](/Tarnholm/ris-wiki/wiki/settlements-Dora) | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) | 2,000 | 7 |
+| [Dorylaion](/Tarnholm/ris-wiki/wiki/settlements-Dorylaion) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 1,400 | 6 |
+| [Doumaitha](/Tarnholm/ris-wiki/wiki/settlements-Doumaitha) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,600 | 5 |
+| [Dournion](/Tarnholm/ris-wiki/wiki/settlements-Dournion) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,400 | 2 |
+| [Drilaikon Phrourion](/Tarnholm/ris-wiki/wiki/settlements-Drilaikon_Phrourion) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,400 | 2 |
 | [Drobeta](/Tarnholm/ris-wiki/wiki/settlements-Drobeta) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,500 | 2 |
-| [Dumnonium](/Tarnholm/ris-wiki/wiki/settlements-Dumnonium) | [Dumnonii](/Tarnholm/ris-wiki/wiki/factions-dumnonii) | 1,000 | 4 |
-| [Dunum](/Tarnholm/ris-wiki/wiki/settlements-Dunum) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,400 | 3 |
-| [Durotrigium](/Tarnholm/ris-wiki/wiki/settlements-Durotrigium) | [Durotriges](/Tarnholm/ris-wiki/wiki/factions-durotriges) | 1,500 | 4 |
-| [Dyme](/Tarnholm/ris-wiki/wiki/settlements-Dyme) | [Achaean League](/Tarnholm/ris-wiki/wiki/factions-achaea) | 1,300 | 4 |
-| [Eboda](/Tarnholm/ris-wiki/wiki/settlements-Eboda) | [Nabataea](/Tarnholm/ris-wiki/wiki/factions-nabataea) | 1,500 | 4 |
-| [Eborolacum](/Tarnholm/ris-wiki/wiki/settlements-Eborolacum) | [Arverni](/Tarnholm/ris-wiki/wiki/factions-arverni) | 1,500 | 3 |
-| [Eburobriga](/Tarnholm/ris-wiki/wiki/settlements-Eburobriga) | [Senones](/Tarnholm/ris-wiki/wiki/factions-senones) | 1,500 | 3 |
-| [Eburodunum](/Tarnholm/ris-wiki/wiki/settlements-Eburodunum) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,300 | 2 |
-| [Eburodunum-Veragria](/Tarnholm/ris-wiki/wiki/settlements-Eburodunum-Veragria) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,500 | 2 |
-| [Eburum](/Tarnholm/ris-wiki/wiki/settlements-Eburum) | [Volcae](/Tarnholm/ris-wiki/wiki/factions-volcae) | 1,400 | 3 |
-| [Ekkobriga](/Tarnholm/ris-wiki/wiki/settlements-Ekkobriga) | [Galatians](/Tarnholm/ris-wiki/wiki/factions-galatians) | 1,700 | 3 |
-| [Elimberrum](/Tarnholm/ris-wiki/wiki/settlements-Elimberrum) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,500 | 2 |
-| [Entella](/Tarnholm/ris-wiki/wiki/settlements-Entella) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,000 | 2 |
-| [Epetion-Salona](/Tarnholm/ris-wiki/wiki/settlements-Epetion-Salona) | [Issa](/Tarnholm/ris-wiki/wiki/factions-issa) | 1,500 | 5 |
-| [Eporedia](/Tarnholm/ris-wiki/wiki/settlements-Eporedia) | [Salassi](/Tarnholm/ris-wiki/wiki/factions-salassi) | 1,500 | 3 |
-| [Eraviscium](/Tarnholm/ris-wiki/wiki/settlements-Eraviscium) | [Eravisci](/Tarnholm/ris-wiki/wiki/factions-eravisci) | 1,500 | 3 |
-| [Erez](/Tarnholm/ris-wiki/wiki/settlements-Erez) | [Armenia Minor](/Tarnholm/ris-wiki/wiki/factions-armenia_minor) | 1,800 | 3 |
-| [Erisana](/Tarnholm/ris-wiki/wiki/settlements-Erisana) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 600 | 2 |
-| [Esuvium](/Tarnholm/ris-wiki/wiki/settlements-Esuvium) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,250 | 3 |
-| [Etenna-Kotenna](/Tarnholm/ris-wiki/wiki/settlements-Etenna-Kotenna) | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) | 1,300 | 3 |
-| [Eudosium](/Tarnholm/ris-wiki/wiki/settlements-Eudosium) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 415 | 3 |
-| [Euesperides](/Tarnholm/ris-wiki/wiki/settlements-Euesperides) | [Cyrene](/Tarnholm/ris-wiki/wiki/factions-cyrene) | 2,000 | 4 |
-| [Eukarpia](/Tarnholm/ris-wiki/wiki/settlements-Eukarpia) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 1,800 | 4 |
-| [Euphranta](/Tarnholm/ris-wiki/wiki/settlements-Euphranta) | [Carthage](/Tarnholm/ris-wiki/wiki/factions-carthage) | 1,500 | 4 |
-| [Favonaeum-Firaesium](/Tarnholm/ris-wiki/wiki/settlements-Favonaeum-Firaesium) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 430 | 3 |
-| [Finnium](/Tarnholm/ris-wiki/wiki/settlements-Finnium) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 400 | 3 |
-| [Fregellae](/Tarnholm/ris-wiki/wiki/settlements-Fregellae) | [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii) | 1,500 | 8 |
-| [Friniatium](/Tarnholm/ris-wiki/wiki/settlements-Friniatium) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,500 | 2 |
-| [Gabai](/Tarnholm/ris-wiki/wiki/settlements-Gabai) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 1,800 | 3 |
-| [Gabalium](/Tarnholm/ris-wiki/wiki/settlements-Gabalium) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,750 | 2 |
-| [Gadilon](/Tarnholm/ris-wiki/wiki/settlements-Gadilon) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 2,000 | 3 |
-| [Galabrion Teichos](/Tarnholm/ris-wiki/wiki/settlements-Galabrion_Teichos) | [Dardania](/Tarnholm/ris-wiki/wiki/factions-dardania) | 1,500 | 3 |
-| [Galindium](/Tarnholm/ris-wiki/wiki/settlements-Galindium) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,030 | 2 |
-| [Gamala](/Tarnholm/ris-wiki/wiki/settlements-Gamala) | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) | 1,700 | 3 |
-| [Gamavodurum](/Tarnholm/ris-wiki/wiki/settlements-Gamavodurum) | [Norici](/Tarnholm/ris-wiki/wiki/factions-norici) | 1,500 | 4 |
-| [Garsaoura](/Tarnholm/ris-wiki/wiki/settlements-Garsaoura) | [Cappadocia](/Tarnholm/ris-wiki/wiki/factions-cappadocia) | 1,500 | 4 |
-| [Geia](/Tarnholm/ris-wiki/wiki/settlements-Geia) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,400 | 2 |
-| [Gelonos](/Tarnholm/ris-wiki/wiki/settlements-Gelonos) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,750 | 2 |
-| [Genava](/Tarnholm/ris-wiki/wiki/settlements-Genava) | [Allobroges](/Tarnholm/ris-wiki/wiki/factions-allobroges) | 1,800 | 3 |
-| [Gerousa](/Tarnholm/ris-wiki/wiki/settlements-Gerousa) | [Bosporans](/Tarnholm/ris-wiki/wiki/factions-bosporan) | 1,100 | 4 |
-| [Gerrhon Taphai](/Tarnholm/ris-wiki/wiki/settlements-Gerrhon_Taphai) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 600 | 2 |
-| [Gigthis](/Tarnholm/ris-wiki/wiki/settlements-Gigthis) | [Carthage](/Tarnholm/ris-wiki/wiki/factions-carthage) | 1,500 | 4 |
-| [Gira](/Tarnholm/ris-wiki/wiki/settlements-Gira) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 600 | 2 |
-| [Gorbeous](/Tarnholm/ris-wiki/wiki/settlements-Gorbeous) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 1,000 | 3 |
-| [Gorniai](/Tarnholm/ris-wiki/wiki/settlements-Gorniai) | [Armenia](/Tarnholm/ris-wiki/wiki/factions-armenia) | 800 | 3 |
-| [Gravionarium](/Tarnholm/ris-wiki/wiki/settlements-Gravionarium) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,000 | 2 |
-| [Gytheion](/Tarnholm/ris-wiki/wiki/settlements-Gytheion) | [Sparta](/Tarnholm/ris-wiki/wiki/factions-sparta) | 1,800 | 4 |
+| [Dumnonium](/Tarnholm/ris-wiki/wiki/settlements-Dumnonium) | [Dumnonii](/Tarnholm/ris-wiki/wiki/factions-dumnonii) | 1,900 | 6 |
+| [Dunum](/Tarnholm/ris-wiki/wiki/settlements-Dunum) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,600 | 4 |
+| [Durotrigium](/Tarnholm/ris-wiki/wiki/settlements-Durotrigium) | [Durotriges](/Tarnholm/ris-wiki/wiki/factions-durotriges) | 1,800 | 5 |
+| [Dyme](/Tarnholm/ris-wiki/wiki/settlements-Dyme) | [Achaean League](/Tarnholm/ris-wiki/wiki/factions-achaea) | 2,100 | 5 |
+| [Eboda](/Tarnholm/ris-wiki/wiki/settlements-Eboda) | [Nabataea](/Tarnholm/ris-wiki/wiki/factions-nabataea) | 1,800 | 6 |
+| [Eborolacum](/Tarnholm/ris-wiki/wiki/settlements-Eborolacum) | [Arverni](/Tarnholm/ris-wiki/wiki/factions-arverni) | 2,000 | 3 |
+| [Eburobriga](/Tarnholm/ris-wiki/wiki/settlements-Eburobriga) | [Senones](/Tarnholm/ris-wiki/wiki/factions-senones) | 1,800 | 3 |
+| [Eburodunum](/Tarnholm/ris-wiki/wiki/settlements-Eburodunum) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,600 | 2 |
+| [Eburodunum-Veragria](/Tarnholm/ris-wiki/wiki/settlements-Eburodunum-Veragria) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,800 | 4 |
+| [Eburum](/Tarnholm/ris-wiki/wiki/settlements-Eburum) | [Volcae](/Tarnholm/ris-wiki/wiki/factions-volcae) | 1,800 | 3 |
+| [Ekkobriga](/Tarnholm/ris-wiki/wiki/settlements-Ekkobriga) | [Galatians](/Tarnholm/ris-wiki/wiki/factions-galatians) | 2,500 | 4 |
+| [Elimberrum](/Tarnholm/ris-wiki/wiki/settlements-Elimberrum) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,800 | 3 |
+| [Entella](/Tarnholm/ris-wiki/wiki/settlements-Entella) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,800 | 3 |
+| [Epetion-Salona](/Tarnholm/ris-wiki/wiki/settlements-Epetion-Salona) | [Issa](/Tarnholm/ris-wiki/wiki/factions-issa) | 2,000 | 7 |
+| [Eporedia](/Tarnholm/ris-wiki/wiki/settlements-Eporedia) | [Salassi](/Tarnholm/ris-wiki/wiki/factions-salassi) | 1,900 | 3 |
+| [Eraviscium](/Tarnholm/ris-wiki/wiki/settlements-Eraviscium) | [Eravisci](/Tarnholm/ris-wiki/wiki/factions-eravisci) | 1,600 | 3 |
+| [Erez](/Tarnholm/ris-wiki/wiki/settlements-Erez) | [Armenia Minor](/Tarnholm/ris-wiki/wiki/factions-armenia_minor) | 2,000 | 3 |
+| [Erisana](/Tarnholm/ris-wiki/wiki/settlements-Erisana) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,200 | 3 |
+| [Esuvium](/Tarnholm/ris-wiki/wiki/settlements-Esuvium) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,600 | 4 |
+| [Etenna-Kotenna](/Tarnholm/ris-wiki/wiki/settlements-Etenna-Kotenna) | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) | 1,800 | 3 |
+| [Eudosium](/Tarnholm/ris-wiki/wiki/settlements-Eudosium) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,200 | 5 |
+| [Euesperides](/Tarnholm/ris-wiki/wiki/settlements-Euesperides) | [Cyrene](/Tarnholm/ris-wiki/wiki/factions-cyrene) | 3,000 | 7 |
+| [Eukarpia](/Tarnholm/ris-wiki/wiki/settlements-Eukarpia) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 1,700 | 6 |
+| [Euphranta](/Tarnholm/ris-wiki/wiki/settlements-Euphranta) | [Carthage](/Tarnholm/ris-wiki/wiki/factions-carthage) | 1,500 | 5 |
+| [Favonaeum-Firaesium](/Tarnholm/ris-wiki/wiki/settlements-Favonaeum-Firaesium) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,200 | 4 |
+| [Finnium](/Tarnholm/ris-wiki/wiki/settlements-Finnium) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,300 | 5 |
+| [Fregellae](/Tarnholm/ris-wiki/wiki/settlements-Fregellae) | [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii) | 2,100 | 9 |
+| [Friniatium](/Tarnholm/ris-wiki/wiki/settlements-Friniatium) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,600 | 3 |
+| [Gabai](/Tarnholm/ris-wiki/wiki/settlements-Gabai) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 2,000 | 7 |
+| [Gabalium](/Tarnholm/ris-wiki/wiki/settlements-Gabalium) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 2,100 | 3 |
+| [Gadilon](/Tarnholm/ris-wiki/wiki/settlements-Gadilon) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 2,600 | 6 |
+| [Galabrion Teichos](/Tarnholm/ris-wiki/wiki/settlements-Galabrion_Teichos) | [Dardania](/Tarnholm/ris-wiki/wiki/factions-dardania) | 2,000 | 3 |
+| [Galindium](/Tarnholm/ris-wiki/wiki/settlements-Galindium) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,500 | 4 |
+| [Gamala](/Tarnholm/ris-wiki/wiki/settlements-Gamala) | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) | 2,200 | 4 |
+| [Gamavodurum](/Tarnholm/ris-wiki/wiki/settlements-Gamavodurum) | [Norici](/Tarnholm/ris-wiki/wiki/factions-norici) | 2,000 | 5 |
+| [Garsaoura](/Tarnholm/ris-wiki/wiki/settlements-Garsaoura) | [Cappadocia](/Tarnholm/ris-wiki/wiki/factions-cappadocia) | 2,000 | 5 |
+| [Geia](/Tarnholm/ris-wiki/wiki/settlements-Geia) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,000 | 5 |
+| [Gelonos](/Tarnholm/ris-wiki/wiki/settlements-Gelonos) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 2,100 | 4 |
+| [Genava](/Tarnholm/ris-wiki/wiki/settlements-Genava) | [Allobroges](/Tarnholm/ris-wiki/wiki/factions-allobroges) | 2,100 | 3 |
+| [Gerousa](/Tarnholm/ris-wiki/wiki/settlements-Gerousa) | [Bosporans](/Tarnholm/ris-wiki/wiki/factions-bosporan) | 1,600 | 6 |
+| [Gerrhon Taphai](/Tarnholm/ris-wiki/wiki/settlements-Gerrhon_Taphai) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,200 | 2 |
+| [Gigthis](/Tarnholm/ris-wiki/wiki/settlements-Gigthis) | [Carthage](/Tarnholm/ris-wiki/wiki/factions-carthage) | 1,600 | 5 |
+| [Gira](/Tarnholm/ris-wiki/wiki/settlements-Gira) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,200 | 4 |
+| [Gorbeous](/Tarnholm/ris-wiki/wiki/settlements-Gorbeous) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 1,300 | 5 |
+| [Gorniai](/Tarnholm/ris-wiki/wiki/settlements-Gorniai) | [Armenia](/Tarnholm/ris-wiki/wiki/factions-armenia) | 1,600 | 4 |
+| [Gravionarium](/Tarnholm/ris-wiki/wiki/settlements-Gravionarium) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,600 | 2 |
+| [Gytheion](/Tarnholm/ris-wiki/wiki/settlements-Gytheion) | [Sparta](/Tarnholm/ris-wiki/wiki/factions-sparta) | 2,900 | 5 |
 | [Han Settlement](/Tarnholm/ris-wiki/wiki/settlements-Han_Settlement) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 400 | 2 |
-| [Harium](/Tarnholm/ris-wiki/wiki/settlements-Harium) | [Lugii](/Tarnholm/ris-wiki/wiki/factions-lugii) | 2,300 | 3 |
-| [Harudium](/Tarnholm/ris-wiki/wiki/settlements-Harudium) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 400 | 3 |
-| [Hebron](/Tarnholm/ris-wiki/wiki/settlements-Hebron) | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) | 1,500 | 3 |
-| [Heliou Polis-Syria](/Tarnholm/ris-wiki/wiki/settlements-Heliou_Polis-Syria) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 1,500 | 4 |
-| [Helisium](/Tarnholm/ris-wiki/wiki/settlements-Helisium) | [Lugii](/Tarnholm/ris-wiki/wiki/factions-lugii) | 2,070 | 3 |
-| [Helveconium](/Tarnholm/ris-wiki/wiki/settlements-Helveconium) | [Lugii](/Tarnholm/ris-wiki/wiki/factions-lugii) | 725 | 3 |
-| [Hemeroskopeion](/Tarnholm/ris-wiki/wiki/settlements-Hemeroskopeion) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,400 | 3 |
-| [Herakleia Minoa](/Tarnholm/ris-wiki/wiki/settlements-Herakleia_Minoa) | [Carthage](/Tarnholm/ris-wiki/wiki/factions-carthage) | 1,500 | 5 |
-| [Herakleia-Phoinike](/Tarnholm/ris-wiki/wiki/settlements-Herakleia-Phoinike) | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) | 1,700 | 4 |
-| [Hermonassa](/Tarnholm/ris-wiki/wiki/settlements-Hermonassa) | [Bosporans](/Tarnholm/ris-wiki/wiki/factions-bosporan) | 1,400 | 5 |
-| [Hierapolis](/Tarnholm/ris-wiki/wiki/settlements-Hierapolis) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 2,250 | 4 |
-| [Hierapolis-Charonia](/Tarnholm/ris-wiki/wiki/settlements-Hierapolis-Charonia) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 1,500 | 6 |
-| [Hillevionum](/Tarnholm/ris-wiki/wiki/settlements-Hillevionum) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,400 | 3 |
-| [Hirrium](/Tarnholm/ris-wiki/wiki/settlements-Hirrium) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 470 | 2 |
-| [Hispalis](/Tarnholm/ris-wiki/wiki/settlements-Hispalis) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,500 | 3 |
-| [Homona](/Tarnholm/ris-wiki/wiki/settlements-Homona) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,750 | 2 |
-| [Hypaipa](/Tarnholm/ris-wiki/wiki/settlements-Hypaipa) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 1,200 | 5 |
-| [Hyskana](/Tarnholm/ris-wiki/wiki/settlements-Hyskana) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,500 | 2 |
-| [Iacca](/Tarnholm/ris-wiki/wiki/settlements-Iacca) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,500 | 2 |
-| [Iasonion](/Tarnholm/ris-wiki/wiki/settlements-Iasonion) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 1,400 | 3 |
-| [Iathrippa](/Tarnholm/ris-wiki/wiki/settlements-Iathrippa) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,375 | 2 |
-| [Iatinum](/Tarnholm/ris-wiki/wiki/settlements-Iatinum) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,800 | 3 |
-| [Iberopolis](/Tarnholm/ris-wiki/wiki/settlements-Iberopolis) | [Iberians](/Tarnholm/ris-wiki/wiki/factions-iberians) | 1,500 | 3 |
-| [Icosium](/Tarnholm/ris-wiki/wiki/settlements-Icosium) | [Carthage](/Tarnholm/ris-wiki/wiki/factions-carthage) | 1,500 | 5 |
-| [Idomenai](/Tarnholm/ris-wiki/wiki/settlements-Idomenai) | [Antigonid Kingdom](/Tarnholm/ris-wiki/wiki/factions-antigonid) | 1,000 | 3 |
-| [Igyllionium](/Tarnholm/ris-wiki/wiki/settlements-Igyllionium) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 400 | 2 |
-| [Ilercavonium](/Tarnholm/ris-wiki/wiki/settlements-Ilercavonium) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,500 | 3 |
-| [Ilerda](/Tarnholm/ris-wiki/wiki/settlements-Ilerda) | [Ilergetes](/Tarnholm/ris-wiki/wiki/factions-ilergetes) | 2,000 | 3 |
-| [Illiberis-Ruscino](/Tarnholm/ris-wiki/wiki/settlements-Illiberis-Ruscino) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,500 | 3 |
-| [Indiciacum](/Tarnholm/ris-wiki/wiki/settlements-Indiciacum) | [Arverni](/Tarnholm/ris-wiki/wiki/factions-arverni) | 1,500 | 4 |
-| [Indikomordana](/Tarnholm/ris-wiki/wiki/settlements-Indikomordana) | [Bactria](/Tarnholm/ris-wiki/wiki/factions-bactria) | 1,400 | 3 |
-| [Intimilium](/Tarnholm/ris-wiki/wiki/settlements-Intimilium) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,500 | 3 |
-| [Is](/Tarnholm/ris-wiki/wiki/settlements-Is) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 1,900 | 3 |
-| [Isaura](/Tarnholm/ris-wiki/wiki/settlements-Isaura) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,750 | 2 |
-| [Isinda](/Tarnholm/ris-wiki/wiki/settlements-Isinda) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,800 | 2 |
-| [Isondon Taphai](/Tarnholm/ris-wiki/wiki/settlements-Isondon_Taphai) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 800 | 2 |
-| [Kaballa](/Tarnholm/ris-wiki/wiki/settlements-Kaballa) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,500 | 2 |
-| [Kabeira](/Tarnholm/ris-wiki/wiki/settlements-Kabeira) | [Pontus](/Tarnholm/ris-wiki/wiki/factions-pontus) | 1,400 | 3 |
-| [Kadota](/Tarnholm/ris-wiki/wiki/settlements-Kadota) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,500 | 2 |
-| [Kamisa](/Tarnholm/ris-wiki/wiki/settlements-Kamisa) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,800 | 2 |
-| [Kane](/Tarnholm/ris-wiki/wiki/settlements-Kane) | [Hadhramaut](/Tarnholm/ris-wiki/wiki/factions-hadhramaut) | 1,500 | 6 |
-| [Kapedounon](/Tarnholm/ris-wiki/wiki/settlements-Kapedounon) | [Scordisci](/Tarnholm/ris-wiki/wiki/factions-scordisci) | 1,300 | 3 |
-| [Kapouta](/Tarnholm/ris-wiki/wiki/settlements-Kapouta) | [Atropatene](/Tarnholm/ris-wiki/wiki/factions-atropatene) | 1,500 | 4 |
-| [Karana](/Tarnholm/ris-wiki/wiki/settlements-Karana) | [Armenia Minor](/Tarnholm/ris-wiki/wiki/factions-armenia_minor) | 1,300 | 3 |
-| [Karchedonike Neapolis](/Tarnholm/ris-wiki/wiki/settlements-Karchedonike_Neapolis) | [Carthage](/Tarnholm/ris-wiki/wiki/factions-carthage) | 1,500 | 5 |
-| [Karipeta](/Tarnholm/ris-wiki/wiki/settlements-Karipeta) | [Qataban](/Tarnholm/ris-wiki/wiki/factions-qataban) | 1,500 | 3 |
-| [Karkine](/Tarnholm/ris-wiki/wiki/settlements-Karkine) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,000 | 3 |
-| [Kasia](/Tarnholm/ris-wiki/wiki/settlements-Kasia) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,200 | 4 |
-| [Kaspeira](/Tarnholm/ris-wiki/wiki/settlements-Kaspeira) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,900 | 2 |
-| [Kastabala](/Tarnholm/ris-wiki/wiki/settlements-Kastabala) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 1,500 | 4 |
-| [Kathara](/Tarnholm/ris-wiki/wiki/settlements-Kathara) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 600 | 3 |
-| [Kerasous](/Tarnholm/ris-wiki/wiki/settlements-Kerasous) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,850 | 5 |
-| [Kerketon Kome](/Tarnholm/ris-wiki/wiki/settlements-Kerketon_Kome) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,500 | 2 |
-| [Kerkinitis](/Tarnholm/ris-wiki/wiki/settlements-Kerkinitis) | [Chersonesus](/Tarnholm/ris-wiki/wiki/factions-chersonesus) | 1,400 | 5 |
-| [Kichyros](/Tarnholm/ris-wiki/wiki/settlements-Kichyros) | [Epirus](/Tarnholm/ris-wiki/wiki/factions-epirus) | 1,800 | 4 |
-| [Kieros](/Tarnholm/ris-wiki/wiki/settlements-Kieros) | [Heraclea Pontica](/Tarnholm/ris-wiki/wiki/factions-heraclea_pontica) | 1,800 | 3 |
-| [Kili](/Tarnholm/ris-wiki/wiki/settlements-Kili) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,500 | 3 |
-| [Kimiata](/Tarnholm/ris-wiki/wiki/settlements-Kimiata) | [Pontus](/Tarnholm/ris-wiki/wiki/factions-pontus) | 1,600 | 4 |
-| [Koilaleton Teichos](/Tarnholm/ris-wiki/wiki/settlements-Koilaleton_Teichos) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 850 | 2 |
-| [Kolchopolis](/Tarnholm/ris-wiki/wiki/settlements-Kolchopolis) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,500 | 4 |
-| [Koloe](/Tarnholm/ris-wiki/wiki/settlements-Koloe) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,200 | 2 |
-| [Koloussa](/Tarnholm/ris-wiki/wiki/settlements-Koloussa) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,100 | 3 |
-| [Korakesion](/Tarnholm/ris-wiki/wiki/settlements-Korakesion) | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) | 2,100 | 4 |
-| [Korelon Teichos](/Tarnholm/ris-wiki/wiki/settlements-Korelon_Teichos) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,400 | 2 |
-| [Koromanis](/Tarnholm/ris-wiki/wiki/settlements-Koromanis) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,500 | 3 |
-| [Kossaion Phrourion](/Tarnholm/ris-wiki/wiki/settlements-Kossaion_Phrourion) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 400 | 3 |
-| [Kotyora](/Tarnholm/ris-wiki/wiki/settlements-Kotyora) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,400 | 3 |
-| [Kounindapolis](/Tarnholm/ris-wiki/wiki/settlements-Kounindapolis) | [Maurya Empire](/Tarnholm/ris-wiki/wiki/factions-mauryan) | 1,150 | 3 |
-| [Kreonion](/Tarnholm/ris-wiki/wiki/settlements-Kreonion) | [Illyrian Kingdom](/Tarnholm/ris-wiki/wiki/factions-illyrian_kingdom) | 1,000 | 4 |
-| [Kryptos Limen](/Tarnholm/ris-wiki/wiki/settlements-Kryptos_Limen) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 600 | 3 |
-| [Ktimene](/Tarnholm/ris-wiki/wiki/settlements-Ktimene) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,200 | 2 |
-| [Kybistra](/Tarnholm/ris-wiki/wiki/settlements-Kybistra) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 1,300 | 3 |
-| [Kyropolis-Kadousia](/Tarnholm/ris-wiki/wiki/settlements-Kyropolis-Kadousia) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 1,800 | 4 |
-| [Kythera](/Tarnholm/ris-wiki/wiki/settlements-Kythera) | [Sparta](/Tarnholm/ris-wiki/wiki/factions-sparta) | 1,400 | 4 |
-| [Labai](/Tarnholm/ris-wiki/wiki/settlements-Labai) | [Gerrha](/Tarnholm/ris-wiki/wiki/factions-gerrha) | 1,500 | 4 |
-| [Laberus](/Tarnholm/ris-wiki/wiki/settlements-Laberus) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,500 | 3 |
-| [Lacobriga](/Tarnholm/ris-wiki/wiki/settlements-Lacobriga) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,500 | 3 |
-| [Lampas](/Tarnholm/ris-wiki/wiki/settlements-Lampas) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,700 | 3 |
-| [Lansbricae](/Tarnholm/ris-wiki/wiki/settlements-Lansbricae) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,500 | 3 |
-| [Laodikeia-Katakekaumene](/Tarnholm/ris-wiki/wiki/settlements-Laodikeia-Katakekaumene) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 1,500 | 4 |
-| [Laodikeia-Media](/Tarnholm/ris-wiki/wiki/settlements-Laodikeia-Media) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 1,800 | 4 |
-| [Laranda](/Tarnholm/ris-wiki/wiki/settlements-Laranda) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,000 | 2 |
-| [Larinum](/Tarnholm/ris-wiki/wiki/settlements-Larinum) | [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii) | 1,500 | 3 |
-| [Lato](/Tarnholm/ris-wiki/wiki/settlements-Lato) | [Lyttos](/Tarnholm/ris-wiki/wiki/factions-lyttos) | 1,800 | 4 |
-| [Legaiopolis](/Tarnholm/ris-wiki/wiki/settlements-Legaiopolis) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,200 | 3 |
-| [Lepreon](/Tarnholm/ris-wiki/wiki/settlements-Lepreon) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,800 | 3 |
-| [Leprosum](/Tarnholm/ris-wiki/wiki/settlements-Leprosum) | [Bituriges](/Tarnholm/ris-wiki/wiki/factions-bituriges) | 1,500 | 3 |
-| [Leptis Minor](/Tarnholm/ris-wiki/wiki/settlements-Leptis_Minor) | [Carthage](/Tarnholm/ris-wiki/wiki/factions-carthage) | 1,500 | 4 |
-| [Leuke Kome](/Tarnholm/ris-wiki/wiki/settlements-Leuke_Kome) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 600 | 3 |
-| [Limonum](/Tarnholm/ris-wiki/wiki/settlements-Limonum) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,800 | 3 |
-| [Lindos](/Tarnholm/ris-wiki/wiki/settlements-Lindos) | [Rhodes](/Tarnholm/ris-wiki/wiki/factions-rhodes) | 1,500 | 6 |
-| [Lithinos Pyrgos](/Tarnholm/ris-wiki/wiki/settlements-Lithinos_Pyrgos) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,000 | 2 |
-| [Locoritum](/Tarnholm/ris-wiki/wiki/settlements-Locoritum) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,400 | 2 |
-| [Lucensium](/Tarnholm/ris-wiki/wiki/settlements-Lucensium) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,500 | 3 |
-| [Lutia](/Tarnholm/ris-wiki/wiki/settlements-Lutia) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,500 | 2 |
-| [Lybike Oasis](/Tarnholm/ris-wiki/wiki/settlements-Lybike_Oasis) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 400 | 2 |
-| [Macomades Minores](/Tarnholm/ris-wiki/wiki/settlements-Macomades_Minores) | [Carthage](/Tarnholm/ris-wiki/wiki/factions-carthage) | 1,500 | 4 |
-| [Mactaris](/Tarnholm/ris-wiki/wiki/settlements-Mactaris) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,500 | 3 |
-| [Madaba](/Tarnholm/ris-wiki/wiki/settlements-Madaba) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,300 | 3 |
-| [Maetonium](/Tarnholm/ris-wiki/wiki/settlements-Maetonium) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,200 | 2 |
-| [Makoraba](/Tarnholm/ris-wiki/wiki/settlements-Makoraba) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 900 | 2 |
-| [Makronopolis](/Tarnholm/ris-wiki/wiki/settlements-Makronopolis) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,500 | 2 |
-| [Malao](/Tarnholm/ris-wiki/wiki/settlements-Malao) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,700 | 3 |
-| [Malliopolis](/Tarnholm/ris-wiki/wiki/settlements-Malliopolis) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 850 | 3 |
-| [Manimium](/Tarnholm/ris-wiki/wiki/settlements-Manimium) | [Lugii](/Tarnholm/ris-wiki/wiki/factions-lugii) | 580 | 3 |
-| [Mantua](/Tarnholm/ris-wiki/wiki/settlements-Mantua) | [Cenomani](/Tarnholm/ris-wiki/wiki/factions-cenomani) | 1,500 | 3 |
-| [Marasdou](/Tarnholm/ris-wiki/wiki/settlements-Marasdou) | [Saba](/Tarnholm/ris-wiki/wiki/factions-saba) | 1,500 | 3 |
-| [Mariama](/Tarnholm/ris-wiki/wiki/settlements-Mariama) | [Qataban](/Tarnholm/ris-wiki/wiki/factions-qataban) | 1,500 | 5 |
-| [Marmarike Oasis](/Tarnholm/ris-wiki/wiki/settlements-Marmarike_Oasis) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 400 | 2 |
-| [Maroventum](/Tarnholm/ris-wiki/wiki/settlements-Maroventum) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,500 | 2 |
-| [Marsium](/Tarnholm/ris-wiki/wiki/settlements-Marsium) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 800 | 2 |
-| [Marvingium](/Tarnholm/ris-wiki/wiki/settlements-Marvingium) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 400 | 2 |
-| [Massaga](/Tarnholm/ris-wiki/wiki/settlements-Massaga) | [Indians](/Tarnholm/ris-wiki/wiki/factions-indians) | 1,400 | 4 |
-| [Mastia](/Tarnholm/ris-wiki/wiki/settlements-Mastia) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,500 | 6 |
-| [Mattium](/Tarnholm/ris-wiki/wiki/settlements-Mattium) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 700 | 2 |
-| [Mediolanium](/Tarnholm/ris-wiki/wiki/settlements-Mediolanium) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,600 | 2 |
-| [Megabaron Kome](/Tarnholm/ris-wiki/wiki/settlements-Megabaron_Kome) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 900 | 5 |
-| [Megale Apollonos Polis](/Tarnholm/ris-wiki/wiki/settlements-Megale_Apollonos_Polis) | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) | 2,000 | 4 |
-| [Melaina Korkyra](/Tarnholm/ris-wiki/wiki/settlements-Melaina_Korkyra) | [Issa](/Tarnholm/ris-wiki/wiki/factions-issa) | 1,500 | 5 |
-| [Melanchlainopolis](/Tarnholm/ris-wiki/wiki/settlements-Melanchlainopolis) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,200 | 2 |
-| [Melita](/Tarnholm/ris-wiki/wiki/settlements-Melita) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 1,800 | 3 |
-| [Melite](/Tarnholm/ris-wiki/wiki/settlements-Melite) | [Carthage](/Tarnholm/ris-wiki/wiki/factions-carthage) | 1,000 | 4 |
-| [Menambis](/Tarnholm/ris-wiki/wiki/settlements-Menambis) | [Saba](/Tarnholm/ris-wiki/wiki/factions-saba) | 1,500 | 3 |
-| [Menapium](/Tarnholm/ris-wiki/wiki/settlements-Menapium) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,300 | 3 |
-| [Mesala](/Tarnholm/ris-wiki/wiki/settlements-Mesala) | [Himyar](/Tarnholm/ris-wiki/wiki/factions-himyar) | 1,850 | 4 |
-| [Meteon](/Tarnholm/ris-wiki/wiki/settlements-Meteon) | [Labeatae](/Tarnholm/ris-wiki/wiki/factions-labeatae) | 1,000 | 3 |
-| [Miglis](/Tarnholm/ris-wiki/wiki/settlements-Miglis) | [Musulamii](/Tarnholm/ris-wiki/wiki/factions-musulamii) | 1,600 | 3 |
-| [Mikra Apollonos Polis](/Tarnholm/ris-wiki/wiki/settlements-Mikra_Apollonos_Polis) | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) | 1,800 | 4 |
-| [Mirobriga](/Tarnholm/ris-wiki/wiki/settlements-Mirobriga) | [Vettones](/Tarnholm/ris-wiki/wiki/factions-vettones) | 2,000 | 3 |
-| [Mirobriga Celticorum](/Tarnholm/ris-wiki/wiki/settlements-Mirobriga_Celticorum) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,500 | 3 |
-| [Molochath](/Tarnholm/ris-wiki/wiki/settlements-Molochath) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,400 | 2 |
-| [Morinium](/Tarnholm/ris-wiki/wiki/settlements-Morinium) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,500 | 3 |
-| [Moron](/Tarnholm/ris-wiki/wiki/settlements-Moron) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 2,000 | 2 |
+| [Harium](/Tarnholm/ris-wiki/wiki/settlements-Harium) | [Lugii](/Tarnholm/ris-wiki/wiki/factions-lugii) | 2,600 | 4 |
+| [Harudium](/Tarnholm/ris-wiki/wiki/settlements-Harudium) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,600 | 5 |
+| [Hebron](/Tarnholm/ris-wiki/wiki/settlements-Hebron) | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) | 2,000 | 6 |
+| [Heliou Polis-Syria](/Tarnholm/ris-wiki/wiki/settlements-Heliou_Polis-Syria) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 1,800 | 8 |
+| [Helisium](/Tarnholm/ris-wiki/wiki/settlements-Helisium) | [Lugii](/Tarnholm/ris-wiki/wiki/factions-lugii) | 2,300 | 4 |
+| [Helveconium](/Tarnholm/ris-wiki/wiki/settlements-Helveconium) | [Lugii](/Tarnholm/ris-wiki/wiki/factions-lugii) | 1,900 | 3 |
+| [Hemeroskopeion](/Tarnholm/ris-wiki/wiki/settlements-Hemeroskopeion) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 2,000 | 4 |
+| [Herakleia Minoa](/Tarnholm/ris-wiki/wiki/settlements-Herakleia_Minoa) | [Carthage](/Tarnholm/ris-wiki/wiki/factions-carthage) | 1,700 | 7 |
+| [Herakleia-Phoinike](/Tarnholm/ris-wiki/wiki/settlements-Herakleia-Phoinike) | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) | 2,000 | 5 |
+| [Hermonassa](/Tarnholm/ris-wiki/wiki/settlements-Hermonassa) | [Bosporans](/Tarnholm/ris-wiki/wiki/factions-bosporan) | 1,700 | 6 |
+| [Hierapolis](/Tarnholm/ris-wiki/wiki/settlements-Hierapolis) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 2,400 | 5 |
+| [Hierapolis-Charonia](/Tarnholm/ris-wiki/wiki/settlements-Hierapolis-Charonia) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 2,100 | 8 |
+| [Hillevionum](/Tarnholm/ris-wiki/wiki/settlements-Hillevionum) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,800 | 5 |
+| [Hirrium](/Tarnholm/ris-wiki/wiki/settlements-Hirrium) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,100 | 2 |
+| [Hispalis](/Tarnholm/ris-wiki/wiki/settlements-Hispalis) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,900 | 4 |
+| [Homona](/Tarnholm/ris-wiki/wiki/settlements-Homona) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 2,000 | 3 |
+| [Hypaipa](/Tarnholm/ris-wiki/wiki/settlements-Hypaipa) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 1,600 | 7 |
+| [Hyskana](/Tarnholm/ris-wiki/wiki/settlements-Hyskana) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,700 | 2 |
+| [Iacca](/Tarnholm/ris-wiki/wiki/settlements-Iacca) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,700 | 3 |
+| [Iasonion](/Tarnholm/ris-wiki/wiki/settlements-Iasonion) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 1,600 | 3 |
+| [Iathrippa](/Tarnholm/ris-wiki/wiki/settlements-Iathrippa) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,800 | 4 |
+| [Iatinum](/Tarnholm/ris-wiki/wiki/settlements-Iatinum) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,900 | 2 |
+| [Iberopolis](/Tarnholm/ris-wiki/wiki/settlements-Iberopolis) | [Iberians](/Tarnholm/ris-wiki/wiki/factions-iberians) | 2,000 | 4 |
+| [Icosium](/Tarnholm/ris-wiki/wiki/settlements-Icosium) | [Carthage](/Tarnholm/ris-wiki/wiki/factions-carthage) | 2,100 | 7 |
+| [Idomenai](/Tarnholm/ris-wiki/wiki/settlements-Idomenai) | [Antigonid Kingdom](/Tarnholm/ris-wiki/wiki/factions-antigonid) | 1,500 | 4 |
+| [Igyllionium](/Tarnholm/ris-wiki/wiki/settlements-Igyllionium) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,100 | 4 |
+| [Ilercavonium](/Tarnholm/ris-wiki/wiki/settlements-Ilercavonium) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,800 | 4 |
+| [Ilerda](/Tarnholm/ris-wiki/wiki/settlements-Ilerda) | [Ilergetes](/Tarnholm/ris-wiki/wiki/factions-ilergetes) | 2,200 | 6 |
+| [Illiberis-Ruscino](/Tarnholm/ris-wiki/wiki/settlements-Illiberis-Ruscino) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,800 | 4 |
+| [Indiciacum](/Tarnholm/ris-wiki/wiki/settlements-Indiciacum) | [Arverni](/Tarnholm/ris-wiki/wiki/factions-arverni) | 1,900 | 5 |
+| [Indikomordana](/Tarnholm/ris-wiki/wiki/settlements-Indikomordana) | [Bactria](/Tarnholm/ris-wiki/wiki/factions-bactria) | 1,800 | 5 |
+| [Intimilium](/Tarnholm/ris-wiki/wiki/settlements-Intimilium) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,600 | 4 |
+| [Is](/Tarnholm/ris-wiki/wiki/settlements-Is) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 1,900 | 5 |
+| [Isaura](/Tarnholm/ris-wiki/wiki/settlements-Isaura) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,900 | 2 |
+| [Isinda](/Tarnholm/ris-wiki/wiki/settlements-Isinda) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,900 | 2 |
+| [Isondon Taphai](/Tarnholm/ris-wiki/wiki/settlements-Isondon_Taphai) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,200 | 2 |
+| [Kaballa](/Tarnholm/ris-wiki/wiki/settlements-Kaballa) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,700 | 2 |
+| [Kabeira](/Tarnholm/ris-wiki/wiki/settlements-Kabeira) | [Pontus](/Tarnholm/ris-wiki/wiki/factions-pontus) | 2,300 | 5 |
+| [Kadota](/Tarnholm/ris-wiki/wiki/settlements-Kadota) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 800 | 2 |
+| [Kamisa](/Tarnholm/ris-wiki/wiki/settlements-Kamisa) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 2,100 | 3 |
+| [Kane](/Tarnholm/ris-wiki/wiki/settlements-Kane) | [Hadhramaut](/Tarnholm/ris-wiki/wiki/factions-hadhramaut) | 2,100 | 6 |
+| [Kapedounon](/Tarnholm/ris-wiki/wiki/settlements-Kapedounon) | [Scordisci](/Tarnholm/ris-wiki/wiki/factions-scordisci) | 1,600 | 4 |
+| [Kapouta](/Tarnholm/ris-wiki/wiki/settlements-Kapouta) | [Atropatene](/Tarnholm/ris-wiki/wiki/factions-atropatene) | 1,900 | 5 |
+| [Karana](/Tarnholm/ris-wiki/wiki/settlements-Karana) | [Armenia Minor](/Tarnholm/ris-wiki/wiki/factions-armenia_minor) | 1,700 | 3 |
+| [Karchedonike Neapolis](/Tarnholm/ris-wiki/wiki/settlements-Karchedonike_Neapolis) | [Carthage](/Tarnholm/ris-wiki/wiki/factions-carthage) | 2,200 | 6 |
+| [Karipeta](/Tarnholm/ris-wiki/wiki/settlements-Karipeta) | [Qataban](/Tarnholm/ris-wiki/wiki/factions-qataban) | 1,900 | 4 |
+| [Karkine](/Tarnholm/ris-wiki/wiki/settlements-Karkine) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,300 | 4 |
+| [Kasia](/Tarnholm/ris-wiki/wiki/settlements-Kasia) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 2,900 | 5 |
+| [Kaspeira](/Tarnholm/ris-wiki/wiki/settlements-Kaspeira) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 2,900 | 5 |
+| [Kastabala](/Tarnholm/ris-wiki/wiki/settlements-Kastabala) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 2,000 | 6 |
+| [Kathara](/Tarnholm/ris-wiki/wiki/settlements-Kathara) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,200 | 4 |
+| [Kerasous](/Tarnholm/ris-wiki/wiki/settlements-Kerasous) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 2,400 | 5 |
+| [Kerketon Kome](/Tarnholm/ris-wiki/wiki/settlements-Kerketon_Kome) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,200 | 4 |
+| [Kerkinitis](/Tarnholm/ris-wiki/wiki/settlements-Kerkinitis) | [Chersonesus](/Tarnholm/ris-wiki/wiki/factions-chersonesus) | 2,000 | 8 |
+| [Kichyros](/Tarnholm/ris-wiki/wiki/settlements-Kichyros) | [Epirus](/Tarnholm/ris-wiki/wiki/factions-epirus) | 2,400 | 6 |
+| [Kieros](/Tarnholm/ris-wiki/wiki/settlements-Kieros) | [Heraclea Pontica](/Tarnholm/ris-wiki/wiki/factions-heraclea_pontica) | 2,000 | 3 |
+| [Kili](/Tarnholm/ris-wiki/wiki/settlements-Kili) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 2,000 | 4 |
+| [Kimiata](/Tarnholm/ris-wiki/wiki/settlements-Kimiata) | [Pontus](/Tarnholm/ris-wiki/wiki/factions-pontus) | 1,800 | 5 |
+| [Koilaleton Teichos](/Tarnholm/ris-wiki/wiki/settlements-Koilaleton_Teichos) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,300 | 4 |
+| [Kolchopolis](/Tarnholm/ris-wiki/wiki/settlements-Kolchopolis) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 2,200 | 6 |
+| [Koloe](/Tarnholm/ris-wiki/wiki/settlements-Koloe) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,700 | 5 |
+| [Koloussa](/Tarnholm/ris-wiki/wiki/settlements-Koloussa) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,700 | 5 |
+| [Korakesion](/Tarnholm/ris-wiki/wiki/settlements-Korakesion) | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) | 2,100 | 6 |
+| [Korelon Teichos](/Tarnholm/ris-wiki/wiki/settlements-Korelon_Teichos) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,700 | 2 |
+| [Koromanis](/Tarnholm/ris-wiki/wiki/settlements-Koromanis) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,100 | 4 |
+| [Kossaion Phrourion](/Tarnholm/ris-wiki/wiki/settlements-Kossaion_Phrourion) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 1,700 | 5 |
+| [Kotyora](/Tarnholm/ris-wiki/wiki/settlements-Kotyora) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,900 | 4 |
+| [Kounindapolis](/Tarnholm/ris-wiki/wiki/settlements-Kounindapolis) | [Maurya Empire](/Tarnholm/ris-wiki/wiki/factions-mauryan) | 2,400 | 6 |
+| [Kreonion](/Tarnholm/ris-wiki/wiki/settlements-Kreonion) | [Illyrian Kingdom](/Tarnholm/ris-wiki/wiki/factions-illyrian_kingdom) | 1,900 | 5 |
+| [Kryptos Limen](/Tarnholm/ris-wiki/wiki/settlements-Kryptos_Limen) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,400 | 4 |
+| [Ktimene](/Tarnholm/ris-wiki/wiki/settlements-Ktimene) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,400 | 2 |
+| [Kybistra](/Tarnholm/ris-wiki/wiki/settlements-Kybistra) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 1,600 | 5 |
+| [Kyropolis-Kadousia](/Tarnholm/ris-wiki/wiki/settlements-Kyropolis-Kadousia) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 1,900 | 8 |
+| [Kythera](/Tarnholm/ris-wiki/wiki/settlements-Kythera) | [Sparta](/Tarnholm/ris-wiki/wiki/factions-sparta) | 1,700 | 5 |
+| [Labai](/Tarnholm/ris-wiki/wiki/settlements-Labai) | [Gerrha](/Tarnholm/ris-wiki/wiki/factions-gerrha) | 1,400 | 6 |
+| [Laberus](/Tarnholm/ris-wiki/wiki/settlements-Laberus) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,900 | 6 |
+| [Lacobriga](/Tarnholm/ris-wiki/wiki/settlements-Lacobriga) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,900 | 4 |
+| [Lampas](/Tarnholm/ris-wiki/wiki/settlements-Lampas) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,900 | 5 |
+| [Lansbricae](/Tarnholm/ris-wiki/wiki/settlements-Lansbricae) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,800 | 4 |
+| [Laodikeia-Katakekaumene](/Tarnholm/ris-wiki/wiki/settlements-Laodikeia-Katakekaumene) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 1,600 | 6 |
+| [Laodikeia-Media](/Tarnholm/ris-wiki/wiki/settlements-Laodikeia-Media) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 2,000 | 7 |
+| [Laranda](/Tarnholm/ris-wiki/wiki/settlements-Laranda) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,500 | 3 |
+| [Larinum](/Tarnholm/ris-wiki/wiki/settlements-Larinum) | [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii) | 1,700 | 3 |
+| [Lato](/Tarnholm/ris-wiki/wiki/settlements-Lato) | [Lyttos](/Tarnholm/ris-wiki/wiki/factions-lyttos) | 2,100 | 5 |
+| [Legaiopolis](/Tarnholm/ris-wiki/wiki/settlements-Legaiopolis) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,800 | 5 |
+| [Lepreon](/Tarnholm/ris-wiki/wiki/settlements-Lepreon) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 2,000 | 4 |
+| [Leprosum](/Tarnholm/ris-wiki/wiki/settlements-Leprosum) | [Bituriges](/Tarnholm/ris-wiki/wiki/factions-bituriges) | 2,000 | 3 |
+| [Leptis Minor](/Tarnholm/ris-wiki/wiki/settlements-Leptis_Minor) | [Carthage](/Tarnholm/ris-wiki/wiki/factions-carthage) | 1,800 | 7 |
+| [Leuke Kome](/Tarnholm/ris-wiki/wiki/settlements-Leuke_Kome) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,300 | 6 |
+| [Limonum](/Tarnholm/ris-wiki/wiki/settlements-Limonum) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 2,200 | 5 |
+| [Lindos](/Tarnholm/ris-wiki/wiki/settlements-Lindos) | [Rhodes](/Tarnholm/ris-wiki/wiki/factions-rhodes) | 2,000 | 6 |
+| [Lithinos Pyrgos](/Tarnholm/ris-wiki/wiki/settlements-Lithinos_Pyrgos) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,300 | 3 |
+| [Locoritum](/Tarnholm/ris-wiki/wiki/settlements-Locoritum) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,500 | 2 |
+| [Lucensium](/Tarnholm/ris-wiki/wiki/settlements-Lucensium) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,800 | 5 |
+| [Lutia](/Tarnholm/ris-wiki/wiki/settlements-Lutia) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,700 | 2 |
+| [Lybike Oasis](/Tarnholm/ris-wiki/wiki/settlements-Lybike_Oasis) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,100 | 2 |
+| [Macomades Minores](/Tarnholm/ris-wiki/wiki/settlements-Macomades_Minores) | [Carthage](/Tarnholm/ris-wiki/wiki/factions-carthage) | 1,600 | 6 |
+| [Mactaris](/Tarnholm/ris-wiki/wiki/settlements-Mactaris) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,800 | 4 |
+| [Madaba](/Tarnholm/ris-wiki/wiki/settlements-Madaba) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,400 | 3 |
+| [Maetonium](/Tarnholm/ris-wiki/wiki/settlements-Maetonium) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,300 | 2 |
+| [Makoraba](/Tarnholm/ris-wiki/wiki/settlements-Makoraba) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,300 | 5 |
+| [Makronopolis](/Tarnholm/ris-wiki/wiki/settlements-Makronopolis) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,800 | 3 |
+| [Malao](/Tarnholm/ris-wiki/wiki/settlements-Malao) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,900 | 5 |
+| [Malliopolis](/Tarnholm/ris-wiki/wiki/settlements-Malliopolis) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 2,300 | 5 |
+| [Manimium](/Tarnholm/ris-wiki/wiki/settlements-Manimium) | [Lugii](/Tarnholm/ris-wiki/wiki/factions-lugii) | 1,600 | 4 |
+| [Mantua](/Tarnholm/ris-wiki/wiki/settlements-Mantua) | [Cenomani](/Tarnholm/ris-wiki/wiki/factions-cenomani) | 2,400 | 5 |
+| [Marasdou](/Tarnholm/ris-wiki/wiki/settlements-Marasdou) | [Saba](/Tarnholm/ris-wiki/wiki/factions-saba) | 2,200 | 4 |
+| [Mariama](/Tarnholm/ris-wiki/wiki/settlements-Mariama) | [Qataban](/Tarnholm/ris-wiki/wiki/factions-qataban) | 1,800 | 5 |
+| [Marmarike Oasis](/Tarnholm/ris-wiki/wiki/settlements-Marmarike_Oasis) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,000 | 2 |
+| [Maroventum](/Tarnholm/ris-wiki/wiki/settlements-Maroventum) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,900 | 3 |
+| [Marsium](/Tarnholm/ris-wiki/wiki/settlements-Marsium) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,500 | 2 |
+| [Marvingium](/Tarnholm/ris-wiki/wiki/settlements-Marvingium) | [Chatti](/Tarnholm/ris-wiki/wiki/factions-chatti) | 1,900 | 4 |
+| [Massaga](/Tarnholm/ris-wiki/wiki/settlements-Massaga) | [Indians](/Tarnholm/ris-wiki/wiki/factions-indians) | 1,600 | 4 |
+| [Mastia](/Tarnholm/ris-wiki/wiki/settlements-Mastia) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 3,400 | 6 |
+| [Mattium](/Tarnholm/ris-wiki/wiki/settlements-Mattium) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,300 | 2 |
+| [Mediolanium](/Tarnholm/ris-wiki/wiki/settlements-Mediolanium) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,700 | 3 |
+| [Megabaron Kome](/Tarnholm/ris-wiki/wiki/settlements-Megabaron_Kome) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,900 | 5 |
+| [Megale Apollonos Polis](/Tarnholm/ris-wiki/wiki/settlements-Megale_Apollonos_Polis) | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) | 2,300 | 6 |
+| [Melaina Korkyra](/Tarnholm/ris-wiki/wiki/settlements-Melaina_Korkyra) | [Issa](/Tarnholm/ris-wiki/wiki/factions-issa) | 1,800 | 7 |
+| [Melanchlainopolis](/Tarnholm/ris-wiki/wiki/settlements-Melanchlainopolis) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,200 | 3 |
+| [Melita](/Tarnholm/ris-wiki/wiki/settlements-Melita) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 2,500 | 8 |
+| [Melite](/Tarnholm/ris-wiki/wiki/settlements-Melite) | [Carthage](/Tarnholm/ris-wiki/wiki/factions-carthage) | 1,600 | 4 |
+| [Menambis](/Tarnholm/ris-wiki/wiki/settlements-Menambis) | [Saba](/Tarnholm/ris-wiki/wiki/factions-saba) | 1,800 | 6 |
+| [Menapium](/Tarnholm/ris-wiki/wiki/settlements-Menapium) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,900 | 5 |
+| [Mesala](/Tarnholm/ris-wiki/wiki/settlements-Mesala) | [Himyar](/Tarnholm/ris-wiki/wiki/factions-himyar) | 2,000 | 5 |
+| [Meteon](/Tarnholm/ris-wiki/wiki/settlements-Meteon) | [Labeatae](/Tarnholm/ris-wiki/wiki/factions-labeatae) | 1,900 | 3 |
+| [Miglis](/Tarnholm/ris-wiki/wiki/settlements-Miglis) | [Musulamii](/Tarnholm/ris-wiki/wiki/factions-musulamii) | 1,900 | 5 |
+| [Mikra Apollonos Polis](/Tarnholm/ris-wiki/wiki/settlements-Mikra_Apollonos_Polis) | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) | 2,300 | 6 |
+| [Mirobriga](/Tarnholm/ris-wiki/wiki/settlements-Mirobriga) | [Vettones](/Tarnholm/ris-wiki/wiki/factions-vettones) | 2,200 | 4 |
+| [Mirobriga Celticorum](/Tarnholm/ris-wiki/wiki/settlements-Mirobriga_Celticorum) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,700 | 4 |
+| [Molochath](/Tarnholm/ris-wiki/wiki/settlements-Molochath) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,400 | 3 |
+| [Morinium](/Tarnholm/ris-wiki/wiki/settlements-Morinium) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,800 | 4 |
+| [Moron](/Tarnholm/ris-wiki/wiki/settlements-Moron) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 2,300 | 3 |
 | [Moscaflacopolis](/Tarnholm/ris-wiki/wiki/settlements-Moscaflacopolis) ★ | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 400 | 1 |
-| [Moscha Limen](/Tarnholm/ris-wiki/wiki/settlements-Moscha_Limen) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 600 | 4 |
-| [Moschon Kome](/Tarnholm/ris-wiki/wiki/settlements-Moschon_Kome) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 900 | 2 |
-| [Mosyllon](/Tarnholm/ris-wiki/wiki/settlements-Mosyllon) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,850 | 3 |
-| [Mouza](/Tarnholm/ris-wiki/wiki/settlements-Mouza) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,500 | 5 |
-| [Mpraysnrar](/Tarnholm/ris-wiki/wiki/settlements-Mpraysnrar) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,500 | 2 |
-| [Mugilonium-Sibinium](/Tarnholm/ris-wiki/wiki/settlements-Mugilonium-Sibinium) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 400 | 2 |
-| [Munda](/Tarnholm/ris-wiki/wiki/settlements-Munda) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,500 | 3 |
-| [Munitium](/Tarnholm/ris-wiki/wiki/settlements-Munitium) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 800 | 2 |
-| [Myos Hormos](/Tarnholm/ris-wiki/wiki/settlements-Myos_Hormos) | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) | 1,600 | 5 |
-| [Myrtilis](/Tarnholm/ris-wiki/wiki/settlements-Myrtilis) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,500 | 2 |
-| [Myttistratum](/Tarnholm/ris-wiki/wiki/settlements-Myttistratum) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,500 | 2 |
-| [Naana](/Tarnholm/ris-wiki/wiki/settlements-Naana) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,500 | 2 |
-| [Nagara Metropolis](/Tarnholm/ris-wiki/wiki/settlements-Nagara_Metropolis) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,500 | 2 |
-| [Naissos](/Tarnholm/ris-wiki/wiki/settlements-Naissos) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,600 | 2 |
+| [Moscha Limen](/Tarnholm/ris-wiki/wiki/settlements-Moscha_Limen) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,600 | 4 |
+| [Moschon Kome](/Tarnholm/ris-wiki/wiki/settlements-Moschon_Kome) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,200 | 3 |
+| [Mosyllon](/Tarnholm/ris-wiki/wiki/settlements-Mosyllon) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 2,000 | 4 |
+| [Mouza](/Tarnholm/ris-wiki/wiki/settlements-Mouza) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 3,100 | 5 |
+| [Mpraysnrar](/Tarnholm/ris-wiki/wiki/settlements-Mpraysnrar) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,200 | 4 |
+| [Mugilonium-Sibinium](/Tarnholm/ris-wiki/wiki/settlements-Mugilonium-Sibinium) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,100 | 2 |
+| [Munda](/Tarnholm/ris-wiki/wiki/settlements-Munda) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,800 | 5 |
+| [Munitium](/Tarnholm/ris-wiki/wiki/settlements-Munitium) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,300 | 2 |
+| [Myos Hormos](/Tarnholm/ris-wiki/wiki/settlements-Myos_Hormos) | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) | 2,200 | 6 |
+| [Myrtilis](/Tarnholm/ris-wiki/wiki/settlements-Myrtilis) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 2,400 | 2 |
+| [Myttistratum](/Tarnholm/ris-wiki/wiki/settlements-Myttistratum) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,900 | 3 |
+| [Naana](/Tarnholm/ris-wiki/wiki/settlements-Naana) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,100 | 3 |
+| [Nagara Metropolis](/Tarnholm/ris-wiki/wiki/settlements-Nagara_Metropolis) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 900 | 4 |
+| [Naissos](/Tarnholm/ris-wiki/wiki/settlements-Naissos) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 2,300 | 4 |
 | [Napata](/Tarnholm/ris-wiki/wiki/settlements-Napata) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 400 | 2 |
-| [Narenson Teichos](/Tarnholm/ris-wiki/wiki/settlements-Narenson_Teichos) | [Ardiaei](/Tarnholm/ris-wiki/wiki/factions-ardiaei) | 1,200 | 3 |
-| [Narona](/Tarnholm/ris-wiki/wiki/settlements-Narona) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,500 | 3 |
-| [Nasium](/Tarnholm/ris-wiki/wiki/settlements-Nasium) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,760 | 2 |
-| [Naskopolis](/Tarnholm/ris-wiki/wiki/settlements-Naskopolis) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 400 | 2 |
-| [Nastos](/Tarnholm/ris-wiki/wiki/settlements-Nastos) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,300 | 2 |
-| [Nauaris](/Tarnholm/ris-wiki/wiki/settlements-Nauaris) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,800 | 2 |
-| [Nauportos](/Tarnholm/ris-wiki/wiki/settlements-Nauportos) | [Taurisci](/Tarnholm/ris-wiki/wiki/factions-taurisci) | 1,600 | 3 |
-| [Neapolis-Sardinia](/Tarnholm/ris-wiki/wiki/settlements-Neapolis-Sardinia) | [Carthage](/Tarnholm/ris-wiki/wiki/factions-carthage) | 1,200 | 5 |
-| [Negrana](/Tarnholm/ris-wiki/wiki/settlements-Negrana) | [Minaeans](/Tarnholm/ris-wiki/wiki/factions-minaeans) | 1,820 | 3 |
-| [Nertobriga](/Tarnholm/ris-wiki/wiki/settlements-Nertobriga) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,500 | 2 |
-| [Nertobriga Celticorum](/Tarnholm/ris-wiki/wiki/settlements-Nertobriga_Celticorum) | [Celtici](/Tarnholm/ris-wiki/wiki/factions-celtici) | 1,500 | 3 |
-| [Nestos-Arabia](/Tarnholm/ris-wiki/wiki/settlements-Nestos-Arabia) | [Minaeans](/Tarnholm/ris-wiki/wiki/factions-minaeans) | 1,500 | 3 |
-| [Netindava](/Tarnholm/ris-wiki/wiki/settlements-Netindava) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,400 | 2 |
-| [Neuron Taphai](/Tarnholm/ris-wiki/wiki/settlements-Neuron_Taphai) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,300 | 2 |
-| [Neviodunum](/Tarnholm/ris-wiki/wiki/settlements-Neviodunum) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,500 | 2 |
-| [Nikaia-Hydaspes](/Tarnholm/ris-wiki/wiki/settlements-Nikaia-Hydaspes) | [Indians](/Tarnholm/ris-wiki/wiki/factions-indians) | 1,650 | 4 |
-| [Nikephorion](/Tarnholm/ris-wiki/wiki/settlements-Nikephorion) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 1,750 | 4 |
-| [Nikomedia](/Tarnholm/ris-wiki/wiki/settlements-Nikomedia) | [Bithynia](/Tarnholm/ris-wiki/wiki/factions-bithynia) | 1,500 | 7 |
-| [Nikonion](/Tarnholm/ris-wiki/wiki/settlements-Nikonion) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,900 | 3 |
-| [Niosson](/Tarnholm/ris-wiki/wiki/settlements-Niosson) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,700 | 3 |
-| [Nisa](/Tarnholm/ris-wiki/wiki/settlements-Nisa) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 1,500 | 6 |
-| [Nitiobrogum](/Tarnholm/ris-wiki/wiki/settlements-Nitiobrogum) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,800 | 3 |
-| [Noega](/Tarnholm/ris-wiki/wiki/settlements-Noega) | [Astures](/Tarnholm/ris-wiki/wiki/factions-astures) | 2,000 | 4 |
-| [Nroyso](/Tarnholm/ris-wiki/wiki/settlements-Nroyso) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,500 | 2 |
-| [Nuithonium](/Tarnholm/ris-wiki/wiki/settlements-Nuithonium) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 430 | 3 |
-| [Numden](/Tarnholm/ris-wiki/wiki/settlements-Numden) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,500 | 2 |
-| [Nymphaion](/Tarnholm/ris-wiki/wiki/settlements-Nymphaion) | [Bosporans](/Tarnholm/ris-wiki/wiki/factions-bosporan) | 1,800 | 5 |
-| [Nymphaios](/Tarnholm/ris-wiki/wiki/settlements-Nymphaios) | [Sophene](/Tarnholm/ris-wiki/wiki/factions-sophene) | 1,800 | 3 |
-| [Oaxos](/Tarnholm/ris-wiki/wiki/settlements-Oaxos) | [Gortyn](/Tarnholm/ris-wiki/wiki/factions-gortyn) | 1,250 | 4 |
-| [Oea](/Tarnholm/ris-wiki/wiki/settlements-Oea) | [Carthage](/Tarnholm/ris-wiki/wiki/factions-carthage) | 1,500 | 4 |
-| [Olane](/Tarnholm/ris-wiki/wiki/settlements-Olane) | [Armenia](/Tarnholm/ris-wiki/wiki/factions-armenia) | 1,500 | 3 |
-| [Olbia-Sardinia](/Tarnholm/ris-wiki/wiki/settlements-Olbia-Sardinia) | [Carthage](/Tarnholm/ris-wiki/wiki/factions-carthage) | 1,000 | 5 |
-| [Olympia](/Tarnholm/ris-wiki/wiki/settlements-Olympia) | [Elis](/Tarnholm/ris-wiki/wiki/factions-elis) | 1,500 | 5 |
-| [Omanon Emporion](/Tarnholm/ris-wiki/wiki/settlements-Omanon_Emporion) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,500 | 3 |
-| [Opone](/Tarnholm/ris-wiki/wiki/settlements-Opone) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,760 | 4 |
-| [Opous](/Tarnholm/ris-wiki/wiki/settlements-Opous) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,300 | 3 |
-| [Oppidum Brigantum](/Tarnholm/ris-wiki/wiki/settlements-Oppidum_Brigantum) | [Brigantes](/Tarnholm/ris-wiki/wiki/factions-brigantes) | 1,500 | 4 |
-| [Oppidum Cantiacorum](/Tarnholm/ris-wiki/wiki/settlements-Oppidum_Cantiacorum) | [Cantiaci](/Tarnholm/ris-wiki/wiki/factions-cantiaci) | 1,500 | 4 |
-| [Oppidum Catalorum](/Tarnholm/ris-wiki/wiki/settlements-Oppidum_Catalorum) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,500 | 2 |
-| [Oppidum Catuvellaunorum](/Tarnholm/ris-wiki/wiki/settlements-Oppidum_Catuvellaunorum) | [Catuvellauni](/Tarnholm/ris-wiki/wiki/factions-catuvellauni) | 1,500 | 3 |
-| [Oppidum Contestanorum](/Tarnholm/ris-wiki/wiki/settlements-Oppidum_Contestanorum) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,500 | 2 |
-| [Oppidum Corieltauviorum](/Tarnholm/ris-wiki/wiki/settlements-Oppidum_Corieltauviorum) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,500 | 3 |
-| [Oppidum Dobunnorum](/Tarnholm/ris-wiki/wiki/settlements-Oppidum_Dobunnorum) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,500 | 3 |
-| [Oppidum Durotrigum](/Tarnholm/ris-wiki/wiki/settlements-Oppidum_Durotrigum) | [Durotriges](/Tarnholm/ris-wiki/wiki/factions-durotriges) | 1,500 | 4 |
-| [Oppidum Eburonum](/Tarnholm/ris-wiki/wiki/settlements-Oppidum_Eburonum) | [Eburones](/Tarnholm/ris-wiki/wiki/factions-eburones) | 1,380 | 3 |
-| [Oppidum Eraviscorum](/Tarnholm/ris-wiki/wiki/settlements-Oppidum_Eraviscorum) | [Eravisci](/Tarnholm/ris-wiki/wiki/factions-eravisci) | 1,500 | 3 |
-| [Oppidum Gutarum](/Tarnholm/ris-wiki/wiki/settlements-Oppidum_Gutarum) | [Gauts](/Tarnholm/ris-wiki/wiki/factions-gauts) | 700 | 4 |
-| [Oppidum Indicetum](/Tarnholm/ris-wiki/wiki/settlements-Oppidum_Indicetum) | [Emporion](/Tarnholm/ris-wiki/wiki/factions-emporion) | 1,500 | 4 |
-| [Oppidum Lusitanorum](/Tarnholm/ris-wiki/wiki/settlements-Oppidum_Lusitanorum) | [Lusitanians](/Tarnholm/ris-wiki/wiki/factions-lusitani) | 1,500 | 4 |
-| [Oppidum Ordovicum](/Tarnholm/ris-wiki/wiki/settlements-Oppidum_Ordovicum) | [Ordovices](/Tarnholm/ris-wiki/wiki/factions-ordovices) | 1,500 | 4 |
-| [Oppidum Reginorum](/Tarnholm/ris-wiki/wiki/settlements-Oppidum_Reginorum) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,400 | 3 |
-| [Oppidum Silurum](/Tarnholm/ris-wiki/wiki/settlements-Oppidum_Silurum) | [Silures](/Tarnholm/ris-wiki/wiki/factions-silures) | 1,500 | 3 |
-| [Oppidum Teuriscorum](/Tarnholm/ris-wiki/wiki/settlements-Oppidum_Teuriscorum) | [Teurisci](/Tarnholm/ris-wiki/wiki/factions-teurisci) | 1,500 | 3 |
-| [Oppidum Trinobantium](/Tarnholm/ris-wiki/wiki/settlements-Oppidum_Trinobantium) | [Trinovantes](/Tarnholm/ris-wiki/wiki/factions-trinovantes) | 1,500 | 4 |
-| [Oppidum Vasconum](/Tarnholm/ris-wiki/wiki/settlements-Oppidum_Vasconum) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,500 | 3 |
-| [Oppidum Vettonum](/Tarnholm/ris-wiki/wiki/settlements-Oppidum_Vettonum) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,500 | 2 |
-| [Orchomenos-Arkadia](/Tarnholm/ris-wiki/wiki/settlements-Orchomenos-Arkadia) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,700 | 2 |
-| [Oreos](/Tarnholm/ris-wiki/wiki/settlements-Oreos) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,800 | 3 |
-| [Oretum](/Tarnholm/ris-wiki/wiki/settlements-Oretum) | [Oretani](/Tarnholm/ris-wiki/wiki/factions-oretani) | 2,000 | 3 |
-| [Orikon](/Tarnholm/ris-wiki/wiki/settlements-Orikon) | [Epirus](/Tarnholm/ris-wiki/wiki/factions-epirus) | 1,500 | 4 |
-| [Ortospana](/Tarnholm/ris-wiki/wiki/settlements-Ortospana) | [Indians](/Tarnholm/ris-wiki/wiki/factions-indians) | 1,800 | 3 |
-| [Oudon Taphai](/Tarnholm/ris-wiki/wiki/settlements-Oudon_Taphai) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 800 | 3 |
-| [Ouenasa](/Tarnholm/ris-wiki/wiki/settlements-Ouenasa) | [Cappadocia](/Tarnholm/ris-wiki/wiki/factions-cappadocia) | 2,000 | 3 |
-| [Ouera](/Tarnholm/ris-wiki/wiki/settlements-Ouera) | [Atropatene](/Tarnholm/ris-wiki/wiki/factions-atropatene) | 2,150 | 3 |
-| [Ouspe](/Tarnholm/ris-wiki/wiki/settlements-Ouspe) | [Siraces](/Tarnholm/ris-wiki/wiki/factions-siraces) | 1,800 | 3 |
-| [Ouxion Phrourion](/Tarnholm/ris-wiki/wiki/settlements-Ouxion_Phrourion) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 400 | 3 |
-| [Pachora](/Tarnholm/ris-wiki/wiki/settlements-Pachora) | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) | 1,700 | 3 |
-| [Paphlagonon Phrourion](/Tarnholm/ris-wiki/wiki/settlements-Paphlagonon_Phrourion) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,200 | 2 |
-| [Paraitonion](/Tarnholm/ris-wiki/wiki/settlements-Paraitonion) | [Cyrene](/Tarnholm/ris-wiki/wiki/factions-cyrene) | 1,000 | 4 |
-| [Parienna](/Tarnholm/ris-wiki/wiki/settlements-Parienna) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,400 | 2 |
-| [Patridava](/Tarnholm/ris-wiki/wiki/settlements-Patridava) | [Costoboci](/Tarnholm/ris-wiki/wiki/factions-costoboci) | 1,500 | 3 |
-| [Pednelissos](/Tarnholm/ris-wiki/wiki/settlements-Pednelissos) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 2,000 | 2 |
+| [Narenson Teichos](/Tarnholm/ris-wiki/wiki/settlements-Narenson_Teichos) | [Ardiaei](/Tarnholm/ris-wiki/wiki/factions-ardiaei) | 1,900 | 3 |
+| [Narona](/Tarnholm/ris-wiki/wiki/settlements-Narona) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,700 | 4 |
+| [Nasium](/Tarnholm/ris-wiki/wiki/settlements-Nasium) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,900 | 3 |
+| [Naskopolis](/Tarnholm/ris-wiki/wiki/settlements-Naskopolis) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,000 | 2 |
+| [Nastos](/Tarnholm/ris-wiki/wiki/settlements-Nastos) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,400 | 3 |
+| [Nauaris](/Tarnholm/ris-wiki/wiki/settlements-Nauaris) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 2,300 | 3 |
+| [Nauportos](/Tarnholm/ris-wiki/wiki/settlements-Nauportos) | [Taurisci](/Tarnholm/ris-wiki/wiki/factions-taurisci) | 2,100 | 3 |
+| [Neapolis-Sardinia](/Tarnholm/ris-wiki/wiki/settlements-Neapolis-Sardinia) | [Carthage](/Tarnholm/ris-wiki/wiki/factions-carthage) | 2,400 | 7 |
+| [Negrana](/Tarnholm/ris-wiki/wiki/settlements-Negrana) | [Minaeans](/Tarnholm/ris-wiki/wiki/factions-minaeans) | 2,300 | 6 |
+| [Nertobriga](/Tarnholm/ris-wiki/wiki/settlements-Nertobriga) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,800 | 4 |
+| [Nertobriga Celticorum](/Tarnholm/ris-wiki/wiki/settlements-Nertobriga_Celticorum) | [Celtici](/Tarnholm/ris-wiki/wiki/factions-celtici) | 2,200 | 3 |
+| [Nestos-Arabia](/Tarnholm/ris-wiki/wiki/settlements-Nestos-Arabia) | [Minaeans](/Tarnholm/ris-wiki/wiki/factions-minaeans) | 1,800 | 5 |
+| [Netindava](/Tarnholm/ris-wiki/wiki/settlements-Netindava) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,600 | 2 |
+| [Neuron Taphai](/Tarnholm/ris-wiki/wiki/settlements-Neuron_Taphai) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,600 | 2 |
+| [Neviodunum](/Tarnholm/ris-wiki/wiki/settlements-Neviodunum) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,900 | 2 |
+| [Nikaia-Hydaspes](/Tarnholm/ris-wiki/wiki/settlements-Nikaia-Hydaspes) | [Indians](/Tarnholm/ris-wiki/wiki/factions-indians) | 2,300 | 7 |
+| [Nikephorion](/Tarnholm/ris-wiki/wiki/settlements-Nikephorion) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 1,900 | 7 |
+| [Nikomedia](/Tarnholm/ris-wiki/wiki/settlements-Nikomedia) | [Bithynia](/Tarnholm/ris-wiki/wiki/factions-bithynia) | 2,800 | 8 |
+| [Nikonion](/Tarnholm/ris-wiki/wiki/settlements-Nikonion) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 2,100 | 4 |
+| [Niosson](/Tarnholm/ris-wiki/wiki/settlements-Niosson) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 2,400 | 6 |
+| [Nisa](/Tarnholm/ris-wiki/wiki/settlements-Nisa) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 2,200 | 7 |
+| [Nitiobrogum](/Tarnholm/ris-wiki/wiki/settlements-Nitiobrogum) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 2,000 | 2 |
+| [Noega](/Tarnholm/ris-wiki/wiki/settlements-Noega) | [Astures](/Tarnholm/ris-wiki/wiki/factions-astures) | 2,400 | 6 |
+| [Nroyso](/Tarnholm/ris-wiki/wiki/settlements-Nroyso) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,500 | 4 |
+| [Nuithonium](/Tarnholm/ris-wiki/wiki/settlements-Nuithonium) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,400 | 4 |
+| [Numden](/Tarnholm/ris-wiki/wiki/settlements-Numden) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 2,600 | 3 |
+| [Nymphaion](/Tarnholm/ris-wiki/wiki/settlements-Nymphaion) | [Bosporans](/Tarnholm/ris-wiki/wiki/factions-bosporan) | 2,000 | 7 |
+| [Nymphaios](/Tarnholm/ris-wiki/wiki/settlements-Nymphaios) | [Sophene](/Tarnholm/ris-wiki/wiki/factions-sophene) | 2,000 | 6 |
+| [Oaxos](/Tarnholm/ris-wiki/wiki/settlements-Oaxos) | [Gortyn](/Tarnholm/ris-wiki/wiki/factions-gortyn) | 1,700 | 6 |
+| [Oea](/Tarnholm/ris-wiki/wiki/settlements-Oea) | [Carthage](/Tarnholm/ris-wiki/wiki/factions-carthage) | 2,100 | 6 |
+| [Olane](/Tarnholm/ris-wiki/wiki/settlements-Olane) | [Armenia](/Tarnholm/ris-wiki/wiki/factions-armenia) | 2,000 | 4 |
+| [Olbia-Sardinia](/Tarnholm/ris-wiki/wiki/settlements-Olbia-Sardinia) | [Carthage](/Tarnholm/ris-wiki/wiki/factions-carthage) | 1,800 | 8 |
+| [Olympia](/Tarnholm/ris-wiki/wiki/settlements-Olympia) | [Elis](/Tarnholm/ris-wiki/wiki/factions-elis) | 1,900 | 7 |
+| [Omanon Emporion](/Tarnholm/ris-wiki/wiki/settlements-Omanon_Emporion) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,800 | 4 |
+| [Opone](/Tarnholm/ris-wiki/wiki/settlements-Opone) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 2,300 | 4 |
+| [Opous](/Tarnholm/ris-wiki/wiki/settlements-Opous) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,800 | 4 |
+| [Oppidum Brigantum](/Tarnholm/ris-wiki/wiki/settlements-Oppidum_Brigantum) | [Brigantes](/Tarnholm/ris-wiki/wiki/factions-brigantes) | 2,100 | 6 |
+| [Oppidum Cantiacorum](/Tarnholm/ris-wiki/wiki/settlements-Oppidum_Cantiacorum) | [Cantiaci](/Tarnholm/ris-wiki/wiki/factions-cantiaci) | 2,300 | 5 |
+| [Oppidum Catalorum](/Tarnholm/ris-wiki/wiki/settlements-Oppidum_Catalorum) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,600 | 2 |
+| [Oppidum Catuvellaunorum](/Tarnholm/ris-wiki/wiki/settlements-Oppidum_Catuvellaunorum) | [Catuvellauni](/Tarnholm/ris-wiki/wiki/factions-catuvellauni) | 2,000 | 3 |
+| [Oppidum Contestanorum](/Tarnholm/ris-wiki/wiki/settlements-Oppidum_Contestanorum) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,600 | 3 |
+| [Oppidum Corieltauviorum](/Tarnholm/ris-wiki/wiki/settlements-Oppidum_Corieltauviorum) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,900 | 4 |
+| [Oppidum Dobunnorum](/Tarnholm/ris-wiki/wiki/settlements-Oppidum_Dobunnorum) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 2,100 | 4 |
+| [Oppidum Durotrigum](/Tarnholm/ris-wiki/wiki/settlements-Oppidum_Durotrigum) | [Durotriges](/Tarnholm/ris-wiki/wiki/factions-durotriges) | 2,000 | 6 |
+| [Oppidum Eburonum](/Tarnholm/ris-wiki/wiki/settlements-Oppidum_Eburonum) | [Eburones](/Tarnholm/ris-wiki/wiki/factions-eburones) | 2,100 | 4 |
+| [Oppidum Eraviscorum](/Tarnholm/ris-wiki/wiki/settlements-Oppidum_Eraviscorum) | [Eravisci](/Tarnholm/ris-wiki/wiki/factions-eravisci) | 1,900 | 4 |
+| [Oppidum Gutarum](/Tarnholm/ris-wiki/wiki/settlements-Oppidum_Gutarum) | [Gauts](/Tarnholm/ris-wiki/wiki/factions-gauts) | 1,600 | 5 |
+| [Oppidum Indicetum](/Tarnholm/ris-wiki/wiki/settlements-Oppidum_Indicetum) | [Emporion](/Tarnholm/ris-wiki/wiki/factions-emporion) | 2,900 | 7 |
+| [Oppidum Lusitanorum](/Tarnholm/ris-wiki/wiki/settlements-Oppidum_Lusitanorum) | [Lusitanians](/Tarnholm/ris-wiki/wiki/factions-lusitani) | 2,800 | 6 |
+| [Oppidum Ordovicum](/Tarnholm/ris-wiki/wiki/settlements-Oppidum_Ordovicum) | [Ordovices](/Tarnholm/ris-wiki/wiki/factions-ordovices) | 2,000 | 6 |
+| [Oppidum Reginorum](/Tarnholm/ris-wiki/wiki/settlements-Oppidum_Reginorum) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 2,100 | 5 |
+| [Oppidum Silurum](/Tarnholm/ris-wiki/wiki/settlements-Oppidum_Silurum) | [Silures](/Tarnholm/ris-wiki/wiki/factions-silures) | 2,100 | 4 |
+| [Oppidum Teuriscorum](/Tarnholm/ris-wiki/wiki/settlements-Oppidum_Teuriscorum) | [Teurisci](/Tarnholm/ris-wiki/wiki/factions-teurisci) | 1,900 | 4 |
+| [Oppidum Trinobantium](/Tarnholm/ris-wiki/wiki/settlements-Oppidum_Trinobantium) | [Trinovantes](/Tarnholm/ris-wiki/wiki/factions-trinovantes) | 2,000 | 5 |
+| [Oppidum Vasconum](/Tarnholm/ris-wiki/wiki/settlements-Oppidum_Vasconum) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,800 | 5 |
+| [Oppidum Vettonum](/Tarnholm/ris-wiki/wiki/settlements-Oppidum_Vettonum) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,700 | 2 |
+| [Orchomenos-Arkadia](/Tarnholm/ris-wiki/wiki/settlements-Orchomenos-Arkadia) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,900 | 3 |
+| [Oreos](/Tarnholm/ris-wiki/wiki/settlements-Oreos) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 2,000 | 5 |
+| [Oretum](/Tarnholm/ris-wiki/wiki/settlements-Oretum) | [Oretani](/Tarnholm/ris-wiki/wiki/factions-oretani) | 3,000 | 3 |
+| [Orikon](/Tarnholm/ris-wiki/wiki/settlements-Orikon) | [Epirus](/Tarnholm/ris-wiki/wiki/factions-epirus) | 1,700 | 6 |
+| [Ortospana](/Tarnholm/ris-wiki/wiki/settlements-Ortospana) | [Indians](/Tarnholm/ris-wiki/wiki/factions-indians) | 2,200 | 5 |
+| [Oudon Taphai](/Tarnholm/ris-wiki/wiki/settlements-Oudon_Taphai) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,200 | 4 |
+| [Ouenasa](/Tarnholm/ris-wiki/wiki/settlements-Ouenasa) | [Cappadocia](/Tarnholm/ris-wiki/wiki/factions-cappadocia) | 2,400 | 5 |
+| [Ouera](/Tarnholm/ris-wiki/wiki/settlements-Ouera) | [Atropatene](/Tarnholm/ris-wiki/wiki/factions-atropatene) | 2,800 | 6 |
+| [Ouspe](/Tarnholm/ris-wiki/wiki/settlements-Ouspe) | [Siraces](/Tarnholm/ris-wiki/wiki/factions-siraces) | 2,100 | 3 |
+| [Ouxion Phrourion](/Tarnholm/ris-wiki/wiki/settlements-Ouxion_Phrourion) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 1,500 | 5 |
+| [Pachora](/Tarnholm/ris-wiki/wiki/settlements-Pachora) | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) | 1,700 | 4 |
+| [Paphlagonon Phrourion](/Tarnholm/ris-wiki/wiki/settlements-Paphlagonon_Phrourion) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,500 | 2 |
+| [Paraitonion](/Tarnholm/ris-wiki/wiki/settlements-Paraitonion) | [Cyrene](/Tarnholm/ris-wiki/wiki/factions-cyrene) | 1,900 | 5 |
+| [Parienna](/Tarnholm/ris-wiki/wiki/settlements-Parienna) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,400 | 4 |
+| [Patridava](/Tarnholm/ris-wiki/wiki/settlements-Patridava) | [Costoboci](/Tarnholm/ris-wiki/wiki/factions-costoboci) | 1,900 | 3 |
+| [Pednelissos](/Tarnholm/ris-wiki/wiki/settlements-Pednelissos) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 2,500 | 2 |
 | [Peion](/Tarnholm/ris-wiki/wiki/settlements-Peion) | [Galatians](/Tarnholm/ris-wiki/wiki/factions-galatians) | 1,800 | 3 |
-| [Pelion](/Tarnholm/ris-wiki/wiki/settlements-Pelion) | [Antigonid Kingdom](/Tarnholm/ris-wiki/wiki/factions-antigonid) | 1,000 | 4 |
-| [Pella-Peraia](/Tarnholm/ris-wiki/wiki/settlements-Pella-Peraia) | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) | 1,800 | 4 |
-| [Pellene](/Tarnholm/ris-wiki/wiki/settlements-Pellene) | [Achaean League](/Tarnholm/ris-wiki/wiki/factions-achaea) | 1,300 | 5 |
-| [Perierbidon Taphai](/Tarnholm/ris-wiki/wiki/settlements-Perierbidon_Taphai) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 400 | 2 |
-| [Perusia](/Tarnholm/ris-wiki/wiki/settlements-Perusia) | [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii) | 1,500 | 3 |
-| [Pessinous](/Tarnholm/ris-wiki/wiki/settlements-Pessinous) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 1,300 | 4 |
-| [Petrocorium](/Tarnholm/ris-wiki/wiki/settlements-Petrocorium) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,400 | 2 |
-| [Phalanna](/Tarnholm/ris-wiki/wiki/settlements-Phalanna) | [Antigonid Kingdom](/Tarnholm/ris-wiki/wiki/factions-antigonid) | 1,700 | 3 |
-| [Philotera](/Tarnholm/ris-wiki/wiki/settlements-Philotera) | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) | 1,500 | 4 |
-| [Pimolisa](/Tarnholm/ris-wiki/wiki/settlements-Pimolisa) | [Pontus](/Tarnholm/ris-wiki/wiki/factions-pontus) | 1,750 | 3 |
-| [Pisae](/Tarnholm/ris-wiki/wiki/settlements-Pisae) | [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii) | 1,500 | 6 |
-| [Pluvium](/Tarnholm/ris-wiki/wiki/settlements-Pluvium) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 800 | 3 |
-| [Potentia](/Tarnholm/ris-wiki/wiki/settlements-Potentia) | [Lucanians](/Tarnholm/ris-wiki/wiki/factions-lucanians) | 1,500 | 3 |
-| [Prasiai](/Tarnholm/ris-wiki/wiki/settlements-Prasiai) | [Argos](/Tarnholm/ris-wiki/wiki/factions-argos) | 1,600 | 4 |
-| [Predavensium](/Tarnholm/ris-wiki/wiki/settlements-Predavensium) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,200 | 2 |
-| [Promona](/Tarnholm/ris-wiki/wiki/settlements-Promona) | [Delmatae](/Tarnholm/ris-wiki/wiki/factions-delmatae) | 1,300 | 4 |
-| [Ptolemais-Theron](/Tarnholm/ris-wiki/wiki/settlements-Ptolemais-Theron) | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) | 850 | 4 |
-| [Ptoua](/Tarnholm/ris-wiki/wiki/settlements-Ptoua) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,500 | 2 |
-| [Qagranqok](/Tarnholm/ris-wiki/wiki/settlements-Qagranqok) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,500 | 2 |
-| [Qamnur](/Tarnholm/ris-wiki/wiki/settlements-Qamnur) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,600 | 2 |
-| [Qudsdoqok](/Tarnholm/ris-wiki/wiki/settlements-Qudsdoqok) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,500 | 2 |
-| [Qudsril](/Tarnholm/ris-wiki/wiki/settlements-Qudsril) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,500 | 2 |
-| [Ratiaria](/Tarnholm/ris-wiki/wiki/settlements-Ratiaria) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,200 | 3 |
-| [Reate](/Tarnholm/ris-wiki/wiki/settlements-Reate) | [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii) | 1,500 | 5 |
-| [Reganna](/Tarnholm/ris-wiki/wiki/settlements-Reganna) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 400 | 2 |
-| [Regia](/Tarnholm/ris-wiki/wiki/settlements-Regia) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,500 | 3 |
-| [Reudignium](/Tarnholm/ris-wiki/wiki/settlements-Reudignium) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 400 | 3 |
-| [Rhaeba](/Tarnholm/ris-wiki/wiki/settlements-Rhaeba) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 800 | 3 |
-| [Rhaithou](/Tarnholm/ris-wiki/wiki/settlements-Rhaithou) | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) | 1,000 | 4 |
-| [Rhambaion Kome](/Tarnholm/ris-wiki/wiki/settlements-Rhambaion_Kome) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 400 | 2 |
-| [Rhatacensium](/Tarnholm/ris-wiki/wiki/settlements-Rhatacensium) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,300 | 4 |
-| [Rhode](/Tarnholm/ris-wiki/wiki/settlements-Rhode) | [Emporion](/Tarnholm/ris-wiki/wiki/factions-emporion) | 1,500 | 4 |
-| [Riusiava](/Tarnholm/ris-wiki/wiki/settlements-Riusiava) | [Helvetii](/Tarnholm/ris-wiki/wiki/factions-helvetii) | 1,500 | 4 |
-| [Rodumna](/Tarnholm/ris-wiki/wiki/settlements-Rodumna) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,600 | 2 |
+| [Pelion](/Tarnholm/ris-wiki/wiki/settlements-Pelion) | [Antigonid Kingdom](/Tarnholm/ris-wiki/wiki/factions-antigonid) | 1,600 | 4 |
+| [Pella-Peraia](/Tarnholm/ris-wiki/wiki/settlements-Pella-Peraia) | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) | 2,600 | 8 |
+| [Pellene](/Tarnholm/ris-wiki/wiki/settlements-Pellene) | [Achaean League](/Tarnholm/ris-wiki/wiki/factions-achaea) | 2,200 | 6 |
+| [Perierbidon Taphai](/Tarnholm/ris-wiki/wiki/settlements-Perierbidon_Taphai) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,600 | 2 |
+| [Perusia](/Tarnholm/ris-wiki/wiki/settlements-Perusia) | [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii) | 2,100 | 3 |
+| [Pessinous](/Tarnholm/ris-wiki/wiki/settlements-Pessinous) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 1,800 | 7 |
+| [Petrocorium](/Tarnholm/ris-wiki/wiki/settlements-Petrocorium) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,500 | 2 |
+| [Phalanna](/Tarnholm/ris-wiki/wiki/settlements-Phalanna) | [Antigonid Kingdom](/Tarnholm/ris-wiki/wiki/factions-antigonid) | 1,700 | 5 |
+| [Philotera](/Tarnholm/ris-wiki/wiki/settlements-Philotera) | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) | 1,600 | 5 |
+| [Pimolisa](/Tarnholm/ris-wiki/wiki/settlements-Pimolisa) | [Pontus](/Tarnholm/ris-wiki/wiki/factions-pontus) | 1,900 | 3 |
+| [Pisae](/Tarnholm/ris-wiki/wiki/settlements-Pisae) | [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii) | 1,900 | 8 |
+| [Pluvium](/Tarnholm/ris-wiki/wiki/settlements-Pluvium) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,400 | 4 |
+| [Potentia](/Tarnholm/ris-wiki/wiki/settlements-Potentia) | [Lucanians](/Tarnholm/ris-wiki/wiki/factions-lucanians) | 1,800 | 5 |
+| [Prasiai](/Tarnholm/ris-wiki/wiki/settlements-Prasiai) | [Argos](/Tarnholm/ris-wiki/wiki/factions-argos) | 1,900 | 5 |
+| [Predavensium](/Tarnholm/ris-wiki/wiki/settlements-Predavensium) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 2,000 | 4 |
+| [Promona](/Tarnholm/ris-wiki/wiki/settlements-Promona) | [Delmatae](/Tarnholm/ris-wiki/wiki/factions-delmatae) | 1,800 | 4 |
+| [Ptolemais-Theron](/Tarnholm/ris-wiki/wiki/settlements-Ptolemais-Theron) | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) | 1,500 | 7 |
+| [Ptoua](/Tarnholm/ris-wiki/wiki/settlements-Ptoua) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,700 | 4 |
+| [Qagranqok](/Tarnholm/ris-wiki/wiki/settlements-Qagranqok) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,300 | 3 |
+| [Qamnur](/Tarnholm/ris-wiki/wiki/settlements-Qamnur) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,900 | 3 |
+| [Qudsdoqok](/Tarnholm/ris-wiki/wiki/settlements-Qudsdoqok) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,600 | 2 |
+| [Qudsril](/Tarnholm/ris-wiki/wiki/settlements-Qudsril) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,500 | 5 |
+| [Ratiaria](/Tarnholm/ris-wiki/wiki/settlements-Ratiaria) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,600 | 4 |
+| [Reate](/Tarnholm/ris-wiki/wiki/settlements-Reate) | [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii) | 1,900 | 6 |
+| [Reganna](/Tarnholm/ris-wiki/wiki/settlements-Reganna) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,000 | 4 |
+| [Regia](/Tarnholm/ris-wiki/wiki/settlements-Regia) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,800 | 4 |
+| [Reudignium](/Tarnholm/ris-wiki/wiki/settlements-Reudignium) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,200 | 4 |
+| [Rhaeba](/Tarnholm/ris-wiki/wiki/settlements-Rhaeba) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,000 | 4 |
+| [Rhaithou](/Tarnholm/ris-wiki/wiki/settlements-Rhaithou) | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) | 1,600 | 5 |
+| [Rhambaion Kome](/Tarnholm/ris-wiki/wiki/settlements-Rhambaion_Kome) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,000 | 4 |
+| [Rhatacensium](/Tarnholm/ris-wiki/wiki/settlements-Rhatacensium) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,700 | 4 |
+| [Rhode](/Tarnholm/ris-wiki/wiki/settlements-Rhode) | [Emporion](/Tarnholm/ris-wiki/wiki/factions-emporion) | 3,000 | 5 |
+| [Riusiava](/Tarnholm/ris-wiki/wiki/settlements-Riusiava) | [Helvetii](/Tarnholm/ris-wiki/wiki/factions-helvetii) | 1,800 | 4 |
+| [Rodumna](/Tarnholm/ris-wiki/wiki/settlements-Rodumna) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,800 | 5 |
 | [Roman Rebels 2 Settlement](/Tarnholm/ris-wiki/wiki/settlements-Roman_Rebels_2_Settlement) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 400 | 2 |
-| [Rugium](/Tarnholm/ris-wiki/wiki/settlements-Rugium) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 800 | 3 |
-| [Rusadir](/Tarnholm/ris-wiki/wiki/settlements-Rusadir) | [Carthage](/Tarnholm/ris-wiki/wiki/factions-carthage) | 1,200 | 4 |
-| [Rusicade](/Tarnholm/ris-wiki/wiki/settlements-Rusicade) | [Carthage](/Tarnholm/ris-wiki/wiki/factions-carthage) | 1,500 | 4 |
-| [Rutubis](/Tarnholm/ris-wiki/wiki/settlements-Rutubis) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,400 | 3 |
-| [Sabae](/Tarnholm/ris-wiki/wiki/settlements-Sabae) | [Garamantes](/Tarnholm/ris-wiki/wiki/factions-garamantes) | 1,500 | 3 |
-| [Sabai](/Tarnholm/ris-wiki/wiki/settlements-Sabai) | [Saba](/Tarnholm/ris-wiki/wiki/factions-saba) | 1,500 | 5 |
-| [Sabai-Chattenia](/Tarnholm/ris-wiki/wiki/settlements-Sabai-Chattenia) | [Gerrha](/Tarnholm/ris-wiki/wiki/factions-gerrha) | 1,500 | 3 |
-| [Sabbata](/Tarnholm/ris-wiki/wiki/settlements-Sabbata) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,700 | 3 |
-| [Sabrata](/Tarnholm/ris-wiki/wiki/settlements-Sabrata) | [Carthage](/Tarnholm/ris-wiki/wiki/factions-carthage) | 1,500 | 4 |
-| [Sadasara](/Tarnholm/ris-wiki/wiki/settlements-Sadasara) | [Hadhramaut](/Tarnholm/ris-wiki/wiki/factions-hadhramaut) | 1,500 | 3 |
-| [Sadrakai](/Tarnholm/ris-wiki/wiki/settlements-Sadrakai) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 1,500 | 3 |
-| [Saetabis](/Tarnholm/ris-wiki/wiki/settlements-Saetabis) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 2,000 | 3 |
+| [Rugium](/Tarnholm/ris-wiki/wiki/settlements-Rugium) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,100 | 4 |
+| [Rusadir](/Tarnholm/ris-wiki/wiki/settlements-Rusadir) | [Carthage](/Tarnholm/ris-wiki/wiki/factions-carthage) | 1,600 | 6 |
+| [Rusicade](/Tarnholm/ris-wiki/wiki/settlements-Rusicade) | [Carthage](/Tarnholm/ris-wiki/wiki/factions-carthage) | 1,800 | 6 |
+| [Rutubis](/Tarnholm/ris-wiki/wiki/settlements-Rutubis) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,700 | 5 |
+| [Sabae](/Tarnholm/ris-wiki/wiki/settlements-Sabae) | [Garamantes](/Tarnholm/ris-wiki/wiki/factions-garamantes) | 2,400 | 4 |
+| [Sabai](/Tarnholm/ris-wiki/wiki/settlements-Sabai) | [Saba](/Tarnholm/ris-wiki/wiki/factions-saba) | 1,700 | 6 |
+| [Sabai-Chattenia](/Tarnholm/ris-wiki/wiki/settlements-Sabai-Chattenia) | [Gerrha](/Tarnholm/ris-wiki/wiki/factions-gerrha) | 1,300 | 5 |
+| [Sabbata](/Tarnholm/ris-wiki/wiki/settlements-Sabbata) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,800 | 5 |
+| [Sabrata](/Tarnholm/ris-wiki/wiki/settlements-Sabrata) | [Carthage](/Tarnholm/ris-wiki/wiki/factions-carthage) | 1,900 | 6 |
+| [Sadasara](/Tarnholm/ris-wiki/wiki/settlements-Sadasara) | [Hadhramaut](/Tarnholm/ris-wiki/wiki/factions-hadhramaut) | 1,800 | 5 |
+| [Sadrakai](/Tarnholm/ris-wiki/wiki/settlements-Sadrakai) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 1,800 | 3 |
+| [Saetabis](/Tarnholm/ris-wiki/wiki/settlements-Saetabis) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 2,300 | 4 |
 | [Saevatium-Laiancium](/Tarnholm/ris-wiki/wiki/settlements-Saevatium-Laiancium) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,500 | 2 |
-| [Sakaraulon Taphai](/Tarnholm/ris-wiki/wiki/settlements-Sakaraulon_Taphai) | [Saka](/Tarnholm/ris-wiki/wiki/factions-saka) | 1,700 | 3 |
-| [Sakasenopolis](/Tarnholm/ris-wiki/wiki/settlements-Sakasenopolis) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,500 | 2 |
-| [Sakatia](/Tarnholm/ris-wiki/wiki/settlements-Sakatia) | [Saba](/Tarnholm/ris-wiki/wiki/factions-saba) | 1,500 | 5 |
-| [Sala](/Tarnholm/ris-wiki/wiki/settlements-Sala) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,500 | 4 |
-| [Saldae](/Tarnholm/ris-wiki/wiki/settlements-Saldae) | [Carthage](/Tarnholm/ris-wiki/wiki/factions-carthage) | 1,200 | 4 |
-| [Salmydessos](/Tarnholm/ris-wiki/wiki/settlements-Salmydessos) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,000 | 3 |
-| [Samarobriva](/Tarnholm/ris-wiki/wiki/settlements-Samarobriva) | [Belgae](/Tarnholm/ris-wiki/wiki/factions-belgae) | 1,600 | 4 |
-| [Same](/Tarnholm/ris-wiki/wiki/settlements-Same) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,400 | 3 |
-| [Samothrake](/Tarnholm/ris-wiki/wiki/settlements-Samothrake) | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) | 1,650 | 4 |
-| [Sanaron Taphai](/Tarnholm/ris-wiki/wiki/settlements-Sanaron_Taphai) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 700 | 2 |
-| [Sangala](/Tarnholm/ris-wiki/wiki/settlements-Sangala) | [Maurya Empire](/Tarnholm/ris-wiki/wiki/factions-mauryan) | 1,300 | 5 |
-| [Santonium](/Tarnholm/ris-wiki/wiki/settlements-Santonium) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,500 | 3 |
-| [Sarapana](/Tarnholm/ris-wiki/wiki/settlements-Sarapana) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 2,000 | 2 |
-| [Saue](/Tarnholm/ris-wiki/wiki/settlements-Saue) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,380 | 2 |
-| [Scarbantia](/Tarnholm/ris-wiki/wiki/settlements-Scarbantia) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,400 | 2 |
-| [Scoliva](/Tarnholm/ris-wiki/wiki/settlements-Scoliva) | [Aulerci](/Tarnholm/ris-wiki/wiki/factions-aulerci) | 1,500 | 4 |
-| [Sedunium](/Tarnholm/ris-wiki/wiki/settlements-Sedunium) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,300 | 2 |
-| [Segovia](/Tarnholm/ris-wiki/wiki/settlements-Segovia) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,500 | 2 |
+| [Sakaraulon Taphai](/Tarnholm/ris-wiki/wiki/settlements-Sakaraulon_Taphai) | [Saka](/Tarnholm/ris-wiki/wiki/factions-saka) | 2,400 | 6 |
+| [Sakasenopolis](/Tarnholm/ris-wiki/wiki/settlements-Sakasenopolis) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 2,000 | 4 |
+| [Sakatia](/Tarnholm/ris-wiki/wiki/settlements-Sakatia) | [Saba](/Tarnholm/ris-wiki/wiki/factions-saba) | 2,000 | 6 |
+| [Sala](/Tarnholm/ris-wiki/wiki/settlements-Sala) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,900 | 5 |
+| [Saldae](/Tarnholm/ris-wiki/wiki/settlements-Saldae) | [Carthage](/Tarnholm/ris-wiki/wiki/factions-carthage) | 1,700 | 7 |
+| [Salmydessos](/Tarnholm/ris-wiki/wiki/settlements-Salmydessos) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,800 | 4 |
+| [Samarobriva](/Tarnholm/ris-wiki/wiki/settlements-Samarobriva) | [Belgae](/Tarnholm/ris-wiki/wiki/factions-belgae) | 1,900 | 6 |
+| [Same](/Tarnholm/ris-wiki/wiki/settlements-Same) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,700 | 5 |
+| [Samothrake](/Tarnholm/ris-wiki/wiki/settlements-Samothrake) | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) | 2,000 | 5 |
+| [Sanaron Taphai](/Tarnholm/ris-wiki/wiki/settlements-Sanaron_Taphai) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,200 | 4 |
+| [Sangala](/Tarnholm/ris-wiki/wiki/settlements-Sangala) | [Maurya Empire](/Tarnholm/ris-wiki/wiki/factions-mauryan) | 2,600 | 7 |
+| [Santonium](/Tarnholm/ris-wiki/wiki/settlements-Santonium) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,900 | 4 |
+| [Sarapana](/Tarnholm/ris-wiki/wiki/settlements-Sarapana) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 2,900 | 3 |
+| [Saue](/Tarnholm/ris-wiki/wiki/settlements-Saue) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,800 | 4 |
+| [Scarbantia](/Tarnholm/ris-wiki/wiki/settlements-Scarbantia) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,600 | 2 |
+| [Scoliva](/Tarnholm/ris-wiki/wiki/settlements-Scoliva) | [Aulerci](/Tarnholm/ris-wiki/wiki/factions-aulerci) | 2,100 | 4 |
+| [Sedunium](/Tarnholm/ris-wiki/wiki/settlements-Sedunium) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,400 | 2 |
+| [Segovia](/Tarnholm/ris-wiki/wiki/settlements-Segovia) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,900 | 2 |
 | [Segusio](/Tarnholm/ris-wiki/wiki/settlements-Segusio) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,400 | 2 |
-| [Segustero](/Tarnholm/ris-wiki/wiki/settlements-Segustero) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,900 | 2 |
-| [Sekande](/Tarnholm/ris-wiki/wiki/settlements-Sekande) | [Kush](/Tarnholm/ris-wiki/wiki/factions-kush) | 1,200 | 4 |
-| [Seltia](/Tarnholm/ris-wiki/wiki/settlements-Seltia) | [Armenia](/Tarnholm/ris-wiki/wiki/factions-armenia) | 1,500 | 3 |
-| [Selymbria](/Tarnholm/ris-wiki/wiki/settlements-Selymbria) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,400 | 3 |
-| [Sembobitis](/Tarnholm/ris-wiki/wiki/settlements-Sembobitis) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 800 | 2 |
-| [Sena Gallica](/Tarnholm/ris-wiki/wiki/settlements-Sena_Gallica) | [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii) | 1,200 | 5 |
-| [Senonium](/Tarnholm/ris-wiki/wiki/settlements-Senonium) | [Senones](/Tarnholm/ris-wiki/wiki/factions-senones) | 1,500 | 4 |
-| [Serdike](/Tarnholm/ris-wiki/wiki/settlements-Serdike) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,400 | 2 |
-| [Sesarethos](/Tarnholm/ris-wiki/wiki/settlements-Sesarethos) | [Illyrian Kingdom](/Tarnholm/ris-wiki/wiki/factions-illyrian_kingdom) | 1,800 | 4 |
-| [Sexi](/Tarnholm/ris-wiki/wiki/settlements-Sexi) | [Carthage](/Tarnholm/ris-wiki/wiki/factions-carthage) | 1,500 | 6 |
-| [Siatutanda](/Tarnholm/ris-wiki/wiki/settlements-Siatutanda) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 820 | 2 |
-| [Sibopolis](/Tarnholm/ris-wiki/wiki/settlements-Sibopolis) | [Indians](/Tarnholm/ris-wiki/wiki/factions-indians) | 1,850 | 5 |
-| [Sicca](/Tarnholm/ris-wiki/wiki/settlements-Sicca) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,500 | 2 |
-| [Sirmion](/Tarnholm/ris-wiki/wiki/settlements-Sirmion) | [Scordisci](/Tarnholm/ris-wiki/wiki/factions-scordisci) | 1,400 | 4 |
-| [Skaidaoua](/Tarnholm/ris-wiki/wiki/settlements-Skaidaoua) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 400 | 2 |
-| [Skopelos](/Tarnholm/ris-wiki/wiki/settlements-Skopelos) | [Bosporans](/Tarnholm/ris-wiki/wiki/factions-bosporan) | 1,000 | 4 |
-| [Skoupi](/Tarnholm/ris-wiki/wiki/settlements-Skoupi) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,900 | 2 |
-| [Skyros](/Tarnholm/ris-wiki/wiki/settlements-Skyros) | [Athens](/Tarnholm/ris-wiki/wiki/factions-athens) | 1,300 | 6 |
-| [Skythike Palaiopolis](/Tarnholm/ris-wiki/wiki/settlements-Skythike_Palaiopolis) | [Royal Scythians](/Tarnholm/ris-wiki/wiki/factions-royal_scythians) | 1,100 | 5 |
-| [Skython Taphai](/Tarnholm/ris-wiki/wiki/settlements-Skython_Taphai) | [Royal Scythians](/Tarnholm/ris-wiki/wiki/factions-royal_scythians) | 800 | 3 |
-| [Soita](/Tarnholm/ris-wiki/wiki/settlements-Soita) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 900 | 2 |
-| [Solonium](/Tarnholm/ris-wiki/wiki/settlements-Solonium) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,500 | 2 |
-| [Sopeithopolis](/Tarnholm/ris-wiki/wiki/settlements-Sopeithopolis) | [Indians](/Tarnholm/ris-wiki/wiki/factions-indians) | 1,500 | 5 |
-| [Sopianae](/Tarnholm/ris-wiki/wiki/settlements-Sopianae) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,000 | 2 |
-| [Sorviodunum](/Tarnholm/ris-wiki/wiki/settlements-Sorviodunum) | [Durotriges](/Tarnholm/ris-wiki/wiki/factions-durotriges) | 1,500 | 4 |
-| [Sourion](/Tarnholm/ris-wiki/wiki/settlements-Sourion) | [Colchians](/Tarnholm/ris-wiki/wiki/factions-colchians) | 1,500 | 4 |
-| [Sousia](/Tarnholm/ris-wiki/wiki/settlements-Sousia) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 2,000 | 3 |
-| [Spina](/Tarnholm/ris-wiki/wiki/settlements-Spina) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,500 | 3 |
-| [Splonum](/Tarnholm/ris-wiki/wiki/settlements-Splonum) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,200 | 2 |
-| [Stoboi](/Tarnholm/ris-wiki/wiki/settlements-Stoboi) | [Paeonia](/Tarnholm/ris-wiki/wiki/factions-paeonia) | 1,750 | 3 |
-| [Strevinta](/Tarnholm/ris-wiki/wiki/settlements-Strevinta) | [Volcae](/Tarnholm/ris-wiki/wiki/factions-volcae) | 1,500 | 3 |
-| [Sturium-Marsacium](/Tarnholm/ris-wiki/wiki/settlements-Sturium-Marsacium) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,250 | 3 |
-| [Stymbara](/Tarnholm/ris-wiki/wiki/settlements-Stymbara) | [Antigonid Kingdom](/Tarnholm/ris-wiki/wiki/factions-antigonid) | 1,000 | 3 |
-| [Suardonium](/Tarnholm/ris-wiki/wiki/settlements-Suardonium) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 400 | 3 |
-| [Sudenium](/Tarnholm/ris-wiki/wiki/settlements-Sudenium) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,020 | 2 |
-| [Suessionium](/Tarnholm/ris-wiki/wiki/settlements-Suessionium) | [Belgae](/Tarnholm/ris-wiki/wiki/factions-belgae) | 1,400 | 3 |
-| [Suionium](/Tarnholm/ris-wiki/wiki/settlements-Suionium) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 750 | 3 |
-| [Sunicium-Texandrium](/Tarnholm/ris-wiki/wiki/settlements-Sunicium-Texandrium) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,250 | 3 |
-| [Suthul](/Tarnholm/ris-wiki/wiki/settlements-Suthul) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,500 | 2 |
-| [Syagros](/Tarnholm/ris-wiki/wiki/settlements-Syagros) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,500 | 3 |
-| [Tabudium](/Tarnholm/ris-wiki/wiki/settlements-Tabudium) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,750 | 2 |
-| [Tachompso-Pselkis](/Tarnholm/ris-wiki/wiki/settlements-Tachompso-Pselkis) | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) | 1,200 | 3 |
-| [Talabriga](/Tarnholm/ris-wiki/wiki/settlements-Talabriga) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,500 | 3 |
-| [Tamasidava](/Tarnholm/ris-wiki/wiki/settlements-Tamasidava) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,500 | 2 |
-| [Tamuda](/Tarnholm/ris-wiki/wiki/settlements-Tamuda) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,500 | 3 |
-| [Tamusia](/Tarnholm/ris-wiki/wiki/settlements-Tamusia) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,500 | 2 |
-| [Tanais](/Tarnholm/ris-wiki/wiki/settlements-Tanais) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 800 | 3 |
-| [Taochikon Phrourion](/Tarnholm/ris-wiki/wiki/settlements-Taochikon_Phrourion) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,500 | 2 |
-| [Taouion](/Tarnholm/ris-wiki/wiki/settlements-Taouion) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,300 | 2 |
-| [Tapae](/Tarnholm/ris-wiki/wiki/settlements-Tapae) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,500 | 2 |
-| [Tapyron Phrourion](/Tarnholm/ris-wiki/wiki/settlements-Tapyron_Phrourion) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 400 | 3 |
-| [Tarbellium](/Tarnholm/ris-wiki/wiki/settlements-Tarbellium) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,600 | 3 |
-| [Tarodunum](/Tarnholm/ris-wiki/wiki/settlements-Tarodunum) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,760 | 2 |
-| [Tarsatica](/Tarnholm/ris-wiki/wiki/settlements-Tarsatica) | [Liburni](/Tarnholm/ris-wiki/wiki/factions-liburni) | 1,000 | 4 |
-| [Tarusatium](/Tarnholm/ris-wiki/wiki/settlements-Tarusatium) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,500 | 2 |
-| [Taurasia](/Tarnholm/ris-wiki/wiki/settlements-Taurasia) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 800 | 2 |
-| [Tauriscium](/Tarnholm/ris-wiki/wiki/settlements-Tauriscium) | [Taurisci](/Tarnholm/ris-wiki/wiki/factions-taurisci) | 1,500 | 3 |
-| [Tecelia](/Tarnholm/ris-wiki/wiki/settlements-Tecelia) | [Chauci](/Tarnholm/ris-wiki/wiki/factions-chauci) | 1,300 | 4 |
-| [Tenoupsis](/Tarnholm/ris-wiki/wiki/settlements-Tenoupsis) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 760 | 2 |
-| [Tergeste](/Tarnholm/ris-wiki/wiki/settlements-Tergeste) | [Histri](/Tarnholm/ris-wiki/wiki/factions-histri) | 1,800 | 4 |
-| [Termes](/Tarnholm/ris-wiki/wiki/settlements-Termes) | [Arevaci](/Tarnholm/ris-wiki/wiki/factions-arevaci) | 2,000 | 3 |
-| [Tetrapyrgia](/Tarnholm/ris-wiki/wiki/settlements-Tetrapyrgia) | [Cyrene](/Tarnholm/ris-wiki/wiki/factions-cyrene) | 1,800 | 5 |
-| [Teuderium](/Tarnholm/ris-wiki/wiki/settlements-Teuderium) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 870 | 2 |
-| [Teutonium](/Tarnholm/ris-wiki/wiki/settlements-Teutonium) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 800 | 2 |
-| [Thabba](/Tarnholm/ris-wiki/wiki/settlements-Thabba) | [Hadhramaut](/Tarnholm/ris-wiki/wiki/factions-hadhramaut) | 1,500 | 3 |
-| [Thaima](/Tarnholm/ris-wiki/wiki/settlements-Thaima) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,500 | 2 |
-| [Thala](/Tarnholm/ris-wiki/wiki/settlements-Thala) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,500 | 2 |
-| [Thalubath](/Tarnholm/ris-wiki/wiki/settlements-Thalubath) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,600 | 2 |
-| [Thamondacana](/Tarnholm/ris-wiki/wiki/settlements-Thamondacana) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,700 | 2 |
-| [Thapsus](/Tarnholm/ris-wiki/wiki/settlements-Thapsus) | [Carthage](/Tarnholm/ris-wiki/wiki/factions-carthage) | 1,500 | 4 |
-| [Thebai Phthiotides](/Tarnholm/ris-wiki/wiki/settlements-Thebai_Phthiotides) | [Antigonid Kingdom](/Tarnholm/ris-wiki/wiki/factions-antigonid) | 1,200 | 4 |
-| [Thebes](/Tarnholm/ris-wiki/wiki/settlements-Thebes) | [Boeotians](/Tarnholm/ris-wiki/wiki/factions-boeotia) | 1,200 | 3 |
-| [Themiskyra](/Tarnholm/ris-wiki/wiki/settlements-Themiskyra) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,800 | 3 |
-| [Themne](/Tarnholm/ris-wiki/wiki/settlements-Themne) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,500 | 2 |
-| [Tibarenikon Phrourion](/Tarnholm/ris-wiki/wiki/settlements-Tibarenikon_Phrourion) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,500 | 3 |
-| [Tipasa](/Tarnholm/ris-wiki/wiki/settlements-Tipasa) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,500 | 2 |
-| [Tlos](/Tarnholm/ris-wiki/wiki/settlements-Tlos) | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) | 1,500 | 4 |
-| [Tomis](/Tarnholm/ris-wiki/wiki/settlements-Tomis) | [Pontic Pentapolis](/Tarnholm/ris-wiki/wiki/factions-pentapolis) | 2,200 | 4 |
-| [Tomisa](/Tarnholm/ris-wiki/wiki/settlements-Tomisa) | [Sophene](/Tarnholm/ris-wiki/wiki/factions-sophene) | 1,500 | 3 |
-| [Toriaion](/Tarnholm/ris-wiki/wiki/settlements-Toriaion) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 1,800 | 4 |
-| [Torone](/Tarnholm/ris-wiki/wiki/settlements-Torone) | [Antigonid Kingdom](/Tarnholm/ris-wiki/wiki/factions-antigonid) | 1,100 | 4 |
-| [Tragourion](/Tarnholm/ris-wiki/wiki/settlements-Tragourion) | [Issa](/Tarnholm/ris-wiki/wiki/factions-issa) | 1,500 | 5 |
-| [Trakana](/Tarnholm/ris-wiki/wiki/settlements-Trakana) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,700 | 4 |
-| [Triballon Teichos](/Tarnholm/ris-wiki/wiki/settlements-Triballon_Teichos) | [Triballi](/Tarnholm/ris-wiki/wiki/factions-triballi) | 1,750 | 3 |
-| [Tricastinium](/Tarnholm/ris-wiki/wiki/settlements-Tricastinium) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,700 | 3 |
-| [Trozan](/Tarnholm/ris-wiki/wiki/settlements-Trozan) | [Antigonid Kingdom](/Tarnholm/ris-wiki/wiki/factions-antigonid) | 1,400 | 4 |
-| [Tsats](/Tarnholm/ris-wiki/wiki/settlements-Tsats) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,200 | 2 |
-| [Tude](/Tarnholm/ris-wiki/wiki/settlements-Tude) | [Gallaeci](/Tarnholm/ris-wiki/wiki/factions-gallaeci) | 600 | 4 |
-| [Tulifurdum](/Tarnholm/ris-wiki/wiki/settlements-Tulifurdum) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 800 | 2 |
-| [Tulisurgium](/Tarnholm/ris-wiki/wiki/settlements-Tulisurgium) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 575 | 2 |
-| [Tunes](/Tarnholm/ris-wiki/wiki/settlements-Tunes) | [Carthage](/Tarnholm/ris-wiki/wiki/factions-carthage) | 1,500 | 4 |
-| [Turba](/Tarnholm/ris-wiki/wiki/settlements-Turba) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,400 | 2 |
-| [Turiaso](/Tarnholm/ris-wiki/wiki/settlements-Turiaso) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,500 | 2 |
-| [Turicum](/Tarnholm/ris-wiki/wiki/settlements-Turicum) | [Sequani](/Tarnholm/ris-wiki/wiki/factions-sequani) | 1,500 | 3 |
-| [Turris Tamalleni](/Tarnholm/ris-wiki/wiki/settlements-Turris_Tamalleni) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,200 | 2 |
-| [Uria](/Tarnholm/ris-wiki/wiki/settlements-Uria) | [Messapians](/Tarnholm/ris-wiki/wiki/factions-messapians) | 1,500 | 4 |
-| [Uselis](/Tarnholm/ris-wiki/wiki/settlements-Uselis) | [Sardinians](/Tarnholm/ris-wiki/wiki/factions-sardinians) | 800 | 4 |
-| [Uxama](/Tarnholm/ris-wiki/wiki/settlements-Uxama) | [Arevaci](/Tarnholm/ris-wiki/wiki/factions-arevaci) | 1,500 | 3 |
-| [Vaga](/Tarnholm/ris-wiki/wiki/settlements-Vaga) | [Carthage](/Tarnholm/ris-wiki/wiki/factions-carthage) | 1,500 | 5 |
-| [Varia](/Tarnholm/ris-wiki/wiki/settlements-Varia) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,500 | 3 |
-| [Variscium](/Tarnholm/ris-wiki/wiki/settlements-Variscium) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 400 | 2 |
-| [Veleia](/Tarnholm/ris-wiki/wiki/settlements-Veleia) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,500 | 2 |
-| [Veliocassium](/Tarnholm/ris-wiki/wiki/settlements-Veliocassium) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,800 | 3 |
-| [Vellegia](/Tarnholm/ris-wiki/wiki/settlements-Vellegia) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,850 | 2 |
-| [Veltaeum](/Tarnholm/ris-wiki/wiki/settlements-Veltaeum) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 400 | 2 |
-| [Vennonium](/Tarnholm/ris-wiki/wiki/settlements-Vennonium) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,500 | 2 |
-| [Vindinum](/Tarnholm/ris-wiki/wiki/settlements-Vindinum) | [Aulerci](/Tarnholm/ris-wiki/wiki/factions-aulerci) | 1,250 | 3 |
-| [Viroconium](/Tarnholm/ris-wiki/wiki/settlements-Viroconium) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,500 | 2 |
-| [Virovesca](/Tarnholm/ris-wiki/wiki/settlements-Virovesca) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,500 | 3 |
-| [Viviscus](/Tarnholm/ris-wiki/wiki/settlements-Viviscus) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,500 | 2 |
+| [Segustero](/Tarnholm/ris-wiki/wiki/settlements-Segustero) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 2,300 | 3 |
+| [Sekande](/Tarnholm/ris-wiki/wiki/settlements-Sekande) | [Kush](/Tarnholm/ris-wiki/wiki/factions-kush) | 1,600 | 5 |
+| [Seltia](/Tarnholm/ris-wiki/wiki/settlements-Seltia) | [Armenia](/Tarnholm/ris-wiki/wiki/factions-armenia) | 2,000 | 5 |
+| [Selymbria](/Tarnholm/ris-wiki/wiki/settlements-Selymbria) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 2,100 | 5 |
+| [Sembobitis](/Tarnholm/ris-wiki/wiki/settlements-Sembobitis) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,400 | 4 |
+| [Sena Gallica](/Tarnholm/ris-wiki/wiki/settlements-Sena_Gallica) | [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii) | 1,800 | 6 |
+| [Senonium](/Tarnholm/ris-wiki/wiki/settlements-Senonium) | [Senones](/Tarnholm/ris-wiki/wiki/factions-senones) | 2,000 | 3 |
+| [Serdike](/Tarnholm/ris-wiki/wiki/settlements-Serdike) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 2,000 | 3 |
+| [Sesarethos](/Tarnholm/ris-wiki/wiki/settlements-Sesarethos) | [Illyrian Kingdom](/Tarnholm/ris-wiki/wiki/factions-illyrian_kingdom) | 2,100 | 6 |
+| [Sexi](/Tarnholm/ris-wiki/wiki/settlements-Sexi) | [Carthage](/Tarnholm/ris-wiki/wiki/factions-carthage) | 2,000 | 6 |
+| [Siatutanda](/Tarnholm/ris-wiki/wiki/settlements-Siatutanda) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,300 | 2 |
+| [Sibopolis](/Tarnholm/ris-wiki/wiki/settlements-Sibopolis) | [Indians](/Tarnholm/ris-wiki/wiki/factions-indians) | 2,300 | 5 |
+| [Sicca](/Tarnholm/ris-wiki/wiki/settlements-Sicca) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,900 | 4 |
+| [Sirmion](/Tarnholm/ris-wiki/wiki/settlements-Sirmion) | [Scordisci](/Tarnholm/ris-wiki/wiki/factions-scordisci) | 1,900 | 4 |
+| [Skaidaoua](/Tarnholm/ris-wiki/wiki/settlements-Skaidaoua) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,400 | 2 |
+| [Skopelos](/Tarnholm/ris-wiki/wiki/settlements-Skopelos) | [Bosporans](/Tarnholm/ris-wiki/wiki/factions-bosporan) | 1,600 | 5 |
+| [Skoupi](/Tarnholm/ris-wiki/wiki/settlements-Skoupi) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 2,300 | 3 |
+| [Skyros](/Tarnholm/ris-wiki/wiki/settlements-Skyros) | [Athens](/Tarnholm/ris-wiki/wiki/factions-athens) | 1,800 | 7 |
+| [Skythike Palaiopolis](/Tarnholm/ris-wiki/wiki/settlements-Skythike_Palaiopolis) | [Royal Scythians](/Tarnholm/ris-wiki/wiki/factions-royal_scythians) | 2,800 | 7 |
+| [Skython Taphai](/Tarnholm/ris-wiki/wiki/settlements-Skython_Taphai) | [Royal Scythians](/Tarnholm/ris-wiki/wiki/factions-royal_scythians) | 2,000 | 5 |
+| [Soita](/Tarnholm/ris-wiki/wiki/settlements-Soita) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 2,100 | 4 |
+| [Solonium](/Tarnholm/ris-wiki/wiki/settlements-Solonium) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 2,200 | 4 |
+| [Sopeithopolis](/Tarnholm/ris-wiki/wiki/settlements-Sopeithopolis) | [Indians](/Tarnholm/ris-wiki/wiki/factions-indians) | 2,200 | 6 |
+| [Sopianae](/Tarnholm/ris-wiki/wiki/settlements-Sopianae) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,600 | 2 |
+| [Sorviodunum](/Tarnholm/ris-wiki/wiki/settlements-Sorviodunum) | [Durotriges](/Tarnholm/ris-wiki/wiki/factions-durotriges) | 1,800 | 3 |
+| [Sourion](/Tarnholm/ris-wiki/wiki/settlements-Sourion) | [Colchians](/Tarnholm/ris-wiki/wiki/factions-colchians) | 2,000 | 6 |
+| [Sousia](/Tarnholm/ris-wiki/wiki/settlements-Sousia) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 2,500 | 7 |
+| [Spina](/Tarnholm/ris-wiki/wiki/settlements-Spina) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,700 | 4 |
+| [Splonum](/Tarnholm/ris-wiki/wiki/settlements-Splonum) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,400 | 2 |
+| [Stoboi](/Tarnholm/ris-wiki/wiki/settlements-Stoboi) | [Paeonia](/Tarnholm/ris-wiki/wiki/factions-paeonia) | 2,300 | 3 |
+| [Strevinta](/Tarnholm/ris-wiki/wiki/settlements-Strevinta) | [Volcae](/Tarnholm/ris-wiki/wiki/factions-volcae) | 1,600 | 4 |
+| [Sturium-Marsacium](/Tarnholm/ris-wiki/wiki/settlements-Sturium-Marsacium) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,400 | 4 |
+| [Stymbara](/Tarnholm/ris-wiki/wiki/settlements-Stymbara) | [Antigonid Kingdom](/Tarnholm/ris-wiki/wiki/factions-antigonid) | 1,600 | 4 |
+| [Suardonium](/Tarnholm/ris-wiki/wiki/settlements-Suardonium) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,100 | 4 |
+| [Sudenium](/Tarnholm/ris-wiki/wiki/settlements-Sudenium) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,400 | 2 |
+| [Suessionium](/Tarnholm/ris-wiki/wiki/settlements-Suessionium) | [Belgae](/Tarnholm/ris-wiki/wiki/factions-belgae) | 1,700 | 4 |
+| [Suionium](/Tarnholm/ris-wiki/wiki/settlements-Suionium) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,200 | 5 |
+| [Sunicium-Texandrium](/Tarnholm/ris-wiki/wiki/settlements-Sunicium-Texandrium) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,500 | 4 |
+| [Suthul](/Tarnholm/ris-wiki/wiki/settlements-Suthul) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,700 | 3 |
+| [Syagrou Phrourion](/Tarnholm/ris-wiki/wiki/settlements-Syagrou_Phrourion) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,400 | 5 |
+| [Tabudium](/Tarnholm/ris-wiki/wiki/settlements-Tabudium) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 2,000 | 4 |
+| [Tachompso-Pselkis](/Tarnholm/ris-wiki/wiki/settlements-Tachompso-Pselkis) | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) | 1,700 | 5 |
+| [Talabriga](/Tarnholm/ris-wiki/wiki/settlements-Talabriga) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,900 | 4 |
+| [Tamasidava](/Tarnholm/ris-wiki/wiki/settlements-Tamasidava) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,800 | 3 |
+| [Tamuda](/Tarnholm/ris-wiki/wiki/settlements-Tamuda) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 2,100 | 5 |
+| [Tamusia](/Tarnholm/ris-wiki/wiki/settlements-Tamusia) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,800 | 4 |
+| [Tanais](/Tarnholm/ris-wiki/wiki/settlements-Tanais) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,500 | 5 |
+| [Taochikon Phrourion](/Tarnholm/ris-wiki/wiki/settlements-Taochikon_Phrourion) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,300 | 2 |
+| [Taouion](/Tarnholm/ris-wiki/wiki/settlements-Taouion) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,600 | 2 |
+| [Tapae](/Tarnholm/ris-wiki/wiki/settlements-Tapae) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,900 | 3 |
+| [Tapyron Phrourion](/Tarnholm/ris-wiki/wiki/settlements-Tapyron_Phrourion) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 1,200 | 3 |
+| [Tarbellium](/Tarnholm/ris-wiki/wiki/settlements-Tarbellium) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,800 | 4 |
+| [Tarodunum](/Tarnholm/ris-wiki/wiki/settlements-Tarodunum) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 2,200 | 3 |
+| [Tarsatica](/Tarnholm/ris-wiki/wiki/settlements-Tarsatica) | [Liburni](/Tarnholm/ris-wiki/wiki/factions-liburni) | 1,900 | 6 |
+| [Tarusatium](/Tarnholm/ris-wiki/wiki/settlements-Tarusatium) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 2,000 | 3 |
+| [Taurasia](/Tarnholm/ris-wiki/wiki/settlements-Taurasia) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,900 | 3 |
+| [Tauriscium](/Tarnholm/ris-wiki/wiki/settlements-Tauriscium) | [Taurisci](/Tarnholm/ris-wiki/wiki/factions-taurisci) | 1,800 | 3 |
+| [Tecelia](/Tarnholm/ris-wiki/wiki/settlements-Tecelia) | [Chauci](/Tarnholm/ris-wiki/wiki/factions-chauci) | 1,700 | 5 |
+| [Tenoupsis](/Tarnholm/ris-wiki/wiki/settlements-Tenoupsis) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,100 | 3 |
+| [Tergeste](/Tarnholm/ris-wiki/wiki/settlements-Tergeste) | [Histri](/Tarnholm/ris-wiki/wiki/factions-histri) | 2,000 | 6 |
+| [Termes](/Tarnholm/ris-wiki/wiki/settlements-Termes) | [Arevaci](/Tarnholm/ris-wiki/wiki/factions-arevaci) | 2,400 | 5 |
+| [Tetrapyrgia](/Tarnholm/ris-wiki/wiki/settlements-Tetrapyrgia) | [Cyrene](/Tarnholm/ris-wiki/wiki/factions-cyrene) | 1,600 | 6 |
+| [Teuderium](/Tarnholm/ris-wiki/wiki/settlements-Teuderium) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,500 | 2 |
+| [Teutonium](/Tarnholm/ris-wiki/wiki/settlements-Teutonium) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,200 | 2 |
+| [Thabba](/Tarnholm/ris-wiki/wiki/settlements-Thabba) | [Hadhramaut](/Tarnholm/ris-wiki/wiki/factions-hadhramaut) | 1,500 | 4 |
+| [Thaima](/Tarnholm/ris-wiki/wiki/settlements-Thaima) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,100 | 4 |
+| [Thala](/Tarnholm/ris-wiki/wiki/settlements-Thala) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 2,100 | 4 |
+| [Thalubath](/Tarnholm/ris-wiki/wiki/settlements-Thalubath) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,600 | 4 |
+| [Thamondacana](/Tarnholm/ris-wiki/wiki/settlements-Thamondacana) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 2,600 | 4 |
+| [Thapsus](/Tarnholm/ris-wiki/wiki/settlements-Thapsus) | [Carthage](/Tarnholm/ris-wiki/wiki/factions-carthage) | 2,800 | 7 |
+| [Thebai Phthiotides](/Tarnholm/ris-wiki/wiki/settlements-Thebai_Phthiotides) | [Antigonid Kingdom](/Tarnholm/ris-wiki/wiki/factions-antigonid) | 1,600 | 5 |
+| [Thebes](/Tarnholm/ris-wiki/wiki/settlements-Thebes) | [Boeotians](/Tarnholm/ris-wiki/wiki/factions-boeotia) | 1,600 | 3 |
+| [Themiskyra](/Tarnholm/ris-wiki/wiki/settlements-Themiskyra) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 2,200 | 5 |
+| [Themne](/Tarnholm/ris-wiki/wiki/settlements-Themne) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,100 | 4 |
+| [Tibarenikon Phrourion](/Tarnholm/ris-wiki/wiki/settlements-Tibarenikon_Phrourion) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,300 | 4 |
+| [Tipasa](/Tarnholm/ris-wiki/wiki/settlements-Tipasa) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,800 | 2 |
+| [Tlos](/Tarnholm/ris-wiki/wiki/settlements-Tlos) | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) | 1,900 | 6 |
+| [Tomis](/Tarnholm/ris-wiki/wiki/settlements-Tomis) | [Pontic Pentapolis](/Tarnholm/ris-wiki/wiki/factions-pentapolis) | 2,500 | 6 |
+| [Tomisa](/Tarnholm/ris-wiki/wiki/settlements-Tomisa) | [Sophene](/Tarnholm/ris-wiki/wiki/factions-sophene) | 2,500 | 3 |
+| [Toriaion](/Tarnholm/ris-wiki/wiki/settlements-Toriaion) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 1,800 | 5 |
+| [Torone](/Tarnholm/ris-wiki/wiki/settlements-Torone) | [Antigonid Kingdom](/Tarnholm/ris-wiki/wiki/factions-antigonid) | 1,500 | 5 |
+| [Tracheioton Phrourion](/Tarnholm/ris-wiki/wiki/settlements-Tracheioton_Phrourion) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,900 | 3 |
+| [Tragourion](/Tarnholm/ris-wiki/wiki/settlements-Tragourion) | [Issa](/Tarnholm/ris-wiki/wiki/factions-issa) | 1,600 | 6 |
+| [Trakana](/Tarnholm/ris-wiki/wiki/settlements-Trakana) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,900 | 6 |
+| [Triballon Teichos](/Tarnholm/ris-wiki/wiki/settlements-Triballon_Teichos) | [Triballi](/Tarnholm/ris-wiki/wiki/factions-triballi) | 2,100 | 3 |
+| [Tricastinium](/Tarnholm/ris-wiki/wiki/settlements-Tricastinium) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 2,100 | 4 |
+| [Trozan](/Tarnholm/ris-wiki/wiki/settlements-Trozan) | [Antigonid Kingdom](/Tarnholm/ris-wiki/wiki/factions-antigonid) | 1,800 | 5 |
+| [Tsats](/Tarnholm/ris-wiki/wiki/settlements-Tsats) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,600 | 3 |
+| [Tude](/Tarnholm/ris-wiki/wiki/settlements-Tude) | [Gallaeci](/Tarnholm/ris-wiki/wiki/factions-gallaeci) | 1,600 | 5 |
+| [Tulifurdum](/Tarnholm/ris-wiki/wiki/settlements-Tulifurdum) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,400 | 2 |
+| [Tulisurgium](/Tarnholm/ris-wiki/wiki/settlements-Tulisurgium) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,400 | 2 |
+| [Tunes](/Tarnholm/ris-wiki/wiki/settlements-Tunes) | [Carthage](/Tarnholm/ris-wiki/wiki/factions-carthage) | 2,400 | 8 |
+| [Turba](/Tarnholm/ris-wiki/wiki/settlements-Turba) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,300 | 3 |
+| [Turiaso](/Tarnholm/ris-wiki/wiki/settlements-Turiaso) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,700 | 3 |
+| [Turicum](/Tarnholm/ris-wiki/wiki/settlements-Turicum) | [Sequani](/Tarnholm/ris-wiki/wiki/factions-sequani) | 1,800 | 4 |
+| [Turris Tamalleni](/Tarnholm/ris-wiki/wiki/settlements-Turris_Tamalleni) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,500 | 4 |
+| [Uria](/Tarnholm/ris-wiki/wiki/settlements-Uria) | [Messapians](/Tarnholm/ris-wiki/wiki/factions-messapians) | 2,900 | 6 |
+| [Uselis](/Tarnholm/ris-wiki/wiki/settlements-Uselis) | [Sardinians](/Tarnholm/ris-wiki/wiki/factions-sardinians) | 1,800 | 6 |
+| [Uxama](/Tarnholm/ris-wiki/wiki/settlements-Uxama) | [Arevaci](/Tarnholm/ris-wiki/wiki/factions-arevaci) | 1,900 | 4 |
+| [Vaga](/Tarnholm/ris-wiki/wiki/settlements-Vaga) | [Carthage](/Tarnholm/ris-wiki/wiki/factions-carthage) | 2,300 | 6 |
+| [Varia](/Tarnholm/ris-wiki/wiki/settlements-Varia) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 2,000 | 3 |
+| [Variscium](/Tarnholm/ris-wiki/wiki/settlements-Variscium) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,200 | 2 |
+| [Veleia](/Tarnholm/ris-wiki/wiki/settlements-Veleia) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 2,000 | 3 |
+| [Veliocassium](/Tarnholm/ris-wiki/wiki/settlements-Veliocassium) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,900 | 2 |
+| [Vellegia](/Tarnholm/ris-wiki/wiki/settlements-Vellegia) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 2,700 | 5 |
+| [Veltaeum](/Tarnholm/ris-wiki/wiki/settlements-Veltaeum) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,100 | 3 |
+| [Vennonium](/Tarnholm/ris-wiki/wiki/settlements-Vennonium) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,700 | 2 |
+| [Vindinum](/Tarnholm/ris-wiki/wiki/settlements-Vindinum) | [Aulerci](/Tarnholm/ris-wiki/wiki/factions-aulerci) | 2,200 | 4 |
+| [Viroconium](/Tarnholm/ris-wiki/wiki/settlements-Viroconium) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 2,000 | 4 |
+| [Virovesca](/Tarnholm/ris-wiki/wiki/settlements-Virovesca) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,800 | 4 |
+| [Viviscus](/Tarnholm/ris-wiki/wiki/settlements-Viviscus) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,700 | 3 |
 | [Xandon Taphai](/Tarnholm/ris-wiki/wiki/settlements-Xandon_Taphai) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,900 | 2 |
 | [Xiongnu Settlement](/Tarnholm/ris-wiki/wiki/settlements-Xiongnu_Settlement) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 400 | 1 |
-| [Zama](/Tarnholm/ris-wiki/wiki/settlements-Zama) | [Massylii](/Tarnholm/ris-wiki/wiki/factions-massylii) | 1,500 | 4 |
-| [Zela](/Tarnholm/ris-wiki/wiki/settlements-Zela) | [Pontus](/Tarnholm/ris-wiki/wiki/factions-pontus) | 1,400 | 3 |
-| [Zeszes](/Tarnholm/ris-wiki/wiki/settlements-Zeszes) | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) | 600 | 3 |
-| [Zeugma-Kommagene](/Tarnholm/ris-wiki/wiki/settlements-Zeugma-Kommagene) | [Sophene](/Tarnholm/ris-wiki/wiki/factions-sophene) | 1,500 | 3 |
-| [Zoelarium](/Tarnholm/ris-wiki/wiki/settlements-Zoelarium) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,500 | 2 |
-| [Zumium](/Tarnholm/ris-wiki/wiki/settlements-Zumium) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 800 | 2 |
-| [Zusidava](/Tarnholm/ris-wiki/wiki/settlements-Zusidava) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,600 | 2 |
-| [Zygantis](/Tarnholm/ris-wiki/wiki/settlements-Zygantis) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,500 | 4 |
-| [Zygopolis](/Tarnholm/ris-wiki/wiki/settlements-Zygopolis) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,100 | 3 |
+| [Zama](/Tarnholm/ris-wiki/wiki/settlements-Zama) | [Massylii](/Tarnholm/ris-wiki/wiki/factions-massylii) | 2,000 | 4 |
+| [Zela](/Tarnholm/ris-wiki/wiki/settlements-Zela) | [Pontus](/Tarnholm/ris-wiki/wiki/factions-pontus) | 1,900 | 3 |
+| [Zeszes](/Tarnholm/ris-wiki/wiki/settlements-Zeszes) | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) | 1,600 | 5 |
+| [Zeugma-Kommagene](/Tarnholm/ris-wiki/wiki/settlements-Zeugma-Kommagene) | [Sophene](/Tarnholm/ris-wiki/wiki/factions-sophene) | 1,800 | 6 |
+| [Zoelarium](/Tarnholm/ris-wiki/wiki/settlements-Zoelarium) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,600 | 2 |
+| [Zumium](/Tarnholm/ris-wiki/wiki/settlements-Zumium) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,300 | 2 |
+| [Zusidava](/Tarnholm/ris-wiki/wiki/settlements-Zusidava) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 2,000 | 2 |
+| [Zygantis](/Tarnholm/ris-wiki/wiki/settlements-Zygantis) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 2,000 | 5 |
+| [Zygopolis](/Tarnholm/ris-wiki/wiki/settlements-Zygopolis) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,700 | 5 |
 
 </details>
 

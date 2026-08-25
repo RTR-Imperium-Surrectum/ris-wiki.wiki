@@ -10,7 +10,7 @@
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/anartes.png" alt="Anartes" width="120" height="120" style="vertical-align:middle">
 
-**[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) · **3** settlements · capital **Oppidum Anartorum** · **8,000** people · **2** characters · **19** faction units · **429** regional
+**[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) · **3** settlements · capital **Oppidum Anartorum** · **8,700** people · **2** characters · **19** faction units · **429** regional
 
 </div>
 
@@ -22,18 +22,18 @@
 
 ## Starting settlements
 
-Anartes begins with **3 settlements** and **8,000** people.
+Anartes begins with **3 settlements** and **8,700** people.
 
 | Settlement | Region | Size | Population | Already built |
 |---|---|---|---:|---|
-| [Oppidum Anartorum](/Tarnholm/ris-wiki/wiki/settlements-Oppidum_Anartorum) **(capital)** | [Anartia](/Tarnholm/ris-wiki/wiki/regions-Anartia) | large town | 2,500 | 10 buildings |
-| [Castrum Anartorum](/Tarnholm/ris-wiki/wiki/settlements-Castrum_Anartorum) | [Anartia Orientalis](/Tarnholm/ris-wiki/wiki/regions-Anartia_Orientalis) | town | 1,500 | 3 buildings |
-| [Anartium](/Tarnholm/ris-wiki/wiki/settlements-Anartium) | [Anartia Septentrionalis](/Tarnholm/ris-wiki/wiki/regions-Anartia_Septentrionalis) | large town | 4,000 | 11 buildings |
+| [Oppidum Anartorum](/Tarnholm/ris-wiki/wiki/settlements-Oppidum_Anartorum) **(capital)** | [Anartia](/Tarnholm/ris-wiki/wiki/regions-Anartia) | large town | 3,000 | 9 buildings |
+| [Castrum Anartorum](/Tarnholm/ris-wiki/wiki/settlements-Castrum_Anartorum) | [Anartia Orientalis](/Tarnholm/ris-wiki/wiki/regions-Anartia_Orientalis) | town | 1,800 | 3 buildings |
+| [Anartium](/Tarnholm/ris-wiki/wiki/settlements-Anartium) | [Anartia Septentrionalis](/Tarnholm/ris-wiki/wiki/regions-Anartia_Septentrionalis) | large town | 3,900 | 11 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Oppidum Anartorum](/Tarnholm/ris-wiki/wiki/settlements-Oppidum_Anartorum), in [Anartia](/Tarnholm/ris-wiki/wiki/regions-Anartia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Slope Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Oppidum Anartorum](/Tarnholm/ris-wiki/wiki/settlements-Oppidum_Anartorum), in [Anartia](/Tarnholm/ris-wiki/wiki/regions-Anartia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Slope Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
 
 **[Castrum Anartorum](/Tarnholm/ris-wiki/wiki/settlements-Castrum_Anartorum), in [Anartia Orientalis](/Tarnholm/ris-wiki/wiki/regions-Anartia_Orientalis)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region)
 

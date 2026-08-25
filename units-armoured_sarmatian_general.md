@@ -16,7 +16,7 @@
 | Armour | 23 | `██████████` 99% |
 | Defence skill | 21 | `█████·····` 54% |
 | Shield | 0 | `█·········` 0% |
-| Morale | 16 | `██████████` 98% |
+| Morale | 16 | `██████████` 97% |
 | Discipline | normal | |
 | Training | highly_trained | |
 | Men per unit | 6 | `█·········` 0% |
@@ -39,9 +39,9 @@ puts into words is left as the file writes it rather than given a meaning it nev
 
 ## Who can recruit it
 
-A core roster unit for 6 factions, each able to raise it anywhere they hold the right building:
+A core roster unit for 5 factions, each able to raise it anywhere they hold the right building:
 
-[Aorsi](/Tarnholm/ris-wiki/wiki/factions-aorsi) · [Iazyges](/Tarnholm/ris-wiki/wiki/factions-iazyges) · [Rhoxolani](/Tarnholm/ris-wiki/wiki/factions-rhoxolani) · [Royal Sarmatians](/Tarnholm/ris-wiki/wiki/factions-royal_sarmatians) · [Royal Scythians](/Tarnholm/ris-wiki/wiki/factions-royal_scythians) · [Siraces](/Tarnholm/ris-wiki/wiki/factions-siraces)
+[Aorsi](/Tarnholm/ris-wiki/wiki/factions-aorsi) · [Iazyges](/Tarnholm/ris-wiki/wiki/factions-iazyges) · [Rhoxolani](/Tarnholm/ris-wiki/wiki/factions-rhoxolani) · [Royal Sarmatians](/Tarnholm/ris-wiki/wiki/factions-royal_sarmatians) · [Siraces](/Tarnholm/ris-wiki/wiki/factions-siraces)
 
 <details>
 <summary>Exactly what a settlement must have, route by route (2)</summary>

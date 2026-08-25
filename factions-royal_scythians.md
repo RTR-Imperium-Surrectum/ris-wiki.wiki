@@ -10,7 +10,7 @@
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/royal_scythians.png" alt="Royal Scythians" width="120" height="120" style="vertical-align:middle">
 
-**[Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/scythian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Scythian](/Tarnholm/ris-wiki/wiki/religions-scythian) · **4** settlements · capital **Skythopolis** · **7,900** people · **2** characters · **12** faction units · **436** regional
+**[Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/scythian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Scythian](/Tarnholm/ris-wiki/wiki/religions-scythian) · **4** settlements · capital **Skythopolis** · **11,100** people · **2** characters · **11** faction units · **436** regional
 
 </div>
 
@@ -22,25 +22,25 @@
 
 ## Starting settlements
 
-Royal Scythians begins with **4 settlements** and **7,900** people.
+Royal Scythians begins with **4 settlements** and **11,100** people.
 
 | Settlement | Region | Size | Population | Already built |
 |---|---|---|---:|---|
-| [Skythopolis](/Tarnholm/ris-wiki/wiki/settlements-Skythopolis) **(capital)** | [Basilike Skythia](/Tarnholm/ris-wiki/wiki/regions-Basilike_Skythia) | large town | 4,200 | 11 buildings |
-| [Skython Taphai](/Tarnholm/ris-wiki/wiki/settlements-Skython_Taphai) | [Nomadike Skythia](/Tarnholm/ris-wiki/wiki/regions-Nomadike_Skythia) | town | 800 | 3 buildings |
-| [Basilikon Skython Taphai](/Tarnholm/ris-wiki/wiki/settlements-Basilikon_Skython_Taphai) | [Notia Basilike Skythia](/Tarnholm/ris-wiki/wiki/regions-Notia_Basilike_Skythia) | town | 1,800 | 4 buildings |
-| [Skythike Palaiopolis](/Tarnholm/ris-wiki/wiki/settlements-Skythike_Palaiopolis) | [Megale Chersonesos](/Tarnholm/ris-wiki/wiki/regions-Megale_Chersonesos) | town | 1,100 | 5 buildings |
+| [Skythopolis](/Tarnholm/ris-wiki/wiki/settlements-Skythopolis) **(capital)** | [Basilike Skythia](/Tarnholm/ris-wiki/wiki/regions-Basilike_Skythia) | large town | 3,900 | 11 buildings |
+| [Skython Taphai](/Tarnholm/ris-wiki/wiki/settlements-Skython_Taphai) | [Nomadike Skythia](/Tarnholm/ris-wiki/wiki/regions-Nomadike_Skythia) | town | 2,000 | 5 buildings |
+| [Basilikon Skython Taphai](/Tarnholm/ris-wiki/wiki/settlements-Basilikon_Skython_Taphai) | [Notia Basilike Skythia](/Tarnholm/ris-wiki/wiki/regions-Notia_Basilike_Skythia) | town | 2,400 | 7 buildings |
+| [Skythike Palaiopolis](/Tarnholm/ris-wiki/wiki/settlements-Skythike_Palaiopolis) | [Megale Chersonesos](/Tarnholm/ris-wiki/wiki/regions-Megale_Chersonesos) | town | 2,800 | 7 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Skythopolis](/Tarnholm/ris-wiki/wiki/settlements-Skythopolis), in [Basilike Skythia](/Tarnholm/ris-wiki/wiki/regions-Basilike_Skythia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Horse Trainer (Rural)](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Water Covenants (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-nomadic_pastoralism), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Skythopolis](/Tarnholm/ris-wiki/wiki/settlements-Skythopolis), in [Basilike Skythia](/Tarnholm/ris-wiki/wiki/regions-Basilike_Skythia)** — [Small Treasury](/Tarnholm/ris-wiki/wiki/buildings-capital_treasury), [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Water Covenants (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-nomadic_pastoralism), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Horse Trainer (Rural)](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer)
 
-**[Skython Taphai](/Tarnholm/ris-wiki/wiki/settlements-Skython_Taphai), in [Nomadike Skythia](/Tarnholm/ris-wiki/wiki/regions-Nomadike_Skythia)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region)
+**[Skython Taphai](/Tarnholm/ris-wiki/wiki/settlements-Skython_Taphai), in [Nomadike Skythia](/Tarnholm/ris-wiki/wiki/regions-Nomadike_Skythia)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Nomad Communal Herding (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-nomadic_pastoralism), [Horse Trainer (Rural)](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer)
 
-**[Basilikon Skython Taphai](/Tarnholm/ris-wiki/wiki/settlements-Basilikon_Skython_Taphai), in [Notia Basilike Skythia](/Tarnholm/ris-wiki/wiki/regions-Notia_Basilike_Skythia)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings)
+**[Basilikon Skython Taphai](/Tarnholm/ris-wiki/wiki/settlements-Basilikon_Skython_Taphai), in [Notia Basilike Skythia](/Tarnholm/ris-wiki/wiki/regions-Notia_Basilike_Skythia)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Nomad Communal Herding (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-nomadic_pastoralism), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Horse Trainer (Rural)](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer)
 
-**[Skythike Palaiopolis](/Tarnholm/ris-wiki/wiki/settlements-Skythike_Palaiopolis), in [Megale Chersonesos](/Tarnholm/ris-wiki/wiki/regions-Megale_Chersonesos)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Nomad Communal Herding (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-nomadic_pastoralism), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings)
+**[Skythike Palaiopolis](/Tarnholm/ris-wiki/wiki/settlements-Skythike_Palaiopolis), in [Megale Chersonesos](/Tarnholm/ris-wiki/wiki/regions-Megale_Chersonesos)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Nomad Communal Herding (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-nomadic_pastoralism), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Horse Trainer (Rural)](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer)
 
 </details>
 
@@ -54,24 +54,23 @@ Royal Scythians begins with **4 settlements** and **7,900** people.
 
 ## Units you can recruit
 
-448 unit types are available to Royal Scythians: 12 faction units and 436 regional. The requirement column is what the mod states for the easiest route to that unit.
+447 unit types are available to Royal Scythians: 11 faction units and 436 regional. The requirement column is what the mod states for the easiest route to that unit.
 
 ### Faction units
 
 | Unit | Requires |
 |---|---|
-| [Armoured Sarmatian General](/Tarnholm/ris-wiki/wiki/units-armoured_sarmatian_general) | Tier 2 Military Industrial Complex |
 | [Ballistas](/Tarnholm/ris-wiki/wiki/units-ballistas) | Government Building · not [Small School (Civic)](/Tarnholm/ris-wiki/wiki/buildings-academic) |
 | [Large Lithoboloi](/Tarnholm/ris-wiki/wiki/units-large_lithoboloi) | Government Building · not [Small School (Civic)](/Tarnholm/ris-wiki/wiki/buildings-academic) |
 | [Lithoboloi](/Tarnholm/ris-wiki/wiki/units-lithoboloi) | Government Building · not [Small School (Civic)](/Tarnholm/ris-wiki/wiki/buildings-academic) |
-| [Sarmatian Cataphracts](/Tarnholm/ris-wiki/wiki/units-roxolanian_nobles) | Tier 2 Military Industrial Complex |
 | [Steppe Archers](/Tarnholm/ris-wiki/wiki/units-sarmatian_archers) | Garrison Building or Tier 1 Military Industrial Complex |
-| [Sarmatian Chosen Archers](/Tarnholm/ris-wiki/wiki/units-sarmatian_chosen_archers) | Tier 2 Military Industrial Complex |
-| [Sarmatian Horse Archers](/Tarnholm/ris-wiki/wiki/units-sarmatian_horse_archers) | Garrison Building or Tier 1 Military Industrial Complex |
+| [Scythian Archers](/Tarnholm/ris-wiki/wiki/units-scythian_archers) | Tier 2 Military Industrial Complex |
 | [Steppe Axemen](/Tarnholm/ris-wiki/wiki/units-scythian_axemen) | Garrison Building or Tier 1 Military Industrial Complex |
+| [Scythian General](/Tarnholm/ris-wiki/wiki/units-scythian_general) | Tier 2 Military Industrial Complex |
+| [Scythian Horse Archers](/Tarnholm/ris-wiki/wiki/units-scythian_horse_archers) | Garrison Building or Tier 1 Military Industrial Complex |
 | [Steppe Cavalry](/Tarnholm/ris-wiki/wiki/units-scythian_medium_cavalry) | Tier 2 Military Industrial Complex |
-| [Sarmatian Noble Cavalry](/Tarnholm/ris-wiki/wiki/units-scythian_noble_archers) | Tier 2 Military Industrial Complex |
-| [Siracenian Cavalry](/Tarnholm/ris-wiki/wiki/units-siracenian_noble_archers) | Tier 2 Military Industrial Complex |
+| [Scythian Noble Cavalry](/Tarnholm/ris-wiki/wiki/units-scythian_royal_cavalry) | Tier 2 Military Industrial Complex |
+| [Scythian Royal Infantry](/Tarnholm/ris-wiki/wiki/units-scythian_royal_infantry) | Tier 2 Military Industrial Complex |
 
 ### Regional units (AOR)
 

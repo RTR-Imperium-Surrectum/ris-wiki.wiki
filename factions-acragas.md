@@ -10,7 +10,7 @@
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/acragas.png" alt="Acragas" width="120" height="120" style="vertical-align:middle">
 
-**[Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/dorian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Dorian](/Tarnholm/ris-wiki/wiki/religions-dorian) · **1** settlement · capital **Acragas** · **3,000** people · **3** characters · **13** faction units · **431** regional
+**[Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/dorian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Dorian](/Tarnholm/ris-wiki/wiki/religions-dorian) · **1** settlement · capital **Acragas** · **5,200** people · **3** characters · **13** faction units · **431** regional
 
 </div>
 
@@ -28,16 +28,16 @@
 
 ## Starting settlements
 
-Acragas begins with **1 settlement** and **3,000** people.
+Acragas begins with **1 settlement** and **5,200** people.
 
 | Settlement | Region | Size | Population | Already built |
 |---|---|---|---:|---|
-| [Acragas](/Tarnholm/ris-wiki/wiki/settlements-Acragas) **(capital)** | [Akragas](/Tarnholm/ris-wiki/wiki/regions-Akragas) | city | 3,000 | 15 buildings |
+| [Acragas](/Tarnholm/ris-wiki/wiki/settlements-Acragas) **(capital)** | [Akragas](/Tarnholm/ris-wiki/wiki/regions-Akragas) | city | 5,200 | 15 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Acragas](/Tarnholm/ris-wiki/wiki/settlements-Acragas), in [Akragas](/Tarnholm/ris-wiki/wiki/regions-Akragas)** — [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Small Stone Wall](/Tarnholm/ris-wiki/wiki/buildings-defenses), [Grain Silos (Food trade)](/Tarnholm/ris-wiki/wiki/buildings-food_storage), Homeland, [Milling District (Urban)](/Tarnholm/ris-wiki/wiki/buildings-grain_industry), [Sewers (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Paved Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Horse Breeder (Rural)](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer), [Basin Irrigation (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shipwright](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Sulphur Mine (Industry)](/Tarnholm/ris-wiki/wiki/buildings-sulphur_industry), [Temple](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Acragas](/Tarnholm/ris-wiki/wiki/settlements-Acragas), in [Akragas](/Tarnholm/ris-wiki/wiki/regions-Akragas)** — [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Small Stone Wall](/Tarnholm/ris-wiki/wiki/buildings-defenses), [Grain Silos (Food trade)](/Tarnholm/ris-wiki/wiki/buildings-food_storage), Homeland, [Sewers (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Paved Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Basin Irrigation (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shipwright](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Temple](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Sulphur Mine (Industry)](/Tarnholm/ris-wiki/wiki/buildings-sulphur_industry), [Milling District (Urban)](/Tarnholm/ris-wiki/wiki/buildings-grain_industry), [Horse Breeder (Rural)](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer)
 
 </details>
 

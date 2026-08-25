@@ -10,7 +10,7 @@
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/catuvellauni.png" alt="Catuvellauni" width="120" height="120" style="vertical-align:middle">
 
-**[Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) · **3** settlements · capital **Catuvellaunium** · **4,000** people · **2** characters · **13** faction units · **435** regional
+**[Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) · **3** settlements · capital **Catuvellaunium** · **5,900** people · **2** characters · **13** faction units · **435** regional
 
 </div>
 
@@ -22,20 +22,20 @@
 
 ## Starting settlements
 
-Catuvellauni begins with **3 settlements** and **4,000** people.
+Catuvellauni begins with **3 settlements** and **5,900** people.
 
 | Settlement | Region | Size | Population | Already built |
 |---|---|---|---:|---|
-| [Catuvellaunium](/Tarnholm/ris-wiki/wiki/settlements-Catuvellaunium) **(capital)** | [Catuvellaunia](/Tarnholm/ris-wiki/wiki/regions-Catuvellaunia) | large town | 1,000 | 11 buildings |
-| [Castrum Catuvellaunorum](/Tarnholm/ris-wiki/wiki/settlements-Castrum_Catuvellaunorum) | [Catuvellaunia Occidentalis](/Tarnholm/ris-wiki/wiki/regions-Catuvellaunia_Occidentalis) | town | 1,500 | 3 buildings |
-| [Oppidum Catuvellaunorum](/Tarnholm/ris-wiki/wiki/settlements-Oppidum_Catuvellaunorum) | [Catuvellaunia Orientalis](/Tarnholm/ris-wiki/wiki/regions-Catuvellaunia_Orientalis) | town | 1,500 | 3 buildings |
+| [Catuvellaunium](/Tarnholm/ris-wiki/wiki/settlements-Catuvellaunium) **(capital)** | [Catuvellaunia](/Tarnholm/ris-wiki/wiki/regions-Catuvellaunia) | large town | 2,100 | 12 buildings |
+| [Castrum Catuvellaunorum](/Tarnholm/ris-wiki/wiki/settlements-Castrum_Catuvellaunorum) | [Catuvellaunia Occidentalis](/Tarnholm/ris-wiki/wiki/regions-Catuvellaunia_Occidentalis) | town | 1,800 | 4 buildings |
+| [Oppidum Catuvellaunorum](/Tarnholm/ris-wiki/wiki/settlements-Oppidum_Catuvellaunorum) | [Catuvellaunia Orientalis](/Tarnholm/ris-wiki/wiki/regions-Catuvellaunia_Orientalis) | town | 2,000 | 3 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Catuvellaunium](/Tarnholm/ris-wiki/wiki/settlements-Catuvellaunium), in [Catuvellaunia](/Tarnholm/ris-wiki/wiki/regions-Catuvellaunia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), [Small Granary (Food trade)](/Tarnholm/ris-wiki/wiki/buildings-food_storage), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Horse Trainer (Rural)](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Catuvellaunium](/Tarnholm/ris-wiki/wiki/settlements-Catuvellaunium), in [Catuvellaunia](/Tarnholm/ris-wiki/wiki/regions-Catuvellaunia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), [Small Granary (Food trade)](/Tarnholm/ris-wiki/wiki/buildings-food_storage), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Enclosures (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-sedentary_animal_husbandry), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Horse Trainer (Rural)](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer)
 
-**[Castrum Catuvellaunorum](/Tarnholm/ris-wiki/wiki/settlements-Castrum_Catuvellaunorum), in [Catuvellaunia Occidentalis](/Tarnholm/ris-wiki/wiki/regions-Catuvellaunia_Occidentalis)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region)
+**[Castrum Catuvellaunorum](/Tarnholm/ris-wiki/wiki/settlements-Castrum_Catuvellaunorum), in [Catuvellaunia Occidentalis](/Tarnholm/ris-wiki/wiki/regions-Catuvellaunia_Occidentalis)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Hunting Grounds (Rural)](/Tarnholm/ris-wiki/wiki/buildings-hunters)
 
 **[Oppidum Catuvellaunorum](/Tarnholm/ris-wiki/wiki/settlements-Oppidum_Catuvellaunorum), in [Catuvellaunia Orientalis](/Tarnholm/ris-wiki/wiki/regions-Catuvellaunia_Orientalis)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region)
 

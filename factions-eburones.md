@@ -10,7 +10,7 @@
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/eburones.png" alt="Eburones" width="120" height="120" style="vertical-align:middle">
 
-**[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) · **2** settlements · capital **Eburonium** · **2,760** people · **2** characters · **20** faction units · **428** regional
+**[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) · **2** settlements · capital **Eburonium** · **4,100** people · **2** characters · **20** faction units · **428** regional
 
 </div>
 
@@ -22,19 +22,19 @@
 
 ## Starting settlements
 
-Eburones begins with **2 settlements** and **2,760** people.
+Eburones begins with **2 settlements** and **4,100** people.
 
 | Settlement | Region | Size | Population | Already built |
 |---|---|---|---:|---|
-| [Eburonium](/Tarnholm/ris-wiki/wiki/settlements-Eburonium) **(capital)** | [Eburonia](/Tarnholm/ris-wiki/wiki/regions-Eburonia) | large town | 1,380 | 10 buildings |
-| [Oppidum Eburonum](/Tarnholm/ris-wiki/wiki/settlements-Oppidum_Eburonum) | [Eburonia Orientalis](/Tarnholm/ris-wiki/wiki/regions-Eburonia_Orientalis) | town | 1,380 | 3 buildings |
+| [Eburonium](/Tarnholm/ris-wiki/wiki/settlements-Eburonium) **(capital)** | [Eburonia](/Tarnholm/ris-wiki/wiki/regions-Eburonia) | large town | 2,000 | 10 buildings |
+| [Oppidum Eburonum](/Tarnholm/ris-wiki/wiki/settlements-Oppidum_Eburonum) | [Eburonia Orientalis](/Tarnholm/ris-wiki/wiki/regions-Eburonia_Orientalis) | town | 2,100 | 4 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
 **[Eburonium](/Tarnholm/ris-wiki/wiki/settlements-Eburonium), in [Eburonia](/Tarnholm/ris-wiki/wiki/regions-Eburonia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Slash and Burn (Crops)](/Tarnholm/ris-wiki/wiki/buildings-shifting_cultivation), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
 
-**[Oppidum Eburonum](/Tarnholm/ris-wiki/wiki/settlements-Oppidum_Eburonum), in [Eburonia Orientalis](/Tarnholm/ris-wiki/wiki/regions-Eburonia_Orientalis)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region)
+**[Oppidum Eburonum](/Tarnholm/ris-wiki/wiki/settlements-Oppidum_Eburonum), in [Eburonia Orientalis](/Tarnholm/ris-wiki/wiki/regions-Eburonia_Orientalis)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Lumber Camp (Rural)](/Tarnholm/ris-wiki/wiki/buildings-timber_industry)
 
 </details>
 

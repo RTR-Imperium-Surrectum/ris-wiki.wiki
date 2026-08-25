@@ -10,7 +10,7 @@
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/ardiaei.png" alt="Ardiaei" width="120" height="120" style="vertical-align:middle">
 
-**[Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/illyrian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Illyrian](/Tarnholm/ris-wiki/wiki/religions-illyrian) · **2** settlements · capital **Rhizon** · **3,900** people · **5** characters · **15** faction units · **432** regional
+**[Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/illyrian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Illyrian](/Tarnholm/ris-wiki/wiki/religions-illyrian) · **2** settlements · capital **Rhizon** · **5,200** people · **5** characters · **15** faction units · **432** regional
 
 </div>
 
@@ -32,17 +32,17 @@
 
 ## Starting settlements
 
-Ardiaei begins with **2 settlements** and **3,900** people.
+Ardiaei begins with **2 settlements** and **5,200** people.
 
 | Settlement | Region | Size | Population | Already built |
 |---|---|---|---:|---|
-| [Rhizon](/Tarnholm/ris-wiki/wiki/settlements-Rhizon) **(capital)** | [Ardiaia](/Tarnholm/ris-wiki/wiki/regions-Ardiaia) | large town | 2,700 | 13 buildings |
-| [Narenson Teichos](/Tarnholm/ris-wiki/wiki/settlements-Narenson_Teichos) | [Narensia](/Tarnholm/ris-wiki/wiki/regions-Narensia) | town | 1,200 | 3 buildings |
+| [Rhizon](/Tarnholm/ris-wiki/wiki/settlements-Rhizon) **(capital)** | [Ardiaia](/Tarnholm/ris-wiki/wiki/regions-Ardiaia) | large town | 3,300 | 12 buildings |
+| [Narenson Teichos](/Tarnholm/ris-wiki/wiki/settlements-Narenson_Teichos) | [Narensia](/Tarnholm/ris-wiki/wiki/regions-Narensia) | town | 1,900 | 3 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Rhizon](/Tarnholm/ris-wiki/wiki/settlements-Rhizon), in [Ardiaia](/Tarnholm/ris-wiki/wiki/regions-Ardiaia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Slope Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Lumber Camp (Rural)](/Tarnholm/ris-wiki/wiki/buildings-timber_industry), [Saltworks (Industry)](/Tarnholm/ris-wiki/wiki/buildings-salt_production), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Rhizon](/Tarnholm/ris-wiki/wiki/settlements-Rhizon), in [Ardiaia](/Tarnholm/ris-wiki/wiki/regions-Ardiaia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Slope Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Saltworks (Industry)](/Tarnholm/ris-wiki/wiki/buildings-salt_production), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Lumber Camp (Rural)](/Tarnholm/ris-wiki/wiki/buildings-timber_industry)
 
 **[Narenson Teichos](/Tarnholm/ris-wiki/wiki/settlements-Narenson_Teichos), in [Narensia](/Tarnholm/ris-wiki/wiki/regions-Narensia)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region)
 

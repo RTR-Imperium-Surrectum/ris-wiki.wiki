@@ -106,7 +106,7 @@ The mod calls this good `gemstones` internally; that is the word the conditions 
 | [Saevatia-Laiancia](/Tarnholm/ris-wiki/wiki/regions-Saevatia-Laiancia) | 2 | Rebels |
 | [Sakaraulia](/Tarnholm/ris-wiki/wiki/regions-Sakaraulia) | 2 | [Saka](/Tarnholm/ris-wiki/wiki/factions-saka) |
 | [Sanaraia](/Tarnholm/ris-wiki/wiki/regions-Sanaraia) | 2 | Rebels |
-| [Ssirwakh](/Tarnholm/ris-wiki/wiki/regions-Ssirwakh) | 2 | [Saba](/Tarnholm/ris-wiki/wiki/factions-saba) |
+| [Swirwakh](/Tarnholm/ris-wiki/wiki/regions-Swirwakh) | 2 | [Saba](/Tarnholm/ris-wiki/wiki/factions-saba) |
 | [Syromedia](/Tarnholm/ris-wiki/wiki/regions-Syromedia) | 2 | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) |
 | [Achasa](/Tarnholm/ris-wiki/wiki/regions-Achasa) | 1 | Rebels |
 | [Agathyrsia](/Tarnholm/ris-wiki/wiki/regions-Agathyrsia) | 1 | Rebels |

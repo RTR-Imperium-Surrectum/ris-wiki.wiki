@@ -15,12 +15,12 @@
 | Weapon | spear | |
 | Armour | 1 | `█·········` 0% |
 | Defence skill | 15 | `██········` 24% |
-| Shield | 5 | `██████····` 57% |
-| Morale | 7 | `█·········` 12% |
+| Shield | 5 | `██████····` 58% |
+| Morale | 7 | `█·········` 11% |
 | Discipline | impetuous | |
 | Training | untrained | |
-| Recruitment cost | 1,537 dn | `██········` 19% |
-| Upkeep per turn | 563 dn | `███·······` 31% |
+| Recruitment cost | 1,537 dn | `██········` 21% |
+| Upkeep per turn | 563 dn | `███·······` 32% |
 | Turns to recruit | 2 |  |
 
 
@@ -38,9 +38,9 @@ puts into words is left as the file writes it rather than given a meaning it nev
 
 ## Who can recruit it
 
-A core roster unit for 40 factions, each able to raise it anywhere they hold the right building:
+A core roster unit for 39 factions, each able to raise it anywhere they hold the right building:
 
-[Aedui](/Tarnholm/ris-wiki/wiki/factions-aedui) · [Allobroges](/Tarnholm/ris-wiki/wiki/factions-allobroges) · [Ambrones](/Tarnholm/ris-wiki/wiki/factions-ambrones) · [Anartes](/Tarnholm/ris-wiki/wiki/factions-anartes) · [Apuani](/Tarnholm/ris-wiki/wiki/factions-apuani) · [Arverni](/Tarnholm/ris-wiki/wiki/factions-arverni) · [Aulerci](/Tarnholm/ris-wiki/wiki/factions-aulerci) · [Belgae](/Tarnholm/ris-wiki/wiki/factions-belgae) · [Bituriges](/Tarnholm/ris-wiki/wiki/factions-bituriges) · [Boii](/Tarnholm/ris-wiki/wiki/factions-boii) · [Breuni](/Tarnholm/ris-wiki/wiki/factions-breuni) · [Cadurci](/Tarnholm/ris-wiki/wiki/factions-cadurci) · [Cenomani](/Tarnholm/ris-wiki/wiki/factions-cenomani) · [Cisalpine Boii](/Tarnholm/ris-wiki/wiki/factions-cisalpine_boii) · [Corsi](/Tarnholm/ris-wiki/wiki/factions-corsi) · [Eburones](/Tarnholm/ris-wiki/wiki/factions-eburones) · [Eravisci](/Tarnholm/ris-wiki/wiki/factions-eravisci) · [Frisii](/Tarnholm/ris-wiki/wiki/factions-frisii) · [Helvetii](/Tarnholm/ris-wiki/wiki/factions-helvetii) · [Ingauni](/Tarnholm/ris-wiki/wiki/factions-ingauni) · [Insubres](/Tarnholm/ris-wiki/wiki/factions-insubres) · [Nervii](/Tarnholm/ris-wiki/wiki/factions-nervii) · [Norici](/Tarnholm/ris-wiki/wiki/factions-norici) · [Osismii](/Tarnholm/ris-wiki/wiki/factions-osismii) · [Salassi](/Tarnholm/ris-wiki/wiki/factions-salassi) · [Salluvii](/Tarnholm/ris-wiki/wiki/factions-salluvii) · [Senones](/Tarnholm/ris-wiki/wiki/factions-senones) · [Sequani](/Tarnholm/ris-wiki/wiki/factions-sequani) · [Sotiates](/Tarnholm/ris-wiki/wiki/factions-sotiates) · [Taurisci](/Tarnholm/ris-wiki/wiki/factions-taurisci) · [Tencteri](/Tarnholm/ris-wiki/wiki/factions-tencteri) · [Teurisci](/Tarnholm/ris-wiki/wiki/factions-teurisci) · [Treveri](/Tarnholm/ris-wiki/wiki/factions-treveri) · [Ubii](/Tarnholm/ris-wiki/wiki/factions-ubii) · [Usipetes](/Tarnholm/ris-wiki/wiki/factions-usipetes) · [Veneti](/Tarnholm/ris-wiki/wiki/factions-veneti) · [Veneti (Gauls)](/Tarnholm/ris-wiki/wiki/factions-veneti_gallia) · [Vindelici](/Tarnholm/ris-wiki/wiki/factions-vindelici) · [Volcae](/Tarnholm/ris-wiki/wiki/factions-volcae) · [Volcae (Gaul)](/Tarnholm/ris-wiki/wiki/factions-volcae_gallia)
+[Aedui](/Tarnholm/ris-wiki/wiki/factions-aedui) · [Allobroges](/Tarnholm/ris-wiki/wiki/factions-allobroges) · [Ambrones](/Tarnholm/ris-wiki/wiki/factions-ambrones) · [Anartes](/Tarnholm/ris-wiki/wiki/factions-anartes) · [Apuani](/Tarnholm/ris-wiki/wiki/factions-apuani) · [Arverni](/Tarnholm/ris-wiki/wiki/factions-arverni) · [Aulerci](/Tarnholm/ris-wiki/wiki/factions-aulerci) · [Belgae](/Tarnholm/ris-wiki/wiki/factions-belgae) · [Bituriges](/Tarnholm/ris-wiki/wiki/factions-bituriges) · [Boii](/Tarnholm/ris-wiki/wiki/factions-boii) · [Breuni](/Tarnholm/ris-wiki/wiki/factions-breuni) · [Cadurci](/Tarnholm/ris-wiki/wiki/factions-cadurci) · [Cenomani](/Tarnholm/ris-wiki/wiki/factions-cenomani) · [Cisalpine Boii](/Tarnholm/ris-wiki/wiki/factions-cisalpine_boii) · [Corsi](/Tarnholm/ris-wiki/wiki/factions-corsi) · [Eburones](/Tarnholm/ris-wiki/wiki/factions-eburones) · [Eravisci](/Tarnholm/ris-wiki/wiki/factions-eravisci) · [Helvetii](/Tarnholm/ris-wiki/wiki/factions-helvetii) · [Ingauni](/Tarnholm/ris-wiki/wiki/factions-ingauni) · [Insubres](/Tarnholm/ris-wiki/wiki/factions-insubres) · [Nervii](/Tarnholm/ris-wiki/wiki/factions-nervii) · [Norici](/Tarnholm/ris-wiki/wiki/factions-norici) · [Osismii](/Tarnholm/ris-wiki/wiki/factions-osismii) · [Salassi](/Tarnholm/ris-wiki/wiki/factions-salassi) · [Salluvii](/Tarnholm/ris-wiki/wiki/factions-salluvii) · [Senones](/Tarnholm/ris-wiki/wiki/factions-senones) · [Sequani](/Tarnholm/ris-wiki/wiki/factions-sequani) · [Sotiates](/Tarnholm/ris-wiki/wiki/factions-sotiates) · [Taurisci](/Tarnholm/ris-wiki/wiki/factions-taurisci) · [Tencteri](/Tarnholm/ris-wiki/wiki/factions-tencteri) · [Teurisci](/Tarnholm/ris-wiki/wiki/factions-teurisci) · [Treveri](/Tarnholm/ris-wiki/wiki/factions-treveri) · [Ubii](/Tarnholm/ris-wiki/wiki/factions-ubii) · [Usipetes](/Tarnholm/ris-wiki/wiki/factions-usipetes) · [Veneti](/Tarnholm/ris-wiki/wiki/factions-veneti) · [Veneti (Gauls)](/Tarnholm/ris-wiki/wiki/factions-veneti_gallia) · [Vindelici](/Tarnholm/ris-wiki/wiki/factions-vindelici) · [Volcae](/Tarnholm/ris-wiki/wiki/factions-volcae) · [Volcae (Gaul)](/Tarnholm/ris-wiki/wiki/factions-volcae_gallia)
 
 Any faction holding one of the provinces below can field it.
 
@@ -60,7 +60,7 @@ Any faction holding one of the provinces below can field it.
 
 | Zone | Provinces |
 |---|---:|
-| [Gallic](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#gallic) | 171 |
+| [Gallic](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#gallic) | 170 |
 
 ## Description
 

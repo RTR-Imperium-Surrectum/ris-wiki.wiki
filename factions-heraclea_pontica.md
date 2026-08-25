@@ -10,7 +10,7 @@
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/heraclea_pontica.png" alt="Heraclea Pontica" width="120" height="120" style="vertical-align:middle">
 
-**[Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/dorian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Dorian](/Tarnholm/ris-wiki/wiki/religions-dorian) · **3** settlements · capital **Herakleia-Pontos** · **8,600** people · **4** characters · **16** faction units · **428** regional
+**[Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/dorian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Dorian](/Tarnholm/ris-wiki/wiki/religions-dorian) · **3** settlements · capital **Herakleia-Pontos** · **10,700** people · **4** characters · **16** faction units · **428** regional
 
 </div>
 
@@ -22,22 +22,22 @@
 
 ## Starting settlements
 
-Heraclea Pontica begins with **3 settlements** and **8,600** people.
+Heraclea Pontica begins with **3 settlements** and **10,700** people.
 
 | Settlement | Region | Size | Population | Already built |
 |---|---|---|---:|---|
-| [Herakleia-Pontos](/Tarnholm/ris-wiki/wiki/settlements-Herakleia-Pontos) **(capital)** | [Hellenike Mariandynia](/Tarnholm/ris-wiki/wiki/regions-Hellenike_Mariandynia) | city | 4,500 | 12 buildings |
-| [Kieros](/Tarnholm/ris-wiki/wiki/settlements-Kieros) | [Hypios](/Tarnholm/ris-wiki/wiki/regions-Hypios) | town | 1,800 | 3 buildings |
-| [Tieion](/Tarnholm/ris-wiki/wiki/settlements-Tieion) | [Kaukonia](/Tarnholm/ris-wiki/wiki/regions-Kaukonia) | large town | 2,300 | 9 buildings |
+| [Herakleia-Pontos](/Tarnholm/ris-wiki/wiki/settlements-Herakleia-Pontos) **(capital)** | [Hellenike Mariandynia](/Tarnholm/ris-wiki/wiki/regions-Hellenike_Mariandynia) | city | 6,200 | 12 buildings |
+| [Kieros](/Tarnholm/ris-wiki/wiki/settlements-Kieros) | [Hypios](/Tarnholm/ris-wiki/wiki/regions-Hypios) | town | 2,000 | 3 buildings |
+| [Tieion](/Tarnholm/ris-wiki/wiki/settlements-Tieion) | [Kaukonia](/Tarnholm/ris-wiki/wiki/regions-Kaukonia) | large town | 2,500 | 10 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Herakleia-Pontos](/Tarnholm/ris-wiki/wiki/settlements-Herakleia-Pontos), in [Hellenike Mariandynia](/Tarnholm/ris-wiki/wiki/regions-Hellenike_Mariandynia)** — [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Small Stone Wall](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shipwright](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Contour Furrows (Crops)](/Tarnholm/ris-wiki/wiki/buildings-rainfed_farming), [Fish Salter (Urban)](/Tarnholm/ris-wiki/wiki/buildings-salted_fish), [Vineyard (Rural)](/Tarnholm/ris-wiki/wiki/buildings-wine_industry), [Temple](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Herakleia-Pontos](/Tarnholm/ris-wiki/wiki/settlements-Herakleia-Pontos), in [Hellenike Mariandynia](/Tarnholm/ris-wiki/wiki/regions-Hellenike_Mariandynia)** — [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Small Stone Wall](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shipwright](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Contour Furrows (Crops)](/Tarnholm/ris-wiki/wiki/buildings-rainfed_farming), [Temple](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Salted Fish Market (Urban)](/Tarnholm/ris-wiki/wiki/buildings-salted_fish), [Vineyard (Rural)](/Tarnholm/ris-wiki/wiki/buildings-wine_industry)
 
 **[Kieros](/Tarnholm/ris-wiki/wiki/settlements-Kieros), in [Hypios](/Tarnholm/ris-wiki/wiki/regions-Hypios)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Indirect Rule, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region)
 
-**[Tieion](/Tarnholm/ris-wiki/wiki/settlements-Tieion), in [Kaukonia](/Tarnholm/ris-wiki/wiki/regions-Kaukonia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), [Local Garrisons](/Tarnholm/ris-wiki/wiki/buildings-garrison), Indirect Rule, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings)
+**[Tieion](/Tarnholm/ris-wiki/wiki/settlements-Tieion), in [Kaukonia](/Tarnholm/ris-wiki/wiki/regions-Kaukonia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), [Local Garrisons](/Tarnholm/ris-wiki/wiki/buildings-garrison), Indirect Rule, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Contour Furrows (Crops)](/Tarnholm/ris-wiki/wiki/buildings-rainfed_farming), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
 
 </details>
 

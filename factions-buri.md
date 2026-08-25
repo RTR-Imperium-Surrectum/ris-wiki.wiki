@@ -10,7 +10,7 @@
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/buri.png" alt="Buri" width="120" height="120" style="vertical-align:middle">
 
-**[Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/thracian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Thracian](/Tarnholm/ris-wiki/wiki/religions-thracian) · **2** settlements · capital **Buridava** · **7,000** people · **2** characters · **14** faction units · **431** regional
+**[Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/thracian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Thracian](/Tarnholm/ris-wiki/wiki/religions-thracian) · **2** settlements · capital **Buridava** · **7,500** people · **2** characters · **14** faction units · **431** regional
 
 </div>
 
@@ -22,17 +22,17 @@
 
 ## Starting settlements
 
-Buri begins with **2 settlements** and **7,000** people.
+Buri begins with **2 settlements** and **7,500** people.
 
 | Settlement | Region | Size | Population | Already built |
 |---|---|---|---:|---|
-| [Buridava](/Tarnholm/ris-wiki/wiki/settlements-Buridava) **(capital)** | [Buridavensia](/Tarnholm/ris-wiki/wiki/regions-Buridavensia) | city | 5,500 | 12 buildings |
-| [Arcinna](/Tarnholm/ris-wiki/wiki/settlements-Arcinna) | [Buridavensia Meridionalis](/Tarnholm/ris-wiki/wiki/regions-Buridavensia_Meridionalis) | town | 1,500 | 3 buildings |
+| [Buridava](/Tarnholm/ris-wiki/wiki/settlements-Buridava) **(capital)** | [Buridavensia](/Tarnholm/ris-wiki/wiki/regions-Buridavensia) | city | 5,600 | 12 buildings |
+| [Arcinna](/Tarnholm/ris-wiki/wiki/settlements-Arcinna) | [Buridavensia Meridionalis](/Tarnholm/ris-wiki/wiki/regions-Buridavensia_Meridionalis) | town | 1,900 | 3 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Buridava](/Tarnholm/ris-wiki/wiki/settlements-Buridava), in [Buridavensia](/Tarnholm/ris-wiki/wiki/regions-Buridavensia)** — [Fruit Dryer (Rural)](/Tarnholm/ris-wiki/wiki/buildings-agroforestry), [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Small Stone Wall](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Sewers (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Highland Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Paved Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Salt Refiner (Industry)](/Tarnholm/ris-wiki/wiki/buildings-salt_production), [Temple](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Buridava](/Tarnholm/ris-wiki/wiki/settlements-Buridava), in [Buridavensia](/Tarnholm/ris-wiki/wiki/regions-Buridavensia)** — [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Small Stone Wall](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Sewers (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Highland Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Paved Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Temple](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Salt Refiner (Industry)](/Tarnholm/ris-wiki/wiki/buildings-salt_production), [Fruit Dryer (Rural)](/Tarnholm/ris-wiki/wiki/buildings-agroforestry)
 
 **[Arcinna](/Tarnholm/ris-wiki/wiki/settlements-Arcinna), in [Buridavensia Meridionalis](/Tarnholm/ris-wiki/wiki/regions-Buridavensia_Meridionalis)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region)
 

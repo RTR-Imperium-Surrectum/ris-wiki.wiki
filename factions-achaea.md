@@ -10,7 +10,7 @@
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/achaea.png" alt="Achaean League" width="120" height="120" style="vertical-align:middle">
 
-**[Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/dorian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Dorian](/Tarnholm/ris-wiki/wiki/religions-dorian) · **3** settlements · capital **Aigion** · **4,800** people · **4** characters · **21** faction units · **433** regional
+**[Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/dorian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Dorian](/Tarnholm/ris-wiki/wiki/religions-dorian) · **3** settlements · capital **Aigion** · **7,500** people · **4** characters · **21** faction units · **433** regional
 
 </div>
 
@@ -38,22 +38,22 @@
 
 ## Starting settlements
 
-Achaean League begins with **3 settlements** and **4,800** people.
+Achaean League begins with **3 settlements** and **7,500** people.
 
 | Settlement | Region | Size | Population | Already built |
 |---|---|---|---:|---|
-| [Aigion](/Tarnholm/ris-wiki/wiki/settlements-Aigion) **(capital)** | [Achaia](/Tarnholm/ris-wiki/wiki/regions-Achaia) | large town | 2,200 | 12 buildings |
-| [Dyme](/Tarnholm/ris-wiki/wiki/settlements-Dyme) | [Hesperos Achaia](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Achaia) | town | 1,300 | 4 buildings |
-| [Pellene](/Tarnholm/ris-wiki/wiki/settlements-Pellene) | [Anatolike Achaia](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Achaia) | town | 1,300 | 5 buildings |
+| [Aigion](/Tarnholm/ris-wiki/wiki/settlements-Aigion) **(capital)** | [Achaia](/Tarnholm/ris-wiki/wiki/regions-Achaia) | large town | 3,200 | 12 buildings |
+| [Dyme](/Tarnholm/ris-wiki/wiki/settlements-Dyme) | [Hesperos Achaia](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Achaia) | town | 2,100 | 5 buildings |
+| [Pellene](/Tarnholm/ris-wiki/wiki/settlements-Pellene) | [Anatolike Achaia](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Achaia) | town | 2,200 | 6 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Aigion](/Tarnholm/ris-wiki/wiki/settlements-Aigion), in [Achaia](/Tarnholm/ris-wiki/wiki/regions-Achaia)** — [Orchards (Rural)](/Tarnholm/ris-wiki/wiki/buildings-agroforestry), [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Slope Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Aigion](/Tarnholm/ris-wiki/wiki/settlements-Aigion), in [Achaia](/Tarnholm/ris-wiki/wiki/regions-Achaia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Slope Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Weavery (Urban)](/Tarnholm/ris-wiki/wiki/buildings-textiles_production), [Orchards (Rural)](/Tarnholm/ris-wiki/wiki/buildings-agroforestry)
 
-**[Dyme](/Tarnholm/ris-wiki/wiki/settlements-Dyme), in [Hesperos Achaia](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Achaia)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings)
+**[Dyme](/Tarnholm/ris-wiki/wiki/settlements-Dyme), in [Hesperos Achaia](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Achaia)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings)
 
-**[Pellene](/Tarnholm/ris-wiki/wiki/settlements-Pellene), in [Anatolike Achaia](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Achaia)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Slope Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings)
+**[Pellene](/Tarnholm/ris-wiki/wiki/settlements-Pellene), in [Anatolike Achaia](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Achaia)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Slope Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings)
 
 </details>
 

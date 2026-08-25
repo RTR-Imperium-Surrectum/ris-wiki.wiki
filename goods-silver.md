@@ -28,12 +28,12 @@ The mod calls this good `silver` internally; that is the word the conditions on 
 </details>
 
 - **Lets you build** — 6 building levels: [Jewellery Crafter (Industry)](/Tarnholm/ris-wiki/wiki/buildings-jewelry), [Artisan Jeweller (Industry)](/Tarnholm/ris-wiki/wiki/buildings-jewelry), [Jewellers Quarter (Industry)](/Tarnholm/ris-wiki/wiki/buildings-jewelry), [Jewellery Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-jewelry), [Mines (Industry)](/Tarnholm/ris-wiki/wiki/buildings-mines), [Deep Mining Complex (Industry)](/Tarnholm/ris-wiki/wiki/buildings-mines)
-- **Numeric effects where it is present** — trade income +1 to +2 (Jewellery Crafter (Industry)); trade income +3 to +4 (Artisan Jeweller (Industry)); trade income +4 to +5 (Jewellers Quarter (Industry)); trade income +5 to +7 (Jewellery Exports (Industry)); mine income +9 (Mines (Industry)); mine income +15 (Deep Mining Complex (Industry)); trade income +3 (Local Mint (Civic)); taxable income +14 (State Mint (Civic)); trade income +2 (State Mint (Civic)); taxable income +20 (Great Mint (Civic)); trade income +3 (Great Mint (Civic))
-- **Numeric effects it withholds** — these are granted only where it is absent: trade income +1 (Jewellery Crafter (Industry)); trade income +3 (Artisan Jeweller (Industry)); trade income +4 (Jewellers Quarter (Industry)); trade income +5 (Jewellery Exports (Industry)); mine income +6 (Mines (Industry)); mine income +10 (Deep Mining Complex (Industry)); taxable income +6 to +10 (Local Mint (Civic)); trade income +2 to +3 (Local Mint (Civic)); taxable income +10 to +14 (State Mint (Civic)); trade income +1 to +2 (State Mint (Civic)); taxable income +14 to +20 (Great Mint (Civic)); trade income +2 to +3 (Great Mint (Civic))
+- **Numeric effects where it is present** — trade income +1 to +2 (Jewellery Crafter (Industry)); trade income +3 to +4 (Artisan Jeweller (Industry)); trade income +4 to +5 (Jewellers Quarter (Industry)); trade income +5 to +7 (Jewellery Exports (Industry)); mine income -12 to +12 (Mines (Industry)); mine income -20 to +20 (Deep Mining Complex (Industry)); trade income +3 (Local Mint (Civic)); taxable income +14 (State Mint (Civic)); trade income +2 (State Mint (Civic)); taxable income +20 (Great Mint (Civic)); trade income +3 (Great Mint (Civic))
+- **Numeric effects it withholds** — these are granted only where it is absent: trade income +1 (Jewellery Crafter (Industry)); trade income +3 (Artisan Jeweller (Industry)); trade income +4 (Jewellers Quarter (Industry)); trade income +5 (Jewellery Exports (Industry)); mine income -9 to +9 (Mines (Industry)); mine income -15 to +15 (Deep Mining Complex (Industry)); taxable income +6 to +10 (Local Mint (Civic)); trade income +2 to +3 (Local Mint (Civic)); taxable income +10 to +14 (State Mint (Civic)); trade income +1 to +2 (State Mint (Civic)); taxable income +14 to +20 (Great Mint (Civic)); trade income +2 to +3 (Great Mint (Civic))
 
 ## Where it is found
 
-**89** markers on the map, 133 in total quantity, across **89** regions.
+**89** markers on the map, 131 in total quantity, across **89** regions.
 
 <details>
 <summary>Who holds those regions at the campaign start (36 factions)</summary>
@@ -108,7 +108,6 @@ The mod calls this good `silver` internally; that is the word the conditions on 
 | [Gabalia-Rutenia](/Tarnholm/ris-wiki/wiki/regions-Gabalia-Rutenia) | 2 | Rebels |
 | [Hesperos Sophene](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Sophene) | 2 | [Sophene](/Tarnholm/ris-wiki/wiki/factions-sophene) |
 | [Iaxartes](/Tarnholm/ris-wiki/wiki/regions-Iaxartes) | 2 | [Bactria](/Tarnholm/ris-wiki/wiki/factions-bactria) |
-| [Karmania](/Tarnholm/ris-wiki/wiki/regions-Karmania) | 2 | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) |
 | [Kossaia-Mardia](/Tarnholm/ris-wiki/wiki/regions-Kossaia-Mardia) | 2 | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) |
 | [Massylia Septentrionalis](/Tarnholm/ris-wiki/wiki/regions-Massylia_Septentrionalis) | 2 | Rebels |
 | [Mikra Armenia](/Tarnholm/ris-wiki/wiki/regions-Mikra_Armenia) | 2 | [Armenia Minor](/Tarnholm/ris-wiki/wiki/factions-armenia_minor) |
@@ -117,9 +116,8 @@ The mod calls this good `silver` internally; that is the word the conditions on 
 | [Osia](/Tarnholm/ris-wiki/wiki/regions-Osia) | 2 | Rebels |
 | [Paropamisadai](/Tarnholm/ris-wiki/wiki/regions-Paropamisadai) | 2 | [Indians](/Tarnholm/ris-wiki/wiki/factions-indians) |
 | [Predavensia](/Tarnholm/ris-wiki/wiki/regions-Predavensia) | 2 | Rebels |
-| [Ratiariai](/Tarnholm/ris-wiki/wiki/regions-Ratiariai) | 2 | Rebels |
 | [Sintike-Odomantike](/Tarnholm/ris-wiki/wiki/regions-Sintike-Odomantike) | 2 | [Antigonid Kingdom](/Tarnholm/ris-wiki/wiki/factions-antigonid) |
-| [Ssirwakh](/Tarnholm/ris-wiki/wiki/regions-Ssirwakh) | 2 | [Saba](/Tarnholm/ris-wiki/wiki/factions-saba) |
+| [Swirwakh](/Tarnholm/ris-wiki/wiki/regions-Swirwakh) | 2 | [Saba](/Tarnholm/ris-wiki/wiki/factions-saba) |
 | [Tyanitis](/Tarnholm/ris-wiki/wiki/regions-Tyanitis) | 2 | [Cappadocia](/Tarnholm/ris-wiki/wiki/factions-cappadocia) |
 | [Albania](/Tarnholm/ris-wiki/wiki/regions-Albania) | 1 | [Albanians](/Tarnholm/ris-wiki/wiki/factions-albanians) |
 | [Allobrogia](/Tarnholm/ris-wiki/wiki/regions-Allobrogia) | 1 | [Allobroges](/Tarnholm/ris-wiki/wiki/factions-allobroges) |
@@ -143,6 +141,7 @@ The mod calls this good `silver` internally; that is the word the conditions on 
 | [Hesperos Ariane](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Ariane) | 1 | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) |
 | [Hesperos Skordiskia](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Skordiskia) | 1 | [Scordisci](/Tarnholm/ris-wiki/wiki/factions-scordisci) |
 | [Hieratikos Pontos](/Tarnholm/ris-wiki/wiki/regions-Hieratikos_Pontos) | 1 | [Pontus](/Tarnholm/ris-wiki/wiki/factions-pontus) |
+| [Karmania](/Tarnholm/ris-wiki/wiki/regions-Karmania) | 1 | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) |
 | [Kataonia](/Tarnholm/ris-wiki/wiki/regions-Kataonia) | 1 | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) |
 | [Kerketaia](/Tarnholm/ris-wiki/wiki/regions-Kerketaia) | 1 | Rebels |
 | [Kilikia](/Tarnholm/ris-wiki/wiki/regions-Kilikia) | 1 | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) |
@@ -157,6 +156,7 @@ The mod calls this good `silver` internally; that is the word the conditions on 
 | [Ordovicia Meridionalis](/Tarnholm/ris-wiki/wiki/regions-Ordovicia_Meridionalis) | 1 | [Ordovices](/Tarnholm/ris-wiki/wiki/factions-ordovices) |
 | [Osismia](/Tarnholm/ris-wiki/wiki/regions-Osismia) | 1 | [Osismii](/Tarnholm/ris-wiki/wiki/factions-osismii) |
 | [Pimolisene](/Tarnholm/ris-wiki/wiki/regions-Pimolisene) | 1 | [Pontus](/Tarnholm/ris-wiki/wiki/factions-pontus) |
+| [Ratiariai](/Tarnholm/ris-wiki/wiki/regions-Ratiariai) | 1 | Rebels |
 | [Raybun](/Tarnholm/ris-wiki/wiki/regions-Raybun) | 1 | [Hadhramaut](/Tarnholm/ris-wiki/wiki/factions-hadhramaut) |
 | [Sapaia-Bistonia](/Tarnholm/ris-wiki/wiki/regions-Sapaia-Bistonia) | 1 | Rebels |
 | [Sequania](/Tarnholm/ris-wiki/wiki/regions-Sequania) | 1 | [Sequani](/Tarnholm/ris-wiki/wiki/factions-sequani) |

@@ -27,9 +27,9 @@ Acquisition is tied to traits: [Administrator](/Tarnholm/ris-wiki/wiki/traits-a#
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 1% | `RemainingMPPercentage = 100 and SettlementBuildingExists >= curia and Trait Prim >= 1` |
-| ending a turn in a settlement | 1% | `RemainingMPPercentage = 100 and SettlementBuildingExists >= aqueduct and Trait GoodAdministrator >= 2` |
-| ending a turn in a settlement | 1% | `RemainingMPPercentage = 100 and Trait GoodAdministrator >= 1 and Trait NaturalIntelligence >= 3 and Trait NaturalCharisma >= 3 and Attribute Management > 5` |
+| ending a turn in a settlement | 1% | `RemainingMPPercentage > 90 and SettlementBuildingExists >= curia and Trait Prim >= 1` |
+| ending a turn in a settlement | 1% | `RemainingMPPercentage > 90 and SettlementBuildingExists >= aqueduct and Trait GoodAdministrator >= 2` |
+| ending a turn in a settlement | 1% | `RemainingMPPercentage > 90 and Trait GoodAdministrator >= 1 and Trait NaturalIntelligence >= 3 and Trait NaturalCharisma >= 3 and Attribute Management > 5` |
 
 </details>
 

@@ -4,24 +4,24 @@
 
 <a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/maskat_pirates_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/maskat_pirates.png" alt="Maskat Pirates unit card" width="164" align="right"></a>
 
-**Class:** heavy · **Category:** infantry · **Men per unit:** 40
+**Class:** light · **Category:** infantry · **Men per unit:** 40
 
 ## Stats
 
 | | | Rank in roster |
 |---|---:|---|
-| Attack | 10 | `███·······` 27% |
-| Charge bonus | 10 | `████······` 36% |
+| Attack | 10 | `███·······` 28% |
+| Charge bonus | 9 | `███·······` 33% |
 | Weapon | spear | |
-| Armour | 8 | `█████·····` 47% |
-| Defence skill | 18 | `████······` 40% |
-| Shield | 5 | `██████····` 57% |
+| Armour | 5 | `████······` 36% |
+| Defence skill | 20 | `█████·····` 48% |
+| Shield | 2 | `███·······` 26% |
 | Morale | 11 | `████······` 40% |
 | Discipline | normal | |
 | Training | untrained | |
 | Men per unit | 40 | `████······` 36% |
-| Recruitment cost | 1,706 dn | `███·······` 33% |
-| Upkeep per turn | 624 dn | `█████·····` 49% |
+| Recruitment cost | 1,629 dn | `███·······` 28% |
+| Upkeep per turn | 596 dn | `████······` 42% |
 | Turns to recruit | 3 |  |
 
 

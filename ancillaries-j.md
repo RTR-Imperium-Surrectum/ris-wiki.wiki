@@ -46,7 +46,7 @@ Acquisition is tied to the trait: [Careful With Money](/Tarnholm/ris-wiki/wiki/t
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 2% | `Trait Miserly >= 1 and RemainingMPPercentage = 100 and SettlementBuildingExists >= curia` |
+| ending a turn in a settlement | 2% | `Trait Miserly >= 1 and RemainingMPPercentage > 90 and SettlementBuildingExists >= curia` |
 
 </details>
 
@@ -74,7 +74,7 @@ Acquisition is tied to the trait: [Impartial Judge](/Tarnholm/ris-wiki/wiki/trai
 
 | When | Chance | Conditions |
 |---|---:|---|
-| governor city riots | 3% | `EndedInSettlement and RemainingMPPercentage = 100 and SettlementBuildingExists >= proconsuls_palace and SettlementBuildingExists >= law_court and Trait Just >= 1 and IsGeneral` |
+| governor city riots | 3% | `EndedInSettlement and RemainingMPPercentage > 90 and SettlementBuildingExists >= proconsuls_palace and SettlementBuildingExists >= law_court and Trait Just >= 1 and IsGeneral` |
 
 </details>
 

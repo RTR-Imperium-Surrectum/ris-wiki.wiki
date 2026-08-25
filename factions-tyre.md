@@ -10,7 +10,7 @@
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/tyre.png" alt="Tyre" width="120" height="120" style="vertical-align:middle">
 
-**[Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/phoenician.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Phoenician](/Tarnholm/ris-wiki/wiki/religions-phoenician) · **1** settlement · capital **Tyre** · **6,250** people · **2** characters · **15** faction units · **429** regional
+**[Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/phoenician.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Phoenician](/Tarnholm/ris-wiki/wiki/religions-phoenician) · **1** settlement · capital **Tyre** · **6,000** people · **2** characters · **15** faction units · **429** regional
 
 </div>
 
@@ -22,16 +22,16 @@
 
 ## Starting settlements
 
-Tyre begins with **1 settlement** and **6,250** people.
+Tyre begins with **1 settlement** and **6,000** people.
 
 | Settlement | Region | Size | Population | Already built |
 |---|---|---|---:|---|
-| [Tyre](/Tarnholm/ris-wiki/wiki/settlements-Tyre) **(capital)** | [Zur](/Tarnholm/ris-wiki/wiki/regions-Zur) | city | 6,250 | 14 buildings |
+| [Tyre](/Tarnholm/ris-wiki/wiki/settlements-Tyre) **(capital)** | [Zur](/Tarnholm/ris-wiki/wiki/regions-Zur) | city | 6,000 | 14 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Tyre](/Tarnholm/ris-wiki/wiki/settlements-Tyre), in [Zur](/Tarnholm/ris-wiki/wiki/regions-Zur)** — [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Small Stone Wall](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Sewers (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Highland Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Paved Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shipwright](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Spice Stall (Urban)](/Tarnholm/ris-wiki/wiki/buildings-spices_trading), [State Mint (Civic)](/Tarnholm/ris-wiki/wiki/buildings-centralized_mint), [Murex Snail Collectors (Industry)](/Tarnholm/ris-wiki/wiki/buildings-purple_dye_production), [Temple](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Tyre](/Tarnholm/ris-wiki/wiki/settlements-Tyre), in [Zur](/Tarnholm/ris-wiki/wiki/regions-Zur)** — [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Small Stone Wall](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Sewers (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Highland Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Paved Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shipwright](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [State Mint (Civic)](/Tarnholm/ris-wiki/wiki/buildings-centralized_mint), [Temple](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Murex Snail Collectors (Industry)](/Tarnholm/ris-wiki/wiki/buildings-purple_dye_production), [Spice Stall (Urban)](/Tarnholm/ris-wiki/wiki/buildings-spices_trading)
 
 </details>
 

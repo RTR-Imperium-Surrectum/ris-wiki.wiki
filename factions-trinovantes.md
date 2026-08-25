@@ -10,7 +10,7 @@
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/trinovantes.png" alt="Trinovantes" width="120" height="120" style="vertical-align:middle">
 
-**[Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) · **2** settlements · capital **Castrum Trinobantium** · **3,100** people · **3** characters · **13** faction units · **435** regional
+**[Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) · **2** settlements · capital **Castrum Trinobantium** · **4,400** people · **3** characters · **13** faction units · **435** regional
 
 </div>
 
@@ -38,19 +38,19 @@
 
 ## Starting settlements
 
-Trinovantes begins with **2 settlements** and **3,100** people.
+Trinovantes begins with **2 settlements** and **4,400** people.
 
 | Settlement | Region | Size | Population | Already built |
 |---|---|---|---:|---|
-| [Castrum Trinobantium](/Tarnholm/ris-wiki/wiki/settlements-Castrum_Trinobantium) **(capital)** | [Trinobantia](/Tarnholm/ris-wiki/wiki/regions-Trinobantia) | large town | 1,600 | 11 buildings |
-| [Oppidum Trinobantium](/Tarnholm/ris-wiki/wiki/settlements-Oppidum_Trinobantium) | [Trinobantia Orientalis](/Tarnholm/ris-wiki/wiki/regions-Trinobantia_Orientalis) | town | 1,500 | 4 buildings |
+| [Castrum Trinobantium](/Tarnholm/ris-wiki/wiki/settlements-Castrum_Trinobantium) **(capital)** | [Trinobantia](/Tarnholm/ris-wiki/wiki/regions-Trinobantia) | large town | 2,400 | 12 buildings |
+| [Oppidum Trinobantium](/Tarnholm/ris-wiki/wiki/settlements-Oppidum_Trinobantium) | [Trinobantia Orientalis](/Tarnholm/ris-wiki/wiki/regions-Trinobantia_Orientalis) | town | 2,000 | 5 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Castrum Trinobantium](/Tarnholm/ris-wiki/wiki/settlements-Castrum_Trinobantium), in [Trinobantia](/Tarnholm/ris-wiki/wiki/regions-Trinobantia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), [Small Granary (Food trade)](/Tarnholm/ris-wiki/wiki/buildings-food_storage), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Castrum Trinobantium](/Tarnholm/ris-wiki/wiki/settlements-Castrum_Trinobantium), in [Trinobantia](/Tarnholm/ris-wiki/wiki/regions-Trinobantia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), [Small Granary (Food trade)](/Tarnholm/ris-wiki/wiki/buildings-food_storage), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Contour Furrows (Crops)](/Tarnholm/ris-wiki/wiki/buildings-rainfed_farming), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
 
-**[Oppidum Trinobantium](/Tarnholm/ris-wiki/wiki/settlements-Oppidum_Trinobantium), in [Trinobantia Orientalis](/Tarnholm/ris-wiki/wiki/regions-Trinobantia_Orientalis)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings)
+**[Oppidum Trinobantium](/Tarnholm/ris-wiki/wiki/settlements-Oppidum_Trinobantium), in [Trinobantia Orientalis](/Tarnholm/ris-wiki/wiki/regions-Trinobantia_Orientalis)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings)
 
 </details>
 

@@ -10,7 +10,7 @@
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/gortyn.png" alt="Gortyn" width="120" height="120" style="vertical-align:middle">
 
-**[Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/dorian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Dorian](/Tarnholm/ris-wiki/wiki/religions-dorian) · **2** settlements · capital **Gortyna** · **5,250** people · **2** characters · **17** faction units · **432** regional
+**[Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/dorian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Dorian](/Tarnholm/ris-wiki/wiki/religions-dorian) · **2** settlements · capital **Gortyna** · **6,700** people · **2** characters · **17** faction units · **432** regional
 
 </div>
 
@@ -24,19 +24,19 @@
 
 ## Starting settlements
 
-Gortyn begins with **2 settlements** and **5,250** people.
+Gortyn begins with **2 settlements** and **6,700** people.
 
 | Settlement | Region | Size | Population | Already built |
 |---|---|---|---:|---|
-| [Gortyna](/Tarnholm/ris-wiki/wiki/settlements-Gortyna) **(capital)** | [Gortynia](/Tarnholm/ris-wiki/wiki/regions-Gortynia) | large town | 4,000 | 12 buildings |
-| [Oaxos](/Tarnholm/ris-wiki/wiki/settlements-Oaxos) | [Ida](/Tarnholm/ris-wiki/wiki/regions-Ida) | town | 1,250 | 4 buildings |
+| [Gortyna](/Tarnholm/ris-wiki/wiki/settlements-Gortyna) **(capital)** | [Gortynia](/Tarnholm/ris-wiki/wiki/regions-Gortynia) | large town | 5,000 | 12 buildings |
+| [Oaxos](/Tarnholm/ris-wiki/wiki/settlements-Oaxos) | [Ida](/Tarnholm/ris-wiki/wiki/regions-Ida) | town | 1,700 | 6 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Gortyna](/Tarnholm/ris-wiki/wiki/settlements-Gortyna), in [Gortynia](/Tarnholm/ris-wiki/wiki/regions-Gortynia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Irrigation Ditches (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Olive Grove (Rural)](/Tarnholm/ris-wiki/wiki/buildings-olive_cultivation), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Gortyna](/Tarnholm/ris-wiki/wiki/settlements-Gortyna), in [Gortynia](/Tarnholm/ris-wiki/wiki/regions-Gortynia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Irrigation Ditches (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Olive Grove (Rural)](/Tarnholm/ris-wiki/wiki/buildings-olive_cultivation)
 
-**[Oaxos](/Tarnholm/ris-wiki/wiki/settlements-Oaxos), in [Ida](/Tarnholm/ris-wiki/wiki/regions-Ida)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Dependency, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings)
+**[Oaxos](/Tarnholm/ris-wiki/wiki/settlements-Oaxos), in [Ida](/Tarnholm/ris-wiki/wiki/regions-Ida)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Dependency, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Beekepers (Rural)](/Tarnholm/ris-wiki/wiki/buildings-honey_industry)
 
 </details>
 

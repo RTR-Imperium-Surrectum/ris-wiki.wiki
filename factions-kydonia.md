@@ -10,7 +10,7 @@
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/kydonia.png" alt="Kydonia" width="120" height="120" style="vertical-align:middle">
 
-**[Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/dorian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Dorian](/Tarnholm/ris-wiki/wiki/religions-dorian) · **2** settlements · capital **Kydonia** · **5,000** people · **4** characters · **14** faction units · **432** regional
+**[Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/dorian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Dorian](/Tarnholm/ris-wiki/wiki/religions-dorian) · **2** settlements · capital **Kydonia** · **6,300** people · **4** characters · **14** faction units · **432** regional
 
 </div>
 
@@ -28,19 +28,19 @@
 
 ## Starting settlements
 
-Kydonia begins with **2 settlements** and **5,000** people.
+Kydonia begins with **2 settlements** and **6,300** people.
 
 | Settlement | Region | Size | Population | Already built |
 |---|---|---|---:|---|
-| [Kydonia](/Tarnholm/ris-wiki/wiki/settlements-Kydonia) **(capital)** | [Kydoniatis](/Tarnholm/ris-wiki/wiki/regions-Kydoniatis) | large town | 3,000 | 10 buildings |
-| [Polyrrhenia](/Tarnholm/ris-wiki/wiki/settlements-Polyrrhenia) | [Polyrhen](/Tarnholm/ris-wiki/wiki/regions-Polyrhen) | large town | 2,000 | 11 buildings |
+| [Kydonia](/Tarnholm/ris-wiki/wiki/settlements-Kydonia) **(capital)** | [Kydoniatis](/Tarnholm/ris-wiki/wiki/regions-Kydoniatis) | large town | 3,900 | 11 buildings |
+| [Polyrrhenia](/Tarnholm/ris-wiki/wiki/settlements-Polyrrhenia) | [Polyrhen](/Tarnholm/ris-wiki/wiki/regions-Polyrhen) | large town | 2,400 | 11 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Kydonia](/Tarnholm/ris-wiki/wiki/settlements-Kydonia), in [Kydoniatis](/Tarnholm/ris-wiki/wiki/regions-Kydoniatis)** — [Fruit Dryer (Rural)](/Tarnholm/ris-wiki/wiki/buildings-agroforestry), [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Kydonia](/Tarnholm/ris-wiki/wiki/settlements-Kydonia), in [Kydoniatis](/Tarnholm/ris-wiki/wiki/regions-Kydoniatis)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Contour Furrows (Crops)](/Tarnholm/ris-wiki/wiki/buildings-rainfed_farming), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Fruit Dryer (Rural)](/Tarnholm/ris-wiki/wiki/buildings-agroforestry)
 
-**[Polyrrhenia](/Tarnholm/ris-wiki/wiki/settlements-Polyrrhenia), in [Polyrhen](/Tarnholm/ris-wiki/wiki/regions-Polyrhen)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Dependency, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Hunting Grounds (Rural)](/Tarnholm/ris-wiki/wiki/buildings-hunters), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Training Grounds](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Open Field Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-sedentary_animal_husbandry), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Polyrrhenia](/Tarnholm/ris-wiki/wiki/settlements-Polyrrhenia), in [Polyrhen](/Tarnholm/ris-wiki/wiki/regions-Polyrhen)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Dependency, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Training Grounds](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Open Field Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-sedentary_animal_husbandry), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Hunting Grounds (Rural)](/Tarnholm/ris-wiki/wiki/buildings-hunters)
 
 </details>
 

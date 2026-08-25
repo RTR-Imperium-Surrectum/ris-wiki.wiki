@@ -11,16 +11,16 @@
 | | | Rank in roster |
 |---|---:|---|
 | Attack | 15 | `████████··` 84% |
-| Charge bonus | 24 | `████████··` 80% |
+| Charge bonus | 24 | `████████··` 81% |
 | Weapon | spear | |
-| Armour | 9 | `█████·····` 50% |
-| Defence skill | 17 | `████······` 37% |
-| Shield | 5 | `██████····` 57% |
+| Armour | 9 | `█████·····` 51% |
+| Defence skill | 17 | `████······` 35% |
+| Shield | 5 | `██████····` 58% |
 | Morale | 11 | `████······` 40% |
 | Discipline | normal | |
 | Training | highly_trained | |
-| Men per unit | 30 | `█·········` 8% |
-| Recruitment cost | 1,987 dn | `█████·····` 49% |
+| Men per unit | 30 | `█·········` 9% |
+| Recruitment cost | 1,987 dn | `█████·····` 50% |
 | Upkeep per turn | 800 dn | `████████··` 78% |
 | Turns to recruit | 3 |  |
 
@@ -39,9 +39,9 @@ puts into words is left as the file writes it rather than given a meaning it nev
 
 ## Who can recruit it
 
-A core roster unit for 7 factions, each able to raise it anywhere they hold the right building:
+A core roster unit for 8 factions, each able to raise it anywhere they hold the right building:
 
-[Bastarnae](/Tarnholm/ris-wiki/wiki/factions-bastarnae) · [Chatti](/Tarnholm/ris-wiki/wiki/factions-chatti) · [Chauci](/Tarnholm/ris-wiki/wiki/factions-chauci) · [Cherusci](/Tarnholm/ris-wiki/wiki/factions-cherusci) · [Gauts](/Tarnholm/ris-wiki/wiki/factions-gauts) · [Lugii](/Tarnholm/ris-wiki/wiki/factions-lugii) · [Sugambri](/Tarnholm/ris-wiki/wiki/factions-sugambri)
+[Bastarnae](/Tarnholm/ris-wiki/wiki/factions-bastarnae) · [Chatti](/Tarnholm/ris-wiki/wiki/factions-chatti) · [Chauci](/Tarnholm/ris-wiki/wiki/factions-chauci) · [Cherusci](/Tarnholm/ris-wiki/wiki/factions-cherusci) · [Frisii](/Tarnholm/ris-wiki/wiki/factions-frisii) · [Gauts](/Tarnholm/ris-wiki/wiki/factions-gauts) · [Lugii](/Tarnholm/ris-wiki/wiki/factions-lugii) · [Sugambri](/Tarnholm/ris-wiki/wiki/factions-sugambri)
 
 Any faction holding one of the provinces below can field it.
 
@@ -62,7 +62,7 @@ Any faction holding one of the provinces below can field it.
 
 | Zone | Provinces |
 |---|---:|
-| [Germanic](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#germanic) | 72 |
+| [Germanic](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#germanic) | 63 |
 
 ## Description
 

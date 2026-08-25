@@ -10,7 +10,7 @@
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/lysiad.png" alt="Lysiad Kingdom" width="120" height="120" style="vertical-align:middle">
 
-**[Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/macedonian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Macedonian](/Tarnholm/ris-wiki/wiki/religions-macedonian) · **1** settlement · capital **Synnada** · **2,500** people · **5** characters · **21** faction units · **431** regional
+**[Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/macedonian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Macedonian](/Tarnholm/ris-wiki/wiki/religions-macedonian) · **1** settlement · capital **Synnada** · **3,600** people · **5** characters · **21** faction units · **431** regional
 
 </div>
 
@@ -22,16 +22,16 @@
 
 ## Starting settlements
 
-Lysiad Kingdom begins with **1 settlement** and **2,500** people.
+Lysiad Kingdom begins with **1 settlement** and **3,600** people.
 
 | Settlement | Region | Size | Population | Already built |
 |---|---|---|---:|---|
-| [Synnada](/Tarnholm/ris-wiki/wiki/settlements-Synnada) **(capital)** | [Synnadia](/Tarnholm/ris-wiki/wiki/regions-Synnadia) | large town | 2,500 | 11 buildings |
+| [Synnada](/Tarnholm/ris-wiki/wiki/settlements-Synnada) **(capital)** | [Synnadia](/Tarnholm/ris-wiki/wiki/regions-Synnadia) | large town | 3,600 | 11 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Synnada](/Tarnholm/ris-wiki/wiki/settlements-Synnada), in [Synnadia](/Tarnholm/ris-wiki/wiki/regions-Synnadia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Slope Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Marble Pit (Industry)](/Tarnholm/ris-wiki/wiki/buildings-marble_production), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Synnada](/Tarnholm/ris-wiki/wiki/settlements-Synnada), in [Synnadia](/Tarnholm/ris-wiki/wiki/regions-Synnadia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Slope Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Marble Pit (Industry)](/Tarnholm/ris-wiki/wiki/buildings-marble_production), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
 
 </details>
 

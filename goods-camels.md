@@ -27,8 +27,8 @@ The mod calls this good `camels` internally; that is the word the conditions on 
 </details>
 
 - **Lets you build** — 3 building levels: [Camel Herd (Rural)](/Tarnholm/ris-wiki/wiki/buildings-camels_trade), [Large Camel Herd (Rural)](/Tarnholm/ris-wiki/wiki/buildings-camels_trade), [Camels Supply (Rural)](/Tarnholm/ris-wiki/wiki/buildings-camels_trade)
-- **Numeric effects where it is present** — farming level +4 (Nomad Communal Herding (Husbandry)); trade income +1 (Nomad Communal Herding (Husbandry)); farming level +6 (Water Covenants (Husbandry)); trade income +1 to +2 (Water Covenants (Husbandry)); farming level +9 (Breeding Stock Exchanges (Husbandry)); trade income +1 to +2 (Breeding Stock Exchanges (Husbandry)); farming level +11 (Warlord's Reserve Herd (Husbandry)); trade income +1 to +2 (Warlord's Reserve Herd (Husbandry)); may stage races (+1) (Racing Course (Leisure)); may stage races (+1) (Stadion (Leisure))
-- **Numeric effects it withholds** — these are granted only where it is absent: farming level +3 (Nomad Communal Herding (Husbandry)); farming level +5 (Water Covenants (Husbandry)); trade income +1 (Water Covenants (Husbandry)); farming level +8 (Breeding Stock Exchanges (Husbandry)); trade income +1 (Breeding Stock Exchanges (Husbandry)); farming level +10 (Warlord's Reserve Herd (Husbandry)); trade income +1 (Warlord's Reserve Herd (Husbandry)); may stage races (+1) (Racing Course (Leisure)); may stage races (+1) (Stadion (Leisure))
+- **Numeric effects where it is present** — farming level +3 (Nomad Communal Herding (Husbandry)); trade income +1 (Nomad Communal Herding (Husbandry)); farming level +4 to +5 (Water Covenants (Husbandry)); trade income +1 to +2 (Water Covenants (Husbandry)); farming level +6 to +7 (Breeding Stock Exchanges (Husbandry)); trade income +1 to +2 (Breeding Stock Exchanges (Husbandry)); may stage races (+1) (Racing Course (Leisure)); may stage races (+1) (Stadion (Leisure))
+- **Numeric effects it withholds** — these are granted only where it is absent: farming level +2 to +3 (Nomad Communal Herding (Husbandry)); farming level +3 to +5 (Water Covenants (Husbandry)); trade income +1 (Water Covenants (Husbandry)); farming level +5 to +7 (Breeding Stock Exchanges (Husbandry)); trade income +1 (Breeding Stock Exchanges (Husbandry)); may stage races (+1) (Racing Course (Leisure)); may stage races (+1) (Stadion (Leisure))
 
 ## What it lets you raise
 
@@ -93,6 +93,7 @@ The mod calls this good `camels` internally; that is the word the conditions on 
 | [Hesperos Chattenia](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Chattenia) | 2 | [Gerrha](/Tarnholm/ris-wiki/wiki/factions-gerrha) |
 | [Iobaritaia](/Tarnholm/ris-wiki/wiki/regions-Iobaritaia) | 2 | Rebels |
 | [Lechienia](/Tarnholm/ris-wiki/wiki/regions-Lechienia) | 2 | [Lihyan](/Tarnholm/ris-wiki/wiki/factions-lihyan) |
+| [Lhabwat](/Tarnholm/ris-wiki/wiki/regions-Lhabwat) | 2 | [Hadhramaut](/Tarnholm/ris-wiki/wiki/factions-hadhramaut) |
 | [Mpraysnrarqak](/Tarnholm/ris-wiki/wiki/regions-Mpraysnrarqak) | 2 | Rebels |
 | [Parnia](/Tarnholm/ris-wiki/wiki/regions-Parnia) | 2 | [Parni](/Tarnholm/ris-wiki/wiki/factions-parni) |
 | [Qarnawu](/Tarnholm/ris-wiki/wiki/regions-Qarnawu) | 2 | [Minaeans](/Tarnholm/ris-wiki/wiki/factions-minaeans) |
@@ -100,7 +101,6 @@ The mod calls this good `camels` internally; that is the word the conditions on 
 | [Raqemo](/Tarnholm/ris-wiki/wiki/regions-Raqemo) | 2 | [Nabataea](/Tarnholm/ris-wiki/wiki/factions-nabataea) |
 | [Rhaabenia-Masania](/Tarnholm/ris-wiki/wiki/regions-Rhaabenia-Masania) | 2 | Rebels |
 | [Rhambaia](/Tarnholm/ris-wiki/wiki/regions-Rhambaia) | 2 | Rebels |
-| [Ssabwat](/Tarnholm/ris-wiki/wiki/regions-Ssabwat) | 2 | [Hadhramaut](/Tarnholm/ris-wiki/wiki/factions-hadhramaut) |
 | [Thamoudaia](/Tarnholm/ris-wiki/wiki/regions-Thamoudaia) | 2 | [Thamud](/Tarnholm/ris-wiki/wiki/factions-thamud) |
 | [Tingene](/Tarnholm/ris-wiki/wiki/regions-Tingene) | 2 | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) |
 | [Anatolike Omanitis](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Omanitis) | 1 | Rebels |

@@ -2,7 +2,7 @@
 
 [← all traits](/Tarnholm/ris-wiki/wiki/traits) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-**175** traits whose display name begins with **P**.
+**179** traits whose display name begins with **P**.
 [A](/Tarnholm/ris-wiki/wiki/traits-a) · [B](/Tarnholm/ris-wiki/wiki/traits-b) · [C](/Tarnholm/ris-wiki/wiki/traits-c) · [D](/Tarnholm/ris-wiki/wiki/traits-d) · [E](/Tarnholm/ris-wiki/wiki/traits-e) · [F](/Tarnholm/ris-wiki/wiki/traits-f) · [G](/Tarnholm/ris-wiki/wiki/traits-g) · [H](/Tarnholm/ris-wiki/wiki/traits-h) · [I](/Tarnholm/ris-wiki/wiki/traits-i) · [J](/Tarnholm/ris-wiki/wiki/traits-j) · [K](/Tarnholm/ris-wiki/wiki/traits-k) · [L](/Tarnholm/ris-wiki/wiki/traits-l) · [M](/Tarnholm/ris-wiki/wiki/traits-m) · [N](/Tarnholm/ris-wiki/wiki/traits-n) · [O](/Tarnholm/ris-wiki/wiki/traits-o) · **P** · [Q](/Tarnholm/ris-wiki/wiki/traits-q) · [R](/Tarnholm/ris-wiki/wiki/traits-r) · [S](/Tarnholm/ris-wiki/wiki/traits-s) · [T](/Tarnholm/ris-wiki/wiki/traits-t) · [U](/Tarnholm/ris-wiki/wiki/traits-u) · [V](/Tarnholm/ris-wiki/wiki/traits-v) · [W](/Tarnholm/ris-wiki/wiki/traits-w) · [Y](/Tarnholm/ris-wiki/wiki/traits-y) · [Z](/Tarnholm/ris-wiki/wiki/traits-z)
 
 ### Paeonian Culture
@@ -480,11 +480,11 @@ Appears on family members — generals, governors, leaders · **3** levels · pu
 <details>
 <summary>What the game says at each level</summary>
 
-**Patellae** — This man has been awarded the Patella, a set of small discs of glass, paste or metal, sometimes painted or stamped. The Patella are awarded in sets and worn attached to a harnass on the chest.
+**Patellae** — This man has been awarded the Patella, a set of small discs of glass, paste or metal, sometimes painted or stamped.
 
-**Second Patellae** — This man has been awarded the Patella, a set of small discs of glass, paste or metal, sometimes painted or stamped. The Patella are awarded in sets and worn attached to a harnass on the chest.
+**Second Patellae** — This man has been awarded the Patella, a set of small discs of glass, paste or metal, sometimes painted or stamped.
 
-**Third Patellae** — This man has been awarded the Patella, a set of small discs of glass, paste or metal, sometimes painted or stamped. The Patella are awarded in sets and worn attached to a harnass on the chest.
+**Third Patellae** — This man has been awarded the Patella, a set of small discs of glass, paste or metal, sometimes painted or stamped.
 
 
 </details>
@@ -547,6 +547,65 @@ Retinue whose arrival is tied to this trait: [Valerius Catullus](/Tarnholm/ris-w
 | when offered for adoption | +3 | 100% | `FatherTrait Patrician = 1 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 ) and Trait Plebeian = 1` |
 | when offered for marriage | +3 | 100% | `FatherTrait Patrician = 1 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 ) and Trait Equestrian = 1` |
 | when offered for marriage | +3 | 100% | `FatherTrait Patrician = 1 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 ) and Trait Plebeian = 1` |
+
+</details>
+
+---
+
+### Patriot Despoiler
+
+Appears on family members — generals, governors, leaders.
+
+**Effects:** -1 Troop Morale, +25 Looting
+
+> This man rigidly believes that the spoils of war belong solely to the State. Every captured spoil is meticulously cataloged and shipped directly back to the capital treasury. While some praise his virtue, his bureaucratic approach denies his men the rewards of victory, leaving them frustrated.
+
+<details>
+<summary>How it is gained — 3 triggers, at the end of the character's turn, after a battle (1 remove points)</summary>
+
+| When | Points | Chance | Conditions |
+|---|---|---:|---|
+| at the end of the character's turn | loses1 | 100% | `Trait SpoilsPatriot > 0` |
+| after a battle | +1 | 100% | `WonBattle and Trait SpoilsManager < 1 and Trait SpoilsScrooge < 1 and Trait SpoilsPopular < 1 and Trait SpoilsPopulist < 1 and Trait SpoilsChampion < 1 and Trait SpoilsPatriot < 1 and Trait SpoilsIncompetent < 1 and Trai…` |
+| after a battle | +1 | 100% | `WonBattle and Trait SpoilsManager < 1 and Trait SpoilsScrooge < 1 and Trait SpoilsPopular < 1 and Trait SpoilsPopulist < 1 and Trait SpoilsChampion < 1 and Trait SpoilsPatriot < 1 and Trait SpoilsIncompetent < 1 and Trai…` |
+
+</details>
+
+---
+
+### Patron of Artemis Potamia and Soteria
+
+Appears on family members — generals, governors, leaders.
+
+**Effects:** +1 Influence, +2 Local Popularity
+
+> This man has sponsored the festival of Artemis Potamia and Soteria in Syrakousai, providing bread, wine and amusement to its people in the goddess's honour.
+
+<details>
+<summary>How it is gained — 1 trigger, at the end of the character's turn</summary>
+
+| When | Points | Chance | Conditions |
+|---|---|---:|---|
+| at the end of the character's turn | +1 | 100% | `Trait Artemis_Patron = 1` |
+
+</details>
+
+---
+
+### Patron of the Ptolemaieia
+
+Appears on family members — generals, governors, leaders.
+
+**Effects:** +2 Influence, +1 Troop Morale, +2 Local Popularity
+
+> Having presided over and funded the magnificent Ptolemaieia festival in Alexandria, this man prestige is celebrated throughout the Hellenistic world, inspiring his troops and elevating his public influence!
+
+<details>
+<summary>How it is gained — 1 trigger, at the end of the character's turn</summary>
+
+| When | Points | Chance | Conditions |
+|---|---|---:|---|
+| at the end of the character's turn | +1 | 100% | `Trait Ptolemaieia_Patron = 1` |
 
 </details>
 
@@ -862,11 +921,11 @@ Appears on family members — generals, governors, leaders · **3** levels · pu
 <details>
 <summary>What the game says at each level</summary>
 
-**Phalerae** — This man has been awarded the Phalerae, a set of small discs of glass, paste or metal, sometimes painted or stamped, commonly of nine, but seven and five are also attested. During the early Republican days, this was awarded to infantry, but the award became more common to cavalry and Equestrians.
+**Phalerae** — This man has been awarded the Phalerae, a set of small discs of glass, paste or metal, sometimes painted or stamped, commonly of nine, but seven and five are also attested.
 
-**Second Phalerae** — This man has been awarded the Phalerae, a set of small discs of glass, paste or metal, sometimes painted or stamped, commonly of nine, but seven and five are also attested. During the early Republican days, this was awarded to infantry, but the award became more common to cavalry and Equestrians.
+**Second Phalerae** — This man has been awarded the Phalerae, a set of small discs of glass, paste or metal, sometimes painted or stamped, commonly of nine, but seven and five are also attested.
 
-**Third Phalerae** — This man has been awarded the Phalerae, a set of small discs of glass, paste or metal, sometimes painted or stamped, commonly of nine, but seven and five are also attested. During the early Republican days, this was awarded to infantry, but the award became more common to cavalry and Equestrians.
+**Third Phalerae** — This man has been awarded the Phalerae, a set of small discs of glass, paste or metal, sometimes painted or stamped, commonly of nine, but seven and five are also attested.
 
 
 </details>
@@ -1081,7 +1140,7 @@ Retinue whose arrival is tied to this trait: [Greek Architect](/Tarnholm/ris-wik
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| on coming of age | +1 | 10% | `CultureType carthaginian and Trait Ignorance < 1 and Trait Scholarly < 1 and Trait Unschooled < 1 and Trait NaturalIntelligence > 3` |
+| on coming of age | +1 | 15% | `CultureType carthaginian and Trait Ignorance < 1 and Trait Scholarly < 1 and Trait Unschooled < 1 and Trait NaturalIntelligence > 3` |
 | when offered for adoption | +1 | 10% | `( FactionType odrysians or FactionType paeonia or FactionType tylis or FactionType bessi or FactionType cabyle or FactionType asti or FactionType triballi or FactionType dentheletae or FactionType maedi ) and FactionLead…` |
 | lesser general offered for adoption | +1 | 10% | `( FactionType odrysians or FactionType paeonia or FactionType tylis or FactionType bessi or FactionType cabyle or FactionType asti or FactionType triballi or FactionType dentheletae or FactionType maedi ) and FactionLead…` |
 | when offered for marriage | +1 | 10% | `( FactionType odrysians or FactionType paeonia or FactionType tylis or FactionType bessi or FactionType cabyle or FactionType asti or FactionType triballi or FactionType dentheletae or FactionType maedi ) and FactionLead…` |
@@ -1801,7 +1860,7 @@ Appears on family members — generals, governors, leaders · **5** levels · pu
 
 Appears on family members — generals, governors, leaders · pulls against [Equestrian](/Tarnholm/ris-wiki/wiki/traits-e#equestrian), [Patrician](/Tarnholm/ris-wiki/wiki/traits-p#patrician) · never on 21 of the cultures.
 
-**Effects:** -1 Unrest
+**Effects:** -1 Influence
 
 > This man comes from the plebeian class, the lowest class of Roman citizens. With the passing of the Lex Hortensia in 287 BC, the plebeians gained formal political equality with the patricians, but this "equality" is often more a legal fiction than a lived reality, as the Consilium Plebis is headed by the Tribunes of the Plebs who are usually close to those of senatorial class. In the majority of the time, the patricians and those who are influential work together in the Senate to maintain their grip on power.
 
@@ -2244,8 +2303,8 @@ Appears on family members — generals, governors, leaders · **3** levels · pu
 | Level | At points | Effects |
 |---|---:|---|
 | **Poor Disciplinarian** | 3 | -2 Movement Points, -30 Siege Engineering, -1 Troop Morale, -1 Line of Sight |
-| **Too Considerate** | 6 | -1 Command, -1 Siege Attack, -4 Movement Points, -60 Siege Engineering, -2 Line of Sight |
-| **Kills With Kindness** | 9 | -2 Command, +1 Troop Morale, -1 Siege Attack, -6 Movement Points, -90 Siege Engineering, -3 Line of Sight, -1 Night Battle |
+| **Too Considerate** | 6 | -1 Command, -1 Siege Attack, -4 Movement Points, -60 Siege Engineering, -2 Line of Sight, -1 Night Battle |
+| **Kills With Kindness** | 9 | -2 Command, +1 Troop Morale, -1 Siege Attack, -6 Movement Points, -90 Siege Engineering, -3 Line of Sight, -2 Night Battle |
 
 <details>
 <summary>What the game says at each level</summary>
@@ -2371,7 +2430,7 @@ Appears on family members — generals, governors, leaders · **3** levels · pu
 | when offered for marriage | +2 | 1% | always |
 | when offered for adoption | +2 | 1% | always |
 | lesser general offered for adoption | +2 | 1% | always |
-| at the end of the character's turn | +1 | 5% | `IsGeneral and IsBesieging and Trait Supplies < 4 and Trait Bad_Logistics < 3` |
+| at the end of the character's turn | +1 | 10% | `IsGeneral and IsBesieging and Trait Supplies < 3 and Trait Bad_Logistics < 3` |
 
 </details>
 
@@ -2491,13 +2550,30 @@ Appears on family members — generals, governors, leaders · at most **4** char
 
 ---
 
-### Popularis
+### Popularis Sympathiser
 
-Appears on family members — generals, governors, leaders · pulls against [Optimas](/Tarnholm/ris-wiki/wiki/traits-o#optimas) · never on 21 of the cultures.
+Appears on family members — generals, governors, leaders · **4** levels · pulls against [Optimate Sympathiser](/Tarnholm/ris-wiki/wiki/traits-o#optimate-sympathiser) · cannot fall back below level 3 · never on 21 of the cultures.
 
-**Effects:** no stat effects
+| Level | At points | Effects |
+|---|---:|---|
+| **Popularis Sympathiser** | 2 | no stat effects |
+| **Popularis** | 5 | no stat effects |
+| **Staunch Popularis** | 9 | +1 Local Popularity, -1 Influence |
+| **Diehard Popularis** | 14 | +2 Local Popularity, -2 Influence |
 
-> This man belongs to the Popularis, who "favour the people", the popular assemblies, as opposed to the Optimates and the Senate. He thinks those governed should have more say in their governance, especially if that means weakening the power of the Nobiles.
+<details>
+<summary>What the game says at each level</summary>
+
+**Popularis Sympathiser** — This man has begun to take a quiet interest in the hardships of ordinary Romans such as the price of grain, the landless veterans, the grievances of the poor. He has not yet acted on these sympathies in any meaningful way, but he no longer looks away from them either, and his friends among the old families have started to notice a certain restlessness in him.
+
+**Popularis** — This man now belongs to the Popularis, who "favour the people", the popular assemblies, as opposed to the Optimates and the Senate. He thinks those governed should have more say in their governance, especially if that means weakening the power of the Nobiles.
+
+**Staunch Popularis** — This man is now fully committed to the cause of the Popularis, who "favour the people", the popular assemblies, as opposed to the Optimates and the Senate. He thinks those governed should have more say in their governance, and speaks of the dignity of the common citizen as a cause worth risking his career, and perhaps his life, to defend.
+
+**Diehard Popularis** — This man has concluded that the Republic's institutions will never grant the people what they are owed, and that half-measures and patient petitioning have failed. He is prepared to break with precedent, defy the Senate outright, and risk everything, his office, his standing, his life, for the cause he has made his own. Men like him are remembered either as liberators or as the men who tore the Republic apart, and history has not yet decided which he will be.
+
+
+</details>
 
 <details>
 <summary>Cultures that never receive it (21)</summary>
@@ -2507,14 +2583,59 @@ Appears on family members — generals, governors, leaders · pulls against [Opt
 </details>
 
 <details>
-<summary>How it is gained — 4 triggers, at the end of the character's turn</summary>
+<summary>How it is gained — 49 triggers, at the end of the character's turn, on coming of age, when offered for marriage, when offered for adoption</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
 | at the end of the character's turn | +1 | 10% | `Trait Selflessness > 2 and Trait Patrician > 0 and Trait Optimate < 1 and Trait Popularis < 1 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
 | at the end of the character's turn | +1 | 15% | `Trait Plebeian > 0 and Trait Optimate < 1 and Trait Popularis < 1 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
 | at the end of the character's turn | +1 | 15% | `Trait PoliticsSkill > 1 and Attribute Influence > 4 and Trait Optimate < 1 and Trait Popularis < 1 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| at the end of the character's turn | +1 | 15% | `Trait Xenophilia > 0 and Attribute Influence > 4 and Trait Optimate < 1 and Trait Popularis < 1 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
+| at the end of the character's turn | +1 | 15% | `Trait Xenophilia > 0 and Attribute Influence > 4 and Trait Popularis < 4 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
+| on coming of age | +2 | 100% | `Trait Optimate < 1 and Trait Popularis < 1 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
+| when offered for marriage | +2 | 100% | `Trait Optimate < 1 and Trait Popularis < 1 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
+| when offered for adoption | +2 | 100% | `Trait Optimate < 1 and Trait Popularis < 1 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
+| lesser general offered for adoption | +2 | 100% | `Trait Optimate < 1 and Trait Popularis < 1 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
+| when a building completes in the governed city | +2 | 80% | `SettlementBuildingFinished = liberation and Trait Popularis < 4 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
+| when a building completes in the governed city | +1 | 100% | `SettlementBuildingFinished = colony_1 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
+| when a building completes in the governed city | +2 | 100% | `SettlementBuildingFinished = colony_2 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
+| when a building completes in the governed city | +1 | 20% | `SettlementBuildingFinished = colony_2 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
+| when a building completes in the governed city | +1 | 60% | `SettlementBuildingFinished = granary and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
+| when a building completes in the governed city | +2 | 60% | `SettlementBuildingFinished = granary+2 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
+| when a building completes in the governed city | +1 | 60% | `SettlementBuildingFinished = grain and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
+| when a building completes in the governed city | +2 | 60% | `SettlementBuildingFinished = grain-1 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
+| when a building completes in the governed city | +1 | 50% | `SettlementBuildingFinished = stone_amphitheatre and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
+| when a building completes in the governed city | +1 | 100% | `SettlementBuildingFinished = urban_amphitheatre and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
+| when a building completes in the governed city | +1 | 30% | `SettlementBuildingFinished = urban_amphitheatre and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
+| when a building completes in the governed city | +1 | 100% | `SettlementBuildingFinished = great_amphitheatre and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
+| when a building completes in the governed city | +1 | 50% | `SettlementBuildingFinished = great_amphitheatre and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
+| when a building completes in the governed city | +1 | 50% | `SettlementBuildingFinished = stadium and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
+| when a building completes in the governed city | +1 | 100% | `SettlementBuildingFinished = large_stadium and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
+| when a building completes in the governed city | +1 | 30% | `SettlementBuildingFinished = large_stadium and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
+| when a building completes in the governed city | +1 | 100% | `SettlementBuildingFinished = huge_stadium and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
+| when a building completes in the governed city | +1 | 50% | `SettlementBuildingFinished = huge_stadium and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
+| when a building completes in the governed city | +1 | 40% | `SettlementBuildingFinished = town_theatre and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
+| when a building completes in the governed city | +1 | 30% | `SettlementBuildingFinished = tavern and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
+| when a building completes in the governed city | +1 | 50% | `SettlementBuildingFinished = baths and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
+| when a building completes in the governed city | +1 | 40% | `SettlementBuildingFinished = aqueduct and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
+| when a building completes in the governed city | +1 | 50% | `SettlementBuildingFinished = hospital_1 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
+| when a building completes in the governed city | +1 | 100% | `SettlementBuildingFinished = hospital_2 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
+| when a building completes in the governed city | +1 | 50% | `SettlementBuildingFinished = hospital_2 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
+| when a building completes in the governed city | +2 | 100% | `SettlementBuildingFinished = hospital_3 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
+| when a building completes in the governed city | +1 | 50% | `SettlementBuildingFinished = hospital_3 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
+| when a building completes in the governed city | +1 | 40% | `SettlementBuildingFinished = autonomous_mint and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
+| when a building completes in the governed city | +1 | 25% | `SettlementBuildingFinished = roads and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
+| when a building completes in the governed city | +1 | 50% | `SettlementBuildingFinished = paved_roads and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
+| when a building completes in the governed city | +1 | 100% | `SettlementBuildingFinished = highways and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
+| ending a turn in a settlement | +1 | 10% | `GovernorLoyaltyLevel > loyalty_content and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
+| ending a turn in a settlement | +1 | 20% | `GovernorTaxLevel = tax_low and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
+| ending a turn in a settlement | +1 | 10% | `GovernorTaxLevel < tax_high and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 ) and Trait Popularis < 4 and Trait Rabblerouser > 1` |
+| ending a turn in a settlement | +1 | 10% | `GovernorTaxLevel < tax_high and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 ) and Trait Popularis < 4 and Trait Rabblerouser > 1` |
+| at the end of the character's turn | +1 | 70% | `FatherTrait Popularis > 0 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 ) and Trait Popularis = 0 and Trait Optimate = 0` |
+| at the end of the character's turn | +2 | 15% | `FatherTrait Optimate > 2 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 ) and Trait Popularis = 0 and Trait Optimate = 0` |
+| at the end of the character's turn | +1 | 5% | `FactionLeaderTrait Popularis > 1 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 ) and Trait Optimate < 2` |
+| at the end of the character's turn | +1 | 10% | `Attribute Command > 4 and DistanceCapital > 50 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 ) and Trait Optimate < 3` |
+| when a building completes in the governed city | +1 | 50% | `SettlementBuildingFinished = grain_supply and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
+| when a building completes in the governed city | +1 | 40% | `SettlementBuildingFinished = great_amphitheatre and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 ) and Trait Popularis > 2` |
 
 </details>
 
@@ -4371,7 +4492,7 @@ Appears on family members — generals, governors, leaders · **5** levels · pu
 Retinue whose arrival is tied to this trait: [Asclepiodotus the Philosopher](/Tarnholm/ris-wiki/wiki/ancillaries-a#asclepiodotus-the-philosopher), [Celtic Ally](/Tarnholm/ris-wiki/wiki/ancillaries-c#celtic-ally), [Scout](/Tarnholm/ris-wiki/wiki/ancillaries-s#scout).
 
 <details>
-<summary>How it is gained — 122 triggers, when offered for marriage, when offered for adoption, lesser general offered for adoption, at the end of the character's turn (1 remove points)</summary>
+<summary>How it is gained — 123 triggers, when offered for marriage, when offered for adoption, lesser general offered for adoption, at the end of the character's turn (1 remove points)</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -4435,7 +4556,7 @@ Retinue whose arrival is tied to this trait: [Asclepiodotus the Philosopher](/Ta
 | on capturing a settlement | +1 | 100% | `SettlementName Babylon and Trait Babylon_Captured_A < 1 and FactionType antigonid` |
 | on capturing a settlement | +1 | 100% | `SettlementName Delphoi and Trait Delphoi_Captured < 1` |
 | on capturing a settlement | +1 | 100% | `SettlementName Olympia and Trait Olympia_Captured < 1` |
-| _…and 62 more_ | | | |
+| _…and 63 more_ | | | |
 
 </details>
 
@@ -4983,6 +5104,18 @@ Appears on family members — generals, governors, leaders · **3** levels · pu
 | at the end of the character's turn | +1 | 100% | `IsGeneral and not EndedInSettlement and I_SettlementOwner Antioch = romans_julii and Trait Propraetor_of_Syria = 1` |
 
 </details>
+
+---
+
+### Proscripted
+
+Appears on family members — generals, governors, leaders.
+
+**Effects:** -5 Influence, -5 Command, -5 Management
+
+> This man had been proscribed by his enemies. His name was published in public lists and not only was he stripped of citizenship, he was also marked as an outlaw, to be killed by any citizen with total legal immunity. His land, money, and houses were confiscated and sold at public auctions. His sons and grandsons shall lose citizenship rights and are banned from holding public office.
+
+_No trigger in the file grants this trait. It comes from the campaign script, from birth, or from inheritance — the trait file itself does not say which._
 
 ---
 

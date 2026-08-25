@@ -101,7 +101,7 @@ The mod calls this good `olive_oil` internally; that is the word the conditions 
 | [Kyrenaike](/Tarnholm/ris-wiki/wiki/regions-Kyrenaike) | 3 | [Cyrene](/Tarnholm/ris-wiki/wiki/factions-cyrene) |
 | [Lepqi Adir](/Tarnholm/ris-wiki/wiki/regions-Lepqi_Adir) | 3 | [Carthage](/Tarnholm/ris-wiki/wiki/factions-carthage) |
 | [Lesbos](/Tarnholm/ris-wiki/wiki/regions-Lesbos) | 3 | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) |
-| [Musulamia](/Tarnholm/ris-wiki/wiki/regions-Musulamia) | 3 | Rebels |
+| [Massylia Meridionalis](/Tarnholm/ris-wiki/wiki/regions-Massylia_Meridionalis) | 3 | Rebels |
 | [Picenum](/Tarnholm/ris-wiki/wiki/regions-Picenum) | 3 | [Picentes](/Tarnholm/ris-wiki/wiki/factions-picentes) |
 | [Qart-Khadasht](/Tarnholm/ris-wiki/wiki/regions-Qart-Khadasht) | 3 | [Carthage](/Tarnholm/ris-wiki/wiki/factions-carthage) |
 | [Salentinia](/Tarnholm/ris-wiki/wiki/regions-Salentinia) | 3 | [Messapians](/Tarnholm/ris-wiki/wiki/factions-messapians) |

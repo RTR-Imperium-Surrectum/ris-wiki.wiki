@@ -2,7 +2,7 @@
 
 [← all cultures](/Tarnholm/ris-wiki/wiki/cultures) · [all factions](/Tarnholm/ris-wiki/wiki/factions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-Internal token `germanic`, localised from `GERMANIC`. **15** factions · **22** of 1,305 provinces at the campaign start · **18** building levels · **6** units
+Internal token `germanic`, localised from `GERMANIC`. **16** factions · **24** of 1,306 provinces at the campaign start · **18** building levels · **6** units
 
 <details>
 <summary>Where these answers come from</summary>
@@ -13,25 +13,26 @@ Internal token `germanic`, localised from `GERMANIC`. **15** factions · **22** 
 
 ## The factions in it
 
-**15** of the 239 factions in descr_sm_factions.txt are Germanic. Between them they hold **22** of the 1,305 settlements the campaign file places — **1.7%** of the map at turn 0.
+**16** of the 239 factions in descr_sm_factions.txt are Germanic. Between them they hold **24** of the 1,306 settlements the campaign file places — **1.8%** of the map at turn 0.
 
 <details>
-<summary>The 15 factions</summary>
+<summary>The 16 factions</summary>
 
 | Faction | Provinces at the start | Default belief |
 |---|---:|---|
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/lugii.png" alt="" width="24" height="24" style="vertical-align:middle"> [Lugii](/Tarnholm/ris-wiki/wiki/factions-lugii) | 5 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/germanic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [**Germanic**](/Tarnholm/ris-wiki/wiki/religions-germanic) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/chatti.png" alt="" width="24" height="24" style="vertical-align:middle"> [Chatti](/Tarnholm/ris-wiki/wiki/factions-chatti) | 3 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/germanic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [**Germanic**](/Tarnholm/ris-wiki/wiki/religions-germanic) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/gauts.png" alt="" width="24" height="24" style="vertical-align:middle"> [Gauts](/Tarnholm/ris-wiki/wiki/factions-gauts) | 3 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/germanic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [**Germanic**](/Tarnholm/ris-wiki/wiki/religions-germanic) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/chatti.png" alt="" width="24" height="24" style="vertical-align:middle"> [Chatti](/Tarnholm/ris-wiki/wiki/factions-chatti) | 2 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/germanic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [**Germanic**](/Tarnholm/ris-wiki/wiki/religions-germanic) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/chauci.png" alt="" width="24" height="24" style="vertical-align:middle"> [Chauci](/Tarnholm/ris-wiki/wiki/factions-chauci) | 2 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/germanic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [**Germanic**](/Tarnholm/ris-wiki/wiki/religions-germanic) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/bastarnae.png" alt="" width="24" height="24" style="vertical-align:middle"> [Bastarnae](/Tarnholm/ris-wiki/wiki/factions-bastarnae) | 1 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/germanic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [**Germanic**](/Tarnholm/ris-wiki/wiki/religions-germanic) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/cherusci.png" alt="" width="24" height="24" style="vertical-align:middle"> [Cherusci](/Tarnholm/ris-wiki/wiki/factions-cherusci) | 1 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/germanic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [**Germanic**](/Tarnholm/ris-wiki/wiki/religions-germanic) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/cimbri.png" alt="" width="24" height="24" style="vertical-align:middle"> [Cimbri](/Tarnholm/ris-wiki/wiki/factions-cimbri) | 1 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/germanic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [**Germanic**](/Tarnholm/ris-wiki/wiki/religions-germanic) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/frisii.png" alt="" width="24" height="24" style="vertical-align:middle"> [Frisii](/Tarnholm/ris-wiki/wiki/factions-frisii) | 1 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/germanic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [**Germanic**](/Tarnholm/ris-wiki/wiki/religions-germanic) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/hermunduri.png" alt="" width="24" height="24" style="vertical-align:middle"> [Hermunduri](/Tarnholm/ris-wiki/wiki/factions-hermunduri) | 1 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/germanic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [**Germanic**](/Tarnholm/ris-wiki/wiki/religions-germanic) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/langobardi.png" alt="" width="24" height="24" style="vertical-align:middle"> [Langobardi](/Tarnholm/ris-wiki/wiki/factions-langobardi) | 1 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/germanic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [**Germanic**](/Tarnholm/ris-wiki/wiki/religions-germanic) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/marcomanni.png" alt="" width="24" height="24" style="vertical-align:middle"> [Marcomanni](/Tarnholm/ris-wiki/wiki/factions-marcomanni) | 1 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/germanic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [**Germanic**](/Tarnholm/ris-wiki/wiki/religions-germanic) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/quadi.png" alt="" width="24" height="24" style="vertical-align:middle"> [Quadi](/Tarnholm/ris-wiki/wiki/factions-quadi) | 1 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/germanic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [**Germanic**](/Tarnholm/ris-wiki/wiki/religions-germanic) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/suebi.png" alt="" width="24" height="24" style="vertical-align:middle"> [Suebi](/Tarnholm/ris-wiki/wiki/factions-suebi) | 1 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/germanic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [**Germanic**](/Tarnholm/ris-wiki/wiki/religions-germanic) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/suebi.png" alt="" width="24" height="24" style="vertical-align:middle"> [Semnones](/Tarnholm/ris-wiki/wiki/factions-suebi) | 1 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/germanic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [**Germanic**](/Tarnholm/ris-wiki/wiki/religions-germanic) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/sugambri.png" alt="" width="24" height="24" style="vertical-align:middle"> [Sugambri](/Tarnholm/ris-wiki/wiki/factions-sugambri) | 1 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/germanic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [**Germanic**](/Tarnholm/ris-wiki/wiki/religions-germanic) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/venedae.png" alt="" width="24" height="24" style="vertical-align:middle"> [Venedae](/Tarnholm/ris-wiki/wiki/factions-venedae) | 1 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/germanic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [**Germanic**](/Tarnholm/ris-wiki/wiki/religions-germanic) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/germanics.png" alt="" width="24" height="24" style="vertical-align:middle"> [Germanics](/Tarnholm/ris-wiki/wiki/factions-germanics) | — | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/germanic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [**Germanic**](/Tarnholm/ris-wiki/wiki/religions-germanic) |
@@ -40,11 +41,11 @@ Internal token `germanic`, localised from `GERMANIC`. **15** factions · **22** 
 
 ## What its factions believe
 
-descr_sm_factions.txt gives every faction a `default religion`. All 15 Germanic factions carry the same one. Culture and belief are separate axes in RIS: a culture does not fix a belief.
+descr_sm_factions.txt gives every faction a `default religion`. All 16 Germanic factions carry the same one. Culture and belief are separate axes in RIS: a culture does not fix a belief.
 
 | Belief | Factions | Who |
 |---|---:|---|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/germanic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [**Germanic**](/Tarnholm/ris-wiki/wiki/religions-germanic) | 15 | Lugii, Gauts, Chatti, Chauci, Bastarnae, Cherusci, Cimbri, Hermunduri, Langobardi, Marcomanni, Quadi, Suebi, Sugambri, Venedae, Germanics |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/germanic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [**Germanic**](/Tarnholm/ris-wiki/wiki/religions-germanic) | 16 | Lugii, Chatti, Gauts, Chauci, Bastarnae, Cherusci, Cimbri, Frisii, Hermunduri, Langobardi, Marcomanni, Quadi, Semnones, Sugambri, Venedae, Germanics |
 
 ## What its settlements look like
 
@@ -101,7 +102,7 @@ _No government level names this culture. All 4 levels of the 4 government chains
 
 ## What it lets you raise
 
-**6** unit types name this culture in a recruitment gate, out of the 743 distinct units the mod's 29,894 `recruit` lines name. These are the ones open to a Germanic faction *because* it is Germanic — a faction's own roster and the regional units it can raise where it holds the right province are on its own page.
+**6** unit types name this culture in a recruitment gate, out of the 744 distinct units the mod's 29,752 `recruit` lines name. These are the ones open to a Germanic faction *because* it is Germanic — a faction's own roster and the regional units it can raise where it holds the right province are on its own page.
 
 | | Unit | Raised at |
 |:-:|---|---|

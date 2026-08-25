@@ -20,7 +20,7 @@
 | Discipline | normal | |
 | Training | highly_trained | |
 | Recruitment cost | 2,855 dn | `████████··` 82% |
-| Upkeep per turn | 1,149 dn | `██████████` 96% |
+| Upkeep per turn | 1,149 dn | `██████████` 95% |
 | Turns to recruit | 4 |  |
 
 

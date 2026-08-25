@@ -10,7 +10,7 @@
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/iapodes.png" alt="Iapodes" width="120" height="120" style="vertical-align:middle">
 
-**[Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/delmato_pannonian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Delmato-Pannonian](/Tarnholm/ris-wiki/wiki/religions-delmato_pannonian) · **2** settlements · capital **Metulum** · **4,600** people · **3** characters · **15** faction units · **430** regional
+**[Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/delmato_pannonian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Delmato-Pannonian](/Tarnholm/ris-wiki/wiki/religions-delmato_pannonian) · **2** settlements · capital **Metulum** · **5,300** people · **3** characters · **15** faction units · **430** regional
 
 </div>
 
@@ -22,19 +22,19 @@
 
 ## Starting settlements
 
-Iapodes begins with **2 settlements** and **4,600** people.
+Iapodes begins with **2 settlements** and **5,300** people.
 
 | Settlement | Region | Size | Population | Already built |
 |---|---|---|---:|---|
-| [Metulum](/Tarnholm/ris-wiki/wiki/settlements-Metulum) **(capital)** | [Iapodia](/Tarnholm/ris-wiki/wiki/regions-Iapodia) | large town | 3,000 | 9 buildings |
-| [Argyruntum](/Tarnholm/ris-wiki/wiki/settlements-Argyruntum) | [Sinus Liburnicus](/Tarnholm/ris-wiki/wiki/regions-Sinus_Liburnicus) | town | 1,600 | 5 buildings |
+| [Metulum](/Tarnholm/ris-wiki/wiki/settlements-Metulum) **(capital)** | [Iapodia](/Tarnholm/ris-wiki/wiki/regions-Iapodia) | large town | 3,300 | 9 buildings |
+| [Argyruntum](/Tarnholm/ris-wiki/wiki/settlements-Argyruntum) | [Sinus Liburnicus](/Tarnholm/ris-wiki/wiki/regions-Sinus_Liburnicus) | town | 2,000 | 8 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
 **[Metulum](/Tarnholm/ris-wiki/wiki/settlements-Metulum), in [Iapodia](/Tarnholm/ris-wiki/wiki/regions-Iapodia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Slash and Burn (Crops)](/Tarnholm/ris-wiki/wiki/buildings-shifting_cultivation), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
 
-**[Argyruntum](/Tarnholm/ris-wiki/wiki/settlements-Argyruntum), in [Sinus Liburnicus](/Tarnholm/ris-wiki/wiki/regions-Sinus_Liburnicus)** — [Small Colony](/Tarnholm/ris-wiki/wiki/buildings-colony), [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Direct Rule, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings)
+**[Argyruntum](/Tarnholm/ris-wiki/wiki/settlements-Argyruntum), in [Sinus Liburnicus](/Tarnholm/ris-wiki/wiki/regions-Sinus_Liburnicus)** — [Small Colony](/Tarnholm/ris-wiki/wiki/buildings-colony), [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Direct Rule, [Slope Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Lumber Camp (Rural)](/Tarnholm/ris-wiki/wiki/buildings-timber_industry)
 
 </details>
 

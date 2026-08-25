@@ -13,14 +13,14 @@
 | Attack | 14 | `███████···` 73% |
 | Charge bonus | 9 | `███·······` 33% |
 | Weapon | spear | |
-| Armour | 9 | `█████·····` 50% |
+| Armour | 9 | `█████·····` 51% |
 | Defence skill | 25 | `███████···` 74% |
-| Shield | 5 | `██████····` 57% |
+| Shield | 5 | `██████····` 58% |
 | Morale | 12 | `██████····` 58% |
 | Discipline | normal | |
 | Training | highly_trained | |
-| Recruitment cost | 1,853 dn | `████······` 42% |
-| Upkeep per turn | 678 dn | `██████····` 63% |
+| Recruitment cost | 1,853 dn | `█████·····` 45% |
+| Upkeep per turn | 678 dn | `██████····` 64% |
 | Turns to recruit | 3 |  |
 
 
@@ -61,7 +61,7 @@ Any faction holding one of the provinces below can field it.
 
 | Zone | Provinces |
 |---|---:|
-| [Cilician](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#cilician) | 9 |
+| [Cilician](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#cilician) | 10 |
 
 ## Description
 

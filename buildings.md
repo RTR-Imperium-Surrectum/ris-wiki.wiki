@@ -2,7 +2,7 @@
 
 [← wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-82 building chains, 272 levels between them.
+82 building chains, 271 levels between them.
 Each page shows the game's own picture and description for every level, what it does, what it
 costs, how long it takes, the minimum settlement size, and its upgrade path.
 
@@ -32,7 +32,6 @@ alternative is worth knowing about first.
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__incense_1.png" alt="" width="24"> | [Incense Resin Collectors (Urban) chain](/Tarnholm/ris-wiki/wiki/buildings-incense_trader) | 4 |  | A modest incense trader has set up shop, enough to perfume a few temples and homes. |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__trader.png" alt="" width="24"> | [Jewellery Crafter (Industry) chain](/Tarnholm/ris-wiki/wiki/buildings-jewelry) | 4 |  | Tinkering with valuable materials to make beautiful trinkets. |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__trader.png" alt="" width="24"> | [Murex Snail Collectors (Industry) chain](/Tarnholm/ris-wiki/wiki/buildings-purple_dye_production) | 4 |  | A small workshop for extracting purple dye from sea snails has been established, keep your nose plugged! |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__nomadic_herding.png" alt="" width="24"> | [Nomad Communal Herding (Husbandry) chain](/Tarnholm/ris-wiki/wiki/buildings-nomadic_pastoralism) | 4 |  | The basic nomadic existence, herding the flocks in close tribal cooperation |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__olive_1.png" alt="" width="24"> | [Olive Grove (Rural) chain](/Tarnholm/ris-wiki/wiki/buildings-olive_cultivation) | 4 |  | A small olive grove has taken root, where the future of olive oil begins, one olive at a time. |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__small_stadium.png" alt="" width="24"> | [Racing Course (Leisure) chain](/Tarnholm/ris-wiki/wiki/buildings-racing_stadium) | 4 |  | Where the most fit show their skills. |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__silk_1.png" alt="" width="24"> | [Silk Trader (Urban) chain](/Tarnholm/ris-wiki/wiki/buildings-silk_trader) | 4 |  | Trader of otherworldly fabrics for the world’s wealthiest. |
@@ -65,6 +64,7 @@ alternative is worth knowing about first.
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__marble_1.png" alt="" width="24"> | [Marble Pit (Industry) chain](/Tarnholm/ris-wiki/wiki/buildings-marble_production) | 3 |  | A small quarry is producing marble for local construction. |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__farms.png" alt="" width="24"> | [Mast Pasturing (Adaptive husbandry) chain](/Tarnholm/ris-wiki/wiki/buildings-forest_pastoralism) | 3 |  | Allowing livestock to graze freely within the forest |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__mill.png" alt="" width="24"> | [Milling District (Urban) chain](/Tarnholm/ris-wiki/wiki/buildings-grain_industry) | 3 |  | Grain goes in, flour (and life) comes out. |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__nomadic_herding.png" alt="" width="24"> | [Nomad Communal Herding (Husbandry) chain](/Tarnholm/ris-wiki/wiki/buildings-nomadic_pastoralism) | 3 |  | The basic nomadic existence, herding the flocks in close tribal cooperation |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__amphora_maker.png" alt="" width="24"> | [Pottery Kiln (Urban) chain](/Tarnholm/ris-wiki/wiki/buildings-pottery_production) | 3 |  | A modest pottery workshop been set up, supplying local markets with sturdy, if modest, ceramics. |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__qanat_well.png" alt="" width="24"> | [Qanat Well (Crops) chain](/Tarnholm/ris-wiki/wiki/buildings-qanat_farming) | 3 |  | A well and tunnel system that brings underground water to the surface. |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__farms.png" alt="" width="24"> | [Reedland Pasturing (Adaptive husbandry) chain](/Tarnholm/ris-wiki/wiki/buildings-wetland_pastoralism) | 3 |  | Allowing livestock to graze freely within the wetlands |

@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Subtype | **Ordinary trade good** — no special engine handling; it works through trade and through what the mod conditions on it. |
-| Tier | **4** |
+| Tier | **5** |
 | Trade value | **3** |
 | Groups | [fabrics dyes](/Tarnholm/ris-wiki/wiki/trade-goods#fabrics-dyes), [fun](/Tarnholm/ris-wiki/wiki/trade-goods#fun), [rarities](/Tarnholm/ris-wiki/wiki/trade-goods#rarities), [one god](/Tarnholm/ris-wiki/wiki/trade-goods#one-god) |
 

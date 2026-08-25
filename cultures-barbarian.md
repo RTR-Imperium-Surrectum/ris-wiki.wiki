@@ -2,7 +2,7 @@
 
 [← all cultures](/Tarnholm/ris-wiki/wiki/cultures) · [all factions](/Tarnholm/ris-wiki/wiki/factions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-Internal token `barbarian`, localised from `BARBARIAN`. **44** factions · **104** of 1,305 provinces at the campaign start · **21** building levels · **2** units
+Internal token `barbarian`, localised from `BARBARIAN`. **43** factions · **103** of 1,306 provinces at the campaign start · **21** building levels · **2** units
 
 <details>
 <summary>Where these answers come from</summary>
@@ -13,10 +13,10 @@ Internal token `barbarian`, localised from `BARBARIAN`. **44** factions · **104
 
 ## The factions in it
 
-**44** of the 239 factions in descr_sm_factions.txt are Gallic. Between them they hold **104** of the 1,305 settlements the campaign file places — **8.0%** of the map at turn 0.
+**43** of the 239 factions in descr_sm_factions.txt are Gallic. Between them they hold **103** of the 1,306 settlements the campaign file places — **7.9%** of the map at turn 0.
 
 <details>
-<summary>The 44 factions</summary>
+<summary>The 43 factions</summary>
 
 | Faction | Provinces at the start | Default belief |
 |---|---:|---|
@@ -54,7 +54,6 @@ Internal token `barbarian`, localised from `BARBARIAN`. **44** factions · **104
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/breuni.png" alt="" width="24" height="24" style="vertical-align:middle"> [Breuni](/Tarnholm/ris-wiki/wiki/factions-breuni) | 1 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [**Celtic**](/Tarnholm/ris-wiki/wiki/religions-celtic) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/cadurci.png" alt="" width="24" height="24" style="vertical-align:middle"> [Cadurci](/Tarnholm/ris-wiki/wiki/factions-cadurci) | 1 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [**Celtic**](/Tarnholm/ris-wiki/wiki/religions-celtic) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/corsi.png" alt="" width="24" height="24" style="vertical-align:middle"> [Corsi](/Tarnholm/ris-wiki/wiki/factions-corsi) | 1 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [**Celtic**](/Tarnholm/ris-wiki/wiki/religions-celtic) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/frisii.png" alt="" width="24" height="24" style="vertical-align:middle"> [Frisii](/Tarnholm/ris-wiki/wiki/factions-frisii) | 1 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [**Celtic**](/Tarnholm/ris-wiki/wiki/religions-celtic) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/ingauni.png" alt="" width="24" height="24" style="vertical-align:middle"> [Ingauni](/Tarnholm/ris-wiki/wiki/factions-ingauni) | 1 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [**Celtic**](/Tarnholm/ris-wiki/wiki/religions-celtic) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/nervii.png" alt="" width="24" height="24" style="vertical-align:middle"> [Nervii](/Tarnholm/ris-wiki/wiki/factions-nervii) | 1 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [**Celtic**](/Tarnholm/ris-wiki/wiki/religions-celtic) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/osismii.png" alt="" width="24" height="24" style="vertical-align:middle"> [Osismii](/Tarnholm/ris-wiki/wiki/factions-osismii) | 1 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [**Celtic**](/Tarnholm/ris-wiki/wiki/religions-celtic) |
@@ -69,11 +68,11 @@ Internal token `barbarian`, localised from `BARBARIAN`. **44** factions · **104
 
 ## What its factions believe
 
-descr_sm_factions.txt gives every faction a `default religion`. The 44 Gallic factions spread across **2** of them. Culture and belief are separate axes in RIS: a culture does not fix a belief.
+descr_sm_factions.txt gives every faction a `default religion`. The 43 Gallic factions spread across **2** of them. Culture and belief are separate axes in RIS: a culture does not fix a belief.
 
 | Belief | Factions | Who |
 |---|---:|---|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [**Celtic**](/Tarnholm/ris-wiki/wiki/religions-celtic) | 43 | Galatians, Belgae, Taurisci, Boii, Eravisci, Scordisci, Vindelici, Volcae, Aedui, Allobroges, Anartes, Arverni, Aulerci, Bituriges, Cenomani, Helvetii, Norici, Senones, Sequani, Cisalpine Boii, Eburones, Insubres, Salassi, Salluvii, Teurisci, Treveri, Tylis, Volcae (Gaul), Ambrones, Apuani, Breuni, Cadurci, Corsi, Frisii, Ingauni, Nervii, Osismii, Sotiates, Tencteri, Ubii, Usipetes, Veneti (Gauls), Gauls |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [**Celtic**](/Tarnholm/ris-wiki/wiki/religions-celtic) | 42 | Galatians, Belgae, Taurisci, Boii, Eravisci, Scordisci, Vindelici, Volcae, Aedui, Allobroges, Anartes, Arverni, Aulerci, Bituriges, Cenomani, Helvetii, Norici, Senones, Sequani, Cisalpine Boii, Eburones, Insubres, Salassi, Salluvii, Teurisci, Treveri, Tylis, Volcae (Gaul), Ambrones, Apuani, Breuni, Cadurci, Corsi, Ingauni, Nervii, Osismii, Sotiates, Tencteri, Ubii, Usipetes, Veneti (Gauls), Gauls |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/venetic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [**Venetic**](/Tarnholm/ris-wiki/wiki/religions-venetic) | 1 | Veneti |
 
 ## What its settlements look like
@@ -148,7 +147,7 @@ _No government level names this culture. All 4 levels of the 4 government chains
 
 ## What it lets you raise
 
-**2** unit types name this culture in a recruitment gate, out of the 743 distinct units the mod's 29,894 `recruit` lines name. These are the ones open to a Gallic faction *because* it is Gallic — a faction's own roster and the regional units it can raise where it holds the right province are on its own page.
+**2** unit types name this culture in a recruitment gate, out of the 744 distinct units the mod's 29,752 `recruit` lines name. These are the ones open to a Gallic faction *because* it is Gallic — a faction's own roster and the regional units it can raise where it holds the right province are on its own page.
 
 | | Unit | Raised at |
 |:-:|---|---|

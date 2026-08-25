@@ -1,8 +1,8 @@
-# Umbrian General
+# Umbrian General's Bodyguard
 
 [← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/umbrian_general_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/umbrian_general.png" alt="Umbrian General unit card" width="164" align="right"></a>
+<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/umbrian_general_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/umbrian_general.png" alt="Umbrian General's Bodyguard unit card" width="164" align="right"></a>
 
 **Class:** heavy · **Category:** cavalry
 
@@ -10,17 +10,17 @@
 
 | | | Rank in roster |
 |---|---:|---|
-| Attack | 12 | `█████·····` 54% |
+| Attack | 12 | `██████····` 55% |
 | Charge bonus | 29 | `█████████·` 88% |
 | Weapon | spear | |
 | Armour | 12 | `███████···` 71% |
-| Defence skill | 20 | `█████·····` 49% |
-| Shield | 4 | `█████·····` 48% |
+| Defence skill | 20 | `█████·····` 48% |
+| Shield | 4 | `█████·····` 49% |
 | Morale | 15 | `█████████·` 91% |
 | Discipline | normal | |
 | Training | highly_trained | |
 | Recruitment cost | 4,683 dn | `██████████` 96% |
-| Upkeep per turn | 71 dn | `█·········` 3% |
+| Upkeep per turn | 71 dn | `█·········` 2% |
 | Turns to recruit | 4 |  |
 
 
@@ -54,6 +54,8 @@ A core roster unit for one faction, which can raise it anywhere it holds the rig
 
 ## Description
 
-Needs description
+This general has a bodyguard of loyal spear-armed cavalry to accompany him onto the field. Armed with spears, these men are shock cavalry, able to deliver a devastating charge attack; they are then well trained enough to fight effectively in continued hand-to-hand combat.
+
+Like all general's guards, this unit is best committed to the fight at the point of crisis, when the general's inspirational leadership and the combat power of his men can tip the balance.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

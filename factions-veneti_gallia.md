@@ -10,7 +10,7 @@
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/veneti_gallia.png" alt="Veneti (Gauls)" width="120" height="120" style="vertical-align:middle">
 
-**[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) · **1** settlement · capital **Venetium** · **3,800** people · **2** characters · **19** faction units · **429** regional
+**[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) · **1** settlement · capital **Venetium** · **4,200** people · **2** characters · **19** faction units · **429** regional
 
 </div>
 
@@ -22,16 +22,16 @@
 
 ## Starting settlements
 
-Veneti (Gauls) begins with **1 settlement** and **3,800** people.
+Veneti (Gauls) begins with **1 settlement** and **4,200** people.
 
 | Settlement | Region | Size | Population | Already built |
 |---|---|---|---:|---|
-| [Venetium](/Tarnholm/ris-wiki/wiki/settlements-Venetium) **(capital)** | [Venetia-Aremorica](/Tarnholm/ris-wiki/wiki/regions-Venetia-Aremorica) | large town | 3,800 | 13 buildings |
+| [Venetium](/Tarnholm/ris-wiki/wiki/settlements-Venetium) **(capital)** | [Venetia-Aremorica](/Tarnholm/ris-wiki/wiki/regions-Venetia-Aremorica) | large town | 4,200 | 13 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Venetium](/Tarnholm/ris-wiki/wiki/settlements-Venetium), in [Venetia-Aremorica](/Tarnholm/ris-wiki/wiki/regions-Venetia-Aremorica)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Slash and Burn (Crops)](/Tarnholm/ris-wiki/wiki/buildings-shifting_cultivation), [Lumber Camp (Rural)](/Tarnholm/ris-wiki/wiki/buildings-timber_industry), [Saltworks (Industry)](/Tarnholm/ris-wiki/wiki/buildings-salt_production), [The Carnac Stones](/Tarnholm/ris-wiki/wiki/buildings-temples_unique)
+**[Venetium](/Tarnholm/ris-wiki/wiki/settlements-Venetium), in [Venetia-Aremorica](/Tarnholm/ris-wiki/wiki/regions-Venetia-Aremorica)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Saltworks (Industry)](/Tarnholm/ris-wiki/wiki/buildings-salt_production), [Slash and Burn (Crops)](/Tarnholm/ris-wiki/wiki/buildings-shifting_cultivation), [The Carnac Stones](/Tarnholm/ris-wiki/wiki/buildings-temples_unique), [Lumber Camp (Rural)](/Tarnholm/ris-wiki/wiki/buildings-timber_industry)
 
 </details>
 

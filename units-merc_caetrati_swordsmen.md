@@ -12,17 +12,17 @@
 
 | | | Rank in roster |
 |---|---:|---|
-| Attack | 10 | `███·······` 27% |
+| Attack | 17 | `█████████·` 90% |
 | Charge bonus | 16 | `███████···` 69% |
 | Weapon | spear | |
 | Armour | 5 | `████······` 36% |
-| Defence skill | 22 | `██████····` 60% |
+| Defence skill | 22 | `██████····` 59% |
 | Shield | 1 | `███·······` 25% |
 | Morale | 10 | `███·······` 30% |
 | Discipline | impetuous | |
 | Training | untrained | |
-| Recruitment cost | 2,314 dn | `██████····` 62% |
-| Upkeep per turn | 565 dn | `███·······` 31% |
+| Recruitment cost | 2,328 dn | `██████····` 63% |
+| Upkeep per turn | 568 dn | `███·······` 33% |
 | Turns to recruit | 2 |  |
 
 

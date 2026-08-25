@@ -664,14 +664,14 @@ These are the mod's own, quoted from the game files unchanged.
 | `faction_religion_aeolian` | `factions { boeotia, thessaly, }` |
 | `faction_religion_arab` | `factions { nabataea, saba, thamud, lihyan, minaeans, qataban, himyar, hadhramaut, gerrha, palmyra, }` |
 | `faction_religion_arcadian` | `factions { megalopolis, }` |
-| `faction_religion_armenian` | `factions { armenia, armenia_minor, colchians, iberians, albanians, sophene, commagene, }` |
+| `faction_religion_armenian` | `factions { armenia, armenia_minor, sophene, commagene, }` |
 | `faction_religion_assyrian` | `factions { osrhoene, }` |
 | `faction_religion_baltic` | `factions { venedae, }` |
 | `faction_religion_bithynian` | `factions { bithynia, }` |
 | `faction_religion_bosporan` | `factions { bosporan, }` |
 | `faction_religion_cappadocian` | `factions { cappadocia, pontus, }` |
 | `faction_religion_carian` | `factions { chrysaoria, }` |
-| `faction_religion_caucasian` | `factions { heniochi, mossynoeci, }` |
+| `faction_religion_caucasian` | `factions { heniochi, mossynoeci, colchians, iberians, albanians, }` |
 | `faction_religion_celtic` | any one of 1 alternatives — too long to quote here |
 | `faction_religion_cilician` | `factions { cilicians, }` |
 | `faction_religion_dardanian` | `factions { dardania, }` |
@@ -680,7 +680,7 @@ These are the mod's own, quoted from the game files unchanged.
 | `faction_religion_egyptian` | `factions { egypt, }` |
 | `faction_religion_epirote` | `factions { epirus, }` |
 | `faction_religion_ethiopian` | `factions { kush, axum, timbuktu, }` |
-| `faction_religion_germanic` | `factions { chatti, cimbri, lugii, suebi, sugambri, chauci, cherusci, gauts, bastarnae, langobardi, marcomanni, quadi, hermunduri, }` |
+| `faction_religion_germanic` | `factions { chatti, cimbri, lugii, suebi, sugambri, frisii, chauci, cherusci, gauts, bastarnae, langobardi, marcomanni, quadi, hermunduri, }` |
 | `faction_religion_greco_bactrian` | `factions { bactria, }` |
 | `faction_religion_iberian` | `factions { edeta, basti, ilici, ilergetes, lacetani, oretani, asta, carmo, arse, }` |
 | `faction_religion_illyrian` | `factions { ardiaei, labeatae, illyrian_kingdom, }` |

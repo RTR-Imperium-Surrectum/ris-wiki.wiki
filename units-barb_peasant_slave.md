@@ -11,10 +11,10 @@
 | | | Rank in roster |
 |---|---:|---|
 | Attack | 6 | `█·········` 5% |
-| Charge bonus | 1 | `█·········` 1% |
+| Charge bonus | 1 | `█·········` 4% |
 | Weapon | knife | |
 | Armour | 1 | `█·········` 0% |
-| Defence skill | 5 | `█·········` 0% |
+| Defence skill | 5 | `█·········` 1% |
 | Shield | 0 | `█·········` 0% |
 | Morale | 2 | `█·········` 0% |
 | Discipline | low | |

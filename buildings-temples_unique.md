@@ -36,15 +36,11 @@ Costs in denarii, build time in turns.
 
 ![Acropolis of Athens](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/art/greek__temple_unique_sp1.png)
 
-**The Acropolis is a flat-topped rock which rises 150 m above sea level in the city of Athens. It functions as the religious center of the city and many temples are located there including the temple of Athena Polias, protectress of the city.**
+The Acropolis is a flat-topped rock which rises 150 m above sea level in the city of Athens.The classical Parthenon was constructed between 447-432 BCE to be the focus of the Acropolis building complex. It was dedicated to the goddess Athena Parthenos (Virgin). The temple's main function was to shelter the monumental statue of Athena that was made by Pheidias out of gold and ivory. The temple and the chryselephantine statue were dedicated in 438, although work on the sculptures of its pediment continued until completion in 432 BCE.
 
-The Acropolis is a flat-topped rock rising 150 m above sea level in Athens. It has been important since the Mycenaeans established the megaron as a fort on this hill. With the re-organization of the Panathenaic festival in 566 BCE, the first monumental temple of Athena Polias was built. This Doric limestone building, the "Bluebeard" temple, was named after its pedimental three-bodied man-serpent sculpture. The "Older Parthenon" was started following the victory at Marathon, but caught unfinished by the invading Persians in 480 BCE and razed to the ground.
+In 437 BCE Mnesicles started building the Propylaia, a monumental gateway that served as the entrance to the Acropolis in Athens. South of the Propylaia, building of the small Ionic Temple of Athena Nike commenced. The Temple of Athena Nike was an expression of Athens' ambition to be the leading Greek city state in the Mediterranean region. Between the temple of Athena Nike and the Parthenon there was the sanctuary of Artemis Brauronia, the goddess represented as a bear and worshipped especially in Brauron on the east coast of Attica. She was the goddess of hunting, wild animals and wilderness, and the protectress of girls and women.
 
-Most major temples were rebuilt under Pericles during the Golden Age. After victory at Eurymedon in 468 BCE, Kimon and Themistocles ordered reconstruction of southern and northern walls. Pericles entrusted the Parthenon to architects Ictinus and Callicrates. Constructed between 447-432 BCE, it was dedicated to Athena Parthenos (Virgin). Its main function was to shelter Pheidias's monumental gold and ivory statue.
-
-In 437 BCE Mnesicles started building the Propylaia, a monumental gateway entrance to the Acropolis. The small Ionic Temple of Athena Nike was built south of the Propylaia. The Erechtheion replaced the "Old Temple", housing all the ancient shrines and rituals. Its east end was dedicated to Athena Polias with the ultra-sacred wooden statue, while the west part was devoted to Poseidon-Erechtheus.
-
-Between the Temple of Athena Nike and the Parthenon stood the sanctuary of Artemis Brauronia, the goddess represented as a bear. Athens was the most important cultural centre of the Classical Period. During the Hellenistic period, despite new political centres, Athens remained an essential centre of artistic radiance. The Acropolis became kind of a theatre of memory linking the glory days of Athens with the new powers of the world.
+The city of Athens was without doubt the most important cultural centre of the Classical Period. Later, during the Hellenistic period, and despite a decrease in its importance due to the advent of new political centres and cultural forces, Athens did not cease to be an important city and an essential centre of considerable artistic radiance. In the new Hellenism that emerged from the expeditions of Alexander the Great, the city occupied a special place for its heritage. While still functioning as a religious centre, the Acropolis, in a sense, became kind of a theatre of memory linking the glory days of Athens with the new powers of the world.
 
 | | |
 |---|---|
@@ -509,7 +505,7 @@ These are the mod's own, quoted from the game files unchanged.
 
 | Shorthand | Stands for |
 |---|---|
-| `faction_religion_armenian` | `factions { armenia, armenia_minor, colchians, iberians, albanians, sophene, commagene, }` |
+| `faction_religion_armenian` | `factions { armenia, armenia_minor, sophene, commagene, }` |
 | `faction_religion_group_hellenic` | any one of 1 alternatives — too long to quote here |
 | `faction_religion_group_thracian` | `factions { bithynia, paeonia, asti, dentheletae, getae, cabyle, maedi, odrysians, bessi, costoboci, buri, crobyzi, tyragetae, triballi, }` |
 | `faction_religion_iranian` | `factions { atropatene, parni, osrhoene, persis, }` |

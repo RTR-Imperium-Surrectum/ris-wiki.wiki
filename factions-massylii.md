@@ -10,7 +10,7 @@
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/massylii.png" alt="Massylii" width="120" height="120" style="vertical-align:middle">
 
-**[Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/libyan.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Libyan](/Tarnholm/ris-wiki/wiki/religions-libyan) · **2** settlements · capital **Thugga** · **4,300** people · **3** characters · **12** faction units · **432** regional
+**[Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/libyan.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Libyan](/Tarnholm/ris-wiki/wiki/religions-libyan) · **2** settlements · capital **Thugga** · **5,000** people · **3** characters · **12** faction units · **432** regional
 
 </div>
 
@@ -30,17 +30,17 @@
 
 ## Starting settlements
 
-Massylii begins with **2 settlements** and **4,300** people.
+Massylii begins with **2 settlements** and **5,000** people.
 
 | Settlement | Region | Size | Population | Already built |
 |---|---|---|---:|---|
-| [Thugga](/Tarnholm/ris-wiki/wiki/settlements-Thugga) **(capital)** | [Tobgaxag](/Tarnholm/ris-wiki/wiki/regions-Tobgaxag) | large town | 2,800 | 11 buildings |
-| [Zama](/Tarnholm/ris-wiki/wiki/settlements-Zama) | [Zama Meizon](/Tarnholm/ris-wiki/wiki/regions-Zama_Meizon) | town | 1,500 | 4 buildings |
+| [Thugga](/Tarnholm/ris-wiki/wiki/settlements-Thugga) **(capital)** | [Tobgaxag](/Tarnholm/ris-wiki/wiki/regions-Tobgaxag) | large town | 3,000 | 11 buildings |
+| [Zama](/Tarnholm/ris-wiki/wiki/settlements-Zama) | [Zama Meizon](/Tarnholm/ris-wiki/wiki/regions-Zama_Meizon) | town | 2,000 | 4 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Thugga](/Tarnholm/ris-wiki/wiki/settlements-Thugga), in [Tobgaxag](/Tarnholm/ris-wiki/wiki/regions-Tobgaxag)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Irrigation Ditches (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Olive Grove (Rural)](/Tarnholm/ris-wiki/wiki/buildings-olive_cultivation), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Thugga](/Tarnholm/ris-wiki/wiki/settlements-Thugga), in [Tobgaxag](/Tarnholm/ris-wiki/wiki/regions-Tobgaxag)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Irrigation Ditches (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Olive Grove (Rural)](/Tarnholm/ris-wiki/wiki/buildings-olive_cultivation)
 
 **[Zama](/Tarnholm/ris-wiki/wiki/settlements-Zama), in [Zama Meizon](/Tarnholm/ris-wiki/wiki/regions-Zama_Meizon)** — [Small Colony](/Tarnholm/ris-wiki/wiki/buildings-colony), [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region)
 

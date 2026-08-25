@@ -56,11 +56,11 @@ Acquisition is tied to traits: [Eligible For Feasting](/Tarnholm/ris-wiki/wiki/t
 
 | When | Chance | Conditions |
 |---|---:|---|
-| at the end of the character's turn | 2% | `EndedInSettlement and RemainingMPPercentage = 100 and SettlementBuildingExists >= awesome_temple and SettlementBuildingExists >= bardic_circle and Trait Superstitious >= 1 and not FactionType getae and not FactionType si…` |
-| at the end of the character's turn | 2% | `EndedInSettlement and RemainingMPPercentage = 100 and SettlementBuildingExists >= bardic_circle and Trait Superstitious >= 1 and Trait CelticFeast >= 2 and not FactionType getae and not FactionType siraces and not Factio…` |
-| at the end of the character's turn | 2% | `EndedInSettlement and RemainingMPPercentage = 100 and SettlementBuildingExists >= brewery and SettlementBuildingExists >= bardic_circle and Trait Superstitious >= 1 and not FactionType getae and not FactionType siraces a…` |
-| at the end of the character's turn | 2% | `EndedInSettlement and RemainingMPPercentage = 100 and SettlementBuildingExists >= hospital_2 and SettlementBuildingExists >= bardic_circle and Trait Superstitious >= 1 and not FactionType getae and not FactionType sirace…` |
-| at the end of the character's turn | 2% | `EndedInSettlement and RemainingMPPercentage = 100 and SettlementBuildingExists >= awesome_temple and SettlementBuildingExists >= bardic_circle and Trait Superstitious >= 1 and not FactionType getae and not FactionType si…` |
+| at the end of the character's turn | 2% | `EndedInSettlement and RemainingMPPercentage > 90 and SettlementBuildingExists >= awesome_temple and SettlementBuildingExists >= bardic_circle and Trait Superstitious >= 1 and not FactionType getae and not FactionType sir…` |
+| at the end of the character's turn | 2% | `EndedInSettlement and RemainingMPPercentage > 90 and SettlementBuildingExists >= bardic_circle and Trait Superstitious >= 1 and Trait CelticFeast >= 2 and not FactionType getae and not FactionType siraces and not Faction…` |
+| at the end of the character's turn | 2% | `EndedInSettlement and RemainingMPPercentage > 90 and SettlementBuildingExists >= brewery and SettlementBuildingExists >= bardic_circle and Trait Superstitious >= 1 and not FactionType getae and not FactionType siraces an…` |
+| at the end of the character's turn | 2% | `EndedInSettlement and RemainingMPPercentage > 90 and SettlementBuildingExists >= hospital_2 and SettlementBuildingExists >= bardic_circle and Trait Superstitious >= 1 and not FactionType getae and not FactionType siraces…` |
+| at the end of the character's turn | 2% | `EndedInSettlement and RemainingMPPercentage > 90 and SettlementBuildingExists >= awesome_temple and SettlementBuildingExists >= bardic_circle and Trait Superstitious >= 1 and not FactionType getae and not FactionType sir…` |
 
 </details>
 
@@ -88,7 +88,7 @@ Acquisition is tied to the trait: [Reverent](/Tarnholm/ris-wiki/wiki/traits-r#re
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 2% | `Trait Pious >= 3 and RemainingMPPercentage = 100 and CultureType roman and SettlementName Rome` |
+| ending a turn in a settlement | 2% | `Trait Pious >= 3 and RemainingMPPercentage > 90 and CultureType roman and SettlementName Rome` |
 
 </details>
 
@@ -360,7 +360,7 @@ Acquisition is tied to the trait: [Skilled Cavalry Commander](/Tarnholm/ris-wiki
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 1% | `RemainingMPPercentage = 100 and Trait GoodCavalryGeneral >= 1 and FactionType trinovantes` |
+| ending a turn in a settlement | 1% | `RemainingMPPercentage > 90 and Trait GoodCavalryGeneral >= 1 and FactionType trinovantes` |
 
 </details>
 
@@ -417,8 +417,8 @@ Acquisition is tied to the trait: [Benevolent Ruler](/Tarnholm/ris-wiki/wiki/tra
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 80% | `IsGeneral and RemainingMPPercentage = 100 and SettlementBuildingExists >= scriptorium and I_TurnNumber >=  440 and I_TurnNumber <=  502 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_re…` |
-| at the end of the character's turn | 20% | `EndedInSettlement and RemainingMPPercentage = 100 and SettlementBuildingExists >= scriptorium and not CultureType barbarian and not CultureType celtiberian and not CultureType brittonic and not CultureType germanic and n…` |
+| ending a turn in a settlement | 80% | `IsGeneral and RemainingMPPercentage > 90 and SettlementBuildingExists >= scriptorium and I_TurnNumber >=  440 and I_TurnNumber <=  502 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_reb…` |
+| at the end of the character's turn | 20% | `EndedInSettlement and RemainingMPPercentage > 90 and SettlementBuildingExists >= scriptorium and not CultureType barbarian and not CultureType celtiberian and not CultureType brittonic and not CultureType germanic and no…` |
 
 </details>
 
@@ -446,10 +446,10 @@ Acquisition is tied to traits: [Untouched By Fear](/Tarnholm/ris-wiki/wiki/trait
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 7% | `CultureType barbarian and RemainingMPPercentage = 100 and SettlementBuildingExists >= awesome_temple and Trait Brave >= 1 and not Trait PublicAtheism >= 1 and not Trait Pragmatic >= 2 and not Trait Sacrilegious >= 1 and …` |
-| at the end of the character's turn | 7% | `EndedInSettlement and RemainingMPPercentage = 100 and SettlementBuildingExists >= awesome_temple and FactionType arevaci and IsGeneral` |
-| at the end of the character's turn | 7% | `EndedInSettlement and RemainingMPPercentage = 100 and SettlementBuildingExists >= awesome_temple and FactionType trinovantes and IsGeneral` |
-| ending a turn in a settlement | 7% | `CultureType barbarian and RemainingMPPercentage = 100 and SettlementBuildingExists >= awesome_temple and Trait Brave >= 1 and not Trait PublicAtheism >= 1 and not Trait Pragmatic >= 2 and not Trait Sacrilegious >= 1 and …` |
+| ending a turn in a settlement | 7% | `CultureType barbarian and RemainingMPPercentage > 90 and SettlementBuildingExists >= awesome_temple and Trait Brave >= 1 and not Trait PublicAtheism >= 1 and not Trait Pragmatic >= 2 and not Trait Sacrilegious >= 1 and n…` |
+| at the end of the character's turn | 7% | `EndedInSettlement and RemainingMPPercentage > 90 and SettlementBuildingExists >= awesome_temple and FactionType arevaci and IsGeneral` |
+| at the end of the character's turn | 7% | `EndedInSettlement and RemainingMPPercentage > 90 and SettlementBuildingExists >= awesome_temple and FactionType trinovantes and IsGeneral` |
+| ending a turn in a settlement | 7% | `CultureType barbarian and RemainingMPPercentage > 90 and SettlementBuildingExists >= awesome_temple and Trait Brave >= 1 and not Trait PublicAtheism >= 1 and not Trait Pragmatic >= 2 and not Trait Sacrilegious >= 1 and n…` |
 
 </details>
 
@@ -477,7 +477,7 @@ Acquisition is tied to the trait: [Casual Adulterer](/Tarnholm/ris-wiki/wiki/tra
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 4% | `Trait Girls >= 1 and SettlementBuildingExists >= proconsuls_palace and I_TurnNumber >=  850 and RemainingMPPercentage = 100 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
+| ending a turn in a settlement | 4% | `Trait Girls >= 1 and SettlementBuildingExists >= proconsuls_palace and I_TurnNumber >=  850 and RemainingMPPercentage > 90 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
 
 </details>
 
