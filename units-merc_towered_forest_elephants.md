@@ -27,12 +27,12 @@
 
 ### Weapons
 
-> Its **secondary** attack is the stronger one — 25 against 6.
+> Its **secondary** attack is the stronger one — 15 against 6.
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 6 | 25 |
-| Charge bonus | 0 | 10 |
+| Attack | 6 | 15 |
+| Charge bonus | 0 | 1 |
 | Type | missile · archery | melee · other |
 | Damage | piercing | blunt |
 | Projectile | arrow | — |
@@ -45,8 +45,8 @@
 
 | | Primary | Secondary |
 |---|---|---|
-| Armour | 10 | 12 |
-| Defence skill | 1 | 24 |
+| Armour | 10 | 13 |
+| Defence skill | 1 | 38 |
 | Shield | 0 | — |
 | Material | leather | leather |
 
