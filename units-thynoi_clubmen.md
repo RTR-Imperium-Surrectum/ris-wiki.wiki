@@ -69,3 +69,10 @@ Xenophon at first only heard the story of the Thynoi ferociousness in battle fro
 
 Though it is only a relatively short passage in the source, it shows how dangerous the Thracian mountain tribes, the Thynoi in particular, could be. Their equipment is typically Thracian: colourful cloaks and tunics, fox-skin caps in a Phrygian shape, heavy boots, peltai and javelins. Additionally, they carry the clubs they used to break the spears of the Greeks. They should be used for flanking charges or infantry support, but they should not be relied upon to hold the frontline or take on cavalry. Furthermore, their light armour and small shields make them susceptible to missile attacks.
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

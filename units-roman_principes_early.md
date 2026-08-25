@@ -70,3 +70,10 @@ The principes traditionally made up the second line in the Roman Republican mani
 
 While the principes of Polybios’ time (ca. 200-120 BC) were armed in the same manner as the hastati (Pol. VI.23.16), in Livy’s (ca. 59 BC – 17 AD) early account, referring to the Latin War (340-338 BC), they were described as wielding the ‘most magnificent arms’ (Liv. VIII.8.6: “insigni bus maxime armis”). This reinforces the idea that the principes used to be understood as the “main line” of the Roman legion. Similar to the hastati, they carry the scutum (an oval oblong shield), which in the early 3rd century BC still resembled the Gallic flat oval shield (see: Aes Signatum (bronze ingot), dated to 280-250 BC, depicting an oval shield; British Museum Collection nr. 1867,0212.3). In terms of armour, they wear bronze muscle cuirasses, bronze pectoral armour, and linothorakes, which were very common in Latium and Campania in the 4th to early 3rd century BC (see: Burns, The Cultural and Military Significance of the South Italic Warior's Panoply (2006), pp. 307-322). Their helmets are of the popular Montefortino type, decorated with triple-feather crests, as described by Polybios (VI.23.12) and shown on reliefs and preserved in archaeological findings (Galluccio, Glu Elmi di Tipo Montefortino con Decorazioni apicali dal Mare di Sicilia [2023]). Besides the famous pilum (javelin), they are armed with Celtic double-edged swords of the La-Tène type, which were probably the predecessors of the famous gladius hispaniensis. One, dated to the 4th century BC, has been found at San Vittore in Lazio, inscribed with ‘Tr[ebonius] Pomponius, [son of] Gaius, made [m]e in Rome’ (Taylor, Panoply and Identity during the Roman Republic (2020), p. 36). Last but not least, the principes’ left legs are protected by bronze greaves.
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

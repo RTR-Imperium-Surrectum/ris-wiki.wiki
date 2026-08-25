@@ -78,3 +78,10 @@ Italiote Epibatai are armed with a typically Southern Italic panoply. Greek musc
 
 "They fought at such close quarters that they not only discharged missiles, but even used their swords in hand-to-hand fighting. […]. The vessels were so crowded together that hardly any missile failed to reach its aim or fell into the water. They pressed forward front to front like a line of infantry, and the combatants made their way from ship to ship."
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

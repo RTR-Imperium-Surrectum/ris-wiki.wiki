@@ -1216,3 +1216,11 @@ Acquisition is tied to traits: [Ignorant](/Tarnholm/ris-wiki/wiki/traits-i#ignor
 | ending a turn in a settlement | 1% | `RemainingMPPercentage = 100 and SettlementBuildingExists >= academy and Trait Ignorance = 0 and RandomPercent < 10 and IsGeneral` |
 
 </details>
+
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

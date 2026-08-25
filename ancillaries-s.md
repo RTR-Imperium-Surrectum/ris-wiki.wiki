@@ -2224,3 +2224,11 @@ Acquisition is tied to the trait: [Junior Admiral](/Tarnholm/ris-wiki/wiki/trait
 | ending a turn in a settlement | 2% | `AgentType = diplomat and SettlementBuildingExists >= market and HasResource aor_syrian` |
 
 </details>
+
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

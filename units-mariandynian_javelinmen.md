@@ -84,3 +84,10 @@ This event earned Herakleia even more prestige in the Greek world and their harb
 
 After the annexion of Mariandynia, Herakleia Pontike became a major player in the Pontic area. Under powerful and merciless tyrants, they became more and more independent from the Persians and preserved their autonomy in the age of Alexander. When Dionysios of Herakleia died in 305 BC, shortly after taking on the title of King, his empire stretched from the Rhebas river in the West to Kytoros in Paphlagonia in the East, while the old Milesian colonies Sesamos, Kromna, Tion, and Kytoros had become Perioikoi towns and the new metropolis Amastris was named after the wife and successor of Dionysios (Burstein, Outpost of Hellenism (1974) pp. 72-74 and 79; cf. Memn. 4.6 for the royal title). Even though Herakleia would lose parts of its eastern territory in the beginning of the 3rd century BC, it remained a regional power and there was thus no chance for the Mariandynians to break out of their servitude. They kept serving Herakleia, and we have armed them in the way Herodotus (7.72.1) described them: ‘The Paphlagonians in the army had woven helmets on their heads, and small shields and short spears, and also javelins and daggers; they wore their native shoes that reach midway to the knee. The Ligyes and [...] Mariandyni [...] were equipped like the Paphlagonians’. The woven helmets are much like Phrygian caps, while we have given the Mariandynians Greek style clothes, since the soldiers would be partly equipped by the Herakleiots. Even though their status was one of Helots, they still played an important role in the small Herakleiote Empire and can serve a player in RIS well enough.
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

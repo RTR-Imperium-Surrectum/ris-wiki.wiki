@@ -58,3 +58,10 @@ A core roster unit for 12 factions, each able to raise it anywhere they hold the
 
 The freemen hundred are chosen from among the youngest and fittest men of their canton to run alongside the cavalry. Modestly armed with shields and frameae, but exceptionally swift and agile, and excelling at taking out enemy mounts.
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

@@ -204,3 +204,11 @@ Appears on family members — generals, governors, leaders.
 | after a battle | +1 | 100% | `WonBattle and Trait SpoilsManager < 1 and Trait SpoilsScrooge < 1 and Trait SpoilsPopular < 1 and Trait SpoilsPopulist < 1 and Trait SpoilsChampion < 1 and Trait SpoilsPatriot < 1 and Trait SpoilsIncompetent < 1 and Trai…` |
 
 </details>
+
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

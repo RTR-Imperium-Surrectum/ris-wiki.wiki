@@ -45,3 +45,10 @@ _No recruitment route for this unit was found in the building files._
 
 In the Gallic wars, X Equestris played an important role in Caesar's military success and for this reason is sometimes said to have been his favourite. In Caesar's campaigns they were present at the battle against the Nervians, the invasions of Britain, and the siege of Gergovia. They remained faithful to Caesar in the civil war against Pompey, being present in the battles of Pharsalus (49 BC) and Munda (45 BC). In 45 BC Caesar disbanded the legion, giving the veterans farmlands near Narbonne.
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

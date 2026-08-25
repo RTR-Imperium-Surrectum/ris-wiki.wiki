@@ -73,3 +73,10 @@ The Agrianes first appear in the historical records as subjects of the mighty Od
 
 After not only repeatedly proving their worth but also excelling at the tasks and challenges they were confronted with on Alexander’s campaigns, Agrianian peltasts saw continuous service in the armies of the Diadochoi after Alexander’s death. They did not only serve the Antigonids of Macedon (Liv. 33.18.8; 14; Polyb. 2.62.2; 10.42.2; until their defeat against the Romans at Pydna in 168 BC: Liv. 42.51.5). The famous battle of Raphia between Ptolemy IV Philopator (c. 244 – 204 BC) and Antiochos III the Great (241 – 187 BC) in 217 BC saw many mercenaries, allies, Greeks, and non-Greeks from all over the territories of both forces recruited into the military to bolster the respective armies. Here, the Agrianes appear again, this time not as peltasts, but together with the Persians as slingers and archers (Pol. 5.79.6). Their equipment is not specified, though it might have been a mixture of the standard protective gear in Hellenistic armies (Pilos and Phrygian helmets), and traces of their native fashion and equipment (the famous Thracian sicas, cloaks, patterned tunics, and boots). Furthermore, they carry wicker Pelte shields with Thracian designs, not only to protect themselves during the skirmishing phase, but also to get involved in melee combat in case of emergencies, special tasks, or plugging the main line.
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

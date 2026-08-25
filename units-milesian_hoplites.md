@@ -87,3 +87,10 @@ In the summer of 334 BC, Miletos faced a new challenge: Alexander the Great. Aft
 
 As we have seen, the largest part of Miletos’ military was long made up of hoplites. There is no direct evidence for their armament in the Hellenistic period, but the equipment of hoplites is well known: the dory (spear) for melee, xiphos or kopis sword (they have a mix) as backup weapon, and a big, round, wooden aspis shield with some bronze cover. Images known from Milesian coinage feature on these shields thanks to the industrious work of the RIS art department. Phrygian and crested Attic helmets are typical for hoplites, and since Phrygia is in Asia Minor, their inclusion in Miletos seemed reasonable enough. The military boots are Greek standard variants, and we picked them over greaves since older depictions of Milesian Hoplites (from Kazartepe, 6th century BC: most are now in the Altes Museum in Berlin) always have them wear boots, not greaves. Finally, the expensively looking chlamys (cloak) and the muscle cuirasses fit the image of a rich city with traditional values.
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

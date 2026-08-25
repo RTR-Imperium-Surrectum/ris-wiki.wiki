@@ -61,3 +61,10 @@ _…and 3 more._
 
 The Numidian Cavalry were lightly armed and unprepossessing in appearance. They wore no armour, but only light, baggy, sleeveless tunics of undyed wool. They carried small, light, boss-less and rimless leather shields, and rode into battle with a bundle of javelins with iron heads, which enabled them to skirmish like mounted peltasts.
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

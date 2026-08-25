@@ -589,3 +589,11 @@ Acquisition is tied to the trait: [Anger](/Tarnholm/ris-wiki/wiki/traits-a#anger
 | ending a turn in a settlement | 2% | `RemainingMPPercentage = 100 and SettlementBuildingExists >= scriptorium_sp3 and SettlementBuildingExists >= baths and RandomPercent < 10 and IsGeneral` |
 
 </details>
+
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

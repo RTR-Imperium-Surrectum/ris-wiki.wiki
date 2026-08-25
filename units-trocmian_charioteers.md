@@ -58,3 +58,10 @@ A core roster unit for 3 factions, each able to raise it anywhere they hold the 
 
 The Trocmi were a Gallic people in northeast Galatia, one of the three old communities in that region, the Tectosages, the Tolistobogi and themselves, who were at one stage in a treaty with Rome against Pontus. Their capital was at Tavium, but after Manlius' subjugation in 189 B.C their lands were finally given to Deiotarus around 45 B.C, who eventually ruled an area from Galatia to Armenia Minor.
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

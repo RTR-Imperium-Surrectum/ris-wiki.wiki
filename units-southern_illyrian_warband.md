@@ -76,3 +76,10 @@ By the timeframe of RIS, several Southern Illyrian groups were considered strong
 
 These Southern Illyrian Levy have a light assortment of equipment, mostly of Illyrian origin, as these men were not elites, so were unable to afford imported Greek or Celtic goods. They represent tribal or even more localised clan warriors who serve their community or alliance, and reflect the rather complex nature of social structures found in Southern Illyria (Mihajlovic, Tracing ethnicity backwards the case of the “Central Balkan Tribes” (2014) p. 99). They wield equipment most commonly associated with Illyrians: the Sibyna spear, javelins, as well as small, round shields made with hide or leather with a bronze boss (Wilkes (1996), p. 239). Some of them, exceptionally, wear the Illyrian helmet, to allow for this unit to represent slightly wealthier tribal levies too – not to mention the expectation that these men should be able to fight on the frontline on occasion if need arises!
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

@@ -592,3 +592,11 @@ per-city flavour text, read in game rather than reprinted 577 times here.
 | **Native of Urso** | no stat effects | 1 |
 | **Native of Utica** | no stat effects | 1 |
 | **Native of Volsinii** | no stat effects | 1 |
+
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

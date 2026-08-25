@@ -60,3 +60,10 @@ At least one of those pools sells to **any faction** that has an army in range â
 
 The infamous Harian terrors of the night. Weapons, shields and bodies painted pitch black, and only striking in the darkest of nights. Like an army of ghosts, they strike fear into the hearts of their enemies.
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

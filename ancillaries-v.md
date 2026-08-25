@@ -480,3 +480,11 @@ Acquisition is tied to the trait: [Casual Adulterer](/Tarnholm/ris-wiki/wiki/tra
 | ending a turn in a settlement | 4% | `Trait Girls >= 1 and SettlementBuildingExists >= proconsuls_palace and I_TurnNumber >=  850 and RemainingMPPercentage = 100 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
 
 </details>
+
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

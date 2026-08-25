@@ -73,3 +73,10 @@ The Thracian sica was a curved sword, slightly shorter than the romphaia. The wo
 
 The adoption of the thureos (oblong shield) must have happened before the Celtic invasion of Greece in 279 BC, as it appears in earlier sources (Webber (2011) ch. New Shields). A Thracian cavalryman on a tombstone from Abdera is armed with a thureos (Sekunda, Seleucid Army (1993), fig. 22) and Thracian cavalry continued carrying oval shields well into the time of their Roman service (tombstone of Rufus Sita, RIB 121). For clothing, the Thracian sica cavalrymen wear white tunics with black underlayers, and are additionally equipped with greaves (Plut. Aemilius 18, 5), and javelins. Their Chalcidian and Thraco-Attic helmets were widespread in Thrace at the time, as can be seen on the tomb painting of the royal necropolis in Kazanlak and in Thracian findings (Chalcidian helmet in the grave of Seuthes III: Marazov, Philomele's Tongue (2011), p. 174).
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

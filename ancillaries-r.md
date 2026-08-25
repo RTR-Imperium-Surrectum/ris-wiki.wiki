@@ -433,3 +433,11 @@ Acquisition is tied to traits: [Rational Concerns](/Tarnholm/ris-wiki/wiki/trait
 | ending a turn in a settlement | 2% | `IsGeneral and RemainingMPPercentage = 100 and SettlementBuildingExists >= stadium and RandomPercent < 10` |
 
 </details>
+
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

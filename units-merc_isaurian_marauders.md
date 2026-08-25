@@ -67,3 +67,10 @@ The Isaurians were fierce mountain warriors from the rugged southern Anatolian r
 
 The Isaurians also demonstrated resilience in sieges, notably in 323 BCE when the inhabitants of Isaura Old burned their city rather than surrender to Perdiccas, regent of Alexander the Great (Diod. Sic. 18.22). Ammianus Marcellinus (14.2) also underscores their adeptness in mountain combat, where their agility and intimate knowledge of rugged terrain allowed them to evade and overpower pursuing forces. However, when cornered on flat ground, the Isaurians’ limitations became apparent: "[...] they were allowed neither to stretch out their right arms nor poise their weapons [...] but they were slaughtered like defenceless sheep". Their defiance of external control often brought the Isaurians into conflict with larger powers. In the 1st century BCE, Publius Servilius Vatia ‘Isauricus’ conducted a campaign to subdue them, earning his cognomen after incorporating Isaura and its territories into the Roman province of Cilicia (Diod. Sic. 18.22.1–2). Even under Roman rule, they retained a fierce independence, with their territory later folded into the province of Galatia under Augustus (Feld, Barbarische Bürger (2005), p. 12). These warriors remained an enduring symbol of resistance, contributing soldiers to Roman armies while continuing their sporadic banditry and rebellions. Their dual reputation as fearsome raiders and valuable recruits reflects their complexity as both a menace and a resource in the ancient world.
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

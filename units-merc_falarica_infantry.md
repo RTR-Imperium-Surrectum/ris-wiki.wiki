@@ -61,3 +61,10 @@ _…and 72 more._
 
 Falarica Infantry are light infantry armed with a special javelin, the Falarica. The Falarica is a javelin that is set on fire before it is thrown, causing panic and discord in the enemy! They use it as their main weapon, throwing it before charging with their swords. Their light equipment, in the form of leather armour, a small round wooden shield (the Caetra), and a leather helmet, gives them the plenty of protection and agility required for good skirmisher troops. The only difference between them and "regular" Caetrati infantry is the use of the Falarica, a javelin that can be set ablaze, and which is the ultimate anti-elephant weapon, next only to the famous flaming pigs.
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

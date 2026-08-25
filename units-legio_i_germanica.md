@@ -45,3 +45,10 @@ _No recruitment route for this unit was found in the building files._
 
 Legio I Germanica, the German legion, was a Roman legion, possibly levied in 48 BC by Julius Caesar to fight for him in the civil war against Pompey. After the Batavian rebellion (70), the remaining men of the Germanica were added to Galba's seventh legion, which became VII Gemina. The emblem of Legio I is unknown, but it was probably Taurus, like all the other legions levied by Caesar.
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

@@ -67,3 +67,10 @@ Any faction holding one of the provinces below can field it.
 
 Large-scale deployment of naked warriors was a Celtic custom rather than a Germanic one. A notable exception to this were the Cimbrians, whom were under strong Celtic influence, or might even outright have been a Celtic group. The exact reason for why whole contingents of Cimbrians stripped bare before battle is not entirely certain, but it is clear that this display terrified their Roman enemies.
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

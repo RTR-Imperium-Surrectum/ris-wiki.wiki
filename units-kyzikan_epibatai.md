@@ -81,3 +81,10 @@ The king now proceeded to dig a tunnel beneath the walls, but the Kyzikans got w
 
 Superior organisation, superior defences, and superior experience in naval sieges were the factors that brought the Kyzikans victory and would preserve their independence for another century. The Epibatai must have played a crucial role in the successes of this special polis. Luckily, we know exactly how they were equipped: the funerary stele of one Demetrios, found at Panderma near Kyzikos and erected around 370 BC, shows a soldier in a fight on a battleship (it is now in the Glyptothek in Munich). He wears the aspis shield of a hoplite, a Linothorax, an uncrested Attic helmet, and a xiphos for melee. Since skirmishes between ships were common, we added the javelins (for their usage by marines cf. Morrison/Coates/Rankov, The Athenian Trireme (2000), p. 150), as well as some more common helmet types for variety.
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

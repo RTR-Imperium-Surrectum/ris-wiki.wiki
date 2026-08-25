@@ -70,3 +70,10 @@ Carthage had always drawn soldiers from Libya; the Libyan are tough, brave and h
 
 The light spearmen were especially useful, since their light equipment and great stamina make them reliable soldiers in the hot summers of Africa; where over more heavily armoured troops would be tired in seconds.
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

@@ -74,3 +74,10 @@ Demonstrating this traditional combat style, the Massaliote hoplite is armed wit
 
 Massaliote and Roman history became closely intertwined. Justin, in the second century AD, emphasised the theme of the longstanding Massaliote -Roman friendship: “In the time of King Tarquinus, a company of Phocaeans from Asia, sailing up the Tiber, formed an alliance with the Romans, and proceeding from thence to the inmost part of the gulf of Gaul, built the city of Massalia amidst the Ligurians and the savage Gallic tribes […]” (Justin 43.3). After Eumenes III of Pergamon was taken prisoner in 129 BC, the people of Massalia sent ambassadors to Rome to intercede in favour of Phocaea, their mother city.  The Roman senate had ordered Phocaea to be destroyed because it had taken up arms against the Roman people twice (Justin 37.1). The delegation successfully got a pardon, highlighting how well relations were kept with both their ancestors and the Roman senate. By the second half of the 2nd century BC, Massalia increasingly called for Roman assistance in its wars, resulting in the establishment of the Roman province of Gallia Narbonensis in 118 BC (Cic. Font. 5, 13; Vell. Pat. I, 15, 5). Massalia, still independent, received a buffer zone along the coast, while the Romans controlled the hinterland. During the civil war between Pompey and Caesar, the conservative timouchoi unsurprisingly sided with the Senate, thereby provoking a lengthy siege by Caesar in 49 BC (Caes. Civ. 2, 22). Massalia was overcome after a long fight; the city became a civitas foederati, allowing it to keep its own laws, but no independent foreign and military policy (Strab. IV, 1, 5). The Timouchoi, thus stripped of political power, were not actively needed anymore for active military duty. They would henceforth contribute financially to pay for Roman military protection rather than serve on the battlefield themselves.
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

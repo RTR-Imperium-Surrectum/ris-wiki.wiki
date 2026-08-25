@@ -70,3 +70,10 @@ A limestone figure found on the shore of Akhtanizovskii liman near ancient Tyram
 
 Spears, body armour, helmets, and clothes are rounded off with some Celtic torques around the necks of the warriors. These can be seen on several Bosporan statues from the 2nd and 3rd centuries AD (Heinen, Antike am Rand der Steppe (2006), pp. 43-48). They were probably symbols of wealth and bravery, and fit the diverse blend of cultural influences reflected in the armament of the Bosporan infantry in the 1st to 3rd century AD. Shaped by Celts, Sarmatians, and Romans in particular, the old Greek hoplites have evolved into a powerful, new unit of spearmen which can withstand the charges of even the most dangerous enemies.
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

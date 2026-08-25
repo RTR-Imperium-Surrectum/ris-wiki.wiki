@@ -68,3 +68,10 @@ Any faction holding one of the provinces below can field it.
 
 Burebista, the first who united the Dacian tribes, had an army of 200,000 men. He drove the Celtic Taurisci, Scordisci and Boii westwards, away from Dacian lands and conquered the Greek ports of Pontus Euxinus (from Apollonia to Olbia). All Dacian men had bows with poisoned arrows and war knives. Even priests joined battles armed with a spear and a bow. Many of Burebista's men were the inexperienced comati but he also had well trained troops comprised of professional soldiers that could be trusted to stand their ground and win the battle. Akantion Heavy Infantry consists of experienced soldiers and even nobles and wealthy people. In ancient Dacia it seems soldiers had a higher status than the common comati people. Many afforded iron or bronze helmets and had leather armour and even chainmail or scalemail armour. They wielded the well-known akantion spear which measured between 2.5 and 3 m and had an up to 50 cm blade.
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

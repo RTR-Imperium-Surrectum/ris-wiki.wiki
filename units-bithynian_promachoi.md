@@ -70,3 +70,10 @@ In the rest of the Menas epitaph, the deceased claims that he killed a Thracian 
 
 Having decided that Menas was a Bithynian promachos who lived in the early to mid-2nd century BC, it remains to see how such promachoi could have been armed. The connection with the peltasts is obvious, so we assumed that they would have worn javelins, and gone into battle without being hindered by the heaviest armour. Since they are clearly an elite - Menas is very proud of his deeds - they have received some helmets and linothorax armour, however. Their armour is finely decorated to display the self-image of the soldiers as “the bravest of the brave”. Further evidence for their equipment comes from other stelae that also attest the existence of such promachoi. The floor stele of Mokazis from Tarsos in Bithynia (now Adliye Köy) shows a peltast-like warrior with a straight sword, probably a xiphos (Rumscheid/Held, Erinnerungen an Mokazis (1994)). Meanwhile, the tomb stele of Diliporis features his son Numisios, whose appearance matches our promachoi in RIS almost perfectly. Clothed in tunic, linothorax, and high boots, his head is protected by a Chalcidian helmet while he carries two javelins and a rimless, round pelte shield. Finally, a short sword is hanging from his left hip (Cremer, Hellenistisch-römische Grabstelen 2. Bithynien (1991), p. 17, no. NS 1 fig. 4.). Therefore, Menas was by far not the only promachos in the Bithynian army, and the common inclusion of such warriors on Bithynian grave stelae of the 3rd to the 1st century BC proves that they were highly regarded. That a centaur appears on their shields, as on the coins of several Bithynian kings, such as Prusias II (r. 182-149 BC; silver coins like SNG Copenhagen 641 or SNG von Aulock 256), completes the literally epic look of these Bithynian Promachoi.
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

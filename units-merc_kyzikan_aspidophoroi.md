@@ -61,3 +61,10 @@ Kyzikos' most crucial relationship was its friendship with Pergamon and its Atta
 
 The militaries of the two states became increasingly aligned in the 2nd century BC. Aspis-bearing cavalry appeared in Pergamon as elsewhere in the Greek world by the late 3rd and early 2nd century BC (see the description of the (Attalid) Aspidophoroi). That the Kyzikan army followed this trend is proven by the stela of Stratonike, daughter of Apollonios, dated to circa the last third of the 2nd century BC and now kept in Basel. While Stratonike herself can be seen in the upper half of the stela, the lower half portrays a rider and a Hoplite. The horseman clearly carries an Aspis shield, alongside a Linothorax and possibly a (Phrygo-)Boiotian helmet. The Kyzikans supported Pergamon until the end of the kingdom in 133 BC and would have done so with citizen infantry and cavalry as well as a fleet. The Aspidophoroi were well-trained cavalrymen, adapted to the challenges of the time, and should not be underestimated.
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

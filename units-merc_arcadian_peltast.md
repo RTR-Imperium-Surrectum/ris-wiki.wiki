@@ -73,3 +73,10 @@ The new situation meant an increased need for soldiers. Though the Achaians woul
 
 In the course of the 3rd century BC, most of the Arcadian cities joined the Achaian League. The historian Polybios himself hailed from Arcadia’s largest city, fittingly called Megalopolis by the Thebans who sponsored its anti-Spartan foundation in 368/367 BC (Diod. XV, 72, 4), and completely identified himself as an Achaian (e.g. Polyb. II, 38, 5-9). In fact, his father, Lykortas of Megalopolis, had been Strategos of the confederation (e.g. Polyb. XXIII,16, 1) and his older brother, Thearidas of Megalopolis, was appointed governor of Messene in 182 BC (IvOL 46,6) before later serving as the Achaian ambassador to Rome (e.g. Polyb. XXXII, 7, 1). The Arcadians thus came to be called Achaians as well (Polyb. II, 38) and would have fought together with Achaian Peltasts. At the Battle of Magnesia in 190 BC, Eumenes of Pergamon, the most important ally of Rome, was supported by Achaian Peltasts (together with "auxiliaries”, they counted 3,000 men: Liv. XXXVII, 39, 9.). These have often taken to be Phalangites (Sekunda, Military Forces 2007, p. 343) as Polybios commonly used the word Peltastai or Peltophoroi for Macedonian style pikemen (e.g. probably in XXIII, 16, 10 on Achaian troops). However, in Livy’s text we find the word caetrati, which Roman authors usually use to describe the light armed troops of the Iberians, who Strabo calls peltasts in the classical meaning (Strab. III, 4, 15, C163). It is thus likely that these men, who contributed to the decisive victory of the Romano-Attalid army, were javelinmen. Lucian of Samosata (ca. 120-180 AD) still mentions Arcadian Peltasts in general and those from Mantineia in particular (Dialogues of the Dead XIV), so their reputation lived on even in imperial times.
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

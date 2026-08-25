@@ -62,3 +62,10 @@ The Therapeia were the Household troops of the Ptolemaic Empire, forming a guard
 
 The equipment of the Therapeia resembles that of the Hetairoi of Alexander the Great, as is attested by several stelae. The so-called Funerary Stela of a Soldier on Horseback (Alexandria, Graeco-Roman Museum Inv. 10228, ca. 300 BC) shows a man in a white chiton, wearing brown boots, a saffron-yellow chlamys with purple borders, composite cuirass, plumed Boiotian helmet, sword on a baldric and Xyston. Some of the stelae of Ptolemaic Hippeis fitted as Xystophoroi show them with blue Linothorakes and belted tunics (Funerary Stela of a Man on Horseback, Alexandria, Graeco-Roman Museum, Inv. 22116, 3rd century BC), as represented in this unit. Finally, Fischer-Bovet (2014, pp. 148-150) has suggested, apparently following one of the speculative theories of Nick Sekunda, that the Therapeia cavalry was equipped with Aspis shields. There is, however, no evidence on this. Neither shielded (Graeco-Macedonian) cavalry nor shielded cavalry with the two-handed Xyston appears in the sources, and indeed Fischer-Bovet says as much herself (2014, p. 131). Therefore, the idea can be safely dismissed.
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

@@ -74,3 +74,10 @@ However, in Josephus (Jewish Antiquities) we find that when Ptolemy VI intervene
 
 Through the years of facing these beasts of war in battles, Hellenistic generals devised a number of countermeasures to neutralize the elephant threat. At the battle of Gaza in 312 BC, Ptolemy used spiked devices made of iron and connected by chains that prevented the beasts from moving forward, as well as javelin throwers and archers (Diodorus Siculus, 19.83.2, 19.84.1-2). At the siege of Megara, the Megarians daubed a herd of swine with pitch, set fire to it, and let them loose among the elephants, who broke their ranks in confusion and fright. This later caused Antigonos to bring up swine among the elephants, so that they would grow accustomed to them (Polyaenus, 4.6.3). Perseus prepared his horses to the sight of elephants by ordering some wooden elephants to be made, and having a trumpeter sound loud and harsh notes from inside them (Polyaenus, 4.21). The Arthashastra, finally, mentions additional countermeasures: a counterforce of elephants; mechanical devices and carts at the centre of an army (9.2.26); and neutralizing the beasts with frightened herds of cattle, buffaloes and camels carrying bags of dried skin and round pebbles (10.3.22): the pebbles would both produce a noise that would frighten the animals, as well as hurt their feet when they fell on the ground.
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

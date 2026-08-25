@@ -81,3 +81,10 @@ Where did Praxiteles see me?
 
 In this context, it may come as no surprise that Nikomedes’ soldiers, too, began to adopt the Greek language. As such, they were now very interesting and lucrative mercenaries for the Hellenistic kingdoms. In the 2nd century BC, a man from Bithynia called Dionysios fought and died in the service of the Ptolemaic kingdom. After his death, a painted stele was erected for him, which is now in the Alexandria Museum (inv. 20919). Dionysios is portrayed wearing a dark brown tunic with a vertical white stripe down the middle, ankle-high Thracian boots, a spear, a yellow-brown thureos, javelins, and a helmet (Post, Bithynian Army (2022), p. 15). Like other Thureophoroi and other Ptolemaic mercenaries, these Bithynians use Sidon and pilos helmets. Similarly armed men fought for the Antigonids, as is demonstrated by evidence from Demetrias, one of the military centres of the dynasty, where three Bithynians erected stelai for themselves (Post (2022), p. 15). Not just Thureophoroi, but even Bithynian Thureophoroi specifically, therefore became a common sight throughout the Hellenistic world.
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

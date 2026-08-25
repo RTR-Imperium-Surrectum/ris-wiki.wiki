@@ -69,3 +69,10 @@ Instead, Elis’ walls were its Hoplites. In 418 BC, we hear Elis could raise 3,
 
 No detailed description of the equipment of Elian Hoplites survives, but one can take the Aspis, Dory, Kopios/Xiphos sword and body armour for granted. Since the Elians were considered somewhat of an elite, they have been given muscle cuirasses and metal reinforced Linothorakes and coats (chlamys). The helmets are a mix of crested Attic and Pilos helmets, standard equipment in the Hellenistic period (Bardunias/Ray, Hoplites at War (2016), p. 41), and Illyrian helmets the Elians adopted from raiding Illyrians in the 4th or 3rd century BC (Polyb. 2.5.1-2).
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

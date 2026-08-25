@@ -104,3 +104,11 @@ The mod calls this good `amber` internally; that is the word the conditions on t
 | [Volcaea](/Tarnholm/ris-wiki/wiki/regions-Volcaea) | 1 | [Volcae](/Tarnholm/ris-wiki/wiki/factions-volcae) |
 
 </details>
+
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

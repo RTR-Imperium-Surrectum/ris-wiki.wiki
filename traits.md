@@ -96,3 +96,11 @@ gives them — movement points as points, never converted to percentages. Where 
 has no text entry the page says **not determined** rather than inventing one.
 
 </details>
+
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

@@ -62,3 +62,10 @@ Any faction holding one of the provinces below can field it.
 
 These Judaean mercenaries are tough, disciplined men who are used to hardship and know how to fight! Judean Spearmen make excellent garrison troops, but also perform well in the line of battle when needed.
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

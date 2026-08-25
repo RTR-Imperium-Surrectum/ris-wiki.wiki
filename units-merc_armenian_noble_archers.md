@@ -62,3 +62,10 @@ Some pools additionally restrict it to [Pontus](/Tarnholm/ris-wiki/wiki/factions
 
 Following the proud Assyrian, Urartian, and Achaemenid tradition of bowmanship, these archers are lower nobility who fight as an elite archer unit for Armenian monarchs. Armed with composite bows of the Scythian style, as well as a dagger sidearm, they wear the traditional ankle-length robes common already in the now-ancient Urartian period. As nobles, they have access to fine scale bronze armour to protect them from enemy arrow fire, as well as a highly decorated iron helmet with a curtain of mail riveted to the sides and back for additional protection. From childhood, these men have trained in bowmanship, and they are formidable with them. Their armour makes them less mobile than levy archers, but they are far more resilient in a skirmish, even if they are better kept away from a melee.
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

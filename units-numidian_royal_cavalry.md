@@ -67,3 +67,10 @@ Any faction holding one of the provinces below can field it.
 
 Numidia's royal horsemen were flexible and hardy cavalry, lightly armed, able to skirmish in the traditional manner of Numidian Cavalry with javelins, yet also capable of engaging in melee with their shield and spear.
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

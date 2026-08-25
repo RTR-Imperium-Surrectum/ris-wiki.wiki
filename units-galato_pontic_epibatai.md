@@ -67,3 +67,10 @@ These events had forced various Galatian groups under Pontic overlordship, and t
 
 These Galato-Pontic Epibatai (marines) have been equipped with little body armour – since they are nude on the stela – slings, long swords (in Celtic scabbards), Celtic boots, and typical Gallic helmets of the widespread Pergamon type. The latter can be seen on the so-called ‘weapon relief’ on the sanctuary of Athena at Pergamon (now in the Pergamonmuseum, Berlin; cf. Preložnik, Eastern Celtic helmets with a reinforced calotte – between north and south (forthcoming), p. 113). They are thus capable marines, skilled in landing and raiding operations. We do not know much about the Pontic navy at this point, but Mithridates VI would expand it to 300 war ships in the early 1st century BC (App. Mithr. 2.13), so it may have already been respectable around 200 BC.
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

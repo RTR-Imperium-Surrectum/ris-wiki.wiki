@@ -62,3 +62,10 @@ _…and 214 more._
 
 The Celts were famous for their cavalry and their Light Cavalry was well mounted on strong horses, and capable of operating both as mounted skirmishers and as shock cavalry, fighting in close order.
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

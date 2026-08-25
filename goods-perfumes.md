@@ -224,3 +224,11 @@ The mod calls this good `perfumes` internally; that is the word the conditions o
 | [Vettonia Meridionalis](/Tarnholm/ris-wiki/wiki/regions-Vettonia_Meridionalis) | 1 | Rebels |
 
 </details>
+
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

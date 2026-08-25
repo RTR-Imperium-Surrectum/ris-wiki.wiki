@@ -332,3 +332,11 @@ Acquisition is tied to traits: [Strict Governor](/Tarnholm/ris-wiki/wiki/traits-
 | ending a turn in a settlement | 2% | `Trait Authoritarian >= 1 and RemainingMPPercentage = 100 and SettlementBuildingExists >= drainage_canals` |
 
 </details>
+
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

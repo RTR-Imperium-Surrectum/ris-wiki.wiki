@@ -63,3 +63,10 @@ Throughout the Hellenistic world, cities knew an institution called ‘ephebeia�
 
 The city of Kyrene possessed such a gymnasium in the timeframe of RIS, both physically and administratively situated in the centre of the polis. The boys would have been trained by ‘those who teach in archery, horse riding, and training with weapons’ (SEG 9.1 Il. 43-5). As Pleket (2012, p. 325) argues, it is clear that they had a military function. It may come as a surprise that the Ephebes did not train any formation warfare when most of them were destined to serve either in the royal phalanx or the regiment of the Hypaspists. It seems as if the tradition, the ritual and religious meaning of the Ephebeia was stronger than any practical concerns (Chankowski, Violence (2017), p. 44). In our mod, Kyrenaian Ephebes fighting on horseback are represented by the ‘Triakatioi’, whereas this unit represents those excelling at archery, instead.
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

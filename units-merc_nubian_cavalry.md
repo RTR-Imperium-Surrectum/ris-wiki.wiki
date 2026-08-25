@@ -60,3 +60,10 @@ At least one of those pools sells to **any faction** that has an army in range â
 
 Nubian cavalry are lightly equipped raiders who are perfect for flanking attacks on an enemy line. They are recruited into the service of the Pharaoh from the upper reaches of the Nile. They are superb horsemen, proud and independently minded. Nubians do not wear armour, but then this is only to be expected among people from such a hot, harsh climate, but they carry good war gear otherwise: a shield, a spear for the initial charge, and a sword so that they can fight effectively in close combat.
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

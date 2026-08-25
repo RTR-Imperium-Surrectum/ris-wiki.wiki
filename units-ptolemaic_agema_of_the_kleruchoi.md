@@ -66,3 +66,10 @@ While many of the kleruchoi agema were Macedonians and Greeks, some descended fr
 
 The size of the kleroi would have made the agema into one of the biggest property-owning classes of the Ptolemaic Egyptian population. Though usually the commanders of an infantry-force provided their troops with state-funded equipment (Polyb. V. 63.11), the incredible wealth of the agema would have allowed them access to the highest quality of arms and armour out of their private means. A petition from 222 BC reports an infantry officer from the agema who loaned 150 bronze drachmas to help a 100-aroura cavalryman to afford "kataphrakta" and "cheirida" (Johnsto (2020), p. 242).
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

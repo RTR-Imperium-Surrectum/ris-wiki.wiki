@@ -1580,3 +1580,11 @@ It is on **every region on the map**, so its presence says nothing about a regio
 | [Zygia-Achaia](/Tarnholm/ris-wiki/wiki/regions-Zygia-Achaia) | 1 | Rebels |
 
 </details>
+
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

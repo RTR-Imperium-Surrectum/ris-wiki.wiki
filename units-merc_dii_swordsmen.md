@@ -67,3 +67,10 @@ The tribe of the Dioi (latinised: Dii) lives on Mount Rhodope and was an indepen
 
 In RIS, their armament includes machairas (‘machairophoroi’, i.e. sword bearers, in this case specifically referring to the curved machaira sword, in Thuc. II.96.2) romphaias (the oldest romphaia, dated ca. 350 BC, was found in their territory at modern Symbola, Greece, now in the Komotini Museum), sicas, and javelins (Thuk. VII.30). Since they are also called ‘peltasts’, they protect themselves with crescent-shaped pelte shields (Thuk. VII.27.1). Their armour includes helmets of the Chalkidian and Phrygian types (Chalkidian helmet in: Peychova Mound (Starosel complex) near Dioi territory; Phrygian helmets became more popular around 350 BC: Webber (2003), p. 547), as well as heavy armour they could most probably afford for themselves with the money they earned as mercenaries. Besides scale-reinforced linothorakes, the other type of armour used by this unit is made of iron scales attached to a leather jerkin (Armour fragments at Peychova, similar to the armours at Zlatinitsa-Malomorivo or in the Goyamata Tumulus: Agre, Tumulus of Goyamata (2011), pp. 72-84).
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

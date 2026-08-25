@@ -67,3 +67,10 @@ The military value of these teenagers, however, was usually negligible. They nei
 
 There are only two things we can rather safely deduce from it all. Firstly, at Raphia the Cretan Archers and the Neocretans in the Ptolemaic army are grouped together in one formation (Polyb. V, 65, 7). This strongly suggests that Neocretans were archers and that their equipment cannot have differed much from ‘normal’ Cretan Archers. Secondly, Livy calls the Neocretans of the Achaian League Achaei iuventutis suae (Liv. XLII, 55, 10): therefore there is no doubt they were Neoi or Ephebes, and it is likely that they were Achaians, not Cretans. This would fit the general Hellenistic trend to make the Ephebes and Neoi (all young men between 15 and 20, depending on which polis it was) effective military units who could be used on campaigns abroad. And this is exactly the context in which Livy mentions them: they are sent to the Achaian ally Eumenes II (r. 197-159 BC), king of Pergamon, to assist him in his fight against the Seleucid king Antiochos III (r. 223-187 BC). The memory of their service lived on: in the 2nd century AD, the Ephebeia was still linked to past military exploits and remained an important part of civic identity (Kennell, Memory and Identity 2022).
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

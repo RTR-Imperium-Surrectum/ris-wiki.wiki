@@ -32,3 +32,11 @@ Acquisition is tied to traits: [Administrator](/Tarnholm/ris-wiki/wiki/traits-a#
 | ending a turn in a settlement | 1% | `RemainingMPPercentage = 100 and Trait GoodAdministrator >= 1 and Trait NaturalIntelligence >= 3 and Trait NaturalCharisma >= 3 and Attribute Management > 5` |
 
 </details>
+
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

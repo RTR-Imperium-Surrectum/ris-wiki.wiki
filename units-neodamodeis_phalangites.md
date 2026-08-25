@@ -57,3 +57,10 @@ A core roster unit for one faction, which can raise it anywhere it holds the rig
 
 Made up of a plethora of new citizens, the Spartan phalanx is the definite symbol that Kleomenes III has freed Lakedaimon from the shadows of the past. Kleomenes equipped the Neodamodeis pikemen with Konos helmets, painted composite linothorakes, double pteryges and greaves. The small pelte shield, measuring 66cm in diameter, is bearing the emblem of the Mora (regiment) of Elos, a raging bull. Though there had been uniform training, the experience of the soldiers greatly varied according to its makeup of former Spartiate Hoplites, mercenary peltasts (Griffith, Hellenistic Mercenaries p. 98), Perioikoi Hoplites, possibly Helots, who had at most fought as light javelinmen, and Hypomeiones, who may not have been a regular part of the army at all. They performed well enough, however, to be retained by Kleomenes' successor, so that we can still find Spartan phalangites in the army of the 'tyrant' Machanidas in 207 BC (Polyb. XI, 15, 6).
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

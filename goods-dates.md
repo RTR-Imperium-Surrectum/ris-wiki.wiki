@@ -128,3 +128,11 @@ The mod calls this good `dates` internally; that is the word the conditions on t
 | [Triakontaschoinos](/Tarnholm/ris-wiki/wiki/regions-Triakontaschoinos) | 1 | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) |
 
 </details>
+
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

@@ -57,3 +57,10 @@ A core roster unit for one faction, which can raise it anywhere it holds the rig
 
 The Spartan helots were conscripted for service in the armies of Sparta, serving their Spartiate masters as camp followers, porters, and labourers. In battle, they were sometimes also deployed as archers, tasked to harass the enemy skirmishers and the flanks and rear of enemy infantry formations.
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

@@ -64,3 +64,10 @@ Our best sense of what the armour of a Bactrian Cataphract might have looked lik
 
 The great weight of the armoured rider, as well as the horses’ armour, meant that only a few breeds of horses could be used as cataphract mounts. The Seleucids and later Parthians made frequent use of Nisean horses, a breed praised by Strabo as great cavalry horses (Str. 11.13.7) and already employed by the Achaemenid empire. A Bactrian ruler would probably look to the Ferghana Valley to find the horses to build his own cataphract corps. Its so-called ‘heavenly horses’ are attested in Chinese sources as well as in the description of the travels of Marco Polo, who believed them to be descendants of Alexander’s horse Bucephalus (Travels, Ch. 26). In the late second century BC, the Chinese Wudi emperor tried to acquire these horses, first through diplomatic means and, failing that, through a lengthy military campaign in the Gansu Corridor, the Ferghana Valley, and the surrounding regions (Watson, Records of the Grand Historian: Han Dynasty II (1993), pp. 234-250).
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

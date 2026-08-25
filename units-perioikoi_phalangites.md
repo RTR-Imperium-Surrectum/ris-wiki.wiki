@@ -56,3 +56,10 @@ A core roster unit for one faction, which can raise it anywhere it holds the rig
 
 Even the Perioikoi from the towns of Lakonia were eventually trained to fight in a Macedonian phalanx. Kleomenes equipped his pikemen with konos helmets, pelte shields, painted composite linothorakes, double pteryges and greaves. At the Battle of Sellasia, they were eventually overcome by the Antigonid Chalkaspides and Leukaspides. They performed well enough, however, to be retained by Kleomenes' successor, so that we can still find Spartan phalangites in the army of the 'tyrant' Machanidas in 207 BC (Polyb. XI, 15, 6).
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

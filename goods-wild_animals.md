@@ -258,3 +258,11 @@ The mod calls this good `wild_animals` internally; that is the word the conditio
 | [Zoelaea](/Tarnholm/ris-wiki/wiki/regions-Zoelaea) | 1 | Rebels |
 
 </details>
+
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

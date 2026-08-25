@@ -56,3 +56,10 @@ A core roster unit for 2 factions, each able to raise it anywhere they hold the 
 
 The Libyan Hoplites were the standard line infantry of Carthaginian armies who fought as a spear-armed phalanx and were highly valued as hardy spearmen by Punic commanders.
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

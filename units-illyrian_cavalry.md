@@ -76,3 +76,10 @@ Another, more vivid example of Illyrian cavalry comes from even earlier, from th
 
 The equipment of the Southern Illyrian Cavalry, much like most other Illyrian units, is a combination of Sibyna spears, javelins, and light protective equipment, but in this case, to be used whilst riding a horse. The name Sibyna refers to one of the few known words from Illyrian language, which referred to lances or hunting-spears (Wilkes, The Illyrians (1996), p. 69). Exhumations of tumulus complexes revealed multiple lances and spears, alongside axes and, most importantly, one also contained a horse bridle (Lippert, Die Illyrer: Kulture und Sprache eines alteuropaischen Volkes (2022), p. 62). Findings in Northern Serbia (often Dardanian territory) have shown various pieces of horse-riding equipment including buttons with a straight edge and a convex central part that is most often decorated with triskele motifs, as well as three foil-shaped strap separators with three semicircular perforated blades and a central round convex plate decorated with a triskele (Drnic, Segestan Warriors - Finds of Weapons and Horse-Riding Equipment (2018), p. 90). They also use the Illyrian helmet, which is pervasive in Illyrian factions, as those have been found throughout the Adriatic coast, in Albania, and into the Ohrid region (Wilkes (1996), p. 108).
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

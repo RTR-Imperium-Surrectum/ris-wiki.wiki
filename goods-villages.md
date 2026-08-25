@@ -29,3 +29,11 @@ The mod calls this good `villages` internally; that is the word the conditions o
 ## Where it is found
 
 **Not placed anywhere on the map.** The campaign file puts no marker for it anywhere, so no region has it as the campaign ships.
+
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

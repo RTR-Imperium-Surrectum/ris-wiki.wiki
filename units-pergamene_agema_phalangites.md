@@ -56,3 +56,10 @@ A core roster unit for one faction, which can raise it anywhere it holds the rig
 
 These men are the elite unit of the Attalid army, hand picked from the ranks of the Macedonian phalanx for their physicality, bravery and experience. In the tradition of the Pezhetairoi and Argyraspides, they would occupy the honorary space on the right wing of the main battle line, from where they could deliver a lethal blow to the enemy.
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

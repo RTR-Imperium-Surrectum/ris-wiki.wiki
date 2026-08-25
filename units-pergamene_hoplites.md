@@ -73,3 +73,10 @@ Pergamon was founded in the 5th century BC, but only gained prominence during th
 
 Griffith (Mercenaries, 1935, pp. 171-176) argues how, in times of war, Pergamene citizens fought in the field army. Inscriptions in honour of the garrison of Lilaia in Phokis, sent by Attalos I around 209-208 BC, attest a military unit of Pergamene citizens serving alongside Mysians and other Greek mercenaries. Pergamene citizens might also have moved abroad to fight against Nabis between 195 and 192 BC. Lacking any real evidence about their equipment, in RIS we have opted to depict them as somewhat old-fashioned but – thanks to the treasure usurped by the Attalids – lavishly equipped Hoplites. Even if archaic, such heavily armoured citizens remained a useful asset on the battlefield well into Hellenistic times.
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

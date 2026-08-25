@@ -67,3 +67,10 @@ Any faction holding one of the provinces below can field it.
 
 These troops are spearmen-javelineers that hail from the shores of the Adriatic. Often finding themselves in the service of their Roman allies, these Venetic soldiers carry a large round wooden shield, javelins, and a short spear, along with a simple brazen helmet. These troops are suited for skirmishing roles and, if necessary, as light line infantry, thanks to their heavy shields. Lacking armour, however, they should not be put into harm's way against heavier troops, but they remain good reserves for covering gaps in the line or providing more width by being placed on the flanks. A skilled general may also place them in support of their cavalry, either mingled with them or immediately at the back, allowing them to wreak havoc to enemy horsemen after a foolish charge.
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

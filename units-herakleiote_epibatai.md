@@ -89,3 +89,10 @@ After the Seleucid soldier Malakon from Herakleia had stabbed Lysimachos in the 
 
 The historical overview has illustrated how significant the epibatai were in safeguarding Herakleia’s position as a regional power in the Black Sea area. Silver didrachms minted between 345 and 337 BC show Herakles (who else) placing an aspis shield on a trophy (SNG BM 1605-1608; Sear SG 3778). On later silver coinage from the early 3rd century BC, Herakles is depicted with his bow (SNG BMC 1632; cf. Sear SG 3787 for bronze issues from the 2nd and 1st century BC with similar iconography). Greek ships usually carried both archers and epibatai with spears (Zaccarini, Thucydides' Narrative on Naval Warfare (2015), pp. 211-212), but since there are no actual sea battles in RTW, our Herakleiote Epibatai combine both weapons. Linen cuirasses and the lack of helmets make sense, as the marines would not have been keen to drown when falling off their ships, but small metal scales reinforce their armour to make them a more efficient force. Finally, the aspides worn on the back are just damn cool.
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

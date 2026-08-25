@@ -78,3 +78,10 @@ After the death of Alexander, opportunities for mercenaries were plentiful, espe
 
 Cilician units use oxhide for their shields. The Cilicians lived in two different regions: Rough Cilicia (Kilikia Tracheia) to the west of the Lamos River, east of Olbe, and Smooth Cilicia (Kilikia Pedias) up to the Syrian Gates close to Alexandria near the Issos. In Kilikia Pedias there is a vast floodplain, known as the Aleian Plain, where the mountains recede from the sea (Tobin, Black Cilicia. A Study of the Plain of Issus during the Roman and Late Roman Periods (2004), p. 1). Oxen were essential for ploughing in this fertile plain, where cereals, sesame, rice, and vines that produced a supreme muscatel grew. The population numbers remained low, however, as mosquitoes bred in the marshes. Flax was also cultivated. This was a resource for the linen industry (Jones, The Cities of the Eastern Roman Provinces (1998), p. 192). As a major trade route between Anatolia and Syria, these cows were also very useful for transporting goods.
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

@@ -63,3 +63,10 @@ These dried fruits serve soldiers, travelers, and winter hoarders who find joy i
 - +1 population health
 - +1 trade income
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

@@ -59,3 +59,10 @@ At least one of those pools sells to **any faction** that has an army in range â
 
 These Boiotian Hoplites have become Thureophoroi by virtue of adopting the Thureos shield. As proud and well trained Boiotians, they are a force to be reckoned with.
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

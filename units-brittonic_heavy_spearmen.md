@@ -58,3 +58,10 @@ A core roster unit for 10 factions, each able to raise it anywhere they hold the
 
 The land of the Britons are, like any other Celtic enClaue, ready to send spearmen out by the thousands at the call of their chieftains. The spearmen of Britain are on said to be on par with their continental brothers who also field armies full of spearmen themselves. The Belgae have arrived on their island and settled there, creating a small, yet strong extension of their homelands on the continent. These Brittonic warriors have thrown aside their differences and have allied themselves with their newly arrived brothers and fighting alongside them as equals, not enemies. Clinging to the old ways is a standard among their warrior dress, or lack of it. Fighting naked proves to themselves and to others that they are not afraid to die and that body armour from their armour smiths is certainly not needed to be able to kill you. As old as their tradition is, so is their assurance upon their strong weapons and agility to overcome the enemy in battle.
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

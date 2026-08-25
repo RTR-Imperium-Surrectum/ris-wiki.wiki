@@ -102,3 +102,11 @@ The mod calls this good `elephants` internally; that is the word the conditions 
 | [Zama Meizon](/Tarnholm/ris-wiki/wiki/regions-Zama_Meizon) | 1 | [Massylii](/Tarnholm/ris-wiki/wiki/factions-massylii) |
 
 </details>
+
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

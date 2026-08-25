@@ -71,3 +71,10 @@ Karians continued to migrate to Egypt for pay and land (see e.g. Polyb. V, 36, 5
 
 These Karians fight for whoever pays most. However, don't make the mistake of underestimating them! Fighting has been the job of the Karians for centuries, and they are pretty good at it.
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

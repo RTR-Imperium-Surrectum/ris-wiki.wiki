@@ -74,3 +74,10 @@ Even today, Perrhaibia is a region of mountain forests surrounding a small valle
 
 On the other side of the Eastern Mediterranean, in Sidon in Phoenicia, a city much more famous than Perrhaibia, they make a surprise appearance. In the 3rd century BC, the city was part of the Ptolemaic kingdom and a garrison was stationed here. RIS’ historians and artists will be forever grateful to the Sidon garrison, because they invested a lot of time painting colourful images of themselves on stelae. One of these soldiers was a man who called himself Eunostidas, son of Nikanor, a Perrhaibian. In the image, he wears a red tunic and a red coat with white borders. Next to him stands his squire, who holds two javelins and a peculiar, small and rectangular shield with a boss in the shape of a Labrys (double axe). On his head, a bronze helmet can be made out. Though there is no horse, the fact that Eunostidas could afford a squire or groom who would carry his equipment around strongly speaks for his noble origin and the helmet bears some resemblance to a Boiotian helmet, the standard helmet of Greek horsemen (though it also has some similarities to a Konos helmet and Angus MacBride (Sidon Stelae fig. 12) thought it was a Sidon A helmet known from other stelae; therefore, we have opted to give them a mix of those three). The Perrhaibians have been depicted as a flexible cavalry unit that can both skirmish and fight in melee, but their lack of body armour (though some have greaves, as Eunostidas does in an Angus McBride reconstruction) means they will inevitably lose out to heavier mounted troops if not kept at a proper distance.
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

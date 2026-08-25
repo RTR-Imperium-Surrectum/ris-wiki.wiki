@@ -69,3 +69,10 @@ It was only in 322 BC that Perdiccas defeated the Persian Ariarathes, who was sa
 
 During the period of the Pontic kingdom, we read in Memnon’s history (11. 2) that when the Gauls crossed over to Asia, in ca. 277 BC, Nicomedes of Bithynia made a pact with them, according to which ‘they should always support Nicomedes and should be allies of the Byzantines, if necessary, and of the inhabitants of Tieion and Heraclea and Chalcedon and Cierus, and of some other nations’ rulers’. As outlined by Manoledakis, the Paphlagonians remained politically semi-autonomous well into the Hellenistic period, often negotiating their freedom between the Seleucids, Pontic rulers, and invading Galatians by offering military support and regional knowledge (Manoledakis, 2017). While their leaders occasionally posed as kings or dynasts, most Paphlagonian communities retained a fiercely independent and martial identity.
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

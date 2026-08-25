@@ -67,3 +67,10 @@ Any faction holding one of the provinces below can field it.
 
 Young Celtic warriors often fought as unarmoured javelinmen, bravery being their most important weapon.
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

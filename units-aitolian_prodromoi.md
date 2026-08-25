@@ -74,3 +74,10 @@ The aforementioned terrain of Aitolia, useless for farming, was ideal for horse-
 
 The skill of Aitolian cavalry is demonstrated multiple times in the sources. In the first Macedonian War (214 – 205 BC), Aitolian cavalry supports a Roman army in a battle against Philip V of Macedon (238 – 179 BC) and acted as a "safeguard" to prevent an utter rout of the Roman troops (Liv. XXXIII, 7, 7). Previously, in another war against Philip V and the Achaians (the so-called "Social War”), the Aitolian cavalry did not only act in a harassing role, like in 218 BC where they attacked Philip’s rear-guard near Stratos (Polyb. V, 14, 3), but also in a protective role. At the battle of Kaphyai, they were stationed near their own rear-guard, where they intercepted an attack by the Achaian cavalry and light infantry, in the process routing not just them, but also heavily armed Thorakitai (Polyb. IV, 11-12).
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

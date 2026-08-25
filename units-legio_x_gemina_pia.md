@@ -45,3 +45,10 @@ _No recruitment route for this unit was found in the building files._
 
 Legio X Gemina, the twin legion, was one of the four legions used by Julius Caesar in 58 BC, for his invasion of Gaul. There are still records of the X Gemina in Vienna in the beginning of the 5th century. The legion symbol was a bull. Early on in its history, the legion was called X Equestris (mounted), because Caesar once used the legionaries as cavalry.
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

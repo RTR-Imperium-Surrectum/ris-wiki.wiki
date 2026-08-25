@@ -66,3 +66,10 @@ Finally, Fischer-Bovet (2014, 148-150) has suggested, apparently following one o
 
 As the case of the mercenary commander Polykrates of Argos at Raphia shows, the Therapeia had a very heterogeneous makeup. Bravery, skill and loyalty mattered above all else. The Hippeis in Egypt, usually armed as Xystophoroi, included several ‘ethnic’ regiments, such as the Persians, the Thracians, the Macedonians and "the Thessalians and the other Greeks" (CPR XVIII 10, l. 197). However, these names did not imply any differences in equipment, and at least the names of the Persian and Macedonian squadrons were even unrelated to ethnic origin. In fact, they only stood for different military statuses (Fischer-Bovet, Army and Society (2014), p. 161; 192). Most of these designations only appear after 235 BC, and their introduction may have been part of the reform (Fischer-Bovet (2014), pp. 126-128). Yet, the names do imply that the Ptolemies recruited from far and wide, and the Therapeia will have been made up of Macedonians, Greeks, Carians, Lycians, Mysians, Thracians; and possibly Jews and Egyptians. All of these men signed up to dedicate their lives to the Pharaoh of Egypt, serving as a loyal bodyguard.
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

@@ -76,3 +76,10 @@ As outlined by Manolis Manoledakis (Politics and Diplomacy in Paphlagonia [2017]
 
 As most people in this part of the world, their destinies eventually intertwined with that of Rome, and they are mentioned by Festus, who wrote a compendium of Roman history in around 370 A.D., during the reign of the emperor Valens. Festus (Brev. 11) writes that the “King Pylaemenes, a friend of the Roman people, controlled Paphlagonia. Having often been driven thence from his kingdom, he was restored by us and, with his death, the legal status of a province was imposed on Paphlagonia”. King Pylaimenes probably lived during the time of the early empire, and it was after his death that Rome fully assimilated Paphlagonia.
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

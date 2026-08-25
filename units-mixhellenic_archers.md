@@ -92,3 +92,10 @@ Apparently, the Mixhellenes are only loosely part of Olbia’s sphere and do not
 
 A big part of Olbia, especially along the Borysthenes river and the fish market, was unfortified when the Galatians and Sciri arrived (ll. 98-101). Having lost the Mixhellenes, the Olbiopolites resolved to build a wall as soon as possible and to repair all gates and towers – this was financed by Protogenes, of course (ll. 125-161). The inscription does not mention how the fights ended, but presumably there would not have been a decree if Olbia had lost (cf. Thonemann (2018), p. 87). It is likely that the surviving Mixhellenes were subsequently put under the polis’ rule again and fought as bowmen in later wars.
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

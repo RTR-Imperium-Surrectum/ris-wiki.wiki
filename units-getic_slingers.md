@@ -67,3 +67,10 @@ Any faction holding one of the provinces below can field it.
 
 The Getai slingers were in many ways similar to their counterparts in the Mediterranean world. Being at the lowest level in their society the slingers were part of the komati class. They carry little importance in their society, but on the battlefield even the tiniest pebble can turn a battle. They usually carried several slings used for various distances and projectiles either from led or stone. The lead projectiles were usually sharpened at both ends. For protection they usually only had a small leather or wooden shield and a knife for close combat. They are best used to pin down an enemy line and then should rapidly be withdrawn as they are very vulnerable in melee combat.
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

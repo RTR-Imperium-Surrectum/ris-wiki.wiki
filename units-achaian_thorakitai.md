@@ -67,3 +67,10 @@ Any faction holding one of the provinces below can field it.
 
 The Achaian Thorakitai are a flexible, heavier version of the Thureophoroi, made up of foreign mercenaries. Carrying a Thureos shield and javelins like the Thureophoroi, as well as swords for melee, this unit represents a powerful main line infantry force. The Thorakitai are protected by a combination of chainmail and reinforced linothorax armour.
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

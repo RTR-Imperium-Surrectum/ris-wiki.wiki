@@ -74,3 +74,10 @@ Illyria had many connected and differing cultural, social and ethnic groups. In 
 
 Northern Illyrian Spearmen have a strong, 2-2.5 metre spear named a Sibyna, which was stated by Festus (p. 336m) to be the main weapon of the Illyrians, and in addition they also carry a small curved knife as a sidearm. Their helmets come from a variety of sources of varying ‘modernity’. Some of their helmets, for example, are of a somewhat dated Smarjeta or Negau/Negova type, which were common in classical Etruria in the 5th century BC but saw continued usage in Northern Illyria. Some newer types of helmets include the Vače type Negau helmets from the 4th century BC, the Idrija Negau variant from the 4th to the 1st century BC (Karl et. al., Die Negauer Helme aus Ženjak (2019), pp. 322-323), along with Giubiasco type helmets from roughly the same time period (Guštin, Zu den alpinen negauer Helmen (2019), p. 383). Northern Illyrian Spearmen used a few different types of shields of varying origin and design. Some have Hellenic-inspired or possibly manufactured thureos shields, which have been depicted on situlas (a type of urn/vessel), as well as on a Iapodian burial-chest from Ribic, Bosnia (Wilkes (1996), p. 199). The majority of other shields are smaller round shields, as depicted on belt plates from Prozor (Kukoč, Grčki simboli u ilirskom svijetu (1998), pp. 8-10). Otherwise, their clothing is fairly simple. These men wear no body armour, only chitons.
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

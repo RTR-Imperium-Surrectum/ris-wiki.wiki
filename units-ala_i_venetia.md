@@ -45,3 +45,10 @@ _No recruitment route for this unit was found in the building files._
 
 With the end of the Asturian Cantabrian Wars there was movement to integrate these peoples into the Roman armies. Early in the Principality, in the Julio-Claudian dynasty, the auxiliaries of the legions were recruited from Asturias, Cantabria, Galician, Bracaraugustanos, Lusitano, Lugo and to a lesser degree, Arevaci, Celtiberia and Basque. All the units in question had their origin and formation in the first century AD. Ala I Hispanorum Astvrum possibly moved to Britain during the reign of Domitian, although the first certain reference is the year 98 during the reign of Trajan. It had its headquarters in the current Bernwell from possibly the year 175 and securely from the year 205 until the end of the Roman occupation of Britain as part of the garrison of Hadrian's Wall, and is mentioned as part of Britain's army in the years 122, 124, 126, 158, 175, 200, 205 and 400.
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

@@ -85,3 +85,10 @@ Among the Kizil-Koba findings, bronze arrowheads are common, indicating that man
 
 Therefore, the Taurian skirmishers in RIS are armed with javelins and swords. The latter are a mix of the typical Scythian akinakes and the Greek xiphos and machaira types. The curved machaira, in particular, was the most popular sword in the royal Bosporan army (Mielczarek, Bosporan Army (1999), pp. 46-47). The javelinmen wear Scythian tunics with long sleeves, pointy Scythian caps or headbands, simple belts, trousers, and boots after the fashion of the steppe. All of these can be found on the 4th century Kul-Oba vase and the Solokha comb from the lower Dniepr area (Heinen, Antike am Rand der Steppe (2006), p. 25; Gajkudevič, Bosporanisches Reich (1971), p. 145 & fig. 11). They also show the rounded square shields of the Scythians, which may have found their way into Taurike. Some of the Taurian warriors in RIS wear these shields, some carry none at all, while others prefer the round Greek pelte, which is smaller, but reinforced with metal.
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

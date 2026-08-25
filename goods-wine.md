@@ -284,3 +284,11 @@ The mod calls this good `wine` internally; that is the word the conditions on th
 | [Zidun](/Tarnholm/ris-wiki/wiki/regions-Zidun) | 1 | [Sidon](/Tarnholm/ris-wiki/wiki/factions-sidon) |
 
 </details>
+
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

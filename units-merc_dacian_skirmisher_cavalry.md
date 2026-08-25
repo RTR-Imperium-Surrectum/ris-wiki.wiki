@@ -60,3 +60,10 @@ At least one of those pools sells to **any faction** that has an army in range â
 
 The Getai Light Cavalry relied upon ambush and hit-and-run tactics, and served as foragers and scouts. Carrying a bundle of javelins into battle, these cavalrymen relied upon a small axe when forced to engage in close fighting. These men are only protected by a simple shield, but being fast moving on sturdy horses, they were expert at attacking enemy skirmishers.
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

@@ -80,3 +80,10 @@ As some major powers emerged and held sway over other cities, e.g. Taras, Syracu
 
 These Italiote Hoplites are armed with militaria common for Southern Italy. Their armament at the time of the 4th-3rd centuries BC was more traditional than on the Greek mainland. Greek muscle cuirasses are found quite often, provenanced near the Greek cities of Taras and Metaponton at the sites of Conversano (Tomb 10, 325-300 BC, in: Bari inv.20893-4, also contained greaves, javelins, and spears), Ginosa (Tomb 13.I.1935, 480-450 BC, in: Taranto inv.73003-73004, also contained greaves), Metaponto (400-300 BC, in: Basel inv.Ka223; three javelins/spears from tomb 17/71 (500-490 BC), four from tomb 18 (320-280 BC), and San Giorgio Lucano (350-300 BC, also with a short straight sword with the same dating). Pseudo-Corinthian helmets were found at Pomarico (Type III, The British Museum, Inv. No. 2832. 1856.12-26.669, 5th-4th c. BC, near ancient Metapontum), two from Taranto (undated) and four from Rutigliano near Taranto (Tomb 3 and graves 11, 19, 77). During the siege of Taras (209 BC), we see Tarentine citizen soldiers hurl their javelins at the Romans in the battle on the forum (Liv. 27.16). Even though their fighting experience was not as good as it once used to be, they were still ready to take up arms in defence of their city.
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

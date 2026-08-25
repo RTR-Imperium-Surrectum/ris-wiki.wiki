@@ -56,3 +56,10 @@ A core roster unit for one faction, which can raise it anywhere it holds the rig
 
 The ‘Epilektoi’ elite phalangites are equipped with the finest panoply available to the Achaians and their wealth of experience makes them a formidable force on the battlefield. These wealthier and most able men of both city and phalanx were armed with bronze shields that were silvered over, gilded breastplates, plumed helmets, and bronze greaves that display their somewhat more elevated social status. Remaining permanently under arms, the Epilektoi must have been the strongest force in the Achaian army.
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

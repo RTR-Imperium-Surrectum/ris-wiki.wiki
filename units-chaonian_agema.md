@@ -56,3 +56,10 @@ A core roster unit for one faction, which can raise it anywhere it holds the rig
 
 The Chaonian Agema were the elite infantry royal guard of Epeiros, recruited from among the best men of the Chaonians, one of its major Greek-speaking koina (tribal leagues). They were armed in the classic equipment of the hoplites, which traditionally few Epeirotes could afford. The weapons and gear of these soldiers was of the finest quality; a large, round shield with offset rim (aspis), greaves, a colourful linothorax with shoulder-pieces and pteryges ("feathers") to protect the body, and a xiphos sword for close-fighting when the thrusting spear (dory) was broken or had been thrown. The beautifully decorated Thracian-style helmet of these hoplites reflects the proximity of the Chaonians to the fighting styles and gear of their Thracian, Illyrian and Macedonian neighbours.
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

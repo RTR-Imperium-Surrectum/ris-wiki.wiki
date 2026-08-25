@@ -81,3 +81,10 @@ First of all, the inscription demonstrates that horophylakes were not exclusive 
 
 As we have seen, Artemonianios was ephebarch and paraphylax, which further cements the idea that the horopyhlakes were recruited from the ephebes and similarly fought as light infantry. Therefore, the Herakleiote horophylakes in RIS are fast-paced and agile young men armed with javelins and spears. Their panoply consists of light clothes, sturdy boots, the occasional helmet, and some linothorakes, as well as the small, round pelte shield. In battle, they can scout, outflank the enemy, or quickly reinforce troops under pressure. Make sure to keep them away from enemy cavalry, however, or have them operate together with your own horsemen.
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

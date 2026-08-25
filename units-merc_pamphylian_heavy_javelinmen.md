@@ -71,3 +71,10 @@ While most Pamphylians were farmers, merchants or manufacturers, the Pamphylians
 
 Pamphylians are often mentioned as mercenaries or regional contingents in Hellenistic armies. In 310 BC, Antigonos Monophtalmos, the most ambitious of the diadochoi, had Pamphylians in his army (Diod. 20.113.3), but already two years before that, they first appear on the Ptolemaic payroll (Diod. 19.69.1; 82.4). Only a few years later (301-298 BC), they form a large part of the local Ptolemaic garrison in Aspendos (SEG17.39), and Bagnall (Ptolemaic Administration (1976), pp. 127-128) shows that they appear in the inscriptions of the Ptolemaic garrison at Thera, modern Santorini, in the 3rd century BC (id., 264-266 for the garrisons on Cyprus). After the loss of most Ptolemaic possessions in the North in the late 3rd century BC, the Pamphylians primarily served the Seleucids and logically feature in the army of Antiochos III the Great at Magnesia (Liv. 37.40.13-14). This well recorded history of the deployment of Pamphylians implies that they were brave and reliable troops, and their hybrid equipment makes them a useful addition to many Hellenistic armies.
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

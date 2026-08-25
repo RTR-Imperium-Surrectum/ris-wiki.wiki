@@ -66,3 +66,10 @@ Cataphracts were an imposing sight on the battlefield, but not invincible. If th
 
 The great weight of the armoured rider, as well as the horses’ armour, meant that only a few breeds of horses could be used as cataphract mounts. The Seleucids and later Parthians made frequent use of Nisean horses, a breed praised by Strabo as great cavalry horses (Str. 11.13.7) and already employed by the Achaemenid empire.
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

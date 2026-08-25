@@ -53,3 +53,10 @@ Greek settlement in Bactria was actually older than the campaigns of Alexander, 
 
 The Greek influence in Bactria remained strong until at least the late second century BC, when the first Chinese explorer entered the region and named it Dayuan, which can reasonably be assumed to stem from a transliteration of the Iranian word Yona, meaning Greek (Yang, Chinese Historical Sources and the Greeks (2020), p. 447). Therefore, we have decided to include a Bactrian hoplite unit in RIS, resembling the classic Greek infantry found in poleis across the ancient world.
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

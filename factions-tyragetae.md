@@ -515,3 +515,10 @@ Tyragetae begins with **1 settlement** and **850** people.
 
 </details>
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

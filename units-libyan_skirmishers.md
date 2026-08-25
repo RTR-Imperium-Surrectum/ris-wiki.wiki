@@ -68,3 +68,10 @@ These Libyan mercenaries are great skirmishers. They work well in rough terrain 
 
 "Above the Nasamones, towards the south, in the district where the wild beasts abound, dwell the Garamantians, who avoid all society or intercourse with their fellow-men, have no weapon of war, and do not know how to defend themselves. These border the Nasamones on the south: westward along the sea-shore their neighbours are the Macea, who, by letting the locks about the crown of their head grow long, while they clip them close everywhere else, make their hair resemble a crest." Herodotus - The Histories, Book IV:172
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

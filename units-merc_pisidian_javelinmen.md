@@ -75,3 +75,10 @@ Whereas the stele of Saettas shows a Pisidian armed with a pelte shield and dagg
 
 Herodotos describes the fancy headgear that was apparently typical for people from this region: "Brazen helmets protected their heads; and above these they wore the ears and horns of an ox fashioned in brass. They had also crests on their helmets […]”. Even more elaborate plumed helmets are depicted on the Stele of Dioskourides. Both types have been represented in this unit. Herodotos also relates how the Pisidians’ legs "were bound round with purple bands”. The steles of Saettas and Dioskourides also show boots with white felt socks and reddish-brown straps, which is why the javelinmen display a combination of purple and red-striped leg coverings.
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

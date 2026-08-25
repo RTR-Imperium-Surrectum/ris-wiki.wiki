@@ -30,3 +30,11 @@ Acquisition is tied to the trait: [Welcoming To Foreigners](/Tarnholm/ris-wiki/w
 | at the end of the character's turn | 3% | `EndedInSettlement and RemainingMPPercentage = 100 and SettlementBuildingExists >= hospital_2 and not FactionType greeks and not FactionType antigonid and IsGeneral and I_TurnNumber >=  40 and I_TurnNumber <=  100 and Tra…` |
 
 </details>
+
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

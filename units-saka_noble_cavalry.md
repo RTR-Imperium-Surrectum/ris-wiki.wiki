@@ -57,3 +57,10 @@ A core roster unit for 4 factions, each able to raise it anywhere they hold the 
 
 Many writers over the years have become lost in the complicated mire of steppe politics, which may look innocent to an outsider, but are a grim matter of life and death to all those involved. Some write of the Scythians and the Saka as one and the same, but these men know nothing of the proud Saka!
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

@@ -57,3 +57,10 @@ A core roster unit for one faction, which can raise it anywhere it holds the rig
 
 These Macedonian-style phalangites have replaced the Hoplites in the Boiotian army for good and are a match for most other pikemen.
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

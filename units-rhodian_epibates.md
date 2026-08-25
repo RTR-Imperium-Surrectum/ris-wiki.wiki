@@ -67,3 +67,10 @@ Any faction holding one of the provinces below can field it.
 
 Rhodes was one of the major and most successful naval powers of the Hellenistic period. Despite the small size of the island and its population, the Rhodians became an influential player in 'world' politics from the end of the 4th century on. The reasons were manifold, but the base of its power lay in the synoicism of is three poleis Ialysos, Kamiros and Lindos into a single city-state, also named Rhodos (Ῥόδος) in 408/407 BC ((Diod. XIII, 75, 1), probably as a measure to strengthen the island's defenses against a possible Athenian invasion. The layout of the city followed the grid plan devised by Hippodamos of Miletos, which would later be used for hundreds of cities in North America. A large artificial harbour strengthened the impression of a wealthy and powerful polis (Strab. XIV, 2, 5).
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

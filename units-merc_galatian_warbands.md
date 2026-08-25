@@ -62,3 +62,10 @@ Some pools additionally restrict it to [Cappadocia](/Tarnholm/ris-wiki/wiki/fact
 
 This light spear infantry made up a big part of Celtic armies. Having joined a warband, these younger sons of Galatian commoners are hoping to win sufficient glory, recognition and gold in war to become landowners themselves. Armed with spear, sword, and shield, these warriors would usually fight defensively in close formations.
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

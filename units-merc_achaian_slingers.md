@@ -75,3 +75,10 @@ The new situation resulted in an increased need for soldiers. Though the Achaian
 
 As they were among the best slingers of the ancient world, it is no surprise that the Achaians were also used as mercenaries. The men described by Livy above were recruited by the Romans to assist them in their siege of Same in the Ionian Sea, and Philip V of Macedon had 300 Achaian Slingers in his army in 219 BC (Polyb. IV, 61, 2; Walbank, Philip V 2013, p. 38). Though some of these were certainly allies, Achaian Hoplites were also often recruited as mercenaries and there may have been more instances of Achaian Slingers in foreign armies than we securely know of.
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

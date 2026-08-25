@@ -56,3 +56,10 @@ A core roster unit for one faction, which can raise it anywhere it holds the rig
 
 The Molossian Agema were recruited from the King's companions and courtiers. They were equipped in the new "Hellenistic fashion" with a metal cuirass, greaves, and a crested bronze helmet. They fought in the "Macedonian style", charging home with a one-handed cavalry lance, the xyston, which was used to stab and thrust the enemy. When the shaft broke, it was most likely reversed in order to bring the metal butt spike into play - or it was dropped, and the sword was drawn. The xyston was longer and heavier than a javelin, seven to ten feet in length.
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

@@ -73,3 +73,10 @@ This religious connection is not just testified by numismatic evidence, however.
 
 Stelae such as the one mentioned above show the Knossian archers with Scythian style composite bows, which were superior to most other ranged weapons in the Mediterranean. They are protected by linothorakes, as depicted for the Greek bowmen on the 4th century Nereid Monument from Xanthos (now in the British Museum), bronze pelte shields (cf. Xen. An. 5.2.29-30, Polyb. 10.29.6), and bronze helmets, mostly of the pilos type (as on the stele of the Lyttian archer Chaitonides in the 2nd century BC (Launey, Recherches sur les armées hellénistiques (1952), p. 282). For melee, they were armed with curved machaira swords (cf. Launey 1952, 282 for the same stela). As shoes the Knossian bowmen wear Cretan boots (like displayed on the Stele of Diodotos son of Palron, a Cretan from Hyrtakina, see: Sekunda, The Ptolemaic Army (1995), pl. 10e).
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

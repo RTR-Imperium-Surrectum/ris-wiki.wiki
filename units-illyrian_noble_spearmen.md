@@ -66,3 +66,10 @@ The study of burial sites of warrior-rulers and their women have been one way to
 
 The equipment of Illyrian Noble Spearmen in particular was inspired by finds such as the Illyrian helmet and crested helmets that were originally found at Glasinac from the 6th century as Greek imports, later produced by the Illyrians themselves until the 2nd century BC, found all across the Western Balkans (Stipčević (1977), p. 177); an image in the National Archaeological Museum in Tirana, which has depicted noble Illyrians with a large roundshield and crested Illyrian helmets; or convex leather shields strengthened with iron, as depicted on the Gradiste belt buckle, where they look like an Aspis with concentric patterns (Borsic et al., Liburnians and Illyrian Lembs (2021), pp. 46-48).
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

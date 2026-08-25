@@ -67,3 +67,10 @@ Any faction holding one of the provinces below can field it.
 
 In 107 BC, influenced by reports of gold and plunder available in southern Gaul and in Rome, the Helvetii had crossed the Jura Mountains and defeated a Roman army under L. Cassius Longinus near Agendicum. Five years later they joined the Cimbri and their allies in an attempted invasion of Italy but were repulsed by Marius. In 58 BC, under the pressure of mounting Germanic invasions, all the Helvetii, numbering almost 370,000, began a mass migration to what is now southern France. Caesar received ambassadors from the Helvetii who informed him that they simply intended to march through his territory en route to central Gaul. Recollecting the earlier embarrassing death and defeat of Lucius Cassius by the Helvetii, and doubting that they would actually march through the territory without harm to the area, Caesar began preparing for war.
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

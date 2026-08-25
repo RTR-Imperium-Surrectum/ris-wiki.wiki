@@ -60,3 +60,10 @@ These men are our veteran phalangites, the Kyrenaian Agema. Armed in the Macedon
 
 Not much is known about the army of Kyrene under Magas, but since the city was an important and fertile Greek city under Ptolemaic control, it will have largely consisted of Ptolemaic forces with some units typical of Greek city-states. When Ptolemy gave Kyrene a new constitution somewhere between 321 and 305 BC, he allowed the Kyrenaians to raise their own military force, which could also be mobilized for a conflict beyond its borders (Johnstono, ‘Army of Ptolemaic Egypt’ (2020), pp. 49-50). Indeed, Polybios mentions that during the Battle of Raphia in 217 BC, 3,000 Libyans fought as pikemen on the side of the Ptolemies under the command of Ammonios of Barke (Polybius V.65.8). Since these Libyans were positioned in the place of honour, between the Macedonian phalanx and the Ptolemaic Agema, it is likely that Kyrene was capable of fielding a substantial force of well-equipped and experienced veteran phalangites. As many Ptolemaic phalangites hailed from Kyrene, this unit is largely identical to the Ptolemaic Agema Phalangites, even though it displays locally popular symbols such as silphium or a horned Zeus on its shields.
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

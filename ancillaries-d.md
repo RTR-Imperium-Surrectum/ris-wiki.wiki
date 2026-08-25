@@ -818,3 +818,11 @@ Acquisition is tied to traits: [Extroverted](/Tarnholm/ris-wiki/wiki/traits-e#ex
 | ending a turn in a settlement | 1% | `IsGeneral and SettlementBuildingExists >= governors_house and RemainingMPPercentage = 100 and RandomPercent < 6 and Trait Gregarious >= 1 and ( CultureType e_hellenistic or CultureType w_hellenistic or CultureType greek …` |
 
 </details>
+
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

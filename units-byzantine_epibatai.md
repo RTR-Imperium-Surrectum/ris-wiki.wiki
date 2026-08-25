@@ -97,3 +97,10 @@ The Byzantine Epibatai wear armour on land. Probably not at sea, as a linothorax
 
 Greek slingers used a long sling, and in war the ammunition was ideally lead shot, weighing around 0.7-1.05 ounces (20-30 grammes) but occasionally up to 1.9 ounces (55 grammes). Sling-missiles would usually be carried in the fold of the cloak, behind the shield or in special pouches. Bullets were often inscribed with the name of the commander (Echols, ‘The Ancient Slinger’ (1950), pp. 227-228). Such leaden bullets were shaped like an almond, tapering to a dull point at the end, which gave the bullet a whirling motion that increased its penetrating power. As melee weapons, they are provided with kopis swords to hack at the enemy at close quarters, the usual way of fighting on board of a triere.
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

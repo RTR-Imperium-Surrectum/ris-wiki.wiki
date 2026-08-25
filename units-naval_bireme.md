@@ -45,3 +45,10 @@ _The mod states no player recruitment route for this unit._
 
 A bireme is a small galley with a ram at the prow. It is powered by sail and two banks of oars.
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

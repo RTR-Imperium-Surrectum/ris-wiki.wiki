@@ -111,3 +111,11 @@ What each value **does** is read off the clauses the mod conditions on it — a 
 [Agriania](/Tarnholm/ris-wiki/wiki/regions-Agriania) · [Bessike](/Tarnholm/ris-wiki/wiki/regions-Bessike) · [Denthelentike](/Tarnholm/ris-wiki/wiki/regions-Denthelentike) · [Eumolpia](/Tarnholm/ris-wiki/wiki/regions-Eumolpia) · [Maidia](/Tarnholm/ris-wiki/wiki/regions-Maidia)
 
 </details>
+
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

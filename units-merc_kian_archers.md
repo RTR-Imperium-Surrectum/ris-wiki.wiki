@@ -65,3 +65,10 @@ Seeing that Kios was weakened, in 202 BC Philip V of Macedon launched a campaign
 
 "For it happened that just when his [Philip V] ambassador was defending his master before the Rhodians in the theatre,—enlarging on "the magnanimity of Philip", and announcing that "though already in a manner master of Kios, he conceded its safety to the wishes of the Rhodian people; and did so because he desired to refute the calumnies of his enemies, and to establish the honesty of his intentions in the eyes of Rhodes,"—just then a man entered the Prytaneum [seat of the executive] who had newly arrived on the island, and brought the news of the enslavement of the Kians and the cruelty which Philip had exercised upon them. The Prytanis [executive] came into the theatre to announce this news, while the ambassador was absolutely in the middle of his speech. The Rhodians could scarcely make up their minds to believe a report which involved such monstrous treachery […] the people of Rhodes from that day forth regarded Philip as their enemy, and made their preparations with that view" (Plb. 15.23).
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

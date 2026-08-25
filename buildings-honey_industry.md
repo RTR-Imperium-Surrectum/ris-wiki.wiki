@@ -131,3 +131,10 @@ The bees may be small, but their impact is mighty, they’ve made this region fa
 - +2 trade income
 - +10 taxable income
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

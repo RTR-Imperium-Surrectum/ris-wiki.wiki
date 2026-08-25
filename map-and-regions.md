@@ -21,3 +21,11 @@ single biggest structural difference in RIS, and it changes the pace of everythi
 
 Every region has its own page with its settlement, owner, trade goods and starting
 buildings — see [all regions](/Tarnholm/ris-wiki/wiki/regions).
+
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

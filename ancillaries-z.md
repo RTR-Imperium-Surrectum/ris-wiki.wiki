@@ -243,3 +243,11 @@ Acquisition is tied to the trait: [Punisher Judge](/Tarnholm/ris-wiki/wiki/trait
 | at the end of the character's turn | 2% | `AgentType = family and EndedInSettlement and RemainingMPPercentage = 100 and SettlementBuildingExists >= awesome_temple and not FactionType greeks and not FactionType antigonid and not FactionType seleucid and not Factio…` |
 
 </details>
+
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

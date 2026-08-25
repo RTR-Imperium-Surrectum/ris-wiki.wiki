@@ -67,3 +67,10 @@ Any faction holding one of the provinces below can field it.
 
 Outsider skirmish rabble lacks any defensive equipment and their only offensive weapons are wooden darts with fire-hardened tips. Made up of the dishonored and disenfranchised, they would have been poorly motivated. Still, they throw those darts with remarkable force and over great distances.
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

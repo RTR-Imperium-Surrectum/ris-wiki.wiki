@@ -45,3 +45,10 @@ _No recruitment route for this unit was found in the building files._
 
 Legio XIV Gemina Martia Victrix was levied by Octavian after 41 BC. The cognomen Gemina (twin, in Latin) suggests that the legion resulted from fusion of two previous ones, one of them possibly being the XIVth that fought in the Battle of Alesia. Martia Victrix (martial victory) were cognomens added by Nero following the victory over Queen Boudicca.
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

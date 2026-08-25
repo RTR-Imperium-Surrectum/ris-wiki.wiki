@@ -58,3 +58,10 @@ A core roster unit for 7 factions, each able to raise it anywhere they hold the 
 
 This Numidian Infantry is equipped with an oval thureos shield with spine and winged metal boss, two javelins, sword and helmet, which was of the typical Punic design with a thick rim.
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

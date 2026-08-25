@@ -57,3 +57,10 @@ A core roster unit for one faction, which can raise it anywhere it holds the rig
 
 The Chalkaspides (literally "Bronze Shields" or "Brass Shields") were the main regiment of Macedonian phalangites in the Antigonid army. Recruited from among the peasants of Macedon proper (the regions around Pella) they were the backbone and most famous unit of the Antigonid army, featuring in all major battles and remaining virtually undefeated for over a century. Usually, the peasants would receive about a year of military training before then being levied every time they were needed, as is attested e.g. by Polybios (Polyb. V, 97, 3-4). They existed before the Leukaspides ("White Shields") and normally numbered about 5000 men. As the heirs of the phalanx of Alexander the Great, they were the most reliable non-guard regiment of the Antigonid army, being made up of more able and experienced men than the later Leukaspides or any local or momentarily formed unit.
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

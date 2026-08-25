@@ -479,3 +479,11 @@ Acquisition is tied to traits: [Mints New Coins](/Tarnholm/ris-wiki/wiki/traits-
 | on coming of age | 10% | `Trait CarthageEducation = 1 and RandomPercent < 10` |
 
 </details>
+
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

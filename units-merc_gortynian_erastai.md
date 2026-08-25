@@ -71,3 +71,10 @@ During the so-called Lyttian War (ca. 221-216 BC), however, the agelai turned ag
 
 Since the members of the agela trained while hunting, we have designed them as a mixed archer/light hoplite unit, with Cretan composite bows, Phrygian and Attic helmets, linothorakes, round pelte shields, spears and brazen greaves. Various depictions of Cretan youths at war are known and help to inspire this unit, among them an ephebe from the 1st century BC who mourns the death of his comrades (now in the Archaeological Museum of Heraklion) and a fallen Knossian archer from the 5th century BC, who is depicted on his grave stela in heroic nudity (also in the Archaeological Museum of Heraklion). Therefore, some of the soldiers of the Agela in RIS wear a chiton, some only an exomis, but considering that they were still somewhat of an elite corps, a few are also protected by the linen cuirasses.
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

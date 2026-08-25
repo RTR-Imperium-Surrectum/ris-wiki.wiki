@@ -45,3 +45,10 @@ _No recruitment route for this unit was found in the building files._
 
 The sixth legion was founded by Octavian (the future emperor Augustus) in 41 BC, as a copy of the Caesarean sixth legion, which was in the army of his rival Marc Antony. This is one of the legions that built Hadrian's wall.
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

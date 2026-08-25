@@ -57,3 +57,10 @@ A core roster unit for 12 factions, each able to raise it anywhere they hold the
 
 Towards the end of the first century AD, the personal guard of Germanic leaders would have been drawn from the best warriors of his warband. In other words, these are the very finest and handpicked warriors of a very warlike culture, and unlike other Germanic units they do not suffer the drawback of being unarmored. Accordingly, the bodyguards of a Germanic leader would have been some of the most fearsome warriors of the ancient world. Like all Germanic cavalry, they excel at taking out enemy cavalry. Unlike earlier bodyguards, they have replaced their throwing frameae for armor-piercing angons. It is difficult to conclude exactly when Germanics adopted the angon, but since it was clearly based on the pilum, it must have been introduced before the pilum was replaced be the spiculum in the mid-3rd century.
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

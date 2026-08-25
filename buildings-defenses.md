@@ -183,3 +183,10 @@ Improving the walls also adds grain stores to extend the time a settlement can r
 
 </details>
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

@@ -76,3 +76,10 @@ The Histri had a formidable reputation in Rome as “savage tribes and notorious
 
 The equipment of the Histri Axe Cavalry is based on findings from tumulus, which are a form of burial mound, or barrow, prevalent in many Illyrian cultures. The findings from a complex of mounds in Romaje in modern Kosovo inspired many of our Illyrian cavalry units as within that complex, one tumulus contained multiple lances, Sibyna spears, battleaxes, and most importantly, a horse bridle to show that the owner once rode with these (Lippert, Die Illyrer: Kulture und Sprache eines alteuropaischen Volkes (2022), p. 62). Findings of armour are rare, whereas helmet findings are much more common. In one case there were 30 helmets of varying types discovered in the Dolensko region (Wilkes (1996), pp. 239-40). Archaeological findings of warriors and their equipment being buried together are an irregular occurrence, as sometimes it was taboo in Illyrian culture. Nevertheless, findings include equipment like swords, spears, shields, and helmets (Hammond, The Cambridge Ancient History: Illyrians and North-west Greeks (1994), pp. 425, 428). So, in the end, we settled on a unit with Illyrian Negau helmets, javelins, axes, and shields, but without armour, as seems to have been common during RIS’ timeframe in this region.
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

@@ -73,3 +73,10 @@ The main weaknesses of Akarnania were the easily accessible fertile plains and i
 
 While Akarnania continuously suffered from Epirote and Aitolian attacks (both powers even partitioned the Akarnanian territory between them at some point (Hammond, Epirus (1998), p. 589; Mackil, Creating a Common Polity (2013), p. 105)), their slingers still remained a popular skirmisher unit, probably even being employed among the slingers of Pyrrhos’ army (Sekunda (2019), p. 41; 45).
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

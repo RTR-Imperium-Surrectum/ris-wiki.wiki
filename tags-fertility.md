@@ -214,3 +214,11 @@ On **4** regions.
 [Athribites-Leontopolites Nomoi](/Tarnholm/ris-wiki/wiki/regions-Athribites-Leontopolites_Nomoi) · [Babylonia](/Tarnholm/ris-wiki/wiki/regions-Babylonia) · [Memphites-Letopolites Nomoi](/Tarnholm/ris-wiki/wiki/regions-Memphites-Letopolites_Nomoi) · [Orchoe](/Tarnholm/ris-wiki/wiki/regions-Orchoe)
 
 </details>
+
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

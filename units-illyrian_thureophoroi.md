@@ -74,3 +74,10 @@ These men were usually simple farmers, seafarers and pastoralists, who were must
 
 Although the thureophoroi type of heavy skirmisher only became popular in Greece after 280 BC, it was a long-standing type of warrior in Illyria. Illyria was famous for its pirates, who typically prowled the Adriatic Sea in their small lemboi, simple biremes that may have held as few as 50 men. Fleets of these lemboi were able to sail into Greek and Italian waters, and disgorge their crew, who, armed as Grosphomachoi, were able to quickly move inland and pillage coastal regions before a coordinated defence could be mounted.
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

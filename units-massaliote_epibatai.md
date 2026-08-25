@@ -75,3 +75,10 @@ The relationships with its Ligurian and Celtic neighbours were often mixed, but 
 
 Consequently, Massalia increasingly relied on Roman military aid to deal with the barbarian tribes in its hinterland. In 181 BC, it appealed for Roman assistance against Ligurian pirates. The following campaign resulted in the deaths of around 15,000 Ligurians and the capture of 2,500 prisoners as well as 32 pirate ships (Liv. XL, 28, 6-7).  After crushing the Salluvian coalition near Massaliote territory in 121 BC, Rome established the province of Gallia Narbonensis in 118 BC (Cic. Font. 5,13; Vell. Pat. I, 15, 5). Later, during the civil war between Pompey and Caesar, Massalia sided with the Senate, thereby provoking a lengthy siege by Caesar in 49 BC (Caes. Civ. 2, 22). The Massaliote fleet was defeated in two naval engagements and Massalia was finally overcome after a long fight. Yet, Caesar acknowledged its autonomy, and it remained a free city well into the imperial period (Strab. IV, 1, 5).
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

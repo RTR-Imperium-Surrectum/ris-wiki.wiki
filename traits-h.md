@@ -1680,3 +1680,11 @@ Appears on family members — generals, governors, leaders · at most **2** char
 | battle general routed | +1 | 10% | `IsGeneral and CultureType greek and ( Trait Hierax = 0 or Trait Aniketos < 1 or Trait Monophthalmus < 1 or Trait Kalos < 1 or Trait Poliorketes < 1 or Trait Pogon < 1 or Trait Keraunos < 1 or Trait Epiphanes < 1 or Trait…` |
 
 </details>
+
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

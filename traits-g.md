@@ -1271,3 +1271,11 @@ Appears on family members — generals, governors, leaders · at most **40** cha
 | ending a turn in a settlement | +1 | 2% | `Attribute Management >= 3 and Trait Gymnasiarches = 0 and SettlementBuildingExists = academy and SettlementBuildingExists = stone_amphitheatre and Trait NaturalEnergy > 3` |
 
 </details>
+
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

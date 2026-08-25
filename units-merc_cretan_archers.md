@@ -63,3 +63,10 @@ _…and 153 more._
 
 By far the most famous of Greek archers, the Cretan Archers are renowned as specialist mercenaries throughout Greece and the Eastern Mediterranean. The political instability and endemic warfare of Crete means a steady supply of Cretans is available for mercenary service overseas. With their composite bows, they outrange most other archers, and due to their experience and skills learned from childhood they are some of the best bowmen of the ancient world. In this period, the Hellenistic era, they were protected by light Linothorakes with Pteryges, bronze helmets or Petasos hats, boots, as well as small round Pelte shields. Should these mercenary Cretan Archers be forced into a melee, they can defend themselves with curved Machaira swords.
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

@@ -80,3 +80,10 @@ Etazeta was probably disappointed that her stepson had escaped alive and convinc
 
 In the early 2nd century BC, a rich man from Nikaia, Diliporis, had a gigantic grave stele erected for his whole family (Corsten, The Role and Status of the Indigenous Population in Bithynia (2006), p. 86). On it, Diliporis himself is portrayed as a rider, with various other weapons and soldiers spread around the illustration. Diliporis clearly wields a spear, wears a helmet and cloak, and is protected by a thureos shield (Post (2022), p. 8). His helmet has a peak with a decorated visor and has been termed the Bithynian helmet by Post and in RIS, as it is not known from any other area (the widespread Phrygian and Konos helmets have been used in this unit to add variety). Javelins have been added, since Thureophoroi cavalry elsewhere used them, while the sword stems from another monument: Ziraneilas, son of Pheilozeios, has a Celtic style trilobate sword hanging from his belt on Stele C from Kutluc in what used to be Bithynia. While Ziraneilas does not wear a thureos, his features are celticised despite the Bithynian name, and Celts were associated with thureos cavalry, so it seems to add up (Cf. Sekunda, The Introduction of Cavalry Thureophoroi into Greek Warfare (2006)).
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

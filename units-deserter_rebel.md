@@ -45,3 +45,10 @@ _No recruitment route for this unit was found in the building files._
 
 These men are Legionaries who have grown sick of life in Rome's legions and deserted. Whether it be the hard life or simply a measure of cowardice, these men refuse to fight for Rome!
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

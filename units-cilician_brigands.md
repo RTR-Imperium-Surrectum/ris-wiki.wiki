@@ -82,3 +82,10 @@ Two renowned enslaved Kilikian bandits were Athenion of Kilikia and a certain Kl
 
 Cilician Pirates were, thus, not only a problem for the Romans and Greeks, but also for the local population of Anatolia in the form of brigands. Empires could co-opt this rabble into their armies. A considerable number of Kilikians fought as light-armed troops for the Seleucids against the Ptolemies at the Battle of Raphia in 217 BC (Polyb. V.79.3). This illustrates that even before the full occupation of Kilikia, the Seleucids could levy forces there. And 51 years later, 3,000 Kilikians participated at the Daphne victory parade equipped as light infantry, wearing gold crowns, perhaps as a symbol of their distinctive service (Polyb. XXX.25.4).
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

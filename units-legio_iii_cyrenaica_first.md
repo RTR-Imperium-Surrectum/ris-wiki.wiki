@@ -45,3 +45,10 @@ _No recruitment route for this unit was found in the building files._
 
 Legio III Cyrenaica, (from Cyrenaica, a Roman province), was probably levied by Mark Antony around 36 BC, when he was governor of Cyrenaica. There are still records of the legion in Syria in the beginning of the 5th century. The legion symbol is unknown.
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

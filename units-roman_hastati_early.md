@@ -72,3 +72,10 @@ In his Lingua Latina, Varro says that the term “hastati” derives from the ha
 
 We mostly see allusions to these men’s equipment, though there may be anachronisms as mentioned in the historical background. Livy states that they carried a scutum (an oval oblong shield) by 340 BC, and this generally fits most other sources that reference the Roman (re-)adoption of the scutum in the 4th century BC (heavily associated with the Samnite Wars (FGrH 839 fr. 1; Ath. Diep. 6.273; Sall. Catil. 51.37). As seen earlier, the hastati and the principes both threw spears and javelins to counter a Gallic charge, and there are numerous other references to their use of pila (Liv. IX.13.2; X.29.6 etc.). The bronze helmet dubbed “Montefortino”, after a famous archaeological site where 12 specimen were found, had become the most popular helmet in Italy by the turn of the 4th to the 3rd century BC (Paddock, The Bronze Italian Helmet, Vol. 2 (1993), p. 469). At this time, a sort of equipment standardization had taken place throughout Italy, and many soldiers are depicted armed with spears, Montefortino-type helmets, oval scuta, and swords (occasionally greaves) from Etruria in the north to Magna Graecia in the south. Our early hastati, as the lowest Roman heavy infantry class, represent this equipment standardization.
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

@@ -78,3 +78,10 @@ Between 385 and 370 BC, one of the lesser Lycian dynasts, either one Trbēnimi o
 
 It then seems sensible enough to assume that, if Lycians fought the same way in 470 and 370 BC, that they would still have fielded light infantry equipped with aspis shields and the drepanon in 270 BC, when the RIS campaign begins. We have thus armed the drepanophoroi (“drepanon bearers”) exactly as the evidence suggests: with light blue, white, or green tunics (Head (1992), pl. 7 (p. 50) reconstructs them in green), leggings, aspis shields, drepanoi, daggers on baldrics, and a mix of Phrygian helmets and Phrygian caps. Such troops were probably effective when attacking the flanks of the enemy infantry, when charging unarmoured enemies, or when storming city walls.
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

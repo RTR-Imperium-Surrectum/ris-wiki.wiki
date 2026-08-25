@@ -61,3 +61,10 @@ _…and 72 more._
 
 The Caetra Falcata were light infantry found throughout Iberia; they were quick moving, ideal for ambush and skirmishing, but also able to serve as line infantry.
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

@@ -67,3 +67,10 @@ Any faction holding one of the provinces below can field it.
 
 Tacitus wrote that the Bastarnae had debased themselves through intermarriage with Sarmatians. Apparently, there was some substance to that allegation, as Strabo had earlier counted the Sarmatian Roxolani as a Bastarnae subtribe. Given the intermingling of blood, there must also have been a mixing of a fighting styles and armaments.
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

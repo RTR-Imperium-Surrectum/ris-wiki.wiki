@@ -62,3 +62,10 @@ Any faction holding one of the provinces below can field it.
 
 The Chorasmian Heavy Cavalry is a heavily armoured mercenary cavalry unit. Although it doesn't bear the title of cataphract, it is very similar to this famous cavalry unit in the way the Chorasmian Heavy Cavalry fights and in the equipment it uses. Indeed, their whole body is covered with scale armour except for their arms as it is easier to use a bow when you do not have kilogrammes of metal over the arms. Their horses are also fully armoured, as any cataphract horse would be. They fight in the Parthian cataphract style, with a bow to soften the enemy before charging with a lance. They use the composite bow, a small yet powerful bow that is perfect for horse archery, and was invented in this region by an older nomadic people who fought the same way. Their lance, the kontos, is four-meter-long and they hold it with both hands. In addition to the sheer weight of both rider and horse, the charge of the Chorasmian Heavy Cavalry with their kontos couched is one of the deadliest things to be seen on a battlefield.
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

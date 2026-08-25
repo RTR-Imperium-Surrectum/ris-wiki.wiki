@@ -66,3 +66,10 @@ The Tomian Epilektoi were raised in Tomis somewhere between 100-50 BC in order t
 
 Although Tomis would be conquered around the year 55 BC, as Mugnai (History & Uniforms 006GB (2016), p. 4) states, the Tomian Epilektoi represent an alternate history scenario in which the Pontic Pentapolis would have reformed the historical formation on a larger scale in order to counter the aggression faced during the 1st century BC. It is interesting to consider that the Tomian Epilektoi may have continued to exist under Roman rule. The West Pontic region held some autonomy in the form of the Western Pontic koinon (assembly), plausibly still maintaining a small citizen levy or defensive force (Nawotka, The ‘First Pontarch’ (1993), pp. 342-343).
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

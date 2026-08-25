@@ -62,3 +62,10 @@ Some pools additionally restrict it to [Seleucid Empire](/Tarnholm/ris-wiki/wiki
 
 Cataphracts are extremely heavily-armoured cavalry who can turn a battle with one thunderous charge. They are the ultimate in shock cavalry, an armoured battering ram to crash into an enemy position and sweep aside all who stand against them. They are armed with heavy lances for the initial charge and maces for use in close combat. They wear armour that is almost unmatched for weight and protection, and their horses are similarly armoured. On the move they are a wall of metal bearing down on enemies, tipped with razor-sharp spear points.
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

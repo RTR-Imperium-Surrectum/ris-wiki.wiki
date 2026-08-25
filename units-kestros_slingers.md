@@ -65,3 +65,10 @@ Livy describes the Romans suffering heavy casualties in a battle near Phalanna a
 
 Kestrosphendones appear on the copper coins of the Thessalian League around this time (Warren, Thessalian League (1961), pp. 5-8; pl. 1.11-14). The coins might have been struck at Demetrias in 171 BC as part of a propaganda issue (Pritchett, The Greek State at War (1991), p. 38). The word κεστρος (kestros) is also used to describe the "sword-like spikes" (Dion. Hal. XX.1.6) that were mounted on 300 anti-elephant wagons that were unsuccessfully employed by the Romans against Pyrrhos’ elephants at the battle of Asculum in 279 BC. Furthermore, there are several Athenian ephebic inscriptions of the Roman period mentioning the kestrophylax (IG II2, 3733 and 3734), who perhaps replaced the katapaltaphetes (artillery instructor) at the end of the 1st century BC (Pelekidis, Histoire de l’éphébie attique (1962), p. 269). The catapult may have disappeared from Athens in the 2nd century BC, and ephebes could have received training in operating engines or slings discharging "a bolt called a kestros" instead (Pritchett, The Greek State at War (1991), p. 39).
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

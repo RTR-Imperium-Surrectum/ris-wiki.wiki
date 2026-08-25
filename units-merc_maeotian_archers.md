@@ -73,3 +73,10 @@ The most impressive evidence for Maiotian warriors is a well-preserved limestone
 
 Therefore, the Maiotian archers are very similar to the Sindian archers, but slightly more Sarmatian and less Greek in style. Scythian composite bows and gorytoi are their most important weapons, but akinakes and sometimes xiphoi or machairai are worn so that they can theoretically fight at close-range, too. Most Maiotian bowmen wear pointy Sindian caps with rims, but konos helmets, pseudo-Illyric domed helmets, and Pseudo-Chalcidian helmets – all with cheek guards – also appear commonly. They are all clad in the same style of clothes inspired by the Sindian warrior statue, with long sleeves, cloaks, simple belts, and trousers, and very few own either a linothorax or a scale cuirass made of rawhide as attested in nearby Scythia (Mielczarek (1999), p. 53, n. 204). Maiotians served in the Bosporan army from at least the mid 4th century BC (Mielczarek, Bosporan Army (1999), p. 40), but they are also available as AoR troops or mercenaries.
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

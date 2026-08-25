@@ -56,3 +56,10 @@ A core roster unit for one faction, which can raise it anywhere it holds the rig
 
 This general has a bodyguard of loyal spear-armed cavalry to accompany him onto the field. Armed with spears, these men are shock cavalry, able to deliver a devastating charge attack; they are then well trained enough to fight effectively in continued hand-to-hand combat.
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

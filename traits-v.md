@@ -1033,3 +1033,11 @@ Appears on every character, agents included · pulls against [Deep Sleeper](/Tar
 | at the end of the character's turn | +1 | 5% | `Trait Noctophobia > 1 and Trait LightSleeper < 1` |
 
 </details>
+
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

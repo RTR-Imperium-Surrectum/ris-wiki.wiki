@@ -72,3 +72,10 @@ Any faction holding one of the provinces below can field it.
 
 The Greek Peltasts are an all-round skirmisher unit. Most of them are unarmoured, except for a rare Linothorax; their main form of protection being Konos or Pilos helmets, while a few wear Chalcidian helmets or simple Petasos hats. Peltasts were named after their typical round or crescent-shaped light (wicker) shield: the "pelte". Their principal weapon is the javelin. They are armed with a bundle of these, which are thrown with great force and accuracy, aided by a javelin thong. The thong was fixed onto the javelin with a temporary hitch knot, and formed a loop which was hooked around the index finger; it fell off the javelin when it was thrown, and was retained in the hand. The peltasts are also equipped with spears, as secondary weapons, for use in close combat. Historically, some would carry swords instead, but RTW:R's limitations do not allow this.
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

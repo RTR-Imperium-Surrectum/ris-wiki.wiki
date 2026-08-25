@@ -60,3 +60,10 @@ At least one of those pools sells to **any faction** that has an army in range â
 
 The spearmen of Nubia are the rank and file warriors of their country. Their spears and shields are standard, not great, but not bad either. With their spears, they can still overcome lions of their homelands, and can kill a man just as well. Cavalry, especially the unarmoured or lightly armoured types will have difficulty if they are caught or charge into these spearmen. As with all spearmen vs. cavalry encounters, the armour of each side is an important factor. In melee, commanders of these troops should be careful to have them face heavy troops. Many commanders have had success keeping these men as a reserve force, holding or plugging gaps in the battle line until better equipped troops can arrive. Still, these warriors are cheap and their logistical upkeep for the Ptolemaci kingdom is not a strain on the royal coffers. Recruited in great numbers, the Ptolemaic strategos has a formidable infantry to rely upon.
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

@@ -57,3 +57,10 @@ A core roster unit for 3 factions, each able to raise it anywhere they hold the 
 
 A Galatian warlord surrounds himself with fierce warriors as a personal guard. These spear-armed cavalry are an elite reserve for use in a moment of crisis.
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

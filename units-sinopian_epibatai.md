@@ -85,3 +85,10 @@ Sinope is not recorded as having taken part in naval battles. The historical rec
 
 Pharnakes I of Pontos eventually captured the city by surprise in 183 BC, despite Rhodes pleading the Roman senate to help Sinope (Livy XL.2.6, 9, 1). Under Pontic rule Sinope became the capital city of that kingdom (Memn. 26, 3). The Roman Consul Marcus Terentius Varro Lucullus conquered and greatly damaged Sinope in 70 BC (Memn. 37, 8). Sinope ultimately lost its dominant position under Roman rule, as it was too remote to remain competitive against the Roman highway system that directed trade to the Ionic coast (Robinson (1906): p. 138).
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

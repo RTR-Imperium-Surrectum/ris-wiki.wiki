@@ -92,3 +92,11 @@ Acquisition is tied to the trait: [Interested in Military Arts](/Tarnholm/ris-wi
 | ending a turn in a settlement | 1% | `Trait Interested_Military > 0 and RemainingMPPercentage = 100 and SettlementBuildingExists >= scriptorium and not FactionwideAncillaryExists Hippikes` |
 
 </details>
+
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

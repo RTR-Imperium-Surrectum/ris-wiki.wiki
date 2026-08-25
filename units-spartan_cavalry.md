@@ -57,3 +57,10 @@ A core roster unit for one faction, which can raise it anywhere it holds the rig
 
 Spartan cavalry did exist, but these were not the Spartan elite themselves: while the horses were in possession of the Hippeis class, they had men from the lower classes fight on them. Such emergency cavalry forces could be activated at any time even into the 3rd century, but they never played a big role militarily. Armed with a long spear or lance and protected by a medium sized aspis shield, these men can serve to hunt enemy skirmishers or fleeing forces, but they are no match for the professional and experienced cavalry of the Hellenistic kingdoms.
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

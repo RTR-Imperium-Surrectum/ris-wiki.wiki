@@ -67,3 +67,10 @@ Any faction holding one of the provinces below can field it.
 
 A Celtic people of upper Italy, the most powerful in Gallia Transpadana, inhabiting the country between the Adda, the Ticinus and the Alps. According to Livy, they appear to have been a branch of the Aedui, though others assume that they were Umbrian's, a view to some extent supported by the form Is-ombr-es. Livy states that Bellovesus and his Gauls, having crossed the Alps and defeated the Etruscans near the Ticinus, found themselves in the territory of the Insubres (also the name of a pagus of the Aedui). Here they built a city and called it Mediolanum (Milan), after the name of a village in their home in Gallia Transalpina.
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

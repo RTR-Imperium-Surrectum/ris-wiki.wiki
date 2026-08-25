@@ -69,3 +69,10 @@ Any faction holding one of the provinces below can field it.
 
 These warriors, known as Ambacti, were excellent swordsmen and feared throughout Europe and the Mediterranean; they were at the forefront of any Celtic army and widely found as mercenaries.
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

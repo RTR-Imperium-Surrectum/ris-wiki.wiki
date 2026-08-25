@@ -74,3 +74,10 @@ A limestone figure found on the shore of Akhtanizovskii liman near ancient Tyram
 
 Swords, body armour, helmets, and clothes are rounded off with some Celtic torques around the necks of the warriors. These can be seen on several Bosporan statues from the 2nd and 3rd centuries AD (Heinen, Antike am Rand der Steppe (2006), pp. 43-48). They were probably symbols of wealth and bravery, and fit the diverse blend of cultural influences reflected in the armament of the Bosporan infantry in the 1st to 3rd century AD. Sarmatian, Scythian, Greek, Roman, Celtic, and Pontic elements come together to create the soldiers of a kingdom which was both on the edges of the Greco-Roman world and at the crossroads of civilisations. They did a good job, for the Bosporan Kingdom thrived throughout this time and we hear of no major crisis after the death of Kotys I in 68/69 AD. Centuries of warfare had taught the Bosporans how to survive.
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

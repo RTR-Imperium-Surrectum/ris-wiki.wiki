@@ -67,3 +67,10 @@ Any faction holding one of the provinces below can field it.
 
 Sources reveals little about Chaucian methods of warfare, but states that they were considered strong in arms and that those on the coasts often participated in naval warfare. They were either an early Saxon or closely related people, whose preferred method of warfare was to throw javelins from the safety of a shield wall.
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

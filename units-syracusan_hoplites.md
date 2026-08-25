@@ -72,3 +72,10 @@ Syracuse was the greatest and most beautiful Greek city in the West (Cic. Verres
 
 Lumsden (Ante Bella Punica (2016), pp. 87-92) has convincingly argued that the regular contact with Celtic and Iberian mercenaries (as well as the fight against Sicels, Italics, Carthaginians and Illyrians) left an impact on the citizen infantry of Syracuse. Syracuse had always been a place of military innovation: Dionysios I had overseen the invention of the first effective catapult in history (Marsden, Greek and Roman artillery (1971), pp. 5-12) and he also sponsored the development of the pentere (Latin: Quinquereme) (Morrison, Hellenistic Oared Warships (1995), p. 68). He was also the first to deploy Iberian mercenaries in both Italy and Greece ( Xen. Hell. 7.1.20, Diod. 15.70.1). Therefore, it would be almost shocking if its Hoplites had retained traditional equipment into the Hellenistic period. After Lumsden, we have equipped them with the Aspis shield, Celtic or Iberian style cut and thrust Antennae swords (which are currently only visual additions due to game limitations, however), javelins, Linothorakes and Pilos and Konos helmets. The Syracusan Hoplites are also available as factional mercenaries to the Ptolemaic kingdom, because Ptolemy III had settled Syracusan mercenaries in the Arsinoite Nome in Egypt, where they stayed and they and their sons came to form a permanent unit of the Ptolemaic army (Lorber/Wolf, The Galatian Shield (2011), p. 22 says Syracusan mercenaries were settled in the Arsinoite Nome under Ptolemy III).
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

@@ -67,3 +67,10 @@ Any faction holding one of the provinces below can field it.
 
 Like all Thracians, the Getai have a strong tradition in light infantry warfare. Their peltasts follow the same patterns as their southern Thracian counterparts in terms of weaponry and deployment. Their ranks are made up of komati, the poorer class of the Getic society, so the Getai peltastai is lightly armed, usually carrying several javelins and knife or a sword for close combat. They wear no armour except their shields, so it puts them in a great disadvantage if used as front line troops. These warriors have a greater degree of mobility and that makes them ideal for hit and run tactics or ambushes.
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

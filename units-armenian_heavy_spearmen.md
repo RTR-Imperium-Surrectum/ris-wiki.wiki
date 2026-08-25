@@ -57,3 +57,10 @@ A core roster unit for 9 factions, each able to raise it anywhere they hold the 
 
 Armenian heavy spearmen are effective in most situations, and if deployed correctly can be the deciding factor in many a battle. They fight in a manner similar to that of Roman legionaries, though as spearmen. Lucullus encountered some of these men in his invasion of Armenia and mentioned that some of the heavy infantry of Tigranes were assembled in maniples, and others in a phalanx. They are armed with a spear and rectangular shield. They are heavy troops and can hold a battle line against most other foes.
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

@@ -47,3 +47,10 @@ it**, so there is nowhere on the campaign map to hire it as the mod ships today.
 
 Samnite warriors were fast moving and accomplished ambushers, yet were also capable of fighting in open battle with spear and shield.
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

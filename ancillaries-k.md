@@ -95,3 +95,11 @@ Acquisition is tied to the trait: [Reverent](/Tarnholm/ris-wiki/wiki/traits-r#re
 | ending a turn in a settlement | 1% | `IsGeneral and HasResource thracian and CultureType thracian and Trait Pious > 1 and Attribute Influence > 2` |
 
 </details>
+
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

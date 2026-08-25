@@ -69,3 +69,10 @@ Gaul is a nation of spears it seems, as every tribe produces men trained to use 
 
 Having a regiment of these spearmen with the Arverni forces is a must. For a cavalry commander, they might even present the most fearsome force that can be sent against you. Though the swordsmen can do much of the same things that the spearman can do offensively, only the heavy spearman can do lethal amounts of damage to all grades of cavalry in a very short period of time while not usually sustaining overwhelming injury to its own spear group. Only the veteran elite cavalry that are heavily armoured would cause a potential problem for these warriors. Always looking for unsuspecting cavalry whose attention is elsewhere, these warriors do not hesitate to impale them from their mounts, and if they are particularly fortunate, killing the commander or the enemy king himself.
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

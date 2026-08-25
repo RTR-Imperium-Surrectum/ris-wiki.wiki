@@ -1598,3 +1598,11 @@ Appears on family members — generals, governors, leaders.
 | on becoming faction leader | +1 | 100% | `FactionType athens and Trait Overseer_Delian < 1 and I_SettlementOwner Delos = athens and I_SettlementOwner Kos = athens and I_SettlementOwner Mytilene = athens and I_SettlementOwner Rhodes = athens and I_SettlementOwner…` |
 
 </details>
+
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

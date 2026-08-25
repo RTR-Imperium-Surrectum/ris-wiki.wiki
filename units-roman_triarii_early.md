@@ -76,3 +76,10 @@ In their new role, the triarii likely gained the respect they were later famed f
 
 Since the triarii are the only battleline that kept its spears (hastae), they are often connected to Rome’s first class in the Servian centuriate system (mid-6th century BC), whose members were armed in hoplite-like gear, including heavy armour, round aspis shields, and spears (Liv. I.43.2-3; Dion. Hal. IV.16.1). While this interpretation seems plausible, it is also too simple. When Rome’s army developed the manipular system, it is likely that the old armament requirements of the classes disappeared – if they ever existed at all (Cornell, The Beginnings of Rome (1995), p. 180-186). The heavy infantry was likely levied from the first three classes as a whole, the light infantry from the lower two. The triarii’s early appearances demonstrate that they acted as reserves outside of the battle and were used as camp guards. In a society like ancient Rome’s, which fought yearly wars, their older age automatically made them into experienced veterans. The triarii were clearly respected for their seniority, but on the battlefield, the hastati and principes were the primary fighters. Concerning their equipment, they also ditched the aspis shield for the scutum (oblong oval shield) behind which they knelt (Liv. VIII.8.10: “Triarii […] scuta innixa umeris). Their helmets, besides the popular Montefortino type, are a bit old-fashioned and more individualistic, reminiscent of Etruscan, Latin, and Campanian findings and depictions of Italo-Phrygian and Italo-Chalcidian helmets (mirror from Praeneste, Royal Ontario Museum, Inv. 928.48.3; Tomba 1, Nola-Casamarciano; Amazonomachy sarcophagus of Ramtha Huzcnai of Tarquinia, Firenze, Museo Archaeologico Nazionale 5811). They wear excellent heavy armour, including muscle cuirasses and Etrusco-Latin style scale cuirasses, as well as greaves for additional protection.
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

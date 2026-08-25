@@ -664,3 +664,11 @@ Acquisition is tied to the trait: [Roman Culture](/Tarnholm/ris-wiki/wiki/traits
 | at the end of the character's turn | 20% | `EndedInSettlement and RemainingMPPercentage = 100 and SettlementBuildingExists >= aqueduct and CultureType roman and IsGeneral and I_TurnNumber >=  360 and I_TurnNumber <=  460 and Trait BeingItalic >= 2` |
 
 </details>
+
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

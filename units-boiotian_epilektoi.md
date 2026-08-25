@@ -66,3 +66,10 @@ While the Peltophorai and its Agema were Macedonian Phalangites, who represented
 
 The best warriors of Boiotia are a flexible infantry force that protects the flanks of the phalanx on the battlefield or executes assault operations. Armed with swords and javelins and protected by Aspis shields and greaves, these men have the means to afford any helmet they like. Some of them have gone for the traditional Boiotian helmet, others use crested Konos helmets and the rest have opted for the exotic Phrygian helmets. Though Athena Itonia was the war goddess of the Boiotians, their shields depict Demeter, the most revered deity in Boiotia [Paus. IX, 16, 5-6; 25, 5-6 (Thebes); IX, 3, 4 (Skollos); IX, 23, 3 (Askra); IX, 4, 3; 6, 5 (Plataia, cf. Hdt. IX, 57; 65; 69; 101); Paus. IX, 19, 5 (Mykalessos); IX, 24, 2 (Kopai)]. Since the Boiotians were mainly peasants living in a fertile land, it should come as no surprise that they chose to fight for the goddess of agriculture, grain and bread.
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

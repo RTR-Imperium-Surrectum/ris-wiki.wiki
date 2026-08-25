@@ -69,3 +69,10 @@ The tribes in northern Gaul, like the Arverni in the south of Gaul, are a nation
 
 Having a band of these spearmen within Belgae army forces is a must. For an enemy cavalry commander, they might even present the most fearsome Celtic force that can be sent against you. Against foot troops, they are still formidable opponents with their skill with the spear. Though the heavy swordsmen can do much of the same things that the spearman can do offensively, only the heavy spearman can do lethal amounts of damage to all grades of cavalry in a very short period of time while usually avoiding overwhelming injury to its own spear group. Only the elite cavalry forces would cause a potential mounted problem for these warriors.
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

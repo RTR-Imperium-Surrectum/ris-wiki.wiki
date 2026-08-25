@@ -57,3 +57,10 @@ A core roster unit for 4 factions, each able to raise it anywhere they hold the 
 
 These troops are mercenaries from the nomadic Arabian tribes who have sought loot and plunder in foreign lands. They have discarded their traditional camelhair and goat wool cloaks, and have taken to instead plundering and adopting equipment from the foes they vanquish. Celtic Thureos shields, plumed Boeotian cavalry helmets, Mesopotamian scale cuirasses, as well as Greek Xiphos swords. This mishmash of equipment has led them to become formidable heavy shock infantry, and with their previous experience in warfare in arid regions, they have good stamina despite their equipment. They carry javelins to throw at the enemy before a charge, and can easily turn the tide of battle in the hands of a good commander.
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

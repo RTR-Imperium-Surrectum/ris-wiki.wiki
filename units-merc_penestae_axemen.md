@@ -71,3 +71,10 @@ The Penestaean military has some limited historical basis. Livy (44.11) mentions
 
 The equipment used by the Penestae Axemen represents archaeological findings from nearby areas as an approximation of what they might have carried into combat. The buried remains found in Rechista include one Illyrian helmet, two iron spearheads, an iron axe, along with a silver double pin and a silver rhomboid sheet, possibly used as a mouth cover. The Illyrian helmet was noted to be rather unique by Nikola Stefanovski as it seems to have been repaired several times, which is very unusual for burial goods. The axe too drew particular attention due to its relative rarity in Illyrian finds (Stefanovski, Representation of Warriorhood (2023), p. 101). The unit also wields the thureos shield to represent the discovery of a Celtic mercenary shield found in a warrior’s grave at Ohrid-Gorna Port just south of where the Penestae lived (Ardjanliev, Celtic warriors from Ohrid (2014), pp. 34 and 49). Therefore, we gave them a selection of different items they likely would have used and that would not have been too notable compared to other Illyrians.
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

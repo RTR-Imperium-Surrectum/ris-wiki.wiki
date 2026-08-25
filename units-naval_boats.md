@@ -45,3 +45,10 @@ _The mod states no player recruitment route for this unit._
 
 These vessels are seaworthy, but small, craft capable of carrying a small cargo or a few men along coastal routes. Like other ships of the time these craft use sail when cruising and oar-powers when in combat.
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

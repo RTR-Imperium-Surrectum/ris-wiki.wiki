@@ -67,3 +67,10 @@ Any faction holding one of the provinces below can field it.
 
 A Getic warband is composed of soldiers and comati (peasants) that are capable of holding their own, although they can be impetuous in nature. These units are comprised of the common people of all Dacian tribes and know full well how to use the terrain to their advantage. Equipped with a spear and shield they can be an effective defender against cavalry. They have a throwing spear similar to the Roman pilum (heavy javelin) and oval shields decorated with a lot of emblems. Some had in the middle a rosette as the symbol of the sun, and some had on their edges decoration with the moon and stars. On other shields we can see a crown of laurel and floral decoration. Most wore hard leather helmets for protection against dangerous blows. Each man had to wear a knife in his left side in all times and come to battle when their nobles asked them to.
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

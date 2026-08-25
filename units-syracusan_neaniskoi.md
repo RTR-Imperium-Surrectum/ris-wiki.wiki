@@ -65,3 +65,10 @@ In 264 BC, Hieron took the war to Messana to completely destroy the Mamertines, 
 
 In RIS, we have therefore decided to represent the Neaniskoi as a light infantry unit, wearing boots, hats and light linothorax armour and equipped with Greek bows, small, round pelte shields and hoplite spears (the dory). They are useful as missile or garrison troops, just like the real youngsters of Syracuse. May they never forget their Dorian ancestors and make Syracuse proud!
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

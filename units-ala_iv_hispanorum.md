@@ -45,3 +45,10 @@ _No recruitment route for this unit was found in the building files._
 
 Ala IV Hispanorum Campagonvm Equestrvs was an auxiliary unit of cavalry of Roman imperial army of the type quinquagenaria of cavalry. It was recruited in Hispania, and its name, Hispanorum, indicates that it was recruited from all the Roman provinces of the Peninsula, unlike other orders of recruitment directed to specific towns.
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

@@ -72,3 +72,10 @@ Living on land with poor soil for farming, on islands, or in mountainous terrain
 
 There are, nonetheless, a few mentions that indicate the sling being used in warfare next to the javelin the Thracians are usually known for. Webber assumes that Thracian slingers might have been involved in helping the democrats win over the oligarchs in the Athenian Civil War of 404 BC (Xen. Hell. II.4.12). One explicit mentions of Thracian slingers are those of the Odrysiai, who harassed Iphikrates on campaign (Webber, The Gods of Battle (2011), "Slingers”; Polyain. Strat. III. 9. 62). Finally, their last mention is by Appian, who identifies the Thracians in Pompey’s army as slingers (App. BC. II. 8. 49). Webber and Head (Armies of the Macedonian and Punic Wars (1982), 126f) suggest light equipment for Thracian slingers, wearing nothing more than their tunics, their fox-caps or Phrygian hats, Thracian boots, and the sling and stones they have at hand. They might have been locally recruited for emergencies, like the Aitolians did with their own slingers when they were invaded by the Celts (Paus. X, 22, 6). As Thracians were well-known and feared for their skill with the javelin, these slingers would have only rarely seen active engagements in foreign campaigns.
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

@@ -57,3 +57,10 @@ A core roster unit for 2 factions, each able to raise it anywhere they hold the 
 
 The main body of the Carthaginian infantry was made up of mercenaries and Libyan allies, but there were also Punic citizens from Carthage and its adjacent cities. The younger and less wealthy fought as infantry, many with equipment similar to Greek and Macedonian Thureophoroi. Their long, oblong shield was probably influenced by contacts with Gallic and Celtiberian mercenaries, and must have been introduced by the time of the First Punic War. It is also possible that Xanthippos of Sparta re-equipped the Carthaginian troops with the Thureos when he retrained them before the Battle of Tunis in 255 BC, but since Lakedaimon did not deploy any Thureophoroi at the time, this is rather unlikely.
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

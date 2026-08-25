@@ -76,3 +76,10 @@ The use of long spears in these kinds of situations, though never explicitly sta
 
 Archaeological findings show different types of spear tips. Several large spearheads (40 cm long and proportionally wide) have been found and are on display at Kabyle, having been dated to the Roman Republican period (Webber, 2011). Findings like this could indicate mutual influences between Macedon and Thrace, especially in pre-Hellenistic times. Webber says that the Thracian long spears might have inspired Iphikrates' peltast-spears and Philip's sarissas, which suggests that they might even have measured around 12ft/ 8 cubits/ 4m.  After the conquest of Thrace by Philip, the flow of ideas was probably more one-sided. Hellenistic Thracians could have been used to buff the numbers of soldiers in Hellenistic phalanxes, or they were still fighting the old fashioned way. In Lukian’s Nekrikoi Dialogoi (XXVII.3), for instance, a Thracian peltast pierces King Arsakes and his horse explicitly with a sarissa. Whether he was part of a phalanx or of a Thracian contingent of skirmishers is not mentioned, though the emphasis on the fact that it was a Thracian, speaks for the latter case. Already during Philip’s conquest of Thrace, long spears, or sarissas, were used by certain tribes. Of the many injuries Philip received in his life, one wound to his leg was the result of a Triballian soldier stabbing him with a sarissa (Didymus in Dem. xi 22, col. xiii 3-7; Justin ix 3.2). Though the sources are not always very clear when it comes to the usage of the long spears, it seems that, outside of defensive tactics, there was no dedicated sarissa phalanx established by Thracian kings, as was the case in Macedon. They were likely a weapon used mainly for self-defence against the many horsemen Thracians regularly confronted in battle. For this reason, these Thracian Longspearmen are not represented as a phalanx, but as a spear-unit.
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

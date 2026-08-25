@@ -67,3 +67,10 @@ The commercially flourishing polis produced a series of notable intellectuals, s
 
 Hoplites’ principal weapon was the thrusting spear (dory), eight to nine feet long, with an ash or cornel wood shaft, iron head, and an iron or bronze but spike. The centre of the shaft was bound with cord for a secure grip. The spear was usually used in an overarm thrust, but it could also be thrust underarm or even thrown. The "Argive" shield (called aspis) is large, 80 cm - 1 meter in diameter, convex, made of wood covered with a thin bronze sheet, and was carried with two handles, a bronze porpax in the centre through which the forearm passes, and a cord antilabe at the rim. Hoplites commonly wore greaves, clipped around the legs by their own elasticity. Over the Greek woollen tunic, chiton, the hoplite wore a non-metallic corselet. The heavier and more expensive iron cuirass had increasingly disappeared since the 5th Century BC, as hoplites sought to be swifter and more flexible on the battlefield. It was replaced by a linen corselet – the linothorax – wrapped around the body, tying under the left arm and was split below the waist into strips called pteryges (feathers) for ease of movement. Hoplites formed up into a formation on a frontage of about 3 feet per man, with each man’s right protected by his neighbour's projecting shield. In this formation, the hoplites found mutual protection from an accumulation of shields to their front, rear and side. In the heat of Greek summer, men often waited until the last moment to put on their armour and shield, usually assisted by slave attendants (Hunt, ‘Military Forces’ (2008), pp. 108-117). By the time in which RIS starts, hoplites had thus become lighter and more vulnerable to missiles than their archaic and classical predecessors. As old-fashioned citizen levy, they may hold a line, but will not perform as good as contemporary elite or professional forces raised by the Hellenistic dynasts.
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

@@ -66,3 +66,10 @@ A further 8 factions can raise it in the provinces below.
 
 The word Deuteroi means "the second ones" in ancient Greek. There is no safe evidence for the application of this name to the levy phalangites of Epeiros, but it will be familiar for many RTW players from many mods, and while it has not always been used in the right context, the Epirote army really did have phalangites that were Deuteroi in the actual sense of the word. When Pyrrhos landed in Tarentum in the spring of 280 BC, he had the local militia trained as phalangites and equipped with white pelte shields (Dion. Hal. XX, 1, 2). These Leukaspides ("White Shields") formed part of his army until his eventual retreat to Greece. There, he levied new phalangites to increase the size of his army, and so did his son Alexander II upon the death of his father in 272 BC.
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

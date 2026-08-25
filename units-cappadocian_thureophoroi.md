@@ -77,3 +77,10 @@ This unit is based on Liv. XXXVII, 40, 9, account of the Battle of Magnesia in 1
 
 These Cappadocians were sent by the king Ariarathes IV (220-c.162), the son of the Cappadocian king Ariarathes III and his Macedonian wife Stratonice. He was a child at his accession and reigned for about 57 years. He married his cousin Antiochis, the daughter of Antiochus III the Great, king of Syria, and Laodice III, and, in consequence of this alliance, assisted Antiochus in his war against the Romans. After the defeat of Antiochus by the Romans in 190 BC, Ariarathes sued for peace in 188 BC, which he obtained on favourable terms, as his daughter, Stratonice, was betrothed to Eumenes II, king of Pergamum, whom she later married, around this time, and became an ally of the Romans. Ariarathes IV , half-Macedonian by blood, put the title "king" on his coins, and attached to his name the cognomen Philopator. He also introduced the device of Athena holding Nike, which became the standard reverse type of the Ariarathid coinage. His son Ariarathes V (c.162-130), with the cognomen Eusebes, was an ardent philhellene, and no longer wears the tiara on any of his coins. In his youth, he studied in Athens, where he became friends with the future Attalus III, the last king of Pergamum. He in his turn married a Seleucid princess, his cousin Nysa, daughter of Antiochus III; and he refounded Mazaka and Tyana as Greek poleis (Boyce and Grenet, A History of Zoroastrianism: Zoroastrianism Under Macedonian and Roman Rule (1991), pp. 267-268).
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

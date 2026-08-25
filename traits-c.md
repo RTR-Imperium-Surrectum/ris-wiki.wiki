@@ -4289,3 +4289,11 @@ Appears on every character, agents included · pulls against [Dorian Culture](/T
 | ending a turn in a settlement | +1 | 100% | `CultureType greek and Trait ReligionAssigned < 1 and Trait BeingCypriotGreek < 1 and SettlementName Salamis and FactionType greeks` |
 
 </details>
+
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

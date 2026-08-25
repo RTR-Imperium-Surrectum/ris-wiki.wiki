@@ -59,3 +59,10 @@ At least one of those pools sells to **any faction** that has an army in range â
 
 As a part of his military overhaul, Kleomenes III also reformed the skirmishers into the Euzonoi, made up from proper Spartan citizens. Despite their lack of armour, these professional skirmishers can also pack quite a punch in melee.
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

@@ -45,3 +45,10 @@ _No recruitment route for this unit was found in the building files._
 
 Legio XIII, the 13th Legion (after 31 BC known as Legio XIII Gemina, the twin legion), is one of the more historically noteworthy Roman legions, as it was one of Julius Caesar's armies used in Gaul, and also for his civil war. May have become an Eastern Empire Legion after 475.
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

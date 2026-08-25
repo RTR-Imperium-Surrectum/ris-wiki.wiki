@@ -64,3 +64,10 @@ The members of the Ptolemaic agema were already allotted kleroi in the third cen
 
 For equipment, Du Plessis (Seleucid Army (2022), p. 84) suggests for the Seleucid Agema an armament similar to the Hetairoi. A funerary Stela of a Soldier on Horseback from Alexandria (Graeco-Roman Museum Inv. 102228) from c. 300 BC shows a cavalrymen equipped with xyston, sword, dark purple saddle, greenish-yellow chiton and pale yellow Linothorax with pteryges and a long saffron-yellow chlamys with purple borders. Some Agema likely wore a violet chlamys as it is probably depicted on the funerary stela of the Macedonian rider Nikanor in Alexandria (Graeco-Roman Museum, 3rd century BC). Cavalrymen obtained horses from the state or buying them with state’s help (Fischer-Bovet, Army and Society in Ptolemaic Egypt (2014), p. 128), buying them with the state’s help. Préaux (L’économie royale des Lagides, 1979) suggests that in the 3rd century BC cleruchs did not necessarily own their horses but might have in the 2nd century BC (Fischer-Bovet (2014), p. 252).
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

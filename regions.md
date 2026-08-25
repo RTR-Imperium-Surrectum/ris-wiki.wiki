@@ -1319,3 +1319,11 @@ settlement is the town, on its own page.
 | [Zur](/Tarnholm/ris-wiki/wiki/regions-Zur) | [Tyre](/Tarnholm/ris-wiki/wiki/settlements-Tyre) | [Tyre](/Tarnholm/ris-wiki/wiki/factions-tyre) | 6 | 14 |
 | [Zygantia-Zauecia](/Tarnholm/ris-wiki/wiki/regions-Zygantia-Zauecia) | [Zygantis](/Tarnholm/ris-wiki/wiki/settlements-Zygantis) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 5 | 4 |
 | [Zygia-Achaia](/Tarnholm/ris-wiki/wiki/regions-Zygia-Achaia) | [Zygopolis](/Tarnholm/ris-wiki/wiki/settlements-Zygopolis) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 3 | 3 |
+
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

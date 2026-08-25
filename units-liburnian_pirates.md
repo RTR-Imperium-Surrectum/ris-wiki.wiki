@@ -78,3 +78,10 @@ The constant raiding and exposure to Liburnian naval technology led to the Roman
 
 The Liburnians had a warlike reputation, as their history of fighting and piracy can attest. In order to survive and thrive, they often had to raid others. Material evidence indictes that there was an absence of centralised political institutions and that elites would use warfare to prove their statues and, of course, accumulate wealth (Borsic (2021), p. 18). The Liburnian lack of centralisation meant that Illyrians and Liburnians could often be found in the employ of Greek and Roman armies. During the Roman Civil War both Caesar and Pompey made use of Liburnian mercenaries (Dzino, Illyricum in Roman Politics (2010), p. 91). The archaeological evidence for Liburnian Pirates in RIS is quite varied, with Illyrian helmets of the IIIA-1 type having been found at sea at a depth of 15-16 m near Cape Jablanac on the island of Cres. Although the reason for these helms being underwater is unknown, perhaps due to ritual, warfare, or something else, what is known is that the Illyrian helm was in use from roughly 550-400 BC and was a status symbol in the Illyrian peninsula (Borsic (2021), p. 22). The round convex shield can be found on a silver bronze pendant from the 6th century BC Liburnian necropolis of Nin and it seems round shields continued to be used despite Celtic and Hellenic influences (Borsic (2021), p. 16).
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

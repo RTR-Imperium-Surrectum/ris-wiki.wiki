@@ -61,3 +61,10 @@ _…and 15 more._
 
 The Celts were excellent swordsmen and feared throughout Europe and the Mediterranean; they were at the forefront of any Celtic army and widely found as mercenaries. The Celts were "… madly fond of war, high spirited and quick to battle…" (Strabo, Geog., 4.4.2).
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

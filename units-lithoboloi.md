@@ -54,3 +54,10 @@ Every faction, from its own buildings, with no regional gate.
 
 In the ancient world, artillery was a weapon of the Greek and later on, the Roman world. From the invention of the Ballista (circa 400 BC), this technology remained the standard form of artillery until gunpowder reached Europe hundreds of years later. The ballista itself was derived from the gastraphetes, an ancient crossbow that was enlarged and mounted on a turret to form an artillery weapon. This in turn was evolved and perfected by the Romans. Over the centuries they produced many variants, from the smaller scorpiones used by the Legions, to the Lithobolos itself.
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

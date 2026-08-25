@@ -3199,3 +3199,11 @@ What each value **does** is read off the clauses the mod conditions on it — a 
 [Achasa](/Tarnholm/ris-wiki/wiki/regions-Achasa) · [Agni](/Tarnholm/ris-wiki/wiki/regions-Agni) · [Auxakitis](/Tarnholm/ris-wiki/wiki/regions-Auxakitis) · [Bariy](/Tarnholm/ris-wiki/wiki/regions-Bariy) · [Chaurania](/Tarnholm/ris-wiki/wiki/regions-Chaurania) · [Gusan](/Tarnholm/ris-wiki/wiki/regions-Gusan) · [Kamuk](/Tarnholm/ris-wiki/wiki/regions-Kamuk) · [Kasiane](/Tarnholm/ris-wiki/wiki/regions-Kasiane) · [Mpraysnrarqak](/Tarnholm/ris-wiki/wiki/regions-Mpraysnrarqak) · [Nroysoqak](/Tarnholm/ris-wiki/wiki/regions-Nroysoqak) · [Ottorochora](/Tarnholm/ris-wiki/wiki/regions-Ottorochora) · [Qudsdo](/Tarnholm/ris-wiki/wiki/regions-Qudsdo) · [Qudsrilqak](/Tarnholm/ris-wiki/wiki/regions-Qudsrilqak) · [Snergaks](/Tarnholm/ris-wiki/wiki/regions-Snergaks) · [Toornaia](/Tarnholm/ris-wiki/wiki/regions-Toornaia) · [Tsendzot](/Tarnholm/ris-wiki/wiki/regions-Tsendzot)
 
 </details>
+
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

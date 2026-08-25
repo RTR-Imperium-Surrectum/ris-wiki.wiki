@@ -67,3 +67,10 @@ Any faction holding one of the provinces below can field it.
 
 The sling was a common missile weapon used throughout the Celtic world. While Galatian warriors celebrated prowess in hand-to-hand combat with sword and spear, it appears that missile weapons such as the bow and the sling were in wide use. Galatian boys became proficient with the sling very early in life, using it to protect crops and livestock from birds and predators. Some - particularly members of the lower social and economic strata of society, who were less likely to serve in the warbands and well-armed retinues - retained their skill with the sling, an ability that could be put to good use in war.
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

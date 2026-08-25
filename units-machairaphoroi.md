@@ -74,3 +74,10 @@ The ethnic diversity of the synodoi was reflected by the makeup of the machairop
 
 The equipment of the Machairophoroi was provided by the Ptolemaic state (Polyb. V.63.11). Officer and senior soldiers’ helmets probably bore plumes, as can be seen on the Palestrina Nile mosaic (Palestrina Nile Mosaic, c. 100 BC, Praeneste in central Italy - a Roman depiction). They wore Knemides (greaves), embades (boots) or sandals (krepides) (Fischer-Bovet (2014), p. 135-136) and the Machairophoroi of the Kom Madi mural shows them equipped with aspides shields, quilted tunics and machairas, which they probably wore on the battlefield.
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

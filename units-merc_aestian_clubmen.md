@@ -60,3 +60,10 @@ At least one of those pools sells to **any faction** that has an army in range â
 
 Tacitus wrote that the Aestii lacked iron weaponry; making do with wooden clubs for offense, and boar talismans for defense. Despite their humble armaments, the Aestii must have fielded a formidable force: For the priceless amber, glaesum, washing up on Aestii shores, was coveted by all, and yet, the Aestii remained independent.
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

@@ -57,3 +57,10 @@ A core roster unit for 4 factions, each able to raise it anywhere they hold the 
 
 Each of these newly reformed legionnaires are well-trained heavy infantry, able to fight head-on against most other infantry units. They are equipped with a short sword (gladius), a heavy wooden shield (scutum), and armed with javelins (pila). In addition, most of these soldiers would wear armour provided by the state, most likely chainmail (lorica) and a helmet.
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

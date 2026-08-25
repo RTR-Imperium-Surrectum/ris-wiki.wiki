@@ -1766,3 +1766,11 @@ Acquisition is tied to the trait: [Pillager](/Tarnholm/ris-wiki/wiki/traits-p#pi
 </details>
 
 _No trigger in the file grants this — it comes from the campaign script or an event, and is listed here because the game still shows it when it arrives._
+
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

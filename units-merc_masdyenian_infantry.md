@@ -71,3 +71,10 @@ Though Aristonikos seemed to be winning the war, Nikomedes II now managed to com
 
 What happened to the Masdyenians we do not know, nor how they were equipped. Herodotus had this to say about the Paphlagonians (7.72.1): "The Paphlagonians in the army had woven helmets on their heads, and small shields and short spears, and also javelins and daggers; they wore their native shoes that reach midway to the knee". Hence we have given this unit short spears, round pelte shields, javelins, Phrygian helmets (in 7.73.1 we hear that the Paphlagonian equipment is identical to that of the Phrygians) and Paphlagonian clothes. Linothorakes were added because the last will of Attalos implies that the Masdyenians were valuable mercenaries who must have served the Attalid army loyally for years or decades, possibly as the result of an alliance between Eumenes II and King Morzos of Paphlagonia after 189 BC (Livy 38.26.3). Thus, the equipment of the Masdyenians as a sort of elite Paphlagonian skirmisher/melee infantry unit is based on educated speculation, with RIS representing a fine detail in the last will of Attalos III – may he raise a glass for us on the island of the blessed!
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

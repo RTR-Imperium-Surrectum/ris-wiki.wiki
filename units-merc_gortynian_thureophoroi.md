@@ -71,3 +71,10 @@ It was sometime in the 3rd or 2nd century BC that Gortyn would subjugate Phaisto
 
 Thureophoroi were widely available as mercenaries throughout the Hellenic world, and were typically deployed along the flanks of the heavily armoured hoplite phalanx (Ma, Fighting poleis of the Hellenistic World (2009), p. 357). The thureophoroi fulfilled their role as a mobile reserve, capable of reinforcing faltering troops or being committed to the defence of an army’s flanks (Taylor, Celtic Military Equipment in the Ancient Mediterranean (2024), p. 591). In RIS, the Gortynian Thureophoroi are distinguished from their counterparts by their equipment. Their oval shields are slightly curved, and they lack the javelins that other thureophoroi units possess. This distinction is based on a Gortynian stele from the Heraklion Archaeological Museum, which is dated to the late 3rd or early 2nd century BC, which presents a thureophoros with a xiphos (short sword) and spear, with a bent thureos (shield) and without any javelins. They are armoured in a similar fashion, however, bearing plumed Konos helmets, as well as Thracian, Chalcidian, and Askalon helmets. This compliments their mix of Greek tunics and linothoraxes with pteryges and occasional bronze greaves.
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

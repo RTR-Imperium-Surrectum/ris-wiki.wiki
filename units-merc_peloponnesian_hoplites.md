@@ -65,3 +65,10 @@ While the Hoplite was not only a soldier, but a citizen with pride and influence
 
 By the Hellenistic period, the recruiting fields of these *mistophoroi *(literally "those who receive pay") had drastically widened, with only 11% of the Greek non-specialist infantry mercenaries known from inscriptions hailing from the Peloponnese. Yet, these men had gained the reputation of an elite. In 315 BC, before an important campaign against Kassandros, Antigonos I Monophtalmos spent huge amounts of money and energy to hire 8000 mercenaries from the Peloponnese (Diod. XIX, 57, 4; 60, 1). Almost two centuries later, around 140 BC, the Ptolemaic garrison on Cyprus was still spearheaded by Achaian Hoplites (OGIS I. 151). These examples show the continued importance of these mercenaries, who seem to have come more and more from Achaia, after Arkadia had dominated as the most usual region of origin in the classical period. The Hoplite phalanx might have been increasingly seen as outdated, but these men held on to their traditions and would be hard to overcome by any foe.
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

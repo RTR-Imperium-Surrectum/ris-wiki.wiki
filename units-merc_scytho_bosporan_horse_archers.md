@@ -71,3 +71,10 @@ Scythian archers usually used small bows and light arrows, which granted them a 
 
 Since horses were expensive, even in nomadic societies, many members of the cavalry would have belonged to the upper classes of society. As such, they could also afford helmets and armour. A complete set of metal scale armour was found at a burial not far from Olbia in Mykolaiv Oblast (Ukraine). It included helmet and leggings for a heavy horseman, but the cuirass itself was also used by horse archers (Cernenko, the Scythians 700-300 BC (2012), p. 3 & pl. D). Rawhide scale armour has also been found in Scythian contexts (Mielczarek, Bosporan Army (1999), p. 53 with n. 204). Furthermore, thanks to the influence of the Ionian Greeks in the Bosporan Kingdom, the linen linothorakes also found their way into Scythia, where these flexible cuirasses were regularly reinforced with bronze or iron scales (Mielczarek (1999), pp. 52-53). To complete their panoply, the Scythians around the northern Black Sea adopted many Hellenistic helmet types. The simple pilos is attested at several sites in the region and was useful for both footmen and horsemen (Symonenko, Sarmatian helmets (2014), fig. 9.1). A 4th century BC Chalcidian helmet was found in the kurgan of Kurdzhips on the Kuban (Rabinovich, Shlemy skifskogo perioda (1941), p. 144), while another had been buried with Scythian arrowheads and a sword in the Kukuvatskii kurgan in Crimea (id., pp. 124-143). Konos helmets were unearthed in Scythian Neapolis on Crimea (Symonenko (2015), fig. 9, no. 7), while Attico-Thracian types are known from the vicinity of Pantikapaion as well as from Apostolidi in the area of the Siraces east of the Sindike (Symonenko (2015), p. 283). Finally, bronze greaves were also well-known in the Bosporan Kingdom, and thus protect the legs of some of these horse archers (Mielczarek (1999), pp. 53-54; 57).
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

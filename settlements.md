@@ -1324,3 +1324,11 @@ each one links to [what that size does](/Tarnholm/ris-wiki/wiki/sizes).
 | [Zygopolis](/Tarnholm/ris-wiki/wiki/settlements-Zygopolis) | [Zygia-Achaia](/Tarnholm/ris-wiki/wiki/regions-Zygia-Achaia) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | [Town](/Tarnholm/ris-wiki/wiki/sizes-town) | 1,100 | 3 |
 
 ★ marks a faction capital.
+
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

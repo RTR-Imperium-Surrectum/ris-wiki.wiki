@@ -96,3 +96,11 @@ alternative is worth knowing about first.
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__academy.png" alt="" width="24"> | [Local Mint (Civic)](/Tarnholm/ris-wiki/wiki/buildings-autonomous_mint) | 1 | 2 | An Autonomous Mint increases happiness but breeds local independence, and with it, a desire for more freedom, as they will mint coins representing the |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__region_base.png" alt="" width="24"> | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 1 |  | A comprehensive record of regional characteristics and available local troops based on government type. |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__tin_supply.png" alt="" width="24"> | [Tin Exports (Special exports)](/Tarnholm/ris-wiki/wiki/buildings-tin_industry) | 1 |  | Where tin flows like the river of wealth, powering your nation’s glory. |
+
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

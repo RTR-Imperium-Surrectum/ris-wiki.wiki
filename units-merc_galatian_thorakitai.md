@@ -61,3 +61,10 @@ Some pools additionally restrict it to [Seleucid Empire](/Tarnholm/ris-wiki/wiki
 
 Mercenary Galatian Thorakitai are heavily armoured infantry, recruited from the Galatian tribes that were settled in central Anatolia by Antiochos I. Rather than using Celtic gear, they are equipped with traditionally Greek armour. They wear a muscle cuirass, pteryges, masked Phrygian or Attic helmets, carry two javelins, as well as a short two-edged sword for thrusting and slashing. The only Celtic elements they retain are their large painted thureos shields, that had spread throughout the Hellenic world after the first Celtic invasion into Greece in the 280s BC, as well as a light blue cloak. The Galatian Thorakitai, as heavy shock infantry, are best utilized either as a mobile flanking force or as a shock unit, cutting right through the enemy’s centre with their powerful charge.
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

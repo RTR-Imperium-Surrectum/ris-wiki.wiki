@@ -71,3 +71,10 @@ Despite the large amount of urbanisation, and the creation of several colonies (
 
 These troops are tough, solid fighters, equally capable in defence or attack. These soldiers are armed with spears, equally effective against infantry and cavalry, and javelins, which are thrown before moving into contact. Protected by solid iron helmets of Gallic design, chainmail armour, and the large oval "clipeus" shield, these troops fight in a very similar manner to their legionary counterparts - using their shields as weapons almost as much as their spears. These troops combine their native Belgic ferocity and bravery with Roman discipline, equipment and tactics, creating excellent soldiers. They will fight well under almost any conditions, and against any enemies - no matter whether they are ferocious Caledonian tribesmen, falx-wielding Dacians, or Berber raiders from the deserts of Africa, these Belgic auxiliaries will fight hard, and in most cases, win the day, and because of this, they are excellent troops for a Roman commander to have under his command.
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

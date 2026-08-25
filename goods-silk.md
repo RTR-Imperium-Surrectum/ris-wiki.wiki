@@ -147,3 +147,11 @@ The mod calls this good `silk` internally; that is the word the conditions on th
 | [Zeugma-Euphrates](/Tarnholm/ris-wiki/wiki/regions-Zeugma-Euphrates) | 1 | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) |
 
 </details>
+
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

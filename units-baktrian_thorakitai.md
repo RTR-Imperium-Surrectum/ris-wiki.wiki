@@ -67,3 +67,10 @@ While the precise combat role of thorakitai during the third century remains a s
 
 Even though they are not explicitly mentioned in other armies, it is very likely that similar Hellenistic militaries like those of Bactria, which followed the Seleucid role model, or Aitolia, which favoured flexible soldiers like the Thureophoroi (see their descriptions), also adopted them at some point, and a Ptolemaic soldier who may have been a member of the household guard (Therapeia) is called a member of the Thorakitai Epilektoi in a Ptolemaic Papyrus (P. Mich. inv. 6947). The Attalids of Pergamon integrated Seleucid katoikoi (military settlers) into their army after the Peace of Apameia (188 BC) and thus could have followed the trend (Cohen, The Hellenistic settlements (1995), p. 224). Syracuse was exposed to and allied with the Romans for most of the 3rd century BC (Polyb. I.16.8-9, 3.5.7) while also being traditionally familiar with Celtic mercenaries (Canestrelli, Celtic Warfare (2022), p. 31). Two terracotta figurines of Galatian infantrymen (from Myrina in Asia Minor, Museum of Fine Arts in Boston [Burr, Myrina 1934, 112] and Louvre Cat. II pl. 151b&d]) even demonstrate that similar equipment was later used by Galatians, though it differed enough from the Hellenistic case to warrant their own unit in RIS. Finally, a few distant Greek communities may have employed Thorakitai due to the influences of their neighbours. The Herakleiotes might have had Thorakitai, influenced by the Celtic Galatians to their south. Also in the north-western Black Sea, Histria and Olbia may have used Thorakitai due to the multi-cultural influences of Thracian, Celtic and Scythian warriors.
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

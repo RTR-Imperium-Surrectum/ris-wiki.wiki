@@ -78,3 +78,10 @@ While the Swiss archaeologist Erich Kistler (Funktionalisierte Keltenbilder (200
 
 Professional warriors are always better than volunteers, not only because they can train daily, but also because they will usually already have experienced war and battle. In RIS, the Prienian Epilektoi are given typical hoplite equipment such as the dory, the spear, a rimmed, round aspis shield, a xiphos sword for melee, greaves, and bronze muscle cuirasses. A selection of helmets typical for the period and region complete their panoply: crested Pilos, Attic, and Phrygian types. In fact, the marble stele with the Sotas inscription depicts a crested (Thraco-)Attic helmet and a rimmed aspis at the top, confirming our assumptions.
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

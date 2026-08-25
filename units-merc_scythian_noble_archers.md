@@ -62,3 +62,10 @@ Some pools additionally restrict it to [Bosporans](/Tarnholm/ris-wiki/wiki/facti
 
 Horse-archery is the defining characteristic of warfare on the wide-open steppes of the east. Most nobles and their retinues from these territories are highly practiced in this deadly art from an early age. Scythian nobles are disciplined, following the well-established code of honour of the upper circles of their people.
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

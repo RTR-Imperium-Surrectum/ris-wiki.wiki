@@ -45,3 +45,10 @@ _No recruitment route for this unit was found in the building files._
 
 Legio IX Hispaniensis was a Roman legion probably levied by Julius Caesar before 58 BC, for his Gallic wars. The legion disappeared during the reign of Marcus Aurelius in the 2nd century, probably destroyed.
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

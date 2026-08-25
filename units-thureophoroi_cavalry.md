@@ -90,3 +90,10 @@ Any faction holding one of the provinces below can field it.
 
 These mobile, javelin-wielding cavalry are protected by a classic Galatian thureos shield, while some additionally wear light armour and helmets. The Thureophoroi Cavalry were skilled riders, who could pepper the enemy from a distance or charge at unarmoured infantry with their spears.
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

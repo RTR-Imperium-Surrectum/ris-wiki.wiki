@@ -67,3 +67,10 @@ Any faction holding one of the provinces below can field it.
 
 In the land of the Arverni, their best skirmishers appear together in ever increasing numbers, bearing witness to the perfect aim and tactics they employ. Vests of studded leather armour, a privileged piece of protection to own, is standard among this grade of warrior, blending the duties of lightly armed troops with the armour and weapons of a medium soldier. A secondary weapon, a short sword, gave them additional fighting abilities when their javelins have been spent piercing the bodies of their foes. Virtually any lightly armoured opponent will feel the bite of these experienced warriors in hand-to-hand combat, and they are quick enough to continually surprise attentive opponents with their trademark Gallic lust for battle!
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

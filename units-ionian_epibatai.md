@@ -79,3 +79,10 @@ The Ionian Epibatai wear armour on land. Probably not at sea, as a linothorax a 
 
 Greek slingers used a long sling, and in war the ammunition was ideally lead shot, weighing around 0.7-1.05 ounces (20-30 grammes) but occasionally up to 1.9 ounces (55 grammes). Sling-missiles would usually be carried in the fold of the cloak, behind the shield or in special pouches. Bullets were often inscribed with the name of the commander (Echols, ‘The Ancient Slinger’, pp. 227-228). Such leaden bullets were shaped like an almond, tapering to a dull point at the end, which gave the bullet a whirling motion that increased its penetrating power. This lead shot easily outranged the stone shot of the Persian slingers and sometimes even the range of their archers (Xen. Anab. 3.4.18). As melee weapons, the Ionians used straight iron swords, despite evidence that the curved machaira became more popular during this period. These swords are also attested on the Pergamon reliefs (Everson, Warfare in Ancient Greece (2004), p. 119). .
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

@@ -66,3 +66,10 @@ After another democratic interlude, Agathokles violently secured the position of
 
 Hieron would defeat the Mamertines with these horsemen (Syll.3 427seq.), later use them against the Romans, and finally, after being pressured into an alliance with his former enemy, agianst the Carthaginians (Polyb. 1.11.7, StV III 479). He remained a loyal supporter of Rome until his death in 215 BC and financed the erection of many impressive public buildings, certainly helped by the appreciation of and donations by the Hippeis (Cic. Verr. 2.14.118, Diod. 16.83.2). Thus, the Hippeis, though fundamentally opposed to the rule of one, could accept the monarchy as they profited financially and were part of a vibrant and important state. Though Hieron's Syracusan Arche ("Realm") never quite reached the heights of that of Dionysios I or Agathokles, it was more peaceful and stable. When war was on the horizon, however, it could always rely on its excellent cavalry.
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

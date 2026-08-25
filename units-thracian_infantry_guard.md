@@ -72,3 +72,10 @@ Despite this agreement, the senate was not too happy when Prusias invaded Attali
 
 AThe guard unit of such a busy king would have been very important, probably saving his life several times in the campaigns against Byzantion, the sieges of Kios and Herakleia, or the battles against the Aigosages. Little concrete information on the Bithynian guard units exists, though, and thus we simply combined weapons attested in neighbouring regions and among the Thracians, like the romphaia, which would have given these warriors an edge over their enemies. Phrygian helmets are obviously from nearby Phrygia, which Prusias conquered and then had to give up again in 183 BC, while muscle cuirasses and greaves were popular among Greek elites for centuries.
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

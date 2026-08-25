@@ -60,3 +60,10 @@ Since archaic Greek times, it had been normal practice for young nobles to serve
 
 Armed with the best armour available, these Pergamene nobles are trained to defend the dynast (or king, depending on what year it is in your campaign). Well protected and capable of a terrible charge in the style of Alexander's Hetairoi, they are one of the best units in your army.
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

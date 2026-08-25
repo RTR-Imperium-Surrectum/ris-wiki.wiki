@@ -45,3 +45,10 @@ _No recruitment route for this unit was found in the building files._
 
 Legio XI Claudia Pia Fidelis (faithful and loyal Claudian legion) dates back to the two legions (the other was the XIIth) recruited by Julius Caesar to invade Gallia in 58 BC, and it existed at least until early 5th century, guarding lower Danube in Durostorum (modern Silistra, Bulgaria). The emblem of this legion is not recorded; it could have been, as were all Caesar's legions, the bull, possibly the she-wolf feeding the twins.
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

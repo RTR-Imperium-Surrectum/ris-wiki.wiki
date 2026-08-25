@@ -65,3 +65,10 @@ Even though during the First Mithridatic War (89-85 BC), the Pontic army partial
 
 Even though the Pontic kingdom reached its greatest extent and military capacity under Mithridates VI, a bronze shield from the reign of Parnakes I (ca. 185-155 BC), bearing the name of this monarch, strongly suggests that Chalkaspides will have formed part of the Pontic army from at least the 2nd century BC (Getty Villa, 80.AC.60). In RIS, the Pontic Chalkaspides are represented as a reform unit, becoming available to a monarch who dares to display some of Parnakes’ ‘arrogant and violent character’ (Pol. XXVII.17).
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

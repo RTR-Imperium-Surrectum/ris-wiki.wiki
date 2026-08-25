@@ -60,3 +60,10 @@ At least one of those pools sells to **any faction** that has an army in range â
 
 These men are the descendants of the Great Kings, the rulers of the immense Achaemenid Empire that once spanned from the edges of Greece to the Indus. Long ago cast down by the wandering barbarian butcher Iskander the so-called 'Great', these proud people have waited long years for the chance at revenge and now, allied with their Parthian cousins, their time has come. Persian nobles ride the best steeds, wield the finest weapons and wear the best armour available. They are a powerful and versatile force, both excellent archers and fearsome in close combat. If only their slaves and henchmen did not cost so much to feed!
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

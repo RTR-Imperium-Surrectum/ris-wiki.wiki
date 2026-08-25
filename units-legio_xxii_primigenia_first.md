@@ -45,3 +45,10 @@ _No recruitment route for this unit was found in the building files._
 
 Legio XXII Primigenia, was levied by emperor Caligula in 39, for his campaigns in Germania. There are still records of XXII Primigenia in Moguntiacum (modern Mainz) at the end of the 3rd century. The legion's symbols were a Capricorn and the demigod Hercules.
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

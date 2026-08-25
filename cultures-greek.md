@@ -306,3 +306,11 @@ Carrying this culture also **withholds 1** unit type a broader gate would otherw
 | Agents | spy 800, assassin 1,000, diplomat 750, merchant 750, admiral 200 |
 
 16 of the 22 cultures share this `civilised` setting and 6 share this portrait set.
+
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

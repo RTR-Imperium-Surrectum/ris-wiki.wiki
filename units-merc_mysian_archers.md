@@ -73,3 +73,10 @@ The Seleucid Empire also used Mysians in large numbers. Mysian skirmishers, perh
 
 Mysian mercenaries were also hired by the Antigonid kings, as is implied by Plutarch's description of the Macedonian garrison of Corinth in 243 BC: ‘There were in Corinth four brothers, of Syrian origin, one of whom, Diokles by name, was serving as a mercenary soldier in the citadel’ (Plut. Aratos 18,2). Later on (24,1) he explains there were indeed 400 mercenaries under their command, which is confirmed by the Macedonian advocate Polyainos (2nd century AD: Polyaen. VI, 5, 1). In his still authoritative work on Hellenistic mercenaries, Griffith notes that the manuscript of Plutarch's text was corrupted and that the reading of "Syrians" did not fit the original script – he suggests to amend it to ‘Mysians’ instead (Griffith (1933), p. 68, n. 3). In any case, the Hellenistic world was a world of mercenaries, and Mysians probably appeared in many armies of the Eastern Mediterranean. In 133 BC, the area of Mysia became part of the Roman province of Asia.
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

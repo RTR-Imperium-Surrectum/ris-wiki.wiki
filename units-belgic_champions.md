@@ -71,3 +71,10 @@ Often accused of being glory seekers and nothing else, the Champions of the Belg
 
 The champion features a rather lesser-known helmet found in France in Normandy's Louviers Forest. Dated from sometime in the 1st century B.C. It is forged in one piece in the shape of a hat with a conical point (original boss missing), a flat inclined rim with rounded beading around the periphery, reinforced with riveted sheet-iron protection over the forehead with oval cut-outs arched like eyebrows, attached strongly curved cheek flaps with an ornamental boss in the centre and with a riveted ring for the chin straps.
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

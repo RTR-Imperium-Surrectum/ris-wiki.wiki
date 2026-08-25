@@ -57,3 +57,10 @@ Olbia was a wondrous place, a middle ground between Greeks and Scythians, land a
 
 Archers probably played a significant part in the defence of Olbia’s walls, farmsteads, forts, and harbours. They feature regularly on the city’s coins and Vladimir Stolba suggested they would have played a starring role when Olbia defeated an expeditionary corps under the Macedonian general Zopyrion, sent by Alexander the Great to subjugate the region in 331 BC (Stolba, ‘Archers’ of the Blessed City [2015]). The overall equipment of Olbia’s bowmen  may have consisted of Greek chiton (albeit with long sleeves due to the climate) and chlamys, Chalcidian helmets – which were found in Olbia and also used by Scythians –, a large aspis on the back, also after archaeological finds (Liashenko (2023), p. 47), Scythian bows, and xiphos swords, after more finds (Liashenko (2023), p. 48). The Olbiopolite archers wear their gorytos on the left and their xiphos on the right, after the Scythian, not the Greek custom (as visible, e.g., on the 4th century BC Kul-Oba vessel: Loades, Scythian archery (2021), p. 260). They are arguably some of the best foot archers in the Hellenistic world, and their deadly arrows guarantee Olbia’s autonomy.
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

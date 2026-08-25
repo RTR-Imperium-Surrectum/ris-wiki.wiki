@@ -77,3 +77,11 @@ Acquisition is tied to the trait: [Impartial Judge](/Tarnholm/ris-wiki/wiki/trai
 | governor city riots | 3% | `EndedInSettlement and RemainingMPPercentage = 100 and SettlementBuildingExists >= proconsuls_palace and SettlementBuildingExists >= law_court and Trait Just >= 1 and IsGeneral` |
 
 </details>
+
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

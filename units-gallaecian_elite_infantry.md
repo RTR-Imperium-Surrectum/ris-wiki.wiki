@@ -56,3 +56,10 @@ A core roster unit for 21 factions, each able to raise it anywhere they hold the
 
 The Gallaeci have long been recognised by neighbouring tribes as dominant. Their political alliance with the powerful Averni tribe, coupled with their proud warriors makes them a force to be reckoned with. However, alliances and hubris mean little to an invading army. In order to defend the home front, the Gallaeci employ their elite infantry.
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

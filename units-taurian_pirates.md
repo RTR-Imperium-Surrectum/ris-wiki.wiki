@@ -81,3 +81,10 @@ Those who do have helmets use a huge variety: of the simple pilos type, one was 
 
 This is not all: swords are worn for decoration, and these encompass the Scythian straight akinakes as much as the curved Greek machaira and the straight Greek xiphos to account for Bosporan connections (Mielczarek (1999), pp. 46-47). The small, round Hellenic pelte shield is an alternative to the rounded squares used by the Scythians. Also made of wicker, it was covered with goatskin to make it more solid (Aristot. fr. 498 Rose). Besides footmen, the Solokha comb depicts a rider in a cuirass, which may correspond to the bronze or iron scale cuirasses popular among the Scythian nobility (Hinds, Scythians and Sarmatians (2010), p. 48; Meyer, Greco-Scythian Art and the Birth of Eurasia (2013), p. 207). Alternatively, this may be a linothorax, a Greek linen cuirass, and accordingly the unit uses both kinds of armour (Cernenko, The Scythians 700-300 BC (2012), p. 16). Even more peculiar are the leather cuirasses, one of which can be seen in the National  Museum of the History of Ukraine in Kyiv (cf. Mielczarek (1999), p. 53). They provide these men with extra protection in both melee and ranged combat, making them the most powerful Taurian unit in RIS.
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

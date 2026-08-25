@@ -63,3 +63,10 @@ Along with the Gauls of times past, heavy swordsmen were a part of the major exp
 
 Perhaps the single most impressive battle that these swordsmen would have taken part in was the victory in 105 B.C. at Arausio. They fought alongside courageous Germanic warriors against the Romans sent to stop them. This combined Celtic-Germanic force under the commander Boiorix, who, from his name was likely a Celt, dealt Rome a stunning defeat, causing around 80,000 casualties. Only ten soldiers and two generals were said to have made good their escape. This death toll is on par with the victory of Hannibal over Rome at Cannae in 216 B.C. Boiorix was even said to have executed an arrogant Roman commander by having him burned alive in a wicker cage. The Romans, however, would have their revenge at the Battle of Vercellae.
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

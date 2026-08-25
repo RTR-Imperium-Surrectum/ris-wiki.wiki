@@ -67,3 +67,10 @@ Any faction holding one of the provinces below can field it.
 
 These mercenaries are spearmen, though their lack of armour and training means they can't match most professional infantry. They carry a 2m long spear and a large shield.
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

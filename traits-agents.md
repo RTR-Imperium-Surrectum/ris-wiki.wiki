@@ -1651,3 +1651,11 @@ Appears on diplomats · at most **1** character may hold it.
 | diplomacy mission | +1 | 20% | `TargetFactionType romans_julii and CultureType celtiberian and Trait Wolf_Diplomat < 1 and Trait DiplomatTraining > 1` |
 
 </details>
+
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

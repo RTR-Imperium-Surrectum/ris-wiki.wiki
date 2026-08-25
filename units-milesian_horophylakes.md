@@ -85,3 +85,10 @@ The term Horophylakes first appears in an inscription from Chios dated to the 5t
 
 In RIS, we have given the Horophylakes to Miletos and Herakleia, where they were probably important units in the armed forces of the poleis, while those in the Attalid Kingdom and Roman Empire were possibly more comparable to police forces. The Ptolemaic designation, meanwhile, may be functional rather than divisional: any troops that secured borders, be they Carian mercenaries, Egyptian archers, or Greek cavalry, could be termed Horophylakes when they were garrisoning a border fort (Bauschatz, Policing the Chora (2005), p. 54). We have decided to represent the Milesian and Herakleiote Horophylakes as elite light infantry, because they would have needed bravery, speed, and flexibility to effectively defend the long borders of the polis’ large chora. While their heads are only protected by petasos hats or headbands, they are skilled in wielding their small, round pelte shields and their heavy boots shield their knees and feet from attacks, while some men have decided to wear linen cuirasses (linothorakes). The Horophylakes are mainly skirmishers, but they can defend themselves in melee with a spear.
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

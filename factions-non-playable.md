@@ -181,3 +181,11 @@ The reason `roman_senate`, `roman_rebels_1` and `roman_rebels_2` are kept in the
 is **not determined** from the data files. They hold nothing, no spawn script places them, and
 the campaign script touches them only a few times. Their campaign text is inherited Roman
 history that says nothing about their role.
+
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

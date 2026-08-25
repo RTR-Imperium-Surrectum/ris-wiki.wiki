@@ -101,3 +101,10 @@ After the Apollonian War, Kydonia had lost much credit. We do not hear about its
 
 Kydonia fought many wars in its long history, and the most important element of its army, like elsewhere on Crete, were always bowmen. On a Hellenistic grave relief from the White Mountains (today called Lefka Ori) south of Kydonia, Cretan archers are shown wearing white tunics (chiton) and headbands (cf. Sekunda, Army of Pyrrhus of Epirus (2019) for various depictions and mentions), but as mercenaries or professional soldiers they probably wore bronze pilos helmets and petasos hats on their heads as well as linothorakes over the clothes – as is depicted among the Greek bowmen on the 4th century Nereid Monument from Xanthos in Lycia which is now in the British Museum (surprise, surprise). Additional protection in skirmishing or melee was afforded by the peltai. These small round bronze or bronze covered shields were a distinctive feature of the Cretan archers (Xen. An. 5.2.29-30). They were strapped to the forearm so as to enable both arms to be free to work the bow. Cretans used the composite bow, a bow of a “Scythian” type, which enabled them to fire quickly and powerfully. Arrows were made of wood, and the arrowheads were large and heavy, with 4.25 inch bronze heads, often barbed or hooked (Du Plessis, Seleucid Army (2022), fig. 31). On their feet they wore either standard Greek military boots or the so-called Endromis shoes that were laced over a broad tongue at the front and can be seen on many contemporary vases. With this panoply, the archers of Kydonia were a force to be reckoned with and a major factor in defending the city’s freedom and assuring Kydonia was one of the three foremost cities on Crete throughout antiquity (Strab. 10.4.7C476). Today called Chania, it is still the second biggest city on Crete, and its archers are not forgotten, as a look in the Archaeological Museum of Chania or, of course, RIS, shows!
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

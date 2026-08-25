@@ -54,3 +54,10 @@ A core roster unit for one faction, which can raise it anywhere it holds the rig
 
 The Hetaroi were the elite shock cavalry of the Macedonian kingdom, recruited from among the king’s companions and their clients, well-mounted on strong horses, and lavishly equipped with a metal cuirass, greaves, as well as a large helmet. The latter are mainly of the Boiotian type, but smaller numbers of the Hetairoi have also been equipped with Phrygiboiotian and Ascalon type helmets. The Hetairoi fought in the ‘Macedonian style’, charging home with the typical one-handed cavalry lance, the xyston. This cavalry spear was about seven to ten feet in length, made of tough cornel wood, and generally used to stab and thrust the enemy. When the shaft broke, it was most likely reversed in order to bring the metal butt spike into play – or it was dropped and the sword was drawn (Sidnell, Warhorse (2007), p. 80).
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

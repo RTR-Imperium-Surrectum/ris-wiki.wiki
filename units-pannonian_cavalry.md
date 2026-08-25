@@ -73,3 +73,10 @@ Caesar Augustus successfully took the Pannonian town of Segestica, a key supply 
 
 Now let us examine the Pannonian Cavalry themselves as they are represented in RIS. As is clear from the primary sources previously discussed, the Pannonians did indeed field cavalry, so all that remains is to examine what kind of cavalry they were likely to have been. Much of what we know comes from findings in that important Pannonian town of Segestica. Cavalry was around from at least the early 10th century BC in Pannonia, with initial early Iron Age horse-riding equipment including Scythian style horse-bits with arch-shaped cheek elements (psalia), with bent ends in the shape of the letter S occurring way into the 5th century BC (Drnic (2020), pp. 95-6). The presence of Illyrian-style military helmets and dress pins in the same findings would suggest a military usage of these horse bits, rather than a purely civilian one. Their clothes are based on situla art depictions of warriors wearing shorter tunics, capes and pins to hold them in place, along with iron knives and whetstones (Drnic (2020), p. 97). As for their armament, the Pannonian Cavalry are yet another Illyrian unit that enjoys using spears both for melee and as a throwing weapon as once more, findings of multiple sizes of spearhead dated from the 1st to the 2nd century BC imply different intended uses for their polearms (Drnic (2020), p. 91). Further findings of spear and javelin heads throughout the southeastern Alpine and southern Pannonian regions, especially in the River Kupa, help to cement their ubiquity to the Pannonian warrior and in this case cavalry (Drnic and Dizdar, Segestan Warriors (2018), p. 78).
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

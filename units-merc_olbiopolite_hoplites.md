@@ -57,3 +57,10 @@ Citizen troops will have played an important role in this campaign and the gener
 
 The existing evidence led us to design the following equipment for the Olbiopolite hoplites: dory spears (used by all hoplites) and Scythian akinakes or machairai for melee, Greek tunics, the odd trouser to display Scythian influence, a few greaves for the richer citizens (cf. Jacobson, The Art of the Scythians (2022) p. 129), sandals or boots, and some body armour. The latter consists either of the usual Greek linothorakes, reinforced by Irano-Scythian scales (cf. Jacobson (2022), p. 129), or good old Hellenic muscle cuirasses. Finally, the helmets are a mix of Chalcidian, Thracian, and Thraco-Attic types (cf. Baumer, The History of Central Asia (2018), p. 245), combined with pilos and Phrygian hats. The Olbiopolite hoplites thus reflect the exchange with the world of the steppes, but they remain Greek citizen warriors, ready to defend their “happy city”.
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

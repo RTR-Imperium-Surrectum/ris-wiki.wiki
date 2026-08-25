@@ -100,3 +100,10 @@ In 170 BC, the ambitious Kydonia in western Crete decided to attack its own ally
 
 The Agelai will have been a valuable addition to Knossian armies in this period. Since they trained while hunting, we have designed them as a mixed archer/light Hoplite unit, with Cretan composite bows, Phrygian and Attic helmets, linothorakes, round pelte shields, spears, and bronze greaves. Various depictions of Cretan youths at war are known and help to inspire this unit, among them an ephebe from the 1st century BC who mourns the death of his comrades (now in the Archaeological Museum of Heraklion) and a fallen Knossian archer from the 5th century BC, who is depicted on his grave stela in heroic nudity (also in the Archaeological Museum of Heraklion). Therefore, some of the soldiers of the Agela in RIS wear a chiton, some only an exomis, but considering that they were still somewhat of an elite corps (especially the Erastai themselves), a few are also protected by the linen cuirasses.
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

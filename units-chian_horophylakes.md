@@ -83,3 +83,10 @@ We do not know as much about the land forces of Chios, but one specific unit is 
 
 In nearby Ionian Priene, the ephebes had to learn the usage of all weapons, but especially trained with javelins and bows (I. Priene 112, ll. 72-76; Kah, Das hellenistische Gymnasion (2004), p. 63). Accordingly, the Chian horophylakes in RIS are quick and agile young men armed with javelins and spears. Light clothes, sturdy boots, some helmets and some linothorakes as well as the small, round pelte shields of the peltasts complete their equipment. In battle, they can outflank the enemy or reinforce troops under pressure because of their speed. The historical horophylakes probably patrolled the countryside and the coasts, since Chios ruled over all of the island, and would have fended off or arrested raiders or intruders. In your battles, too, they can be used as scouts or to protect the flanks of heavier infantry. Make sure to keep them away from enemy cavalry, however, or combine them with your own horsemen. These boys represent Chios' fortune, and they can be its future.
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

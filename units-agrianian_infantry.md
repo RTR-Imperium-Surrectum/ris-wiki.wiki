@@ -66,3 +66,10 @@ Any faction holding one of the provinces below can field it.
 
 The Agrianes are the special forces of the Macedonian army. Recruited from a Paionian tribe on the upper Strymon to the Northwest of Macedon that has sworn personal loyalty to Philip II, they excel as light infantry. The Agrianes primarily act as peltasts, throwing javelins at the enemy from afar with deadly precision. However, their curved Sica-style swords, crescent Pelte shields, and bronze helmets also enable them to survive in melee. They are specifically trained to take on mounted enemies.
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

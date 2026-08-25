@@ -69,3 +69,10 @@ Miletos, one of the centres of Greek culture since the Archaic period, had suffe
 
 Hence, both cities were in need of additional soldiers, and this is why Miletos hired over 1,000 Cretan archers as mercenaries in the 230s BC (Chaniotis, Age of Conquest (2018), p. 309). At this point, Miletos had shaken off the tyranny of the Aitolian Timarchos, a Ptolemaic official who supported the usurper Ptolemaios "the son" around 260 BC, and regained greater autonomy (Front. Strat. 3.2.11; App. Syr. 11.65). Priene was located to the north of the Latmian gulf in southern Ionia, while Miletos controlled the southern shore. The Maeander river gave rise to the word "maeandering" and repeatedly silted the bay – nowadays it is completely gone, with Lake Bafa in the inland the only remnant of its existence. When new land came into existence this way in the mid third century BC, Miletos and Priene seemingly went to war over it. Thanks to their Cretan mercenaries, the Milesians seem to have prevailed. Admittedly, this is only one possible reconstruction, but in 234/233 BC and 229/228 BC, 3,000 Cretans altogether – the mercenaries and their families – were settled on the newly annexed land (Chaniotis (2018), p. 309). On the inscription  I.Milet. 3.37 , l. 64-65 (229/228 BC) we read that the Cretans obtained full citizenship rights after twenty years of residence in Miletos, by which time they would be able to be elected for official posts or appointed as commanders of the guard (Horophylakes: another Milesian unit in RIS). These Neocretans, therefore, were new citizens, who kept their Cretan traditions, but had sworn loyalty to the polis of Miletos. This was no issue at all: the 4th century BC historian Ephoros of Kyme (also in Ionia) claimed Miletos had been founded by Cretans after the Trojan War (FGrHist 70 F 127).
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

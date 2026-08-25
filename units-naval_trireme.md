@@ -45,3 +45,10 @@ _The mod states no player recruitment route for this unit._
 
 A trireme is a powerful warship, propelled by three banks of oars and a sail. It can ram opposing ships and launch boarding actions.
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

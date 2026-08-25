@@ -132,3 +132,10 @@ Scrolls crafted here hold the decrees of kings, the philosophies of sages, and s
 - +1 public order (law)
 - -1 public order (happiness) _(player only)_
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

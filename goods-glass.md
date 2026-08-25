@@ -123,3 +123,11 @@ The mod calls this good `glass` internally; that is the word the conditions on t
 | [Trinobantia](/Tarnholm/ris-wiki/wiki/regions-Trinobantia) | 1 | [Trinovantes](/Tarnholm/ris-wiki/wiki/factions-trinovantes) |
 
 </details>
+
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

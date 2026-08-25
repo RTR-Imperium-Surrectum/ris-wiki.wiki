@@ -753,3 +753,11 @@ Acquisition is tied to the trait: [Social Drinker](/Tarnholm/ris-wiki/wiki/trait
 | after a battle | 5% | `WonBattle and PercentageEnemyKilled >= 60 and GeneralFoughtCulture brittonic and Attribute Influence >= 3 and IsGeneral` |
 
 </details>
+
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

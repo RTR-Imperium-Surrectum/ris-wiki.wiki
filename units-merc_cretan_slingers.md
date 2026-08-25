@@ -73,3 +73,10 @@ The writing on bullets served various functions. Most Cretan bullets were inscri
 
 The best use of slingers was against lightly armoured enemies. One section in Livy’s account of the Roman campaign against Galatia (XXXVIII, 21, 11) vividly describes the effect sling bullets could have on unarmoured fighters. The bullets could bury themselves deep into the body, and even when they did not look as if they caused a bad wound from the outside, they were both very hard to get out and incredibly fatal. For this reason, they could hold horses at a distance, as Nikias planned to do when recruiting various skirmishers for his Sicilian expedition (Thuk. VI, 22; 25, 2), or even other skirmishers, like the Rhodian slingers on the march of the Ten Thousand (Xen. Anab. 3.4.16).
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

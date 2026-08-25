@@ -98,3 +98,11 @@ The mod calls this good `tin` internally; that is the word the conditions on thi
 | [Volcaea Septentrionalis](/Tarnholm/ris-wiki/wiki/regions-Volcaea_Septentrionalis) | 1 | [Volcae](/Tarnholm/ris-wiki/wiki/factions-volcae) |
 
 </details>
+
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

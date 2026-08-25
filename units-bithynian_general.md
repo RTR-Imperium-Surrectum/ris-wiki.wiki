@@ -58,3 +58,10 @@ These men are shock cavalry, able to deliver a devastating charge attack. Subseq
 
 Like all general's guards, this unit is best committed to the fight at the point of crisis, when the general's inspirational leadership and the combat power of his picked men can tip the balance in your favour.
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

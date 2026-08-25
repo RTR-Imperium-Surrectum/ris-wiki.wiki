@@ -2460,3 +2460,11 @@ Retinue whose arrival is tied to this trait: [Dyshomilos](/Tarnholm/ris-wiki/wik
 | ending a turn in a settlement | +1 | 1% | `Trait Gregarious < 2 and RemainingMPPercentage > 80 and Trait NaturalCharisma > 3 and Trait Selflessness > 2 and Trait Temperament > 2` |
 
 </details>
+
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

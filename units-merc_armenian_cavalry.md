@@ -60,3 +60,10 @@ At least one of those pools sells to **any faction** that has an army in range â
 
 Armenian cavalry are excellent horsemen, best suited to charging into and breaking through enemy formations. They are not as headstrong as other elite heavy cavalry and will not charge without orders - war is a serious business that has little room for vainglorious folly. They wear heavy scale armour and carry deadly Scythian Sagaris axes for use in close combat once the initial charge is over and momentum has been lost. While not in quite the same class as the super-heavy cataphracts of later periods, these men are a powerful force. They should not, however, be expected to charge into prepared spearmen.
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

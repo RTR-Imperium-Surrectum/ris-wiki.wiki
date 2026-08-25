@@ -79,3 +79,10 @@ Crawford (Kerkeosiris: an Egyptian village in the Ptolemaic Period (1971), pp. 6
 
 The machimoi laarchiai were formed under Ptolemy V in the second century BC and were made up of both machimoi infantry and cavalry, commanded by a laarchos (Fischer-Bovet (2014), p. 122; 164). The establishment of the laarchiai suggests an increase of importance of the machimoi in the Ptolemaic army during this period. Whereas katoikoi received desert land, machimoi were allotted plots of land with low flat-rates and of good quality, which demonstrates that machimoi were actually among the well-to-do at the village level, although many did not enjoy a standard of living as high as some katoikoi hippeis (Fischer-Bovet (2014), p. 259).
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

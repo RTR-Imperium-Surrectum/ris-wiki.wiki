@@ -62,3 +62,10 @@ Any faction holding one of the provinces below can field it.
 
 The elite of the elite -- the nobles of the Royal Scythian tribe ride forth upon the best horses, bearing the highest quality weapons and armour, and convinced above all else of one thing: that they cannot be defeated in battle. These men train for war every day of their lives. They are expert bowmen, and even better lancers. They do not know fear. Their horses are armoured and well used to battle. Like the Scythian Guard, their status as Royal Scythians is an inspiration to all nearby troops. When everything hangs in the balance, when the battle seems lost, the charge of the Royal Scythians will turn the tide in our favour.
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

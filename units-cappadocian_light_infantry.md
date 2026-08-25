@@ -77,3 +77,10 @@ For centuries, Cappadocia became caught up in geopolitical power struggles betwe
 
 As a basis for this unit’s equipment in RIS, finally, we might cite Herodotos, who writes: "The Paphlagonians in the army had woven helmets on their heads, and small shields and short spears, and also javelins and daggers; they wore their native shoes that reach midway to the knee. The Ligyes and Matieni and Mariandyni and Syrians were equipped like the Paphlagonians. These Syrians are called by the Persians, Cappadocians" (Hdt. 7.72.1).
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

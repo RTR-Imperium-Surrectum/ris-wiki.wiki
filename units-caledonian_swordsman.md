@@ -67,3 +67,10 @@ Any faction holding one of the provinces below can field it.
 
 In the temperate hills and cold mountains of the north of Britannia, the woods have eyes, and they are treacherous. Armed with a small round shield, some javelins, and a short sword, these Caledonian swordsmen are vicious ambushers of any who dare tread in their homeland uninvited. Painted and tattooed as is customary for many of the inhabitants of Britannia, they display their finely
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

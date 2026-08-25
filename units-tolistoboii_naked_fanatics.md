@@ -58,3 +58,10 @@ A core roster unit for 3 factions, each able to raise it anywhere they hold the 
 
 These men disdain the use of armour, preferring instead to place their lives in the hands of the gods, and their own prodigious skill. Their primary weapon is an eight-foot spear which, when wielded by an experienced warrior, is effective against cavalry and infantry alike. These fanatics crave the din of battle and the sight of carnage and will willingly fight under a foreign general, as long as he is willing to pay enough. However, at times these blood-thirsty men can prove to be a liability as they have been known to charge, screaming wildly, into the enemy ranks without even hint of an order to attack. As such a wise commander may choose to keep them in reserve where he has closer control over them, until the time is right to unleash them and cause maximum chaos.
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

@@ -65,3 +65,10 @@ Never numerous, Illyrian cavalry were unarmoured javelin skirmishers. The Vace c
 
 The Illyrians' shortage of cavalry meant they could be vulnerable to harrassing and outflanking attacks by such troops. They made a habit of seizing commanding hills, often wooded, which gave some security against these tactics as well as enabling the Illyrians in turn to threaten the flanks or the line of march of an enemy less at home in this sort of terrain. The forested mountains of their own territory made them difficult to conquer, especially as their hilltops were dotted with fortified towns; they "were given confidence by the nature of their country and by their fortifications".
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

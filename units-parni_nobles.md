@@ -57,3 +57,10 @@ A core roster unit for one faction, which can raise it anywhere it holds the rig
 
 From the great estates of Parthia come these warriors, combining the wild horsemanship of the steppes with the armour and discipline of the Parthian culture. These are the young nobles who hope to one day rule the many provinces of a future Parthian Empire. As horsemen and archers they are excellent, and they perform equally well in close combat. Their impetuous nature can be troublesome, but they are less expensive to maintain than the Cataphracts or other Parthian armoured horsemen, so they are likely to be the main armoured contingent of a Parthian host.
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

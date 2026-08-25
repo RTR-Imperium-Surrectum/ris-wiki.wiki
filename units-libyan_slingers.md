@@ -66,3 +66,10 @@ Any faction holding one of the provinces below can field it.
 
 Libyan Slingers were highly skilled missile troops but were at a huge disadvantage in hand-to-hand combat, especially against cavalry. They could maintain a sustained and concentrated barrage on enemies and then fall back rapidly to avoid hand-to-hand combat. Slingers carried a shoulder bag with many pieces of stone shot (they could also use stones picked up on the battlefield) and several spare slings including slings of different length for greater or lesser range.
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

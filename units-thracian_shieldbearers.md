@@ -67,3 +67,10 @@ Another shield bearer is shown as retinue of a cavalryman on the wall painting o
 
 This unit is further armed with xiphos swords like those found at the Zimnica necropolis, which must have had scabbards like those featured on the walls of the Alexandrovo tomb (Stoyanov (2015), p. 428). The Thracian/Phrygian helmet (or ‘tiara’ helmet: Dintsis, Hellenistische Helme (1986), pp. 50-53) was very popular in Thrace in the Classical period. Over twenty Phrygian helmets were found in Thrace (and an unknown number in private collections) and are also depicted on the wall paintings of Kazanlak and Alexandrovo tombs (Stoyanov (2015), p. 430). Greaves become common in Thrace during the 4th century BC (ibidem, p. 431). Two strategic fortifications were found in southern Thrace, probably built by Philip II (Kalyva in the southwestern Rhodope mountains and Buyuk Kale occupying the “Vishegrad” peak in the Sakar Mountains). A tumulus has been discovered in one of them near the platform of a wall, with a 4th century BC warrior grave (perhaps of an officer), which contained an aspis shield, spear, and xiphos. Whether it was a Macedonian or Thracian officer is impossible to say (Stoyanov (2015), p. 435).
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

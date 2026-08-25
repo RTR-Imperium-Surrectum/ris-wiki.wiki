@@ -45,3 +45,10 @@ _No recruitment route for this unit was found in the building files._
 
 Legio I Minervia was levied by emperor Domitian in 82, for the campaign against the Germanic tribe of the Chatti. Its cognomen is related to the goddess Minerva, the legion's protector. There are still records of the I Minervia in the Rhine border in the middle of the 4th century. The legion's emblem is an image of goddess Minerva.
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

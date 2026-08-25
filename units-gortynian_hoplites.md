@@ -72,3 +72,10 @@ The Archaeological Museum of Heraklion has a series of grave stelae from the anc
 
 Despite the popular impression that all Cretans fought as archers, there is therefore no doubt that many were actually hoplites. These Gortynian Hoplites differ from most Greek hoplites in that they are using so-called belly-plates, additional bronze armour above the belly and, you know. Several of these have been found around Gortyn and are on display in the Archaeological Museum of Heraklion (again, you have to trust the eyewitness). They are often decorated with two pegasi, and so are those in RIS. While the belly-plates are mostly dated to the Archaic period, the description implies they were kept for generations, and Crete was a wild place, where many archaic traditions survived well into the Hellenistic period. The Diagramma, for instance, a letter which had fallen out of use in most of the Greek world by the Classic era, was still being used in Crete until the mid 2nd century BC (Chaniotis, Verträge zwischen kretischen Poleis (1996), p. 213). That the ephebes were still organised in the aforementioned Agelai was also exceptional and based on similarly archaic practices (Chanitios, Age of Conquest (2018), p. 331). Therefore, we have given the Gortynian Hoplites this extra protection, which makes them more unique and represents the peculiarity of ancient Crete.
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

@@ -20,3 +20,11 @@ Terrain, climate, fertility, water, port, the trade goods placed inside the bord
 recruitment zones and homeland this ground counts as, are all on
 **[Seleucid Rebels 2 Region](/Tarnholm/ris-wiki/wiki/regions-Seleucid_Rebels_2_Region)** — stated there once, so the two pages
 cannot disagree.
+
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

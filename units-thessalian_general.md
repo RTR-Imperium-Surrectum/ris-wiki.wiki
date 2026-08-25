@@ -62,3 +62,10 @@ The horses of the plains of Thessaly were long considered the best horses in all
 
 When the Thessalians were eventually overcome by Philip II of Macedon (Diod. 16.37.3), their formidable horsemen were integrated into the Argead army. Alexander took 1,800 of them on his Asian campaign (Strootman, Alexander's Thessalian Cavalry, 2011). Armed with a long xyston and riding excellent horses, the Thessalians were the perfect strike force. Alexander, however, usually deployed them in a more defensive role on the left wing, as his own Hetairoi would charge the enemy from the right wing (Strootman, 2011). With helmets, breastplates, a kopis sword and two six-foot long javelins, the Thessalians were able to defend themselves well, fighting in a diamond-like formation called the rhomboid (Ashley, Macedonian Empire (2004), p. 32). After Alexander, they seem to have permanently switched the two javelins for a xyston, the most popular cavalry weapon in the early Hellenistic age. They were protected by bronze muscle cuirasses and shining helmets.
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

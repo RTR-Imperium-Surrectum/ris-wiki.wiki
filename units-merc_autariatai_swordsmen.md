@@ -71,3 +71,10 @@ The term Autariatai was generally applied to the political alliance of northern 
 
 Strabo (Geography, 7.5.11) and Theopompus (Philippics Book II) suggest that by the mid-fourth century BC, the Autariatai were under the hegemony of the Scordisci Celts, perhaps even as early as 344 BC (Dzino, The Celts In Illyricum (2007), p. 55). This means that at the start date of RIS, the Autariatai already appear in several texts fighting alongside the Scordisci. For example, Appian (Illyr. 4) says some of them joined the Celtic expedition to Greece, but then a natural catastrophe forced them to flee into the lands of the Getae (Sasel Kos, s.v. Autariatae in: DNP Online). It is not completely certain whether the Autariatai are indeed originally located in eastern Bosnia and western Serbia, archaeological findings of the Autariatai mainly come from the big find at Glasinac (named after the Glasinac people who settled there during the Hallstatt Age and their ensuing culture) and also from tumuli in western Serbia (Papazoglu, Central Balkan (1978), pp. 458-459). These findings suggest that the Autariatai retained their typical weapons for some time, with examples found of items such as short, curved swords like the Pecine knifes, javelins, and circular wooden shields, but no body armour or helmets. Despite having already been subjugated for some time, there is further evidence of the Autariatai retaining some distinct cultural elements in mixed graves that they shared with the Scordisci, dated to the late 4th century BC (Jovanović, Necropola (1992), pp. 13-18). It is likely that this was why later author like Strabo and Appian could still separately identify the Autariatai from their Scordisci hegemons – they were not assimilated, but perhaps instead were confederated, still retaining their own style of warfare.
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

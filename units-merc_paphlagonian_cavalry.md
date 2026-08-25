@@ -78,3 +78,10 @@ The Greeks proceeded to host the Paphlagonian ambassadors at a great banquet, fe
 
 Finally, peace was settled between the two proud nations, and Xenophon relates how on the next day, the Greeks “introduced the ambassadors to the army, and the soldiers passed a resolution to do the Paphlagonians no wrong and to suffer no wrong at their hands. After this the ambassadors departed, and the Greeks, in as much as it seemed that vessels enough were at hand, embarked and sailed for a day and a night with a fair wind, keeping Paphlagonia on the left.”
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

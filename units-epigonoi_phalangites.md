@@ -64,3 +64,10 @@ The Seleucid Empire was prone to imperial overstretch and regional rebellions. H
 
 Separation from the Hellenistic homelands would also mean a quickly diminished influx of new settlers of Greek and Macedonian ethnicity and military background. The offspring of colonists already settled in Bactria would constitute a new, if somewhat limited, source of man-power for the Hellenistic core units of the Bactrian army. No Bactrian phalanx is historically attested. It is likely, however, that if a Bactrian dynasty would have successfully established itself as a true rival to the Seleucid monarchy, conquering parts of the Empire, it would also have needed- and been able to form phalanx corps of its own. In RIS, these Epigonoi Phalangites represent the elite of such a Bactrian phalanx, recruited out of the most loyal katoikoi and armed in the fashion of their Seleucid counterparts, the Argyraspides. They are a reform unit, unlocked after a decent degree of progress. With these men as the core of his army, a King of Bactria may aspire to step into the footsteps of Alexander himself and conquer the world. This time, starting in the east and moving westwards toward the great ocean!
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

@@ -45,3 +45,10 @@ _No recruitment route for this unit was found in the building files._
 
 Legio I Adiutrix ("assistant"), was a Roman legion formed in 68, possibly by Galba under orders of Nero. The last record mentioning the Adiutrix is in 444, when it was stationed at Brigetio, in the Roman province of Pannonia. The emblem of the legion was a capricorn, used along with the winged horse Pegasus.
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

@@ -66,3 +66,10 @@ This strange appearance has attracted the attention of several military historia
 
 The felt cataphracts are well armoured against both heat and enemy fire, and an assemblage of popular Hellenistic helmets affords their heads extra protection. Though no report of their deployment in battle survives, Ptolemy II’s campaign was a success and it is easy to imagine that the felt cataphracts played a starring role in this. As powerful shock and melee cavalry, they are a unique sight on the battlefield and especially useful down here in the Nubian desert.
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

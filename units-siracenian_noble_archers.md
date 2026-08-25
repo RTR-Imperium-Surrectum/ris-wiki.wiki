@@ -57,3 +57,10 @@ A core roster unit for 6 factions, each able to raise it anywhere they hold the 
 
 Siracenian Noble Archers would be one of the sub-tribes who lived in the area between the Don and the vast East. Its exact location could not be described with precision as it is probable that their cattle would be the deciding factor for where each tribe would reside and the clashes between each sub-tribe and clan would be the reason behind the emergence of large tribal federations, collectively known as "Sauromatae", which would be led by a "Shahanshah" or King of Kings...implying that there were a vast collection of petty kingdoms, a sub-tribe each one on its own, whose leader would surround himself with his most trusted followers, who would be awarded many herds, tended by their subjects. In case of war those subjects would become simple horse archers, whereas the Siracenian Noble Archers would put on the scale armor that their wealth could afford and head into battle. Proximity to the Hellenic colonies of the Bosporan kingdom meant that there would be plenty of metal available to create scale armor, but also according to some finds, that a very high level of automation and standardisation had been achieved, as some bronze scale armor has been found in which all scales are identical as if cut from the same mold.
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

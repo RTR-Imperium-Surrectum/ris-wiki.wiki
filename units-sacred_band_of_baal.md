@@ -56,3 +56,10 @@ A core roster unit for 2 factions, each able to raise it anywhere they hold the 
 
 The Sacred Band was the military elite of Carthage. Lavishly equipped, this formation was comprised of Carthaginian citizens of high rank. As Carthaginians were exempt from military service, the Sacred Band were those who had volunteered for a military life. They fought as a well-drilled phalanx of hoplites, in muscled iron cuirasses with pteruges, plumed Montefortino helmets, greaves and round shields. The large boss-less "Argive" shields are about a metre in diameter, at the high end of the size range for "Argive" shields. They have no blazon, but are simply painted a plain white.
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

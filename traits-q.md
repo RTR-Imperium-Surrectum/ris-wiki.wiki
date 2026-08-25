@@ -36,3 +36,11 @@ Appears on family members — generals, governors, leaders · pulls against [For
 | at the start of the character's turn | +2 | 100% | `IsGeneral and Trait Restore_Quaestor = 1 and Trait Roman_Provincial_Governor = 0` |
 
 </details>
+
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

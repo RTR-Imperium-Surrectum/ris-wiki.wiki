@@ -63,3 +63,10 @@ _…and 166 more._
 
 The Thureophoroi were flexible infantry, not only adept as skirmishers and ambushers, but also able to form a tighter formation and serve in the main battle line. Their principal weapon was the javelin, and they went into battle with a bundle of these, but they also carried spears and swords as secondary weapons. Thureophoroi carried the oval thureos, from which they derived their name. The thureos was modelled after the standard Celtic shield, which the Greeks encountered during the Galatian invasion of Greece and Asia Minor in 280-275 BC. After these events, the Thureos became popular among especially Greeks and Illyrians, but its use later spread as far as Nabataea (Trophy Tomb of Maghar al Nassara, ca. 100 BC). The shield was usually painted white, with a spined boss and central handgrip. Some Thureophoroi wore armour, usually the standard Hellenistic linen cuirass (Linothorax) with pteryges, and some wore cloaks. Various helmets completed their defensive equipment.
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

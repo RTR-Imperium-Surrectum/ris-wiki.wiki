@@ -73,3 +73,10 @@ In 220 BC, Mithridates II of Pontos tested the formidable defences of Sinope. Po
 
 Pharnakes I of Pontos eventually captured the city by surprise in 183 BC. Their Rhodian allies pleaded with the Romans to help Sinope (Livy XL.2.6, 9, 1). Under Pontic rule, Sinope became the capital city of the kingdom (Memn. XXVI, 3). The Roman consul Marcus Terentius Varro Lucullus conquered and greatly damaged Sinope in 70 BC (Memn. XXXVII, 8). Under Roman rule Sinope lost its dominant commercial position, as it was too remote from the Roman highway system that directed trade to the Ionic coast to remain competitive (Robinson, Ancient Sinope (1906), p. 138).
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

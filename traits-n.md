@@ -1349,3 +1349,11 @@ Appears on family members — generals, governors, leaders · pulls against [Fir
 | at the end of the character's turn | +1 | 1% | `IsGeneral and Attribute Influence >= 5 and Trait Upright < 2 and Trait Prim < 1 and Trait Corrupt > 0 and Trait Selflessness < 4 and Trait Cronyism < 1 and Trait Favoritism < 1 and Trait Nepotism < 1` |
 
 </details>
+
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

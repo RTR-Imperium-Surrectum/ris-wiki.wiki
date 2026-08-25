@@ -79,3 +79,10 @@ When the Ptolemies took over the Egyptian throne, they heavily employed Egyptian
 
 This style of fighting might have been used by Egyptian infantrymen during the so-called "Great Revolt" (206-186 BC). Polybios claims that the revolt broke out because Ptolemy IV armed the Egyptians for the short-term success of the battle of Raphia, but did not consider the long-term consequences of this policy (Polyb. V. 107.1). His narrative is not very consistent, however, as he states that in 210 BC Egypt was the only part of the world not involved in warfare, which is why he may have conflated a potential soldiers’ rebellion directly after Raphia in 217 BC with the Great Revolt of 206 BC (Fischer-Bovet (2014), p. 89). Nevertheless, Ptolemy did arm 20,000 Egyptian soldiers for his phalanx at Raphia (Polyb. V.65.9), which may have contributed to a more experienced revolt force. During that revolt, the Egyptians crowned their own pharaos, Haronnophris and Khaonnophris, and even took upper Egypt, as well as parts of the Nile Delta from the Ptolemies. Though not much is known of their military forces, there were likely a lot of soldiers armed with the basic equipment of spears and shields, supporting those who had experience fighting in the phalanx at Raphia. The early successes of the revolt, however, did not last, and the revolt was eventually put down. Nonetheless, native Egyptians would continue to play an increasingly important part in the Ptolemaic military and security structure, both as police and as military reserves (Fischer-Bovet (2014), p. 118).
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

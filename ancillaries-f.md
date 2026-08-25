@@ -531,3 +531,11 @@ Acquisition is tied to the trait: [Administrator](/Tarnholm/ris-wiki/wiki/traits
 | after a battle | 5% | `WonBattle and PercentageEnemyKilled >= 60 and GeneralFoughtFaction roman_rebels_2 and IsGeneral and not FactionType romans_julii and not FactionType roman_rebels_1` |
 
 </details>
+
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

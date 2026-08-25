@@ -56,3 +56,10 @@ A core roster unit for one faction, which can raise it anywhere it holds the rig
 
 In 2001, archaeologists unearthed a burial mound at Nenchova Mogila, near the village of Chernozem in South Eastern Bulgaria. It contained the remains of a Thracian prince, who died in battle at the age of 18-22 around 500 BC. The armour, weapons and depictions of warriors in it fit another found from the late 4th century, leading to the conclusion that the fighting style of the elite of the Odrysian kingdom remained virtually unchanged from the late Archaic to the early Hellenistic period.
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

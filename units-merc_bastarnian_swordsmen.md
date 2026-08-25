@@ -60,3 +60,10 @@ At least one of those pools sells to **any faction** that has an army in range â
 
 The Bastarnae Swordsmen were armed with a pair of framae (throwing spears) and the distinctive one-edged slashing sword first adopted by the Germani during the pre-Roman Iron Age. They also carried a basic wooden shield, typically equipped with a large boss allowing the warrior to use the shield as a sort of thrusting weapon as well as for defence.
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

@@ -57,3 +57,10 @@ A core roster unit for one faction, which can raise it anywhere it holds the rig
 
 Even Spartan teenagers are a deadly threat in battle. Armed in the style of the Ekdromoi Hoplites, and carrying the knives with which they were to survive during the hard winter spent among the Helots of Messenia, these youngsters have to prove their worth as true Spartiate. In case of an emergency, however, they too will be called upon to face the enemy!
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

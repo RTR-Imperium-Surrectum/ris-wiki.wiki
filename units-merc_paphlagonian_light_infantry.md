@@ -69,3 +69,10 @@ According to Greek legends, Phineas was the son of Agenor, king of Tyre. He and 
 
 As outlined by Manolis Manoledakis, the Paphlagonians remained politically semi-autonomous well into the Hellenistic period, often negotiating their freedom between the Seleucids, Pontic rulers, and invading Galatians by offering military support and regional knowledge (Manoledakis, Politics and Diplomacy in Paphlagonia [2017]). While their leaders occasionally posed as kings or dynasts, most Paphlagonian communities retained a fiercely independent and martial identity. Indeed, the events during the lifetime of the empire suggest that the Paphlagonians were not especially controlled by anyone other than themselves. Occasionally local leaders would be able to form a unified tribal kingdom, but rarely one that endured. The invasion and conquest of Anatolia by Alexander the Great gave the natives the chance of governing themselves, as Alexander was content to accept nominal submission from them without tribute being exacted. As was true for most peoples in this part of the world, the Paphlagonians’ destiny eventually intertwingled with that of Rome, and they are mentioned by Festus, who wrote a compendium of Roman history in around 370 AD, during the reign of the Emperor Valens. Festus (Brev. 11) writes that the “King Pylaemenes, a friend of the Roman people, controlled Paphlagonia. Having often been driven thence from his kingdom, he was restored by us and, with his death, the legal status of a province was imposed on Paphlagonia”. The Paphlagonians were thus assimilated by Rome, becoming part of its growing empire.
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

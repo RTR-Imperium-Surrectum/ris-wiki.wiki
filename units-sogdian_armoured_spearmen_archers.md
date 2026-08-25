@@ -57,3 +57,10 @@ A core roster unit for 8 factions, each able to raise it anywhere they hold the 
 
 Going east certainly has its benefits, as seen in this unit. These Archer-Spearman are able to more than adequately fend for themselves, whether it be against light troops or light cavalry. Not to mention their bows are very powerful...
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

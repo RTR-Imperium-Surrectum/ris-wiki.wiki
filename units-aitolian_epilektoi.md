@@ -68,3 +68,10 @@ That the epilektoi were a permanent military contingent is proven by a short-liv
 
 That the institution of the epilektoi remained intact for a long time is demonstrated by Livy (XXXI, 43, 5-7), who recounts the Aitolian general Skopas sending 6,000 infantry (of fighting-age) and 500 cavalry to the Ptolemies in exchange for a lot of gold. A number of Aitolian infantry stayed home, however, due to the intervention of Damokritos, who warned Skopas to not drain the Aitolian manpower. The 6,000 infantry are classified as "iuventus”, which refers to young men of fighting-age, in this case possibly equivalent to the Aitolian epilektoi, which would fit well with the reconstruction of the Aitolian manpower and epilektoi force (Rzepka (2009), p. 29).
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

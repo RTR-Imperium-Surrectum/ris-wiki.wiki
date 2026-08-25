@@ -67,3 +67,10 @@ Any faction holding one of the provinces below can field it.
 
 The Iberian heavy spearmen were so named for their large oval scutarii shields and the distinctive espada falcata sword. They made up the majority Iberian infantry type, and were renowned as flexible, quick-moving and aggressive line infantry.
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

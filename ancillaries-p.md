@@ -1917,3 +1917,11 @@ Acquisition is tied to the trait: [Rational Concerns](/Tarnholm/ris-wiki/wiki/tr
 | ending a turn in a settlement | 1% | `Trait Superstitious >= 1 and RemainingMPPercentage = 100 and ( CultureType greek or CultureType w_hellenistic or CultureType e_hellenistic ) and SettlementBuildingExists >= hospital_2` |
 
 </details>
+
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

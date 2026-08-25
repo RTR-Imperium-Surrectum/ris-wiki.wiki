@@ -57,3 +57,10 @@ A core roster unit for 9 factions, each able to raise it anywhere they hold the 
 
 Cataphract archers are very heavily armoured, but slow, horse-archers that are almost impervious to attacks and can fight in close combat. They are not as armoured as cataphract lancers, yet most enemy missiles are turned aside quite easily. Mobility and speed have been sacrificed to provide protection. Their composite bows allow them to attack enemies at long range, but they also carry swords so that - if needs be - they can close up and fight hand-to-hand.
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

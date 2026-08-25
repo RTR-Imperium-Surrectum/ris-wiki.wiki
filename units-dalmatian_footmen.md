@@ -79,3 +79,10 @@ The Dalmatian Footmen in RIS represent the rank and file tribal warriors of a cu
 
 The hybridised culture of the Delmatae is exemplified by their weapons being fairly similar to those of other Illyrians, their footmen using Pecine knives, javelins, and spears, while the influence of their Scordisci allies and Celtic La Tene culture is shown by their adoption of the thureos shield as well as some Celtic style helmets. Celtic influence would have been integrated into Dalmatian warfare and material culture for some time by our mod’s start date, as they had been allies of the Scordisci by at least 156 BC, and likely been in touch with Celtic culture for some time before (Lazic, The Celts and the Scordisci within the Territory of Serbia (2017), p. 75). The final evidence for their equipment is shown by the Roman triumphal stone carving of Delmatae from the 80s BC. The stone carving took measure of what the Romans defeated, displaying a Dalmatian in a linothorax with round metal breastplate wielding a thureos. Furthermore, even as early as the 3rd or 2nd century BC, a stela from Borcani shows a round, pectoral armour piece as part of the Dalmatian panoply (Pijerov, Oprema Deltaskog Ratnika (2018)). The Dalmatian Footmen were too poor to have afforded nor imported a linothorax, but nevertheless could afford the more locally produced forms of body protection, such as the Borcani pectoral armour.
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

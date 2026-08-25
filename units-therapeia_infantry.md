@@ -64,3 +64,10 @@ No information survives on the armament of the Therapeia, but a papyrus helped t
 
 These professional soldiers are able to guard the flanks of the royal army in battle as well as to protect the life of the Ptolemaic king. Armed as an elite version of the Thorakitai and made up of the sons of the most noble houses of Greek Egypt, they are one of the most renowned regiments in the vast empire of the Lagid kings.
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

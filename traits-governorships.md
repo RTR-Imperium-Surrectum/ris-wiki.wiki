@@ -1435,3 +1435,11 @@ per-city flavour text, read in game rather than reprinted 1,419 times here.
 | **Strategos (Strategos Thessaly)** | +1 Command, +1 Influence, +2 Training Units | 1 |
 | **Strategos (Strategos Trapezus)** | +1 Command, +1 Influence, +2 Training Units | 1 |
 | **Strategos Autokrator** | +1 Command, +1 Influence, +1 Law, +2 Training Units | 1 |
+
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

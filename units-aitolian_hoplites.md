@@ -78,3 +78,10 @@ Aitolian hoplites were further deployed against a host of Gauls under Brennus, w
 
 Despite these events, the main association attached to "Aitolian infantry" remains one of skirmishing and hit-and-run tactics revolving around mountainous terrain. This was eluded to by the Achaian historian Polybios (IV, 11, 4) in the battle of Kaphyai in 220 BC. There, the Aitolians won a confrontation against the Achaian general Aratos of Sikyon with their light infantry and cavalry alone. Polybios asserts that their victory was in part aided by the fact that they did not fight on level ground, where the Achaians would have had the advantage. In another section, he describes the Aitolian infantry as inferior in "equipment and discipline" to what can generally be expected from Greek infantry, but their cavalry in turn being superior to other Greek cavalry (Polyb. XVIII, 22, 5). This ineffectiveness can be observed in a battle against an Illyrian relieve force during the siege of Medion, where an enemy charge routed the Aitolian hoplites, whose equipment and supplies fell into Illyrian hands (Polyb. II, 3). Nevertheless, the Aitolian League becoming an important player in Hellenistic Greece was probably in no small part achieved thanks to the establishment of a sizable hoplite force of its own.
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

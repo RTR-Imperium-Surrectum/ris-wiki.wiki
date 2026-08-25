@@ -61,3 +61,10 @@ Some pools additionally restrict it to [Antigonid Kingdom](/Tarnholm/ris-wiki/wi
 
 Far and wide across the Greek and Roman worlds, the Illyrians are a byword for piracy, raids, and butchery. Their bloody legacy resounds across the ravaged coasts of Epirus, Italia, and Achaea; their skill as warriors acknowledged the world over. Yet, bravery and bloodlust are poor defense indeed against the lethal sting of an iron-tipped arrow or the stab of a Roman gladius. Therefore, Illyrian Heavy Infantry have made their entrance. Wearing bronze corselets, the distinctive Illyrian helm and bearing a large rectangular shield, these men are well-protected indeed. Yet their prowess at killing is in no way impeded by this armor; they remain free to use their lethal javelins and sharpened blades. Given half a chance, these men will rip apart all who stand in the way of their booty and loot.
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

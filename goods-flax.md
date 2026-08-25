@@ -193,3 +193,11 @@ The mod calls this good `flax` internally; that is the word the conditions on th
 | [Zur](/Tarnholm/ris-wiki/wiki/regions-Zur) | 1 | [Tyre](/Tarnholm/ris-wiki/wiki/factions-tyre) |
 
 </details>
+
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

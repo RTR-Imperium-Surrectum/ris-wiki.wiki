@@ -72,3 +72,11 @@ Retinue whose arrival is tied to this trait: [Celtiberian Horse](/Tarnholm/ris-w
 | at the start of the character's turn | +1 | 100% | `AgentType = family and Trait TurnsAlive < 9 and character_age = 90` |
 
 </details>
+
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

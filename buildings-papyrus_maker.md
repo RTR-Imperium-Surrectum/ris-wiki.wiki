@@ -118,3 +118,10 @@ In every scroll, there’s a bit of your empire, and with every shipment, wealth
 - +3 trade income
 - +2 public order (law)
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

@@ -105,3 +105,10 @@ It is a possibility, therefore, that the ‘brilliant’ victory of Pompeius "Ma
 
 Herodotos (VII, 91) states on Cilician marines during the Persian invasion of Greece during the fifth century BC: "They also wore on their heads their native helmets, carried round shields of raw oxhide, and were clad in woolen tunics; each had two javelins and a sword very close in style to the knives of Egypt". As this is the only clear description we have for their outfit, RIS opted for this traditional gear. Knives of Egypt refers to the curved Machaira. In the base game of Rome Total War, the Cilician Pirates skirmish by throwing harpoons. This is, sadly enough, not a historical fact. So in our mod, these men skirmish with just spears. As we do not have records of them fighting in pitched land battles, they are just a well-armed skirmisher unit, albeit one with a cool story!
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

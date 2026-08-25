@@ -28,3 +28,11 @@ What that does to a settlement:
 
 Every chain has its own page with what each level does, its cost, its upgrade path and
 what it rules out — see [all buildings](/Tarnholm/ris-wiki/wiki/buildings).
+
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

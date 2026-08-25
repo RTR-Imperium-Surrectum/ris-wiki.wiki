@@ -62,3 +62,10 @@ Every pool offering it is restricted. Only these factions can hire it:
 
 These Celts were warriors, respected by all major powers of the Mediterranean. They hired themselves out as mercenaries, sometimes fighting on both sides in the great battles of the times. For years the chieftains and their followers ravaged the western half of Asia Minor, as allies of one or another of the warring princes. Without any serious opposition, they sided with the renegade Seleucid prince Antiochus Hierax, in his attempt to defeat king Attalus I of Pergamon (241-197 BC). Instead, the Hellenised cities united under his banner, and Attalus inflicted several severe defeats upon the Galatians. Around 232 BC they were forced to settle permanently and to confine themselves in the region to which they had already given their name.
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

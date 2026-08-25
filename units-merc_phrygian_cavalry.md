@@ -67,3 +67,10 @@ This development had no positive effect on the value of their warriors, as one c
 
 We hear even less about Phrygian cavalry, but there is no doubt that they existed. Phrygia possessed much good, flat land for horses, and the nobility of the ancient kingdom must have fought on horseback. When Phrygia was conquered by the Persians, their horsemen fought in vain, but they had seemingly impressed the victors, who immediately integrated them into their own army (Xen. Cyr. 7.4.10). The victorious commander was no one less than Hystaspes (Old Persian: Vištāspa), trusted general of Kyros the Great and the father of Dareios. That he put his confidence in the Phrygian horsemen demonstrates that they were still highly valued in the 6th century BC. They next appear in the sources in the wars of the early Diadochi at the end of the 4th century BC, when Antigonos Monophtalmos, the founder of the Antigonid royal house, deployed 1,000 horsemen from Lydia and Phrygia together at the battle of Gabiene in 316 BC (Diod. 19.29.2). Yet, nothing is said about them, and they do not appear again in the records of the ancient historians. No author ever praised the bravery of the Phrygians, and the levies of Pontos and Rome in the 1st century do not even seem to have included horsemen at all. Therefore, we have represented them as a lightly armoured unit, more or less based on what Herodotus has to say about the Phrygians. He is, however, mainly talking about the Paphlagonians and claims the Phrygians were similarly armed (Hdt. 7.73). The Paphlagonians are often praised for their ferocity and martial skills (e.g., Xen. Ab. 5.6.8) and since we want to fairly represent them, our Phrygians have to do without the javelins mentioned by Herodotus.
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

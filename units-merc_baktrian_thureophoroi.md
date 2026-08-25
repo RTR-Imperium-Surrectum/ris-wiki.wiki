@@ -55,3 +55,10 @@ At the centre of the scholarly debate on Thureophoroi has always been the questi
 
 If you are playing as Parthia, you will be able to unlock Thureophoroi as your factional mercenaries. These are based on a terracotta from Nineveh which can be found in the British Museum and shows a Thureophoros in markedly Iranian dress. Other terracotta figures from Seleukeia on the Tigris may also show Parthian Thureophoroi. Though all of these could also date to the late Seleucid period, there is no reason to believe why some of the professional Greek soldiers settled in the Near East would not have fought for Parthia when it took over these regions. Many Greeks lived under Arsacid rule and the kings did not hesitate to adopt Seleucid titles and to use Greek letters on their coins (cf. Dabrowa, Hellenistic elements 2017). They communicated with the many Hellenic cities in their realm in Greek and their correspondence with Roman emperors, too, was in Greek (Millar, Government and Diplomacy 2004, 215). Some Parthian Greeks are in fact well known, such as Isidore of Charax (1st century BC): hailing from the Greek city of Charax, formerly called Antiocheia in Susiana, he wrote a work called "Parthian stations" in which he described the size and character of the Parthian territories for a Greek and possibly Roman audience (Schroff, Parthian Stations 1914). Against this background, it is very likely that the autonomous Greek cities in the empire will have retained their own units of Thureophoroi; while those who served as mercenaries for the Seleucids will surely have found employment under their new Arsacid masters as well.
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

@@ -1450,3 +1450,11 @@ Acquisition is tied to traits: [Antigonid](/Tarnholm/ris-wiki/wiki/traits-a#anti
 | at the end of the character's turn | 3% | `EndedInSettlement and RemainingMPPercentage = 100 and FactionType antigonid and IsGeneral and Trait Antigonid = 1 and Trait GeneralExperience >= 3` |
 
 </details>
+
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

@@ -57,3 +57,10 @@ A core roster unit for 3 factions, each able to raise it anywhere they hold the 
 
 Protected by iron helmets and metal chainmail as well as a reinforced thureos shield, these men can easily survive the first attack of the enemy’s skirmishers before charging onto his line and hacking their way through with their long swords that are made by the famed Celtic ironsmiths.
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

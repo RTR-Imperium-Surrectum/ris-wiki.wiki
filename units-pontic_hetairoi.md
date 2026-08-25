@@ -66,3 +66,10 @@ This is perfectly illustrated by the events leading up to the massacre of Italia
 
 Little is known about Pontic cavalry and its equipment in this period. Contemporary descriptions of Mithridates’ army in action against Rome mention its use of a traditional phalanx, including units such as Chalkaspides, for instance at the Battle of Chaironeia against Sulla in 86 BC (Plut. Sulla 16.7). Mithridates’ control of the city of Pergamon and large parts of Greek Asia Minor, as well as his keenness to adopt innovations to his advantage, make it likely that he would have adopted Greek shock cavalry as part of the reformed Pontic army in this period (McGing, The Foreign Policy of Mithridates VI Eupator (1986)). At the Battle of Zela (67 BC), Mithridates VI successfully used his cavalry to charge into the rear of a Roman army under legate Gaius Valerius Triarius. Their charge broke the legions, winning the Pontic king a stunning victory. In the chaos of battle, a Roman centurion was able to run close to Mithridates himself, and wounded him in the thigh. This suggests that Mithridates and his cavalry were not fighting as cataphracts, but rather wore a cuirass after the style of Hellenistic Companions (App. Mithr. 13.89). In RIS, therefore, we have opted to include a variant of the classic Hellenistic hetairoi cavalry as part of the reformed Pontic army, in addition to its famed chariots and cataphracts.
 
+---
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
+
+## Team notes
+
+*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*
