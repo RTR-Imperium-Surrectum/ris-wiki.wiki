@@ -4,7 +4,7 @@
 
 <a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/gautic_freemen_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/gautic_freemen.png" alt="Gautic Freemen unit card" width="164" align="right"></a>
 
-**Class:** light · **Category:** infantry · **Men per unit:** 40
+**Class:** light · **Category:** infantry
 
 ## Stats
 
@@ -12,17 +12,47 @@
 |---|---:|---|
 | Attack | 14 | `███████···` 73% |
 | Charge bonus | 5 | `███·······` 26% |
-| Weapon | sword | |
 | Armour | 3 | `██········` 22% |
 | Defence skill | 27 | `█████████·` 85% |
 | Shield | 5 | `██████····` 58% |
 | Morale | 12 | `██████····` 58% |
 | Discipline | normal | |
 | Training | highly_trained | |
-| Men per unit | 40 | `████······` 36% |
 | Recruitment cost | 1,768 dn | `████······` 37% |
 | Upkeep per turn | 647 dn | `██████····` 55% |
 | Turns to recruit | 3 |  |
+
+### Weapons
+
+| | Primary | Secondary |
+|---|---|---|
+| Attack | 14 | — |
+| Charge bonus | 5 | — |
+| Type | melee · blade | — |
+| Damage | piercing | — |
+| Attributes | — | — |
+| Min delay between blows | 25 | — |
+
+### Defence
+
+| | Primary | Secondary |
+|---|---|---|
+| Armour | 3 | — |
+| Defence skill | 27 | — |
+| Shield | 5 | — |
+| Material | leather | — |
+
+### Condition, terrain and upkeep
+
+| | |
+|---|---|
+| Hit points | 1 · mount 5 |
+| Ground: scrub / sand / forest / snow | 0 / 0 / 0 / 0 |
+| Heat penalty | 0 |
+| Charge distance | 30 |
+| Fire delay | 0 |
+| Food consumed (low / high) | 60 / 300 |
+| Formation: close / loose | 0.8 x 1 / 1.6 x 2 · 5 ranks · square |
 
 
 **In battle:** Can sap

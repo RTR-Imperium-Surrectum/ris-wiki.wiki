@@ -4,15 +4,15 @@
 
 <a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/aitolian_general_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/aitolian_general.png" alt="Aitolian General's Bodyguard unit card" width="164" align="right"></a>
 
-**Class:** heavy · **Category:** cavalry
+**Class:** heavy · **Category:** cavalry · **Men per unit:** 6
 
 ## Stats
 
 | | | Rank in roster |
 |---|---:|---|
+| Men per unit | 6 | `█·········` 0% |
 | Attack | 15 | `████████··` 84% |
 | Charge bonus | 25 | `████████··` 83% |
-| Weapon | spear | |
 | Armour | 13 | `████████··` 77% |
 | Defence skill | 23 | `███████···` 66% |
 | Shield | 0 | `█·········` 0% |
@@ -22,6 +22,43 @@
 | Recruitment cost | 4,582 dn | `██████████` 95% |
 | Upkeep per turn | 69 dn | `█·········` 2% |
 | Turns to recruit | 4 |  |
+
+### Weapons
+
+| | Primary | Secondary |
+|---|---|---|
+| Attack | 15 | 13 |
+| Charge bonus | 25 | 29 |
+| Type | thrown · blade | melee · blade |
+| Damage | piercing | piercing |
+| Projectile | javelin | — |
+| Range | 50 | — |
+| Ammunition | 2 | — |
+| Attributes | prec | — |
+| Min delay between blows | 25 | 25 |
+
+### Defence
+
+| | Primary | Secondary |
+|---|---|---|
+| Armour | 13 | — |
+| Defence skill | 23 | — |
+| Shield | 0 | — |
+| Material | leather | — |
+
+### Condition, terrain and upkeep
+
+| | |
+|---|---|
+| Hit points | 1 · mount 11 |
+| Mount | heavy horse |
+| Ground: scrub / sand / forest / snow | -2 / -1 / -6 / -1 |
+| Heat penalty | 2 |
+| Charge distance | 40 |
+| Fire delay | 0 |
+| Food consumed (low / high) | 60 / 300 |
+| Mass per man | 3.08 |
+| Formation: close / loose | 2 x 4.8 / 3 x 7.2 · 5 ranks · square |
 
 
 **In battle:** A unit suitable for a general · Very good stamina · Powerful charge

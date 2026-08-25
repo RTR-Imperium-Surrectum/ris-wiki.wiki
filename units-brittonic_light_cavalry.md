@@ -4,7 +4,7 @@
 
 <a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/brittonic_light_cavalry_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/brittonic_light_cavalry.png" alt="Brittonic Light Cavalry unit card" width="164" align="right"></a>
 
-**Class:** missile · **Category:** cavalry · **Men per unit:** 30
+**Class:** missile · **Category:** cavalry
 
 ## Stats
 
@@ -12,17 +12,51 @@
 |---|---:|---|
 | Attack | 9 | `█·········` 14% |
 | Charge bonus | 19 | `███████···` 73% |
-| Weapon | spear | |
 | Armour | 2 | `█·········` 13% |
 | Defence skill | 17 | `████······` 35% |
 | Shield | 3 | `████······` 37% |
 | Morale | 10 | `███·······` 30% |
 | Discipline | impetuous | |
 | Training | untrained | |
-| Men per unit | 30 | `█·········` 9% |
 | Recruitment cost | 1,564 dn | `██········` 23% |
 | Upkeep per turn | 630 dn | `█████·····` 52% |
 | Turns to recruit | 2 |  |
+
+### Weapons
+
+| | Primary | Secondary |
+|---|---|---|
+| Attack | 9 | 8 |
+| Charge bonus | 19 | 25 |
+| Type | thrown · archery | melee · blade |
+| Damage | piercing | piercing |
+| Projectile | javelin | — |
+| Range | 60 | — |
+| Ammunition | 7 | — |
+| Attributes | thrown | — |
+| Min delay between blows | 25 | 25 |
+
+### Defence
+
+| | Primary | Secondary |
+|---|---|---|
+| Armour | 2 | — |
+| Defence skill | 17 | — |
+| Shield | 3 | — |
+| Material | flesh | — |
+
+### Condition, terrain and upkeep
+
+| | |
+|---|---|
+| Hit points | 1 · mount 8 |
+| Mount | medium horse |
+| Ground: scrub / sand / forest / snow | -1 / 0 / -5 / 0 |
+| Heat penalty | 0 |
+| Charge distance | 40 |
+| Fire delay | 0 |
+| Food consumed (low / high) | 60 / 300 |
+| Formation: close / loose | 2.2 x 5.2 / 3.96 x 7.28 · 5 ranks · square |
 
 
 **In battle:** Can form Cantabrian circle · Good stamina

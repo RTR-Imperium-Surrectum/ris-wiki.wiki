@@ -4,7 +4,7 @@
 
 <a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/warband_frameae_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/warband_frameae.png" alt="Warband (Frameae) unit card" width="164" align="right"></a>
 
-**Class:** heavy · **Category:** infantry · **Men per unit:** 40
+**Class:** heavy · **Category:** infantry
 
 ## Stats
 
@@ -12,17 +12,50 @@
 |---|---:|---|
 | Attack | 15 | `████████··` 84% |
 | Charge bonus | 13 | `█████·····` 53% |
-| Weapon | spear | |
 | Armour | 8 | `█████·····` 47% |
 | Defence skill | 28 | `█████████·` 88% |
 | Shield | 5 | `██████····` 58% |
 | Morale | 12 | `██████····` 58% |
 | Discipline | normal | |
 | Training | trained | |
-| Men per unit | 40 | `████······` 36% |
 | Recruitment cost | 1,922 dn | `█████·····` 47% |
 | Upkeep per turn | 703 dn | `███████···` 68% |
 | Turns to recruit | 2 |  |
+
+### Weapons
+
+| | Primary | Secondary |
+|---|---|---|
+| Attack | 15 | 13 |
+| Charge bonus | 13 | 13 |
+| Type | thrown · blade | melee · blade |
+| Damage | piercing | piercing |
+| Projectile | javelin | — |
+| Range | 50 | — |
+| Ammunition | 3 | — |
+| Attributes | thrown | — |
+| Min delay between blows | 25 | 25 |
+
+### Defence
+
+| | Primary | Secondary |
+|---|---|---|
+| Armour | 8 | — |
+| Defence skill | 28 | — |
+| Shield | 5 | — |
+| Material | leather | — |
+
+### Condition, terrain and upkeep
+
+| | |
+|---|---|
+| Hit points | 1 · mount 6 |
+| Ground: scrub / sand / forest / snow | 0 / -1 / 0 / -1 |
+| Heat penalty | 2 |
+| Charge distance | 30 |
+| Fire delay | 0 |
+| Food consumed (low / high) | 60 / 300 |
+| Formation: close / loose | 0.8 x 1 / 1.6 x 2 · 5 ranks · square |
 
 
 **In battle:** Can sap · Very good stamina

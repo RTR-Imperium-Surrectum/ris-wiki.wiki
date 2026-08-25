@@ -6,15 +6,15 @@
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building. The mod calls it "Kyzikan Aspidophoroi"; this wiki prefixes "Mercenary" so the roster reads unambiguously.
 
-**Class:** heavy · **Category:** cavalry
+**Class:** heavy · **Category:** cavalry · **Men per unit:** 30
 
 ## Stats
 
 | | | Rank in roster |
 |---|---:|---|
+| Men per unit | 30 | `█·········` 8% |
 | Attack | 10 | `███·······` 28% |
 | Charge bonus | 24 | `████████··` 81% |
-| Weapon | spear | |
 | Armour | 10 | `██████····` 55% |
 | Defence skill | 15 | `██········` 24% |
 | Shield | 5 | `██████····` 58% |
@@ -24,6 +24,45 @@
 | Recruitment cost | 3,094 dn | `█████████·` 88% |
 | Upkeep per turn | 831 dn | `████████··` 81% |
 | Turns to recruit | 3 |  |
+
+### Weapons
+
+> Its **secondary** attack is the stronger one — 11 against 10.
+
+| | Primary | Secondary |
+|---|---|---|
+| Attack | 10 | 11 |
+| Charge bonus | 24 | 29 |
+| Type | thrown · archery | melee · blade |
+| Damage | piercing | piercing |
+| Projectile | javelin | — |
+| Range | 60 | — |
+| Ammunition | 7 | — |
+| Attributes | thrown | — |
+| Min delay between blows | 25 | 25 |
+
+### Defence
+
+| | Primary | Secondary |
+|---|---|---|
+| Armour | 10 | — |
+| Defence skill | 15 | — |
+| Shield | 5 | — |
+| Material | leather | — |
+
+### Condition, terrain and upkeep
+
+| | |
+|---|---|
+| Hit points | 1 · mount 6 |
+| Mount | medium horse |
+| Ground: scrub / sand / forest / snow | 0 / -1 / -4 / -1 |
+| Heat penalty | 2 |
+| Charge distance | 40 |
+| Fire delay | 0 |
+| Food consumed (low / high) | 60 / 300 |
+| Mass per man | 3.11 |
+| Formation: close / loose | 2.2 x 5.2 / 3.3 x 7.8 · 5 ranks · square |
 
 
 **In battle:** Very good stamina

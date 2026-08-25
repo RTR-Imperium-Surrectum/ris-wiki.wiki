@@ -4,15 +4,15 @@
 
 <a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/illyrian_cavalry_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/illyrian_cavalry.png" alt="Southern Illyrian Cavalry unit card" width="164" align="right"></a>
 
-**Class:** missile · **Category:** cavalry
+**Class:** missile · **Category:** cavalry · **Men per unit:** 30
 
 ## Stats
 
 | | | Rank in roster |
 |---|---:|---|
+| Men per unit | 30 | `█·········` 8% |
 | Attack | 9 | `█·········` 14% |
 | Charge bonus | 13 | `█████·····` 53% |
-| Weapon | spear | |
 | Armour | 3 | `██········` 22% |
 | Defence skill | 13 | `█·········` 14% |
 | Shield | 0 | `█·········` 0% |
@@ -22,6 +22,43 @@
 | Recruitment cost | 1,291 dn | `█·········` 10% |
 | Upkeep per turn | 520 dn | `██········` 23% |
 | Turns to recruit | 2 |  |
+
+### Weapons
+
+| | Primary | Secondary |
+|---|---|---|
+| Attack | 9 | 6 |
+| Charge bonus | 13 | 20 |
+| Type | thrown · archery | melee · blade |
+| Damage | piercing | piercing |
+| Projectile | javelin | — |
+| Range | 60 | — |
+| Ammunition | 7 | — |
+| Attributes | thrown | — |
+| Min delay between blows | 25 | 25 |
+
+### Defence
+
+| | Primary | Secondary |
+|---|---|---|
+| Armour | 3 | — |
+| Defence skill | 13 | — |
+| Shield | 0 | — |
+| Material | flesh | — |
+
+### Condition, terrain and upkeep
+
+| | |
+|---|---|
+| Hit points | 1 · mount 7 |
+| Mount | light horse |
+| Ground: scrub / sand / forest / snow | 0 / 0 / -4 / 0 |
+| Heat penalty | 0 |
+| Charge distance | 40 |
+| Fire delay | 0 |
+| Food consumed (low / high) | 60 / 300 |
+| Mass per man | 2.83 |
+| Formation: close / loose | 2 x 4.8 / 3.6 x 6.72 · 5 ranks · square |
 
 
 **In battle:** Can form Cantabrian circle · Very good stamina

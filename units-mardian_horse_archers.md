@@ -4,7 +4,7 @@
 
 <a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/mardian_horse_archers_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/mardian_horse_archers.png" alt="Median Horse Archers unit card" width="164" align="right"></a>
 
-**Class:** missile · **Category:** cavalry · **Men per unit:** 32
+**Class:** missile · **Category:** cavalry
 
 ## Stats
 
@@ -12,17 +12,52 @@
 |---|---:|---|
 | Attack | 9 | `█·········` 14% |
 | Charge bonus | 15 | `██████····` 64% |
-| Weapon | none | |
 | Armour | 1 | `█·········` 0% |
 | Defence skill | 13 | `█·········` 14% |
 | Shield | 0 | `█·········` 0% |
 | Morale | 9 | `███·······` 27% |
 | Discipline | normal | |
 | Training | trained | |
-| Men per unit | 32 | `██········` 18% |
 | Recruitment cost | 1,659 dn | `███·······` 31% |
 | Upkeep per turn | 668 dn | `██████····` 62% |
 | Turns to recruit | 2 |  |
+
+### Weapons
+
+| | Primary | Secondary |
+|---|---|---|
+| Attack | 9 | 7 |
+| Charge bonus | 15 | 15 |
+| Type | missile · archery | melee · blade |
+| Damage | piercing | piercing |
+| Projectile | arrow | — |
+| Range | 170 | — |
+| Ammunition | 25 | — |
+| Attributes | — | — |
+| Min delay between blows | 25 | 25 |
+
+### Defence
+
+| | Primary | Secondary |
+|---|---|---|
+| Armour | 1 | — |
+| Defence skill | 13 | — |
+| Shield | 0 | — |
+| Material | flesh | — |
+
+### Condition, terrain and upkeep
+
+| | |
+|---|---|
+| Hit points | 1 · mount 10 |
+| Mount | light horse |
+| Bonus against mounts | elephant -1 |
+| Ground: scrub / sand / forest / snow | 0 / 0 / -3 / 0 |
+| Heat penalty | 0 |
+| Charge distance | 40 |
+| Fire delay | 0 |
+| Food consumed (low / high) | 60 / 300 |
+| Formation: close / loose | 2.2 x 5.2 / 3.96 x 7.28 · 5 ranks · square |
 
 
 **In battle:** Can form Cantabrian circle · Good stamina

@@ -4,15 +4,15 @@
 
 <a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/machimoi_swordsmen_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/machimoi_swordsmen.png" alt="Machimoi Swordsmen unit card" width="164" align="right"></a>
 
-**Class:** heavy · **Category:** infantry
+**Class:** heavy · **Category:** infantry · **Men per unit:** 40
 
 ## Stats
 
 | | | Rank in roster |
 |---|---:|---|
+| Men per unit | 40 | `███·······` 27% |
 | Attack | 9 | `█·········` 14% |
 | Charge bonus | 12 | `████······` 43% |
-| Weapon | sword | |
 | Armour | 13 | `████████··` 77% |
 | Defence skill | 24 | `███████···` 70% |
 | Shield | 4 | `█████·····` 49% |
@@ -22,6 +22,39 @@
 | Recruitment cost | 1,698 dn | `███·······` 34% |
 | Upkeep per turn | 621 dn | `█████·····` 50% |
 | Turns to recruit | 2 |  |
+
+### Weapons
+
+| | Primary | Secondary |
+|---|---|---|
+| Attack | 9 | — |
+| Charge bonus | 12 | — |
+| Type | melee · blade | — |
+| Damage | piercing | — |
+| Attributes | — | — |
+| Min delay between blows | 25 | — |
+
+### Defence
+
+| | Primary | Secondary |
+|---|---|---|
+| Armour | 13 | — |
+| Defence skill | 24 | — |
+| Shield | 4 | — |
+| Material | metal | — |
+
+### Condition, terrain and upkeep
+
+| | |
+|---|---|
+| Hit points | 1 · mount 5 |
+| Ground: scrub / sand / forest / snow | 0 / -1 / 0 / -1 |
+| Heat penalty | 2 |
+| Charge distance | 30 |
+| Fire delay | 0 |
+| Food consumed (low / high) | 60 / 300 |
+| Mass per man | 1.29 |
+| Formation: close / loose | 1 x 1.2 / 2 x 2.4 · 5 ranks · square |
 
 
 **In battle:** Can hide in long grass · Can sap · Very good stamina

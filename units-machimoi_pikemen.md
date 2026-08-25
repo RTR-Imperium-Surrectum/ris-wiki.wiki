@@ -4,15 +4,15 @@
 
 <a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/machimoi_pikemen_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/machimoi_pikemen.png" alt="Machimoi Phalangites unit card" width="164" align="right"></a>
 
-**Class:** spearmen · **Category:** infantry
+**Class:** spearmen · **Category:** infantry · **Men per unit:** 60
 
 ## Stats
 
 | | | Rank in roster |
 |---|---:|---|
+| Men per unit | 60 | `█████████·` 89% |
 | Attack | 18 | `█████████·` 91% |
 | Charge bonus | 0 | `█·········` 0% |
-| Weapon | spear | |
 | Armour | 9 | `█████·····` 51% |
 | Defence skill | 11 | `█·········` 7% |
 | Shield | 3 | `████······` 37% |
@@ -22,6 +22,39 @@
 | Recruitment cost | 1,563 dn | `██········` 23% |
 | Upkeep per turn | 572 dn | `████······` 35% |
 | Turns to recruit | 2 |  |
+
+### Weapons
+
+| | Primary | Secondary |
+|---|---|---|
+| Attack | 18 | 3 |
+| Charge bonus | 0 | 0 |
+| Type | melee · blade | melee · simple |
+| Damage | piercing | piercing |
+| Attributes | spear · spear_bonus_8 · long_pike | — |
+| Min delay between blows | 25 | 25 |
+
+### Defence
+
+| | Primary | Secondary |
+|---|---|---|
+| Armour | 9 | — |
+| Defence skill | 11 | — |
+| Shield | 3 | — |
+| Material | leather | — |
+
+### Condition, terrain and upkeep
+
+| | |
+|---|---|
+| Hit points | 1 · mount 5 |
+| Ground: scrub / sand / forest / snow | -4 / -1 / -6 / -1 |
+| Heat penalty | -1 |
+| Charge distance | 0 |
+| Fire delay | 0 |
+| Food consumed (low / high) | 60 / 300 |
+| Mass per man | 1.04 |
+| Formation: close / loose | 1 x 1 / 2 x 2.4 · 5 ranks · square |
 
 
 **In battle:** Can hide in long grass · Good stamina

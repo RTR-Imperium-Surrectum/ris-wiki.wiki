@@ -4,7 +4,7 @@
 
 <a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/roman_praetorian_cavalry_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/roman_praetorian_cavalry.png" alt="Roman Praetorian Cavalry unit card" width="164" align="right"></a>
 
-**Class:** heavy · **Category:** cavalry · **Men per unit:** 30
+**Class:** heavy · **Category:** cavalry
 
 ## Stats
 
@@ -12,17 +12,50 @@
 |---|---:|---|
 | Attack | 12 | `██████····` 55% |
 | Charge bonus | 33 | `██████████` 95% |
-| Weapon | spear | |
 | Armour | 18 | `██████████` 96% |
 | Defence skill | 20 | `█████·····` 48% |
 | Shield | 5 | `██████····` 58% |
 | Morale | 14 | `████████··` 79% |
 | Discipline | normal | |
 | Training | highly_trained | |
-| Men per unit | 30 | `█·········` 9% |
 | Recruitment cost | 3,626 dn | `█████████·` 91% |
 | Upkeep per turn | 1,460 dn | `██████████` 99% |
 | Turns to recruit | 4 |  |
+
+### Weapons
+
+> Its **secondary** attack is the stronger one — 15 against 12.
+
+| | Primary | Secondary |
+|---|---|---|
+| Attack | 12 | 15 |
+| Charge bonus | 33 | 27 |
+| Type | melee · blade | melee · blade |
+| Damage | piercing | slashing |
+| Attributes | — | — |
+| Min delay between blows | 25 | 25 |
+
+### Defence
+
+| | Primary | Secondary |
+|---|---|---|
+| Armour | 18 | — |
+| Defence skill | 20 | — |
+| Shield | 5 | — |
+| Material | metal | — |
+
+### Condition, terrain and upkeep
+
+| | |
+|---|---|
+| Hit points | 1 · mount 10 |
+| Mount | generals horse |
+| Ground: scrub / sand / forest / snow | -2 / -1 / -7 / -1 |
+| Heat penalty | 5 |
+| Charge distance | 40 |
+| Fire delay | 0 |
+| Food consumed (low / high) | 60 / 300 |
+| Formation: close / loose | 2 x 4.8 / 3 x 7.2 · 5 ranks · square |
 
 
 **In battle:** Very good stamina

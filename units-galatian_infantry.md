@@ -4,7 +4,7 @@
 
 <a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/galatian_infantry_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/galatian_infantry.png" alt="Galatian Infantry unit card" width="164" align="right"></a>
 
-**Class:** spearmen · **Category:** infantry · **Men per unit:** 40
+**Class:** spearmen · **Category:** infantry
 
 ## Stats
 
@@ -12,17 +12,47 @@
 |---|---:|---|
 | Attack | 13 | `██████····` 64% |
 | Charge bonus | 20 | `███████···` 74% |
-| Weapon | spear | |
 | Armour | 14 | `████████··` 81% |
 | Defence skill | 31 | `██████████` 95% |
 | Shield | 5 | `██████····` 58% |
 | Morale | 13 | `███████···` 71% |
 | Discipline | normal | |
 | Training | untrained | |
-| Men per unit | 40 | `████······` 36% |
 | Recruitment cost | 2,226 dn | `██████····` 59% |
 | Upkeep per turn | 815 dn | `████████··` 80% |
 | Turns to recruit | 4 |  |
+
+### Weapons
+
+| | Primary | Secondary |
+|---|---|---|
+| Attack | 13 | — |
+| Charge bonus | 20 | — |
+| Type | melee · blade | — |
+| Damage | piercing | — |
+| Attributes | light_spear · spear_bonus_8 | — |
+| Min delay between blows | 25 | — |
+
+### Defence
+
+| | Primary | Secondary |
+|---|---|---|
+| Armour | 14 | — |
+| Defence skill | 31 | — |
+| Shield | 5 | — |
+| Material | metal | — |
+
+### Condition, terrain and upkeep
+
+| | |
+|---|---|
+| Hit points | 1 · mount 5 |
+| Ground: scrub / sand / forest / snow | -2 / -2 / -4 / -2 |
+| Heat penalty | 4 |
+| Charge distance | 30 |
+| Fire delay | 0 |
+| Food consumed (low / high) | 60 / 300 |
+| Formation: close / loose | 1 x 1.2 / 2 x 2.4 · 5 ranks · square |
 
 
 **In battle:** Can sap · Very good stamina

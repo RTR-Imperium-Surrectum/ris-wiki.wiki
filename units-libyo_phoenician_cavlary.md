@@ -4,15 +4,15 @@
 
 <a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/libyo_phoenician_cavlary_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/libyo_phoenician_cavlary.png" alt="Libyo-Phoenician Cavalry unit card" width="164" align="right"></a>
 
-**Class:** heavy · **Category:** cavalry
+**Class:** heavy · **Category:** cavalry · **Men per unit:** 30
 
 ## Stats
 
 | | | Rank in roster |
 |---|---:|---|
+| Men per unit | 30 | `█·········` 8% |
 | Attack | 10 | `███·······` 28% |
 | Charge bonus | 29 | `█████████·` 88% |
-| Weapon | spear | |
 | Armour | 8 | `█████·····` 47% |
 | Defence skill | 19 | `█████·····` 45% |
 | Shield | 4 | `█████·····` 49% |
@@ -22,6 +22,42 @@
 | Recruitment cost | 1,928 dn | `█████·····` 48% |
 | Upkeep per turn | 776 dn | `████████··` 76% |
 | Turns to recruit | 3 |  |
+
+### Weapons
+
+> Its **secondary** attack is the stronger one — 11 against 10.
+
+| | Primary | Secondary |
+|---|---|---|
+| Attack | 10 | 11 |
+| Charge bonus | 29 | 24 |
+| Type | melee · blade | melee · blade |
+| Damage | piercing | slashing |
+| Attributes | — | — |
+| Min delay between blows | 25 | 25 |
+
+### Defence
+
+| | Primary | Secondary |
+|---|---|---|
+| Armour | 8 | — |
+| Defence skill | 19 | — |
+| Shield | 4 | — |
+| Material | leather | — |
+
+### Condition, terrain and upkeep
+
+| | |
+|---|---|
+| Hit points | 1 · mount 8 |
+| Mount | medium horse |
+| Ground: scrub / sand / forest / snow | -2 / -1 / -7 / -1 |
+| Heat penalty | 0 |
+| Charge distance | 40 |
+| Fire delay | 0 |
+| Food consumed (low / high) | 60 / 300 |
+| Mass per man | 3.09 |
+| Formation: close / loose | 2 x 4.8 / 3 x 7.2 · 5 ranks · square |
 
 
 **In battle:** Very good stamina

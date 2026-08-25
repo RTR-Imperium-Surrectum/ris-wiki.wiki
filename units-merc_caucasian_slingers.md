@@ -6,7 +6,7 @@
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building. The mod already names it as one.
 
-**Class:** missile · **Category:** infantry · **Men per unit:** 40
+**Class:** missile · **Category:** infantry
 
 ## Stats
 
@@ -14,17 +14,50 @@
 |---|---:|---|
 | Attack | 6 | `█·········` 5% |
 | Charge bonus | 1 | `█·········` 4% |
-| Weapon | none | |
 | Armour | 8 | `█████·····` 47% |
 | Defence skill | 9 | `█·········` 3% |
 | Shield | 0 | `█·········` 0% |
 | Morale | 7 | `█·········` 11% |
 | Discipline | low | |
 | Training | untrained | |
-| Men per unit | 40 | `████······` 36% |
 | Recruitment cost | 1,941 dn | `█████·····` 48% |
 | Upkeep per turn | 474 dn | `██········` 19% |
 | Turns to recruit | 2 |  |
+
+### Weapons
+
+| | Primary | Secondary |
+|---|---|---|
+| Attack | 6 | 3 |
+| Charge bonus | 1 | 1 |
+| Type | missile · archery | melee · simple |
+| Damage | blunt | piercing |
+| Projectile | stone | — |
+| Range | 140 | — |
+| Ammunition | 35 | — |
+| Attributes | — | — |
+| Min delay between blows | 25 | 25 |
+
+### Defence
+
+| | Primary | Secondary |
+|---|---|---|
+| Armour | 8 | — |
+| Defence skill | 9 | — |
+| Shield | 0 | — |
+| Material | metal | — |
+
+### Condition, terrain and upkeep
+
+| | |
+|---|---|
+| Hit points | 1 · mount 6 |
+| Ground: scrub / sand / forest / snow | 0 / -1 / 0 / -1 |
+| Heat penalty | 0 |
+| Charge distance | 30 |
+| Fire delay | 0 |
+| Food consumed (low / high) | 60 / 300 |
+| Formation: close / loose | 1 x 2.4 / 1.8 x 4.32 · 5 ranks · square |
 
 
 **In battle:** Can hide in long grass · Very good stamina

@@ -6,15 +6,15 @@
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building. The mod already names it as one.
 
-**Class:** light · **Category:** infantry
+**Class:** light · **Category:** infantry · **Men per unit:** 60
 
 ## Stats
 
 | | | Rank in roster |
 |---|---:|---|
+| Men per unit | 60 | `█████████·` 89% |
 | Attack | 6 | `█·········` 5% |
 | Charge bonus | 5 | `███·······` 26% |
-| Weapon | sword | |
 | Armour | 4 | `███·······` 33% |
 | Defence skill | 14 | `██········` 18% |
 | Shield | 5 | `██████····` 58% |
@@ -24,6 +24,39 @@
 | Recruitment cost | 2,250 dn | `██████····` 60% |
 | Upkeep per turn | 549 dn | `███·······` 28% |
 | Turns to recruit | 2 |  |
+
+### Weapons
+
+| | Primary | Secondary |
+|---|---|---|
+| Attack | 6 | — |
+| Charge bonus | 5 | — |
+| Type | melee · blade | — |
+| Damage | slashing | — |
+| Attributes | — | — |
+| Min delay between blows | 25 | — |
+
+### Defence
+
+| | Primary | Secondary |
+|---|---|---|
+| Armour | 4 | — |
+| Defence skill | 14 | — |
+| Shield | 5 | — |
+| Material | flesh | — |
+
+### Condition, terrain and upkeep
+
+| | |
+|---|---|
+| Hit points | 1 · mount 5 |
+| Ground: scrub / sand / forest / snow | 0 / -1 / 0 / -1 |
+| Heat penalty | 1 |
+| Charge distance | 30 |
+| Fire delay | 0 |
+| Food consumed (low / high) | 60 / 300 |
+| Mass per man | 1.02 |
+| Formation: close / loose | 1 x 1.2 / 2 x 2.4 · 5 ranks · square |
 
 
 **In battle:** Can sap · Very good stamina

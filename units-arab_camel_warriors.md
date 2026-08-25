@@ -4,7 +4,7 @@
 
 <a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/arab_camel_warriors_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/arab_camel_warriors.png" alt="Arab Camel Warriors unit card" width="164" align="right"></a>
 
-**Class:** light · **Category:** cavalry · **Men per unit:** 32
+**Class:** light · **Category:** cavalry
 
 ## Stats
 
@@ -12,17 +12,48 @@
 |---|---:|---|
 | Attack | 9 | `█·········` 14% |
 | Charge bonus | 19 | `███████···` 73% |
-| Weapon | spear | |
 | Armour | 8 | `█████·····` 47% |
 | Defence skill | 25 | `███████···` 74% |
 | Shield | 0 | `█·········` 0% |
 | Morale | 10 | `███·······` 30% |
 | Discipline | normal | |
 | Training | untrained | |
-| Men per unit | 32 | `██········` 18% |
 | Recruitment cost | 1,595 dn | `███·······` 25% |
 | Upkeep per turn | 642 dn | `█████·····` 54% |
 | Turns to recruit | 4 |  |
+
+### Weapons
+
+| | Primary | Secondary |
+|---|---|---|
+| Attack | 9 | — |
+| Charge bonus | 19 | — |
+| Type | melee · blade | — |
+| Damage | piercing | — |
+| Attributes | — | — |
+| Min delay between blows | 25 | — |
+
+### Defence
+
+| | Primary | Secondary |
+|---|---|---|
+| Armour | 8 | — |
+| Defence skill | 25 | — |
+| Shield | 0 | — |
+| Material | leather | — |
+
+### Condition, terrain and upkeep
+
+| | |
+|---|---|
+| Hit points | 1 · mount 6 |
+| Mount | camel |
+| Ground: scrub / sand / forest / snow | -2 / 4 / -8 / 3 |
+| Heat penalty | 0 |
+| Charge distance | 40 |
+| Fire delay | 0 |
+| Food consumed (low / high) | 60 / 300 |
+| Formation: close / loose | 2 x 4.8 / 3 x 7.2 · 5 ranks · square |
 
 
 **In battle:** Very good stamina

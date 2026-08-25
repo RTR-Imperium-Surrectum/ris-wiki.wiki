@@ -4,7 +4,7 @@
 
 <a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/caucasian_hillmen_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/caucasian_hillmen.png" alt="Caucasian Hillmen unit card" width="164" align="right"></a>
 
-**Class:** light · **Category:** infantry · **Men per unit:** 60
+**Class:** light · **Category:** infantry
 
 ## Stats
 
@@ -12,17 +12,47 @@
 |---|---:|---|
 | Attack | 4 | `█·········` 0% |
 | Charge bonus | 11 | `████······` 39% |
-| Weapon | axe | |
 | Armour | 1 | `█·········` 0% |
 | Defence skill | 15 | `██········` 24% |
 | Shield | 4 | `█████·····` 49% |
 | Morale | 7 | `█·········` 11% |
 | Discipline | impetuous | |
 | Training | untrained | |
-| Men per unit | 60 | `████████··` 84% |
 | Recruitment cost | 1,484 dn | `██········` 17% |
 | Upkeep per turn | 543 dn | `███·······` 26% |
 | Turns to recruit | 2 |  |
+
+### Weapons
+
+| | Primary | Secondary |
+|---|---|---|
+| Attack | 4 | — |
+| Charge bonus | 11 | — |
+| Type | melee · blade | — |
+| Damage | slashing | — |
+| Attributes | ap | — |
+| Min delay between blows | 25 | — |
+
+### Defence
+
+| | Primary | Secondary |
+|---|---|---|
+| Armour | 1 | — |
+| Defence skill | 15 | — |
+| Shield | 4 | — |
+| Material | flesh | — |
+
+### Condition, terrain and upkeep
+
+| | |
+|---|---|
+| Hit points | 1 · mount 5 |
+| Ground: scrub / sand / forest / snow | 0 / 0 / 0 / 0 |
+| Heat penalty | -2 |
+| Charge distance | 30 |
+| Fire delay | 0 |
+| Food consumed (low / high) | 60 / 300 |
+| Formation: close / loose | 1 x 1.2 / 2 x 2.4 · 5 ranks · square |
 
 
 **In battle:** Can hide in long grass · Can sap · Very good stamina

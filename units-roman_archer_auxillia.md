@@ -4,7 +4,7 @@
 
 <a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/roman_archer_auxillia_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/roman_archer_auxillia.png" alt="Cohors Thracum Sagittariorum unit card" width="164" align="right"></a>
 
-**Class:** missile · **Category:** infantry · **Men per unit:** 40
+**Class:** missile · **Category:** infantry
 
 ## Stats
 
@@ -12,17 +12,51 @@
 |---|---:|---|
 | Attack | 8 | `█·········` 11% |
 | Charge bonus | 2 | `█·········` 11% |
-| Weapon | none | |
 | Armour | 14 | `████████··` 81% |
 | Defence skill | 13 | `█·········` 14% |
 | Shield | 1 | `███·······` 25% |
 | Morale | 6 | `█·········` 6% |
 | Discipline | low | |
 | Training | untrained | |
-| Men per unit | 40 | `████······` 36% |
 | Recruitment cost | 1,048 dn | `█·········` 6% |
 | Upkeep per turn | 384 dn | `█·········` 14% |
 | Turns to recruit | 2 |  |
+
+### Weapons
+
+| | Primary | Secondary |
+|---|---|---|
+| Attack | 8 | 5 |
+| Charge bonus | 2 | 2 |
+| Type | missile · archery | melee · blade |
+| Damage | piercing | piercing |
+| Projectile | arrow | — |
+| Range | 120 | — |
+| Ammunition | 25 | — |
+| Attributes | — | — |
+| Min delay between blows | 25 | 25 |
+
+### Defence
+
+| | Primary | Secondary |
+|---|---|---|
+| Armour | 14 | — |
+| Defence skill | 13 | — |
+| Shield | 1 | — |
+| Material | metal | — |
+
+### Condition, terrain and upkeep
+
+| | |
+|---|---|
+| Hit points | 1 · mount 7 |
+| Bonus against mounts | elephant -1 |
+| Ground: scrub / sand / forest / snow | 0 / -1 / 0 / -1 |
+| Heat penalty | 3 |
+| Charge distance | 30 |
+| Fire delay | 0 |
+| Food consumed (low / high) | 60 / 300 |
+| Formation: close / loose | 1 x 2.4 / 1.8 x 4.32 · 5 ranks · square |
 
 
 **In battle:** Very good stamina

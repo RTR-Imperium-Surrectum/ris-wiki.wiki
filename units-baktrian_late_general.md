@@ -4,15 +4,15 @@
 
 <a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/baktrian_late_general_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/baktrian_late_general.png" alt="Bactrian General's Bodyguard (Late) unit card" width="164" align="right"></a>
 
-**Class:** heavy · **Category:** cavalry
+**Class:** heavy · **Category:** cavalry · **Men per unit:** 6
 
 ## Stats
 
 | | | Rank in roster |
 |---|---:|---|
+| Men per unit | 6 | `█·········` 0% |
 | Attack | 14 | `███████···` 73% |
 | Charge bonus | 42 | `██████████` 100% |
-| Weapon | spear | |
 | Armour | 24 | `██████████` 99% |
 | Defence skill | 23 | `███████···` 66% |
 | Shield | 0 | `█·········` 0% |
@@ -22,6 +22,40 @@
 | Recruitment cost | 5,948 dn | `██████████` 99% |
 | Upkeep per turn | 90 dn | `█·········` 5% |
 | Turns to recruit | 4 |  |
+
+### Weapons
+
+| | Primary | Secondary |
+|---|---|---|
+| Attack | 14 | 14 |
+| Charge bonus | 42 | 33 |
+| Type | melee · blade | melee · blade |
+| Damage | piercing | slashing |
+| Attributes | — | — |
+| Min delay between blows | 25 | 25 |
+
+### Defence
+
+| | Primary | Secondary |
+|---|---|---|
+| Armour | 24 | — |
+| Defence skill | 23 | — |
+| Shield | 0 | — |
+| Material | metal | — |
+
+### Condition, terrain and upkeep
+
+| | |
+|---|---|
+| Hit points | 1 · mount 15 |
+| Mount | horse cataphract |
+| Ground: scrub / sand / forest / snow | -7 / -1 / -8 / -1 |
+| Heat penalty | 5 |
+| Charge distance | 40 |
+| Fire delay | 0 |
+| Food consumed (low / high) | 60 / 300 |
+| Mass per man | 4.46 |
+| Formation: close / loose | 2 x 4.8 / 3 x 7.2 · 5 ranks · square |
 
 
 **In battle:** Good stamina · Powerful charge

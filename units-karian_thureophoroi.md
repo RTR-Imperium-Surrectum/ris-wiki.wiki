@@ -2,15 +2,15 @@
 
 [← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-**Class:** light · **Category:** infantry
+**Class:** light · **Category:** infantry · **Men per unit:** 40
 
 ## Stats
 
 | | | Rank in roster |
 |---|---:|---|
+| Men per unit | 40 | `███·······` 27% |
 | Attack | 13 | `██████····` 64% |
 | Charge bonus | 10 | `████······` 36% |
-| Weapon | spear | |
 | Armour | 7 | `████······` 42% |
 | Defence skill | 18 | `████······` 38% |
 | Shield | 5 | `██████····` 58% |
@@ -20,6 +20,42 @@
 | Recruitment cost | 1,644 dn | `███·······` 29% |
 | Upkeep per turn | 602 dn | `████······` 44% |
 | Turns to recruit | 2 |  |
+
+### Weapons
+
+| | Primary | Secondary |
+|---|---|---|
+| Attack | 13 | 7 |
+| Charge bonus | 10 | 11 |
+| Type | thrown · blade | melee · blade |
+| Damage | piercing | slashing |
+| Projectile | javelin | — |
+| Range | 50 | — |
+| Ammunition | 2 | — |
+| Attributes | prec | ap |
+| Min delay between blows | 25 | 25 |
+
+### Defence
+
+| | Primary | Secondary |
+|---|---|---|
+| Armour | 7 | — |
+| Defence skill | 18 | — |
+| Shield | 5 | — |
+| Material | leather | — |
+
+### Condition, terrain and upkeep
+
+| | |
+|---|---|
+| Hit points | 1 · mount 6 |
+| Ground: scrub / sand / forest / snow | 0 / -1 / 0 / -1 |
+| Heat penalty | 0 |
+| Charge distance | 30 |
+| Fire delay | 0 |
+| Food consumed (low / high) | 60 / 300 |
+| Mass per man | 1.05 |
+| Formation: close / loose | 1 x 1.2 / 2 x 2.4 · 5 ranks · square |
 
 
 **In battle:** Can sap · Very good stamina

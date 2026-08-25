@@ -4,15 +4,15 @@
 
 <a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/bithynian_thureophoroi_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/bithynian_thureophoroi.png" alt="Bithynian Thureophoroi unit card" width="164" align="right"></a>
 
-**Class:** spearmen · **Category:** infantry
+**Class:** spearmen · **Category:** infantry · **Men per unit:** 60
 
 ## Stats
 
 | | | Rank in roster |
 |---|---:|---|
+| Men per unit | 60 | `█████████·` 89% |
 | Attack | 10 | `███·······` 28% |
 | Charge bonus | 2 | `█·········` 11% |
-| Weapon | spear | |
 | Armour | 3 | `██········` 22% |
 | Defence skill | 22 | `██████····` 59% |
 | Shield | 5 | `██████····` 58% |
@@ -22,6 +22,42 @@
 | Recruitment cost | 1,550 dn | `██········` 21% |
 | Upkeep per turn | 567 dn | `███·······` 33% |
 | Turns to recruit | 2 |  |
+
+### Weapons
+
+| | Primary | Secondary |
+|---|---|---|
+| Attack | 10 | 6 |
+| Charge bonus | 2 | 5 |
+| Type | thrown · blade | melee · blade |
+| Damage | piercing | piercing |
+| Projectile | javelin | — |
+| Range | 50 | — |
+| Ammunition | 2 | — |
+| Attributes | prec | light_spear · spear_bonus_8 |
+| Min delay between blows | 25 | 25 |
+
+### Defence
+
+| | Primary | Secondary |
+|---|---|---|
+| Armour | 3 | — |
+| Defence skill | 22 | — |
+| Shield | 5 | — |
+| Material | flesh | — |
+
+### Condition, terrain and upkeep
+
+| | |
+|---|---|
+| Hit points | 1 · mount 6 |
+| Ground: scrub / sand / forest / snow | 0 / 0 / -1 / 0 |
+| Heat penalty | 0 |
+| Charge distance | 30 |
+| Fire delay | 0 |
+| Food consumed (low / high) | 60 / 300 |
+| Mass per man | 0.96 |
+| Formation: close / loose | 1 x 1.2 / 2 x 2.4 · 5 ranks · square |
 
 
 **In battle:** Can sap · Very good stamina

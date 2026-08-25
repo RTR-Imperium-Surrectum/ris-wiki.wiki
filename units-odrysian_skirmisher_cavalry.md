@@ -4,15 +4,15 @@
 
 <a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/odrysian_skirmisher_cavalry_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/odrysian_skirmisher_cavalry.png" alt="Odrysian Hippakontistai unit card" width="164" align="right"></a>
 
-**Class:** missile · **Category:** cavalry
+**Class:** missile · **Category:** cavalry · **Men per unit:** 30
 
 ## Stats
 
 | | | Rank in roster |
 |---|---:|---|
+| Men per unit | 30 | `█·········` 8% |
 | Attack | 9 | `█·········` 14% |
 | Charge bonus | 15 | `██████····` 64% |
-| Weapon | spear | |
 | Armour | 3 | `██········` 22% |
 | Defence skill | 11 | `█·········` 7% |
 | Shield | 3 | `████······` 37% |
@@ -22,6 +22,43 @@
 | Recruitment cost | 1,331 dn | `█·········` 11% |
 | Upkeep per turn | 536 dn | `██········` 24% |
 | Turns to recruit | 2 |  |
+
+### Weapons
+
+| | Primary | Secondary |
+|---|---|---|
+| Attack | 9 | 7 |
+| Charge bonus | 15 | 15 |
+| Type | thrown · archery | melee · blade |
+| Damage | piercing | piercing |
+| Projectile | javelin | — |
+| Range | 60 | — |
+| Ammunition | 7 | — |
+| Attributes | thrown | — |
+| Min delay between blows | 25 | 25 |
+
+### Defence
+
+| | Primary | Secondary |
+|---|---|---|
+| Armour | 3 | — |
+| Defence skill | 11 | — |
+| Shield | 3 | — |
+| Material | leather | — |
+
+### Condition, terrain and upkeep
+
+| | |
+|---|---|
+| Hit points | 1 · mount 8 |
+| Mount | light horse |
+| Ground: scrub / sand / forest / snow | 0 / 0 / -3 / 0 |
+| Heat penalty | 0 |
+| Charge distance | 40 |
+| Fire delay | 0 |
+| Food consumed (low / high) | 60 / 300 |
+| Mass per man | 2.89 |
+| Formation: close / loose | 2.2 x 5.2 / 3.96 x 7.28 · 5 ranks · square |
 
 
 **In battle:** Can form Cantabrian circle · Very good stamina

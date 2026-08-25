@@ -4,15 +4,15 @@
 
 <a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/liburnian_marines_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/liburnian_marines.png" alt="Liburnian Marines unit card" width="164" align="right"></a>
 
-**Class:** light · **Category:** infantry
+**Class:** light · **Category:** infantry · **Men per unit:** 40
 
 ## Stats
 
 | | | Rank in roster |
 |---|---:|---|
+| Men per unit | 40 | `███·······` 27% |
 | Attack | 11 | `█████·····` 45% |
 | Charge bonus | 14 | `██████····` 60% |
-| Weapon | spear | |
 | Armour | 3 | `██········` 22% |
 | Defence skill | 25 | `███████···` 74% |
 | Shield | 4 | `█████·····` 49% |
@@ -22,6 +22,42 @@
 | Recruitment cost | 1,779 dn | `████······` 38% |
 | Upkeep per turn | 651 dn | `██████····` 57% |
 | Turns to recruit | 3 |  |
+
+### Weapons
+
+| | Primary | Secondary |
+|---|---|---|
+| Attack | 11 | 9 |
+| Charge bonus | 14 | 15 |
+| Type | thrown · blade | melee · blade |
+| Damage | piercing | slashing |
+| Projectile | javelin | — |
+| Range | 60 | — |
+| Ammunition | 5 | — |
+| Attributes | thrown | ap |
+| Min delay between blows | 25 | 25 |
+
+### Defence
+
+| | Primary | Secondary |
+|---|---|---|
+| Armour | 3 | — |
+| Defence skill | 25 | — |
+| Shield | 4 | — |
+| Material | flesh | — |
+
+### Condition, terrain and upkeep
+
+| | |
+|---|---|
+| Hit points | 1 · mount 6 |
+| Ground: scrub / sand / forest / snow | 0 / 0 / 0 / 0 |
+| Heat penalty | 0 |
+| Charge distance | 30 |
+| Fire delay | 0 |
+| Food consumed (low / high) | 60 / 300 |
+| Mass per man | 0.91 |
+| Formation: close / loose | 1 x 1.2 / 2 x 2.4 · 5 ranks · square |
 
 
 **In battle:** Can hide in long grass · Can sap · Very good stamina

@@ -4,15 +4,15 @@
 
 <a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/autariatai_swordsmen_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/autariatai_swordsmen.png" alt="Autariatai Swordsmen unit card" width="164" align="right"></a>
 
-**Class:** light · **Category:** infantry
+**Class:** light · **Category:** infantry · **Men per unit:** 40
 
 ## Stats
 
 | | | Rank in roster |
 |---|---:|---|
+| Men per unit | 40 | `███·······` 27% |
 | Attack | 13 | `██████····` 64% |
 | Charge bonus | 14 | `██████····` 60% |
-| Weapon | spear | |
 | Armour | 1 | `█·········` 0% |
 | Defence skill | 25 | `███████···` 74% |
 | Shield | 3 | `████······` 37% |
@@ -22,6 +22,42 @@
 | Recruitment cost | 1,600 dn | `███·······` 26% |
 | Upkeep per turn | 586 dn | `████······` 38% |
 | Turns to recruit | 2 |  |
+
+### Weapons
+
+| | Primary | Secondary |
+|---|---|---|
+| Attack | 13 | 8 |
+| Charge bonus | 14 | 14 |
+| Type | thrown · blade | melee · simple |
+| Damage | piercing | piercing |
+| Projectile | javelin | — |
+| Range | 50 | — |
+| Ammunition | 2 | — |
+| Attributes | prec | — |
+| Min delay between blows | 25 | 25 |
+
+### Defence
+
+| | Primary | Secondary |
+|---|---|---|
+| Armour | 1 | — |
+| Defence skill | 25 | — |
+| Shield | 3 | — |
+| Material | flesh | — |
+
+### Condition, terrain and upkeep
+
+| | |
+|---|---|
+| Hit points | 1 · mount 6 |
+| Ground: scrub / sand / forest / snow | 0 / 0 / 0 / 0 |
+| Heat penalty | 0 |
+| Charge distance | 30 |
+| Fire delay | 0 |
+| Food consumed (low / high) | 60 / 300 |
+| Mass per man | 0.87 |
+| Formation: close / loose | 1 x 1.2 / 2 x 2.4 · 5 ranks · square |
 
 
 **In battle:** Can hide in long grass · Can sap · Very good stamina

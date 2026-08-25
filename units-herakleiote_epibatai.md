@@ -4,15 +4,15 @@
 
 <a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/herakleiote_epibatai_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/herakleiote_epibatai.png" alt="Herakleiote Epibatai unit card" width="164" align="right"></a>
 
-**Class:** missile · **Category:** infantry
+**Class:** missile · **Category:** infantry · **Men per unit:** 40
 
 ## Stats
 
 | | | Rank in roster |
 |---|---:|---|
+| Men per unit | 40 | `███·······` 27% |
 | Attack | 9 | `█·········` 14% |
 | Charge bonus | 8 | `███·······` 32% |
-| Weapon | none | |
 | Armour | 7 | `████······` 42% |
 | Defence skill | 27 | `█████████·` 85% |
 | Shield | 5 | `██████····` 58% |
@@ -22,6 +22,45 @@
 | Recruitment cost | 2,101 dn | `██████····` 55% |
 | Upkeep per turn | 769 dn | `████████··` 76% |
 | Turns to recruit | 3 |  |
+
+### Weapons
+
+> Its **secondary** attack is the stronger one — 12 against 9.
+
+| | Primary | Secondary |
+|---|---|---|
+| Attack | 9 | 12 |
+| Charge bonus | 8 | 10 |
+| Type | missile · archery | melee · blade |
+| Damage | piercing | piercing |
+| Projectile | arrow | — |
+| Range | 170 | — |
+| Ammunition | 25 | — |
+| Attributes | prec | light_spear · spear_bonus_8 |
+| Min delay between blows | 25 | 25 |
+
+### Defence
+
+| | Primary | Secondary |
+|---|---|---|
+| Armour | 7 | — |
+| Defence skill | 27 | — |
+| Shield | 5 | — |
+| Material | leather | — |
+
+### Condition, terrain and upkeep
+
+| | |
+|---|---|
+| Hit points | 1 · mount 6 |
+| Bonus against mounts | elephant -2, chariot -1 |
+| Ground: scrub / sand / forest / snow | 0 / -1 / -1 / -1 |
+| Heat penalty | 1 |
+| Charge distance | 30 |
+| Fire delay | 0 |
+| Food consumed (low / high) | 60 / 300 |
+| Mass per man | 1.08 |
+| Formation: close / loose | 1 x 1.2 / 2 x 2.4 · 5 ranks · square |
 
 
 **In battle:** Can sap · Very good stamina

@@ -4,7 +4,7 @@
 
 <a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/kushite_general_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/kushite_general.png" alt="Kushite General's Bodyguard unit card" width="164" align="right"></a>
 
-**Class:** heavy · **Category:** cavalry · **Men per unit:** 6
+**Class:** heavy · **Category:** cavalry
 
 ## Stats
 
@@ -12,17 +12,48 @@
 |---|---:|---|
 | Attack | 13 | `██████····` 64% |
 | Charge bonus | 28 | `█████████·` 86% |
-| Weapon | spear | |
 | Armour | 10 | `██████····` 55% |
 | Defence skill | 22 | `██████····` 59% |
 | Shield | 2 | `███·······` 26% |
 | Morale | 15 | `█████████·` 91% |
 | Discipline | normal | |
 | Training | highly_trained | |
-| Men per unit | 6 | `█·········` 0% |
 | Recruitment cost | 4,153 dn | `█████████·` 93% |
 | Upkeep per turn | 63 dn | `█·········` 1% |
 | Turns to recruit | 4 |  |
+
+### Weapons
+
+| | Primary | Secondary |
+|---|---|---|
+| Attack | 13 | — |
+| Charge bonus | 28 | — |
+| Type | melee · blade | — |
+| Damage | piercing | — |
+| Attributes | — | — |
+| Min delay between blows | 25 | — |
+
+### Defence
+
+| | Primary | Secondary |
+|---|---|---|
+| Armour | 10 | — |
+| Defence skill | 22 | — |
+| Shield | 2 | — |
+| Material | leather | — |
+
+### Condition, terrain and upkeep
+
+| | |
+|---|---|
+| Hit points | 1 · mount 13 |
+| Mount | heavy horse |
+| Ground: scrub / sand / forest / snow | -4 / -1 / -8 / -1 |
+| Heat penalty | 0 |
+| Charge distance | 40 |
+| Fire delay | 0 |
+| Food consumed (low / high) | 60 / 300 |
+| Formation: close / loose | 2 x 4.8 / 3 x 7.2 · 5 ranks · square |
 
 
 **In battle:** A unit suitable for a general · Very good stamina · Powerful charge

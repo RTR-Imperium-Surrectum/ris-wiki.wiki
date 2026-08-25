@@ -4,7 +4,7 @@
 
 <a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/nabataean_infantry_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/nabataean_infantry.png" alt="Nabataean Infantry unit card" width="164" align="right"></a>
 
-**Class:** light · **Category:** infantry · **Men per unit:** 40
+**Class:** light · **Category:** infantry
 
 ## Stats
 
@@ -12,17 +12,47 @@
 |---|---:|---|
 | Attack | 9 | `█·········` 14% |
 | Charge bonus | 20 | `███████···` 74% |
-| Weapon | axe | |
 | Armour | 8 | `█████·····` 47% |
 | Defence skill | 20 | `█████·····` 48% |
 | Shield | 5 | `██████····` 58% |
 | Morale | 12 | `██████····` 58% |
 | Discipline | normal | |
 | Training | untrained | |
-| Men per unit | 40 | `████······` 36% |
 | Recruitment cost | 1,787 dn | `████······` 39% |
 | Upkeep per turn | 654 dn | `██████····` 58% |
 | Turns to recruit | 3 |  |
+
+### Weapons
+
+| | Primary | Secondary |
+|---|---|---|
+| Attack | 9 | — |
+| Charge bonus | 20 | — |
+| Type | melee · blade | — |
+| Damage | slashing | — |
+| Attributes | ap | — |
+| Min delay between blows | 25 | — |
+
+### Defence
+
+| | Primary | Secondary |
+|---|---|---|
+| Armour | 8 | — |
+| Defence skill | 20 | — |
+| Shield | 5 | — |
+| Material | leather | — |
+
+### Condition, terrain and upkeep
+
+| | |
+|---|---|
+| Hit points | 1 · mount 5 |
+| Ground: scrub / sand / forest / snow | 0 / -1 / 0 / -1 |
+| Heat penalty | -1 |
+| Charge distance | 30 |
+| Fire delay | 0 |
+| Food consumed (low / high) | 60 / 300 |
+| Formation: close / loose | 1 x 1.2 / 2 x 2.4 · 5 ranks · square |
 
 
 **In battle:** Can hide in long grass · Can sap · Very good stamina

@@ -4,15 +4,15 @@
 
 <a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/ptolemaic_peltasts_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/ptolemaic_peltasts.png" alt="Ptolemaic Peltophoroi unit card" width="164" align="right"></a>
 
-**Class:** spearmen · **Category:** infantry
+**Class:** spearmen · **Category:** infantry · **Men per unit:** 60
 
 ## Stats
 
 | | | Rank in roster |
 |---|---:|---|
+| Men per unit | 60 | `█████████·` 89% |
 | Attack | 15 | `████████··` 84% |
 | Charge bonus | 11 | `████······` 39% |
-| Weapon | spear | |
 | Armour | 10 | `██████····` 55% |
 | Defence skill | 22 | `██████····` 59% |
 | Shield | 3 | `████······` 37% |
@@ -22,6 +22,39 @@
 | Recruitment cost | 2,201 dn | `██████····` 58% |
 | Upkeep per turn | 806 dn | `████████··` 79% |
 | Turns to recruit | 4 |  |
+
+### Weapons
+
+| | Primary | Secondary |
+|---|---|---|
+| Attack | 15 | 10 |
+| Charge bonus | 11 | 7 |
+| Type | melee · blade | melee · blade |
+| Damage | piercing | slashing |
+| Attributes | light_spear · spear_bonus_8 | — |
+| Min delay between blows | 25 | 25 |
+
+### Defence
+
+| | Primary | Secondary |
+|---|---|---|
+| Armour | 10 | — |
+| Defence skill | 22 | — |
+| Shield | 3 | — |
+| Material | leather | — |
+
+### Condition, terrain and upkeep
+
+| | |
+|---|---|
+| Hit points | 1 · mount 5 |
+| Ground: scrub / sand / forest / snow | -4 / -1 / -6 / -1 |
+| Heat penalty | -1 |
+| Charge distance | 0 |
+| Fire delay | 0 |
+| Food consumed (low / high) | 60 / 300 |
+| Mass per man | 1.06 |
+| Formation: close / loose | 1 x 1 / 2 x 2.4 · 5 ranks · square |
 
 
 **In battle:** Can hide in long grass · Can sap · Very good stamina

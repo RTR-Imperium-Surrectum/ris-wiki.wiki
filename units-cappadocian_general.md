@@ -4,15 +4,15 @@
 
 <a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/cappadocian_general_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/cappadocian_general.png" alt="Cappadocian General's Bodyguard unit card" width="164" align="right"></a>
 
-**Class:** heavy · **Category:** cavalry
+**Class:** heavy · **Category:** cavalry · **Men per unit:** 6
 
 ## Stats
 
 | | | Rank in roster |
 |---|---:|---|
+| Men per unit | 6 | `█·········` 0% |
 | Attack | 13 | `██████····` 64% |
 | Charge bonus | 33 | `██████████` 95% |
-| Weapon | spear | |
 | Armour | 11 | `███████···` 66% |
 | Defence skill | 21 | `█████·····` 54% |
 | Shield | 0 | `█·········` 0% |
@@ -22,6 +22,40 @@
 | Recruitment cost | 4,440 dn | `█████████·` 94% |
 | Upkeep per turn | 67 dn | `█·········` 1% |
 | Turns to recruit | 4 |  |
+
+### Weapons
+
+| | Primary | Secondary |
+|---|---|---|
+| Attack | 13 | 13 |
+| Charge bonus | 33 | 25 |
+| Type | melee · blade | melee · blade |
+| Damage | piercing | slashing |
+| Attributes | — | — |
+| Min delay between blows | 25 | 25 |
+
+### Defence
+
+| | Primary | Secondary |
+|---|---|---|
+| Armour | 11 | — |
+| Defence skill | 21 | — |
+| Shield | 0 | — |
+| Material | leather | — |
+
+### Condition, terrain and upkeep
+
+| | |
+|---|---|
+| Hit points | 1 · mount 14 |
+| Mount | half armoured horse |
+| Ground: scrub / sand / forest / snow | -5 / 0 / -8 / 0 |
+| Heat penalty | 2 |
+| Charge distance | 40 |
+| Fire delay | 0 |
+| Food consumed (low / high) | 60 / 300 |
+| Mass per man | 3.36 |
+| Formation: close / loose | 2 x 4.8 / 3 x 7.2 · 5 ranks · square |
 
 
 **In battle:** A unit suitable for a general · Very good stamina · Powerful charge

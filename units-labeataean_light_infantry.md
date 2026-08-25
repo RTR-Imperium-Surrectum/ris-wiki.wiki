@@ -4,15 +4,15 @@
 
 <a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/labeataean_light_infantry_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/labeataean_light_infantry.png" alt="Labeataean Light Infantry unit card" width="164" align="right"></a>
 
-**Class:** light · **Category:** infantry
+**Class:** light · **Category:** infantry · **Men per unit:** 60
 
 ## Stats
 
 | | | Rank in roster |
 |---|---:|---|
+| Men per unit | 60 | `█████████·` 89% |
 | Attack | 7 | `█·········` 9% |
 | Charge bonus | 3 | `██········` 16% |
-| Weapon | spear | |
 | Armour | 1 | `█·········` 0% |
 | Defence skill | 20 | `█████·····` 48% |
 | Shield | 0 | `█·········` 0% |
@@ -22,6 +22,42 @@
 | Recruitment cost | 1,487 dn | `██········` 17% |
 | Upkeep per turn | 544 dn | `███·······` 26% |
 | Turns to recruit | 2 |  |
+
+### Weapons
+
+| | Primary | Secondary |
+|---|---|---|
+| Attack | 7 | 3 |
+| Charge bonus | 3 | 3 |
+| Type | thrown · blade | melee · simple |
+| Damage | piercing | piercing |
+| Projectile | javelin | — |
+| Range | 50 | — |
+| Ammunition | 4 | — |
+| Attributes | prec · thrown | — |
+| Min delay between blows | 25 | 25 |
+
+### Defence
+
+| | Primary | Secondary |
+|---|---|---|
+| Armour | 1 | — |
+| Defence skill | 20 | — |
+| Shield | 0 | — |
+| Material | flesh | — |
+
+### Condition, terrain and upkeep
+
+| | |
+|---|---|
+| Hit points | 1 · mount 6 |
+| Ground: scrub / sand / forest / snow | 0 / 0 / 0 / 0 |
+| Heat penalty | 0 |
+| Charge distance | 30 |
+| Fire delay | 0 |
+| Food consumed (low / high) | 60 / 300 |
+| Mass per man | 0.82 |
+| Formation: close / loose | 1 x 1.2 / 2 x 2.4 · 5 ranks · square |
 
 
 **In battle:** Can hide in long grass · Can sap · Very good stamina

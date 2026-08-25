@@ -6,7 +6,7 @@
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building. The mod already names it as one.
 
-**Class:** missile · **Category:** cavalry · **Men per unit:** 32
+**Class:** missile · **Category:** cavalry
 
 ## Stats
 
@@ -14,17 +14,54 @@
 |---|---:|---|
 | Attack | 7 | `█·········` 9% |
 | Charge bonus | 8 | `███·······` 32% |
-| Weapon | none | |
 | Armour | 5 | `████······` 36% |
 | Defence skill | 17 | `████······` 35% |
 | Shield | 0 | `█·········` 0% |
 | Morale | 8 | `██········` 19% |
 | Discipline | normal | |
 | Training | untrained | |
-| Men per unit | 32 | `██········` 18% |
 | Recruitment cost | 2,282 dn | `██████····` 61% |
 | Upkeep per turn | 612 dn | `█████·····` 48% |
 | Turns to recruit | 3 |  |
+
+### Weapons
+
+> Its **secondary** attack is the stronger one — 9 against 7.
+
+| | Primary | Secondary |
+|---|---|---|
+| Attack | 7 | 9 |
+| Charge bonus | 8 | 8 |
+| Type | missile · archery | melee · blade |
+| Damage | piercing | slashing |
+| Projectile | arrow | — |
+| Range | 170 | — |
+| Ammunition | 25 | — |
+| Attributes | — | — |
+| Min delay between blows | 25 | 25 |
+
+### Defence
+
+| | Primary | Secondary |
+|---|---|---|
+| Armour | 5 | — |
+| Defence skill | 17 | — |
+| Shield | 0 | — |
+| Material | leather | — |
+
+### Condition, terrain and upkeep
+
+| | |
+|---|---|
+| Hit points | 1 · mount 9 |
+| Mount | camel |
+| Bonus against mounts | elephant -1 |
+| Ground: scrub / sand / forest / snow | -1 / 5 / -4 / 4 |
+| Heat penalty | -2 |
+| Charge distance | 40 |
+| Fire delay | 0 |
+| Food consumed (low / high) | 60 / 300 |
+| Formation: close / loose | 2.2 x 5.2 / 3.96 x 7.28 · 5 ranks · square |
 
 
 **In battle:** Very good stamina

@@ -6,15 +6,15 @@
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building. The mod calls it "Neocretan Archers"; this wiki prefixes "Mercenary" so the roster reads unambiguously.
 
-**Class:** missile · **Category:** infantry
+**Class:** missile · **Category:** infantry · **Men per unit:** 40
 
 ## Stats
 
 | | | Rank in roster |
 |---|---:|---|
+| Men per unit | 40 | `███·······` 27% |
 | Attack | 10 | `███·······` 28% |
 | Charge bonus | 3 | `██········` 16% |
-| Weapon | none | |
 | Armour | 7 | `████······` 42% |
 | Defence skill | 15 | `██········` 24% |
 | Shield | 2 | `███·······` 26% |
@@ -24,6 +24,43 @@
 | Recruitment cost | 2,373 dn | `███████···` 66% |
 | Upkeep per turn | 579 dn | `████······` 36% |
 | Turns to recruit | 3 |  |
+
+### Weapons
+
+| | Primary | Secondary |
+|---|---|---|
+| Attack | 10 | 7 |
+| Charge bonus | 3 | 6 |
+| Type | missile · archery | melee · blade |
+| Damage | piercing | slashing |
+| Projectile | arrow | — |
+| Range | 170 | — |
+| Ammunition | 25 | — |
+| Attributes | — | — |
+| Min delay between blows | 25 | 25 |
+
+### Defence
+
+| | Primary | Secondary |
+|---|---|---|
+| Armour | 7 | — |
+| Defence skill | 15 | — |
+| Shield | 2 | — |
+| Material | leather | — |
+
+### Condition, terrain and upkeep
+
+| | |
+|---|---|
+| Hit points | 1 · mount 6 |
+| Bonus against mounts | elephant -1 |
+| Ground: scrub / sand / forest / snow | 0 / 0 / 0 / 0 |
+| Heat penalty | 0 |
+| Charge distance | 30 |
+| Fire delay | 0 |
+| Food consumed (low / high) | 60 / 300 |
+| Mass per man | 0.96 |
+| Formation: close / loose | 1.1 x 2.6 / 1.98 x 4.68 · 5 ranks · square |
 
 
 **In battle:** Very good stamina

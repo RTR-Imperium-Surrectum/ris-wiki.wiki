@@ -6,15 +6,15 @@
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building. The mod calls it "Etennian Hoplites"; this wiki prefixes "Mercenary" so the roster reads unambiguously.
 
-**Class:** light · **Category:** infantry
+**Class:** light · **Category:** infantry · **Men per unit:** 40
 
 ## Stats
 
 | | | Rank in roster |
 |---|---:|---|
+| Men per unit | 40 | `███·······` 27% |
 | Attack | 8 | `█·········` 11% |
 | Charge bonus | 20 | `███████···` 74% |
-| Weapon | axe | |
 | Armour | 9 | `█████·····` 51% |
 | Defence skill | 18 | `████······` 38% |
 | Shield | 5 | `██████····` 58% |
@@ -24,6 +24,39 @@
 | Recruitment cost | 2,493 dn | `███████···` 72% |
 | Upkeep per turn | 608 dn | `█████·····` 47% |
 | Turns to recruit | 2 |  |
+
+### Weapons
+
+| | Primary | Secondary |
+|---|---|---|
+| Attack | 8 | — |
+| Charge bonus | 20 | — |
+| Type | melee · blade | — |
+| Damage | slashing | — |
+| Attributes | ap | — |
+| Min delay between blows | 25 | — |
+
+### Defence
+
+| | Primary | Secondary |
+|---|---|---|
+| Armour | 9 | — |
+| Defence skill | 18 | — |
+| Shield | 5 | — |
+| Material | leather | — |
+
+### Condition, terrain and upkeep
+
+| | |
+|---|---|
+| Hit points | 1 · mount 5 |
+| Ground: scrub / sand / forest / snow | 0 / -1 / 0 / -1 |
+| Heat penalty | 1 |
+| Charge distance | 30 |
+| Fire delay | 0 |
+| Food consumed (low / high) | 60 / 300 |
+| Mass per man | 1.1 |
+| Formation: close / loose | 1 x 1.2 / 2 x 2.4 · 5 ranks · square |
 
 
 **In battle:** Can sap · Very good stamina

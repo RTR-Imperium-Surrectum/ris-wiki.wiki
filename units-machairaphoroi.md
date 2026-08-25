@@ -4,15 +4,15 @@
 
 <a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/machairaphoroi_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/machairaphoroi.png" alt="Ptolemaic Machairophoroi unit card" width="164" align="right"></a>
 
-**Class:** heavy · **Category:** infantry
+**Class:** heavy · **Category:** infantry · **Men per unit:** 60
 
 ## Stats
 
 | | | Rank in roster |
 |---|---:|---|
+| Men per unit | 60 | `█████████·` 89% |
 | Attack | 6 | `█·········` 5% |
 | Charge bonus | 5 | `███·······` 26% |
-| Weapon | sword | |
 | Armour | 11 | `███████···` 66% |
 | Defence skill | 17 | `████······` 35% |
 | Shield | 5 | `██████····` 58% |
@@ -22,6 +22,39 @@
 | Recruitment cost | 1,542 dn | `██········` 21% |
 | Upkeep per turn | 564 dn | `███·······` 32% |
 | Turns to recruit | 2 |  |
+
+### Weapons
+
+| | Primary | Secondary |
+|---|---|---|
+| Attack | 6 | — |
+| Charge bonus | 5 | — |
+| Type | melee · blade | — |
+| Damage | slashing | — |
+| Attributes | — | — |
+| Min delay between blows | 25 | — |
+
+### Defence
+
+| | Primary | Secondary |
+|---|---|---|
+| Armour | 11 | — |
+| Defence skill | 17 | — |
+| Shield | 5 | — |
+| Material | leather | — |
+
+### Condition, terrain and upkeep
+
+| | |
+|---|---|
+| Hit points | 1 · mount 5 |
+| Ground: scrub / sand / forest / snow | 0 / -1 / 0 / -1 |
+| Heat penalty | -1 |
+| Charge distance | 30 |
+| Fire delay | 0 |
+| Food consumed (low / high) | 60 / 300 |
+| Mass per man | 1.13 |
+| Formation: close / loose | 1 x 1.2 / 2 x 2.4 · 5 ranks · square |
 
 
 **In battle:** Can hide in long grass · Can sap · Very good stamina

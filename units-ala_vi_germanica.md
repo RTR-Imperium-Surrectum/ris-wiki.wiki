@@ -4,7 +4,7 @@
 
 <a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/ala_vi_germanica_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/ala_vi_germanica.png" alt="Ala I Batavorum Equitata unit card" width="164" align="right"></a>
 
-**Class:** missile · **Category:** cavalry · **Men per unit:** 30
+**Class:** missile · **Category:** cavalry
 
 ## Stats
 
@@ -12,17 +12,51 @@
 |---|---:|---|
 | Attack | 11 | `█████·····` 45% |
 | Charge bonus | 23 | `████████··` 79% |
-| Weapon | spear | |
 | Armour | 17 | `█████████·` 92% |
 | Defence skill | 13 | `█·········` 14% |
 | Shield | 5 | `██████····` 58% |
 | Morale | 11 | `████······` 40% |
 | Discipline | normal | |
 | Training | highly_trained | |
-| Men per unit | 30 | `█·········` 9% |
 | Recruitment cost | 3,118 dn | `█████████·` 88% |
 | Upkeep per turn | 1,255 dn | `██████████` 98% |
 | Turns to recruit | 16 |  |
+
+### Weapons
+
+| | Primary | Secondary |
+|---|---|---|
+| Attack | 11 | 9 |
+| Charge bonus | 23 | 30 |
+| Type | thrown · archery | melee · blade |
+| Damage | piercing | piercing |
+| Projectile | javelin | — |
+| Range | 50 | — |
+| Ammunition | 6 | — |
+| Attributes | thrown | — |
+| Min delay between blows | 25 | 25 |
+
+### Defence
+
+| | Primary | Secondary |
+|---|---|---|
+| Armour | 17 | — |
+| Defence skill | 13 | — |
+| Shield | 5 | — |
+| Material | metal | — |
+
+### Condition, terrain and upkeep
+
+| | |
+|---|---|
+| Hit points | 1 · mount 9 |
+| Mount | medium horse |
+| Ground: scrub / sand / forest / snow | -1 / -2 / -5 / -2 |
+| Heat penalty | 5 |
+| Charge distance | 40 |
+| Fire delay | 0 |
+| Food consumed (low / high) | 60 / 300 |
+| Formation: close / loose | 2 x 4.8 / 3.6 x 6.72 · 5 ranks · square |
 
 
 **In battle:** Can form Cantabrian circle · Very good stamina

@@ -6,15 +6,15 @@
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building. The mod calls it "Lydian Hippakontistai"; this wiki prefixes "Mercenary" so the roster reads unambiguously.
 
-**Class:** missile · **Category:** cavalry
+**Class:** missile · **Category:** cavalry · **Men per unit:** 30
 
 ## Stats
 
 | | | Rank in roster |
 |---|---:|---|
+| Men per unit | 30 | `█·········` 8% |
 | Attack | 9 | `█·········` 14% |
 | Charge bonus | 21 | `████████··` 76% |
-| Weapon | spear | |
 | Armour | 5 | `████······` 36% |
 | Defence skill | 13 | `█·········` 14% |
 | Shield | 1 | `███·······` 25% |
@@ -24,6 +24,43 @@
 | Recruitment cost | 2,356 dn | `███████···` 65% |
 | Upkeep per turn | 632 dn | `█████·····` 52% |
 | Turns to recruit | 2 |  |
+
+### Weapons
+
+| | Primary | Secondary |
+|---|---|---|
+| Attack | 9 | 9 |
+| Charge bonus | 21 | 22 |
+| Type | thrown · archery | melee · blade |
+| Damage | piercing | slashing |
+| Projectile | javelin | — |
+| Range | 60 | — |
+| Ammunition | 7 | — |
+| Attributes | thrown | — |
+| Min delay between blows | 25 | 25 |
+
+### Defence
+
+| | Primary | Secondary |
+|---|---|---|
+| Armour | 5 | — |
+| Defence skill | 13 | — |
+| Shield | 1 | — |
+| Material | flesh | — |
+
+### Condition, terrain and upkeep
+
+| | |
+|---|---|
+| Hit points | 1 · mount 8 |
+| Mount | light horse |
+| Ground: scrub / sand / forest / snow | 0 / 0 / -3 / 0 |
+| Heat penalty | 1 |
+| Charge distance | 40 |
+| Fire delay | 0 |
+| Food consumed (low / high) | 60 / 300 |
+| Mass per man | 2.91 |
+| Formation: close / loose | 2.2 x 5.2 / 3.96 x 7.28 · 5 ranks · square |
 
 
 **In battle:** Can form Cantabrian circle · Very good stamina

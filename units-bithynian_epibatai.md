@@ -4,15 +4,15 @@
 
 <a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/bithynian_epibatai_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/bithynian_epibatai.png" alt="Bithynian Epibatai unit card" width="164" align="right"></a>
 
-**Class:** missile · **Category:** infantry
+**Class:** missile · **Category:** infantry · **Men per unit:** 40
 
 ## Stats
 
 | | | Rank in roster |
 |---|---:|---|
+| Men per unit | 40 | `███·······` 27% |
 | Attack | 6 | `█·········` 5% |
 | Charge bonus | 10 | `████······` 36% |
-| Weapon | none | |
 | Armour | 9 | `█████·····` 51% |
 | Defence skill | 22 | `██████····` 59% |
 | Shield | 4 | `█████·····` 49% |
@@ -22,6 +22,44 @@
 | Recruitment cost | 1,932 dn | `█████·····` 48% |
 | Upkeep per turn | 707 dn | `███████···` 69% |
 | Turns to recruit | 2 |  |
+
+### Weapons
+
+> Its **secondary** attack is the stronger one — 10 against 6.
+
+| | Primary | Secondary |
+|---|---|---|
+| Attack | 6 | 10 |
+| Charge bonus | 10 | 11 |
+| Type | missile · archery | melee · blade |
+| Damage | blunt | piercing |
+| Projectile | stone | — |
+| Range | 130 | — |
+| Ammunition | 27 | — |
+| Attributes | — | — |
+| Min delay between blows | 25 | 25 |
+
+### Defence
+
+| | Primary | Secondary |
+|---|---|---|
+| Armour | 9 | — |
+| Defence skill | 22 | — |
+| Shield | 4 | — |
+| Material | metal | — |
+
+### Condition, terrain and upkeep
+
+| | |
+|---|---|
+| Hit points | 1 · mount 6 |
+| Ground: scrub / sand / forest / snow | 0 / -1 / 0 / -1 |
+| Heat penalty | 2 |
+| Charge distance | 30 |
+| Fire delay | 0 |
+| Food consumed (low / high) | 60 / 300 |
+| Mass per man | 1.13 |
+| Formation: close / loose | 1.2 x 1.4 / 2.4 x 2.8 · 5 ranks · square |
 
 
 **In battle:** Can sap · Very good stamina

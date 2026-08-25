@@ -4,7 +4,7 @@
 
 <a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/kushite_javelinmen_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/kushite_javelinmen.png" alt="Kushite Javelinmen unit card" width="164" align="right"></a>
 
-**Class:** missile · **Category:** infantry · **Men per unit:** 40
+**Class:** missile · **Category:** infantry
 
 ## Stats
 
@@ -12,17 +12,50 @@
 |---|---:|---|
 | Attack | 9 | `█·········` 14% |
 | Charge bonus | 1 | `█·········` 4% |
-| Weapon | spear | |
 | Armour | 1 | `█·········` 0% |
 | Defence skill | 11 | `█·········` 7% |
 | Shield | 0 | `█·········` 0% |
 | Morale | 4 | `█·········` 0% |
 | Discipline | low | |
 | Training | untrained | |
-| Men per unit | 40 | `████······` 36% |
 | Recruitment cost | 815 dn | `█·········` 2% |
 | Upkeep per turn | 298 dn | `█·········` 8% |
 | Turns to recruit | 2 |  |
+
+### Weapons
+
+| | Primary | Secondary |
+|---|---|---|
+| Attack | 9 | 4 |
+| Charge bonus | 1 | 9 |
+| Type | thrown · archery | melee · blade |
+| Damage | piercing | slashing |
+| Projectile | javelin | — |
+| Range | 60 | — |
+| Ammunition | 7 | — |
+| Attributes | thrown | ap |
+| Min delay between blows | 25 | 25 |
+
+### Defence
+
+| | Primary | Secondary |
+|---|---|---|
+| Armour | 1 | — |
+| Defence skill | 11 | — |
+| Shield | 0 | — |
+| Material | flesh | — |
+
+### Condition, terrain and upkeep
+
+| | |
+|---|---|
+| Hit points | 1 · mount 6 |
+| Ground: scrub / sand / forest / snow | 8 / 0 / 8 / 0 |
+| Heat penalty | -2 |
+| Charge distance | 30 |
+| Fire delay | 0 |
+| Food consumed (low / high) | 60 / 300 |
+| Formation: close / loose | 1.1 x 2.6 / 1.98 x 4.68 · 5 ranks · square |
 
 
 **In battle:** Very good stamina

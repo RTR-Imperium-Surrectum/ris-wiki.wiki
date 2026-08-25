@@ -4,15 +4,15 @@
 
 <a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/massaliote_epibatai_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/massaliote_epibatai.png" alt="Massaliote Epibatai unit card" width="164" align="right"></a>
 
-**Class:** missile · **Category:** infantry
+**Class:** missile · **Category:** infantry · **Men per unit:** 40
 
 ## Stats
 
 | | | Rank in roster |
 |---|---:|---|
+| Men per unit | 40 | `███·······` 27% |
 | Attack | 6 | `█·········` 5% |
 | Charge bonus | 10 | `████······` 36% |
-| Weapon | none | |
 | Armour | 10 | `██████····` 55% |
 | Defence skill | 21 | `█████·····` 54% |
 | Shield | 5 | `██████····` 58% |
@@ -22,6 +22,44 @@
 | Recruitment cost | 1,952 dn | `█████·····` 49% |
 | Upkeep per turn | 714 dn | `███████···` 70% |
 | Turns to recruit | 3 |  |
+
+### Weapons
+
+> Its **secondary** attack is the stronger one — 10 against 6.
+
+| | Primary | Secondary |
+|---|---|---|
+| Attack | 6 | 10 |
+| Charge bonus | 10 | 12 |
+| Type | missile · archery | melee · blade |
+| Damage | blunt | piercing |
+| Projectile | stone | — |
+| Range | 130 | — |
+| Ammunition | 27 | — |
+| Attributes | — | — |
+| Min delay between blows | 25 | 25 |
+
+### Defence
+
+| | Primary | Secondary |
+|---|---|---|
+| Armour | 10 | — |
+| Defence skill | 21 | — |
+| Shield | 5 | — |
+| Material | leather | — |
+
+### Condition, terrain and upkeep
+
+| | |
+|---|---|
+| Hit points | 1 · mount 6 |
+| Ground: scrub / sand / forest / snow | 0 / -1 / 0 / -1 |
+| Heat penalty | 1 |
+| Charge distance | 30 |
+| Fire delay | 0 |
+| Food consumed (low / high) | 60 / 300 |
+| Mass per man | 1.11 |
+| Formation: close / loose | 1.2 x 1.4 / 2.4 x 2.8 · 5 ranks · square |
 
 
 **In battle:** Can hide in long grass · Can sap · Very good stamina

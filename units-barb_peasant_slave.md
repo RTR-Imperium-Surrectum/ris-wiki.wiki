@@ -4,7 +4,7 @@
 
 <a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/barb_peasant_slave_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/barb_peasant_slave.png" alt="Mob unit card" width="164" align="right"></a>
 
-**Class:** light · **Category:** infantry · **Men per unit:** 60
+**Class:** light · **Category:** infantry
 
 ## Stats
 
@@ -12,17 +12,47 @@
 |---|---:|---|
 | Attack | 6 | `█·········` 5% |
 | Charge bonus | 1 | `█·········` 4% |
-| Weapon | knife | |
 | Armour | 1 | `█·········` 0% |
 | Defence skill | 5 | `█·········` 1% |
 | Shield | 0 | `█·········` 0% |
 | Morale | 2 | `█·········` 0% |
 | Discipline | low | |
 | Training | untrained | |
-| Men per unit | 60 | `████████··` 84% |
 | Recruitment cost | 460,331 dn | `██████████` 100% |
 | Upkeep per turn | 0 dn | `█·········` 0% |
 | Turns to recruit | 16 |  |
+
+### Weapons
+
+| | Primary | Secondary |
+|---|---|---|
+| Attack | 6 | — |
+| Charge bonus | 1 | — |
+| Type | melee · simple | — |
+| Damage | piercing | — |
+| Attributes | — | — |
+| Min delay between blows | 25 | — |
+
+### Defence
+
+| | Primary | Secondary |
+|---|---|---|
+| Armour | 1 | — |
+| Defence skill | 5 | — |
+| Shield | 0 | — |
+| Material | flesh | — |
+
+### Condition, terrain and upkeep
+
+| | |
+|---|---|
+| Hit points | 1 · mount 5 |
+| Ground: scrub / sand / forest / snow | 0 / 0 / 0 / 0 |
+| Heat penalty | 0 |
+| Charge distance | 30 |
+| Fire delay | 0 |
+| Food consumed (low / high) | 60 / 300 |
+| Formation: close / loose | 1.2 x 1.4 / 2.4 x 2.8 · 5 ranks · square |
 
 
 **In battle:** Good stamina

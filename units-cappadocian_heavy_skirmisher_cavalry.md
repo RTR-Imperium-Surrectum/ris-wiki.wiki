@@ -4,15 +4,15 @@
 
 <a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/cappadocian_heavy_skirmisher_cavalry_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/cappadocian_heavy_skirmisher_cavalry.png" alt="Cappadocian Heavy Skirmisher Cavalry unit card" width="164" align="right"></a>
 
-**Class:** missile · **Category:** cavalry
+**Class:** missile · **Category:** cavalry · **Men per unit:** 30
 
 ## Stats
 
 | | | Rank in roster |
 |---|---:|---|
+| Men per unit | 30 | `█·········` 8% |
 | Attack | 11 | `█████·····` 45% |
 | Charge bonus | 22 | `████████··` 77% |
-| Weapon | spear | |
 | Armour | 7 | `████······` 42% |
 | Defence skill | 14 | `██········` 18% |
 | Shield | 4 | `█████·····` 49% |
@@ -22,6 +22,43 @@
 | Recruitment cost | 1,767 dn | `████······` 37% |
 | Upkeep per turn | 711 dn | `███████···` 69% |
 | Turns to recruit | 3 |  |
+
+### Weapons
+
+| | Primary | Secondary |
+|---|---|---|
+| Attack | 11 | 8 |
+| Charge bonus | 22 | 28 |
+| Type | thrown · archery | melee · blade |
+| Damage | piercing | piercing |
+| Projectile | javelin | — |
+| Range | 50 | — |
+| Ammunition | 6 | — |
+| Attributes | thrown | — |
+| Min delay between blows | 25 | 25 |
+
+### Defence
+
+| | Primary | Secondary |
+|---|---|---|
+| Armour | 7 | — |
+| Defence skill | 14 | — |
+| Shield | 4 | — |
+| Material | leather | — |
+
+### Condition, terrain and upkeep
+
+| | |
+|---|---|
+| Hit points | 1 · mount 9 |
+| Mount | medium horse |
+| Ground: scrub / sand / forest / snow | -1 / -1 / -5 / -1 |
+| Heat penalty | 1 |
+| Charge distance | 40 |
+| Fire delay | 0 |
+| Food consumed (low / high) | 60 / 300 |
+| Mass per man | 2.99 |
+| Formation: close / loose | 2.2 x 5.2 / 3.96 x 7.28 · 5 ranks · square |
 
 
 **In battle:** Can form Cantabrian circle · Very good stamina

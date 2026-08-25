@@ -4,7 +4,7 @@
 
 <a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/warband_angon_sword_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/warband_angon_sword.png" alt="Warband (Angons and Swords) unit card" width="164" align="right"></a>
 
-**Class:** heavy · **Category:** infantry · **Men per unit:** 40
+**Class:** heavy · **Category:** infantry
 
 ## Stats
 
@@ -12,17 +12,50 @@
 |---|---:|---|
 | Attack | 18 | `█████████·` 91% |
 | Charge bonus | 15 | `██████····` 64% |
-| Weapon | spear | |
 | Armour | 12 | `███████···` 71% |
 | Defence skill | 26 | `████████··` 78% |
 | Shield | 5 | `██████····` 58% |
 | Morale | 14 | `████████··` 79% |
 | Discipline | normal | |
 | Training | trained | |
-| Men per unit | 40 | `████······` 36% |
 | Recruitment cost | 2,307 dn | `██████····` 63% |
 | Upkeep per turn | 844 dn | `████████··` 83% |
 | Turns to recruit | 3 |  |
+
+### Weapons
+
+| | Primary | Secondary |
+|---|---|---|
+| Attack | 18 | 17 |
+| Charge bonus | 15 | 22 |
+| Type | thrown · blade | melee · blade |
+| Damage | piercing | slashing |
+| Projectile | pilum_imperial | — |
+| Range | 40 | — |
+| Ammunition | 1 | — |
+| Attributes | ap · prec · thrown | — |
+| Min delay between blows | 25 | 25 |
+
+### Defence
+
+| | Primary | Secondary |
+|---|---|---|
+| Armour | 12 | — |
+| Defence skill | 26 | — |
+| Shield | 5 | — |
+| Material | metal | — |
+
+### Condition, terrain and upkeep
+
+| | |
+|---|---|
+| Hit points | 1 · mount 6 |
+| Ground: scrub / sand / forest / snow | 0 / -2 / 0 / -2 |
+| Heat penalty | 4 |
+| Charge distance | 30 |
+| Fire delay | 0 |
+| Food consumed (low / high) | 60 / 300 |
+| Formation: close / loose | 0.8 x 1 / 1.6 x 2 · 5 ranks · square |
 
 
 **In battle:** Can sap · Very good stamina

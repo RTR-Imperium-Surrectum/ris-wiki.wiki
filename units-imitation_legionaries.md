@@ -4,15 +4,15 @@
 
 <a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/imitation_legionaries_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/imitation_legionaries.png" alt="Pontic Imitation Legionaries unit card" width="164" align="right"></a>
 
-**Class:** heavy · **Category:** infantry
+**Class:** heavy · **Category:** infantry · **Men per unit:** 40
 
 ## Stats
 
 | | | Rank in roster |
 |---|---:|---|
+| Men per unit | 40 | `███·······` 27% |
 | Attack | 15 | `████████··` 84% |
 | Charge bonus | 12 | `████······` 43% |
-| Weapon | spear | |
 | Armour | 14 | `████████··` 81% |
 | Defence skill | 24 | `███████···` 70% |
 | Shield | 7 | `█████████·` 92% |
@@ -22,6 +22,42 @@
 | Recruitment cost | 2,157 dn | `██████····` 56% |
 | Upkeep per turn | 789 dn | `████████··` 77% |
 | Turns to recruit | 4 |  |
+
+### Weapons
+
+| | Primary | Secondary |
+|---|---|---|
+| Attack | 15 | 11 |
+| Charge bonus | 12 | 13 |
+| Type | thrown · blade | melee · blade |
+| Damage | piercing | piercing |
+| Projectile | javelin | — |
+| Range | 50 | — |
+| Ammunition | 2 | — |
+| Attributes | prec | — |
+| Min delay between blows | 25 | 25 |
+
+### Defence
+
+| | Primary | Secondary |
+|---|---|---|
+| Armour | 14 | — |
+| Defence skill | 24 | — |
+| Shield | 7 | — |
+| Material | metal | — |
+
+### Condition, terrain and upkeep
+
+| | |
+|---|---|
+| Hit points | 1 · mount 6 |
+| Ground: scrub / sand / forest / snow | 0 / -2 / 0 / -2 |
+| Heat penalty | 4 |
+| Charge distance | 30 |
+| Fire delay | 0 |
+| Food consumed (low / high) | 60 / 300 |
+| Mass per man | 1.35 |
+| Formation: close / loose | 1 x 1.2 / 2 x 2.4 · 5 ranks · square |
 
 
 **In battle:** Can sap · Very good stamina

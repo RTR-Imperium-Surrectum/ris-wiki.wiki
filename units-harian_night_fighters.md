@@ -4,7 +4,7 @@
 
 <a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/harian_night_fighters_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/harian_night_fighters.png" alt="Harian Night Fighters unit card" width="164" align="right"></a>
 
-**Class:** light · **Category:** infantry · **Men per unit:** 40
+**Class:** light · **Category:** infantry
 
 ## Stats
 
@@ -12,17 +12,50 @@
 |---|---:|---|
 | Attack | 14 | `███████···` 73% |
 | Charge bonus | 10 | `████······` 36% |
-| Weapon | spear | |
 | Armour | 1 | `█·········` 0% |
 | Defence skill | 23 | `███████···` 66% |
 | Shield | 5 | `██████····` 58% |
 | Morale | 11 | `████······` 40% |
 | Discipline | normal | |
 | Training | untrained | |
-| Men per unit | 40 | `████······` 36% |
 | Recruitment cost | 1,629 dn | `███·······` 28% |
 | Upkeep per turn | 596 dn | `████······` 42% |
 | Turns to recruit | 3 |  |
+
+### Weapons
+
+| | Primary | Secondary |
+|---|---|---|
+| Attack | 14 | 12 |
+| Charge bonus | 10 | 10 |
+| Type | thrown · blade | melee · blade |
+| Damage | piercing | piercing |
+| Projectile | javelin | — |
+| Range | 50 | — |
+| Ammunition | 3 | — |
+| Attributes | thrown | — |
+| Min delay between blows | 25 | 25 |
+
+### Defence
+
+| | Primary | Secondary |
+|---|---|---|
+| Armour | 1 | — |
+| Defence skill | 23 | — |
+| Shield | 5 | — |
+| Material | flesh | — |
+
+### Condition, terrain and upkeep
+
+| | |
+|---|---|
+| Hit points | 1 · mount 6 |
+| Ground: scrub / sand / forest / snow | 0 / 0 / 0 / 0 |
+| Heat penalty | 0 |
+| Charge distance | 30 |
+| Fire delay | 0 |
+| Food consumed (low / high) | 60 / 300 |
+| Formation: close / loose | 1.2 x 1.4 / 2.4 x 2.8 · 5 ranks · square |
 
 
 **In battle:** Can sap · Frighten nearby enemy infantry · Very good stamina

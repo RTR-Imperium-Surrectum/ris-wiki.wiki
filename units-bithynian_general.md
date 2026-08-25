@@ -4,15 +4,15 @@
 
 <a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/bithynian_general_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/bithynian_general.png" alt="Bithynian General's Bodyguard unit card" width="164" align="right"></a>
 
-**Class:** heavy · **Category:** cavalry
+**Class:** heavy · **Category:** cavalry · **Men per unit:** 6
 
 ## Stats
 
 | | | Rank in roster |
 |---|---:|---|
+| Men per unit | 6 | `█·········` 0% |
 | Attack | 12 | `██████····` 55% |
 | Charge bonus | 29 | `█████████·` 88% |
-| Weapon | spear | |
 | Armour | 12 | `███████···` 71% |
 | Defence skill | 18 | `████······` 38% |
 | Shield | 5 | `██████····` 58% |
@@ -22,6 +22,40 @@
 | Recruitment cost | 4,419 dn | `█████████·` 94% |
 | Upkeep per turn | 67 dn | `█·········` 1% |
 | Turns to recruit | 4 |  |
+
+### Weapons
+
+| | Primary | Secondary |
+|---|---|---|
+| Attack | 12 | — |
+| Charge bonus | 29 | — |
+| Type | melee · blade | — |
+| Damage | piercing | — |
+| Attributes | — | — |
+| Min delay between blows | 25 | — |
+
+### Defence
+
+| | Primary | Secondary |
+|---|---|---|
+| Armour | 12 | — |
+| Defence skill | 18 | — |
+| Shield | 5 | — |
+| Material | leather | — |
+
+### Condition, terrain and upkeep
+
+| | |
+|---|---|
+| Hit points | 1 · mount 13 |
+| Mount | heavy horse |
+| Ground: scrub / sand / forest / snow | -3 / -1 / -8 / -1 |
+| Heat penalty | 2 |
+| Charge distance | 40 |
+| Fire delay | 0 |
+| Food consumed (low / high) | 60 / 300 |
+| Mass per man | 3.17 |
+| Formation: close / loose | 2 x 4.8 / 3 x 7.2 · 5 ranks · square |
 
 
 **In battle:** A unit suitable for a general · Good stamina · Powerful charge

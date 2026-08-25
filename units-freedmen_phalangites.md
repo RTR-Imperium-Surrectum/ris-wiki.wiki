@@ -4,15 +4,15 @@
 
 <a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/freedmen_phalangites_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/freedmen_phalangites.png" alt="Freedmen Phalangites unit card" width="164" align="right"></a>
 
-**Class:** spearmen · **Category:** infantry
+**Class:** spearmen · **Category:** infantry · **Men per unit:** 60
 
 ## Stats
 
 | | | Rank in roster |
 |---|---:|---|
+| Men per unit | 60 | `█████████·` 89% |
 | Attack | 18 | `█████████·` 91% |
 | Charge bonus | 0 | `█·········` 0% |
-| Weapon | spear | |
 | Armour | 6 | `████······` 39% |
 | Defence skill | 10 | `█·········` 5% |
 | Shield | 3 | `████······` 37% |
@@ -22,6 +22,39 @@
 | Recruitment cost | 1,479 dn | `██········` 16% |
 | Upkeep per turn | 541 dn | `███·······` 25% |
 | Turns to recruit | 2 |  |
+
+### Weapons
+
+| | Primary | Secondary |
+|---|---|---|
+| Attack | 18 | 3 |
+| Charge bonus | 0 | 0 |
+| Type | melee · blade | melee · simple |
+| Damage | piercing | piercing |
+| Attributes | spear · spear_bonus_8 · long_pike | — |
+| Min delay between blows | 25 | 25 |
+
+### Defence
+
+| | Primary | Secondary |
+|---|---|---|
+| Armour | 6 | — |
+| Defence skill | 10 | — |
+| Shield | 3 | — |
+| Material | flesh | — |
+
+### Condition, terrain and upkeep
+
+| | |
+|---|---|
+| Hit points | 1 · mount 5 |
+| Ground: scrub / sand / forest / snow | -4 / 0 / -6 / 0 |
+| Heat penalty | 0 |
+| Charge distance | 0 |
+| Fire delay | 0 |
+| Food consumed (low / high) | 60 / 300 |
+| Mass per man | 0.96 |
+| Formation: close / loose | 1 x 1 / 2 x 2.4 · 5 ranks · square |
 
 
 **In battle:** Good stamina

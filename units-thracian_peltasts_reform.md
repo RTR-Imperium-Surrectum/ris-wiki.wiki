@@ -4,15 +4,15 @@
 
 <a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/thracian_peltasts_reform_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/thracian_peltasts_reform.png" alt="Thracian Peltasts (Reform) unit card" width="164" align="right"></a>
 
-**Class:** missile · **Category:** infantry
+**Class:** missile · **Category:** infantry · **Men per unit:** 40
 
 ## Stats
 
 | | | Rank in roster |
 |---|---:|---|
+| Men per unit | 40 | `███·······` 27% |
 | Attack | 12 | `██████····` 55% |
 | Charge bonus | 4 | `██········` 21% |
-| Weapon | spear | |
 | Armour | 2 | `█·········` 13% |
 | Defence skill | 14 | `██········` 18% |
 | Shield | 3 | `████······` 37% |
@@ -22,6 +22,42 @@
 | Recruitment cost | 1,186 dn | `█·········` 7% |
 | Upkeep per turn | 434 dn | `██········` 16% |
 | Turns to recruit | 3 |  |
+
+### Weapons
+
+| | Primary | Secondary |
+|---|---|---|
+| Attack | 12 | 8 |
+| Charge bonus | 4 | 6 |
+| Type | thrown · archery | melee · blade |
+| Damage | piercing | slashing |
+| Projectile | javelin | — |
+| Range | 60 | — |
+| Ammunition | 7 | — |
+| Attributes | thrown | — |
+| Min delay between blows | 25 | 25 |
+
+### Defence
+
+| | Primary | Secondary |
+|---|---|---|
+| Armour | 2 | — |
+| Defence skill | 14 | — |
+| Shield | 3 | — |
+| Material | flesh | — |
+
+### Condition, terrain and upkeep
+
+| | |
+|---|---|
+| Hit points | 1 · mount 6 |
+| Ground: scrub / sand / forest / snow | 8 / 0 / 8 / 0 |
+| Heat penalty | 0 |
+| Charge distance | 30 |
+| Fire delay | 0 |
+| Food consumed (low / high) | 60 / 300 |
+| Mass per man | 0.88 |
+| Formation: close / loose | 1.2 x 2.8 / 2.16 x 5.04 · 5 ranks · square |
 
 
 **In battle:** Can hide in long grass · Very good stamina

@@ -4,15 +4,15 @@
 
 <a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/thracian_infantry_guard_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/thracian_infantry_guard.png" alt="Thracian Infantry Guard unit card" width="164" align="right"></a>
 
-**Class:** light · **Category:** infantry
+**Class:** light · **Category:** infantry · **Men per unit:** 40
 
 ## Stats
 
 | | | Rank in roster |
 |---|---:|---|
+| Men per unit | 40 | `███·······` 27% |
 | Attack | 17 | `█████████·` 90% |
 | Charge bonus | 38 | `██████████` 98% |
-| Weapon | sword | |
 | Armour | 12 | `███████···` 71% |
 | Defence skill | 16 | `███·······` 28% |
 | Shield | 2 | `███·······` 26% |
@@ -22,6 +22,40 @@
 | Recruitment cost | 2,079 dn | `█████·····` 54% |
 | Upkeep per turn | 761 dn | `████████··` 75% |
 | Turns to recruit | 3 |  |
+
+### Weapons
+
+| | Primary | Secondary |
+|---|---|---|
+| Attack | 17 | — |
+| Charge bonus | 38 | — |
+| Type | melee · blade | — |
+| Damage | slashing | — |
+| Attributes | ap | — |
+| Min delay between blows | 25 | — |
+
+### Defence
+
+| | Primary | Secondary |
+|---|---|---|
+| Armour | 12 | — |
+| Defence skill | 16 | — |
+| Shield | 2 | — |
+| Material | leather | — |
+
+### Condition, terrain and upkeep
+
+| | |
+|---|---|
+| Hit points | 1 · mount 5 |
+| Bonus against mounts | horse +2, camel +2 |
+| Ground: scrub / sand / forest / snow | 0 / -1 / -2 / -1 |
+| Heat penalty | 1 |
+| Charge distance | 30 |
+| Fire delay | 0 |
+| Food consumed (low / high) | 60 / 300 |
+| Mass per man | 1.14 |
+| Formation: close / loose | 1 x 1.2 / 2 x 2.4 · 5 ranks · square |
 
 
 **In battle:** Can hide in long grass · Can sap · Frighten nearby enemy infantry · Warcry improves attack · Very good stamina

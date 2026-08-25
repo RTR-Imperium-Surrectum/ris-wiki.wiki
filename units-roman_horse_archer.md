@@ -4,7 +4,7 @@
 
 <a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/roman_horse_archer_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/roman_horse_archer.png" alt="Ala Gallorum et Thracum Antiana Sagittariorum unit card" width="164" align="right"></a>
 
-**Class:** missile · **Category:** cavalry · **Men per unit:** 30
+**Class:** missile · **Category:** cavalry
 
 ## Stats
 
@@ -12,17 +12,52 @@
 |---|---:|---|
 | Attack | 10 | `███·······` 28% |
 | Charge bonus | 20 | `███████···` 74% |
-| Weapon | none | |
 | Armour | 15 | `████████··` 84% |
 | Defence skill | 14 | `██········` 18% |
 | Shield | 0 | `█·········` 0% |
 | Morale | 10 | `███·······` 30% |
 | Discipline | normal | |
 | Training | highly_trained | |
-| Men per unit | 30 | `█·········` 9% |
 | Recruitment cost | 2,964 dn | `█████████·` 85% |
 | Upkeep per turn | 1,193 dn | `██████████` 96% |
 | Turns to recruit | 3 |  |
+
+### Weapons
+
+| | Primary | Secondary |
+|---|---|---|
+| Attack | 10 | 8 |
+| Charge bonus | 20 | 24 |
+| Type | missile · archery | melee · blade |
+| Damage | piercing | piercing |
+| Projectile | arrow | — |
+| Range | 170 | — |
+| Ammunition | 25 | — |
+| Attributes | — | — |
+| Min delay between blows | 25 | 25 |
+
+### Defence
+
+| | Primary | Secondary |
+|---|---|---|
+| Armour | 15 | — |
+| Defence skill | 14 | — |
+| Shield | 0 | — |
+| Material | metal | — |
+
+### Condition, terrain and upkeep
+
+| | |
+|---|---|
+| Hit points | 1 · mount 11 |
+| Mount | medium horse |
+| Bonus against mounts | elephant -1 |
+| Ground: scrub / sand / forest / snow | -2 / -1 / -5 / -1 |
+| Heat penalty | 5 |
+| Charge distance | 40 |
+| Fire delay | 0 |
+| Food consumed (low / high) | 60 / 300 |
+| Formation: close / loose | 2.2 x 5.2 / 3.96 x 7.28 · 5 ranks · square |
 
 
 **In battle:** Very good stamina

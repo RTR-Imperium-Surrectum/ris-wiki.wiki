@@ -4,7 +4,7 @@
 
 <a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/armenian_cavalry_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/armenian_cavalry.png" alt="Armenian Cavalry unit card" width="164" align="right"></a>
 
-**Class:** light · **Category:** cavalry · **Men per unit:** 32
+**Class:** light · **Category:** cavalry
 
 ## Stats
 
@@ -12,17 +12,48 @@
 |---|---:|---|
 | Attack | 11 | `█████·····` 45% |
 | Charge bonus | 28 | `█████████·` 86% |
-| Weapon | spear | |
 | Armour | 2 | `█·········` 13% |
 | Defence skill | 20 | `█████·····` 48% |
 | Shield | 3 | `████······` 37% |
 | Morale | 11 | `████······` 40% |
 | Discipline | normal | |
 | Training | trained | |
-| Men per unit | 32 | `██········` 18% |
 | Recruitment cost | 1,956 dn | `█████·····` 49% |
 | Upkeep per turn | 787 dn | `████████··` 77% |
 | Turns to recruit | 3 |  |
+
+### Weapons
+
+| | Primary | Secondary |
+|---|---|---|
+| Attack | 11 | 10 |
+| Charge bonus | 28 | 28 |
+| Type | melee · blade | melee · blade |
+| Damage | piercing | slashing |
+| Attributes | — | ap |
+| Min delay between blows | 25 | 25 |
+
+### Defence
+
+| | Primary | Secondary |
+|---|---|---|
+| Armour | 2 | — |
+| Defence skill | 20 | — |
+| Shield | 3 | — |
+| Material | flesh | — |
+
+### Condition, terrain and upkeep
+
+| | |
+|---|---|
+| Hit points | 1 · mount 9 |
+| Mount | medium horse |
+| Ground: scrub / sand / forest / snow | -2 / 0 / -7 / 0 |
+| Heat penalty | -2 |
+| Charge distance | 40 |
+| Fire delay | 0 |
+| Food consumed (low / high) | 60 / 300 |
+| Formation: close / loose | 2 x 4.8 / 3 x 7.2 · 5 ranks · square |
 
 
 **In battle:** Good stamina

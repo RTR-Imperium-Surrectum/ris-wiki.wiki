@@ -6,7 +6,7 @@
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building. The mod already names it as one.
 
-**Class:** spearmen · **Category:** infantry · **Men per unit:** 60
+**Class:** spearmen · **Category:** infantry
 
 ## Stats
 
@@ -14,17 +14,47 @@
 |---|---:|---|
 | Attack | 5 | `█·········` 0% |
 | Charge bonus | 3 | `██········` 16% |
-| Weapon | spear | |
 | Armour | 1 | `█·········` 0% |
 | Defence skill | 22 | `██████····` 59% |
 | Shield | 3 | `████······` 37% |
 | Morale | 7 | `█·········` 11% |
 | Discipline | impetuous | |
 | Training | untrained | |
-| Men per unit | 60 | `████████··` 84% |
 | Recruitment cost | 2,217 dn | `██████····` 58% |
 | Upkeep per turn | 541 dn | `███·······` 25% |
 | Turns to recruit | 2 |  |
+
+### Weapons
+
+| | Primary | Secondary |
+|---|---|---|
+| Attack | 5 | — |
+| Charge bonus | 3 | — |
+| Type | melee · blade | — |
+| Damage | piercing | — |
+| Attributes | light_spear · spear_bonus_8 | — |
+| Min delay between blows | 25 | — |
+
+### Defence
+
+| | Primary | Secondary |
+|---|---|---|
+| Armour | 1 | — |
+| Defence skill | 22 | — |
+| Shield | 3 | — |
+| Material | flesh | — |
+
+### Condition, terrain and upkeep
+
+| | |
+|---|---|
+| Hit points | 1 · mount 5 |
+| Ground: scrub / sand / forest / snow | -2 / 0 / -4 / 0 |
+| Heat penalty | -2 |
+| Charge distance | 30 |
+| Fire delay | 0 |
+| Food consumed (low / high) | 60 / 300 |
+| Formation: close / loose | 1 x 1.2 / 2 x 2.4 · 5 ranks · square |
 
 
 **In battle:** Can hide in long grass · Good stamina

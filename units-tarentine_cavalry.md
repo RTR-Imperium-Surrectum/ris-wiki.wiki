@@ -4,15 +4,15 @@
 
 <a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/tarentine_cavalry_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/tarentine_cavalry.png" alt="Tarantine Cavalry unit card" width="164" align="right"></a>
 
-**Class:** heavy · **Category:** cavalry
+**Class:** heavy · **Category:** cavalry · **Men per unit:** 30
 
 ## Stats
 
 | | | Rank in roster |
 |---|---:|---|
+| Men per unit | 30 | `█·········` 8% |
 | Attack | 10 | `███·······` 28% |
 | Charge bonus | 23 | `████████··` 79% |
-| Weapon | spear | |
 | Armour | 9 | `█████·····` 51% |
 | Defence skill | 16 | `███·······` 28% |
 | Shield | 3 | `████······` 37% |
@@ -22,6 +22,45 @@
 | Recruitment cost | 1,958 dn | `█████·····` 49% |
 | Upkeep per turn | 788 dn | `████████··` 77% |
 | Turns to recruit | 2 |  |
+
+### Weapons
+
+> Its **secondary** attack is the stronger one — 11 against 10.
+
+| | Primary | Secondary |
+|---|---|---|
+| Attack | 10 | 11 |
+| Charge bonus | 23 | 25 |
+| Type | thrown · archery | melee · blade |
+| Damage | piercing | slashing |
+| Projectile | javelin | — |
+| Range | 60 | — |
+| Ammunition | 7 | — |
+| Attributes | thrown | — |
+| Min delay between blows | 25 | 25 |
+
+### Defence
+
+| | Primary | Secondary |
+|---|---|---|
+| Armour | 9 | — |
+| Defence skill | 16 | — |
+| Shield | 3 | — |
+| Material | leather | — |
+
+### Condition, terrain and upkeep
+
+| | |
+|---|---|
+| Hit points | 1 · mount 6 |
+| Mount | light horse |
+| Ground: scrub / sand / forest / snow | 0 / -1 / -3 / -1 |
+| Heat penalty | 2 |
+| Charge distance | 40 |
+| Fire delay | 0 |
+| Food consumed (low / high) | 60 / 300 |
+| Mass per man | 3.06 |
+| Formation: close / loose | 2.2 x 5.2 / 3.3 x 7.8 · 5 ranks · square |
 
 
 **In battle:** Very good stamina

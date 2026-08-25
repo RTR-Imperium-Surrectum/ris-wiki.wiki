@@ -4,15 +4,15 @@
 
 <a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/caetrati_swordsmen_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/caetrati_swordsmen.png" alt="Caetrati Infantry unit card" width="164" align="right"></a>
 
-**Class:** light · **Category:** infantry
+**Class:** light · **Category:** infantry · **Men per unit:** 40
 
 ## Stats
 
 | | | Rank in roster |
 |---|---:|---|
+| Men per unit | 40 | `███·······` 27% |
 | Attack | 17 | `█████████·` 90% |
 | Charge bonus | 16 | `███████···` 69% |
-| Weapon | spear | |
 | Armour | 5 | `████······` 36% |
 | Defence skill | 22 | `██████····` 59% |
 | Shield | 1 | `███·······` 25% |
@@ -22,6 +22,42 @@
 | Recruitment cost | 1,552 dn | `██········` 22% |
 | Upkeep per turn | 568 dn | `███·······` 33% |
 | Turns to recruit | 2 |  |
+
+### Weapons
+
+| | Primary | Secondary |
+|---|---|---|
+| Attack | 17 | 13 |
+| Charge bonus | 16 | 19 |
+| Type | thrown · blade | melee · blade |
+| Damage | piercing | slashing |
+| Projectile | soliferum | — |
+| Range | 40 | — |
+| Ammunition | 1 | — |
+| Attributes | ap · prec · thrown | — |
+| Min delay between blows | 25 | 25 |
+
+### Defence
+
+| | Primary | Secondary |
+|---|---|---|
+| Armour | 5 | — |
+| Defence skill | 22 | — |
+| Shield | 1 | — |
+| Material | metal | — |
+
+### Condition, terrain and upkeep
+
+| | |
+|---|---|
+| Hit points | 1 · mount 7 |
+| Ground: scrub / sand / forest / snow | 0 / 0 / 0 / 0 |
+| Heat penalty | 0 |
+| Charge distance | 30 |
+| Fire delay | 0 |
+| Food consumed (low / high) | 60 / 300 |
+| Mass per man | 0.94 |
+| Formation: close / loose | 1.1 x 1.3 / 2.2 x 2.6 · 5 ranks · square |
 
 
 **In battle:** Can hide in long grass · Can sap · Very good stamina

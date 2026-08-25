@@ -4,7 +4,7 @@
 
 <a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/getic_noble_cavalry_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/getic_noble_cavalry.png" alt="Getic Noble Cavalry unit card" width="164" align="right"></a>
 
-**Class:** heavy · **Category:** cavalry · **Men per unit:** 30
+**Class:** heavy · **Category:** cavalry
 
 ## Stats
 
@@ -12,17 +12,50 @@
 |---|---:|---|
 | Attack | 12 | `██████····` 55% |
 | Charge bonus | 34 | `██████████` 96% |
-| Weapon | spear | |
 | Armour | 22 | `██████████` 99% |
 | Defence skill | 19 | `█████·····` 45% |
 | Shield | 0 | `█·········` 0% |
 | Morale | 12 | `██████····` 58% |
 | Discipline | normal | |
 | Training | trained | |
-| Men per unit | 30 | `█·········` 9% |
 | Recruitment cost | 2,595 dn | `████████··` 75% |
 | Upkeep per turn | 1,045 dn | `█████████·` 92% |
 | Turns to recruit | 4 |  |
+
+### Weapons
+
+> Its **secondary** attack is the stronger one — 14 against 12.
+
+| | Primary | Secondary |
+|---|---|---|
+| Attack | 12 | 14 |
+| Charge bonus | 34 | 28 |
+| Type | melee · blade | melee · blade |
+| Damage | piercing | slashing |
+| Attributes | — | — |
+| Min delay between blows | 25 | 25 |
+
+### Defence
+
+| | Primary | Secondary |
+|---|---|---|
+| Armour | 22 | — |
+| Defence skill | 19 | — |
+| Shield | 0 | — |
+| Material | leather | — |
+
+### Condition, terrain and upkeep
+
+| | |
+|---|---|
+| Hit points | 1 · mount 8 |
+| Mount | half armoured horse |
+| Ground: scrub / sand / forest / snow | -4 / -2 / -8 / -2 |
+| Heat penalty | 5 |
+| Charge distance | 40 |
+| Fire delay | 0 |
+| Food consumed (low / high) | 60 / 300 |
+| Formation: close / loose | 2 x 4.8 / 3 x 7.2 · 5 ranks · square |
 
 
 **In battle:** Very good stamina

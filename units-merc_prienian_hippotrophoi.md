@@ -6,15 +6,15 @@
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building. The mod calls it "Prienian Hippotrophoi"; this wiki prefixes "Mercenary" so the roster reads unambiguously.
 
-**Class:** heavy · **Category:** cavalry
+**Class:** heavy · **Category:** cavalry · **Men per unit:** 30
 
 ## Stats
 
 | | | Rank in roster |
 |---|---:|---|
+| Men per unit | 30 | `█·········` 8% |
 | Attack | 12 | `██████····` 55% |
 | Charge bonus | 29 | `█████████·` 88% |
-| Weapon | spear | |
 | Armour | 14 | `████████··` 81% |
 | Defence skill | 19 | `█████·····` 45% |
 | Shield | 0 | `█·········` 0% |
@@ -24,6 +24,40 @@
 | Recruitment cost | 3,681 dn | `█████████·` 91% |
 | Upkeep per turn | 988 dn | `█████████·` 89% |
 | Turns to recruit | 4 |  |
+
+### Weapons
+
+| | Primary | Secondary |
+|---|---|---|
+| Attack | 12 | 12 |
+| Charge bonus | 29 | 26 |
+| Type | melee · blade | melee · blade |
+| Damage | piercing | slashing |
+| Attributes | — | — |
+| Min delay between blows | 25 | 25 |
+
+### Defence
+
+| | Primary | Secondary |
+|---|---|---|
+| Armour | 14 | — |
+| Defence skill | 19 | — |
+| Shield | 0 | — |
+| Material | metal | — |
+
+### Condition, terrain and upkeep
+
+| | |
+|---|---|
+| Hit points | 1 · mount 8 |
+| Mount | heavy horse |
+| Ground: scrub / sand / forest / snow | -4 / -1 / -8 / -1 |
+| Heat penalty | 4 |
+| Charge distance | 40 |
+| Fire delay | 0 |
+| Food consumed (low / high) | 60 / 300 |
+| Mass per man | 3.14 |
+| Formation: close / loose | 2 x 4.8 / 3 x 7.2 · 5 ranks · square |
 
 
 **In battle:** Good stamina

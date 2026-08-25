@@ -4,7 +4,7 @@
 
 <a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/saka_horse_archers_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/saka_horse_archers.png" alt="Saka Horse Archers unit card" width="164" align="right"></a>
 
-**Class:** missile · **Category:** cavalry · **Men per unit:** 32
+**Class:** missile · **Category:** cavalry
 
 ## Stats
 
@@ -12,17 +12,54 @@
 |---|---:|---|
 | Attack | 10 | `███·······` 28% |
 | Charge bonus | 15 | `██████····` 64% |
-| Weapon | none | |
 | Armour | 3 | `██········` 22% |
 | Defence skill | 13 | `█·········` 14% |
 | Shield | 0 | `█·········` 0% |
 | Morale | 9 | `███·······` 27% |
 | Discipline | normal | |
 | Training | trained | |
-| Men per unit | 32 | `██········` 18% |
 | Recruitment cost | 1,832 dn | `████······` 43% |
 | Upkeep per turn | 738 dn | `███████···` 73% |
 | Turns to recruit | 2 |  |
+
+### Weapons
+
+> Its **secondary** attack is the stronger one — 11 against 10.
+
+| | Primary | Secondary |
+|---|---|---|
+| Attack | 10 | 11 |
+| Charge bonus | 15 | 20 |
+| Type | missile · archery | melee · blade |
+| Damage | piercing | slashing |
+| Projectile | arrow | — |
+| Range | 170 | — |
+| Ammunition | 30 | — |
+| Attributes | — | — |
+| Min delay between blows | 25 | 25 |
+
+### Defence
+
+| | Primary | Secondary |
+|---|---|---|
+| Armour | 3 | — |
+| Defence skill | 13 | — |
+| Shield | 0 | — |
+| Material | leather | — |
+
+### Condition, terrain and upkeep
+
+| | |
+|---|---|
+| Hit points | 1 · mount 10 |
+| Mount | light horse |
+| Bonus against mounts | elephant -1 |
+| Ground: scrub / sand / forest / snow | 0 / 0 / -3 / 0 |
+| Heat penalty | 0 |
+| Charge distance | 40 |
+| Fire delay | 0 |
+| Food consumed (low / high) | 60 / 300 |
+| Formation: close / loose | 2.2 x 5.2 / 3.96 x 7.28 · 5 ranks · square |
 
 
 **In battle:** Can form Cantabrian circle · Good stamina

@@ -4,15 +4,15 @@
 
 <a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/iapodian_elite_spearmen_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/iapodian_elite_spearmen.png" alt="Iapodian Elite Spearmen unit card" width="164" align="right"></a>
 
-**Class:** spearmen · **Category:** infantry
+**Class:** spearmen · **Category:** infantry · **Men per unit:** 40
 
 ## Stats
 
 | | | Rank in roster |
 |---|---:|---|
+| Men per unit | 40 | `███·······` 27% |
 | Attack | 12 | `██████····` 55% |
 | Charge bonus | 17 | `███████···` 71% |
-| Weapon | spear | |
 | Armour | 6 | `████······` 39% |
 | Defence skill | 39 | `██████████` 100% |
 | Shield | 3 | `████······` 37% |
@@ -22,6 +22,39 @@
 | Recruitment cost | 2,176 dn | `██████····` 57% |
 | Upkeep per turn | 796 dn | `████████··` 78% |
 | Turns to recruit | 4 |  |
+
+### Weapons
+
+| | Primary | Secondary |
+|---|---|---|
+| Attack | 12 | — |
+| Charge bonus | 17 | — |
+| Type | melee · blade | — |
+| Damage | piercing | — |
+| Attributes | light_spear · spear_bonus_8 | — |
+| Min delay between blows | 25 | — |
+
+### Defence
+
+| | Primary | Secondary |
+|---|---|---|
+| Armour | 6 | — |
+| Defence skill | 39 | — |
+| Shield | 3 | — |
+| Material | flesh | — |
+
+### Condition, terrain and upkeep
+
+| | |
+|---|---|
+| Hit points | 1 · mount 5 |
+| Ground: scrub / sand / forest / snow | -1 / -1 / -2 / -1 |
+| Heat penalty | 0 |
+| Charge distance | 30 |
+| Fire delay | 0 |
+| Food consumed (low / high) | 60 / 300 |
+| Mass per man | 0.99 |
+| Formation: close / loose | 1 x 1.2 / 2 x 2.4 · 5 ranks · square |
 
 
 **In battle:** Can hide in long grass · Can sap · Very good stamina

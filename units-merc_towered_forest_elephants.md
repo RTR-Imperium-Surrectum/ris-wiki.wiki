@@ -6,15 +6,15 @@
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building. The mod already names it as one.
 
-**Class:** heavy · **Category:** cavalry
+**Class:** heavy · **Category:** cavalry · **Men per unit:** 24
 
 ## Stats
 
 | | | Rank in roster |
 |---|---:|---|
+| Men per unit | 24 | `█·········` 7% |
 | Attack | 6 | `█·········` 5% |
 | Charge bonus | 0 | `█·········` 0% |
-| Weapon | none | |
 | Armour | 10 | `██████····` 55% |
 | Defence skill | 1 | `█·········` 0% |
 | Shield | 0 | `█·········` 0% |
@@ -24,6 +24,46 @@
 | Recruitment cost | 6,810 dn | `██████████` 99% |
 | Upkeep per turn | 1,662 dn | `██████████` 99% |
 | Turns to recruit | 3 |  |
+
+### Weapons
+
+> Its **secondary** attack is the stronger one — 25 against 6.
+
+| | Primary | Secondary |
+|---|---|---|
+| Attack | 6 | 25 |
+| Charge bonus | 0 | 10 |
+| Type | missile · archery | melee · other |
+| Damage | piercing | blunt |
+| Projectile | arrow | — |
+| Range | 120 | — |
+| Ammunition | 25 | — |
+| Attributes | — | ap · launching · area |
+| Min delay between blows | 25 | 25 |
+
+### Defence
+
+| | Primary | Secondary |
+|---|---|---|
+| Armour | 10 | 12 |
+| Defence skill | 1 | 24 |
+| Shield | 0 | — |
+| Material | leather | leather |
+
+### Condition, terrain and upkeep
+
+| | |
+|---|---|
+| Hit points | 1 · mount 15 |
+| Mount | elephant african |
+| Bonus against mounts | elephant -1 |
+| Ground: scrub / sand / forest / snow | 0 / -1 / 0 / -8 |
+| Heat penalty | 1 |
+| Charge distance | 60 |
+| Fire delay | 0 |
+| Food consumed (low / high) | 60 / 300 |
+| Mass per man | 32.45 |
+| Formation: close / loose | 7.7 x 9.1 / 11 x 13 · 2 ranks · square |
 
 
 **In battle:** Frighten nearby enemy infantry · Animals may run amok

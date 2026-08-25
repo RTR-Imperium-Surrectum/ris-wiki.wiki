@@ -4,7 +4,7 @@
 
 <a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/helvetian_infantry_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/helvetian_infantry.png" alt="Allobrogian Infantry unit card" width="164" align="right"></a>
 
-**Class:** spearmen · **Category:** infantry · **Men per unit:** 40
+**Class:** spearmen · **Category:** infantry
 
 ## Stats
 
@@ -12,17 +12,47 @@
 |---|---:|---|
 | Attack | 14 | `███████···` 73% |
 | Charge bonus | 24 | `████████··` 81% |
-| Weapon | spear | |
 | Armour | 13 | `████████··` 77% |
 | Defence skill | 30 | `█████████·` 94% |
 | Shield | 5 | `██████····` 58% |
 | Morale | 13 | `███████···` 71% |
 | Discipline | normal | |
 | Training | untrained | |
-| Men per unit | 40 | `████······` 36% |
 | Recruitment cost | 2,182 dn | `██████····` 57% |
 | Upkeep per turn | 799 dn | `████████··` 78% |
 | Turns to recruit | 4 |  |
+
+### Weapons
+
+| | Primary | Secondary |
+|---|---|---|
+| Attack | 14 | — |
+| Charge bonus | 24 | — |
+| Type | melee · blade | — |
+| Damage | piercing | — |
+| Attributes | light_spear · spear_bonus_8 | — |
+| Min delay between blows | 25 | — |
+
+### Defence
+
+| | Primary | Secondary |
+|---|---|---|
+| Armour | 13 | — |
+| Defence skill | 30 | — |
+| Shield | 5 | — |
+| Material | metal | — |
+
+### Condition, terrain and upkeep
+
+| | |
+|---|---|
+| Hit points | 1 · mount 5 |
+| Ground: scrub / sand / forest / snow | -2 / -1 / -4 / -1 |
+| Heat penalty | 3 |
+| Charge distance | 30 |
+| Fire delay | 0 |
+| Food consumed (low / high) | 60 / 300 |
+| Formation: close / loose | 1 x 1.2 / 2 x 2.4 · 5 ranks · square |
 
 
 **In battle:** Can hide in long grass · Can sap · Very good stamina

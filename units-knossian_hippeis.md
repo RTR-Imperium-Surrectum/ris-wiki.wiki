@@ -4,15 +4,15 @@
 
 <a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/knossian_hippeis_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/knossian_hippeis.png" alt="Knossian Hippeis unit card" width="164" align="right"></a>
 
-**Class:** heavy · **Category:** cavalry
+**Class:** heavy · **Category:** cavalry · **Men per unit:** 30
 
 ## Stats
 
 | | | Rank in roster |
 |---|---:|---|
+| Men per unit | 30 | `█·········` 8% |
 | Attack | 9 | `█·········` 14% |
 | Charge bonus | 22 | `████████··` 77% |
-| Weapon | spear | |
 | Armour | 11 | `███████···` 66% |
 | Defence skill | 14 | `██········` 18% |
 | Shield | 5 | `██████····` 58% |
@@ -22,6 +22,45 @@
 | Recruitment cost | 1,749 dn | `████······` 36% |
 | Upkeep per turn | 704 dn | `███████···` 68% |
 | Turns to recruit | 3 |  |
+
+### Weapons
+
+> Its **secondary** attack is the stronger one — 10 against 9.
+
+| | Primary | Secondary |
+|---|---|---|
+| Attack | 9 | 10 |
+| Charge bonus | 22 | 27 |
+| Type | thrown · archery | melee · blade |
+| Damage | piercing | piercing |
+| Projectile | javelin | — |
+| Range | 60 | — |
+| Ammunition | 7 | — |
+| Attributes | thrown | — |
+| Min delay between blows | 25 | 25 |
+
+### Defence
+
+| | Primary | Secondary |
+|---|---|---|
+| Armour | 11 | — |
+| Defence skill | 14 | — |
+| Shield | 5 | — |
+| Material | leather | — |
+
+### Condition, terrain and upkeep
+
+| | |
+|---|---|
+| Hit points | 1 · mount 6 |
+| Mount | light horse |
+| Ground: scrub / sand / forest / snow | 0 / -1 / -4 / -1 |
+| Heat penalty | 2 |
+| Charge distance | 40 |
+| Fire delay | 0 |
+| Food consumed (low / high) | 60 / 300 |
+| Mass per man | 3.13 |
+| Formation: close / loose | 2 x 4.8 / 3 x 7.2 · 5 ranks · square |
 
 
 **In battle:** Very good stamina

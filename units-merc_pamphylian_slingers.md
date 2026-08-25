@@ -6,15 +6,15 @@
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building. The mod already names it as one.
 
-**Class:** missile · **Category:** infantry
+**Class:** missile · **Category:** infantry · **Men per unit:** 40
 
 ## Stats
 
 | | | Rank in roster |
 |---|---:|---|
+| Men per unit | 40 | `███·······` 27% |
 | Attack | 6 | `█·········` 5% |
 | Charge bonus | 1 | `█·········` 4% |
-| Weapon | none | |
 | Armour | 13 | `████████··` 77% |
 | Defence skill | 12 | `█·········` 10% |
 | Shield | 0 | `█·········` 0% |
@@ -24,6 +24,42 @@
 | Recruitment cost | 2,014 dn | `█████·····` 52% |
 | Upkeep per turn | 492 dn | `██········` 20% |
 | Turns to recruit | 2 |  |
+
+### Weapons
+
+| | Primary | Secondary |
+|---|---|---|
+| Attack | 6 | 5 |
+| Charge bonus | 1 | 3 |
+| Type | missile · archery | melee · blade |
+| Damage | blunt | piercing |
+| Projectile | stone | — |
+| Range | 140 | — |
+| Ammunition | 35 | — |
+| Attributes | — | — |
+| Min delay between blows | 25 | 25 |
+
+### Defence
+
+| | Primary | Secondary |
+|---|---|---|
+| Armour | 13 | — |
+| Defence skill | 12 | — |
+| Shield | 0 | — |
+| Material | metal | — |
+
+### Condition, terrain and upkeep
+
+| | |
+|---|---|
+| Hit points | 1 · mount 6 |
+| Ground: scrub / sand / forest / snow | 0 / -1 / 0 / -1 |
+| Heat penalty | 3 |
+| Charge distance | 30 |
+| Fire delay | 0 |
+| Food consumed (low / high) | 60 / 300 |
+| Mass per man | 1.22 |
+| Formation: close / loose | 1.2 x 2.8 / 2.16 x 5.04 · 5 ranks · square |
 
 
 **In battle:** Very good stamina

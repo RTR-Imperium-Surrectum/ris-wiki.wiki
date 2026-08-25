@@ -6,15 +6,15 @@
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building. The mod calls it "Massaliote Archers"; this wiki prefixes "Mercenary" so the roster reads unambiguously.
 
-**Class:** missile · **Category:** infantry
+**Class:** missile · **Category:** infantry · **Men per unit:** 40
 
 ## Stats
 
 | | | Rank in roster |
 |---|---:|---|
+| Men per unit | 40 | `███·······` 27% |
 | Attack | 9 | `█·········` 14% |
 | Charge bonus | 4 | `██········` 21% |
-| Weapon | none | |
 | Armour | 8 | `█████·····` 47% |
 | Defence skill | 15 | `██········` 24% |
 | Shield | 2 | `███·······` 26% |
@@ -24,6 +24,43 @@
 | Recruitment cost | 2,246 dn | `██████····` 60% |
 | Upkeep per turn | 548 dn | `███·······` 28% |
 | Turns to recruit | 3 |  |
+
+### Weapons
+
+| | Primary | Secondary |
+|---|---|---|
+| Attack | 9 | 6 |
+| Charge bonus | 4 | 4 |
+| Type | missile · archery | melee · blade |
+| Damage | piercing | piercing |
+| Projectile | arrow | — |
+| Range | 120 | — |
+| Ammunition | 25 | — |
+| Attributes | — | — |
+| Min delay between blows | 25 | 25 |
+
+### Defence
+
+| | Primary | Secondary |
+|---|---|---|
+| Armour | 8 | — |
+| Defence skill | 15 | — |
+| Shield | 2 | — |
+| Material | leather | — |
+
+### Condition, terrain and upkeep
+
+| | |
+|---|---|
+| Hit points | 1 · mount 6 |
+| Bonus against mounts | elephant -1 |
+| Ground: scrub / sand / forest / snow | 0 / -1 / 0 / -1 |
+| Heat penalty | 0 |
+| Charge distance | 30 |
+| Fire delay | 0 |
+| Food consumed (low / high) | 60 / 300 |
+| Mass per man | 0.97 |
+| Formation: close / loose | 1.2 x 2.8 / 2.16 x 5.04 · 5 ranks · square |
 
 
 **In battle:** Can hide in long grass · Very good stamina

@@ -4,7 +4,7 @@
 
 <a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/indian_peltasts_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/indian_peltasts.png" alt="Indian Peltasts unit card" width="164" align="right"></a>
 
-**Class:** missile · **Category:** infantry · **Men per unit:** 40
+**Class:** missile · **Category:** infantry
 
 ## Stats
 
@@ -12,17 +12,50 @@
 |---|---:|---|
 | Attack | 11 | `█████·····` 45% |
 | Charge bonus | 2 | `█·········` 11% |
-| Weapon | spear | |
 | Armour | 3 | `██········` 22% |
 | Defence skill | 12 | `█·········` 10% |
 | Shield | 2 | `███·······` 26% |
 | Morale | 6 | `█·········` 6% |
 | Discipline | low | |
 | Training | untrained | |
-| Men per unit | 40 | `████······` 36% |
 | Recruitment cost | 891 dn | `█·········` 3% |
 | Upkeep per turn | 326 dn | `█·········` 10% |
 | Turns to recruit | 2 |  |
+
+### Weapons
+
+| | Primary | Secondary |
+|---|---|---|
+| Attack | 11 | 5 |
+| Charge bonus | 2 | 10 |
+| Type | thrown · archery | melee · blade |
+| Damage | piercing | slashing |
+| Projectile | javelin | — |
+| Range | 50 | — |
+| Ammunition | 6 | — |
+| Attributes | thrown | ap |
+| Min delay between blows | 25 | 25 |
+
+### Defence
+
+| | Primary | Secondary |
+|---|---|---|
+| Armour | 3 | — |
+| Defence skill | 12 | — |
+| Shield | 2 | — |
+| Material | flesh | — |
+
+### Condition, terrain and upkeep
+
+| | |
+|---|---|
+| Hit points | 1 · mount 6 |
+| Ground: scrub / sand / forest / snow | 8 / 0 / 8 / 0 |
+| Heat penalty | -2 |
+| Charge distance | 30 |
+| Fire delay | 0 |
+| Food consumed (low / high) | 60 / 300 |
+| Formation: close / loose | 1 x 2.4 / 1.8 x 4.32 · 5 ranks · square |
 
 
 **In battle:** Can hide in long grass · Very good stamina

@@ -4,15 +4,15 @@
 
 <a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/cretan_slingers_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/cretan_slingers.png" alt="Cretan Slingers unit card" width="164" align="right"></a>
 
-**Class:** missile · **Category:** infantry
+**Class:** missile · **Category:** infantry · **Men per unit:** 40
 
 ## Stats
 
 | | | Rank in roster |
 |---|---:|---|
+| Men per unit | 40 | `███·······` 27% |
 | Attack | 5 | `█·········` 0% |
 | Charge bonus | 1 | `█·········` 4% |
-| Weapon | none | |
 | Armour | 2 | `█·········` 13% |
 | Defence skill | 11 | `█·········` 7% |
 | Shield | 2 | `███·······` 26% |
@@ -22,6 +22,42 @@
 | Recruitment cost | 1,222 dn | `█·········` 8% |
 | Upkeep per turn | 447 dn | `██········` 17% |
 | Turns to recruit | 2 |  |
+
+### Weapons
+
+| | Primary | Secondary |
+|---|---|---|
+| Attack | 5 | 3 |
+| Charge bonus | 1 | 1 |
+| Type | missile · archery | melee · simple |
+| Damage | blunt | piercing |
+| Projectile | stone | — |
+| Range | 160 | — |
+| Ammunition | 25 | — |
+| Attributes | ap | — |
+| Min delay between blows | 25 | 25 |
+
+### Defence
+
+| | Primary | Secondary |
+|---|---|---|
+| Armour | 2 | — |
+| Defence skill | 11 | — |
+| Shield | 2 | — |
+| Material | flesh | — |
+
+### Condition, terrain and upkeep
+
+| | |
+|---|---|
+| Hit points | 1 · mount 5 |
+| Ground: scrub / sand / forest / snow | 0 / 0 / 0 / 0 |
+| Heat penalty | 0 |
+| Charge distance | 30 |
+| Fire delay | 0 |
+| Food consumed (low / high) | 60 / 300 |
+| Mass per man | 0.87 |
+| Formation: close / loose | 1.2 x 2.8 / 2.16 x 5.04 · 5 ranks · square |
 
 
 **In battle:** Very good stamina

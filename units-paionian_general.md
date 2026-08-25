@@ -4,15 +4,15 @@
 
 <a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/paionian_general_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/paionian_general.png" alt="Paionian General unit card" width="164" align="right"></a>
 
-**Class:** light · **Category:** cavalry
+**Class:** light · **Category:** cavalry · **Men per unit:** 6
 
 ## Stats
 
 | | | Rank in roster |
 |---|---:|---|
+| Men per unit | 6 | `█·········` 0% |
 | Attack | 13 | `██████····` 64% |
 | Charge bonus | 27 | `█████████·` 85% |
-| Weapon | spear | |
 | Armour | 9 | `█████·····` 51% |
 | Defence skill | 21 | `█████·····` 54% |
 | Shield | 0 | `█·········` 0% |
@@ -22,6 +22,40 @@
 | Recruitment cost | 4,161 dn | `█████████·` 93% |
 | Upkeep per turn | 63 dn | `█·········` 1% |
 | Turns to recruit | 4 |  |
+
+### Weapons
+
+| | Primary | Secondary |
+|---|---|---|
+| Attack | 13 | 10 |
+| Charge bonus | 27 | 24 |
+| Type | melee · blade | melee · blade |
+| Damage | piercing | slashing |
+| Attributes | — | ap |
+| Min delay between blows | 25 | 25 |
+
+### Defence
+
+| | Primary | Secondary |
+|---|---|---|
+| Armour | 9 | — |
+| Defence skill | 21 | — |
+| Shield | 0 | — |
+| Material | leather | — |
+
+### Condition, terrain and upkeep
+
+| | |
+|---|---|
+| Hit points | 1 · mount 13 |
+| Mount | heavy horse |
+| Ground: scrub / sand / forest / snow | -4 / 0 / -8 / 0 |
+| Heat penalty | 1 |
+| Charge distance | 40 |
+| Fire delay | 0 |
+| Food consumed (low / high) | 60 / 300 |
+| Mass per man | 2.89 |
+| Formation: close / loose | 2 x 4.8 / 3 x 7.2 · 5 ranks · square |
 
 
 **In battle:** A unit suitable for a general · Very good stamina · Powerful charge

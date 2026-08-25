@@ -4,7 +4,7 @@
 
 <a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/scythian_medium_cavalry_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/scythian_medium_cavalry.png" alt="Steppe Cavalry unit card" width="164" align="right"></a>
 
-**Class:** heavy · **Category:** cavalry · **Men per unit:** 32
+**Class:** heavy · **Category:** cavalry
 
 ## Stats
 
@@ -12,17 +12,51 @@
 |---|---:|---|
 | Attack | 10 | `███·······` 28% |
 | Charge bonus | 23 | `████████··` 79% |
-| Weapon | spear | |
 | Armour | 8 | `█████·····` 47% |
 | Defence skill | 16 | `███·······` 28% |
 | Shield | 3 | `████······` 37% |
 | Morale | 12 | `██████····` 58% |
 | Discipline | normal | |
 | Training | trained | |
-| Men per unit | 32 | `██········` 18% |
 | Recruitment cost | 2,088 dn | `██████····` 55% |
 | Upkeep per turn | 841 dn | `████████··` 83% |
 | Turns to recruit | 3 |  |
+
+### Weapons
+
+| | Primary | Secondary |
+|---|---|---|
+| Attack | 10 | 10 |
+| Charge bonus | 23 | 30 |
+| Type | thrown · archery | melee · blade |
+| Damage | piercing | slashing |
+| Projectile | javelin | — |
+| Range | 60 | — |
+| Ammunition | 7 | — |
+| Attributes | prec · thrown | ap |
+| Min delay between blows | 25 | 25 |
+
+### Defence
+
+| | Primary | Secondary |
+|---|---|---|
+| Armour | 8 | — |
+| Defence skill | 16 | — |
+| Shield | 3 | — |
+| Material | leather | — |
+
+### Condition, terrain and upkeep
+
+| | |
+|---|---|
+| Hit points | 1 · mount 6 |
+| Mount | medium horse |
+| Ground: scrub / sand / forest / snow | -1 / -1 / -4 / -1 |
+| Heat penalty | 2 |
+| Charge distance | 40 |
+| Fire delay | 0 |
+| Food consumed (low / high) | 60 / 300 |
+| Formation: close / loose | 2.2 x 5.2 / 3.3 x 7.8 · 5 ranks · square |
 
 
 **In battle:** Very good stamina

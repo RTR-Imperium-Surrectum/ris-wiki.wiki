@@ -4,15 +4,15 @@
 
 <a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/paeligni_skirmishers_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/paeligni_skirmishers.png" alt="Paeligni Skirmishers unit card" width="164" align="right"></a>
 
-**Class:** missile · **Category:** infantry
+**Class:** missile · **Category:** infantry · **Men per unit:** 40
 
 ## Stats
 
 | | | Rank in roster |
 |---|---:|---|
+| Men per unit | 40 | `███·······` 27% |
 | Attack | 11 | `█████·····` 45% |
 | Charge bonus | 2 | `█·········` 11% |
-| Weapon | spear | |
 | Armour | 4 | `███·······` 33% |
 | Defence skill | 11 | `█·········` 7% |
 | Shield | 4 | `█████·····` 49% |
@@ -22,6 +22,42 @@
 | Recruitment cost | 941 dn | `█·········` 4% |
 | Upkeep per turn | 344 dn | `█·········` 12% |
 | Turns to recruit | 2 |  |
+
+### Weapons
+
+| | Primary | Secondary |
+|---|---|---|
+| Attack | 11 | 7 |
+| Charge bonus | 2 | 5 |
+| Type | thrown · archery | melee · blade |
+| Damage | piercing | slashing |
+| Projectile | javelin | — |
+| Range | 50 | — |
+| Ammunition | 6 | — |
+| Attributes | thrown | — |
+| Min delay between blows | 25 | 25 |
+
+### Defence
+
+| | Primary | Secondary |
+|---|---|---|
+| Armour | 4 | — |
+| Defence skill | 11 | — |
+| Shield | 4 | — |
+| Material | flesh | — |
+
+### Condition, terrain and upkeep
+
+| | |
+|---|---|
+| Hit points | 1 · mount 6 |
+| Ground: scrub / sand / forest / snow | 8 / 0 / 8 / 0 |
+| Heat penalty | 0 |
+| Charge distance | 30 |
+| Fire delay | 0 |
+| Food consumed (low / high) | 60 / 300 |
+| Mass per man | 0.94 |
+| Formation: close / loose | 1.1 x 2.6 / 1.98 x 4.68 · 5 ranks · square |
 
 
 **In battle:** Very good stamina

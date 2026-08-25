@@ -4,7 +4,7 @@
 
 <a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/sabaean_cavalry_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/sabaean_cavalry.png" alt="Sabaean Cavalry unit card" width="164" align="right"></a>
 
-**Class:** heavy · **Category:** cavalry · **Men per unit:** 32
+**Class:** heavy · **Category:** cavalry
 
 ## Stats
 
@@ -12,17 +12,53 @@
 |---|---:|---|
 | Attack | 8 | `█·········` 11% |
 | Charge bonus | 13 | `█████·····` 53% |
-| Weapon | spear | |
 | Armour | 8 | `█████·····` 47% |
 | Defence skill | 23 | `███████···` 66% |
 | Shield | 2 | `███·······` 26% |
 | Morale | 10 | `███·······` 30% |
 | Discipline | normal | |
 | Training | untrained | |
-| Men per unit | 32 | `██········` 18% |
 | Recruitment cost | 1,586 dn | `██········` 24% |
 | Upkeep per turn | 639 dn | `█████·····` 53% |
 | Turns to recruit | 4 |  |
+
+### Weapons
+
+> Its **secondary** attack is the stronger one — 10 against 8.
+
+| | Primary | Secondary |
+|---|---|---|
+| Attack | 8 | 10 |
+| Charge bonus | 13 | 15 |
+| Type | thrown · archery | melee · blade |
+| Damage | piercing | slashing |
+| Projectile | javelin | — |
+| Range | 50 | — |
+| Ammunition | 6 | — |
+| Attributes | thrown | — |
+| Min delay between blows | 25 | 25 |
+
+### Defence
+
+| | Primary | Secondary |
+|---|---|---|
+| Armour | 8 | — |
+| Defence skill | 23 | — |
+| Shield | 2 | — |
+| Material | leather | — |
+
+### Condition, terrain and upkeep
+
+| | |
+|---|---|
+| Hit points | 1 · mount 4 |
+| Mount | camel |
+| Ground: scrub / sand / forest / snow | -1 / 4 / -4 / 3 |
+| Heat penalty | 0 |
+| Charge distance | 40 |
+| Fire delay | 0 |
+| Food consumed (low / high) | 60 / 300 |
+| Formation: close / loose | 2 x 4.8 / 3 x 7.2 · 5 ranks · square |
 
 
 **In battle:** Very good stamina

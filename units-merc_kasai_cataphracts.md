@@ -6,15 +6,15 @@
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building. The mod calls it "Kasai Cataphracts"; this wiki prefixes "Mercenary" so the roster reads unambiguously.
 
-**Class:** heavy · **Category:** cavalry
+**Class:** heavy · **Category:** cavalry · **Men per unit:** 30
 
 ## Stats
 
 | | | Rank in roster |
 |---|---:|---|
+| Men per unit | 30 | `█·········` 8% |
 | Attack | 13 | `██████····` 64% |
 | Charge bonus | 26 | `████████··` 84% |
-| Weapon | spear | |
 | Armour | 16 | `█████████·` 89% |
 | Defence skill | 16 | `███·······` 28% |
 | Shield | 0 | `█·········` 0% |
@@ -24,6 +24,40 @@
 | Recruitment cost | 3,512 dn | `█████████·` 90% |
 | Upkeep per turn | 942 dn | `█████████·` 87% |
 | Turns to recruit | 4 |  |
+
+### Weapons
+
+| | Primary | Secondary |
+|---|---|---|
+| Attack | 13 | 13 |
+| Charge bonus | 26 | 19 |
+| Type | melee · blade | melee · blade |
+| Damage | piercing | slashing |
+| Attributes | — | — |
+| Min delay between blows | 25 | 25 |
+
+### Defence
+
+| | Primary | Secondary |
+|---|---|---|
+| Armour | 16 | — |
+| Defence skill | 16 | — |
+| Shield | 0 | — |
+| Material | leather | — |
+
+### Condition, terrain and upkeep
+
+| | |
+|---|---|
+| Hit points | 1 · mount 8 |
+| Mount | kasai cataphract horse |
+| Ground: scrub / sand / forest / snow | -3 / -1 / -8 / -1 |
+| Heat penalty | 0 |
+| Charge distance | 40 |
+| Fire delay | 0 |
+| Food consumed (low / high) | 60 / 300 |
+| Mass per man | 3.08 |
+| Formation: close / loose | 2 x 4.8 / 3 x 7.2 · 5 ranks · square |
 
 
 **In battle:** Very good stamina · Powerful charge

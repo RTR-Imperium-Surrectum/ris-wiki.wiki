@@ -4,7 +4,7 @@
 
 <a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/naval_trireme_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/naval_trireme.png" alt="Triremes unit card" width="164" align="right"></a>
 
-**Class:** heavy · **Category:** ship · **Men per unit:** 6
+**Class:** heavy · **Category:** ship
 
 ## Stats
 
@@ -12,17 +12,47 @@
 |---|---:|---|
 | Attack | 8 | `█·········` 11% |
 | Charge bonus | 0 | `█·········` 0% |
-| Weapon | none | |
 | Armour | 3 | `██········` 22% |
 | Defence skill | 5 | `█·········` 1% |
 | Shield | 0 | `█·········` 0% |
 | Morale | 8 | `██········` 19% |
 | Discipline | normal | |
 | Training | highly_trained | |
-| Men per unit | 6 | `█·········` 0% |
 | Recruitment cost | 756 dn | `█·········` 1% |
 | Upkeep per turn | 188 dn | `█·········` 6% |
 | Turns to recruit | 3 |  |
+
+### Weapons
+
+| | Primary | Secondary |
+|---|---|---|
+| Attack | 8 | — |
+| Charge bonus | 0 | — |
+| Type | melee · other | — |
+| Damage | piercing | — |
+| Attributes | — | — |
+| Min delay between blows | 25 | — |
+
+### Defence
+
+| | Primary | Secondary |
+|---|---|---|
+| Armour | 3 | — |
+| Defence skill | 5 | — |
+| Shield | 0 | — |
+| Material | flesh | — |
+
+### Condition, terrain and upkeep
+
+| | |
+|---|---|
+| Hit points | 1 |
+| Ground: scrub / sand / forest / snow | 0 / 0 / 0 / 0 |
+| Heat penalty | 0 |
+| Charge distance | 30 |
+| Fire delay | 0 |
+| Food consumed (low / high) | 60 / 300 |
+| Formation: close / loose | 1.2 x 2.16 / 2.4 x 2.88 · 3 ranks · square |
 
 
 <details>

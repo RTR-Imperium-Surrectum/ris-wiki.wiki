@@ -4,7 +4,7 @@
 
 <a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/getic_falxmen_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/getic_falxmen.png" alt="Getic Falxmen unit card" width="164" align="right"></a>
 
-**Class:** light · **Category:** infantry · **Men per unit:** 40
+**Class:** light · **Category:** infantry
 
 ## Stats
 
@@ -12,17 +12,48 @@
 |---|---:|---|
 | Attack | 17 | `█████████·` 90% |
 | Charge bonus | 41 | `██████████` 100% |
-| Weapon | sword | |
 | Armour | 4 | `███·······` 33% |
 | Defence skill | 20 | `█████·····` 48% |
 | Shield | 0 | `█·········` 0% |
 | Morale | 15 | `█████████·` 91% |
 | Discipline | normal | |
 | Training | untrained | |
-| Men per unit | 40 | `████······` 36% |
 | Recruitment cost | 1,990 dn | `█████·····` 51% |
 | Upkeep per turn | 728 dn | `███████···` 72% |
 | Turns to recruit | 3 |  |
+
+### Weapons
+
+| | Primary | Secondary |
+|---|---|---|
+| Attack | 17 | — |
+| Charge bonus | 41 | — |
+| Type | melee · blade | — |
+| Damage | slashing | — |
+| Attributes | ap | — |
+| Min delay between blows | 25 | — |
+
+### Defence
+
+| | Primary | Secondary |
+|---|---|---|
+| Armour | 4 | — |
+| Defence skill | 20 | — |
+| Shield | 0 | — |
+| Material | leather | — |
+
+### Condition, terrain and upkeep
+
+| | |
+|---|---|
+| Hit points | 1 · mount 5 |
+| Bonus against mounts | horse +2, camel +2 |
+| Ground: scrub / sand / forest / snow | 0 / 0 / -2 / 0 |
+| Heat penalty | 0 |
+| Charge distance | 30 |
+| Fire delay | 0 |
+| Food consumed (low / high) | 60 / 300 |
+| Formation: close / loose | 1.1 x 1.3 / 2.2 x 2.6 · 5 ranks · square |
 
 
 **In battle:** Can hide in long grass · Can sap · Frighten nearby enemy infantry · Warcry improves attack · Very good stamina

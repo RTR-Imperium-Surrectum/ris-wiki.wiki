@@ -4,7 +4,7 @@
 
 <a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/roxolanian_nobles_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/roxolanian_nobles.png" alt="Sarmatian Cataphracts unit card" width="164" align="right"></a>
 
-**Class:** heavy · **Category:** cavalry · **Men per unit:** 32
+**Class:** heavy · **Category:** cavalry
 
 ## Stats
 
@@ -12,17 +12,50 @@
 |---|---:|---|
 | Attack | 15 | `████████··` 84% |
 | Charge bonus | 40 | `██████████` 99% |
-| Weapon | spear | |
 | Armour | 25 | `██████████` 100% |
 | Defence skill | 16 | `███·······` 28% |
 | Shield | 0 | `█·········` 0% |
 | Morale | 15 | `█████████·` 91% |
 | Discipline | normal | |
 | Training | highly_trained | |
-| Men per unit | 32 | `██········` 18% |
 | Recruitment cost | 3,448 dn | `█████████·` 90% |
 | Upkeep per turn | 1,388 dn | `██████████` 99% |
 | Turns to recruit | 4 |  |
+
+### Weapons
+
+> Its **secondary** attack is the stronger one — 16 against 15.
+
+| | Primary | Secondary |
+|---|---|---|
+| Attack | 15 | 16 |
+| Charge bonus | 40 | 30 |
+| Type | melee · blade | melee · blade |
+| Damage | piercing | slashing |
+| Attributes | — | — |
+| Min delay between blows | 25 | 25 |
+
+### Defence
+
+| | Primary | Secondary |
+|---|---|---|
+| Armour | 25 | — |
+| Defence skill | 16 | — |
+| Shield | 0 | — |
+| Material | metal | — |
+
+### Condition, terrain and upkeep
+
+| | |
+|---|---|
+| Hit points | 1 · mount 9 |
+| Mount | horse cataphract |
+| Ground: scrub / sand / forest / snow | -7 / -1 / -8 / -1 |
+| Heat penalty | 5 |
+| Charge distance | 40 |
+| Fire delay | 0 |
+| Food consumed (low / high) | 60 / 300 |
+| Formation: close / loose | 2 x 4.8 / 3 x 7.2 · 5 ranks · square |
 
 
 **In battle:** Very good stamina · Powerful charge

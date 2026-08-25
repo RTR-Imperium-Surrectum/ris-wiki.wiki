@@ -6,15 +6,15 @@
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building. The mod calls it "Bosporan Machairophoroi"; this wiki prefixes "Mercenary" so the roster reads unambiguously.
 
-**Class:** heavy · **Category:** infantry
+**Class:** heavy · **Category:** infantry · **Men per unit:** 40
 
 ## Stats
 
 | | | Rank in roster |
 |---|---:|---|
+| Men per unit | 40 | `███·······` 27% |
 | Attack | 12 | `██████····` 55% |
 | Charge bonus | 14 | `██████····` 60% |
-| Weapon | sword | |
 | Armour | 12 | `███████···` 71% |
 | Defence skill | 25 | `███████···` 74% |
 | Shield | 5 | `██████····` 58% |
@@ -24,6 +24,39 @@
 | Recruitment cost | 2,892 dn | `████████··` 82% |
 | Upkeep per turn | 706 dn | `███████···` 68% |
 | Turns to recruit | 3 |  |
+
+### Weapons
+
+| | Primary | Secondary |
+|---|---|---|
+| Attack | 12 | — |
+| Charge bonus | 14 | — |
+| Type | melee · blade | — |
+| Damage | slashing | — |
+| Attributes | — | — |
+| Min delay between blows | 25 | — |
+
+### Defence
+
+| | Primary | Secondary |
+|---|---|---|
+| Armour | 12 | — |
+| Defence skill | 25 | — |
+| Shield | 5 | — |
+| Material | metal | — |
+
+### Condition, terrain and upkeep
+
+| | |
+|---|---|
+| Hit points | 1 · mount 5 |
+| Ground: scrub / sand / forest / snow | 0 / -1 / 0 / -1 |
+| Heat penalty | 3 |
+| Charge distance | 30 |
+| Fire delay | 0 |
+| Food consumed (low / high) | 60 / 300 |
+| Mass per man | 1.28 |
+| Formation: close / loose | 1 x 1.2 / 2 x 2.4 · 5 ranks · square |
 
 
 **In battle:** Can hide in long grass · Can sap · Very good stamina

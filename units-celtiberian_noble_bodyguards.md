@@ -4,7 +4,7 @@
 
 <a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/celtiberian_noble_bodyguards_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/celtiberian_noble_bodyguards.png" alt="Iberian General's Bodyguard unit card" width="164" align="right"></a>
 
-**Class:** heavy · **Category:** cavalry · **Men per unit:** 6
+**Class:** heavy · **Category:** cavalry
 
 ## Stats
 
@@ -12,17 +12,50 @@
 |---|---:|---|
 | Attack | 13 | `██████····` 64% |
 | Charge bonus | 32 | `█████████·` 94% |
-| Weapon | spear | |
 | Armour | 19 | `██████████` 97% |
 | Defence skill | 22 | `██████····` 59% |
 | Shield | 2 | `███·······` 26% |
 | Morale | 15 | `█████████·` 91% |
 | Discipline | normal | |
 | Training | highly_trained | |
-| Men per unit | 6 | `█·········` 0% |
 | Recruitment cost | 4,840 dn | `██████████` 97% |
 | Upkeep per turn | 73 dn | `█·········` 3% |
 | Turns to recruit | 4 |  |
+
+### Weapons
+
+> Its **secondary** attack is the stronger one — 15 against 13.
+
+| | Primary | Secondary |
+|---|---|---|
+| Attack | 13 | 15 |
+| Charge bonus | 32 | 28 |
+| Type | melee · blade | melee · blade |
+| Damage | piercing | slashing |
+| Attributes | — | — |
+| Min delay between blows | 25 | 25 |
+
+### Defence
+
+| | Primary | Secondary |
+|---|---|---|
+| Armour | 19 | — |
+| Defence skill | 22 | — |
+| Shield | 2 | — |
+| Material | metal | — |
+
+### Condition, terrain and upkeep
+
+| | |
+|---|---|
+| Hit points | 1 · mount 14 |
+| Mount | generals horse |
+| Ground: scrub / sand / forest / snow | -2 / -1 / -7 / -1 |
+| Heat penalty | 5 |
+| Charge distance | 40 |
+| Fire delay | 0 |
+| Food consumed (low / high) | 60 / 300 |
+| Formation: close / loose | 2 x 4.8 / 3 x 7.2 · 5 ranks · square |
 
 
 **In battle:** A unit suitable for a general · Very good stamina · Powerful charge

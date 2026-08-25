@@ -4,7 +4,7 @@
 
 <a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/legio_i_minervia_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/legio_i_minervia.png" alt="I Minervia Pia Fidelis Domitiana unit card" width="164" align="right"></a>
 
-**Class:** heavy · **Category:** infantry · **Men per unit:** 40
+**Class:** heavy · **Category:** infantry
 
 ## Stats
 
@@ -12,17 +12,50 @@
 |---|---:|---|
 | Attack | 18 | `█████████·` 91% |
 | Charge bonus | 12 | `████······` 43% |
-| Weapon | spear | |
 | Armour | 18 | `██████████` 96% |
 | Defence skill | 26 | `████████··` 78% |
 | Shield | 7 | `█████████·` 92% |
 | Morale | 13 | `███████···` 71% |
 | Discipline | normal | |
 | Training | highly_trained | |
-| Men per unit | 40 | `████······` 36% |
 | Recruitment cost | 1,852 dn | `████······` 44% |
 | Upkeep per turn | 678 dn | `██████····` 64% |
 | Turns to recruit | 16 |  |
+
+### Weapons
+
+| | Primary | Secondary |
+|---|---|---|
+| Attack | 18 | 13 |
+| Charge bonus | 12 | 13 |
+| Type | thrown · blade | melee · blade |
+| Damage | piercing | piercing |
+| Projectile | pilum_imperial | — |
+| Range | 40 | — |
+| Ammunition | 1 | — |
+| Attributes | ap · prec | — |
+| Min delay between blows | 25 | 25 |
+
+### Defence
+
+| | Primary | Secondary |
+|---|---|---|
+| Armour | 18 | — |
+| Defence skill | 26 | — |
+| Shield | 7 | — |
+| Material | metal | — |
+
+### Condition, terrain and upkeep
+
+| | |
+|---|---|
+| Hit points | 1 · mount 8 |
+| Ground: scrub / sand / forest / snow | 0 / -2 / 0 / -2 |
+| Heat penalty | 5 |
+| Charge distance | 30 |
+| Fire delay | 0 |
+| Food consumed (low / high) | 60 / 300 |
+| Formation: close / loose | 1 x 1.2 / 2 x 2.4 · 5 ranks · square |
 
 
 **In battle:** Can sap · Very good stamina

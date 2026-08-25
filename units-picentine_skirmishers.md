@@ -4,15 +4,15 @@
 
 <a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/picentine_skirmishers_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/picentine_skirmishers.png" alt="Picentine Skirmishers unit card" width="164" align="right"></a>
 
-**Class:** missile · **Category:** infantry
+**Class:** missile · **Category:** infantry · **Men per unit:** 40
 
 ## Stats
 
 | | | Rank in roster |
 |---|---:|---|
+| Men per unit | 40 | `███·······` 27% |
 | Attack | 9 | `█·········` 14% |
 | Charge bonus | 1 | `█·········` 4% |
-| Weapon | spear | |
 | Armour | 1 | `█·········` 0% |
 | Defence skill | 10 | `█·········` 5% |
 | Shield | 0 | `█·········` 0% |
@@ -22,6 +22,42 @@
 | Recruitment cost | 731 dn | `█·········` 0% |
 | Upkeep per turn | 268 dn | `█·········` 7% |
 | Turns to recruit | 2 |  |
+
+### Weapons
+
+| | Primary | Secondary |
+|---|---|---|
+| Attack | 9 | 3 |
+| Charge bonus | 1 | 1 |
+| Type | thrown · archery | melee · simple |
+| Damage | piercing | piercing |
+| Projectile | javelin | — |
+| Range | 60 | — |
+| Ammunition | 7 | — |
+| Attributes | thrown | — |
+| Min delay between blows | 25 | 25 |
+
+### Defence
+
+| | Primary | Secondary |
+|---|---|---|
+| Armour | 1 | — |
+| Defence skill | 10 | — |
+| Shield | 0 | — |
+| Material | flesh | — |
+
+### Condition, terrain and upkeep
+
+| | |
+|---|---|
+| Hit points | 1 · mount 6 |
+| Ground: scrub / sand / forest / snow | 8 / 0 / 8 / 0 |
+| Heat penalty | 0 |
+| Charge distance | 30 |
+| Fire delay | 0 |
+| Food consumed (low / high) | 60 / 300 |
+| Mass per man | 0.81 |
+| Formation: close / loose | 1.1 x 2.6 / 1.98 x 4.68 · 5 ranks · square |
 
 
 **In battle:** Very good stamina

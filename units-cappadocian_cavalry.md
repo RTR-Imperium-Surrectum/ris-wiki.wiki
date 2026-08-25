@@ -4,15 +4,15 @@
 
 <a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/cappadocian_cavalry_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/cappadocian_cavalry.png" alt="Cappadocian Cavalry unit card" width="164" align="right"></a>
 
-**Class:** heavy · **Category:** cavalry
+**Class:** heavy · **Category:** cavalry · **Men per unit:** 30
 
 ## Stats
 
 | | | Rank in roster |
 |---|---:|---|
+| Men per unit | 30 | `█·········` 8% |
 | Attack | 10 | `███·······` 28% |
 | Charge bonus | 28 | `█████████·` 86% |
-| Weapon | spear | |
 | Armour | 11 | `███████···` 66% |
 | Defence skill | 18 | `████······` 38% |
 | Shield | 0 | `█·········` 0% |
@@ -22,6 +22,42 @@
 | Recruitment cost | 1,904 dn | `█████·····` 46% |
 | Upkeep per turn | 767 dn | `████████··` 75% |
 | Turns to recruit | 2 |  |
+
+### Weapons
+
+> Its **secondary** attack is the stronger one — 11 against 10.
+
+| | Primary | Secondary |
+|---|---|---|
+| Attack | 10 | 11 |
+| Charge bonus | 28 | 23 |
+| Type | melee · blade | melee · blade |
+| Damage | piercing | slashing |
+| Attributes | — | — |
+| Min delay between blows | 25 | 25 |
+
+### Defence
+
+| | Primary | Secondary |
+|---|---|---|
+| Armour | 11 | — |
+| Defence skill | 18 | — |
+| Shield | 0 | — |
+| Material | leather | — |
+
+### Condition, terrain and upkeep
+
+| | |
+|---|---|
+| Hit points | 1 · mount 8 |
+| Mount | half armoured horse |
+| Ground: scrub / sand / forest / snow | -4 / 0 / -8 / 0 |
+| Heat penalty | 2 |
+| Charge distance | 40 |
+| Fire delay | 0 |
+| Food consumed (low / high) | 60 / 300 |
+| Mass per man | 3.36 |
+| Formation: close / loose | 2 x 4.8 / 3 x 7.2 · 5 ranks · square |
 
 
 **In battle:** Very good stamina

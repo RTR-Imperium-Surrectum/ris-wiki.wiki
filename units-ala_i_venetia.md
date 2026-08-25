@@ -4,7 +4,7 @@
 
 <a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/ala_i_venetia_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/ala_i_venetia.png" alt="Ala I Asturum unit card" width="164" align="right"></a>
 
-**Class:** heavy · **Category:** cavalry · **Men per unit:** 30
+**Class:** heavy · **Category:** cavalry
 
 ## Stats
 
@@ -12,17 +12,50 @@
 |---|---:|---|
 | Attack | 10 | `███·······` 28% |
 | Charge bonus | 30 | `█████████·` 91% |
-| Weapon | spear | |
 | Armour | 17 | `█████████·` 92% |
 | Defence skill | 16 | `███·······` 28% |
 | Shield | 5 | `██████····` 58% |
 | Morale | 11 | `████······` 40% |
 | Discipline | normal | |
 | Training | highly_trained | |
-| Men per unit | 30 | `█·········` 9% |
 | Recruitment cost | 2,568 dn | `███████···` 74% |
 | Upkeep per turn | 1,034 dn | `█████████·` 92% |
 | Turns to recruit | 16 |  |
+
+### Weapons
+
+> Its **secondary** attack is the stronger one — 13 against 10.
+
+| | Primary | Secondary |
+|---|---|---|
+| Attack | 10 | 13 |
+| Charge bonus | 30 | 23 |
+| Type | melee · blade | melee · blade |
+| Damage | piercing | slashing |
+| Attributes | — | — |
+| Min delay between blows | 25 | 25 |
+
+### Defence
+
+| | Primary | Secondary |
+|---|---|---|
+| Armour | 17 | — |
+| Defence skill | 16 | — |
+| Shield | 5 | — |
+| Material | metal | — |
+
+### Condition, terrain and upkeep
+
+| | |
+|---|---|
+| Hit points | 1 · mount 9 |
+| Mount | medium horse |
+| Ground: scrub / sand / forest / snow | -2 / -2 / -7 / -2 |
+| Heat penalty | 5 |
+| Charge distance | 40 |
+| Fire delay | 0 |
+| Food consumed (low / high) | 60 / 300 |
+| Formation: close / loose | 2 x 4.8 / 3 x 7.2 · 5 ranks · square |
 
 
 **In battle:** Very good stamina

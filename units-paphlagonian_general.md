@@ -4,15 +4,15 @@
 
 <a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/paphlagonian_general_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/paphlagonian_general.png" alt="Paphlagonian General's Bodyguard unit card" width="164" align="right"></a>
 
-**Class:** missile · **Category:** cavalry
+**Class:** missile · **Category:** cavalry · **Men per unit:** 6
 
 ## Stats
 
 | | | Rank in roster |
 |---|---:|---|
+| Men per unit | 6 | `█·········` 0% |
 | Attack | 15 | `████████··` 84% |
 | Charge bonus | 22 | `████████··` 77% |
-| Weapon | spear | |
 | Armour | 4 | `███·······` 33% |
 | Defence skill | 17 | `████······` 35% |
 | Shield | 2 | `███·······` 26% |
@@ -22,6 +22,43 @@
 | Recruitment cost | 3,300 dn | `█████████·` 89% |
 | Upkeep per turn | 50 dn | `█·········` 0% |
 | Turns to recruit | 4 |  |
+
+### Weapons
+
+| | Primary | Secondary |
+|---|---|---|
+| Attack | 15 | 10 |
+| Charge bonus | 22 | 28 |
+| Type | thrown · blade | melee · blade |
+| Damage | piercing | piercing |
+| Projectile | javelin | — |
+| Range | 50 | — |
+| Ammunition | 2 | — |
+| Attributes | — | — |
+| Min delay between blows | 25 | 25 |
+
+### Defence
+
+| | Primary | Secondary |
+|---|---|---|
+| Armour | 4 | — |
+| Defence skill | 17 | — |
+| Shield | 2 | — |
+| Material | flesh | — |
+
+### Condition, terrain and upkeep
+
+| | |
+|---|---|
+| Hit points | 1 · mount 15 |
+| Mount | heavy horse |
+| Ground: scrub / sand / forest / snow | -2 / 0 / -6 / 0 |
+| Heat penalty | 0 |
+| Charge distance | 40 |
+| Fire delay | 0 |
+| Food consumed (low / high) | 60 / 300 |
+| Mass per man | 2.84 |
+| Formation: close / loose | 2.2 x 5.2 / 3.96 x 7.28 · 5 ranks · square |
 
 
 **In battle:** A unit suitable for a general · Can form Cantabrian circle · Very good stamina · Powerful charge

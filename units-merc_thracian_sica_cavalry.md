@@ -6,15 +6,15 @@
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building. The mod already names it as one.
 
-**Class:** light · **Category:** cavalry
+**Class:** light · **Category:** cavalry · **Men per unit:** 30
 
 ## Stats
 
 | | | Rank in roster |
 |---|---:|---|
+| Men per unit | 30 | `█·········` 8% |
 | Attack | 14 | `███████···` 73% |
 | Charge bonus | 22 | `████████··` 77% |
-| Weapon | spear | |
 | Armour | 7 | `████······` 42% |
 | Defence skill | 16 | `███·······` 28% |
 | Shield | 4 | `█████·····` 49% |
@@ -24,6 +24,43 @@
 | Recruitment cost | 2,656 dn | `████████··` 77% |
 | Upkeep per turn | 713 dn | `███████···` 69% |
 | Turns to recruit | 3 |  |
+
+### Weapons
+
+| | Primary | Secondary |
+|---|---|---|
+| Attack | 14 | 8 |
+| Charge bonus | 22 | 23 |
+| Type | thrown · blade | melee · blade |
+| Damage | piercing | slashing |
+| Projectile | javelin | — |
+| Range | 50 | — |
+| Ammunition | 2 | — |
+| Attributes | — | ap |
+| Min delay between blows | 25 | 25 |
+
+### Defence
+
+| | Primary | Secondary |
+|---|---|---|
+| Armour | 7 | — |
+| Defence skill | 16 | — |
+| Shield | 4 | — |
+| Material | leather | — |
+
+### Condition, terrain and upkeep
+
+| | |
+|---|---|
+| Hit points | 1 · mount 6 |
+| Mount | medium horse |
+| Ground: scrub / sand / forest / snow | -1 / 0 / -4 / 0 |
+| Heat penalty | 1 |
+| Charge distance | 40 |
+| Fire delay | 0 |
+| Food consumed (low / high) | 60 / 300 |
+| Mass per man | 2.96 |
+| Formation: close / loose | 2 x 4.8 / 3 x 7.2 · 5 ranks · square |
 
 
 **In battle:** Good stamina

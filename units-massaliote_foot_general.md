@@ -4,15 +4,15 @@
 
 <a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/massaliote_foot_general_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/massaliote_foot_general.png" alt="Massaliote General's Bodyguard unit card" width="164" align="right"></a>
 
-**Class:** spearmen · **Category:** infantry
+**Class:** spearmen · **Category:** infantry · **Men per unit:** 20
 
 ## Stats
 
 | | | Rank in roster |
 |---|---:|---|
+| Men per unit | 20 | `█·········` 7% |
 | Attack | 16 | `█████████·` 89% |
 | Charge bonus | 17 | `███████···` 71% |
-| Weapon | spear | |
 | Armour | 12 | `███████···` 71% |
 | Defence skill | 37 | `██████████` 99% |
 | Shield | 7 | `█████████·` 92% |
@@ -22,6 +22,39 @@
 | Recruitment cost | 13,934 dn | `██████████` 100% |
 | Upkeep per turn | 191 dn | `█·········` 6% |
 | Turns to recruit | 4 |  |
+
+### Weapons
+
+| | Primary | Secondary |
+|---|---|---|
+| Attack | 16 | — |
+| Charge bonus | 17 | — |
+| Type | melee · blade | — |
+| Damage | piercing | — |
+| Attributes | light_spear · spear_bonus_8 | — |
+| Min delay between blows | 25 | — |
+
+### Defence
+
+| | Primary | Secondary |
+|---|---|---|
+| Armour | 12 | — |
+| Defence skill | 37 | — |
+| Shield | 7 | — |
+| Material | metal | — |
+
+### Condition, terrain and upkeep
+
+| | |
+|---|---|
+| Hit points | 1 · mount 5 |
+| Ground: scrub / sand / forest / snow | -1 / -2 / -4 / -2 |
+| Heat penalty | 4 |
+| Charge distance | 30 |
+| Fire delay | 0 |
+| Food consumed (low / high) | 60 / 300 |
+| Mass per man | 1.35 |
+| Formation: close / loose | 1 x 1.2 / 2 x 2.4 · 5 ranks · square |
 
 
 **In battle:** A unit suitable for a general · Good stamina

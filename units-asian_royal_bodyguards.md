@@ -4,7 +4,7 @@
 
 <a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/asian_royal_bodyguards_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/asian_royal_bodyguards.png" alt="Asian Royal Bodyguards unit card" width="164" align="right"></a>
 
-**Class:** heavy · **Category:** cavalry · **Men per unit:** 6
+**Class:** heavy · **Category:** cavalry
 
 ## Stats
 
@@ -12,17 +12,48 @@
 |---|---:|---|
 | Attack | 15 | `████████··` 84% |
 | Charge bonus | 37 | `██████████` 98% |
-| Weapon | spear | |
 | Armour | 22 | `██████████` 99% |
 | Defence skill | 23 | `███████···` 66% |
 | Shield | 0 | `█·········` 0% |
 | Morale | 15 | `█████████·` 91% |
 | Discipline | normal | |
 | Training | highly_trained | |
-| Men per unit | 6 | `█·········` 0% |
 | Recruitment cost | 5,146 dn | `██████████` 98% |
 | Upkeep per turn | 78 dn | `█·········` 4% |
 | Turns to recruit | 4 |  |
+
+### Weapons
+
+| | Primary | Secondary |
+|---|---|---|
+| Attack | 15 | 15 |
+| Charge bonus | 37 | 35 |
+| Type | melee · blade | melee · blade |
+| Damage | piercing | slashing |
+| Attributes | — | — |
+| Min delay between blows | 25 | 25 |
+
+### Defence
+
+| | Primary | Secondary |
+|---|---|---|
+| Armour | 22 | — |
+| Defence skill | 23 | — |
+| Shield | 0 | — |
+| Material | metal | — |
+
+### Condition, terrain and upkeep
+
+| | |
+|---|---|
+| Hit points | 1 · mount 15 |
+| Mount | generals horse |
+| Ground: scrub / sand / forest / snow | -6 / -1 / -8 / -1 |
+| Heat penalty | 5 |
+| Charge distance | 40 |
+| Fire delay | 0 |
+| Food consumed (low / high) | 60 / 300 |
+| Formation: close / loose | 2 x 4.8 / 3 x 7.2 · 5 ranks · square |
 
 
 **In battle:** A unit suitable for a general · Good stamina · Powerful charge

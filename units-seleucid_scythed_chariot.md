@@ -4,15 +4,15 @@
 
 <a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/seleucid_scythed_chariot_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/seleucid_scythed_chariot.png" alt="Seleucid Scythed Chariots unit card" width="164" align="right"></a>
 
-**Class:** heavy · **Category:** cavalry
+**Class:** heavy · **Category:** cavalry · **Men per unit:** 18
 
 ## Stats
 
 | | | Rank in roster |
 |---|---:|---|
+| Men per unit | 18 | `█·········` 6% |
 | Attack | 8 | `█·········` 11% |
 | Charge bonus | 15 | `██████····` 64% |
-| Weapon | none | |
 | Armour | 16 | `█████████·` 89% |
 | Defence skill | 19 | `█████·····` 45% |
 | Shield | 0 | `█·········` 0% |
@@ -22,6 +22,46 @@
 | Recruitment cost | 5,118 dn | `██████████` 97% |
 | Upkeep per turn | 1,873 dn | `██████████` 100% |
 | Turns to recruit | 4 |  |
+
+### Weapons
+
+> Its **secondary** attack is the stronger one — 17 against 8.
+
+| | Primary | Secondary |
+|---|---|---|
+| Attack | 8 | 17 |
+| Charge bonus | 15 | 40 |
+| Type | missile · archery | melee · blade |
+| Damage | piercing | slashing |
+| Projectile | arrow | — |
+| Range | 170 | — |
+| Ammunition | 7 | — |
+| Attributes | — | ap · launching |
+| Min delay between blows | 25 | 25 |
+
+### Defence
+
+| | Primary | Secondary |
+|---|---|---|
+| Armour | 16 | 14 |
+| Defence skill | 19 | 8 |
+| Shield | 0 | — |
+| Material | metal | metal |
+
+### Condition, terrain and upkeep
+
+| | |
+|---|---|
+| Hit points | 1 · mount 8 |
+| Mount | scythed chariot |
+| Bonus against mounts | horse -35, elephant -2, chariot -36 |
+| Ground: scrub / sand / forest / snow | -8 / -5 / -8 / -5 |
+| Heat penalty | 1 |
+| Charge distance | 60 |
+| Fire delay | 0 |
+| Food consumed (low / high) | 60 / 300 |
+| Mass per man | 22.52 |
+| Formation: close / loose | 10 x 12 / 15 x 18 · 2 ranks · square |
 
 
 **In battle:** Frighten nearby enemy infantry

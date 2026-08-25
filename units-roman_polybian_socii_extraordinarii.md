@@ -4,15 +4,15 @@
 
 <a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/roman_polybian_socii_extraordinarii_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/roman_polybian_socii_extraordinarii.png" alt="Socii Extraordinarii unit card" width="164" align="right"></a>
 
-**Class:** heavy · **Category:** infantry
+**Class:** heavy · **Category:** infantry · **Men per unit:** 40
 
 ## Stats
 
 | | | Rank in roster |
 |---|---:|---|
+| Men per unit | 40 | `███·······` 27% |
 | Attack | 14 | `███████···` 73% |
 | Charge bonus | 14 | `██████····` 60% |
-| Weapon | spear | |
 | Armour | 11 | `███████···` 66% |
 | Defence skill | 29 | `█████████·` 91% |
 | Shield | 5 | `██████····` 58% |
@@ -22,6 +22,44 @@
 | Recruitment cost | 1,776 dn | `████······` 38% |
 | Upkeep per turn | 650 dn | `██████····` 56% |
 | Turns to recruit | 4 |  |
+
+### Weapons
+
+> Its **secondary** attack is the stronger one — 15 against 14.
+
+| | Primary | Secondary |
+|---|---|---|
+| Attack | 14 | 15 |
+| Charge bonus | 14 | 15 |
+| Type | thrown · blade | melee · blade |
+| Damage | piercing | piercing |
+| Projectile | pilum_early | — |
+| Range | 40 | — |
+| Ammunition | 2 | — |
+| Attributes | ap · prec | — |
+| Min delay between blows | 25 | 25 |
+
+### Defence
+
+| | Primary | Secondary |
+|---|---|---|
+| Armour | 11 | — |
+| Defence skill | 29 | — |
+| Shield | 5 | — |
+| Material | metal | — |
+
+### Condition, terrain and upkeep
+
+| | |
+|---|---|
+| Hit points | 1 · mount 7 |
+| Ground: scrub / sand / forest / snow | 0 / -1 / 0 / -1 |
+| Heat penalty | 3 |
+| Charge distance | 30 |
+| Fire delay | 0 |
+| Food consumed (low / high) | 60 / 300 |
+| Mass per man | 1.25 |
+| Formation: close / loose | 1 x 1.2 / 2 x 2.4 · 5 ranks · square |
 
 
 **In battle:** Can sap · Good stamina

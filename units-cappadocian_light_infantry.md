@@ -4,15 +4,15 @@
 
 <a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/cappadocian_light_infantry_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/cappadocian_light_infantry.png" alt="Cappadocian Light Infantry unit card" width="164" align="right"></a>
 
-**Class:** spearmen · **Category:** infantry
+**Class:** spearmen · **Category:** infantry · **Men per unit:** 40
 
 ## Stats
 
 | | | Rank in roster |
 |---|---:|---|
+| Men per unit | 40 | `███·······` 27% |
 | Attack | 10 | `███·······` 28% |
 | Charge bonus | 9 | `███·······` 33% |
-| Weapon | spear | |
 | Armour | 2 | `█·········` 13% |
 | Defence skill | 25 | `███████···` 74% |
 | Shield | 2 | `███·······` 26% |
@@ -22,6 +22,42 @@
 | Recruitment cost | 1,591 dn | `███·······` 25% |
 | Upkeep per turn | 582 dn | `████······` 37% |
 | Turns to recruit | 2 |  |
+
+### Weapons
+
+| | Primary | Secondary |
+|---|---|---|
+| Attack | 10 | 10 |
+| Charge bonus | 9 | 11 |
+| Type | thrown · blade | melee · blade |
+| Damage | piercing | piercing |
+| Projectile | javelin | — |
+| Range | 50 | — |
+| Ammunition | 4 | — |
+| Attributes | prec · thrown | light_spear · spear_bonus_8 |
+| Min delay between blows | 25 | 25 |
+
+### Defence
+
+| | Primary | Secondary |
+|---|---|---|
+| Armour | 2 | — |
+| Defence skill | 25 | — |
+| Shield | 2 | — |
+| Material | flesh | — |
+
+### Condition, terrain and upkeep
+
+| | |
+|---|---|
+| Hit points | 1 · mount 6 |
+| Ground: scrub / sand / forest / snow | 0 / 0 / -1 / 0 |
+| Heat penalty | 0 |
+| Charge distance | 30 |
+| Fire delay | 0 |
+| Food consumed (low / high) | 60 / 300 |
+| Mass per man | 0.84 |
+| Formation: close / loose | 1.1 x 1.3 / 2.2 x 2.6 · 5 ranks · square |
 
 
 **In battle:** Can sap · Very good stamina

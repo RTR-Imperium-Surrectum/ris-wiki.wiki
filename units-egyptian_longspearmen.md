@@ -4,15 +4,15 @@
 
 <a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/egyptian_longspearmen_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/egyptian_longspearmen.png" alt="Egyptian Longspearmen unit card" width="164" align="right"></a>
 
-**Class:** spearmen · **Category:** infantry
+**Class:** spearmen · **Category:** infantry · **Men per unit:** 60
 
 ## Stats
 
 | | | Rank in roster |
 |---|---:|---|
+| Men per unit | 60 | `█████████·` 89% |
 | Attack | 5 | `█·········` 0% |
 | Charge bonus | 4 | `██········` 21% |
-| Weapon | spear | |
 | Armour | 7 | `████······` 42% |
 | Defence skill | 24 | `███████···` 70% |
 | Shield | 6 | `█████████·` 91% |
@@ -22,6 +22,39 @@
 | Recruitment cost | 1,530 dn | `██········` 20% |
 | Upkeep per turn | 560 dn | `███·······` 30% |
 | Turns to recruit | 2 |  |
+
+### Weapons
+
+| | Primary | Secondary |
+|---|---|---|
+| Attack | 5 | — |
+| Charge bonus | 4 | — |
+| Type | melee · blade | — |
+| Damage | piercing | — |
+| Attributes | light_spear · spear_bonus_8 | — |
+| Min delay between blows | 25 | — |
+
+### Defence
+
+| | Primary | Secondary |
+|---|---|---|
+| Armour | 7 | — |
+| Defence skill | 24 | — |
+| Shield | 6 | — |
+| Material | leather | — |
+
+### Condition, terrain and upkeep
+
+| | |
+|---|---|
+| Hit points | 1 · mount 5 |
+| Ground: scrub / sand / forest / snow | -1 / -1 / -2 / -1 |
+| Heat penalty | -2 |
+| Charge distance | 30 |
+| Fire delay | 0 |
+| Food consumed (low / high) | 60 / 300 |
+| Mass per man | 1.05 |
+| Formation: close / loose | 1.2 x 1.4 / 2.4 x 2.8 · 7 ranks · square |
 
 
 **In battle:** Can hide in long grass · Very good stamina

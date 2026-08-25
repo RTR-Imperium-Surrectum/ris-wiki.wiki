@@ -4,7 +4,7 @@
 
 <a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/suebian_bodyguard_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/suebian_bodyguard.png" alt="Suebian Bodyguard (Frameae and Swords) unit card" width="164" align="right"></a>
 
-**Class:** heavy · **Category:** cavalry · **Men per unit:** 6
+**Class:** heavy · **Category:** cavalry
 
 ## Stats
 
@@ -12,17 +12,54 @@
 |---|---:|---|
 | Attack | 16 | `█████████·` 89% |
 | Charge bonus | 27 | `█████████·` 85% |
-| Weapon | spear | |
 | Armour | 12 | `███████···` 71% |
 | Defence skill | 24 | `███████···` 70% |
 | Shield | 5 | `██████····` 58% |
 | Morale | 16 | `██████████` 97% |
 | Discipline | impetuous | |
 | Training | highly_trained | |
-| Men per unit | 6 | `█·········` 0% |
 | Recruitment cost | 4,807 dn | `██████████` 96% |
 | Upkeep per turn | 73 dn | `█·········` 3% |
 | Turns to recruit | 4 |  |
+
+### Weapons
+
+> Its **secondary** attack is the stronger one — 17 against 16.
+
+| | Primary | Secondary |
+|---|---|---|
+| Attack | 16 | 17 |
+| Charge bonus | 27 | 27 |
+| Type | thrown · blade | melee · blade |
+| Damage | piercing | slashing |
+| Projectile | javelin | — |
+| Range | 50 | — |
+| Ammunition | 7 | — |
+| Attributes | thrown | — |
+| Min delay between blows | 25 | 25 |
+
+### Defence
+
+| | Primary | Secondary |
+|---|---|---|
+| Armour | 12 | — |
+| Defence skill | 24 | — |
+| Shield | 5 | — |
+| Material | leather | — |
+
+### Condition, terrain and upkeep
+
+| | |
+|---|---|
+| Hit points | 1 · mount 12 |
+| Mount | generals horse |
+| Bonus against mounts | horse +9, chariot +9, camel +9 |
+| Ground: scrub / sand / forest / snow | -2 / -1 / -5 / -1 |
+| Heat penalty | 3 |
+| Charge distance | 40 |
+| Fire delay | 0 |
+| Food consumed (low / high) | 60 / 300 |
+| Formation: close / loose | 2 x 4.8 / 3 x 7.2 · 5 ranks · square |
 
 
 **In battle:** A unit suitable for a general · Powerful charge

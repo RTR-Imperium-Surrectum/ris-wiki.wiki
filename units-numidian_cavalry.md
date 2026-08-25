@@ -4,15 +4,15 @@
 
 <a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/numidian_cavalry_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/numidian_cavalry.png" alt="Numidian Cavalry unit card" width="164" align="right"></a>
 
-**Class:** light · **Category:** cavalry
+**Class:** light · **Category:** cavalry · **Men per unit:** 32
 
 ## Stats
 
 | | | Rank in roster |
 |---|---:|---|
+| Men per unit | 32 | `███·······` 26% |
 | Attack | 11 | `█████·····` 45% |
 | Charge bonus | 21 | `████████··` 76% |
-| Weapon | spear | |
 | Armour | 1 | `█·········` 0% |
 | Defence skill | 18 | `████······` 38% |
 | Shield | 3 | `████······` 37% |
@@ -22,6 +22,43 @@
 | Recruitment cost | 1,667 dn | `███·······` 32% |
 | Upkeep per turn | 671 dn | `██████····` 63% |
 | Turns to recruit | 2 |  |
+
+### Weapons
+
+| | Primary | Secondary |
+|---|---|---|
+| Attack | 11 | 10 |
+| Charge bonus | 21 | 27 |
+| Type | thrown · blade | melee · blade |
+| Damage | piercing | piercing |
+| Projectile | javelin | — |
+| Range | 60 | — |
+| Ammunition | 7 | — |
+| Attributes | thrown | — |
+| Min delay between blows | 25 | 25 |
+
+### Defence
+
+| | Primary | Secondary |
+|---|---|---|
+| Armour | 1 | — |
+| Defence skill | 18 | — |
+| Shield | 3 | — |
+| Material | flesh | — |
+
+### Condition, terrain and upkeep
+
+| | |
+|---|---|
+| Hit points | 1 · mount 6 |
+| Mount | light horse |
+| Ground: scrub / sand / forest / snow | 0 / 0 / -4 / 0 |
+| Heat penalty | -2 |
+| Charge distance | 40 |
+| Fire delay | 0 |
+| Food consumed (low / high) | 60 / 300 |
+| Mass per man | 2.86 |
+| Formation: close / loose | 2.2 x 5.2 / 3.3 x 7.8 · 5 ranks · square |
 
 
 <details>

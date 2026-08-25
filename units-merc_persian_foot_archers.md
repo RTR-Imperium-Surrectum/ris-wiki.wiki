@@ -6,7 +6,7 @@
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building. The mod already names it as one.
 
-**Class:** missile · **Category:** infantry · **Men per unit:** 40
+**Class:** missile · **Category:** infantry
 
 ## Stats
 
@@ -14,17 +14,51 @@
 |---|---:|---|
 | Attack | 8 | `█·········` 11% |
 | Charge bonus | 0 | `█·········` 0% |
-| Weapon | none | |
 | Armour | 4 | `███·······` 33% |
 | Defence skill | 8 | `█·········` 2% |
 | Shield | 0 | `█·········` 0% |
 | Morale | 4 | `█·········` 0% |
 | Discipline | low | |
 | Training | untrained | |
-| Men per unit | 40 | `████······` 36% |
 | Recruitment cost | 1,726 dn | `████······` 35% |
 | Upkeep per turn | 421 dn | `██········` 15% |
 | Turns to recruit | 2 |  |
+
+### Weapons
+
+| | Primary | Secondary |
+|---|---|---|
+| Attack | 8 | 2 |
+| Charge bonus | 0 | 0 |
+| Type | missile · archery | melee · simple |
+| Damage | piercing | piercing |
+| Projectile | arrow | — |
+| Range | 170 | — |
+| Ammunition | 25 | — |
+| Attributes | — | — |
+| Min delay between blows | 25 | 25 |
+
+### Defence
+
+| | Primary | Secondary |
+|---|---|---|
+| Armour | 4 | — |
+| Defence skill | 8 | — |
+| Shield | 0 | — |
+| Material | leather | — |
+
+### Condition, terrain and upkeep
+
+| | |
+|---|---|
+| Hit points | 1 · mount 6 |
+| Bonus against mounts | elephant -1 |
+| Ground: scrub / sand / forest / snow | 0 / 0 / 0 / 0 |
+| Heat penalty | -2 |
+| Charge distance | 30 |
+| Fire delay | 0 |
+| Food consumed (low / high) | 60 / 300 |
+| Formation: close / loose | 1.2 x 2.8 / 2.16 x 5.04 · 5 ranks · square |
 
 
 **In battle:** Can hide in long grass · Very good stamina

@@ -4,7 +4,7 @@
 
 <a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/sogdian_heavy_horse_archers_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/sogdian_heavy_horse_archers.png" alt="Sogdian Heavy Horse Archers unit card" width="164" align="right"></a>
 
-**Class:** missile · **Category:** cavalry · **Men per unit:** 32
+**Class:** missile · **Category:** cavalry
 
 ## Stats
 
@@ -12,17 +12,52 @@
 |---|---:|---|
 | Attack | 11 | `█████·····` 45% |
 | Charge bonus | 23 | `████████··` 79% |
-| Weapon | none | |
 | Armour | 13 | `████████··` 77% |
 | Defence skill | 16 | `███·······` 28% |
 | Shield | 0 | `█·········` 0% |
 | Morale | 12 | `██████····` 58% |
 | Discipline | normal | |
 | Training | trained | |
-| Men per unit | 32 | `██········` 18% |
 | Recruitment cost | 2,537 dn | `███████···` 73% |
 | Upkeep per turn | 1,021 dn | `█████████·` 91% |
 | Turns to recruit | 4 |  |
+
+### Weapons
+
+| | Primary | Secondary |
+|---|---|---|
+| Attack | 11 | 10 |
+| Charge bonus | 23 | 28 |
+| Type | missile · archery | melee · blade |
+| Damage | piercing | piercing |
+| Projectile | arrow | — |
+| Range | 170 | — |
+| Ammunition | 25 | — |
+| Attributes | — | — |
+| Min delay between blows | 25 | 25 |
+
+### Defence
+
+| | Primary | Secondary |
+|---|---|---|
+| Armour | 13 | — |
+| Defence skill | 16 | — |
+| Shield | 0 | — |
+| Material | metal | — |
+
+### Condition, terrain and upkeep
+
+| | |
+|---|---|
+| Hit points | 1 · mount 11 |
+| Mount | generals horse |
+| Bonus against mounts | elephant -1 |
+| Ground: scrub / sand / forest / snow | -2 / -1 / -5 / -1 |
+| Heat penalty | 2 |
+| Charge distance | 40 |
+| Fire delay | 0 |
+| Food consumed (low / high) | 60 / 300 |
+| Formation: close / loose | 2 x 4.8 / 3.6 x 6.72 · 5 ranks · square |
 
 
 **In battle:** Can form Cantabrian circle · Very good stamina

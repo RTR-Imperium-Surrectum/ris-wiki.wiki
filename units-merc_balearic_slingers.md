@@ -6,7 +6,7 @@
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building. The mod already names it as one.
 
-**Class:** missile · **Category:** infantry · **Men per unit:** 40
+**Class:** missile · **Category:** infantry
 
 ## Stats
 
@@ -14,17 +14,52 @@
 |---|---:|---|
 | Attack | 7 | `█·········` 9% |
 | Charge bonus | 8 | `███·······` 32% |
-| Weapon | none | |
 | Armour | 2 | `█·········` 13% |
 | Defence skill | 14 | `██········` 18% |
 | Shield | 0 | `█·········` 0% |
 | Morale | 9 | `███·······` 27% |
 | Discipline | normal | |
 | Training | untrained | |
-| Men per unit | 40 | `████······` 36% |
 | Recruitment cost | 2,694 dn | `████████··` 78% |
 | Upkeep per turn | 657 dn | `██████····` 58% |
 | Turns to recruit | 3 |  |
+
+### Weapons
+
+> Its **secondary** attack is the stronger one — 9 against 7.
+
+| | Primary | Secondary |
+|---|---|---|
+| Attack | 7 | 9 |
+| Charge bonus | 8 | 10 |
+| Type | missile · archery | melee · blade |
+| Damage | blunt | slashing |
+| Projectile | stone | — |
+| Range | 160 | — |
+| Ammunition | 25 | — |
+| Attributes | ap | — |
+| Min delay between blows | 25 | 25 |
+
+### Defence
+
+| | Primary | Secondary |
+|---|---|---|
+| Armour | 2 | — |
+| Defence skill | 14 | — |
+| Shield | 0 | — |
+| Material | leather | — |
+
+### Condition, terrain and upkeep
+
+| | |
+|---|---|
+| Hit points | 1 · mount 5 |
+| Ground: scrub / sand / forest / snow | 0 / 0 / 0 / 0 |
+| Heat penalty | 0 |
+| Charge distance | 30 |
+| Fire delay | 0 |
+| Food consumed (low / high) | 60 / 300 |
+| Formation: close / loose | 1.2 x 2.8 / 2.16 x 5.04 · 5 ranks · square |
 
 
 **In battle:** Can hide in long grass · Very good stamina

@@ -4,15 +4,15 @@
 
 <a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/frentani_cavalry_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/frentani_cavalry.png" alt="Frentani Cavalry unit card" width="164" align="right"></a>
 
-**Class:** heavy · **Category:** cavalry
+**Class:** heavy · **Category:** cavalry · **Men per unit:** 30
 
 ## Stats
 
 | | | Rank in roster |
 |---|---:|---|
+| Men per unit | 30 | `█·········` 8% |
 | Attack | 10 | `███·······` 28% |
 | Charge bonus | 28 | `█████████·` 86% |
-| Weapon | spear | |
 | Armour | 10 | `██████····` 55% |
 | Defence skill | 17 | `████······` 35% |
 | Shield | 4 | `█████·····` 49% |
@@ -22,6 +22,40 @@
 | Recruitment cost | 2,053 dn | `█████·····` 53% |
 | Upkeep per turn | 827 dn | `████████··` 81% |
 | Turns to recruit | 4 |  |
+
+### Weapons
+
+| | Primary | Secondary |
+|---|---|---|
+| Attack | 10 | 10 |
+| Charge bonus | 28 | 22 |
+| Type | melee · blade | melee · blade |
+| Damage | piercing | piercing |
+| Attributes | — | — |
+| Min delay between blows | 25 | 25 |
+
+### Defence
+
+| | Primary | Secondary |
+|---|---|---|
+| Armour | 10 | — |
+| Defence skill | 17 | — |
+| Shield | 4 | — |
+| Material | metal | — |
+
+### Condition, terrain and upkeep
+
+| | |
+|---|---|
+| Hit points | 1 · mount 8 |
+| Mount | medium horse |
+| Ground: scrub / sand / forest / snow | -2 / -1 / -7 / -1 |
+| Heat penalty | 2 |
+| Charge distance | 40 |
+| Fire delay | 0 |
+| Food consumed (low / high) | 60 / 300 |
+| Mass per man | 3.1 |
+| Formation: close / loose | 2 x 4.8 / 3 x 7.2 · 5 ranks · square |
 
 
 **In battle:** Good stamina

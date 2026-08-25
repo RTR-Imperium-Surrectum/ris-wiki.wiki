@@ -4,15 +4,15 @@
 
 <a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/ballistas_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/ballistas.png" alt="Ballistas unit card" width="164" align="right"></a>
 
-**Class:** missile · **Category:** siege
+**Class:** missile · **Category:** siege · **Men per unit:** 12
 
 ## Stats
 
 | | | Rank in roster |
 |---|---:|---|
+| Men per unit | 12 | `█·········` 6% |
 | Attack | 6 | `█·········` 5% |
 | Charge bonus | 0 | `█·········` 0% |
-| Weapon | knife | |
 | Armour | 9 | `█████·····` 51% |
 | Defence skill | 7 | `█·········` 1% |
 | Shield | 0 | `█·········` 0% |
@@ -22,6 +22,44 @@
 | Recruitment cost | 1,753 dn | `████······` 36% |
 | Upkeep per turn | 642 dn | `█████·····` 54% |
 | Turns to recruit | 2 |  |
+
+### Weapons
+
+> Its **secondary** attack is the stronger one — 25 against 6.
+
+| | Primary | Secondary |
+|---|---|---|
+| Attack | 6 | 25 |
+| Charge bonus | 0 | 0 |
+| Type | melee · simple | siege_missile · siege |
+| Damage | piercing | piercing |
+| Projectile | — | ballista |
+| Range | — | 260 |
+| Ammunition | — | 60 |
+| Attributes | — | ap · bp · launching |
+| Min delay between blows | 25 | 25 |
+
+### Defence
+
+| | Primary | Secondary |
+|---|---|---|
+| Armour | 9 | — |
+| Defence skill | 7 | — |
+| Shield | 0 | — |
+| Material | leather | — |
+
+### Condition, terrain and upkeep
+
+| | |
+|---|---|
+| Hit points | 1 · mount 5 |
+| Ground: scrub / sand / forest / snow | 0 / -1 / 0 / -1 |
+| Heat penalty | 0 |
+| Charge distance | 30 |
+| Fire delay | 0 |
+| Food consumed (low / high) | 60 / 300 |
+| Mass per man | 0.97 |
+| Formation: close / loose | 1.5 x 1.8 / 3 x 3.6 · 3 ranks · square |
 
 
 <details>

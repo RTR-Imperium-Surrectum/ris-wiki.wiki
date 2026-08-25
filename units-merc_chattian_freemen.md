@@ -6,7 +6,7 @@
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building. The mod calls it "Chattian Freemen"; this wiki prefixes "Mercenary" so the roster reads unambiguously.
 
-**Class:** light · **Category:** infantry · **Men per unit:** 40
+**Class:** light · **Category:** infantry
 
 ## Stats
 
@@ -14,17 +14,50 @@
 |---|---:|---|
 | Attack | 12 | `██████····` 55% |
 | Charge bonus | 4 | `██········` 21% |
-| Weapon | spear | |
 | Armour | 3 | `██········` 22% |
 | Defence skill | 32 | `██████████` 96% |
 | Shield | 6 | `█████████·` 91% |
 | Morale | 14 | `████████··` 79% |
 | Discipline | normal | |
 | Training | highly_trained | |
-| Men per unit | 40 | `████······` 36% |
 | Recruitment cost | 2,810 dn | `████████··` 81% |
 | Upkeep per turn | 686 dn | `███████···` 65% |
 | Turns to recruit | 2 |  |
+
+### Weapons
+
+| | Primary | Secondary |
+|---|---|---|
+| Attack | 12 | 9 |
+| Charge bonus | 4 | 4 |
+| Type | thrown · blade | melee · blade |
+| Damage | piercing | piercing |
+| Projectile | javelin | — |
+| Range | 50 | — |
+| Ammunition | 3 | — |
+| Attributes | thrown | — |
+| Min delay between blows | 25 | 25 |
+
+### Defence
+
+| | Primary | Secondary |
+|---|---|---|
+| Armour | 3 | — |
+| Defence skill | 32 | — |
+| Shield | 6 | — |
+| Material | leather | — |
+
+### Condition, terrain and upkeep
+
+| | |
+|---|---|
+| Hit points | 1 · mount 6 |
+| Ground: scrub / sand / forest / snow | 0 / 0 / 0 / 0 |
+| Heat penalty | 0 |
+| Charge distance | 30 |
+| Fire delay | 0 |
+| Food consumed (low / high) | 60 / 300 |
+| Formation: close / loose | 0.75 x 0.9 / 1 x 1.4 · 5 ranks · square |
 
 
 **In battle:** Can sap · Very good stamina

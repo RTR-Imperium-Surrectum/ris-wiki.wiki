@@ -4,7 +4,7 @@
 
 <a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/dian_swordsmen_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/dian_swordsmen.png" alt="Scordisci Swordsmen unit card" width="164" align="right"></a>
 
-**Class:** heavy · **Category:** infantry · **Men per unit:** 40
+**Class:** heavy · **Category:** infantry
 
 ## Stats
 
@@ -12,17 +12,50 @@
 |---|---:|---|
 | Attack | 13 | `██████····` 64% |
 | Charge bonus | 18 | `███████···` 72% |
-| Weapon | spear | |
 | Armour | 11 | `███████···` 66% |
 | Defence skill | 20 | `█████·····` 48% |
 | Shield | 4 | `█████·····` 49% |
 | Morale | 10 | `███·······` 30% |
 | Discipline | normal | |
 | Training | untrained | |
-| Men per unit | 40 | `████······` 36% |
 | Recruitment cost | 1,635 dn | `███·······` 29% |
 | Upkeep per turn | 598 dn | `████······` 43% |
 | Turns to recruit | 3 |  |
+
+### Weapons
+
+| | Primary | Secondary |
+|---|---|---|
+| Attack | 13 | 12 |
+| Charge bonus | 18 | 21 |
+| Type | thrown · blade | melee · blade |
+| Damage | piercing | slashing |
+| Projectile | javelin | — |
+| Range | 50 | — |
+| Ammunition | 2 | — |
+| Attributes | prec | — |
+| Min delay between blows | 25 | 25 |
+
+### Defence
+
+| | Primary | Secondary |
+|---|---|---|
+| Armour | 11 | — |
+| Defence skill | 20 | — |
+| Shield | 4 | — |
+| Material | metal | — |
+
+### Condition, terrain and upkeep
+
+| | |
+|---|---|
+| Hit points | 1 · mount 6 |
+| Ground: scrub / sand / forest / snow | 0 / -1 / 0 / -1 |
+| Heat penalty | 3 |
+| Charge distance | 30 |
+| Fire delay | 0 |
+| Food consumed (low / high) | 60 / 300 |
+| Formation: close / loose | 1.1 x 1.3 / 2.2 x 2.6 · 5 ranks · square |
 
 
 **In battle:** Can hide in long grass · Can sap · Very good stamina

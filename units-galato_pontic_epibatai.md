@@ -4,15 +4,15 @@
 
 <a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/galato_pontic_epibatai_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/galato_pontic_epibatai.png" alt="Galato-Pontic Epibatai unit card" width="164" align="right"></a>
 
-**Class:** missile · **Category:** infantry
+**Class:** missile · **Category:** infantry · **Men per unit:** 40
 
 ## Stats
 
 | | | Rank in roster |
 |---|---:|---|
+| Men per unit | 40 | `███·······` 27% |
 | Attack | 6 | `█·········` 5% |
 | Charge bonus | 16 | `███████···` 69% |
-| Weapon | none | |
 | Armour | 3 | `██········` 22% |
 | Defence skill | 18 | `████······` 38% |
 | Shield | 4 | `█████·····` 49% |
@@ -22,6 +22,44 @@
 | Recruitment cost | 1,814 dn | `████······` 41% |
 | Upkeep per turn | 664 dn | `██████····` 60% |
 | Turns to recruit | 3 |  |
+
+### Weapons
+
+> Its **secondary** attack is the stronger one — 15 against 6.
+
+| | Primary | Secondary |
+|---|---|---|
+| Attack | 6 | 15 |
+| Charge bonus | 16 | 22 |
+| Type | missile · archery | melee · blade |
+| Damage | blunt | slashing |
+| Projectile | stone | — |
+| Range | 130 | — |
+| Ammunition | 27 | — |
+| Attributes | — | — |
+| Min delay between blows | 25 | 25 |
+
+### Defence
+
+| | Primary | Secondary |
+|---|---|---|
+| Armour | 3 | — |
+| Defence skill | 18 | — |
+| Shield | 4 | — |
+| Material | flesh | — |
+
+### Condition, terrain and upkeep
+
+| | |
+|---|---|
+| Hit points | 1 · mount 6 |
+| Ground: scrub / sand / forest / snow | 0 / 0 / 0 / 0 |
+| Heat penalty | 0 |
+| Charge distance | 30 |
+| Fire delay | 0 |
+| Food consumed (low / high) | 60 / 300 |
+| Mass per man | 0.91 |
+| Formation: close / loose | 1.2 x 1.4 / 2.4 x 2.8 · 5 ranks · square |
 
 
 **In battle:** Can sap · Very good stamina

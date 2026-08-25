@@ -4,15 +4,15 @@
 
 <a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/late_therapeia_cavalry_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/late_therapeia_cavalry.png" alt="Ptolemaic General's Bodyguard (Late) unit card" width="164" align="right"></a>
 
-**Class:** heavy · **Category:** cavalry
+**Class:** heavy · **Category:** cavalry · **Men per unit:** 6
 
 ## Stats
 
 | | | Rank in roster |
 |---|---:|---|
+| Men per unit | 6 | `█·········` 0% |
 | Attack | 13 | `██████····` 64% |
 | Charge bonus | 35 | `██████████` 96% |
-| Weapon | spear | |
 | Armour | 20 | `██████████` 98% |
 | Defence skill | 21 | `█████·····` 54% |
 | Shield | 0 | `█·········` 0% |
@@ -22,6 +22,42 @@
 | Recruitment cost | 5,176 dn | `██████████` 98% |
 | Upkeep per turn | 78 dn | `█·········` 4% |
 | Turns to recruit | 4 |  |
+
+### Weapons
+
+> Its **secondary** attack is the stronger one — 14 against 13.
+
+| | Primary | Secondary |
+|---|---|---|
+| Attack | 13 | 14 |
+| Charge bonus | 35 | 29 |
+| Type | melee · blade | melee · blade |
+| Damage | piercing | slashing |
+| Attributes | — | — |
+| Min delay between blows | 25 | 25 |
+
+### Defence
+
+| | Primary | Secondary |
+|---|---|---|
+| Armour | 20 | — |
+| Defence skill | 21 | — |
+| Shield | 0 | — |
+| Material | flesh | — |
+
+### Condition, terrain and upkeep
+
+| | |
+|---|---|
+| Hit points | 1 · mount 13 |
+| Mount | hetairoi horse |
+| Ground: scrub / sand / forest / snow | -6 / -1 / -8 / -1 |
+| Heat penalty | 4 |
+| Charge distance | 40 |
+| Fire delay | 0 |
+| Food consumed (low / high) | 60 / 300 |
+| Mass per man | 3.85 |
+| Formation: close / loose | 2 x 4.8 / 3 x 7.2 · 5 ranks · square |
 
 
 **In battle:** Powerful charge

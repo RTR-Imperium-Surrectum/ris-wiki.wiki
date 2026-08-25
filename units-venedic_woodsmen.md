@@ -4,7 +4,7 @@
 
 <a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/venedic_woodsmen_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/venedic_woodsmen.png" alt="Slavic Infantry unit card" width="164" align="right"></a>
 
-**Class:** spearmen · **Category:** infantry · **Men per unit:** 60
+**Class:** spearmen · **Category:** infantry
 
 ## Stats
 
@@ -12,17 +12,47 @@
 |---|---:|---|
 | Attack | 5 | `█·········` 0% |
 | Charge bonus | 4 | `██········` 21% |
-| Weapon | spear | |
 | Armour | 3 | `██········` 22% |
 | Defence skill | 23 | `███████···` 66% |
 | Shield | 5 | `██████····` 58% |
 | Morale | 7 | `█·········` 11% |
 | Discipline | low | |
 | Training | untrained | |
-| Men per unit | 60 | `████████··` 84% |
 | Recruitment cost | 1,521 dn | `██········` 19% |
 | Upkeep per turn | 557 dn | `███·······` 30% |
 | Turns to recruit | 2 |  |
+
+### Weapons
+
+| | Primary | Secondary |
+|---|---|---|
+| Attack | 5 | — |
+| Charge bonus | 4 | — |
+| Type | melee · blade | — |
+| Damage | piercing | — |
+| Attributes | light_spear · spear_bonus_8 | — |
+| Min delay between blows | 25 | — |
+
+### Defence
+
+| | Primary | Secondary |
+|---|---|---|
+| Armour | 3 | — |
+| Defence skill | 23 | — |
+| Shield | 5 | — |
+| Material | leather | — |
+
+### Condition, terrain and upkeep
+
+| | |
+|---|---|
+| Hit points | 1 · mount 5 |
+| Ground: scrub / sand / forest / snow | 7 / 0 / 6 / 0 |
+| Heat penalty | 0 |
+| Charge distance | 30 |
+| Fire delay | 0 |
+| Food consumed (low / high) | 60 / 300 |
+| Formation: close / loose | 1.1 x 1.3 / 2.2 x 2.6 · 5 ranks · horde |
 
 
 **In battle:** Can hide in long grass · Very good stamina

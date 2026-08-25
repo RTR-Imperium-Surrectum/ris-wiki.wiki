@@ -4,7 +4,7 @@
 
 <a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/salluvian_swordsmen_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/salluvian_swordsmen.png" alt="Salluvian Swordsmen unit card" width="164" align="right"></a>
 
-**Class:** heavy · **Category:** infantry · **Men per unit:** 40
+**Class:** heavy · **Category:** infantry
 
 ## Stats
 
@@ -12,17 +12,52 @@
 |---|---:|---|
 | Attack | 14 | `███████···` 73% |
 | Charge bonus | 20 | `███████···` 74% |
-| Weapon | spear | |
 | Armour | 14 | `████████··` 81% |
 | Defence skill | 22 | `██████····` 59% |
 | Shield | 5 | `██████····` 58% |
 | Morale | 11 | `████······` 40% |
 | Discipline | normal | |
 | Training | untrained | |
-| Men per unit | 40 | `████······` 36% |
 | Recruitment cost | 1,907 dn | `█████·····` 47% |
 | Upkeep per turn | 698 dn | `███████···` 67% |
 | Turns to recruit | 4 |  |
+
+### Weapons
+
+> Its **secondary** attack is the stronger one — 16 against 14.
+
+| | Primary | Secondary |
+|---|---|---|
+| Attack | 14 | 16 |
+| Charge bonus | 20 | 26 |
+| Type | thrown · blade | melee · blade |
+| Damage | piercing | slashing |
+| Projectile | javelin | — |
+| Range | 50 | — |
+| Ammunition | 2 | — |
+| Attributes | prec | — |
+| Min delay between blows | 25 | 25 |
+
+### Defence
+
+| | Primary | Secondary |
+|---|---|---|
+| Armour | 14 | — |
+| Defence skill | 22 | — |
+| Shield | 5 | — |
+| Material | metal | — |
+
+### Condition, terrain and upkeep
+
+| | |
+|---|---|
+| Hit points | 1 · mount 6 |
+| Ground: scrub / sand / forest / snow | 0 / -2 / 0 / -2 |
+| Heat penalty | 4 |
+| Charge distance | 30 |
+| Fire delay | 0 |
+| Food consumed (low / high) | 60 / 300 |
+| Formation: close / loose | 1 x 1.2 / 2 x 2.4 · 5 ranks · square |
 
 
 **In battle:** Can sap · Very good stamina

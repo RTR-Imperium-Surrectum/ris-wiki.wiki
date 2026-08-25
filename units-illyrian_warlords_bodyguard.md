@@ -4,15 +4,15 @@
 
 <a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/illyrian_warlords_bodyguard_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/illyrian_warlords_bodyguard.png" alt="Southern Illyrian General's Bodyguard unit card" width="164" align="right"></a>
 
-**Class:** heavy · **Category:** cavalry
+**Class:** heavy · **Category:** cavalry · **Men per unit:** 6
 
 ## Stats
 
 | | | Rank in roster |
 |---|---:|---|
+| Men per unit | 6 | `█·········` 0% |
 | Attack | 11 | `█████·····` 45% |
 | Charge bonus | 27 | `█████████·` 85% |
-| Weapon | spear | |
 | Armour | 13 | `████████··` 77% |
 | Defence skill | 18 | `████······` 38% |
 | Shield | 5 | `██████····` 58% |
@@ -22,6 +22,40 @@
 | Recruitment cost | 3,954 dn | `█████████·` 92% |
 | Upkeep per turn | 60 dn | `█·········` 1% |
 | Turns to recruit | 4 |  |
+
+### Weapons
+
+| | Primary | Secondary |
+|---|---|---|
+| Attack | 11 | 8 |
+| Charge bonus | 27 | 24 |
+| Type | melee · blade | melee · blade |
+| Damage | piercing | slashing |
+| Attributes | — | ap |
+| Min delay between blows | 25 | 25 |
+
+### Defence
+
+| | Primary | Secondary |
+|---|---|---|
+| Armour | 13 | — |
+| Defence skill | 18 | — |
+| Shield | 5 | — |
+| Material | leather | — |
+
+### Condition, terrain and upkeep
+
+| | |
+|---|---|
+| Hit points | 1 · mount 12 |
+| Mount | heavy horse |
+| Ground: scrub / sand / forest / snow | -4 / -1 / -8 / -1 |
+| Heat penalty | 2 |
+| Charge distance | 40 |
+| Fire delay | 0 |
+| Food consumed (low / high) | 60 / 300 |
+| Mass per man | 3.2 |
+| Formation: close / loose | 2 x 4.8 / 3 x 7.2 · 5 ranks · square |
 
 
 **In battle:** A unit suitable for a general · Good stamina · Powerful charge

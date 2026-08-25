@@ -4,7 +4,7 @@
 
 <a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/brittonic_heavy_chariots_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/brittonic_heavy_chariots.png" alt="Brittonic Heavy Chariots unit card" width="164" align="right"></a>
 
-**Class:** heavy · **Category:** cavalry · **Men per unit:** 12
+**Class:** heavy · **Category:** cavalry
 
 ## Stats
 
@@ -12,17 +12,54 @@
 |---|---:|---|
 | Attack | 14 | `███████···` 73% |
 | Charge bonus | 12 | `████······` 43% |
-| Weapon | spear | |
 | Armour | 5 | `████······` 36% |
 | Defence skill | 15 | `██········` 24% |
 | Shield | 5 | `██████····` 58% |
 | Morale | 15 | `█████████·` 91% |
 | Discipline | normal | |
 | Training | trained | |
-| Men per unit | 12 | `█·········` 7% |
 | Recruitment cost | 7,007 dn | `██████████` 99% |
 | Upkeep per turn | 769 dn | `████████··` 76% |
 | Turns to recruit | 4 |  |
+
+### Weapons
+
+> Its **secondary** attack is the stronger one — 27 against 14.
+
+| | Primary | Secondary |
+|---|---|---|
+| Attack | 14 | 27 |
+| Charge bonus | 12 | 43 |
+| Type | thrown · blade | melee · other |
+| Damage | piercing | blunt |
+| Projectile | javelin | — |
+| Range | 50 | — |
+| Ammunition | 7 | — |
+| Attributes | thrown | launching |
+| Min delay between blows | 25 | 25 |
+
+### Defence
+
+| | Primary | Secondary |
+|---|---|---|
+| Armour | 5 | 14 |
+| Defence skill | 15 | 2 |
+| Shield | 5 | — |
+| Material | leather | flesh |
+
+### Condition, terrain and upkeep
+
+| | |
+|---|---|
+| Hit points | 1 · mount 4 |
+| Mount | barbarian heavy chariot |
+| Bonus against mounts | horse -35, chariot -35 |
+| Ground: scrub / sand / forest / snow | -7 / -3 / -8 / -3 |
+| Heat penalty | 2 |
+| Charge distance | 60 |
+| Fire delay | 0 |
+| Food consumed (low / high) | 60 / 300 |
+| Formation: close / loose | 10 x 12 / 15 x 18 · 2 ranks · square |
 
 
 **In battle:** Frighten nearby enemy infantry

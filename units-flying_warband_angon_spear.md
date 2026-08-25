@@ -4,7 +4,7 @@
 
 <a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/flying_warband_angon_spear_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/flying_warband_angon_spear.png" alt="Flying Warband (Angons and Spears) unit card" width="164" align="right"></a>
 
-**Class:** spearmen · **Category:** infantry · **Men per unit:** 40
+**Class:** spearmen · **Category:** infantry
 
 ## Stats
 
@@ -12,17 +12,51 @@
 |---|---:|---|
 | Attack | 16 | `█████████·` 89% |
 | Charge bonus | 15 | `██████····` 64% |
-| Weapon | spear | |
 | Armour | 8 | `█████·····` 47% |
 | Defence skill | 31 | `██████████` 95% |
 | Shield | 5 | `██████····` 58% |
 | Morale | 14 | `████████··` 79% |
 | Discipline | normal | |
 | Training | trained | |
-| Men per unit | 40 | `████······` 36% |
 | Recruitment cost | 2,199 dn | `██████····` 58% |
 | Upkeep per turn | 805 dn | `████████··` 79% |
 | Turns to recruit | 3 |  |
+
+### Weapons
+
+| | Primary | Secondary |
+|---|---|---|
+| Attack | 16 | 14 |
+| Charge bonus | 15 | 21 |
+| Type | thrown · blade | melee · blade |
+| Damage | piercing | piercing |
+| Projectile | pilum_imperial | — |
+| Range | 40 | — |
+| Ammunition | 2 | — |
+| Attributes | ap · thrown | spear · spear_bonus_8 |
+| Min delay between blows | 25 | 25 |
+
+### Defence
+
+| | Primary | Secondary |
+|---|---|---|
+| Armour | 8 | — |
+| Defence skill | 31 | — |
+| Shield | 5 | — |
+| Material | metal | — |
+
+### Condition, terrain and upkeep
+
+| | |
+|---|---|
+| Hit points | 1 · mount 6 |
+| Bonus against mounts | horse +5, chariot +5, camel +5 |
+| Ground: scrub / sand / forest / snow | 0 / -1 / 0 / -1 |
+| Heat penalty | 2 |
+| Charge distance | 30 |
+| Fire delay | 0 |
+| Food consumed (low / high) | 60 / 300 |
+| Formation: close / loose | 1.2 x 1.4 / 2.4 x 2.8 · 7 ranks · square |
 
 
 **In battle:** Can sap

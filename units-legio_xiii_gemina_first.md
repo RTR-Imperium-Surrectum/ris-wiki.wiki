@@ -4,7 +4,7 @@
 
 <a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/legio_xiii_gemina_first_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/legio_xiii_gemina_first.png" alt="XIII Gemina 1st unit card" width="164" align="right"></a>
 
-**Class:** heavy · **Category:** infantry · **Men per unit:** 60
+**Class:** heavy · **Category:** infantry
 
 ## Stats
 
@@ -12,17 +12,50 @@
 |---|---:|---|
 | Attack | 18 | `█████████·` 91% |
 | Charge bonus | 12 | `████······` 43% |
-| Weapon | spear | |
 | Armour | 15 | `████████··` 84% |
 | Defence skill | 23 | `███████···` 66% |
 | Shield | 7 | `█████████·` 92% |
 | Morale | 14 | `████████··` 79% |
 | Discipline | normal | |
 | Training | highly_trained | |
-| Men per unit | 60 | `████████··` 84% |
 | Recruitment cost | 2,718 dn | `████████··` 79% |
 | Upkeep per turn | 995 dn | `█████████·` 89% |
 | Turns to recruit | 16 |  |
+
+### Weapons
+
+| | Primary | Secondary |
+|---|---|---|
+| Attack | 18 | 14 |
+| Charge bonus | 12 | 13 |
+| Type | thrown · blade | melee · blade |
+| Damage | piercing | piercing |
+| Projectile | pilum_early | — |
+| Range | 40 | — |
+| Ammunition | 1 | — |
+| Attributes | ap · prec | — |
+| Min delay between blows | 25 | 25 |
+
+### Defence
+
+| | Primary | Secondary |
+|---|---|---|
+| Armour | 15 | — |
+| Defence skill | 23 | — |
+| Shield | 7 | — |
+| Material | metal | — |
+
+### Condition, terrain and upkeep
+
+| | |
+|---|---|
+| Hit points | 1 · mount 8 |
+| Ground: scrub / sand / forest / snow | 0 / -2 / 0 / -2 |
+| Heat penalty | 5 |
+| Charge distance | 30 |
+| Fire delay | 0 |
+| Food consumed (low / high) | 60 / 300 |
+| Formation: close / loose | 1 x 1.2 / 2 x 2.4 · 5 ranks · square |
 
 
 **In battle:** Can sap · A command unit

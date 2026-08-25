@@ -6,15 +6,15 @@
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building. The mod already names it as one.
 
-**Class:** missile · **Category:** cavalry
+**Class:** missile · **Category:** cavalry · **Men per unit:** 32
 
 ## Stats
 
 | | | Rank in roster |
 |---|---:|---|
+| Men per unit | 32 | `███·······` 26% |
 | Attack | 11 | `█████·····` 45% |
 | Charge bonus | 19 | `███████···` 73% |
-| Weapon | none | |
 | Armour | 10 | `██████····` 55% |
 | Defence skill | 14 | `██········` 18% |
 | Shield | 0 | `█·········` 0% |
@@ -24,6 +24,44 @@
 | Recruitment cost | 3,388 dn | `█████████·` 90% |
 | Upkeep per turn | 909 dn | `█████████·` 86% |
 | Turns to recruit | 2 |  |
+
+### Weapons
+
+| | Primary | Secondary |
+|---|---|---|
+| Attack | 11 | 7 |
+| Charge bonus | 19 | 26 |
+| Type | missile · archery | melee · blade |
+| Damage | piercing | slashing |
+| Projectile | arrow | — |
+| Range | 170 | — |
+| Ammunition | 30 | — |
+| Attributes | — | ap |
+| Min delay between blows | 25 | 25 |
+
+### Defence
+
+| | Primary | Secondary |
+|---|---|---|
+| Armour | 10 | — |
+| Defence skill | 14 | — |
+| Shield | 0 | — |
+| Material | leather | — |
+
+### Condition, terrain and upkeep
+
+| | |
+|---|---|
+| Hit points | 1 · mount 10 |
+| Mount | medium horse |
+| Bonus against mounts | elephant -1 |
+| Ground: scrub / sand / forest / snow | -1 / 0 / -4 / 0 |
+| Heat penalty | 2 |
+| Charge distance | 40 |
+| Fire delay | 0 |
+| Food consumed (low / high) | 60 / 300 |
+| Mass per man | 2.97 |
+| Formation: close / loose | 2.2 x 5.2 / 3.96 x 7.28 · 5 ranks · square |
 
 
 **In battle:** Can form Cantabrian circle · Very good stamina

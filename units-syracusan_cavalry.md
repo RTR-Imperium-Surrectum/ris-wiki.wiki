@@ -4,15 +4,15 @@
 
 <a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/syracusan_cavalry_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/syracusan_cavalry.png" alt="Syracusan Cavalry unit card" width="164" align="right"></a>
 
-**Class:** heavy · **Category:** cavalry
+**Class:** heavy · **Category:** cavalry · **Men per unit:** 30
 
 ## Stats
 
 | | | Rank in roster |
 |---|---:|---|
+| Men per unit | 30 | `█·········` 8% |
 | Attack | 11 | `█████·····` 45% |
 | Charge bonus | 36 | `██████████` 97% |
-| Weapon | spear | |
 | Armour | 18 | `██████████` 96% |
 | Defence skill | 20 | `█████·····` 48% |
 | Shield | 0 | `█·········` 0% |
@@ -22,6 +22,42 @@
 | Recruitment cost | 2,692 dn | `████████··` 78% |
 | Upkeep per turn | 1,084 dn | `█████████·` 93% |
 | Turns to recruit | 4 |  |
+
+### Weapons
+
+> Its **secondary** attack is the stronger one — 13 against 11.
+
+| | Primary | Secondary |
+|---|---|---|
+| Attack | 11 | 13 |
+| Charge bonus | 36 | 28 |
+| Type | melee · blade | melee · blade |
+| Damage | piercing | slashing |
+| Attributes | — | — |
+| Min delay between blows | 25 | 25 |
+
+### Defence
+
+| | Primary | Secondary |
+|---|---|---|
+| Armour | 18 | — |
+| Defence skill | 20 | — |
+| Shield | 0 | — |
+| Material | metal | — |
+
+### Condition, terrain and upkeep
+
+| | |
+|---|---|
+| Hit points | 1 · mount 9 |
+| Mount | hetairoi horse |
+| Ground: scrub / sand / forest / snow | -5 / -1 / -8 / -1 |
+| Heat penalty | 5 |
+| Charge distance | 40 |
+| Fire delay | 0 |
+| Food consumed (low / high) | 60 / 300 |
+| Mass per man | 3.79 |
+| Formation: close / loose | 2 x 4.8 / 3 x 7.2 · 5 ranks · square |
 
 
 <details>

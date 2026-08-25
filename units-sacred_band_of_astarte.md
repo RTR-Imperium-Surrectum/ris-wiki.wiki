@@ -4,15 +4,15 @@
 
 <a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/sacred_band_of_astarte_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/sacred_band_of_astarte.png" alt="Sacred Band of Astarte unit card" width="164" align="right"></a>
 
-**Class:** heavy · **Category:** cavalry
+**Class:** heavy · **Category:** cavalry · **Men per unit:** 30
 
 ## Stats
 
 | | | Rank in roster |
 |---|---:|---|
+| Men per unit | 30 | `█·········` 8% |
 | Attack | 12 | `██████····` 55% |
 | Charge bonus | 36 | `██████████` 97% |
-| Weapon | spear | |
 | Armour | 13 | `████████··` 77% |
 | Defence skill | 22 | `██████····` 59% |
 | Shield | 4 | `█████·····` 49% |
@@ -22,6 +22,42 @@
 | Recruitment cost | 2,903 dn | `████████··` 83% |
 | Upkeep per turn | 1,169 dn | `██████████` 96% |
 | Turns to recruit | 4 |  |
+
+### Weapons
+
+> Its **secondary** attack is the stronger one — 13 against 12.
+
+| | Primary | Secondary |
+|---|---|---|
+| Attack | 12 | 13 |
+| Charge bonus | 36 | 31 |
+| Type | melee · blade | melee · blade |
+| Damage | piercing | slashing |
+| Attributes | — | — |
+| Min delay between blows | 25 | 25 |
+
+### Defence
+
+| | Primary | Secondary |
+|---|---|---|
+| Armour | 13 | — |
+| Defence skill | 22 | — |
+| Shield | 4 | — |
+| Material | leather | — |
+
+### Condition, terrain and upkeep
+
+| | |
+|---|---|
+| Hit points | 1 · mount 10 |
+| Mount | half armoured horse |
+| Ground: scrub / sand / forest / snow | -4 / -1 / -8 / -1 |
+| Heat penalty | 0 |
+| Charge distance | 40 |
+| Fire delay | 0 |
+| Food consumed (low / high) | 60 / 300 |
+| Mass per man | 3.48 |
+| Formation: close / loose | 2 x 4.8 / 3 x 7.2 · 5 ranks · square |
 
 
 **In battle:** Very good stamina · Powerful charge

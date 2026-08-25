@@ -4,15 +4,15 @@
 
 <a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/seleucid_armoured_elephants_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/seleucid_armoured_elephants.png" alt="Seleucid Indian War Elephants (Heavy) unit card" width="164" align="right"></a>
 
-**Class:** heavy · **Category:** cavalry
+**Class:** heavy · **Category:** cavalry · **Men per unit:** 24
 
 ## Stats
 
 | | | Rank in roster |
 |---|---:|---|
+| Men per unit | 24 | `█·········` 7% |
 | Attack | 6 | `█·········` 5% |
 | Charge bonus | 0 | `█·········` 0% |
-| Weapon | none | |
 | Armour | 9 | `█████·····` 51% |
 | Defence skill | 1 | `█·········` 0% |
 | Shield | 0 | `█·········` 0% |
@@ -22,6 +22,46 @@
 | Recruitment cost | 5,632 dn | `██████████` 99% |
 | Upkeep per turn | 2,061 dn | `██████████` 100% |
 | Turns to recruit | 4 |  |
+
+### Weapons
+
+> Its **secondary** attack is the stronger one — 10 against 6.
+
+| | Primary | Secondary |
+|---|---|---|
+| Attack | 6 | 10 |
+| Charge bonus | 0 | 10 |
+| Type | missile · archery | melee · other |
+| Damage | piercing | blunt |
+| Projectile | arrow | — |
+| Range | 120 | — |
+| Ammunition | 25 | — |
+| Attributes | — | ap · launching · area |
+| Min delay between blows | 25 | 25 |
+
+### Defence
+
+| | Primary | Secondary |
+|---|---|---|
+| Armour | 9 | 18 |
+| Defence skill | 1 | 18 |
+| Shield | 0 | — |
+| Material | leather | metal |
+
+### Condition, terrain and upkeep
+
+| | |
+|---|---|
+| Hit points | 1 · mount 15 |
+| Mount | elephant indian |
+| Bonus against mounts | elephant -1 |
+| Ground: scrub / sand / forest / snow | 0 / -1 / 0 / -8 |
+| Heat penalty | 2 |
+| Charge distance | 60 |
+| Fire delay | 0 |
+| Food consumed (low / high) | 60 / 300 |
+| Mass per man | 42.41 |
+| Formation: close / loose | 7.7 x 9.1 / 11 x 13 · 2 ranks · square |
 
 
 **In battle:** Frighten nearby enemy infantry · Animals may run amok

@@ -4,7 +4,7 @@
 
 <a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/freemen_vanguard_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/freemen_vanguard.png" alt="Freemen Vanguard unit card" width="164" align="right"></a>
 
-**Class:** spearmen · **Category:** infantry · **Men per unit:** 60
+**Class:** spearmen · **Category:** infantry
 
 ## Stats
 
@@ -12,17 +12,47 @@
 |---|---:|---|
 | Attack | 25 | `██████████` 100% |
 | Charge bonus | 0 | `█·········` 0% |
-| Weapon | spear | |
 | Armour | 3 | `██········` 22% |
 | Defence skill | 3 | `█·········` 0% |
 | Shield | 8 | `██████████` 100% |
 | Morale | 11 | `████······` 40% |
 | Discipline | normal | |
 | Training | trained | |
-| Men per unit | 60 | `████████··` 84% |
 | Recruitment cost | 1,932 dn | `█████·····` 48% |
 | Upkeep per turn | 707 dn | `███████···` 69% |
 | Turns to recruit | 2 |  |
+
+### Weapons
+
+| | Primary | Secondary |
+|---|---|---|
+| Attack | 25 | 4 |
+| Charge bonus | 0 | 0 |
+| Type | melee · blade | melee · blade |
+| Damage | piercing | piercing |
+| Attributes | light_spear · spear_bonus_8 | — |
+| Min delay between blows | 25 | 25 |
+
+### Defence
+
+| | Primary | Secondary |
+|---|---|---|
+| Armour | 3 | — |
+| Defence skill | 3 | — |
+| Shield | 8 | — |
+| Material | leather | — |
+
+### Condition, terrain and upkeep
+
+| | |
+|---|---|
+| Hit points | 1 · mount 5 |
+| Ground: scrub / sand / forest / snow | -2 / 0 / -5 / 0 |
+| Heat penalty | 0 |
+| Charge distance | 0 |
+| Fire delay | 0 |
+| Food consumed (low / high) | 60 / 300 |
+| Formation: close / loose | 0.8 x 1 / 1.7 x 2.1 · 2 ranks · square |
 
 
 **In battle:** Can sap · Very good stamina

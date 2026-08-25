@@ -4,15 +4,15 @@
 
 <a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/spartan_general_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/spartan_general.png" alt="Spartan General's Bodyguard unit card" width="164" align="right"></a>
 
-**Class:** spearmen · **Category:** infantry
+**Class:** spearmen · **Category:** infantry · **Men per unit:** 20
 
 ## Stats
 
 | | | Rank in roster |
 |---|---:|---|
+| Men per unit | 20 | `█·········` 7% |
 | Attack | 17 | `█████████·` 90% |
 | Charge bonus | 16 | `███████···` 69% |
-| Weapon | spear | |
 | Armour | 11 | `███████···` 66% |
 | Defence skill | 40 | `██████████` 100% |
 | Shield | 7 | `█████████·` 92% |
@@ -22,6 +22,39 @@
 | Recruitment cost | 15,658 dn | `██████████` 100% |
 | Upkeep per turn | 215 dn | `█·········` 6% |
 | Turns to recruit | 4 |  |
+
+### Weapons
+
+| | Primary | Secondary |
+|---|---|---|
+| Attack | 17 | — |
+| Charge bonus | 16 | — |
+| Type | melee · blade | — |
+| Damage | piercing | — |
+| Attributes | light_spear · spear_bonus_8 | — |
+| Min delay between blows | 25 | — |
+
+### Defence
+
+| | Primary | Secondary |
+|---|---|---|
+| Armour | 11 | — |
+| Defence skill | 40 | — |
+| Shield | 7 | — |
+| Material | metal | — |
+
+### Condition, terrain and upkeep
+
+| | |
+|---|---|
+| Hit points | 1 · mount 5 |
+| Ground: scrub / sand / forest / snow | -1 / -1 / -4 / -1 |
+| Heat penalty | 3 |
+| Charge distance | 30 |
+| Fire delay | 0 |
+| Food consumed (low / high) | 60 / 300 |
+| Mass per man | 1.28 |
+| Formation: close / loose | 1 x 1.2 / 2 x 2.4 · 5 ranks · square |
 
 
 **In battle:** A unit suitable for a general

@@ -4,7 +4,7 @@
 
 <a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/dismounted_bodyguard_angon_sword_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/dismounted_bodyguard_angon_sword.png" alt="Dismounted Bodyguard (Swords and Angons) unit card" width="164" align="right"></a>
 
-**Class:** heavy · **Category:** infantry · **Men per unit:** 20
+**Class:** heavy · **Category:** infantry
 
 ## Stats
 
@@ -12,17 +12,53 @@
 |---|---:|---|
 | Attack | 18 | `█████████·` 91% |
 | Charge bonus | 16 | `███████···` 69% |
-| Weapon | spear | |
 | Armour | 14 | `████████··` 81% |
 | Defence skill | 31 | `██████████` 95% |
 | Shield | 5 | `██████····` 58% |
 | Morale | 15 | `█████████·` 91% |
 | Discipline | normal | |
 | Training | trained | |
-| Men per unit | 20 | `█·········` 8% |
 | Recruitment cost | 13,989 dn | `██████████` 100% |
 | Upkeep per turn | 192 dn | `█·········` 6% |
 | Turns to recruit | 4 |  |
+
+### Weapons
+
+> Its **secondary** attack is the stronger one — 19 against 18.
+
+| | Primary | Secondary |
+|---|---|---|
+| Attack | 18 | 19 |
+| Charge bonus | 16 | 23 |
+| Type | thrown · blade | melee · blade |
+| Damage | piercing | slashing |
+| Projectile | pilum_imperial | — |
+| Range | 40 | — |
+| Ammunition | 1 | — |
+| Attributes | ap · prec · thrown | — |
+| Min delay between blows | 25 | 25 |
+
+### Defence
+
+| | Primary | Secondary |
+|---|---|---|
+| Armour | 14 | — |
+| Defence skill | 31 | — |
+| Shield | 5 | — |
+| Material | metal | — |
+
+### Condition, terrain and upkeep
+
+| | |
+|---|---|
+| Hit points | 1 · mount 6 |
+| Bonus against mounts | horse +5, chariot +5, camel +5 |
+| Ground: scrub / sand / forest / snow | 0 / -2 / 0 / -2 |
+| Heat penalty | 4 |
+| Charge distance | 30 |
+| Fire delay | 0 |
+| Food consumed (low / high) | 60 / 300 |
+| Formation: close / loose | 0.8 x 1 / 1.6 x 2 · 5 ranks · square |
 
 
 <details>

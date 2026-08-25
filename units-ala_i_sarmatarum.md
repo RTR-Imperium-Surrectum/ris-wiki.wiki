@@ -4,7 +4,7 @@
 
 <a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/ala_i_sarmatarum_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/ala_i_sarmatarum.png" alt="Ala I Sarmatarum unit card" width="164" align="right"></a>
 
-**Class:** heavy · **Category:** cavalry · **Men per unit:** 30
+**Class:** heavy · **Category:** cavalry
 
 ## Stats
 
@@ -12,17 +12,50 @@
 |---|---:|---|
 | Attack | 14 | `███████···` 73% |
 | Charge bonus | 38 | `██████████` 98% |
-| Weapon | spear | |
 | Armour | 25 | `██████████` 100% |
 | Defence skill | 16 | `███·······` 28% |
 | Shield | 0 | `█·········` 0% |
 | Morale | 14 | `████████··` 79% |
 | Discipline | normal | |
 | Training | highly_trained | |
-| Men per unit | 30 | `█·········` 9% |
 | Recruitment cost | 3,915 dn | `█████████·` 92% |
 | Upkeep per turn | 1,576 dn | `██████████` 99% |
 | Turns to recruit | 16 |  |
+
+### Weapons
+
+> Its **secondary** attack is the stronger one — 15 against 14.
+
+| | Primary | Secondary |
+|---|---|---|
+| Attack | 14 | 15 |
+| Charge bonus | 38 | 28 |
+| Type | melee · blade | melee · blade |
+| Damage | piercing | slashing |
+| Attributes | — | — |
+| Min delay between blows | 25 | 25 |
+
+### Defence
+
+| | Primary | Secondary |
+|---|---|---|
+| Armour | 25 | — |
+| Defence skill | 16 | — |
+| Shield | 0 | — |
+| Material | metal | — |
+
+### Condition, terrain and upkeep
+
+| | |
+|---|---|
+| Hit points | 1 · mount 9 |
+| Mount | horse cataphract |
+| Ground: scrub / sand / forest / snow | -7 / -1 / -8 / -1 |
+| Heat penalty | 5 |
+| Charge distance | 40 |
+| Fire delay | 0 |
+| Food consumed (low / high) | 60 / 300 |
+| Formation: close / loose | 2 x 4.8 / 3 x 7.2 · 5 ranks · square |
 
 
 **In battle:** Very good stamina · Powerful charge

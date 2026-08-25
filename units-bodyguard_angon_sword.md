@@ -4,7 +4,7 @@
 
 <a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/bodyguard_angon_sword_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/bodyguard_angon_sword.png" alt="Bodyguard (Angons and Swords) unit card" width="164" align="right"></a>
 
-**Class:** heavy · **Category:** cavalry · **Men per unit:** 6
+**Class:** heavy · **Category:** cavalry
 
 ## Stats
 
@@ -12,17 +12,54 @@
 |---|---:|---|
 | Attack | 15 | `████████··` 84% |
 | Charge bonus | 28 | `█████████·` 86% |
-| Weapon | spear | |
 | Armour | 16 | `█████████·` 89% |
 | Defence skill | 24 | `███████···` 70% |
 | Shield | 5 | `██████····` 58% |
 | Morale | 15 | `█████████·` 91% |
 | Discipline | normal | |
 | Training | highly_trained | |
-| Men per unit | 6 | `█·········` 0% |
 | Recruitment cost | 4,821 dn | `██████████` 97% |
 | Upkeep per turn | 73 dn | `█·········` 3% |
 | Turns to recruit | 4 |  |
+
+### Weapons
+
+> Its **secondary** attack is the stronger one — 17 against 15.
+
+| | Primary | Secondary |
+|---|---|---|
+| Attack | 15 | 17 |
+| Charge bonus | 28 | 28 |
+| Type | thrown · blade | melee · blade |
+| Damage | piercing | slashing |
+| Projectile | pilum_imperial | — |
+| Range | 40 | — |
+| Ammunition | 5 | — |
+| Attributes | ap · thrown | — |
+| Min delay between blows | 25 | 25 |
+
+### Defence
+
+| | Primary | Secondary |
+|---|---|---|
+| Armour | 16 | — |
+| Defence skill | 24 | — |
+| Shield | 5 | — |
+| Material | metal | — |
+
+### Condition, terrain and upkeep
+
+| | |
+|---|---|
+| Hit points | 1 · mount 12 |
+| Mount | generals horse |
+| Bonus against mounts | horse +7, chariot +7, camel +7 |
+| Ground: scrub / sand / forest / snow | -2 / -1 / -5 / -1 |
+| Heat penalty | 5 |
+| Charge distance | 40 |
+| Fire delay | 0 |
+| Food consumed (low / high) | 60 / 300 |
+| Formation: close / loose | 2 x 4.8 / 3 x 7.2 · 5 ranks · square |
 
 
 **In battle:** Powerful charge

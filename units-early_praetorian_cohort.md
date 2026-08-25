@@ -2,15 +2,15 @@
 
 [← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-**Class:** heavy · **Category:** infantry
+**Class:** heavy · **Category:** infantry · **Men per unit:** 40
 
 ## Stats
 
 | | | Rank in roster |
 |---|---:|---|
+| Men per unit | 40 | `███·······` 27% |
 | Attack | 14 | `███████···` 73% |
 | Charge bonus | 15 | `██████····` 64% |
-| Weapon | spear | |
 | Armour | 16 | `█████████·` 89% |
 | Defence skill | 22 | `██████····` 59% |
 | Shield | 7 | `█████████·` 92% |
@@ -20,6 +20,44 @@
 | Recruitment cost | 1,933 dn | `█████·····` 48% |
 | Upkeep per turn | 707 dn | `███████···` 69% |
 | Turns to recruit | 16 |  |
+
+### Weapons
+
+> Its **secondary** attack is the stronger one — 15 against 14.
+
+| | Primary | Secondary |
+|---|---|---|
+| Attack | 14 | 15 |
+| Charge bonus | 15 | 16 |
+| Type | thrown · blade | melee · blade |
+| Damage | piercing | piercing |
+| Projectile | pilum_early | — |
+| Range | 40 | — |
+| Ammunition | 2 | — |
+| Attributes | ap · prec | — |
+| Min delay between blows | 25 | 25 |
+
+### Defence
+
+| | Primary | Secondary |
+|---|---|---|
+| Armour | 16 | — |
+| Defence skill | 22 | — |
+| Shield | 7 | — |
+| Material | metal | — |
+
+### Condition, terrain and upkeep
+
+| | |
+|---|---|
+| Hit points | 1 · mount 7 |
+| Ground: scrub / sand / forest / snow | 0 / -2 / 0 / -2 |
+| Heat penalty | 5 |
+| Charge distance | 30 |
+| Fire delay | 0 |
+| Food consumed (low / high) | 60 / 300 |
+| Mass per man | 1.41 |
+| Formation: close / loose | 1 x 1.2 / 2 x 2.4 · 5 ranks · square |
 
 
 **In battle:** Can sap · Very good stamina

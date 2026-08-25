@@ -4,7 +4,7 @@
 
 <a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/trocmian_charioteers_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/trocmian_charioteers.png" alt="Galatian Chariots unit card" width="164" align="right"></a>
 
-**Class:** heavy · **Category:** cavalry · **Men per unit:** 12
+**Class:** heavy · **Category:** cavalry
 
 ## Stats
 
@@ -12,17 +12,54 @@
 |---|---:|---|
 | Attack | 14 | `███████···` 73% |
 | Charge bonus | 8 | `███·······` 32% |
-| Weapon | spear | |
 | Armour | 2 | `█·········` 13% |
 | Defence skill | 16 | `███·······` 28% |
 | Shield | 4 | `█████·····` 49% |
 | Morale | 15 | `█████████·` 91% |
 | Discipline | normal | |
 | Training | untrained | |
-| Men per unit | 12 | `█·········` 7% |
 | Recruitment cost | 2,377 dn | `███████···` 66% |
 | Upkeep per turn | 870 dn | `█████████·` 85% |
 | Turns to recruit | 3 |  |
+
+### Weapons
+
+> Its **secondary** attack is the stronger one — 27 against 14.
+
+| | Primary | Secondary |
+|---|---|---|
+| Attack | 14 | 27 |
+| Charge bonus | 8 | 43 |
+| Type | thrown · blade | melee · other |
+| Damage | piercing | blunt |
+| Projectile | javelin | — |
+| Range | 50 | — |
+| Ammunition | 7 | — |
+| Attributes | thrown | launching |
+| Min delay between blows | 25 | 25 |
+
+### Defence
+
+| | Primary | Secondary |
+|---|---|---|
+| Armour | 2 | 14 |
+| Defence skill | 16 | 2 |
+| Shield | 4 | — |
+| Material | flesh | flesh |
+
+### Condition, terrain and upkeep
+
+| | |
+|---|---|
+| Hit points | 1 · mount 4 |
+| Mount | celtic light chariot |
+| Bonus against mounts | horse -35, chariot -35 |
+| Ground: scrub / sand / forest / snow | -7 / -2 / -8 / -2 |
+| Heat penalty | 2 |
+| Charge distance | 60 |
+| Fire delay | 0 |
+| Food consumed (low / high) | 60 / 300 |
+| Formation: close / loose | 10 x 12 / 15 x 18 · 2 ranks · square |
 
 
 **In battle:** Frighten nearby enemy infantry

@@ -6,7 +6,7 @@
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building. The mod already names it as one.
 
-**Class:** heavy · **Category:** cavalry · **Men per unit:** 30
+**Class:** heavy · **Category:** cavalry
 
 ## Stats
 
@@ -14,17 +14,53 @@
 |---|---:|---|
 | Attack | 11 | `█████·····` 45% |
 | Charge bonus | 29 | `█████████·` 88% |
-| Weapon | spear | |
 | Armour | 16 | `█████████·` 89% |
 | Defence skill | 26 | `████████··` 78% |
 | Shield | 3 | `████······` 37% |
 | Morale | 14 | `████████··` 79% |
 | Discipline | normal | |
 | Training | trained | |
-| Men per unit | 30 | `█·········` 9% |
 | Recruitment cost | 4,464 dn | `█████████·` 94% |
 | Upkeep per turn | 1,198 dn | `██████████` 97% |
 | Turns to recruit | 4 |  |
+
+### Weapons
+
+> Its **secondary** attack is the stronger one — 12 against 11.
+
+| | Primary | Secondary |
+|---|---|---|
+| Attack | 11 | 12 |
+| Charge bonus | 29 | 35 |
+| Type | thrown · archery | melee · blade |
+| Damage | piercing | piercing |
+| Projectile | javelin | — |
+| Range | 60 | — |
+| Ammunition | 7 | — |
+| Attributes | prec · thrown | — |
+| Min delay between blows | 25 | 25 |
+
+### Defence
+
+| | Primary | Secondary |
+|---|---|---|
+| Armour | 16 | — |
+| Defence skill | 26 | — |
+| Shield | 3 | — |
+| Material | metal | — |
+
+### Condition, terrain and upkeep
+
+| | |
+|---|---|
+| Hit points | 1 · mount 8 |
+| Mount | medium horse |
+| Ground: scrub / sand / forest / snow | -1 / -1 / -5 / -1 |
+| Heat penalty | 5 |
+| Charge distance | 40 |
+| Fire delay | 0 |
+| Food consumed (low / high) | 60 / 300 |
+| Formation: close / loose | 2 x 4.8 / 3 x 7.2 · 5 ranks · square |
 
 
 **In battle:** Very good stamina · Powerful charge
