@@ -45,10 +45,4 @@ _The mod states no player recruitment route for this unit._
 
 A quinquireme is a powerful, but lumbering, warship intended for fleet actions. Its mass makes it hard to sink.
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

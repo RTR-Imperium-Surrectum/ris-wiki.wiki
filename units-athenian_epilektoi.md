@@ -56,10 +56,4 @@ A core roster unit for one faction, which can raise it anywhere it holds the rig
 
 The Epilektoi were small in number (possibly only 1000 men), but permanently kept on standby, different from basically all other military forces of Hellenistic Athens, bar some of the mercenaries who garrisoned the forts of Attica. Armed as Hoplites, the Epilektoi are recruited from among wealthy and brave citizens who could afford a full bronze muscle cuirass, a richly decorated Attic or Thracian helmet with engraved cheek guards and a bronze coated Aspis shield. Possibly some or all of them fought in the style of the Iphicratean Peltasts (Thompson 1983), but unfortunately this remains speculation. In any case, they are Athens’ best infantry unit and should be deployed wisely.
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

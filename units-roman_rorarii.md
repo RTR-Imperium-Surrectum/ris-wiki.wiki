@@ -78,10 +78,4 @@ The most convincing interpretation of the sources is that the rorarii were attac
 
 There have also been attempts to connect the infantry types of the manipular battle order to the centuriate system established by Servius Tullius in the 6th century BC. Though there may be a partial overlap, especially due to the armament described for each class, the centuriate system essentially does not describes a military order, but rather a voting system for the citizenry (the comitia centuriata), divided on the basis of individual wealth (Cornell, The Beginnings of Rome (1995), p. 180). The rorarii may nonetheless have been picked from members of the 4th or 5th class (armed with javelins, spears, or slings, cf. Keppie, The Making of the Roman Army (1984), p. 8). Accordingly, they are armed with javelins and a small round shield, somewhat smaller than the one carried by the velites (Pol. VI.22.2; Liv. 38.21) as depicted on a bronze figurine from Rome (Museo Nazionale di Villa Giulia, inv. no. 24497, in: Taylor, Etruscan Identity and Service in the Roman Army (2017), p. 287). This gives them a small chance to hold their own in close combat.
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

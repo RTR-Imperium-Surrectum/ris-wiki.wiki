@@ -57,10 +57,4 @@ A core roster unit for 38 factions, each able to raise it anywhere they hold the
 
 No cavalry dare attack these spearman, especially the experienced soldiers of this worthy band! Plenty of heads have been claimed by these men, and look no further than their spears to halt cavalry dead in its charge! On the flanks they prove their greatest worth as they maintain a watchful eye on the swift enemy horsemen fielded against their tribe.
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

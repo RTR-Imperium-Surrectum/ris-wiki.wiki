@@ -69,10 +69,4 @@ Dardanian warring in the 2nd century BC meant that their lands spread and encroa
 
 Whilst evidence for the Dardanians being major cavalry users is unlikely to be found in literature, there is certainly evidence for them maintaining light skirmishing cavalry in a similar manner to many of their southern neighbours. Bridles were found in tumulus burial complexes in Dardanian territory (e.g. at Romaje, in modern Kosovo). Finding bridles alone would be one thing, but additional evidence points to the martial elites owning and using cavalry as amongst many of the various findings, five graves were found with long swords, and four of those graves also contained lance tips. Furthermore, one grave dubbed grave 9 contained nine lances, three of which had short points, the remaining six having long tips. Another area of the tumulus complex contained multiple lances and spears, alongside axes, and most importantly, one contained a horse bridle (Lippert and Matzinger, Die Illyrer (2022), p. 62). This highlights that the Dardanian elites considered the equipment to mount their horses of equal value to military equipment including their iconic Sibnya spears and lances. It also constitutes further evidence of the Dardanian propensity to innovate by melding their traditional war methods and love of fighting, with new technologies and techniques wherever appropriate.
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

@@ -182,10 +182,4 @@ is **not determined** from the data files. They hold nothing, no spawn script pl
 the campaign script touches them only a few times. Their campaign text is inherited Roman
 history that says nothing about their role.
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

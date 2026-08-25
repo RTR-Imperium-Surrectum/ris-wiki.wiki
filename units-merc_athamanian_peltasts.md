@@ -69,10 +69,4 @@ Later, the Athamanians would also fight for rather than against the Romans durin
 
 While it is unclear in what style the Athamanian infantry fought, the military traditions of their broader region of origin and their ascribed position in Pyrrhos’ battle line suggest that they will likely have served as flexible javelin-throwing infantry, also known as ‘peltasts’ after their typical crescent-shaped shield, which is how we have chosen to depict them in our mod.
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

@@ -65,10 +65,4 @@ Thus, the teenagers learned to fight with spear and bow and formed a bond: later
 
 Since they trained while hunting, we have designed the agela as a mixed archer/light Hoplite unit, with Cretan composite bows, Phrygian and Attic helmets, Linothorakes, round Pelte shields, spears, and greaves. Various depictions of Cretan youths at war are known and help to inspire this unit, among them an ephebe from the 1st century BC who mourns the death of his comrades (now in the Archaeological Museum of Heraklion) and a fallen Knossian archer from the 5th century BC, who is depicted on his grave stela in heroic nudity (also in the Archaeological Museum of Heraklion). Therefore, some of the soldiers of the Agela in RIS wear a chiton, some only an exomis, but considering that they were still somewhat of an elite corps, a few are also protected by the linen cuirasses. They will need them to face their enemies, of which there are many. Worst among them are the inhabitants of Dreros (to Lyttos’ northeast), whose own agelai once took an oath to kill all Lyttians (I. Cret. I IX 1). More powerful still is Gortyn, which pushed for the destruction of Lyttos and brought about the Lyttian War in 221/220 BC (Polyb. 4.53.4), and Gortyn’s rival Knossos, the home of the legendary king Minos and his son-in-law (oh yes), the Minotaur. In 220 BC, the Knossians would conquer and raze the ancient city of Lyttos while its adult citizens were away on campaign (Polyb. 4.54.1-6). Yet, most of the citizens including the agelai would survive, and in 203 BC, Lyttos was rebuilt (Driessen, Destruction (2013), p. 287). The institution of the Agelai and of the ritual kidnapping was retained and eventually survived into Roman times as a vital marker of Lyttian identity (SEG 61.722, Strab. 10.4.21C483-484).
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

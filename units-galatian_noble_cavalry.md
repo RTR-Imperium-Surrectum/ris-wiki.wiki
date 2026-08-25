@@ -67,10 +67,4 @@ Any faction holding one of the provinces below can field it.
 
 These wealthy noblemen form a heavily armoured and expensive cavalry unit that is very powerful. Carrying spears, helmets and reinforced round shields, they are made up of experienced and influential warriors. Although their numbers may be few, they can turn the tide in many a battle by sheer weight and daring.
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

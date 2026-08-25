@@ -83,10 +83,4 @@ On public monuments erected in the following years, Leukon is first called Archo
 
 The thureos shield first appears in the Sindike in the 3rd century BC. A coffin from Gorgippia dated to this time is decorated with various finely made figures, two of which wear oval shields with spinae (Mielczarek, Bosporan Army (1999), pl. IVc & p. 54). The most common weapons from the Hellenistic period which were found in the Sindike are the curved machaira swords, ever so popular in all areas around the northern Black Sea (Krushkol, Description of burial associations (2010), fig. 5.1, 23.41). Pieces of konos, domed Pseudo-Chalcidian and pseudo-Illyric helmets have also been unearthed, along with a nondescript ‘conical’ helmet (Symonenko, Sarmatian age helmets (2015), p. 296). The most impressive evidence is a limestone statue of a Sindian warrior, found in the area in 1896. The man wears a Sindian cap and Sindian clothes with long sleeves and trousers (Medvedeva/Musin, The Imperial Archaeological Commission (1859–1917) (2019), p. 477). Javelins complete the armament as they fit the apparently light nature of Sindian infantry, while some variants of the unit wear linothorakes to reflect Bosporan Greek influences.
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

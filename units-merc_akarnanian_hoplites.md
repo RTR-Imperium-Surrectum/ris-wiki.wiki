@@ -75,10 +75,4 @@ Despite a short alliance agreement between the Akarnanians and Aitolians (probab
 
 The classical Akarnanians were excellent fighters and long held on to the old custom of carrying weapons around with them (like the Ozolian Lokrians or Aitolians (Thuk. 1.5.3)). Akarnanian hoplites are occasionally mentioned in the sources though they are far from ubiquitous, as the Akarnanians were rather known for their akontistai (Xen Hell. IV.6.8; Thuk. VII.60; 67), peltasts (Xen. Hell. IV.6.7; Beck (1997), p. 35), and slingers (Thuk. II.81.8). Demosthenes summons a contingent of 1,000 hoplites to Naupaktos to help it in its siege against Aitolia (Diod. Sic. XII.60.3), a number of them positioned themselves on the ridge of a mountain during the invasion of Agesilaois (Xen. Hell. VI.2.37), and the alliance agreement between Akarnania and Aitolia agreed to an auxiliary contingent of either 1,000 infantry (pezoi) and 100 cavalry in a conflict, or 3,000 soldiers, a third consisting of hoplites, in an emergency. These would have been paid 12 obols in a full panoply (πανοπλίαν) and only 9 obols when not fully equipped (ἡ̣μιθωράκιον - “half-armoured”, probably referring to peltasts and thureophoroi) (IG 2IX 1,2, 46). We have decided to depict the fully equipped hoplites in RIS, armed with bronze and iron muscle cuirasses, Attic helmets (as shown on a coin of the League: BMC 21, SNG Copenhagen 423-424) and Graeco-Illyrian helmets, a number of which have been found in the territories of Epeiros, Illyria and Macedonia (Teržan, Helme als Trophäe bei den Skythen (2016), p. 523). Dory spears, short swords, aspides, and greaves were the standard elements of the full hoplite panoply and are thus also included. Though Akarnanian hoplites on occasion threw their dories (Xen. Hell. IV.6.11), this was not standard practice among hoplites and has therefore not been represented.
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

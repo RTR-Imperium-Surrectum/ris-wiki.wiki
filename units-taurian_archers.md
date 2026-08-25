@@ -92,10 +92,4 @@ Among the Kizil-Koba findings, bronze arrowheads are common, indicating that man
 
 Therefore, the Taurian archers in RIS are armed with Scythian composite bows and short spears with large heads. Our bowmen wear Scythian tunics with long sleeves, pointy Scythian caps or headbands, simple belts, trousers, and boots after the fashion of the steppe. All of these can be found on the 4th century Kul-Oba vase and the Solokha comb from the lower Dniepr area (Heinen, Antike am Rand der Steppe (2006), p. 25; Gajkudevič, Bosporanisches Reich (1971), p. 145 & fig. 11). The curved machaira, the most popular sword in the royal Bosporan army (Mielczarek, Bosporan Army (1999), pp. 46-47), is worn as a decorative item by some of these soldiers. Finally, shields are only seen as a hindrance by these men – they prefer to rely on their agility and swift pace, instead.
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

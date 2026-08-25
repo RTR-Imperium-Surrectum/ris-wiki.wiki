@@ -69,10 +69,4 @@ Any faction holding one of the provinces below can field it.
 
 Commoners who eked out a living as farmers and pastoralists were typically skilled with the sling from boyhood. The slingers wore only a simple tunic (chiton), with a sling and pouch for holding pebbles or specially made lead bullets, and perhaps a small knife or dagger. They were unable to withstand close combat for any length of time, lacking both proper arms and training. At proper striking distance, however, they form a real threat for the enemy, therefore being an integral part of the light-infantry corps that could be put to a wide variety of military uses.
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

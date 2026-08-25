@@ -45,10 +45,4 @@ _No recruitment route for this unit was found in the building files._
 
 The cataphract was widely adopted by the Seleucid Empire, the Hellenistic successors of Alexander the Great's kingdom who reigned over conquered Persia and Asia minor after his death in 323 BC. The Parthians, who finally wrested control over Persia from the Seleucids Kingdom, were also noted for their reliance upon cataphracts as well as horse archers in battle.
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

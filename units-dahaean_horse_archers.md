@@ -62,10 +62,4 @@ Any faction holding one of the provinces below can field it.
 
 The Parthians belong to a great family of horse-riding tribes who have dominated the areas east of the Caspian for centuries. The Dahae are wild, undisciplined horsemen, the unruly cousins of the Parthians, who have retained the ancient ways of raiding and banditry. Drawn to the recent successes of the Parthian kings, they seek to enrich themselves with the plunder of the south. But they are fickle men and lack the discipline and stalwart nature of the true Parthian warrior, so they must be used them with care.
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

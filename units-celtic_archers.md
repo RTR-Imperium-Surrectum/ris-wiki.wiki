@@ -60,10 +60,4 @@ _…and 1 more._
 
 Recruited from among the poorest in Celtic society, archers were armed only with a small, Gallic bow and quiver, and a typical Celtic long sword.
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

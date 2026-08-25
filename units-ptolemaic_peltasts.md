@@ -64,10 +64,4 @@ Polybios states that Ptolemaios IV brought 2,000 peltophoroi to the Battle of Ra
 
 The Ptolemies generally provided their soldiers’ equipment, as testified by Polybios (Polyb. V.63.11) and other authors (Aristeas Judas 13; Athenaeus 5.203a). This means that basic pieces of equipment, such as shields, will have seen a certain degree of standardization (Fischer-Bovet, Army and Society (2014), p135). We have chosen to represent this by providing these peltophoroi with relatively similar variants of embossed bronze pelte shields. In 189 BC, Ptolemaios V sent the Achaian League 6,000 peltast panoplies, which strongly suggests that such equipment must generally have been mass-produced and kept in storage (Polyb. XXII.9.3).
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

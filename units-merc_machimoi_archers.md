@@ -69,10 +69,4 @@ The employment of native Egyptians in the Ptolemaic army had considerably increa
 
 How long machimoi served as archers for the Ptolemies is debatable. While Egyptians were recruited into the phalanx at the end of the third century BC and are commonly attested as guardsmen, police and phalanx reserves, the Ptolemies relied on mercenaries to fill specialist roles like Cretan, Persian or Ethiopian archers (Johnsto, The Army of Ptolemaic Egypt (2020), p. 7; 54; 93). Perhaps, machimoi archers and light infantry still served as garrisons for frontier posts, but how prominent they were in the timeframe of our mod is difficult to determine.
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

@@ -57,10 +57,4 @@ A core roster unit for 9 factions, each able to raise it anywhere they hold the 
 
 This general has a bodyguard of loyal and heavily armoured cavalry to accompany him onto the field. Armed with lances, these men are superb shock cavalry, able to deliver a devastating and almost unstoppable charge. The nobles of Armenia are aware above all of two things: the small territory of their homeland, and the very large territories of their enemies that surround them. With their fearsome armoured bodyguards, trained from birth for combat, they are a devastating force in the battlefield.
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

@@ -61,10 +61,4 @@ Finally, cavalry bearing the Aspis with an umbo can also be found in the West. A
 
 Other Greek states, meanwhile, used Aspis shields with a centre-thicker spina. This type of shield can also be found on the Aemilius Paullus monument and on a variety of Macedonian stelae, as it was one of the types used by the Antigonids. Outside of Macedon, it appears on a relief from Daskyleion in Mysia and was probably the second Attalid horsemen shown on the lost bronze plate of Pergamon (Nefedkin (2009), p. 5). As Nefedkin argues, Aspidophoroi became the standard cavalry in the Aegean and Asia Minor in the 2nd century BC and we can thus expect adjacent states to have adopted it as well - hence it is available in the Rhodian, Epirote (a relief from Dassaretis on the Macedonian-Epirote border shows this type of shield; Hatzopoulos, Organisation (2001), pp. 35-54) and Pontic roster. The lack of any evidence for swords for this second variant may suggest that they used javelins before charging, just like the Thureophoroi cavalry that was widespread in the Antigonid and Seleucid Empires (Nefedkin (2009), p. 9). However, there is no reason to believe they did not use the Linothorakes mentioned by Polybios (VI, 25, 3) and the Boiotian helmets attested on various reliefs.
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

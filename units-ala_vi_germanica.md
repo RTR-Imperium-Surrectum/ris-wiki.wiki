@@ -45,10 +45,4 @@ _No recruitment route for this unit was found in the building files._
 
 Dio Cassius comments upon Hadrian and the rigorous training that he insisted his troops be tutored: "So excellently, indeed, had his soldiery been trained that the cavalry of the Batavians, as they were called, swam the Ister with their arms. Seeing all this, the barbarians stood in terror of the Romans, they employed Hadrian as an arbitrator of their differences".(Dio Cassius Liber LXIX 9.6) The implication is that the Batavians possessed a unique skill. However, there is a gravestone of a certain Soranus, a trooper in a Batavian milliary cohort. Soranus' epitaph records that in AD118 he, before the Emperor Hadrian, swam the Danube and performed the following feats:
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

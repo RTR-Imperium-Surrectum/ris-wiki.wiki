@@ -56,10 +56,4 @@ A core roster unit for 4 factions, each able to raise it anywhere they hold the 
 
 The Triarii were the oldest and most experienced soldiers, who along with the Velites, Hastati and Principes, made up the full infantry complement in a pre-Marian Republican legion. They were armed similarly to the Principes although, rather than a gladius, their weapon of choice was commonly a hasta, a long spear. Other than this, they carried all the accoutrements of a typical Roman foot soldier: greaves, the gladius and scutum. However, the Triarii did away with the pila, as they weren't practical in addition to being armed with the hasta.
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

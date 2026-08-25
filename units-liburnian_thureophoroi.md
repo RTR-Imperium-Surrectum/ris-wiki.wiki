@@ -74,10 +74,4 @@ Liburnian communities were distinct from other Illyrian groups, with clearer soc
 
 The Liburnians commonly had hillforts, even some major settlements with stone walls such as Varvaria-Bribirska glavica, and within they had evidence of imported Apulian, south Italian, and Greek pottery, also suggesting that the Liburni later embraced a role of an intermediary importer of Hellenistic goods to the Adriatic hinterland and of Latic goods to their south (Terzan and Marinis, The Northern Adriatic (2018), p. 36).  The Tilurium Tropaion (a Roman victory trophy made after war against the Delmatae) from the 2nd decade of the 1st century BC has a frieze of a depicting a captured barbarian soldier with a tall thureos shield and armour resembling a linothorax. Whilst the frieze is likely about a Delmatae warrior, this evidence is a compelling enough reason for us to give the Liburnians a Thureophoroi unit as they were in a right place and within the right sphere of influence to have adopted such a military unit perhaps even before their Delmatae neighbours.
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

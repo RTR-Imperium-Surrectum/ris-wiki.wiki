@@ -76,10 +76,4 @@ Under the Spartocid rulers, the Bosporan army was mostly made up of Thracian mer
 
 The thureophoroi in RIS wear Sarmatian or Greek clothes, inspired by the 3rd century BC Pantikapaion terracotta figurines (Mielczarek (1999), pl. VI a,b). Some of the soldiers can afford a chlamys, a warming cloak popular in Greece. Most of the stelae show no body armour, but bronze greaves were very common in the Kimmerian region and protect the legs of our thureophoroi (Mielczarek (1999), pp. 56-57). The Pantikapaion figurines have high, Phrygian caps, but Attic and Pilos helmets (made of bronze or iron) were also widespread among the soldiers of the kingdom (Mielczarek (1999), pp. 51-52). The Attic helmets were of the so-called North Pontic Pseudo-Attic type, of which one from the Hellenistic period was found near Tanais at the northeastern outskirts of the Bosporan area of influence (Symonenko, Sarmatian Helmets (2015), fig. 3, no. 3). Thus well-equipped for all situations and agile, thureophoroi remained a part of the Bosporan army well into Roman times, as is attested, for instance, by the stela of Rhodon, son of Helios (early 1st c. AD; Mielczarek (1999), pl.  XV).
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

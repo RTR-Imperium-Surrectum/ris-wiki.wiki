@@ -65,10 +65,4 @@ A further 7 factions can raise it in the provinces below.
 
 The Ambrakiote phalangites are a well-trained and -armoured infantry unit from the Greek city of Ambrakia, drilled in the ways of the Macedonian phalanx. They are armed with sarissa pikes (4-6m/13-20 ft long) and beautifully decorated aspides, depicting either the thunderbolt of Zeus, the monogram of Pyrrhos, or the head of Athena. Their equipment is of the finest quality: bronze Thracian and Pilos helmets, kept shiny or painted red, bronze greaves, colourful linothorakes with shoulder-pieces and pteryges ("feathers"), not just protecting them in battle but also displaying the immense wealth of their proud polis. The Ambrakiote phalangites are a steadfast unit, reliably holding their position against any enemy charge, and are thus best positioned in the centre of the main battle line.
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

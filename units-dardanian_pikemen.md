@@ -65,10 +65,4 @@ In terms of Dardanian military development, there is compelling evidence of them
 
 In part thanks to this military innovation, the Dardanians became a substantial regional power. In the year 279 BC, their King Monounios offered King Ptolemy Keraunos 20,000 men to help defeat the Celts who were ravaging Macedonia, but this offer was rejected with contempt. It is possible that King Monounios was of such influence that there were Macedonian-style coins minted with his name. It is a subject of academic debate whether at this time Dardanian power reached such an extent that they took over the Taulantii tribe and minted more coins in King Monounios’ name at Dyrrhachion, although it is equally possible there was another Illyrian of this name ruling there (Wilkes (1996), p. 146). Further indications of Dardanian military prowess can be seen in 179 BC, when the Dardanians were beset by multiple enemies including the Bastarnai, the Skordiskoi and Thracians, due to Macedonian politicking and instigation under their new King Perseus (Philip V’s son). These invaders besieged the Dardanians in their strongholds but made little progress, eventually only the Bastarnai remained. The Dardanians, sensing a change in their fortunes, sallied and defeated the Bastarnai, who fled, losing many troops and horses in their rout (Wilkes (1996), pp. 152-153). Around this time, the reputation of the Dardanians was such that Justin (30.4) referred to the Macedonians as "a prey to the Dardanians”.
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

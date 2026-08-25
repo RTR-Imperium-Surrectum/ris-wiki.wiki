@@ -45,10 +45,4 @@ _No recruitment route for this unit was found in the building files._
 
 Legio VII Claudia Pia Fidelis (Faithful and Loyal Claudian legion) dates back to the four legions used by Julius Caesar in his Gallic Wars in 58 BC, and it existed at least until the end of the 4th century, guarding middle Danube. The emblem of this legion, as well as of all Caesar's legions, was the bull, together with the lion. The Seventh was among the oldest units in the Imperial Roman army. They were with Julius Caesar when he invaded Gaul in 58 BC. The Roman commander mentions the Seventh in his account of the battle against the Nervians (57), and it seems that it was employed during the expedition through western Gaul led by Caesar's deputy Crassus. In 56, the Seventh was present during the Venetic campaign, and it later took part in the two expeditions to Britain (55 and 54). During the crisis caused by Vercingetorix, it fought in the neighbourhood of Paris (52); it must have been active at Alesia and it was certainly involved in the mopping-up operations among the Bellovaci (51).
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

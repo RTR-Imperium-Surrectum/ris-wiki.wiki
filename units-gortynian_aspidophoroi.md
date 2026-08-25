@@ -65,10 +65,4 @@ To the west of Gortyn lay Phaistos, an ancient Minoan stronghold, where the myst
 
 The Cretan Koinon subsequently dispatched envoys to Rome to renew its old alliance with the Republic. The senators were easily won over by their arguments, but the charismatic Publius Cornelius Lentulus Spinther successfully vetoed the deal (Diod. 40.1.2-3). Instead, the Romans now sent their own officials to Crete and asked the Cretans to hand over all pirate ships and pay 4000 talents of silver for a new alliance (Konstant. Porphyr. Emb. 7). Enraged, the Cretans rejected the terms and faced a fresh invasion led by Quintus Caecilius Metellus. Metellus defeated a combined Knosso-Kydoniat army off Kydonia and made good progress on the island in 70/69 BC (Konstant. Porphyr. Emb. 8). Yet, heavy losses prevented further progress for a while until Metellus finally encircled Knossos. The Knossians now asked Pompey the Great for help, offering him a submission of sorts because of his well-known clemency. Absurdly, Pompey's army soon landed on Crete and fighting broke out between the two Roman forces (Konstant. Porphr. Emb. 8; Seager, Pompey the Great (2008), p. 46). Somehow, Crete still became a Roman province and Gortyn its capital. The cities seem to have retained much freedom, and Marc Antony, son of Creticus, re-established the Cretan Koinon, which would continue to exist for centuries: it was only renamed Koinon of the Cretans under Tiberius (Chaniotis (2015), p. 385). Thus, Gortyn had prevailed: the island was now finally at peace, and both Crete and Cyrenaica were governed from Gortyn.
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

@@ -68,10 +68,4 @@ Any faction holding one of the provinces below can field it.
 
 Carrying just shields and several frameae, the freemen cavalry may appear like mere skirmish cavalry. Yet, these men are cavalry killers employing clever counter-cavalry tactics to strike way above their weight-class. A wise commander would use them to control the battlefield, rather than as a hammer to shatter enemy lines.
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

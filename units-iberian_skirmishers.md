@@ -67,10 +67,4 @@ Any faction holding one of the provinces below can field it.
 
 The Iberian Skirmisher is a lightly armed and armored infantry unit. In fact, the only armor he has is his small round shield, made of wood. This allows the skirmishers to outrun a heavier unit that might want to engage them. They fight by throwing javelins at the enemy flanks, acting as more of a nuisance to draw their enemies' attention away from the true killers of the army. But their utility should not be overlooked; indeed, when used at a proper time by a skilled general, they can tip the balance of the battle. A well-crafted ambush, or firing at the back of some previously engaged units can be decisive.
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

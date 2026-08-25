@@ -69,10 +69,4 @@ Ankon’s significance grew, along with other urban centres in the area (like As
 
 Before the Roman period, Ankon barely had any military capabilities. Nonetheless, its citizenry, like that of any Greek polis, would have been armed when the need arose to defend the city against the local Italic tribes living in its chora and direct neighbourhood. Ankonitan Hoplites are protected by pilos helmets, depicted as a hat on an amber bow of a fibula showing Aphrodite with her lover Adonis (Metropolitan Museum, c. 500 BC: Bonfante, Mother and children (2013), p. 433), Attic helmets, or Celtic Montefortino helmets, which were found extensively at Montefortino in the modern district of Ancona, occupied in antiquity by the Celtic Senones (Connolly, Greece and Rome at War (1991), p. 120; Paddock, The Bronze Italian Helmet Vol. 2, Roman helmets (1993), p. 570: Montefortino helmet with provenance in Ancona [Table 8, Musée du Louvre 1122 MNC, 1030]). The spear and aspis shield as well as the linothorax were standard elements of a hoplite’s panoply. Last but not least, the javelin was an important weapon in Italic warfare during the 4th and 3rd centuries BC (Lumsden, Ante Bella Punica (2016), p. 111), and remains of pilum-like javelins were found in Issa, another Syracusan foundation (Ugarković, On funerary rites of Hellenistic Issa (2017), pp. 150-155).
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

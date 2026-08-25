@@ -74,10 +74,4 @@ Inscriptions show that the machairophoroi were mainly recruited from the Semitic
 
 The equipment and horses of the Ptolemaic troops were supplied or paid for by the Ptolemaic state (Polyb. V.63.11; Fischer-Bovet (2014), p. 128). Officer and senior soldiers’ helmets probably bore plumes, as can be seen on the Palestrina Nile mosaic (Palestrina Nile Mosaic, c. 100 BC, Praeneste in central Italy - a Roman depiction). The Machairophoroi of the Kom Madi mural shows infantry machairophoroi equipped with aspides shields, quilted tunics and machairas, and the horsemen will have been similarly equipped.
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

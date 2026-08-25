@@ -57,10 +57,4 @@ A core roster unit for 2 factions, each able to raise it anywhere they hold the 
 
 Liby-Phoenician cavalry are mail-armoured spearmen capable of delivering a decisive blow. Carrying armour and shields, they are a useful force for any commander thanks to their training and motivation.
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

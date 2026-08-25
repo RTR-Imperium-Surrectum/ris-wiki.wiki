@@ -79,10 +79,4 @@ Nasica emphasises their tunics and thus the lack of body armour: many Thracians 
 
 Thracian foot soldiers were so popular that most Hellenistic kings attempted to create a permanent reserve of fresh recruits. The Egyptian village of Pitos, south of Memphis, already had a major Thracian population under Ptolemaios II (r. 285-246 BC) (Griffith (1933), p. 119) and 4,000 Galatian and Thracian Katoikoi (“Landowners”) fought in the Ptolemaic army at Raphia in 217 BC (Polyb. 5.65.3-4; 10). Their opponents, the Seleucids, had settled Thracians in the Persis (Diod. 19.27.5; Polyaen. 7.39; 40) and at Raphia, 2,000 of them fought under the command of the Carian officer Menedemos of Alabanda (Polyb. V, 79, 6). Even these Katoikoi kept their native equipment since they could fulfill special roles on the battlefield for which the traditional Hellenistic infantry units were not suitable (Head, Armies (2015), p. 66; Bar-Kochva, Seleucid Army (1976), p. 34; 42). In Macedon, Thracians were definitely settled in various towns under Philip V (r. 221-179 BC), but possibly earlier (Liv. 39.24.3-4). Even these measures did not satisfy the demand: in 171 BC, Philip’s son Perseus (r. 179-168 BC) leased 1,000 infantry and 1,000 cavalry from the Thracian monarch Kotys III for six months, paying several hundred talents for them (Griffith (1933), p. 306). Finally, Athens had a long history of Thracian mercenaries. The peltasts were first introduced to the city by the tyrant Peisistratos (r. 546/545- 528/527 BC), and inscriptions show that Thracian foot soldiers were still hired by the Athenian authorities in the early Hellenistic period  (IG II², 1956, Griffith, Mercenaries (1933), p. 240).
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

@@ -67,10 +67,4 @@ However, incorporation into the phalanx seems to have elevated many Egyptians in
 
 Though the machimoi are still obscure in sources and documents at the start of the 3rd century BC, their socio-economic situation and military importance improved significantly during the 2rd century BC, just like that of the Egyptians in general (Burstein (2008), p. 74), even though they were kleruchs with smaller plots of land. They probably served at Gaza in 312 BC, at Raphia in 217 BC, and on Crete to help Gortyn in its fight against Knossos. Under Ptolemy V, they were allotted with kleroi of 5, 7, or 10 arouras – enough to sustain themselves and their families (Fischer-Bovet & Sänger, Security and Border Policy (2019), p. 169). They mainly served as reinforcements to the two other main contingents of the Ptolemaic army: the Graeco-Macedonian settler phalangites (klerouchoi), as well as the professional troops of Egyptian and Greco-Macedonian origin who were called ‘misthophoroi’, who received a monetary remuneration instead of land allotments for their armed service (Fischer-Bovet (2013), p. 222). Machimoi are still attested around 63 BC, shortly before the arrival of the Romans (Fischer-Bovet & Sänger (2019), p. 169).
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

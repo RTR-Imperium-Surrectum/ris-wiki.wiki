@@ -66,10 +66,4 @@ Any cavalry force would have to be recruited from this blend of population group
 
 Without shields, these riders would have relied on their armour for protection. Linothorakes are the typical Greek cuirasses, while Scythian scale cuirasses testify to the impact of the cultural exchange in the Bosporan region. A scale cuirass is worn by the rider on the 4th century Solokha comb and a stunning copy of such armour has been found in kurgan 401 at Zhurovka in the Dnieper region east of Kyiv (Heinen (2006), p. 25; Cunliffe, The Scythians (2019), p. 248). Diverse types of helmets are known from the Bosporan realm and its neighbours and these epilektoi represent the whole range. Locally produced pilos helmets from Akhtanizovskaya (in the Sindike) and nearby Buerova Mogila dating to the late 2nd, or, more likely,  early 1st century BC (Symonenko, Sarmatian helmets (2015), p. 283) appear, as do konos helmets found in Scythian Neapolis on Crimea (Symonenko (2015), fig. 9, no. 7). Attico-Thracian helmets imported from the Aegean are known from the vicinity of Pantikapaion as well as from Apostolidi in the area of the Siraces east of the Sindike (Symonenko (2015), p. 283). Finally, the stretch of Siracian territory northwest of the Caucasus has also produced several Chalcidian helmets (Symonenko (2015), pp. 283-284). Their legs were protected by classical Hellenic bronze greaves, which had been adopted in Scythia by the end of the fifth century BC (Mielczarek (1999), pp. 53-57; Polin/Daragan, The Construction and Functional Technology of Scythian Greaves [2023]). As clothes, Scythian belts, tunics with long sleeves, and trousers were preferred since they are better suited to the colder weather that dominates half of the year in the Eurasian steppe. Thus outfitted and armed, these epilektoi are an all-round cavalry unit that forms one of the backbones of the Bosporan army.
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

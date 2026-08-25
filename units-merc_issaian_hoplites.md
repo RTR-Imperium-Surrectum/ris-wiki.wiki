@@ -75,10 +75,4 @@ The golden age of Issa, like so many others, came to an end during the Roman civ
 
 Like in other Greek poleis, the citizens of Issa seem to have fought as hoplites. When they fought on the Roman side in the 190s, they are differentiated from the Smyrnaean skirmishers besides them (Liv. 37.16.7-8). On its coinage, which starts in the 4th century BC, Pseudo-Corinthian helmets appear (see, e.g.: BMC1; Stari Grad coll.1; Brunšmid Dalmatiens 11-12; Imhoof Klagenfurt 45). In 1986, the Greek archaeologist Petros Dintsis showed that these were indeed not abolished, like the proper Corinthian helmets, but used well into the mid-Hellenistic period (Dintsis, Hellenistische Helme (1986), pp. 90-95). We have therefore fitted out the Issaian Hoplites with Pseudo-Corinthian and Illyrian helmets – the latter are kind of obvious. Cloaks signify the wealth of Issa, the spear is the primary weapon of these warriors, as of all hoplites. Since no body armour is attested in Illyria in the Hellenistic period (see our Illyrian units), the Issaians also do not need such heavy equipment, and like the Syracusan Hoplites, they have learned to use javelins (see description of Syracusan Hoplites). Finally, their sword of choice is a curved machaira, which is most similar to the famous Illyrian sica.
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

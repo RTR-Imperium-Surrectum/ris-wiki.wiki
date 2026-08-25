@@ -300,10 +300,4 @@ script hands it out.
 | **Priestess of Volla** | +1 Management, +1 Farming, +1 Fertility | 1 |
 | **Priestess of Wurt** | +1 Command, +1 Night Battle, +1 Management, +1 Naval Command | 1 |
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

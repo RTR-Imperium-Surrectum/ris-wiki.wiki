@@ -81,10 +81,4 @@ During these wars, the cavalry of Knossos fought with new equipment. Another ste
 
 ‘Tharsymachos, son of Leontios. You did not lose your virtuous name when you died, but the reputation that does you honour raises you up out of the House of Hades, Tharsymachos; and someone of those as yet unborn will sing clearly, recalling that furious cavalry troop when you alone of the Ertaians on windy Elaios broke the troop of the cavalry-cry, devising deeds worthy of your father Leontios and worthy of your noble, much-praised forebears. And for that reason, among the assembly of the perished, glorious Hades has enthroned you alongside Idomeneus, protector of the city.’ – (IC I viii 33 = EHC 4, 2nd or 1st c BC)
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

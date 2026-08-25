@@ -56,10 +56,4 @@ A core roster unit for 3 factions, each able to raise it anywhere they hold the 
 
 "Under Theodotos the Aitolian, who had played the traitor to Ptolemy, was a force of ten thousand selected from every part of the kingdom and armed in the Macedonian manner, most of them with silver shields." (Polyb. 5.79.4)
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

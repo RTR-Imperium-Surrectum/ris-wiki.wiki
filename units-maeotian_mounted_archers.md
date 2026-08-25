@@ -77,10 +77,4 @@ Like among the neighbouring Scythians and Sarmatians, the bow was central to the
 
 Such cultural and military exchange was typical for the Maiotians and Sindians, who lived between the Greek and Scythian worlds. This is also reflected in their remaining weapons. Even horse archers may need to defend themselves in melee, and archaeological excavations have unearthed many straight xiphos swords, the somewhat similar Scythians akinakes daggers and, dating from the 4th century BC on, even the curved Bosporan machaira swords (Krushkol, Description of burial associations (2010); Novichikhin, Grave goods from the Rassvet necropolis (2010), p. 225).  In difference to their foot archers and the Sindians, the Maiotian horsemen are slightly better armed and Hellenic linothorakes as well as rawhide scale cuirasses as those found in Scythian burial contexts are not uncommon (cf. Mielczarek (1999), p. 53; and note 204 there). Finally, pseudo-Illyric and domed (Chalcidian?) helmets, as well as konoi and piloi, which were later also used by the Sarmatians who immigrated into the area, protect the heads of these riders (Symonenko, Sarmatian age helmets (2015), p. 296). This mix of Greek and Scythian equipment makes the Maiotian horse archers a useful ranged unit which can also charge lighter units and survive in prolonged archer combat.
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

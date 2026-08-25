@@ -74,10 +74,4 @@ La Tene material findings are widespread, either directly within or close to man
 
 Perhaps the most interesting aspect of the Prozor piece, and this unit, is not derived from La Tene at all, but is entirely Northern Illyrian in origin. The Machaira was a long sabre-like blade that ended with a large angular curve at the hilt that was originally made from bronze, and later iron. This weapon was prevalent for both the Iapodic and Liburian groups on the eastern Adriatic coast and was initially emblematic of the Beserabi culture of the 8th century BC (Mac Gonagle, The Balkan Celtic Machaira (2016), p.1). The Machaira blades used by this unit are based on the Ljubljanica type, found in a moor near the River Ljubljanica, and saw use by both Celts and Illyrians (Mac Gonagle (2016), p. 2), clearly indicating that material culture exchanges were not always one-sided, either!
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

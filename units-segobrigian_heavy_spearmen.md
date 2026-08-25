@@ -67,10 +67,4 @@ Any faction holding one of the provinces below can field it.
 
 These Celto-Ligurians are a formidable force. Hailing from Massalia and the lands surrounding it, these troops are also influenced by Greek warfare tactics. As constant allies, neighbours, and often brothers (if not more) of the Greeks in Massalia, they have an attachment to the city itself. Serving as heavy infantry in support of the more traditionally Greek hoplite forces, these men carry a coat of mail armour, a large Celtic shield, a spear, and a highly decorated helmet. Despite the Segobriges's loyalty to the city of Massilia, and its enmity with the neighbouring Salyes (or Salluvii, in the barbarian tongue), some of their members are free to seek out fame, glory, and plunder in the service of foreign kings, be they Celts or otherwise.
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

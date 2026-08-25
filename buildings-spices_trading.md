@@ -92,10 +92,4 @@ The merchants’ coffers grow heavier with each shipment sent abroad, and the re
 - +5 trade income
 - +3 population growth
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

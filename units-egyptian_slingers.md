@@ -72,10 +72,4 @@ The sling is an ancient weapon, and the Egyptians are an ancient people. However
 
 The Hellenistic period brought Makedonians and Greeks to Egypt, and the role of Native Egyptians in warfare changed. They still participated in various ways, perhaps most evidently at the battles of Gaza (312 BC) and Raphia (217 BC). However, in both these instances, the authors do not list slingers among the Ptolemaic forces, let alone the Egyptian contingents. Several lead sling bullets marked with the thunderbolt of Zeus have been found in Egypt dated to this period, however, but these may have been left behind by Antiochus IV during his invasion in 171 BC (Flinders (1917), p. 36). Finally, in his account of the Alexandrian War (47 BC), Julius Caesar describes Alexandrians using slings to fend off his troops from their camp near the city. They ultimately failed, and the Romans entered the camp (Caes. Bell. Alex. 30). Native Egyptians could have been among these defenders. Altogether, this led to RIS opting to include this simple missile unit to flesh out the native Egyptian roster.
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

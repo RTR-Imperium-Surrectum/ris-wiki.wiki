@@ -63,10 +63,4 @@ The institution of klerouchoi (landowners) predates the Ptolemaic period by a ma
 
 The size of the kleroi that were allotted to the klerouchoi varied in size, depending on the rank and type of troops. Infantrymen usually received 10-30 arouras of land, cavalrymen up to 100. Though the kleroi were initially property of the king, this situation changed drastically during the second half of the 3rd century BC (Welwei & Ameling, 2006). After Egyptians had decisively contributed to the victory over the Seleucids at the Battle of Raphia in 217 BC, they demanded a greater say in the running of their homeland. As a reaction to the Great Revolt (205-186 BC), the natives received the chance to also become kleruchoi, and both they and the foreigners were now allowed to actually own the lands they had settled (cf. Clarysse, Great Revolt (2004), pp. 12-13). In response to this development, the Greek and Macedonian land holders, and perhaps other European settlers like Celts and Thracians, increasingly chose to be called katoikoi, not kleruchoi, to distinguish themselves from native kleruchoi (Fischer-Bovet, Army and Society in Ptolemaic Egypt (2014), p. 139; 165-166).
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

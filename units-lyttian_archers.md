@@ -73,10 +73,4 @@ The stele of Chalkokedes also proves that Lyttians served abroad as mercenaries.
 
 While the coins of Lyttos commonly depict a boar (e.g. BMC 15 = Sear Greek 3241 or Svoronos 71 = BMC 29: the faction symbol of Lyttos in RIS), the ship prow (e.g., Mionnet II, 229 = BMC 21-22: depicted on the shields of this unit) or an eagle (e.g., Svoronos 71; BMC 29: also on the shields of the Lyttian archers), drachmae from 350-270 BC show Artemis with a quiver (CNG 76, 625) – a reference to its archers and the great veneration of the hunter goddess in the city. Chersonesos (modern Chersonissos, a popular beach resort), the port town of Lyttos, was famous for its sanctuary of Britomartis, the eastern Cretan version of Artemis (Strab. 10.4.14C479), who was called Diktynna in western Crete (Cigaina, Der Kaiserkult bei den Kretern (2016), p. 322). In various inscriptions, oaths on Artemis, her twin brother Apollo, another divine archer, or Leto, the arrow-shooting mother of Artemis and Apollo, are frequently attested (Chaniotis, Die Verträge zwischen kretischen Poleis (1996), pp. 71-73). Aside from Zeus, who – according to the famous poet Hesiod – was born in Lyttos (Hes. Theog. 477), the three archery deities enjoyed the greatest veneration in Lyttos. This befits the important role of bowmen in Lyttian armies and the significance of the weapon in Lyttian society and politics (cf. the description of the Lyttian Agelai). The Lyttian archers were trained from childhood, possessed the best bows and arrows, and fought both for their home and their patron god or goddess. This explains their incredible efficiency and the great reputation of the Cretan archers.
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

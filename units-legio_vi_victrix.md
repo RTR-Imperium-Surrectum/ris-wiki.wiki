@@ -45,10 +45,4 @@ _No recruitment route for this unit was found in the building files._
 
 The sixth legion was founded by Octavian (the future emperor Augustus) in 41 BC, as a copy of the Caesarean sixth legion, which was in the army of his rival Marc Antony. The new legion saw its first action during the siege of Perugia in the same year. In 31, the Sixth was present during the battle of Actium against Marc Antony. After 30, it was stationed in Hispania Tarraconensis, where it took part in Augustus' campaigns against the Cantabrians, which lasted from 25-13 BC. This was a very large war: among the other troops involved were I Germanica, II Augusta, IV Macedonica, V Alaudae, IX Hispana, X Gemina (which seems to have shared its base, perhaps near Braga, with our unit), XX Valeria Victrix, and another legion, perhaps VIII Augusta.
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

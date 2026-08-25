@@ -65,10 +65,4 @@ Slave trade could provide a large income, and the Illyrians' regular pillaging a
 
 Those slaves who formed a part of Illyrian armies were, of course, given the most menial tasks, and were the most expendable component of the Illyrian host. According to Theopompus (FGrH 115 F40), the Ardiaei were supposed to have possessed more than 300,000 serfs at the height of their power, whose legal situation was identical to that of the Helots of Sparta, and was therefore a significant source of potential manpower during war. According to Agatharchidis, the Dardanoi also possessed many slaves; some of them more than a thousand each. As a final illustration of this phenomenon, Justin notes that one Dardanian raid upon Macedonia resulting in over 20,000 prisoners being taken (Justin, 29.4). These slaves were primarily responsible for agricultural labour, but, like the helots of Sparta, could also be forced to accompany their masters to war.
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

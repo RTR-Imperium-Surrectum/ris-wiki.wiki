@@ -61,10 +61,4 @@ _…and 3 more._
 
 Armed with the powerful recurve bow the Numidian Archers were rightly feared for the casualties they could inflict but, being lightly armed they were vulnerable in hand-to-hand combat.
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

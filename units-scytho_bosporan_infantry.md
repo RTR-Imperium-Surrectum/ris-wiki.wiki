@@ -76,10 +76,4 @@ As such, they also adopted Greek equipment like the straight xiphos and the curv
 
 Herodotus already talked of Scythian soldiers both mounted and on foot in the early 6th century BC (Hdt. 4.134.1), disproving the stereotype that every Scythian lived on horseback. Their children and wives lived in wagons, which made them mobile even when a majority would fight as infantry (Hdt. 4.121.1). Armed with spears and swords, these Scytho-Bosporan Infantry are a useful infantry unit that can easily match the frontlines of more sedentary peoples.
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

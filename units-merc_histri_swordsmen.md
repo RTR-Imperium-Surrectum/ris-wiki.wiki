@@ -83,10 +83,4 @@ The fall of Nesactium and the Histri came in 177 BC, when as Livy describes (41.
 
 Swift attacks, like the one on the Roman encampment (Livy, 41.1.2-5, cf. Oros. 4.13.16 for possibly sizeable losses on the Roman side), or the naval attack on Greece along with other Illyrians in 189 BC (Florus, Epitome, 1.10), are what the Histri specialized in. You should utilize this strength in fighting your enemies!
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

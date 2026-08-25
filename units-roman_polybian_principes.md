@@ -56,10 +56,4 @@ A core roster unit for 4 factions, each able to raise it anywhere they hold the 
 
 The Principes were armed similarly to the Hastati who, traditionally, deployed in front of them in battle. However, due to their higher social status and age, the Principes were able to equip themselves more adeptly. They wore chain mail armour, as opposed to the "pectoral" seen on Hastati, as well as greaves, the gladius, scutum, pila and the 'Montefortino' helmet. It should be noted though, that because of the self-equipping nature of the Roman Army of this period, the equipment of each individual would naturally vary.
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

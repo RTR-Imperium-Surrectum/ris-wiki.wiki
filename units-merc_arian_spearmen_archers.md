@@ -60,10 +60,4 @@ At least one of those pools sells to **any faction** that has an army in range â
 
 The Arians are situated just to the west of Bactria and are an Iranian people that have long served the empires of the east. Their weaponry is exemplary of the strong archery tradition which dominates the eastern militaries. Armed with a powerful bow and a thrusting spear, these soldiers can fend for themselves in the melee. However, their lack of armour makes it hard for them to survive a forceful assault.
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

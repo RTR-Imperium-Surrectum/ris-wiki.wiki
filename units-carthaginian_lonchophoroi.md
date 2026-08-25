@@ -56,10 +56,4 @@ A core roster unit for 2 factions, each able to raise it anywhere they hold the 
 
 From its roots crossing the waters from Tyre, Carthage has had a rich naval tradition and it is no surprise that many of its troops were integrated into defense for its ships at sea. Renowned across the Mediterranean during the times leading up to the Punic Wars and beyond, Carthaginians were master seafolk and could conduct warfare just as well whether planted on a wavering deck or the ground.
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

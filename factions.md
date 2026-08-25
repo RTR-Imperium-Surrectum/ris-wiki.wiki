@@ -405,10 +405,4 @@ those, so the number tells you nothing about the faction. Each faction's page li
 |---|---:|---:|---:|
 | [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/egypt.png" alt="" width="24" height="24" style="vertical-align:middle"> Egyptians](/Tarnholm/ris-wiki/wiki/factions-egypt) | 0 | 0 | 16 |
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

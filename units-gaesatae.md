@@ -58,10 +58,4 @@ A core roster unit for 40 factions, each able to raise it anywhere they hold the
 
 These feared assault infantry were notorious for their wild ferocity and stubborn courage. Quick moving, despite their lack of armour these well-built warriors were classed as heavy infantry.
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

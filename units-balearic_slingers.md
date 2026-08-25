@@ -62,10 +62,4 @@ Any faction holding one of the provinces below can field it.
 
 Balearic slingers were the finest slingers found in the western Mediterranean, renowned throughout the ancient world for their skill, range and accuracy with their simple but terrible weapons, and they were highly sought after mercenaries.
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

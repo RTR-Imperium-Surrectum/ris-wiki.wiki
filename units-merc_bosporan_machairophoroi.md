@@ -47,10 +47,4 @@ it**, so there is nowhere on the campaign map to hire it as the mod ships today.
 
 Archaeological finds show that the Bosporan kingdom, like many other Hellenic states, adopted the thureos shield in the middle of the 3rd century BC (Mielczarek 1999, p. 39-41). Thureophoroi became the standard Greek infantry of the time and were especially useful against the mobile enemies the Bosporan Greeks would face on the outskirts of the Eurasian steppes. Within the Thureophoroi, an elite corps fought with machaira swords instead of spears. The machaira was already known in Greece during the Geometric Period, but only found widespread use in two waves, first in the 6th and then in the 4th and 3rd centuries BC (Mödlinger, Barbarische Einflüsse 2015, p. 260). Five different types are attested, with the single-edged blades sometimes being straight, but often curved, with a length between 40 and 70 cm (Schmitt, Angriffswaffen 2007). Various machaira swords were found in Bosporan graves dating to the 3rd century BC, attesting the use of these weapons.
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

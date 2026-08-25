@@ -58,10 +58,4 @@ A core roster unit for 5 factions, each able to raise it anywhere they hold the 
 
 The falxmen were the shock troops of the Getic army. Often half naked and carrying the dreaded falx, a fearsome weapon that can cut a man in two, these warriors were used to carve a way through enemy lines and inspire fear among the enemy.
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

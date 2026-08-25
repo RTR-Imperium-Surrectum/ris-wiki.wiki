@@ -70,10 +70,4 @@ Looking at the late history of Bithynia, there only really seem to be two phases
 
 In the Museum of Bursa, the stela NS features a similar round shield as that of Numisios with a spindle-shaped midrib protecting the lower figure, so our unit has both of these mixed. Stela NS 2 from the same museum shows one Bithynian with a muscle cuirass with echarpe and two long rows of pteryges ending in fringes as well as a neck protector attached to the top. Therefore, some of our peltasts wear a cuirass that resembles this, a mix halfway between muscle cuirass and linothorax. Finally, red and blue cloaks represent the elite status of these soldiers.
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

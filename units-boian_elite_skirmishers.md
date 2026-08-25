@@ -67,10 +67,4 @@ Any faction holding one of the provinces below can field it.
 
 The heaviest and most experienced of the Boii skirmishers, these veterans can be considered the epitome of Celtic skirmishing. Comprised of the fittest warriors from each tribe, these skirmishers strike from a distance with viciously barbed javelins, crafted in such a way to cause maximum injury to the enemy. Neglecting the use of a helmet for improved visibility, they wear cuirasses of small overlapping iron plates and wield large oval shields to protect from hostile missiles. Although primarily focused on fighting at a distance, if the need arises, they are very capable fighters in a melee. For this purpose, they carry a short, flexible spear, making them formidable against light cavalry and light infantry, such as enemy skirmishers. However, it is not their job to be infantry-of-the-line and will likely struggle against enemy medium and heavy infantry. Likewise, though courageous and daring, they are liable to capitulate in the face of heavy cavalry.
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

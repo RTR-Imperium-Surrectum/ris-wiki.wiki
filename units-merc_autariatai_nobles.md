@@ -73,10 +73,4 @@ By the 3rd century BC, the heady heydays seemed to be coming to an end, with the
 
 Despite having already been subjugated for some time, there is further evidence of the Autariatai retaining some distinct cultural elements in mixed graves that they shared with the Scordisci, dated to the late 4th century BC (Jovanovic, Necropola (1992), pp. 13-18). Whatever the case, they were later defeated in Paionia mid-migration by the Macedonians under Kassandros, and 20,000 Autariatai were resettled to serve as a frontier border march (or meatshield) on Mount Orbelus, bordering both Macedon and Thrace. Orosius (3.23.36–37: Cassander Ptolemy) says somewhat euphemistically of this event that: ‘Kassandros, however, who knew the value and the great numbers of this (The Autariatai) people, offered them his alliance and settled them at the extreme borders of Macedonia, for fear that, driven by necessity, they would trouble Macedonia with war and invade it’. The Autariatai eventually were lost to history after their conquest by Rome (Wilkes (1996), p. 144). It is postulated by historians such as Sasel Kos that they perhaps broke down into their constituent tribes once more, and were described as such by Pliny, rather than maintaining one cohesive overall identity (Sasel Kos (2005), p. 174).
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

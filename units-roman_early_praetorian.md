@@ -45,10 +45,4 @@ _No recruitment route for this unit was found in the building files._
 
 This unit represents the Praetorians that would have existed during the late Republic and early Principate. Soldiers like these would have formed the bodyguards of Octavian (later Augustus) and Marc Anthony from Caesar's death to the battle of Actium, and later they would have taken part in Germanicus Caesar's campaigns in Germany in the early 1st Century AD. Predominantly Italian in origin, the soldiers are equipped in much the same fashion as normal legionaries at the turn of the 1st Century AD, with a semi-cylindrical scutum, bronze "Montefortino"-style helmet, sturdy chain-mail armour (lorica hamata), a gladius (Fulham-pattern) and two pila, as shown on the late 1st century BC funerary monument known as the Altar of Domitius Ahenobarbus and confirmed by archaeological record. Note that two belts are worn - one for the gladius, and the other for the dagger (pugio). Despite some depictions in contemporary art, there is no hard evidence that the Praetorians ever wore Attic helmets, even on parade - a fact which many modern interpretations seem quite happy to ignore. Tough, well-trained and equipped, their discipline and morale are excellent, as one would expect of experienced legionaries, hand-picked from the best the legions of the Empire have to offer.
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

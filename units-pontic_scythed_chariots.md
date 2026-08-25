@@ -90,10 +90,4 @@ Chariots had a long history in the East. As warfare changed, so did their form a
 
 "We hear how chariots of war, areek with hurly slaughter, lop with flashing scythes the limbs away so suddenly that there, fallen from the trunk, they quiver on the earth, the while the mind and powers of the man can feel no pain, for swiftness of his hurt, and sheer abandon in the zest of battle: With the remainder of his frame he seeks anew the battle and the slaughter, nor marks how the swift wheels and scythes of ravin have dragged off with the horses his left arm and shield…” (Lucr. 3.624).
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

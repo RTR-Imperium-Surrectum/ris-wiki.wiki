@@ -75,10 +75,4 @@ In the struggles that followed Alexander’s death, the Paionians seem to have r
 
 A Paionian king called Patraos (340-315 BC), possibly the brother of Alexander’s cavalry commander Ariston (Heckel, Who’s Who (2006), p. 246), appears on coins (SNG ANS 1032 var.; SNG ANS 1040 var.; Peykov E2200). They depict a horseman in a vertically striped short-sleeved tunic who is seated on a large fur or sheepskin saddle cloth and kills a Macedonian Peltast. The rider wears a crested Attic helmet, a xyston, a sword on a baldric and a cuirass, possibly a Linothorax reinforced with metal. Since the coin portrays the king, we have decided to include some riders without armour – not everyone could afford such costly equipment. However, all of their horses wear head armour, which can also be made out on the coins. Finally, some riders have long sleeves as some of those depicted on the Alexandrovo tomb paintings from Thrace – in winter, Paionia would be covered in snow. This is also the reason why they are wearing cloaks.
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

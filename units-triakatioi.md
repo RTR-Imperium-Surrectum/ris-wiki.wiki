@@ -64,10 +64,4 @@ In the third century BC, the city of Kyrene is reported to have known a special 
 
 From the time of Ptolemy I, Cyrenaica had been a crucial supplier of mercenaries and cleruchs (military settlers) to the Ptolemaic army. After Kyrene’s short-lived independence under Magas and Demetrius the Fair (276-246 BC), the Ptolemaic kings had to balance the need to control its potentially dangerous military capacity without losing this valuable pool of mercenaries. It is probably for this reason that the number of triakatiarchoi was reduced to four and their office to a predominantly civic status, and four gymnasiarchs were placed besides them (Paganini (2022), p. 130). Paganini thinks this already happened under Ptolemy I, but given the aforementioned arguments of Pleket it should rather be interpreted as a consequence of Magas’ fall. An inscription from the beginning of the second century BC mentions ‘the leaders of the triakatioi’ together with ‘the master of riding Apollonidas son of Damatrios’ and various gymnasiarchs, clearly pointing at the continued military importance of both ephebeia and triakatioi in RIS’ timeframe (SEG 49.2361, see: Dobias-Lalou, Éléments (1997) pp. 325-329). In our mod, we have opted to depict the Triakatioi as a slightly less opulently dressed variant on the elite hetairoi: without their iconic leopard skins, but otherwise lavishly equipped.
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

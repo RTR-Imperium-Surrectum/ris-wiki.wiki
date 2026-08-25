@@ -45,10 +45,4 @@ _No recruitment route for this unit was found in the building files._
 
 Legio IV Scythica was a Roman legion levied by Mark Antony around 42 BC, for his campaign against the Parthian Empire, hence her other cognomen, Parthica. The legion was still active in Syria in the early 5th century. The legion's symbol was a capricorn.
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

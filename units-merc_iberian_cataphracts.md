@@ -60,10 +60,4 @@ At least one of those pools sells to **any faction** that has an army in range â
 
 The term Cataphract comes from the Greek, and it means enclosed from all sides. These men and their horses are a perfect example of it. Covered from tail to head with scale, their horses can smash right through an enemy line with few problems. The riders themselves have little to fear, their scale armour protect most of their body, in exception to the legs because it is impossible to lead a horse when the lower half of the body is rigid. When charging, the cataphracts used their six-foot long lance, the kontos, with both hands, resulting in a dreadful chock for the soldiers skewered.
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

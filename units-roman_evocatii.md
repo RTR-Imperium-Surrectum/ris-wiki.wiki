@@ -45,10 +45,4 @@ _No recruitment route for this unit was found in the building files._
 
 Every Roman soldier, once he is armed and ready, is able to meet an attack from any quarter, at any time or place. He is equally prepared and in condition to fight as part of the whole army, or a section of it, or in maniples, or singly. (Polybius)
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

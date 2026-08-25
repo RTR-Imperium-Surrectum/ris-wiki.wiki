@@ -61,10 +61,4 @@ The champions of all the Gallic lands, armed as richly as nobles, they take the 
 
 Often accused of being glory seekers and nothing else, the Champions of the Arverni are composed of every fit warrior of the tribes that attained personal glory through combat and achieved outstanding success in war. They can be seen out front in a battle line, taunting, boasting of their action and the noble doings of their ancestors to unnerve the opposition. Champions are not born, however, they are definitely made, and in the Arverni warrior society every professional fighter would wish for this status. Only the Gallic chieftain or commander might have more experience and reputation than they. Some of them are following the dictates of Gallic war gods, such as Camulos, and bringing the heads of their enemies and captured slaves directly to those altars. Others are talented fighters, giving much time to sparing, duelling, and swordplay. All have seen action against other Gallic tribes at one time or another in raids and wars. As a champion, each and every warrior has attained a notorious reputation, and they are seldom in agreement over much, except that when battle is near, these men will put aside their differences and concentrate on the fight ahead and for a glorious outcome.
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

@@ -64,10 +64,4 @@ Yet, long before the days of Mithridates VI, the area traditionally called Kappa
 
 Hoplites will have been a feature of earlier Pontic armies ever since the first poleis were integrated into the kingdom, but the Hellenisation of Pontos and its army reached a new phase under Mithridates VI, who also introduced a large Macedonian phalanx regiment (Plut. Sulla 18.4; 19.2). Before then, the royal guard was probably only made up of cavalry in the style of other Achaemenid successor states. This unit, an infantry guard, gave Mithridates’ army a powerful new weapon that could hold out better against the Roman legions.
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

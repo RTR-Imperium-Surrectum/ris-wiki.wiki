@@ -67,10 +67,4 @@ Any faction holding one of the provinces below can field it.
 
 From the hills and valleys of Hyrkania ride these tough light cavalry, ideally suited for ambush, pursuit and harassing attacks. Their large shield gives them better protection in close combat than horse archers, and their natural ferocity makes them a dangerous foe indeed. However, their wild nature also makes them impetuous and somewhat difficult to control, unlike their more civilised Parthian cousins.
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

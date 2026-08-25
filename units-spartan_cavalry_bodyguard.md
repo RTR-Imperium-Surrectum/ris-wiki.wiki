@@ -56,10 +56,4 @@ A core roster unit for one faction, which can raise it anywhere it holds the rig
 
 The military reforms of Kleomenes III during the 220s BC also seem to have included the introduction of a cavalry bodyguard for the king. For convenience, Kleomenes trained some of his bodyguards to fight as horsemen in the style of Alexander’s Hetairoi.
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

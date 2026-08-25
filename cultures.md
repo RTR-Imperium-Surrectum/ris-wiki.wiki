@@ -72,10 +72,4 @@ Who is in it · what its factions believe · what its settlements look like · h
 grow · what it lets you build, including government · what it lets you raise · the numbers keyed
 on it · its own character in the files.
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

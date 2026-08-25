@@ -79,10 +79,4 @@ The title of "King of Thrace" is then handed around between a number of dynasts 
 
 The equipment of the Kabylian horsemen is inspired by the coins of King Skostokos, showing him with a helmet, possibly muscle cuirass, and overhand lance (CN 11198; 5192). Furthermore, he carries a xiphos as a secondary weapon, since one has been found together with iron strigils for horses at the tumuli of Kaloyanovo and Topolchane in the hinterland of Kabyle, dated to the 4th or 3rd century BC, which further contained a gold pectoral, gold appliqués, spearheads, and other bronze objects (Emilov, Galatians and Cabyle (2005), p. 329; Dimitrova (2017), p. 111). Heavily armoured Thracian cavalry was already known by the time of Xenophon’s mercenary service at the head of the "Ten Thousand" (Xen. Anab. VII.3.40), where King Seuthes II is accompanied by "cavalry armed with breastplates”. The Phrygian-style helmets, meanwhile, became popular in Thrace in the course of the 4th-3rd centuries BC, as can be seen on the Alexandrovo tomb (dated to the 4th century BC) and the Kazanlak tomb, dated to the 3rd century BC (Meyboom, The Tomb of Kazanlak reconsidered (2010), p. 393).
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

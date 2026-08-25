@@ -77,10 +77,4 @@ Machaira and akinakes swords were also found in impressive quantities at the Sov
 
 Accordingly, the Sindian horse archers have a few helmets, linothorakes, and scale cuirasses, while some only bear caps and long-sleeved tunics. Trousers, belts, and boots are based on the limestone statue and nearby Scythian evidence, while bow, gorytos, akinakes, and machaira are the logical choice after our overview of the archaeological research. The pelte shields are only used by some riders since their depiction is uncommon, but it provides the Sindian horse archers with some additional protection against enemy missile fire.
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

@@ -45,10 +45,4 @@ _No recruitment route for this unit was found in the building files._
 
 Legio XIII, the 13th Legion (after 31 BC known as Legio XIII Gemina, the twin legion), is one of the more historically noteworthy Roman legions, as it was one of Julius Caesar's armies used in Gaul, and also for his civil war. Its icon was a lion. It was the legion he famously crossed the Rubicon with on January 10, 49 BC. After Caesar's victory, the legion was retired and its veterans settled, in 45 BC. In 41 BC Legio XIII was reactivated by Augustus to deal with the rebellion of Sextus Pompey.
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

@@ -67,10 +67,4 @@ Any faction holding one of the provinces below can field it.
 
 Even the Athenians have to admit, after all, that the Macedonian way of wars has its advantages, and thus arm their noble citizens as deadly lancers. The Hippeis, reformed into Xystophoroi, thrusting underarm with a long spear or lance called xystos, fulfilled a variety of roles. Even when counting only 500 men, as they likely did in 270 BC, they were a force to be reckoned with on the battlefield.
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

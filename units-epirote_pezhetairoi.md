@@ -56,10 +56,4 @@ A core roster unit for one faction, which can raise it anywhere it holds the rig
 
 Armed with long Sarissa pikes, colourful Pelte shields, Macedonian style helmets and – in difference to the old days – armour; these men are some of the best soldiers Epeiros can offer. After the death of their famous king Pyrrhos, they now follow his young son Alexandros in his quest to rebuild the kingdom and finally secure the throne in Pella for the Argead line.
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

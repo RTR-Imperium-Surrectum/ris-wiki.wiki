@@ -78,10 +78,4 @@ Thracian peltasts were also found in other Hellenistic armies. At Raphia, 2,000 
 
 The Thracian warriors of the Hellenistic period were equipped to the standards of contemporary Greek and Macedonian military. On the wall paintings of the 3rd century BC Kazanlak tomb (Meyboom, The Tomb of Kazanlak reconsidered (2010)), the warriors wear Greek-style chitons and exomides in red and blue tones without the typical Classical Thracian patterns. On the 4th century BC Alexandrovo tomb, some Thracians additionally have vertical stripes of white or red on their chitons. The Phrygian-style bronze helmets became quite common among infantry and cavalry, as well as Attic-style helmets. One of the warriors on the Kazanlak tomb also wears a Kausia, a hat associated with Macedonians that could also serve as a “helmet” (Dintsis (1986), p. 184). Besides the typical Thracian machaira swords and javelins, the Hellenistic Thracian peltasts were equipped with unique oval shields, also depicted on the Kazanlak tomb. They may have been made of wood, wicker, or leather, and have been covered with hide or a bronze sheet. One oval shield with bronze cover, measuring 90x65 cm, was found in Dolan Koznitsa, Kyuszendil district (Stoyanov, Warfare (2015), pp. 429-430). These shields may have been influenced by the Celts that migrated towards Thrace in the early 3rd century BC, and offered a much better cover than the old Classical peltai.
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

@@ -66,10 +66,4 @@ The tumulus-burials in Metohija and Kosovo, home region of the Dardanians, are w
 
 Strabo makes note of a ‘Celto-Illyrian mixture’ of the Iapodes (Strabo, 6.4.10, 7.5.4) and ‘Celto-Thraco-Illyrian mixture’ of the Skordiskoi (Strabo, 7.3.11, 7.5.12), but perhaps Strabo was unaware that this might imply these peoples to be distinct with different cultural habitats (Dzino, The Celts In Illyricum (2008), p. 57). Whilst the Iapodes are obviously not the Dardanians, this is still clear evidence of a degree of cultural exchange between Celt and Illyrian. Justin (24.8) tells that when the Celts under Brennus invaded Macedonia and Greece, they passed through Dardanian lands without causing much damage, however, upon their retreat, the Dardanians attacked the shattered survivors and "overwhelmed a host of the Gauls, and some of the densest bodies of the enemy were scattered abroad, not without wounds, and fell to the earth”. This kind of experience fighting the Celts would have certainly increased Dardanian exposure to, and knowledge of, Celtic warfare and technology, hence these Dardanian Noble Spearmen make use of chainmail.
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

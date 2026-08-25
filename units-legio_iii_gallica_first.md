@@ -45,10 +45,4 @@ _No recruitment route for this unit was found in the building files._
 
 Legio III Gallica was a Roman legion levied by Julius Caesar around 49 BC, for his civil war against the conservative republicans led by Pompey. The cognomen Gallica suggests that recruits were originally from the Gallic Roman provinces. The legion was still active in Egypt in the early 4th century. The legion's symbol was a bull.
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

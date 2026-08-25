@@ -45,10 +45,4 @@ _No recruitment route for this unit was found in the building files._
 
 The Roman army possessed many units raised in Thrace, both before and after the creation of the Roman province in A.D. 46. They include both cavalry (alae) and infantry (cohortes), in units of five hundred or (in the case of some cohorts) a thousand strong. Most, if not all, of these units appear to have been formed during the first century A.D... the Roman army was unmethodical in its numbering and naming of units, and every time new Thracian units were raised, they were numbered from cohors (or ala) I upwards... in consequence, there are at least five units which might appear in inscriptions as "ala I Thracum" and at least eleven with the title "cohors I Thracum."
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

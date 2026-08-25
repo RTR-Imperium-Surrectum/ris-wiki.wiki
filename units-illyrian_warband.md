@@ -75,10 +75,4 @@ As time went on and trade increased over an ever-wider network, the Southern Ill
 
 Southern Illyrian Skirmishers are herders, shepherds, and hunters, so wear simple woollen capes and tunics to war, protected by just a light wooden shield and an Illyrian helmet. An Iapodian cremation urn from Ribic near Bihac inspired this design as it portrays an Illyrian with a tunic and a heavy cloak in the Roman sagum style, fastened with a metal clasp at the shoulder (Wilkes, The Illyrians (1996), pp. 227-8). They use the Illyrian helmet, which was an evolution of the iconic Greek Corinthian helmet, and is found frequently throughout Illyria. It is fairly suitable for skirmishers, as although it may impair hearing by covering the ears, the eyes are provided with a good field of view due to the rectangular face opening (Stefanovski, Warfare In Archaic Macedonia (2023), p. 82).  These hardy warriors are noted for their endurance in the tough mountainous terrain of Illyria, and were well-practiced with their javelins. After all, Illyria was a fractious place with competition for land, resources, and herds (Dzino (2012), p. 83).
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

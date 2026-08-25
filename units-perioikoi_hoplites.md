@@ -67,10 +67,4 @@ Sparta’s hardships of the early 4th century BC likely led to discontent among 
 
 Since the perioikoi served as hoplites next to, or in front of the Spartans, they were likely equipped in a similar fashion. The relief of a Tegean soldier (long-standing allies and neighbours of Sparta) called Lisas shows him wearing an aspis, an exomis, and a pilos helmet, a common helmet type for Southern Greece since the late 4th/early 3rd century BC (Pottier, Un Guerrier tégéate (pl. VII), Bulletin de correspondence hellénique 4 (1880)). As hoplites on the frontline of the phalanx, the perioikoi likely wore additional armour like the linothorax for more protection.
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

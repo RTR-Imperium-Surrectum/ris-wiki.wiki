@@ -79,10 +79,4 @@ The city of Issa was founded by Dionysios I (r. 405-367 BC), tyrant of Syracuse,
 
 The golden age of Issa, like so many others, came to an end during the Roman civil wars. First in the camp of Caesar, Issa sided with Pompey after Marcus Octavius had persuaded the Dalmatians (Caes. Civ. 3.9). Only the council of the Issaian colony of Salona was, however, unimpressed and drove off the Pompeian force besieging them. It is likely that the growth of Salona started a rivalry with its mother city Issa over influence and leadership within the commonwealth. The Caesarian faction got the upper hand in 47 BC, when the Pompeian fleet under Marcus Octavius was defeated near the island of Taurike. Salona, which had previously rebelled against its mother city and had remained loyal to Caesar, was now given the role of capital of the province of Dalmatia (Džino (2010), pp. 91-96). Thus ended the independence of Issa after 300 years. Their fate echoed that of Massalia in Gaul. The southern city wall of Issa was removed. Not long after, the Issaians and their colonies gained Roman citizenship, and were added to the administration in Salona (Džino (2010), p. 121).
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

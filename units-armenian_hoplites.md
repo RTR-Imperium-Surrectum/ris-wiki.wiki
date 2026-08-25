@@ -73,10 +73,4 @@ The early Iron Age in the Caucasus was witness to the development of heavy infan
 
 Many (often votive) decorated round bronze shields of Urartian monarchs have been found across the former lands of the Urartian realm. Urartian shields were not identical to the Greek aspis, nor to the Assyrian domed shields, however. They are characterised by a single offset handle at the top, rather than the famous Argive grip of Greek aspidai. Though it is uncertain precisely what social classes these heavy Urartian infantrymen belonged to, it might be possible that they were elite troops or from the lower nobility, while poorer soldiers fought as lighter infantry. Later on, in the Achaemenid period, the strength of the Greek hoplite phalanx was demonstrated by the retreat of the 10,000 Greek mercenaries, led by Xenophon through Armenia. Although suffering constantly from Carduchian guerrilla tactics before reaching Armenia proper, they were able to remain a dangerous military force throughout their journey, supported in no small part by the flexible tactics of the Greek commanders, as well as the Cretan archers, Thracian peltasts, and other skirmishers that accompanied them. However, less heavy infantry seems to have been the fighting style adopted by most footmen levied in Armenia. Herodotus describes Armenian troops armed as light spearmen-javelineers for Xerxes' invasion force (Hdt. 7.72-73), though Xenophon describes heavier armed forces in the service of the Armenian king (Xen. Anab. 4.3.4, 4.7.15-16). However, one coin from an Arsames, king of Armenia, bears an insignia of what appears to be a soldier armed in hoplite garb (Nercessian AC 003; Bedoukian, ANSMN 28, 2). Many others, however, show a cavalryman besting what appear to be phalangites or hoplites head on, cementing the importance of cavalry in the Armenian military (see also Strab. 11.14.9).
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

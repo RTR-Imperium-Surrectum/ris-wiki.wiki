@@ -62,10 +62,4 @@ _…and 15 more._
 
 Celtic armies were formed from among nobles, warriors and commoners. The spearmen were recruited from among the free commoners and noble-clients of a Celtic tribe, and they were the most common of Celts. They were famed for being taller than the peoples of the Mediterranean, muscular, fair-skinned and fair-haired. Most men wore flowing moustaches and short beards. For battle the Celts smeared their hair with a thick wash of lime, which bleached it and made it stiff and spiky.
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

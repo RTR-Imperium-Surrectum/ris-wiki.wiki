@@ -71,10 +71,4 @@ The axe has a long history in Illyria, throughout the region. When it comes to b
 
 As for the thureos shield, we know that the Southern Illyrians would have been familiar with Celtic warfare and equipment too, as by the 4th century BC, Celts had been settled in Pannonia for some time, and had both warred with and against each other (Wilkes (1996), p. 138). In one particularly entertaining case, detailed by Theopompus (quoted by Athenaeus 10.60), the Celts’ knowledge of the Illyrians’ love of drinking and feasting led to them using laxatives to poison the Illyrians (likely Ardiaei) to such an extent that “many were caught by the Celts and killed, whilst others cast themselves into the river from unbearable pain”. The Dardanians, on the other hand, were confident enough in their ability to defeat the Celts, as they had suffered little from the Celtic migration in 279-80 BC and even offered (although they were rejected) 20,000 men at arms to Ptolemy Keraunos of Macedon. When the Celtic Scordisci had been defeated in Greece at Delphi in 279 BC, they were once again engaged by the Dardanians during their retreat (Wilkes (1996), pp. 144-149) and would require nearly half a century to recover, settling near the Danube (Lazic, The Celts and the Scordisci within the Territory of Serbia (2017), p. 79). Furthermore, the Delmatae’s adoption of thureos shields is directly emphasised by the Romans on their Tilurium Tropaion (a Roman victory trophy from the 2nd decade of the 1st century BC). The stone carving displays a Dalmatian warrior with a Linothorax with round metal breastplate, thureos, javelins, spear, Shmarjet, and Illyrian helmet. All this evidence from different Southern Illyrian peoples taken together, we used the thureos, javelins, and Illyrian-style helmet alongside an Illyrian axe and short tunic to represent a unit of warriors capable of raiding and hard fighting, but not necessarily representing a warrior elite.
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

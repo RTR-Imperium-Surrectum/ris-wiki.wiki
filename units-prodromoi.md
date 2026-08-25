@@ -74,10 +74,4 @@ Any faction holding one of the provinces below can field it.
 
 The Prodromoi or ‘scouts’ were a generic type of cavalry, commonly found throughout the Greek world who, armed as mounted javelin men, took on the roles of scouts and couriers in the armies of the Greek city-states.
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

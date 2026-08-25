@@ -45,10 +45,4 @@ _No recruitment route for this unit was found in the building files._
 
 Legio XX Valeria Victrix was probably raised by Augustus sometime after 31 BC. It served in Hispania, Illyricum, and Germania before participating in the invasion of Britannia in 43, where it remained and was active until at least the beginning of the 4th century. The emblem of the legion was a boar.
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

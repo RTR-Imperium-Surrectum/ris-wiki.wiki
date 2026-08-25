@@ -63,10 +63,4 @@ Throughout the Hellenistic world, cities knew an institution called ‘ephebeia�
 
 According to some authors Rhodes, too, possessed an ephebeia at least from the third century BC onwards (Kennell, ‘The Greek Ephebate’ (2009), p. 338). This is disputed by Chankowski (‘L'éphébie hellénistique’ (2010) pp. 198-206), who points at the divergent Rhodian practice of using the term ‘neoteroi’ for young citizens rather than ‘ephebes’, suggesting the lack of such a formal institution. A contemporary fragmentary dedication refers to the polis’ two ‘gymnasiarchoi’: magistrates tasked with training the older (presbyteroi) and younger men (neoteroi), respectively, the boundary likely being set at the age of thirty (Kah, ‘The Gymnasiarchia’, in: Mania and Trümper, Development of Gymnasia (2018) pp. 276-280). The existence of a gymnasium, as well a magistrate dedicated to training young citizens, suggests that this might in part be a semantic discussion, which does not prevent RIS from including a Rhodian unit similar to the ephebes found elsewhere in the Greek world. This is supported by our direct inspiration for this unit: a Rhodian stele from the third century BC, which depicts a nude youth who wears a chlamys over his left shoulder, carrying sword and spear as weapons (Rhodes Archaeological Museum inv. nr. 1436; described in: Grossman, Funerary Sculpture (2014), p. 169).
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

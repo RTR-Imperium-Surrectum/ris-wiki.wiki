@@ -62,10 +62,4 @@ _…and 37 more._
 
 These mercenaries are light archers from the nomadic tribes of Arabia. They are rugged men used to harsh conditions and they do not tire quickly. With their excellent mobility they can shower an enemy with arrows and retreat from the first signs of trouble.
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

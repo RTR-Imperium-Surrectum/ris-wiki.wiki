@@ -76,10 +76,4 @@ The Paphlagonians were well-known for having retained their independence for a s
 
 Accordingly, these javelinmen are recruited from the free peasantry and fierce mountain clans, communities long accustomed to border raids and tribal warfare. While their equipment is basic, their skill with the javelin should not be underestimated. As the historian John Ma notes in his analysis of the Çan Sarcophagus (2008), the Paphlagonians were defined first and foremost as light, small-shielded skirmishers, a tradition that influenced both their infantry and (later) their cavalry.
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

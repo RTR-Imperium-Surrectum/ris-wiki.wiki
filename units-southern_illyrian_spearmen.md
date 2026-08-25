@@ -76,10 +76,4 @@ The economic and political influence of the Greeks in the centre and Adriatic ar
 
 This heavier Greek influence is reflected in the equipment of the Southern Illyrian Spearmen, as they had better access to Greek style helmets, as well as their own metallurgy, given the greater development of their towns (Wilkes, The Illyrians (1996), p. 128). Archaeological findings of warriors buried with valuables are strong evidence of how they fought at the time, including equipment such as swords, spears, shields, and even imported Greek helmets (Lewis et al., The Cambridge Ancient History: Illyrians and North-west (1994), pp. 425-428).
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

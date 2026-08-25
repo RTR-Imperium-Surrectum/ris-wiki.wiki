@@ -54,10 +54,4 @@ Every faction, from its own buildings, with no regional gate.
 
 A Ballista is a sinew-powered weapon that looks like an enormous crossbow. It has tremendous range and can skewer files of men with a single bolt!
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

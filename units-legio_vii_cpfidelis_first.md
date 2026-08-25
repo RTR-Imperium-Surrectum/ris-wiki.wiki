@@ -45,10 +45,4 @@ _No recruitment route for this unit was found in the building files._
 
 Legio VII Claudia Pia Fidelis (faithful and loyal Claudian legion) dates back to the four legions used by Julius Caesar in his Gallic Wars in 58 BC, and it existed at least until the end of the 4th century, guarding middle Danube. The emblem of this legion, as well as of all Caesar's legions, was the bull, together with the lion. Legio VII was also one of the two legions used in Caesar's invasions of Britain.
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

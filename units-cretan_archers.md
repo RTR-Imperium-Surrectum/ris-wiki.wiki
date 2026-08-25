@@ -73,10 +73,4 @@ On a Hellenistic grave relief from the White Mountains of Crete, archers are sho
 
 Cretan archers were popular mercenaries throughout antiquity and beyond. They are still attested in Venetian armies of the 15th century AD (Bartusis, Late Byzantine Army (1997), p. 152). Their exceptional skills were matched by few other ancient bowmen (e.g., Persian archers) and they were therefore a valuable addition to any army.
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

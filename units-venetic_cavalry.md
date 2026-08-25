@@ -67,10 +67,4 @@ Any faction holding one of the provinces below can field it.
 
 The Veneti, whose name means 'noble' or 'shining', can be traced back to legendary and mythological beginnings. The Greeks claim that they originated in Asia Minor and that after the Trojan War, Antenor, a counsellor of King Priam, led them to present day Patavium. Their legends accounted for the presence and cult of Diomedes, who became a well-known Adriatic hero and was identified as the founder of Adria. The reputation of the Veneti as horse breeders coincides with the sacrifices of white horses at the mouth of the Timavo River in Diomedes' honour. A stele from Padua (Verona, Museo Lapidario Maffeiano inv. 28741) depicts a two-horse chariot driven by a man who holds the title of Ekupetaris, possibly corresponding to the Greek Hipparchos. This shows that cavalry was as important in Venetic society as in that of its Celtic neighbours to the West. In their territory was also found a helmet, dated to 100 BC, which bears a Germanic name in Venetic letters (Harl 2011, pp. 122-123). The finding suggests that the Veneti might have hired some either of the passing or later the defeated Cimbri and Teutones as mercenaries and that they should be seen as a complex military power.
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

@@ -61,10 +61,4 @@ _…and 72 more._
 
 The Caetrati Cavalry were a distinctive Iberian unit, valued as swift moving scouts and raiders, strong against enemy cavalry: superb for pursuing broken enemy units, and moving against the enemy flanks and rear. They were able to stand off, skirmishing with javelins, or charge with their falcata and caetra.
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

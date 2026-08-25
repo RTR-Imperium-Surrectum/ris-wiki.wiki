@@ -77,10 +77,4 @@ However, equipment is not everything and the Achaians soon realised that fightin
 
 Polybios describes the division of the cavalry into Hipparchiai, Ilai and Oulamoi after the role model of the Boiotian League. The Boiotians had a much greater horse riding tradition than the Achaians and may have shared some of their experiences with their neighbours as early as the mid-3rd century when the two Koina fostered amiable relations. In any case, Philopoimen apparently trained the Xystophoroi to keep up with the manoeuvres of other Greek horsemen and helped to make them a much more efficient unit. Plutarch, in his biography of Philopoimen, which was based on Polybios’ lost biography of his hero, adds that they also silvered over their bridles from now on to symbolise their new qualities (Plut. Philopoimen 9, 5). Aside from the eye candy, the equipment of the Achaians did not change, but it proved a valuable part of the federal army from now on.
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

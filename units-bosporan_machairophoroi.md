@@ -64,10 +64,4 @@ As elsewhere in the Greek world, the Hellenes on the Kimmerian Bosporos became c
 
 In addition to the machaira and the thureos, the Machairophoroi bear Chalcidian helmets. A 4th century BC Chalcidian helmet was found in the kurgan of Kurdzhips on the Kuban (Rabinovich, Shlemy skifskogo perioda (1941), p. 144) and another had been buried with Scythian arrow-heads and a sword in the Kukuvatskii kurgan in Crimea (id., pp. 124-143). Bronze greaves were also well-known in the Bosporan Kingdom and thus protect the legs of the machairophoroi (Mielczarek (1999), pp. 53-54; p. 57 for the first centuries BC). However, no muscle cuirasses were found in the area, hence they have been given linothorakes with scales and chainmail (like the thorakitai in other Hellenistic armies they correspond to, cf. Mielczarek (1999), pp. 52-53 for the archaeological evidence). Similar troops with thureos shields remained a part of Bosporan armies well into the period when the Kingdom was a dependent ally of Rome. The steles of clearly Greek warriors like Rhodon, son of Helios, from the early 1st c. AD, or Staphilos, son of Glaukias and Kleon, son of Kleon, from the 2nd century AD, are ample evidence for this (Mielczarek (1999), various plates). Since none of the stelae depict javelins, these machairophoroi are melee units only. Last but not least, their cheek guards depict Achilles besting Paris during the Trojan War, as the Bithynian orator Dio Chrysostom mentions two temples for Achilles on the river Borysthenes (Dnieper) (Dio Chrys. 36.9).
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

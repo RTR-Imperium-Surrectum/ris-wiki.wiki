@@ -71,10 +71,4 @@ Describing the early Persian period of Phrygian history, Herodotus remarks that 
 
 It is only by the early Middle Ages that archery firmly took over the primary spot as preferred long-range skirmishing weapon (Tuck (1999), p. 15). Due to the Phrygians’ agricultural activities, it is more than likely that the sling remained a common weapon among them. Moreover, during the Hellenistic period, Phrygians ‘relapsed’ from agriculture to extensive herding and steppe grazing (Thonemann, ‘Phrygia’, in: idem (ed.), Roman Phrygia: Culture and Society (2013), p. 12). This is attested by the disappearance of the Phrygian language and the abandonment of Gordion between 189 and the late 1st century BC (Thonemann (2013), p. 20). It is, thus, no surprise that during the Seleucid period the Phrygians are also mentioned as slingers. Slingers from Phrygia participated in the Battle of Magnesia (188 BC) as one of the many recruiting hotspots for the Seleucids up to that point (App. Syr. VI.32). After this lost battle, the Seleucids were prohibited from recruiting there. Eventually, the Phrygian tribes were assimilated into Greek culture.
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

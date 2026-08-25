@@ -64,10 +64,4 @@ The question of the equipment of the Hypaspists is hotly debated. They are often
 
 At last, a few words on the word ‘hypaspistos’ itself. It can be presumed to be a Macedonian technical term, without a perfect Greek equivalent when used in a military context. Outside of that, it is used to describe an armed retainer. One such example is Euripides calling Iolaus a ‘hypaspist of Heracles’ (Euripides Heracl. 215-216). In a military context, the term is heavily used by Arrian in his account of Alexander’s campaigns. He mentions them no less than 28 times over his whole narrative, while other Greek authors rarely use the term at all, often opting to use a word more familiar to their Greek audience such as ‘doryphors’ (lit. "spearman”). Arrian’s fondness for the term can be explained by his source Ptolemy I, himself a Macedonian Successor, writing for his peers, who had no need to use a non-technical term (Milns, The Hypaspists of Alexander III: Some Problems, 1971).
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

@@ -57,10 +57,4 @@ Little is known about the equipment of the Neocretans, but as mentioned above, s
 
 Better protected and better trained than normal Greek archers, the Neocretans are a useful addition to any successor army. Just like the real Cretans, they can survive in melee for a while, but it is always better to deploy  them with cavalry and infantry. They will fight to defend the pharaoh's land, but they will mainly fight for money.
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

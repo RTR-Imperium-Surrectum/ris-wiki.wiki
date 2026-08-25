@@ -84,10 +84,4 @@ As historians, however, we have to add some nuance to the popular image of pirat
 
 Two additional renowned pirates featured during the Roman civil wars. Menas and Menecrates, freedmen of Sextus Pompeius, were Cilicians. They were probably former slaves of his father, who had captured them during his own war against the pirates (Plin: HN, XXXV, 200; DioCass, XLVIII, 45-46). They came in useful when “Sextus Pompeius had found his name among the number of those proscribed, he turned to piracy and laid waste the whole coast of Italy with slaughter and pillage” (Oros, VI, 17-18). Using these tactics, Pompey retained considerable influence. While he styled himself as son of Neptune (Sextus Pompey denarius, Pompeia 28, RSC 20, Syd 1350, Cr483/2), in the 20th century he was described as a “Pirate King” (Woodman, The Caesarian and Augustan Narrative (1983), p. 175).
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

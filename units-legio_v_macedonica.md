@@ -45,10 +45,4 @@ _No recruitment route for this unit was found in the building files._
 
 Legio V was one of the original twenty-eight legions raised by Octavian. There are two fifth legions recorded: the V Gallica and the V Urbana. It is possible that these both were early names for the V Macedonica. The legion probably participated in the Battle of Actium (31 BC). It later moved to Macedonia, where it stayed from 30 BC to AD 6, gaining its cognomen, before moving to Oescus (Moesia).
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

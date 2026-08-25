@@ -56,10 +56,4 @@ A core roster unit for one faction, which can raise it anywhere it holds the rig
 
 The Peltasts were an elite regiment, recruited from the wealthy and well-educated parts of the Macedonian population. These phalangites represent a picked force selected from this larger regiment: the agema. Armed with the best equipment available, which they would decorate with the ancient insignia of the Kingdom of Macedon, these men are the best of the best of the best! Trained to fight in almost every way, they are your best unit on the battlefield.
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

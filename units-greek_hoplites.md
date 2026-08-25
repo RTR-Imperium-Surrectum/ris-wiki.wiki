@@ -81,10 +81,4 @@ The hoplite phalanx was made up of the citizens of a polis who had the wealth to
 
 Making up the main body of any Greek army, hoplites needed light infantry and cavalry to act as mobile units around them, while they clashed with the main line of the enemy’s infantry. As Iphikrates puts it in Plutarch’s Pelopidas: “… the light-armed troops are like the hands, the cavalry like the feet, the phalanx itself is like chest and cuirass, and the general is the head" (Plut. Pel. 2.13). That means that hoplites were easily outmatched or intimidated by light infantry or cavalry if they had no such troops of their own (Konijnendijk, Classical Greek Tactics, 2017). The advent of the Macedonian sarissa phalanx and heavy shock cavalry, combined with the decisive victory of Philip II of Macedon (382-336 BC) at Chaironeia in 338 BC, signalled the end of the great era of the Hoplite. Yet, they would continue to function as the basic militia force of the Greek poleis (Gehrke, "Hoplitai”, in: Der Neue Pauly; Bardunias, Hoplites at War (2016), pp. 35; 70).
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

@@ -80,10 +80,4 @@ With brigands like the Kietai, one can never be sure they are beaten, and so it 
 
 The only thing Tacitus tells us about the fighting style of the Kietai is that they fought on foot, and thus the equipment of the Kietai hillmen in RIS is an educated guess. The clothes are typically Cilician (Hdt. 7.91.1), and the long sleeves make sense for mountain peoples. Woven helmets stem from nearby Cappadocia (Hdt. 7.72.1) and suit the Kietai who had migrated to the highest of the Tauros mountains on the border between Cappadocia and Cilicia (Tac. Ann. 6.41), and who had formerly lived under the rule of Archelaos of Cappadocia (Tac. Ann. 6.41). Herodotus describes Cilicians in his time with oxhide shields (Hdt. 7.91.1) and round, pelte-style shields appear on coins from the 4th century BC (Nephelis, Cilicia, AE 18, Imhoof Monn. Gr. 51; Prowe III 1226). Finally, two coins from Tarsos portray Attic helmets (SNG BN 258 ff = SNG Levante 78 f; SNG BN 251 = SNG Levante 71).
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

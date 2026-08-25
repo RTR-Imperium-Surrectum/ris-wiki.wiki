@@ -67,10 +67,4 @@ Any faction holding one of the provinces below can field it.
 
 The heavy cavalry of the Getae was equipped in a manner akin to the Sarmatians, with a lance somewhat like the Sarmatian "kontos", and the lorica as armour or a bronze cuirass. This reflects the great influence that the Scythian-Sarmatian peoples of the steppe had upon the Getai of northern Thrace. The Getic lorica was different from that of the Sarmatians, however, as the armour resembled a shirt covering only the chest and the arms to the elbow and belly going down to the knees. These cavalrymen wore helmets made of metal or hard leather. The helmet was inclined towards the front, and some had an extension which covered the back of the neck. It was also richly decorated, with drawings and ornaments.
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

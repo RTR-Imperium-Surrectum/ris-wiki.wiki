@@ -68,10 +68,4 @@ Any faction holding one of the provinces below can field it.
 
 These thureophoroi are disciplined infantry that will not easily break. They form an important part of the battle line of Armenian armies. They carry a Thureos shield, a javelin, and a sword. They are reliable infantry to support heavier troops and perform out-flanking and supporting manoeuvres.
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

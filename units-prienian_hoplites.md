@@ -82,10 +82,4 @@ Thus, in the middle of the 4th century BC, the Prienians moved their whole city 
 
 The hoplites of Priene were recruited from all of these citizens and would have fought for the civic values of their polis. One Hellenistic inscription from the gymnasion attests that the city’s ephebes, the sons of citizens roughly 16 to 18 years old, trained in the full armour of Hoplites (I. Priene 112, l. 72-76). Each year, Priene hosted the Kallihoplia, a competition over the most beautiful (hoplite) panoply the city state could offer. All of the ephebes were invited to participate and were thus further prepared and motivated for their life as hoplites (Kah, Militärische Ausbildung im Hellenistischen Gymnasion (2004), p. 66). In RIS, we have thus decided to arm the Prienian Hoplites in rather classical style: with aspis shields, spears, linothorakes, greaves, xiphos swords, and uncrested Attic or pilos helmets.
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

@@ -82,10 +82,4 @@ The subsequent centuries saw Kyrene embroiled in civil strife, especially during
 
 Over time, the Kyrenaika alternated between being a Ptolemaic province, an independent kingdom, and a republic. It seems the militias of Kyrene were not able to withstand professional Ptolemaic armies. In 313 BC, the inhabitants of Kyrene, probably fighting as hoplites, besieged the Ptolemaic garrison, but could not overcome it (Diodorus, XIX, 79). Ptolemy sent an army and the insurrection was put down. Having demonstrated their participation in all these conflicts, the well-equipped Kyrenaian hoplites in RIS remain a useful force for any player.
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

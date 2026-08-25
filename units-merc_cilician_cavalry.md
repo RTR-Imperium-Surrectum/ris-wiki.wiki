@@ -69,10 +69,4 @@ The eastern part of Cilicia is a plain that favours cavalry. It is, thus, not un
 
 That Arasmes tried to burn Tarsos to the ground, is an example of the bad governance Cilicia suffered for centuries. While it had some autonomy in the early 5th century (Diod. XIV.20), after Alexander’s death it was divided between the Seleucid Empire and the Ptolemaic Kingdom (PECS T.1.tarsus). With the decline of the Diadochi states, central governance dwindled even further. Cilicia became a battleground during the Mithridatic Wars, and was once more devastated (Flor. Epit. I.41.6.1). The lack of proper governance, its geography, and the devastation of centuries of warfare eventually caused the famous Cilician piracy problem.
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

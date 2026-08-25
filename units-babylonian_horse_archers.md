@@ -62,10 +62,4 @@ Any faction holding one of the provinces below can field it.
 
 The Babylonian Horse Archers are the richer, older aristocrats who can afford good armour and are experienced enough on the field to engage in the melee more frequently. With a scale mail cuirass to protect them, these cavaliers can be a very effective anti - cavalry force. But again, their lack of shields means attacks on suspecting infantry formations are not advisable. They also carry bows to engage the enemy from a distance, and with this extra dimension to their skills, their combat effectiveness soars in comparison to regular cavalry. With more experience in the field, these men do not take so quickly to panic and flight, but hold the line and fight to protect their honour and their country.
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

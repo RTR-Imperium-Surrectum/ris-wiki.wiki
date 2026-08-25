@@ -70,10 +70,4 @@ A terracotta figurine with religious function dated to the late 2nd century BC o
 
 In light of such developments, it is no surprise to see Egyptians adopting chainmail and sword as their primary equipment. Covering the shoulders and upper part of the chest of the figurine is a wesekh, or ‘wide collar’, which had been worn in Egypt ever since the Old Kingdom, and which remained in use until the Graeco-Roman period. Sekunda’s and McBride’s reconstruction of a warrior based on this figurine, who might possibly have worn this kind of equipment, is helmetless; though at least some bronze helmets could possibly have been worn by such soldiers (Sekunda,1998, fig. 96). In our mod, we have decided to opt for a mixed representation, in which some swordsmen wear crested Konos or cheekless Thracian type helmets, and some are bare-headed.
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

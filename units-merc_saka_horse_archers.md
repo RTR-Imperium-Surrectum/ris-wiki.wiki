@@ -60,10 +60,4 @@ At least one of those pools sells to **any faction** that has an army in range â
 
 Sakae were the name given to many tribes, the vast majority of which were located in what is now Kazakstan, Tajikistan and Siberia and, with amazing finds from areas as diverse as Pazyryk and the territories in what is now Uzbekistan, Tajikistan and Eastern Siberia of Russia. Though their name is a synonym to that of the Skythai, and they did belong to the wide-ranging Indo-Iranian branch of the Indo-Europeans, there were actual and varied differences between them and the Skythai. Even so, looking at the Pazyryk man riding off and his lady watching him go, one can't help but notice the varied similarities between them and the Ossetians of today, the 'Sarmatians' and Western Iranians, their only known living descendants. The "ballerina style" way of riding, which is depicted in the way they ride their horses, and their dress are so alike that the man of Pazyryk could be living and dancing now among his Ossetian cousins.
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

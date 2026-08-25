@@ -60,10 +60,4 @@ Polybios' report on the Parade of Daphne, a suburb of Antiocheia on the Orontes,
 
 Heavily armoured, experienced and yet young and vigorous, these Argyraspides are among the best warriors of the oikumene.
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

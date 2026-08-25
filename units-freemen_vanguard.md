@@ -58,10 +58,4 @@ A core roster unit for 12 factions, each able to raise it anywhere they hold the
 
 The freemen vanguard stands in the first line of the Germanic battle array. Covered from head to toe by huge shields, they employ long pikes to hold the enemy at bay, and strike them down from a distance.  Germanic pikemen wielded their weapons with tremendous force and precision, and presented a forest of gleaming pike-points that could only be assaulted at great cost to even the most determined assailants.
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

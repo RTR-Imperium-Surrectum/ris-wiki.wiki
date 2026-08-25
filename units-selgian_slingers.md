@@ -84,10 +84,4 @@ After these events, Selge worked hard to regain its former position, and probabl
 
 Remarkably, the motif on the coins of Selge (and Aspendos) is a slinger (Stater Weber 7424, pl. 267, ca. 300 BC; Stater SNG BN 1944, ca. 280 BC; CNG 2963, Ca. 275 BC; SNG vA 5270cf, ca. 300 BC). He wears no helmet, shield or body armour, and accordingly the Selgian slingers in RIS are armed only with a sling and a xiphos. To fit the descriptions of Strabo and Polybios, they have an increased morale, accuracy and missile damage. Use them from afar to make the Selgians proud – and the Spartans, if the claim is right.
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

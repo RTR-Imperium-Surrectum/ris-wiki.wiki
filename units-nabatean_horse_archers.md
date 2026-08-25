@@ -58,10 +58,4 @@ A core roster unit for 3 factions, each able to raise it anywhere they hold the 
 
 Immediately following the dissolution of Alexander's empire one of his generals, Antigonus The-One-Eyed, briefly rose to a position of power in Syria. He aspired to defeat his rival, Ptolemy, whose power base was in Egypt. Antigonus' plan for success had two components: military and economic, and the mountain top settlement of Selah and the Nabataean people figured in both. By this time the Nabataeans had not only made a name for themselves as one of the principal trading powers in the region, they had also established a monopoly on bitumen which they harvested from the Dead Sea. They shipped this product to Egypt where it was essential in the embalming process. Antigonus felt that if he could gain control of the Nabataean stronghold of Selah, the hub of the major caravan routes in the region, then he would gain control over the frankincense and bitumen market as well. This would mean that he would not only command access to and from Egypt but he would have in his possession commodities more valuable to the Egyptians than gold.
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

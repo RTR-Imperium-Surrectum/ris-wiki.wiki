@@ -149,10 +149,4 @@ Every one of the 53 beliefs RIS declares sets both multipliers to **0**. No beli
 
 The **Egyptian** group (`egyptian`) holds this belief alone — no other belief in descr_beliefs.txt names it.
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

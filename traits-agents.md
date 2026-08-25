@@ -1652,10 +1652,4 @@ Appears on diplomats · at most **1** character may hold it.
 
 </details>
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

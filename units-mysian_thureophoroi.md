@@ -80,10 +80,4 @@ In the Hellenistic period, Mysia was mostly under the control of the Attalid dyn
 
 Mysian mercenaries were also hired by the Antigonid and Seleucid kings (see description: Mysian Archers). The Hellenistic world was a world of mercenaries, and Mysians probably appeared in many armies of the Eastern Mediterranean. In 133 BC, the area became part of the Roman Asia province as stated in the last will of King Attalos III. The Mysians, however, feared the loss of their privileges and backed Aristonikos, the illegitimate son of Eumenes II, as Eumenes III (IGRR IV 154). This revolt was, however, put down in 129 BC, ending the Mysians’ role as important mercenaries.
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

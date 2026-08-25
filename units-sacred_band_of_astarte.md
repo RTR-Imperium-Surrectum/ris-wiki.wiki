@@ -56,10 +56,4 @@ A core roster unit for 2 factions, each able to raise it anywhere they hold the 
 
 The Sacred Band Cavalry were modelled on the heavy cavalry of Alexander the Great and the Hellenistic kingdoms of the east. Their equipment, training and discipline was such that they were ranked among the world's finest heavy cavalry. They were shieldless, and fought with a lance, the xyston (sometimes called a dory), some 7-10 feet long, with a bronze butt-spike. The xyston was able to be used as a thrusting weapon with two hands, yet was also light enough to be manipulated with one hand in close combat, when a cavalryman needed to strike to his rear and flanks. When the xyston broke, the rider sometimes used the butt-spike as a weapon.
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

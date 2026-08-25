@@ -76,10 +76,4 @@ Saettas, as his gravestone informs us, was the son of a Trokondos, who had belon
 
 Aside from the stelae of Saettas and Dioskourides, the soldier list from Ras Habni near Laodikeia (Rey-Coquais, Inscription grecque découverte à Ras Ibn Hani (1976), pp. 51–61; ibid. (1978), pp. 313–325), the grave stela of Bianor, son of Konon, from Adada, in the Sidon garrison - Pisidians from allied Adada -  the painted monument of Salmas, son of Moles (Sekunda (2006), pp. 68-71) and the funerary sandstone stela from Amathous on Cyprus (Limassol Archaeological Museum inv. no. 562/1 (LM 562) with SEG XXVI 1 1462) all attest to Pisidians in Ptolemaic service in the 3rd and 2nd centuries BC. That so many Pisidians went abroad to become mercenaries was a product of the scarcity and barren soils of much of their region: thus, risking one's life in war was an attractive alternative (Bru (2024), p. 180). Based on the review of the sources, Pisidian Thureophoroi are both available as a reform unit for Selge, RIS’ dedicated Pisidian faction, and as factional mercenaries for the Ptolemies, Athens, and the Boiotian League. Anyone who conquers Pisidia will unlock their recruitment after the reform. They are fast and flexible infantry, who can add to a battle line both in attack and defence with their all-round skillset, and a capable commander will make good use of the Pisidian fighting spirit.
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

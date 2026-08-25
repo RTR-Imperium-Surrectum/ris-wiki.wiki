@@ -67,10 +67,4 @@ In the 2nd and 1st century BC, the recruitment of Egyptians for both the guards 
 
 A picked force of machimoi guarded the royal Ptolemaic court and acted as garrison troops in Alexandria. In the time of Ptolemy V, they were grouped into laarchias and led by two laarchai and hegemones. Laarchias consisted of cavalry machimoi and infantry machimoi, with kleroi allotments ranging from 5 to 10 arourai (for infantry) to 20 aroura plots for horsemen. The kleroi brought them enough income to sustain themselves and their families (Fischer-Bovet & Sänger, Security and Border Policy (2019), p. 169). A drawback, however, could result from them being too long on campaign or active duty. In 164 BC, a laarchia of epilektoi machimoi complained via petition to the dioketes that their families could not undertake the increased cultivation demanded from them by a new royal decree, as they had been stationed in Alexandria (Fischer-Bovet (2014), p. 152).
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

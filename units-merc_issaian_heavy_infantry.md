@@ -69,10 +69,4 @@ Some scholars (in particular Boršić/Džino/Radić Rossi, Liburnians and Illyri
 
 In this context, it may come as no surprise that Italic weaponry, too, has been found on Issa. A grave from the late 4th century BC found on the city’s main cemetery even contained a pilum, the famous javelin so strongly associated with the Roman legions (Ugarković, O pogrebnim obredima u helenističkoj Isi – nalaz ranog piluma i njegovo kulturološko značenje (2017), pp. 135-172). The dating suggests that it originated in Southern Italy, rather, as one can tell from the Italic units in RIS. The rich grave suggests that the deceased had been a decorated soldier, and we have thus equipped the heavy infantry with bronze greaves, linothorakes, and aspis shields. For melee, they use the curved kopis sword, the closest Greek equivalent to the Illyrian sica (Schmitz, The Danube Frontier (2015), p. 24). On the coinage of Issa, Pseudo-Corinthian helmets appear (see, e.g.: BMC1; Stari Grad coll.1; Brunšmid Dalmatiens 11-12; Imhoof Klagenfurt 45). In 1986, the Greek archaeologist Petros Dintsis showed that these were indeed not abolished, like the proper Corinthian helmets, but used well into the mid-Hellenistic period (Dintsis, Hellenistische Helme (1986), pp. 90-95). Helmets of the Illyrian type are an obvious choice, while the simple and pragmatic pilos helmets were common throughout the Greek world (Anderson, Military Theory and Practice in the Age of Xenophon (1970), pp. 31-34). Finally, the new konos helmets were seen as a sign of military prowess in the early Hellenistic period, and are thus proper for use by an elite unit (Dintis (1986), p. 161). Thus equipped, this heavy infantry regiment can form the core of an impressive Issaian army.
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

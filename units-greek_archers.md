@@ -77,10 +77,4 @@ Nevertheless, archers were used in Greek warfare. Before the classical period, t
 
 Finally, it is worth addressing the equipment used by Greek archers. Powerful compound bows, used by Scythians and Cretans, had been known to the Greeks since the bronze age. Odysseus had used such a bow (Hom. Il. 21.395). Yet, typical Greeks used Self bows smaller than those used by the Persians (Kambouris (2017), p. 163). They also seemed to use smaller arrows, at least in the Classical Age. In 400 BC, Cretans found Persian arrows too big to properly be used with their bows (Xen. Anab. III.4.16). Hellenistic kings did eventually start training archers in the Cretan style. However, Greece was not a land of archers. For the Greeks, it remained vastly preferable to invest in a spear over a bow. So, even though they had access to the required technology and materials, it seems that the Greeks were generally content with leaving archery to the barbarians (Kambouris (2017), pp. 167-168).
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

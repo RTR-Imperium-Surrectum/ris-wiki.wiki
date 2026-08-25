@@ -68,10 +68,4 @@ Any faction holding one of the provinces below can field it.
 
 The Scordisci were, in ancient geography, a war-like tribe inhabiting the southern part of lower Pannonia, comprising parts of the present-day countries Austria, Croatia, Hungary, Serbia, Slovenia, Slovakia and Bosnia and Herzegovina, between the Savus (Sava), Dravus (Drava) and Danube rivers. Their tribal name may be connected to the name of the Scordus mountain (Šar mountain), which was located between Illyria and Paionia. The ancient writers refer to the Scordisci as a bloodthirsty people engaging in human sacrifice and drinking out of human skulls.
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

@@ -56,10 +56,4 @@ A core roster unit for 4 factions, each able to raise it anywhere they hold the 
 
 The Hastati were the youngest and, excepting the Velites, the poorest men serving in a pre-Marian Republican legion. In the traditional deployment of an army of this period, they were the first line of infantry, and were expected to wear down the enemy, and if not able to defeat them, then to retreat behind the lines of the Principes, in order for the Principes to continue the fight.
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

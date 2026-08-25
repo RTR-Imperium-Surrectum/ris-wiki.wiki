@@ -57,10 +57,4 @@ A core roster unit for 4 factions, each able to raise it anywhere they hold the 
 
 After the Marian reforms created a professional system, legions were commanded by a legionary legate (legatus). Six tribunes were still posted to a legion, but their duties and responsibilities had changed. The second in command to the legate was the tribunus laticlavius, a young man of Senatorial rank. He was given this position to learn and watch the actions of the legate. The other five tribunes were slightly lower in rank, and were called the tribuni angusticlavii. These were men of equestrian rank who had seen prior military action.
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

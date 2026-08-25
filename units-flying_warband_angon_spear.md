@@ -57,10 +57,4 @@ A core roster unit for 12 factions, each able to raise it anywhere they hold the
 
 These men acted as a dedicated flanking force called a flying company by Vegetius, which used its mobility as its chief weapon against an enemy (Vegetius, De Re Militari, 3.19.2). Vegetius refers to a unit that had clearly evolved out of the earlier freemen hundreds. Whether these men belonged to a warband is not stated clearly, but a warband would have needed its own swift-footed infantry either way since the later warbands successfully grew to the size of small armies.
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

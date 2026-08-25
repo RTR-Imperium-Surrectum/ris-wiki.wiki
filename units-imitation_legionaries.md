@@ -64,10 +64,4 @@ A more impressive force of Romanised infantry was raised by Mithridates around 7
 
 120,000 men were drilled in what Plutarch calls the 'Roman phalanx' and equipped with - what Plutarch considers - a more sensible kit compared to the arms and armours of previous Pontic armies, which the historian derides as lavish and excessive, evoking familiar tropes of Eastern luxury and hubris (Plut. Lucullus 7.4). The size of Mithridates’ army was nevertheless great, and Lucullus, being outnumbered, hesitated to engage it (Plut. Lucullus 8.5). However, it seems these hastily assembled imitation legions could not stand up to experienced Roman troops, who were more familiar in this style of fighting. Despite a few successes and a valiant effort on his part, the Pontic king was eventually forced to retreat into the mountains of Armenia by Lucullus, losing much of his army along the way. There, he managed to raise a new force, partly comprised of 70,000 of the bravest Armenian infantrymen available, once more trained in the Italic way of war, while a new set of arms were quickly manufactured for these new recruits (App. Mithr. 13.87). He was able to reconquer Pontos, while Lucullus was forced to retreat. Still, a newly-assigned general by the name of Pompey forced Mithridates to flee again, this time to the shores of the Black Sea. Seeing his kingdom crumble, dealing with revolts from the parts he still held, and mistrusting his army, he eventually committed suicide (App. Mithr. 16.109). The kingdom of Pontos was no more. However, it was not long before legions were again raised in the region, this time by the Romans, to fight Pharnaces, Mithridates’ son (Sabin, Cambridge History of Greek and Roman Warfare (2007), p. 356).
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

@@ -237,10 +237,4 @@ _No building level in the mod excludes this culture. All 273 level blocks were c
 
 16 of the 22 cultures share this `civilised` setting and 6 share this portrait set.
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

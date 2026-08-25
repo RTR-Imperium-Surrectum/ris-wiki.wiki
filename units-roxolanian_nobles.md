@@ -57,10 +57,4 @@ A core roster unit for 6 factions, each able to raise it anywhere they hold the 
 
 Roxolani name comes from "Rauksa" and "Alana" which means "Royal Alans" much as their eastern cousins "Saka Rauka" means "Royal Saka". Alans were the most fierce and dominant within the many tribes which comprised the Sarmatian confederacy. The last ones of them exist to this day in the south of Caucasus, inhabitants of Ossetia or Alannia as it is called. In the west, it has been theorised that Arthur was actually a Sarmatian Alan and his entourage Roxolani Nobles. That may or not be true, but the use of the name Ala(i)n to this day in many areas of western Europe, especially France means that they did actually have some impact. They were among the finest mounted warriors of their time, and it was only by using Alexandros' tactics against the Saka that Arrian, (when serving as Roman governor of Cappadocia), was able to defeat them.
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

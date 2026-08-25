@@ -64,10 +64,4 @@ The humiliation of Chaironeia in 245 BC forced the Boiotians to become more or l
 
 Those who proved especially able in the fight with the Sarissa were elected into an elite corps, the Agema. From inscriptions we know that it was made up of men from every member state of the Boiotian League (e.g. IThesp 84 for Thespiai or SEG 3.354; SEG 3.355 for Koroneia). Armed with a large phalanx Pelte shield, the long Sarissa, and swords for melee, these men now form the strongest element of the Boiotian main battle line. A reinforced Linothorax, greaves and crested and rimmed Pilos helmets protect them against enemy attacks. Their shields depict the laureate head of Poseidon, which was a popular motif in the federal coinage (e.g. Drachm BMC 103, ca 225-171 BC).
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

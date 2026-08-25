@@ -75,10 +75,4 @@ The biggest difference to Greek hoplitai is the primary weapon: while Greeks fou
 
 Finally, the last question is whom the Etennians fought for, and that one is the easiest to answer. Polybios has already told us that Kotenna, Etenna, or Katenneis formed a largely autonomous community that probably allied with the Ptolemaic and/or Seleucid kingdoms when necessary. The Ptolemies were the main employer of Etennian mercenaries: dozens of Etennian names are attested in Ptolemaic mercenary lists (Launey, Recherches (1949), pp. 471-476). Accordingly, Hadrien Bru (The Pisidians between Seleukids and Ptolemies (2024), p. 183) concludes that Etennians are among the best-represented Pisidians in the diaspora. Among these were not just simple soldiers, but also officers. One example is Apoasis, son of Miorbollos, who was the captain of a contingent of Etennian soldiers stationed on the Red Sea coast of Egypt as part of an elephant hunting squad during the joint reign of Ptolemy IV, his wife Arsinoe, and their son Ptolemy V (208-206 BC: Hall, Greek Inscriptions from Egypt (1898), p. 275). Therefore, Etennian Hoplites are available as AoR units in Etennia and as factional mercenaries for the Ptolemies. Though they also fought for the Seleucid pretender Achaios and, later, in the Roman army (see, e.g., CIL III 6627 = CIL III 14147 = ILS 2483 = AE 2001.2048 for Etennians in Roman Egypt), both factions will have to control the area to be able to recruit them (or all three factions, when you include the Seleucid rebels!).
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

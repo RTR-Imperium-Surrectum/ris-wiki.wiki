@@ -75,10 +75,4 @@ However, Polybios, in most of his pre-book-VI narrative, besides the aforementio
 
 The armament of the leves consists of spears and javelins (Liv. XIII.8.5). They may have been levied from the 4th class of the Servian centuriata system, the part of the population whose worth was estimated to be around 25,000 aera (Roman bronze coins) and who were said to own nothing but spears and javelins (Liv. I.43.6: “nihil praeter hastam et verutum datum”).
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

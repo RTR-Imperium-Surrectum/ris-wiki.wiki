@@ -45,10 +45,4 @@ _No recruitment route for this unit was found in the building files._
 
 The Emperor Augustus' reforms of the Roman army resulted in the creation of the Auxilia cohorts that were recruited from the free non-citizens (or "peregrini") of the Empire. These were needed to add extra manpower to the Imperial army but at a far lower cost than a legion of citizen-legionaries. The auxilia were recruited from every corner of the empire, and their unit names usually reflect the tribe or area from which they came. The auxiliary cohorts were either "quingenaria" ("five-hundred-strong") or "milliaria" ("one-thousand-strong"), which were 480 men, and 800 men strong respectively. Though some units were recruited especially as light troops, skirmishers, or archers, most units of auxilia were heavy infantry that fought in much the same way as their legionary counterparts.
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

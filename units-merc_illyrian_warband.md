@@ -63,10 +63,4 @@ The Gaisphoroi were simple pastoralists and farmers, who fought as skirmishers i
 
 Gaisphoroi were generally conscripted into war by their leaders, and did the most menial work on campaign, as camp followers, porters and labourers. Reflecting their low status and poverty, these men only wore simple hide caps and woollen tunics to war, protected only by a light shield. Nonetheless, these hardy warriors are noted for their endurance in the tough mountainous terrain of Illyria, and were well practiced with their javelins.
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

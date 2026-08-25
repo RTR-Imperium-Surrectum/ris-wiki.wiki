@@ -62,10 +62,4 @@ _…and 21 more._
 
 Armed with shields and frameae-spears, Germanic freemen fight tenaciously for their nations and their status as free men. They may lack armor, but only a fool would underestimate their determination – or the sharpness of their frameae! The place of these freemen was in the main battleline, right behind the pike-armed vanguard.
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

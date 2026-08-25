@@ -57,10 +57,4 @@ A core roster unit for 4 factions, each able to raise it anywhere they hold the 
 
 In the pre-Marian Republican legion, the Velites were the youngest and poorest of the serving soldiers. Generally, unable to afford to equip themselves as infantry, they relied upon their speed and daring to get them through a battle. Unlike the infantry, the Velites were not organised, instead it seems that they attached themselves to each century or maniple of infantry.
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

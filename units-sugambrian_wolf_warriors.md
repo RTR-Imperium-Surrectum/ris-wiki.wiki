@@ -68,10 +68,4 @@ Any faction holding one of the provinces below can field it.
 
 Tacitus has left the only known written description of Germanic warriors dressed in animal-skins. These men were auxiliaries, wielding over-sized spears (Tacitus, Histories, 2.88). Since these troops had been recruited near the Rhine, it is very possible that they were Sugambrians. The wild fighting-style of the Sugambrians certainly make them probable candidates (Caesar, Gallic War, 6.35, 6.37-41. Tacitus, Annals, 4.47. Tacitus, Annals, 4.47. Cassius Dio, 54.33.1-5).
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

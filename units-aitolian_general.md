@@ -66,10 +66,4 @@ Despite this eulogy, Livy, too, does not tell us how the Aitolian horsemen were 
 
 Since Aitolian horsemen were so renowned, they were also recruited as mercenaries. Aitolian cavalry appears in the Epirote army of Pyrrhos (Dion. Hal. XX.1.3) and horsemen may have been among other Aitolian mercenary forces, such as those of Skopas in Egypt (Liv. XXXI, 43, 5-7). However, the Ptolemies get more than enough units as it is, so we have not given them direct access to Aitolian cavalry in RIS.
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

@@ -76,10 +76,4 @@ There is, however, one famous example of native Egyptians serving as skirmishers
 
 The lack of detail in this passage can be attributed to Diodoros using an Antigonid source for this battle. He gives a deeper breakdown of Demetrios' forces. While not explicitly mentioned, these Egyptians most likely served as light infantry, creating a protective screen for the main phalanx (Devine, Diodorus' Account of the Battle of Gaza (1984), pp. 31-35). This was crucial for defeating Demetrios, as he had something the Egyptians did not: elephants. Indeed, the young general hoped these would ensure his victory. However, his foes had witnessed Alexander the Great himself fight off these beasts in faraway India, and they would not so easily be defeated. They laid a trap. After an initial cavalry exchange, the elephants moved in. However, barbed chains laid out on the ground broke their charge. Mobile light infantry, Egyptian skirmishers among them, then closed in and pelted them with missiles, targeting their mahouts, causing the beasts to enter into a frenzy. Ptolemy swiftly secured victory following these brave acts. Demetrios was forced to flee, much of his army was captured, and Seleukos made his way to Babylon (Grainger, The Rise of the Seleukid Empire (2014), pp. 25-27).
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

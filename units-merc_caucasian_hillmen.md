@@ -62,10 +62,4 @@ _…and 7 more._
 
 These men come from the heart of the mountains around Armenia. They are armed with a Scythian axe. They are effective in ambushes and are decent at holding their own against other infantry, but it is best not to rely on them for every situation, as they are not professional troops. Their defense leaves a lot to be desired due to the small shield, but on offense they can cause a lot of damage.
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

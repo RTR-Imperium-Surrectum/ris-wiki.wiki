@@ -45,10 +45,4 @@ _The mod states no player recruitment route for this unit._
 
 Large boats are battle-worthy craft, with crews large enough to fight boarding actions when required. These boats are not a match, however, for ships of more 'civilized' peoples. These ships, however, have better sea keeping qualities than many craft developed for the relatively calm waters of the Mediterranean. They can carry large cargoes - or raiding parties - across many trackless miles of sea.
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

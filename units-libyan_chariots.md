@@ -58,10 +58,4 @@ A core roster unit for one faction, which can raise it anywhere it holds the rig
 
 Westward of the river Triton and adjoining upon the Auseans, are other Libyans who till the ground, and live in houses: these people are named the Maxyans. They let the hair grow long on the right side of their heads and shave it close on the left; they besmear their bodies with red paint; and they say that they are descended from the men of Troy. Herodotus - The Histories, Book IV: 184
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

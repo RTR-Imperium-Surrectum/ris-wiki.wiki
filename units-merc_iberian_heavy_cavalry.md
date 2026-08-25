@@ -61,10 +61,4 @@ _…and 72 more._
 
 The heavy cavalry were formed from among the kin, aristocrats and personal retainers of the Iberian petty kings. They were a warrior elite, lavishly equipped cavalry bred to a life of raiding, warring and vendetta. The horse enjoyed great importance in the social and military life of the Iberian elites, and Spain was rich in wild horses, creating mounts that were fast and of great stamina and beauty. It may have been the Iberians that invented the horseshoe in the fourth century BC, which improved the military potential of cavalry. The Iberians decorated their mounts with care, using bells and a prominent, distinctive frontal ornament attached to the brow.
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

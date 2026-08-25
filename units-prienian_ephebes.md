@@ -65,10 +65,4 @@ The proud Prienians were eager to educate their sons both as brave warriors and 
 
 The description could end here if there wasn't an inscription dated to 84 BC (IPriene 112) which talks about even stranger activities the Prienian ephebes were supposedly up to. During a festival organised by the magistrate Zosimos, one of Priene's first citizens who was also naturalised in Rome, our dear Prienian youngsters participated in a  contest called "skillomachia", which translates to "a fight with squills". Squills, in case you are not aware, are a type of ... asparagus – though inedible and poisonous. Bremmer (Scapegoat Rituals (1983), p. 310) imagined that the boys would have pelted each other with the bulbs of the squills in a ritual battle – the winner in the age class of the ephebes received a bull calf (IPriene 112). Disappointingly, Rufilanchas (Zwei Agone (2000), pp. 91; 95-96) offers a rather convincing explanation that both sphairai and skilla were actually the names of specific boxing gloves, and thus a unit of communist Ionian teenagers throwing metal balls and the bulbs of poisonous asparagus-onion mutants never saw the light in RIS.
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

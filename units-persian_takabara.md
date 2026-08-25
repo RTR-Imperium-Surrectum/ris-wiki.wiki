@@ -67,10 +67,4 @@ Any faction holding one of the provinces below can field it.
 
 The Persians recruited a particularly ferocious Iranian tribe (known to them as the Takabara) for a strong offensive front, as well as for garrison forces. They were called Takabara because of the arms which they carried. The 'Taka' is the crescent moon shaped shield, which eventually many Persian units would adopt because of the better maneuverability afforded by its shape. The Takabara were also armed with axes capable of cleaving through bronze.
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

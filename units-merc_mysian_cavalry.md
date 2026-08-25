@@ -61,10 +61,4 @@ Some pools additionally restrict it to [Kydonia](/Tarnholm/ris-wiki/wiki/faction
 
 The ancient city of Pergamon lay in the South West of a landscape called Mysia, after the Thracian tribe that settled here at the end of the 2nd millennium BC. Bounded by the Hellespont in the North, the Rhyndakos river and the Asiatic Olympos in the East and the Aisepos river in the West (Strab. XII, 4, 4-5, C564), Mysia was a central thoroughfare for traders, messengers, migrants or armies between Europe and Asia. It was inhabited by the Thraco-Phyrgian Mysians, who mainly dwelled in the interior and on the mountains, and by Ionian and Aeolian Greeks who founded cities on the coast (such as Kyzikos) or in its immediate hinterland (such as Pergamon, if it was, indeed, founded by Greeks).
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

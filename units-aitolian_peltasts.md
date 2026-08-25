@@ -80,10 +80,4 @@ The equipment and fighting style of the Peltasts originated in Thrace. They firs
 
 The success of the peltasts carried on into Hellenistic times, where even parts of the main infantry line took up a hybrid role, in form of the Thureophoroi, or Celtic, Illyrian, and Thracian mercenaries, who could both skirmish and engage in close combat. Despite this development, the Aitolians still stood out with their expertise in skirmishing. During the Celtic invasion of Greece 280/279 BC, a Greek alliance gathered together to stop the Gallic host of Brennus at Thermopylai. In an attempt to dislodge the Aitolians from the main force of the Greeks, Brennus sent 40,000 infantry and 800 cavalry to Kallia, to raze it to the ground. The Aitolians pursued them and at the same time raised a home levy of men above fighting age, and women, determined to expel the pillaging Gauls. The latter, on their way back to the main host, were then attacked by Achaian hoplites from Patrai and the Aitolian forces. The hoplites failed in their frontal attack on the desperate Gauls, but the Aitolian peltasts were more effective, retreating when pursued by the Gauls and returning when the Gauls tried to re-join their army. After the death of Brennus, the Gauls continued to be harassed by Aitolian peltasts with great effect (Paus. X, 22, 2-6; 23, 12-13). In honour of their victory over the Gauls, the Aitolians erected several statues of their generals, and images of Artemis, Athena, and two of Apollo, as well as a statue of an armed woman representing Aitolia (Paus.X, 15, 2; 18, 7).
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

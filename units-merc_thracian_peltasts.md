@@ -73,10 +73,4 @@ This versatility stimulated the Greeks to establish their own peltast contingent
 
 Both the Thracians’ (Xen. 7.4.1) and Bithynians’ (Hdt. 7.75) dress are described exactly the same: fox-skin caps, tunics, loose cloaks or mantles, and heavy boots of deer skin. It protected them against the weather of their native land while still allowing them to move freely and quickly over the battlefield. This typically Thracian dress can be seen on a variety of iconographic sources, for instance on a number of Attic vases from the 6th to 5th centuries BC (Beazly’s Archive no. 205278; 43664, 28761, 13447), as well as on the coinage of the Dentheletai tribe (Phrygian cap, pelte, and machaira, 4th century BC, in: Stoyas, ‘Two Peculiar Thracian coin issues’, in: HPAKΛEOYΣ ΣΩTHPOΣ ΘAΣIΩN (2012), pp. 143-186). The javelins that Thracian peltasts used had spearheads of 16-25 cm in length (Stoyanov, ‘Warfare’, in: Valeva et al., A Companion to Ancient Thrace (2015), p. 428). Their role as javelinmen was more emphasised in Arrian (Anab. 1.14.1; 1.28.1; 3.13), who calls them akontistai rather than peltasts (akontia = javelin). In Polybios and Livy they still appear as light armed mercenaries in the Macedonian, Pontic and even Bosporan army (Pol. 5.7.9: rearguard in Philip’s army; Liv. 32.25.10: javelinmen; 33.4.4: "caetrati”, i.e. peltasts at Kynospehalai, Dio. Cass. 36.9.3: Thracians formerly in mercenary service under Mithridates betraying the Romans; Diod. 20.22.4: 2000 Thracian mercenaries in the army of the Bosporan Satyros). As peltasts, they are not really seen in the service of the Roman legions, who mainly used Thrace as a recruitment ground for cavalry (Plut. Luc. 28; App. BC. 4.14.108).
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

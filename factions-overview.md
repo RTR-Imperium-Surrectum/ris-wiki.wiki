@@ -70,10 +70,4 @@ six rebel-style factions that exist to hold breakaway territory.
 Every playable faction has its own page with its starting settlements, characters and
 roster — see [all factions](/Tarnholm/ris-wiki/wiki/factions).
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

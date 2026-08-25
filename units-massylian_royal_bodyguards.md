@@ -57,10 +57,4 @@ A core roster unit for 7 factions, each able to raise it anywhere they hold the 
 
 This general has a bodyguard of loyal Numidian cavalry to accompany him onto the field. Armed with javelins and riding the magnificent steeds of Africa, these men are light cavalry, able to deliver a hail of javelins upon their foes; they are then well trained enough to fight effectively in hand-to-hand combat.
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

@@ -57,10 +57,4 @@ A core roster unit for one faction, which can raise it anywhere it holds the rig
 
 Before the Peace of Apameia in 188 BC the military power of the Attalid kingdom was rather insignificant, with Eumenes II contributing a paltry 4000 men, mostly mercenaries, to the campaign against Antiochos III in Asia in 190 BC. This assessment led to the long-standing belief that there was no citizenry armed as Macedonian Phalangites in the Pergamene army before 188 BC. However, an inscription mentions what seems to be a permanent open-air military camp (to hypaithron) near Attalid Tralleis (SEG 46, 1434) already in the 3rd century and in the 270s BC Philteairos had 1000 bronze peltai - the shields of the phalangites - produced in a temporary workshop in Pergamon, of whom he gave 600 to his ally Kyme (SEG 50, 1195). The evidence thus hints at the existence of Pergamene Phalangites before 188 BC, even though their number may have been as small as 400 men and there is no guarantee they were a standing force.
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

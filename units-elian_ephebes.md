@@ -73,10 +73,4 @@ Since Elis controlled the Olympic Games and they were so central to its identity
 
 With all that said, we have decided to represent the Elian Ephebes as a unit halfway between Hoplites and skirmishers, with Aspis, Dory and javelins and a mix of both exomis and chiton for clothes and Phrygian caps and Pilos helmets for head protection. Use them well and think of all the great anecdotes in this description when doing so.
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

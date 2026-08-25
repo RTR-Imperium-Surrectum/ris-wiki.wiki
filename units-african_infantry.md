@@ -56,10 +56,4 @@ A core roster unit for 2 factions, each able to raise it anywhere they hold the 
 
 Spearmen recruited from the home provinces of the Carthaginian Empire have always been just as key to its success as their excellent cavalry and bountiful mercenaries, and from nowhere more so than Libya. However, the Empire has outlasted its Phoenician forebears, and has been fighting for a long time. When once they fought against African tribal armies or the men of Iberia, now the men of Rome stand in the way as their greatest obstacle.
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

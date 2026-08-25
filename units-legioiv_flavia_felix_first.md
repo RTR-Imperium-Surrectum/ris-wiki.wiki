@@ -45,10 +45,4 @@ _No recruitment route for this unit was found in the building files._
 
 Legio IV Flavia Felix (serene Flavian legion), was levied by Vespasian in 70, from the ashes of the Legio IV Macedonica. The legion was active in Moesia Superior well into the first half of the 4th century. The legion symbol was a lion.
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

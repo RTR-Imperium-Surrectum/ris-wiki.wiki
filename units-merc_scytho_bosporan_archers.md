@@ -65,10 +65,4 @@ Scythians formed an important part of Bosporan history. From the earliest days o
 
 A rich vase from a Scythian royal barrow at Kul-Oba near Pantikapaion, dated to the 4th century BC, features very detailed images of local soldiers (Gajkudevič, Bosporanisches Reich (1971), p. 145 & fig. 11). They wear headbands or pointy caps, Scythian long-sleeved tunics, belts, trousers, and boots as well as spears and/or bows. The only detail we did not add to this unit are the shields, for it represents the lower strata of Scytho-Bosporan society and the Bosporans have other, better protected archers at their disposal. In any case, a golden applique from the same burial depicts two archers without shields who wear the same clothes and use the same composite bows (BM 1909,0617.2, Catalogue of the Jewellery, Greek, Etruscan, and Roman, in the Departments of Antiquities, British Museum [2106.d]). Greek equipment, like the straight xiphos and the curved machaira swords reflect the influence of their Bosporan overlords (cf. Mielczarek, Bosporan Army (1999), pp. 46-47), while the akinakes was the traditional dagger or short sword of the Scythians (Ginters, Das Schwert der Skythen und Sarmaten in Südrussland (1928), pp. 21-23; 77-79).
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

@@ -74,10 +74,4 @@ Overall, the Thureophoroi are not directly attested for the Aitolians, though bo
 
 The preferred usage of the thureos shield for skirmishers can be explained by its shape and construction. The large oval frame covers a larger part of the body, reaching down much further to the feet, while the centre grip allows the wearer to hold the shield further away than a classic aspis that is strapped to the lower arm. In a skirmish this would have lowered the chance of javelins hitting the legs or the arm, when penetrating the shield (Burns, The Cultural and Military Significance (2006) p. 233; Lumsden, Ante Bella Punica (2016), p. 112). Before Philopoimen reformed the Achaian army into a heavily armed pike phalanx, the infantry was armed as thureophoroi and thorakitai, carrying thureos shields and short spears (Paus. VIII, 50, 1; Plut. Phil. IX, 2). These types of soldiers were also present at the battle of Kaphyai against the Aitolians in 220 BC, during the Social War (220 – 217 BC). The Aitolian light infantry and cavalry alone had routed the Achaian light infantry along with their thorakitai, whom the light troops were supposed to fall back to (Polyb. IV, 11 - 12). Though Polybios does not describe the Aitolian troops in more detail, they might have used the thureos at that point as well.
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

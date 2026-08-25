@@ -78,10 +78,4 @@ The aforementioned fighting style depicted by a plethora of Thracian and non-Thr
 
 Even though heavy cavalry was already widely used by Thessalians and Macedonians in the Classical Era, the javelin-based fighting style was far safer and more popular. In his handbook for cavalry commanders, Xenophon recommends that riders should train their javelin-throwing skills from horseback (Cav. 22). The kind of training he mentions was still conducted by Roman cavalrymen as a sport in the 1st and 2nd centuries AD, as described by Arrian in his work on military tactics (Arr. Tact. 37-43). Thus, Thracian cavalry, who excelled at this kind of fighting-style, were highly sought after as allies or mercenaries, and could be found in the armies of the Triballoi (Nikolais of Damaskos: Mor. Mirab. F 115), Alexander (Diod. Sic. 17.17.4; 17.65.1), Aitolia (Liv. 37.48.4), Rome (Memnon, F.H.G. III. p. 556; Dio. Cass. 50.13.8), and Pontos (Dio. Cass. 36.9.3; Plut. Lucull. 28.3). The sheer number of Thracian cavalry that could be recruited must have been staggering to the Greeks. Herodotus says that the Thracians were the most numerous people in the world after the Indians, only weakened by their inability to unite (Hdt. 5.3). When Athens called the Odrysian king Sitalkes for help, he appeared with 150,000 men, a third of which made up of cavalry (compared to the usual 10:1 ratio of infantry to cavalry in Greek armies (Thuk. 2.98; Konijnendijk, Cavalry and the Character of Classical Warfare (2021), p. 190). When king Seuthes took the field against Lysimachos, he fielded 20,000 infantry and 8,000 cavalry, a ratio of 5:2. Though the use of Thracian mercenaries lessened during the Hellenistic period, Thracians still continued to provide cavalry to the Diadochoi and eventually Romans, where they often found themselves on both sides of the conflict (App. BC 4.11.88, 4.14.108).
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

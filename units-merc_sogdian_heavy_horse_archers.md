@@ -60,10 +60,4 @@ At least one of those pools sells to **any faction** that has an army in range â
 
 In case the Seleucids didn't have enough reasons to fear the east, this horse archer provides another great example. Heavily armoured and with a powerful bow, these units can be the doom of a slow-moving army--or even a quick one!
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

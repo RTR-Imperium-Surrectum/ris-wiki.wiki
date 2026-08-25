@@ -82,10 +82,4 @@ Lycia had its own god of archery, Letoides, whose name was found on inscriptions
 
 It can then be stated with some confidence that Apollo, who was one of the most popular gods in Greece, was revered in Lycia as Letoides. Greek authors accordingly ascribe a cult of Apollon to the region. Diodoros of Sicily (1st century BC) recounts the story of the Telchines, made famous in the Percy Jackson series as a mix of dogs, fish and humans, who migrated to Lycia and founded a temple of Apollo (Diod. V, 55-56) – probably the famous oracle at Patara (Hdt. I, 182; Bryce, Lycian Apollo (1991), p. 146). In the fourth century BC, Apollo, Artemis and Leto became a divine triad, and later the national divinities of Lycia, in the Letoon near Xanthos, now a UNESCO world heritage site (Bryce, Lycian Apollo (1991), p. 147). With all of this in mind, it is likely that archery was greatly renowned in Hellenistic Lycia, and its bowmen would be well-trained and experienced soldiers. Metal breastplates and cuirasses, in particular, were not cheap and a symbol of status. The Lycians would be able to afford such costly armour by virtue of being professional warriors – either in Ptolemaic pay, or as mercenaries abroad.
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

@@ -45,10 +45,4 @@ _No recruitment route for this unit was found in the building files._
 
 One of the original 28 Augustan Legions (The Lightning Legion)
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

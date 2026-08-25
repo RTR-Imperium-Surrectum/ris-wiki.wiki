@@ -74,10 +74,4 @@ Though a clever solution, this development had a rather detrimental effect on Ph
 
 Our Phrygian javelinmen represent the equipment with short spears and javelins described by Herodotus, and indeed dedicated skirmishers from Phrygia also appear in the sources as such (Herodotus speaks about them more generally and equates them to the Paphlagonians). Xenophon (Cyr. 7.4.10) tells us that Hystaspes (Old Persian: Vištāspa), trusted general of Kyros the Great and father of Dareios, who conquered Persia for the king of kings, immediately recruited the defeated javelin throwers into his own army after his victory. While Hystaspes still valued the valour and skills of the Phrygian missile infantry, the decline of the country in the following centuries also tarnished their reputation, as described above. Antiochos III the Great included Phrygian javelinmen in his army in the battle of Magnesia (190/189 BC), but, at least according to the claim of Appian of Alexandria (ca. 90/95-160/165 AD), he armed them "after the Cretan fashion" (App. Syr. 6.32). If that is true, the Seleucid king possibly did not deem Phrygian native equipment good enough, and this is pretty much the case with the unit in RIS. As levies who have been forced to fight for foreign rulers and commanders, they are a poorly equipped and trained unit, which only has its low price going for it.
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

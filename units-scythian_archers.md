@@ -62,10 +62,4 @@ Any faction holding one of the provinces below can field it.
 
 It is said that every Scythian is a bowman, and these native Scythian Archers are proof of this. They are rough men, undisciplined, not well-trained as warriors, but excellent hunters and ambushers. Though they cannot fight well in close combat, they are good bowmen and, if used properly, will be a valuable addition to our hosts.
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

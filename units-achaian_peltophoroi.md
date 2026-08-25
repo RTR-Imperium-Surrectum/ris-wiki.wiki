@@ -57,10 +57,4 @@ A core roster unit for one faction, which can raise it anywhere it holds the rig
 
 Equipped after the Macedonian role model, the Achaian phalangites are well-armoured and made up of some of the finest men of the Peloponnese. Armed with sarissa, machaira swords, helmets, bronze Peltai, breastplates, and greaves; they are the new core of the Achaian infantry.
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

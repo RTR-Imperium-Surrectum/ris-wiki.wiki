@@ -85,10 +85,4 @@ Yet, the war did not end here: Knossos was edging towards complete victory when 
 
 Though Knossos had been defeated, it remained a major player, and that it had managed to unite almost the whole island under its leadership in the first place says a lot about its renown and potential. The basis of such influence and power lay not least in its army. Synonymous with ancient Crete are its archers, and while the existence of slingers, javelinmen and infantry has never been doubted, most historians are sceptical that cavalry played a major role in the various Cretan wars (i.e., Perlman, Imagining Crete (2005), p. 308). They feel vindicated because exactly this was claimed by Plato (Leg. 625c–d). And yet, such a view ignores the testimony of Ephoros of Kyme (ca. 400-330 BC), one of the most respected and famous historians of antiquity. According to him (FGrHist 70 F149§18), the Hippeis (“horse owners”) of Crete, unlike those of Sparta, were cavalrymen. This is further confirmed by the many horsemen in archaic Cretan art (most of them are now in the Archaeological Museum of Crete where I saw them) and by the fact that several Cretan poleis provided cavalry to Eumenes II of Pergamon (r. 197-159 BC) in the early 2nd century BC (IC IV179).  On a stela from the shrine of Glaukos and Kounabi in Eltyna, probably in Knossian territory, a rider carries a rimmed Aspis shield, uncharacteristic for Greek cavalry before the 2nd century BC (see the description of Aspidophoroi). The image could hail from the 3rd century, however, as the archaeologists suggest in the description of the object in the basement of the Archaeological Museum of Heraklion. While the horseman wears only a quilted tunic on his body, he is equipped with a Boiotian helmet, a spear and two javelins. This is how we have armed the Knossian Hippeis in RIS, who also serve as the bodyguard unit of the Knossian faction.
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

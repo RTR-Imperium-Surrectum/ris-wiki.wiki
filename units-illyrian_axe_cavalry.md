@@ -74,10 +74,4 @@ Illyrian cavalry appears on occasion in ancient sources, and would see great use
 
 Light armour would also be a benefit for skirmishing and irregular warfare, which was something the Illyrians were renowned to be competent in (Stefanovski, Representation of Warriorhood (2023), p. 193). Illyrian horsemen were often a band of warriors, who were oath bound or had other sacred ties to local strongmen or elites (Dzino (2012), p. 73). Thucydides (Thuc. 4.126.) complains about the Illyrians’ dislike of formations being at odds with their terrifying appearance: “The spectacle of their numbers is terrible, their cries are intolerable, and the brandishing of their spears in the air has a menacing effect. But in action they are not the men they look, if their opponents will only stand their ground; for they have no regular order, and therefore are not ashamed of leaving any post in which they are hard pressed; to fly and to advance being alike honourable, no imputation can be thrown on their courage. When every man is his own master in battle he will readily find a decent excuse for saving himself.” Why stick around to get hit when you do not have to?
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

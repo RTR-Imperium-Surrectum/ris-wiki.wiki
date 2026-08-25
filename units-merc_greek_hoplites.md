@@ -69,10 +69,4 @@ While the Hoplite was not only a soldier, but also a citizen with pride and infl
 
 In 404 BC, the Achaemenid usurper Kyros the Younger (423-401 BC) recruited the famous "Ten Thousand" in his unsuccessful bid to win the Persian throne (Diod. XIV, 9, 1-34, 3). Thereafter, large numbers of Greek hoplites were employed by various Great Kings as well as Sikeliote tyrants, especially Dionysios I of Syracuse (r. 405-367 BC) (Diod. XIV, 7, 5-8; 41, 4-96, 4). The Carthaginians, in turn, also became large-scale employers of Greek mercenaries; it is likely that Carthage first began minting coins on Sicily in c. 410 BC so as to pay its Greek mercenaries (Markowitz, Coinage of Carthage, Coinweek 2014). In addition, the wars in mainland Greece itself increasingly required mercenaries. Both Alexander the Great and his adversary, Dareios III (r. 336-330 BC), relied on Greek mercenary Hoplites, as did the warring Diadochi that inherited Alexander's dominions after his death in 323 BC. Trundle (Mercenaries 2004) provides countless examples for all three cases. The employment of Greek mercenaries was driven by an ever-growing demand overseas and paid Hoplite soldiers continued to appear throughout the Hellenistic period.
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

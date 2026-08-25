@@ -63,10 +63,4 @@ Any faction holding one of the provinces below can field it.
 
 Scythia is frequently mistaken as a nation comprised of primitive nomads from the steppes North of the Black Sea, who simply swept 'civilised' nations like the Macedonians before them with hordes of farmers on horseback with composite bows, like the Huns. This is a completely distorted view: Scythia was a rich land, and one that had conquered countless tribes and empires. Even Greek historians, famous for their arrogance, all agreed that these men were the best horsemen the world had ever seen. The lands ruled by the Scythian chiefs were rich in natural resources, and Scythians raided all over the Eastern lands for hundreds of years, helping to topple the mighty Assyrian Empire and even receiving tribute from the Pharoah! Not bad for a bunch of 'primitive nomads'.
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

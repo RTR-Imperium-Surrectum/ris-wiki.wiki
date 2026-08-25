@@ -76,10 +76,4 @@ There are significant archaeological findings in the old Iapodian territories, i
 
 Iapodian Elite Spearmen’s equipment and combat style are based upon archaeological evidence and attested to in written sources. Appian (Illyr. XX 56) describes a battle where the Iapodes ambushed Roman soldiers and “stabbed them with long spears”. Appian’s emphasis on long spears was perhaps the most poignant part, as it could be interpreted that the Iapodes’ Sibyna spear was at the more extreme range of spear length when compared to what other Illyrians fielded, as the average Sibyna spear measured between 2-2.5 metres. The spearheads themselves had a rhombic shape and varied in length, with Iron Age examples in Croatia, Serbia, and Slovenia of spearheads ranging from a 20-35cm, with some extreme examples measuring up to 40-50cm (Terzan and De Marinis (2018), p. 81). The knives themselves are of a fairly ubiquitous Thracian or Dacian style, and are representative of the Iapodes’ traditional use of their own derivative of the sica. These have been found throughout their territorial stomping grounds from the southeast of the Alps up to Pannonia, dating before the late La Tene period. Using single edged, bladed daggers or swords was in fact quite common throughout the Central Balkans during the early Iron Age, so it is extremely likely that the Iapodian Elite Spearmen would have used this and other similarly recurved blades (Terzan and De Marinis (2018), pp. 37-38). These Elite Spearmen, therefore, represent a fairly ‘timeless’ fighting warrior of the Iapodes from the time before the subsequent developments of the late La Tene period.
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

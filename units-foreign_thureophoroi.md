@@ -67,10 +67,4 @@ Though the koinon of the Achaians was already expanding at this stage, this happ
 
 This would explain why the Achaians used smaller Thureoi than other Greek states, which only covered part of the body (Plut. Philopoimen 9, 1). While Thureophoroi could be used both instead of Hoplites as line infantry and instead of Peltasts as skirmishers, the Achaian Thureophoroi seem to have been deployed mainly in the latter role (Sekunda, Military Forces 2007, p. 341). The smaller and lighter shields afforded them greater speed and mobility, but were an obvious disadvantage in melee.
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

@@ -275,10 +275,4 @@ per-city flavour text, read in game rather than reprinted 259 times here.
 | **Unnerved by Labeataeans** | **Unnerved by Labeataeans:** -1 Combat vs Labeatae · **Apprehensive of the Labeataeans:** -2 Combat vs Labeatae · **Terrified by the Labeataean Ways:** -3 Combat vs Labeatae, -1 Troop Morale | 2 |
 | **Wary of Rhodian Stones** | **Wary of Rhodian Stones:** -1 Combat vs Rhodes · **Cowers Before Rhodian Slingers:** -2 Combat vs Rhodes · **Terrified by Rhodian Slings:** -3 Combat vs Rhodes, -1 Troop Morale | 2 |
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

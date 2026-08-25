@@ -60,10 +60,4 @@ At least one of those pools sells to **any faction** that has an army in range â
 
 The lands of the East have seen many Empires come and go, and now the air is more tumultuous than ever with the coming of the Macedonian successor factions. These men's homes have over the years been ruled by Assyrians, Babylonians, Persians, Alexander the Great, and now the splinter kingdoms of the latest conqueror's Empire have control of these men as part of their fighting forces. Initially developed for chasing down unorganised tribal armies on the plains of Asia, they still do that job extremely effectively, although it is hard to find tribes in Mesopotamia any more since the Macedonians arrived. They also appear frequently in the armies of the Parthians, Pontics and Armenians.
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

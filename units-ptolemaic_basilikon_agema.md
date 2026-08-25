@@ -64,10 +64,4 @@ The armament of the Agema in the style of the Hypaspists is confirmed by several
 
 In the late 2nd and in the 1st century BC, the Agema fades from the papyrological record, where a new guard unit called Lonchophoroi takes their place (Fischer-Bovet, Army and Society (2014), p. 146). The name implies a usage of spears (‘lonche’) as well as swords, and the Basilikon Agema was probably always equipped with swords as a secondary weapon, a common feature of the Hoplite panoply.
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

@@ -79,10 +79,4 @@ Funditores’ explicit appearances in battle are few and far between. In 487 BC,
 
 Rome only properly started to appreciate slingers once it expanded beyond the confines of Italy, and recruited auxiliaries from areas like Crete (Liv. XXXVIII.21.2), Achaia (Liv. XXXVIII.29.6), the Baleares (Caes. BG. II.7.1-2), and other places with a local professional slinger tradition (Liebenam, Funditores in: RE VII, 1 (1910), p. 294-295). During the Late Republican period, heavy infantrymen could be demoted and transferred to the ranks of auxiliary slingers (Val. Max. 2.7.15; Gauthier, Did Velites disappear (2021), p. 77). Even though Gauthier asserts that the archer and slinger evocati (i.e. veterans) of Pompey the Great (106-48 BC) may have been citizens, it is more likely that Rome recruited all its slingers as foreign auxiliaries by that time (Caes. BCiv. 1.27.5, in: Gauthier (2021), p. 76).
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

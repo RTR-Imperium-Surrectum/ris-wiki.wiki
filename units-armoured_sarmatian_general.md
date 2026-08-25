@@ -57,10 +57,4 @@ A core roster unit for 6 factions, each able to raise it anywhere they hold the 
 
 A Sarmatian General (or a minor King of a tribe), would be the leader who would be sworn before Shahanshah or the King of all Kings (leader of the Sarmatian Tribal federation) to lead the troops into battle. His guards would be the best of the best. Clad in the latest gear, wearing the heaviest armor they could afford, sometimes full hellenistic battle armor and even bronze muscle cuirass imported by the Greek colonies of Kimmerios Bosporos (Bosporan kingdom). Their role in battle was simple protect the General first, then obey his orders and follow him into the thick of battle. There really must have been a lot of honour involved in being part of the elite protectors of the King. There must also have been great legends spoken out loud over the campfire to enhance morale and promote bravery among these men. As a few thousand of Sarmatians ended up protecting Roman Britain against the Celts who lived in present day Scotland, it isn't unlikely that some of their tales morphed into Celtic and later Anglo Saxon lore. We know for a fact that they had ceremonies in which there were contests of who could pull a sword from the ground, and even a legend to that effect. The Nobles' songs and dances (if we relate them to their direct Ossetian descendants) were very close to what 'knighthood' was all about in the Middle Ages. Even the clothes of the Noble's wives preserved to this day are similar to the traditional Ossetian ones, the same that Sarmatian and Sakae women wore since before Christ.
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

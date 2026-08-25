@@ -57,10 +57,4 @@ A core roster unit for 10 factions, each able to raise it anywhere they hold the
 
 These warriors, known as Ambacti, were excellent swordsmen and feared throughout Europe and the Mediterranean; they were at the forefront of any Celtic army and widely found as mercenaries.
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

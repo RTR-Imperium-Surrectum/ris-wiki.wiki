@@ -80,10 +80,4 @@ In 270 BC, when the RIS campaign begins, Megalopolis is being governed by the ty
 
 The Achaian League, however, was unlike most other ancient states, and went as far as allowing Lydiades to become Strategos in 234/233, 232/231 and 230/229 BC! As a rival of Aratos, he tried to dominate the policy of the league, but eventually died in battle against the Lakedaimonians in the summer of 227 BC (Polyb. II, 31, 2). The arch-enemies of Megalopolis were now led by Kleomenes III (r. 235-222 respectively 219 BC), who had reformed Sparta’s society and army and forced the Achaians into an alliance with their other arch-enemy, Macedon, giving them Corinth in order to be saved from the Lakedaimonians. The unlikely allies eventually turned the tide of the war and faced Kleomenes at a decisive battle near Sellasia in Lakonia in 222 BC. Significantly, Polybios writes that "there were also a thousand Megalopolitans armed in the Macedonian manner under the command of Kerkidas of Megalopolis" (Polyb. II, 65, 3). He later (IV, 69, 4-5) adds that they were armed with bronze shields, just like the Antigonid Chalkaspides. It does not need much imagination to speculate that the Macedonians had equipped their new allies as Macedonian Phalangites in the style of their very own Chalkaspides. Finally, in 217 BC, the Achaian League decreed to keep five hundred of these men under arms at all times, together with fifty horsemen from Megalopolis (Polyb. V, 91, 6).
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

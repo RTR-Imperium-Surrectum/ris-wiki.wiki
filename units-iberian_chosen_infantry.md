@@ -66,10 +66,4 @@ Any faction holding one of the provinces below can field it.
 
 A lifetime of fierce training on the vast plateau and narrow plains have led the tribal peoples of Iberia to become formidable warriors and some would even say mentors to all who have faced them in battle. Iberian children began the warrior's path at an early age, eventually refining their skills in tribal warfare.
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

@@ -323,10 +323,4 @@ Declared for **arab, eastern, indian, iranian** in descr_cultures.txt, as `data/
 
 The other **6** pictures declared for this size — 6 cultures — point at files the mod folder does not contain.
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

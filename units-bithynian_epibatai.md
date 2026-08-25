@@ -80,10 +80,4 @@ Therefore, we can now use the stele as evidence for Bithynian epibatai. Nikasion
 
 The reader may still have one question, though: why slings? According to the interpretation of Ruben Post, the Galatian enemy of Nikasion (also a marine) fights with a sling (Post (2022), p. 11) and slings - or just thrown stones - were indeed a very useful weapon in the chaotic and often obstructed combat between and on ships (De Souza, Raiders from the Sea (2017), p. 215). Unfortunately, RTW does not allow the combination of sling and spear, so the latter has been replaced with a straight xiphos sword which can be seen, e.g., on the floor stele of Mokazis from Tarsos in Bithynia (now Adliye Köy: Rumscheid/Held, Erinnerungen an Mokazis (1994)) or on the Alexandrovo tomb in Thrace, the original home of the Bithynians (Webber, Odrysian Cavalry (2003), p. 550). Finally, a muscle cuirass is a great risk on a ship in the open sea, and therefore some of our marines only wear chlamys and chiton like the other marine on the left ship on the stele of Nikasion (Post (2022), p. 11).
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

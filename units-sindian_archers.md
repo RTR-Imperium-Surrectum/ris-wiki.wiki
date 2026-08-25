@@ -77,10 +77,4 @@ The most impressive evidence for Sindian warriors is a stunning limestone statue
 
 Taking all of this together, the RIS historians had more than enough sources to assemble the Sindian archers. Scythian bows serve as the main weapon, while a mix of akinakes, xiphoi and machairai is used in melee. Clad in Sindian tunics with long sleeves, simple Sindian belts and trousers, they wear Scythian boots and a gorytos each to keep their arrows and bow safe when travelling. Most of the soldiers wear Sindian caps, but some own Pseudo-Illyrian, konos, or Pseudo-Chalcidian helmets, all with additional cheek guards. Since no shields are attested, they have none, but a select few have a linothorax to protect their torso. The heavier equipment is reserved for other units, since the majority of Sindians probably fought as light archers.
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

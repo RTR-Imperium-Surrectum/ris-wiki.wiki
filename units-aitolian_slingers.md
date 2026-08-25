@@ -78,10 +78,4 @@ In another instance, the Aitolians participated in the Lamian War (323 – 322 B
 
 This effectiveness of the Aitolians in ranged combat made them popular as mercenaries. They are attested in army of Demetrios Poliorketes (Polyain. IV, 9, 2), as pirates with Antigonos Gonatas and Philip V, and among the cavalry and infantry of Pyrrhos’ forces (Griffith, The Mercenaries of the Hellenistic World (1935), p. 245; Dion. Hal. XX, 1, 2).
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

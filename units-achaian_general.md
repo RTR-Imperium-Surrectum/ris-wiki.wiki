@@ -66,10 +66,4 @@ However, equipment is not everything, and the Achaians soon realised that fighti
 
 This makes the inferiority of the early Achaian horsemen very clear. Though equipped like other Xystophoroi, they were unable to perform tactical manoeuvres due to poor training. The mountainous region of Achaia on the northern Peloponnese had no great cavalry traditions and the local nobility was probably not keen to devote their time to horse riding lessons. Yet, the early Achaian Xystophoroi are a useful unit to charge down and hunt enemy skirmishers or other light units. The best men of the cavalry are assigned to guard the commanders of the armies and they will die for Achaia.
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

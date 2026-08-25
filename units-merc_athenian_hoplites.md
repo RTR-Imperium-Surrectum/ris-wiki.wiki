@@ -61,10 +61,4 @@ Some pools additionally restrict it to [Olbia](/Tarnholm/ris-wiki/wiki/factions-
 
 Even though military service had become voluntary in Hellenistic Athens, its young men were still trained as Hoplites and would take to the battlefield in their traditional armour when called upon. Protected by Phrygian helmets, metal greaves, a linothorax and a round shield spotting the owl of Athena, these Athenian Hoplites are well equipped for a battle in the traditional phalanx.
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

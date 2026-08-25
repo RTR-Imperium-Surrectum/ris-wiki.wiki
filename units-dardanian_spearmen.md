@@ -76,10 +76,4 @@ Southern Illyrian peoples like the Dardanians were the first to experience the e
 
 Supporting evidence for Dardanian Spearmen and their equipment in RIS can be found in several examples of coins from Damastion. On each coin, there is an image of a Paionian cavalry man riding down a man armed with a large roundshield, a spear, and a helmet in a somewhat Greek but possibly Illyrian style. This is significant, as the Dardanians lived in the vicinity of Damastion, and the equipment is quite similar to other depictions of Illyrian spearmen.
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

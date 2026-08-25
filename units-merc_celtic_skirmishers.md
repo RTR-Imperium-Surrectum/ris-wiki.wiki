@@ -62,10 +62,4 @@ _…and 27 more._
 
 Recruited from amongst the poorest in Celtic society, these skirmishers were armed with a clutch of javelins, a small round shield, and a typical Celtic long sword.
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

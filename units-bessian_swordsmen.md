@@ -74,10 +74,4 @@ In the early Hellenistic period, the Bessoi rarely appear in the sources. Polyai
 
 The Bessian Swordsmen are equipped like the warriors on the Kazanlak tomb corridor painting, which is part of a large royal Thracian necropolis near the ancient polis of Seuthopolis. It is usually dated to the later Classical or early Hellenistic period (Meyboom, The Tomb of Kazanlak reconsidered (2010), p. 391). The warriors that are depicted carry thureoi and thureoi-like shields with the distinctive rib (which predate the Celtic invasion of 280 BC), curved swords (sicas) and two javelins, crested Chalcidian, Attic and Phrygian helmets, or kausia hats. Armour was not common at the time in Thrace, and none of the combatants wear it. The light equipment allows them to move fast and to quickly assault enemy lines.
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

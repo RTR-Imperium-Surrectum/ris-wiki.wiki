@@ -64,10 +64,4 @@ _…and 203 more._
 
 The Scordisci were an ancient tribe centred in what would become the Roman Province of lower Pannonia, at the confluence of the Savus (Sava), Dravus (Drava) and Danube rivers. They were historically notable from the beginning of the third century B.C. until the turn of the common era. At their zenith, their influence stretched over regions comprising parts of the present-day Austria, Croatia, Hungary, Serbia, Slovenia, Slovakia and Bosnia and Herzegovina. Their tribal name may be connected to the name of the Scordus mountain (Šar mountain) which was located between the regions of Illyria and Paionia.
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

@@ -70,10 +70,4 @@ Hellenistic heavy cavalry were specialised in shock combat, and charged in a wed
 
 When a squadron in line charged an enemy unit, only some of the horsemen in the front rank were likely to find a convenient gap in the enemy’s line through which they could ride. Men in the target unit moving aside in one part of the line would cause denser crowding in others, so, unless the enemy broke and scattered straight away, many riders would have to come to a halt. By contrast, when a wedge charged the lead rider needed only to find a gap for himself to ride at and the rest of the squadron would pile into it behind him. The passage of the lead horse, assisted by its rider’s weapons, widened the breach for the two or three horses immediately behind; they did the same for the next rank, and so on and so forth (Sidnell, Warhorse (2007), pp. 79-80). The limitations of heavy cavalry during the Hellenistic period should be remembered. Such cavalry required flat, open terrain to be effective. In melee, cavalry were vulnerable to being unhorsed. The type of close mounted combat that the written sources depict is entirely consistent with the riding skills that result from sitting a horse without saddle and stirrups as well as the collected style of riding recommended by Xenophon and commonly depicted in the figured evidence. All else being equal, the bareback rider will be more skilled than one using a saddle. He will have a deeper seat with a lower centre of gravity; he will of necessity develop a better sense of balance, since no security will be offered by the shape of the saddle or lateral support from stirrups; and he will have better control by virtue of the close contact between his legs and the sides of the horse (Xen. Horse. 7).
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

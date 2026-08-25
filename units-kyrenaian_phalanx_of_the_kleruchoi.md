@@ -65,10 +65,4 @@ For geographical reasons alone, his position must have been largely autonomous, 
 
 Not much is known about the army of Kyrene under Magas, but since the city was an important and fertile Greek city under Ptolemaic control, it will have largely consisted of Ptolemaic forces with some units typical of Greek city-states. Polybios mentions that during the Battle of Raphia in 217 BC, 3,000 Libyans fought as pikemen on the side of the Ptolemies under the command of Ammonios of Barke (Polybius V,65,8). It is not clear if these Libyans were Kleruchoi from Greek cities in Cyrenaica or native Libyans trained in the Macedonian fashion, but we decided for the second option since it seemed more plausible. After all, cleruchs from Kyrene were one of the largest contingents in the Ptolemaic phalanx (Bagnall, Origins of Ptolemaic Cleruchs, 1984) and there would have been no reason for Polybios to single them out. Since many Ptolemaic phalangites hailed from Kyrene, the unit is almost identical with the Ptolemaic Kleruchoi Phalangites.
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

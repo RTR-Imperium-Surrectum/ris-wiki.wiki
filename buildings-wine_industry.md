@@ -127,10 +127,4 @@ The wine may go, but the prosperity stays, and that’s a trade the locals are m
 - +3 trade income
 - +1 public order (happiness)
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

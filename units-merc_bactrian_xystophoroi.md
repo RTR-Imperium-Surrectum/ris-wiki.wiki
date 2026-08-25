@@ -55,10 +55,4 @@ The xyston was made of strong cornel wood, but could shatter during charge, in w
 
 More details are known about the Ptolemaic Xystophoroi, the so called Katoikoi Hippeis. Katokoi were military settlers and Hippeis the social class of the 'knights', thus the man of the cavalry possessed land in Egypt or, less often, in other parts of the Ptolemaic Empire. This elite could afford horses and fought in the style of Alexander the Great himself. They were apparently made up of five different regiments, the Thessalians (CPR XVIII 10, l. 197), Persians (CPR XVIII 15, ll. 298–9), Mysians, Thracians and 'other Greeks' (Fischer Bovet , Army and Society 2014, 126-128).  Despite the ethnic designations, there is no indication the five hipparchies, who existed at least from 235 BC until the mid-2nd century, carried different equipment – it is not even sure the Persians especially were actual Persians. Hence, all of them are portrayed as Ptolemaic Xystophoroi with saffron cloaks over belted tunics, some with a blueish Linothorax as portrayed on a local 3rd century BC funerary stela of a man on horseback (Alexandria, Graeco-Roman Museum, inv. 22116).
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

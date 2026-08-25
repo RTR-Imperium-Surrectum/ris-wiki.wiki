@@ -82,10 +82,4 @@ The word thorekophoroi is rare and vague. It certainly designs heavy infantry (i
 
 As the Ptolemaic dynasty controlled Lycia for most of the Hellenistic period, Lycian soldiers naturally appear in their service. Lycian mercenaries formed part of the garrison in Aspendos in Pisidia (or Pamphylia, whomever you ask) in 301-298 BC (SEG 17.39) and some of them later settled in other parts of the kingdom. Under Ptolemy VIII Physkon (“the fatso”, 184-116 BC), clubs of Lycian soldiers are attested on Cyprus (OGIS I, 146; 147; 162). In fact, they had been popular mercenaries since the Bronze Age when Lukka appear in the Hittite army at the famous Battle of Kadesh (Kuhrt, Amélie, The Ancient Near East (1995), p. 388) and were deployed by Eumenes of Kardia (Diod. XVIII, 61, 4-5), Antigonos Monophtalmos (Diod. XIX, 29, 3; 69, 1; 82, 4) and Lysimachos (Diod. XX, 113, 3; Polyaen. 4.12.1; cf. Griffith, Mercenaries of the Hellenistic World (1935), p. 334). Therefore, Lycians may have been used as garrison troops in many Ptolemaic settlements across Asia Minor and the Aegean.
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

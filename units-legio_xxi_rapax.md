@@ -45,10 +45,4 @@ _No recruitment route for this unit was found in the building files._
 
 This legion, whose name means 'Predator', was probably founded after 31BC by Emperor Augustus, who may have integrated older units into this new legion and added new recruits from northern Italy. Its first assignment may have been in Hispania Taraconensis, where it took part in Augustus' campaigns against the Cantabrians, which lasted from 25-13 BC. However, the legion's stay in Hispania is nothing but a hypothesis. We have more certainty about its stay in Raetia, which was annexed in 15 by Augustus' son-in-law Tiberius (the future emperor). Its base was probably at Regina Castra, modern Regensburg.
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

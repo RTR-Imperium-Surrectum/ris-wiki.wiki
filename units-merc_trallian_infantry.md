@@ -85,10 +85,4 @@ The Trallians were probably a Thracian people (Hesych. s.v. Τραλλεῖς) t
 
 Trallians are also mentioned in an inscription from an Attalid garrison at Ilion dated to 260 BC (I. Ilion 64), which is why Pergamon gets access to this unit as well. The Trallians in their service may either have been previously employed by the Antigonids, or were armed by the Attalids themselves, who commanded only a small army, but vast financial resources. Finally, the Kingdom of Bithynia, Pergamon’s rival in North-western Asia Minor, likely also made use of the Trallians. Being of Thracian stock themselves, the Bithynians had good connections to European Thrace, and often called upon their tribal brethren to bolster their ranks (Griffith, Mercenaries (1933), p. 185; Matthews, Greek Onomastics (2007), p. 129).
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

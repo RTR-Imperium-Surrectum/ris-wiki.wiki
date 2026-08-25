@@ -76,10 +76,4 @@ This lull in Delmatae bellicosity was to change once more as in 48 BC, during th
 
 The Dalmatian Thureophoroi have some clear evidence leading to their inclusion as a unit in RIS. Culturally speaking, the Delmatae were influenced by many other Illyrians and the Celts (but did their best to reject alien Greek culture), for example, the Central Dalmation area had a combination of Illyrian and Celtic names, the upper Neretva valley around Konjic even has Celtic dressed figures on tombstones (Wilkes (1996), p. 75). There are several reasons why these Thureophoroi would have adopted the distinctive Thureos shield. As early as 156 BC, when the first conflicts with the Romans began, the Delmatae were the allies of the Celtic Scordisci and Pannonians (Dzino, The Celts In Illyricum (2008), p. 79). This would suggest direct experience in the warfare methods and equipment of the Celts and its effectiveness against the Roman war machine. In addition, the Romans themselves highlight the Delmatae’s adoption of elements of Celtic shields in the Tilurium Tropaion (a Roman victory trophy constructed after the war against the Delmatae) from the 2nd decade of the 1st century BC. The stone carving of the triumph displays a Linothorax with round metal breastplate, Thureos, javelins, spear, Shmarjet and Illyrian helmet – a diverse array of weapons and equipment for a foe to have. Furthermore, even as early as the 3rd or 2nd century BC, a stela from Borcani shows a round, pectoral armour piece as a part of the Delmataean panoply (Pijerov, Oprema Deltaskog Ratnika (2018)). This combination of arms and equipment is displayed in the present unit, some showing more Celtic or Greek influence, having Linothorax, Thureos shields, and helmets from various sources. This unit represents the later Delmataean military that was a terror to its enemies in the last centuries BC, hence being a reform unit, too.
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

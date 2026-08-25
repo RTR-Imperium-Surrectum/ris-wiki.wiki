@@ -75,10 +75,4 @@ The history of Olous illustrates the troubles many small city states on Crete an
 
 Centuries later, an epitaph from Gaza, written in elegiac form for a late Cretan mercenary named Charmadas, describes how his home town Anōpolis in southwest Crete was subdued by its enemies (Knossians? Gortynians? Kydonians?) by spears (SEG 8.269, ll. ll–12). Other grave inscriptions from the Hellenistic period also mention spears as a Cretan weapon (cf. IC I 16.48 + SEG 28.479 = EHC 15; IC II 23.22; III 4.39). There is thus little doubt that Hoplites (and Thureophoroi) were also a feature of Cretan warfare. Since Crete was very traditional and archaic traditions survived here much longer than elsewhere (like the letter called digamma, which was long extinct in mainland Greece by the Hellenistic period: Chaniotis, Verträge zwischen kretischen Poleis (1996), p. 231), heavier armour and older Attic helmets for the Hoplites seemed plausible. Less mobile than other Hellenistic infantry, but well protected, they are an efficient weapon in the phalanx, both as citizen troops or as mercenaries in a foreign army.
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

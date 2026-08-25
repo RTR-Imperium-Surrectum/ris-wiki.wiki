@@ -69,10 +69,4 @@ The first mercenary known from history was a Karian. Herodotos relates how the p
 
 Karians continued to emigrate to Egypt for pay and land (see e.g. Polyb. V, 36, 5), but they were also popular in other cities and kingdoms. Demetrios Poliorkets made a Karian garrison commander of Athens at the end of the 4th century (Polyaen. V, 17), the Rhodians relied on Karian mercenaries (Berthold 2018, p. 45), and Polybios often mentions Karian soldiers in the armies of the Antigonid kings. Livy (33.18.9) adds that the Macedonians garrisoned their cities in Karia with local soldiers. Herodotos – himself a Greek from Karia – says that the Karians invented three things: shields with handles, devices on shields, and crests on helmets (Hdt. I, 171). Thanks to the latter, the Persians called the Karians "cocks", and cock comb's helmets are still found on Karian paintings from the late 2nd century BC. While many Karians were equipped similarly to Greek soldiers (Hdt. 7.93), some fought as axemen. After all, the sign of Zeus Labraundos, the highest God of Karia, was a two-bladed axe. Legend has it that the Karians inherited the Labrys from the Amazons and the Heraklid kings of Lydia who had once ruled their lands (Plut. qu. Gr. 45). We have given them the Thureos shield some of them must have adopted during their mercenary service in the 3rd century, and javelins, as these were used by most peoples who lived in mountainous terrain.
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

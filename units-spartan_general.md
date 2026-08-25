@@ -56,10 +56,4 @@ A core roster unit for one faction, which can raise it anywhere it holds the rig
 
 In their armament, the Spartan bodyguards (hippeis) were no different than the rest of the Spartiate Hoplites, but for the bronze muscle cuirass which they all wore. The emblem on their shields is the snare in a "Π" shape and the two snakes on their vertical limbs stand for the twin protectors of Sparta, the Dioskouroi Kastor and Polydeukes. The snake in the middle is the symbol of " Athena Chalkioikos ", literally the "Athena living in a bronze house”, the city goddess of Sparta.
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

@@ -57,10 +57,4 @@ A core roster unit for 2 factions, each able to raise it anywhere they hold the 
 
 These men are experienced warriors who have proven their bravery and steadfastness in battle. Equipped with costly Iranian and Greek weapons and armour, they are well protected and difficult to overcome.
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

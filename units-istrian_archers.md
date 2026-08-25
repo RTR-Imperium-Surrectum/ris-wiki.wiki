@@ -81,10 +81,4 @@ The episode is typical for Istrian history in this time, as two other decrees sh
 
 Under Scythian, Sarmatian, and Getic influence, there is no doubt that the Istrians would have used advanced composite bows, which gave them more stability and firepower. Their clothes are clearly Greek, and as an elite, they wear linothorakes with pteryges for better protection against enemy fire. Some of these linen cuirasses are lined with metal scales, reflecting Sarmatian influence (Hinds, Scythians and Sarmatians (2010), p. 48). Their shields are of the round pelte type, as is common for Hellenic archers (Du Plessis, Light Infantry of the Greek and Roman World (2024), pp. 129-130), and curved machaira swords, common around the Black Sea (Mielczarek, Bosporan Army (1999), pp. 46-47), serve as their weapon for melee. Archaeological finds from the area around Istros have mainly unearthed helmets of the Pilos, Chalcidian, and Pseudo-Attic types. While these were mostly imported from Greece and Asia Minor, they were also increasingly used by the Sarmatians, who appreciated the quality of Hellenic helmets (Symonenko, Sarmatian age helmets (2015), pp. 277-283). To conclude, these Istrian archers are heavy bowmen, armed with strong bows and effective swords, and reasonably armoured to be able to withstand enemy attacks. Use them wisely, and victory might be yours!
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

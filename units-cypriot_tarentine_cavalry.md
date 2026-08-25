@@ -73,10 +73,4 @@ The first Roman intervention in Cyprus happened in 168 BC, when Popillius Laenas
 
 “Publius Claudius Pulcher; for the latter, having fallen into the hands of the bands of pirates, the Cilicians then being at the height of their power, and, being asked for a ransom, sent a message to the king (Ptolemy of Cyprus was the king of Cyprus c. 80 BC – 58 BC. He was the younger brother of Ptolemy XII Auletes, king of Egypt) begging him to send and rescue him. The king indeed sent a ransom, but so utterly small that the pirates disdained to take it and sent it back again, but released him without ransom. Having safely escaped, he remembered the favour of both; and, when he became tribune of the people, he was so powerful that he had Marcus Cato sent to take Cyprus away from its possessor.”
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

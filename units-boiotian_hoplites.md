@@ -79,10 +79,4 @@ In 280 BC, a large army of Gauls under the leadership of a certain Brennos invad
 
 Protected by scale armour and Linothorakes, these Hoplites wear a heavy Aspis depicting Poseidon with his trident as on a drachm from Thebes dated to the second half of the 3rd century BC (BMC 78). Well-trained as part of the federal army, these Hoplites may be garrisoned in the forts at Siphai, Chorsiai and Eleutherai, defend the member poleis of the League, or take to the field in pitched battles against foreign invaders such as the Macedonians, Aitolians or Galatians. The proud traditions of Boiotia guarantee that these men are well trained and fight till the very end.
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

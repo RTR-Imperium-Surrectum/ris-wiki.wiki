@@ -45,10 +45,4 @@ _No recruitment route for this unit was found in the building files._
 
 Legio V Alaudae, the larks, sometimes known as Gallica, was levied by Julius Caesar in 52 BC from native Gauls. Their emblem was an elephant, and their cognomen Alaudae came from the high crest on their helmets, typical of the Gauls, which made them look like larks. The French word 'Alouette' is a direct descendant of 'Alauda', itself not a proper Latin noun, but a loan word from Gaulish, possibly the first reason for the legionary name.
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

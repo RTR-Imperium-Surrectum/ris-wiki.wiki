@@ -57,10 +57,4 @@ A core roster unit for 6 factions, each able to raise it anywhere they hold the 
 
 Chosen archers are highly prized for their superior skills in war. They are the best archers available to barbarian warlords. They are all, as might be expected, excellent bowmen, fleet of foot and expert hunters. They are given the best bows available to their people, and are also equipped with good swords and chainmail armour too. This equipment means that they can do more than just defend themselves in hand-to-hand combat. They can, when required, act as light infantry. Their presence on a battlefield is always useful, as they have the flexibility to be both archers and infantry and do a good job in both tasks.
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

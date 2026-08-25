@@ -69,10 +69,4 @@ Simply, these warriors are the best cavalry in Gaul, mainly composed of the rich
 
 Before Caesar marched against all Gaul, the nobility had trained and ridden cavalry into war for generations, and this was their favourite mode of warfare during that time period. The bravery and skill achieved by these nobles was popular in their lands, and for them to attain, and more importantly hold onto such titles and position, required a swift horse, a sharp spear, and a talent for horsemanship and war that seldom could be equalled by a lesser race of men.
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

@@ -74,10 +74,4 @@ Historically, Paphlagonian cavalry was highly valued across the ancient world, a
 
 During the 4th century BC, the Bosporan Kingdom was ruled by the Spartokid dynasty, notably King Leukon I (389–349 BC). Leukon aggressively expanded his empire by launching military campaigns across the Kerch Strait into the Taman Peninsula and pushing north toward the Don River to conquer the Sindi and subjugate the Maeotian tribes, a collective group of semi-nomadic warrior tribes who lived along the shores of the Sea of Azov (known in antiquity as the Palus Maeotis). To fight these northern steppe and marsh tribes, the Bosporan kings recruited highly specialised foreign troops. Because of their reputation, Paphlagonian horsemen were hired as elite mercenary cavalry to spearhead these campaigns. Drosanis was one of these horsemen. He travelled all the way from northern Anatolia to Crimea, fought a campaign in the treacherous marshes of the Sea of Azov, died in battle, and was brought back to the capital of Pantikapaion to be buried with military honours. We know of this thanks to a 4th-century BC gravestone written in ancient Greek that was found in 1869 within the "Tatar suburb" (suburbio Tatarico) of Kerch, buried in the ancient necropolis of Pantikapaion (KBN 180 = IOSPE II, 296). The inscription honours a Paphlagonian mercenary named Drosanis and notes that he died "fighting in [the land of] the Maeotes".
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

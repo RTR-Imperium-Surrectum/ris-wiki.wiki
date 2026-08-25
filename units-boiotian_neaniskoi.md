@@ -57,10 +57,4 @@ A core roster unit for one faction, which can raise it anywhere it holds the rig
 
 These young men make up for their lack of experience with their enthusiasm and love for Boiotia.
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

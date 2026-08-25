@@ -73,10 +73,4 @@ Peace only reigned for 14 years: in 170 BC, Kydonia attacked its own ally Apollo
 
 During the wars of the 2nd century BC, Gortynian horsemen mainly fought as xystophoroi. A stela from the shrine of Glaukos and Kounabi in Eltyna (between Knossos and Gortyn) – probably erected in the 2nd century BC – depicts a xystophoros with a crested Boiotian helmet, metal cuirass, xiphos, and chlamys. The elite warriors of Knossian (and Gortynian) society had thus adopted the armament of Macedonian cavalry, arguably because of Philip V’s impressive and quick victories on the island during the Lyttian War (221-215 BC). We have added some Konos helmets for variety, and bronze greaves, but otherwise closely stuck to the image of the stele. Such horsemen will have been very efficient on the plains such as the Messara around Gortyn, where battles against attacking Knossians or the younger citizens in the civil war will have taken place. On such a mountainous island, they needed to be combined with missile troops or infantry at all times, but there is no doubt that cavalry existed and was an important element of any major Cretan army.
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

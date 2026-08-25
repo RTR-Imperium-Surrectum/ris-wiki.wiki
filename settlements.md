@@ -1325,10 +1325,4 @@ each one links to [what that size does](/Tarnholm/ris-wiki/wiki/sizes).
 
 ★ marks a faction capital.
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

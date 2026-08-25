@@ -61,10 +61,4 @@ _…and 3 more._
 
 Numidian javelinmen are fast moving skirmishers trained from infancy in the use of the javelin for hunting. They are recruited from amongst nomadic peoples who need their weapon skills to survive in harsh conditions.
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

@@ -45,10 +45,4 @@ _No recruitment route for this unit was found in the building files._
 
 Formed by Augustus, likely after the Battle of Actium (31 BC) possibly incorporating veterans of other legions. Some sources believe this legion was destroyed by the Sarmatians. Its emblem was the Capricorn, and its name means 'Predator'.
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

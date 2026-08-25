@@ -57,10 +57,4 @@ A core roster unit for 10 factions, each able to raise it anywhere they hold the
 
 The heavy chariot crew does not hesitate to engage in melee if so commanded, as they carry reckless and dangerous warriors into battle, flinging javelins and bringing their swords down on any that are too near. Their tenacity provides excellent offensive ability against slow moving enemies as they can hit and run with ease, while their target cannot hope to outrun nor out maneuver them. The chilling sound of chariots driving across the battlefield, scaring the enemy and affecting their morale, is well attested by Caesar. These charioteers consist of Britons possessing the woad markings to further shock the enemy, as this practice is usually seen only in Britain. An exception is with the warriors of the Pictones tribes who are beside the great ocean in Gaul. They are also known to use their painted bodies in battle alongside the Arverni, in the same manner as the Britons do with the Belgae.
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

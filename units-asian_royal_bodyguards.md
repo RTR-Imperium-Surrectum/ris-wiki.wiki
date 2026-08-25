@@ -57,10 +57,4 @@ A core roster unit for 8 factions, each able to raise it anywhere they hold the 
 
 The people of Western Asia are diverse, numerous, and fierce, and have a long tradition in warfare. This general has a bodyguard of loyal and heavily armoured cavalry to accompany him onto the field. Armed with lances, these men are superb shock cavalry, able to deliver a devastating and almost unstoppable charge; they are then equipped with maces so that they can fight effectively in continued hand-to-hand combat.
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

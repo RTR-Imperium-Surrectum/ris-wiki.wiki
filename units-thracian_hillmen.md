@@ -74,10 +74,4 @@ The tribes most feared in the Hellenistic period, however, were the Maidoi and D
 
 Thus, these Thracian Hillmen can be recruited by both the Maidoi and the Dentheletai. They are based on coins issued by the latter, dated roughly to the third quarter of the 4th century BC (Stoyas, Two Peculiar Thracian Coin Issus (2012), p. 157). On the reverse a warrior standing right in fighting stance is displayed, holding an iconic Thracian curved sword called machaira, and carrying a light shield called pelte, flanked by the description: l: ΔΑΝΤΗΛ, r: ΗΤΩΝ (DANTEL-ETON; Stoyas (2012), p. 144). Instead of a hat, he is wearing his hair in the style called ἀκρόκομοι (topknot: Stoyas (2012), p. 147; Hom. Il IV. 532). On the obverse we find the ivy-wreathed head of Dionysos, displaying their loyalty to the most popular Thracian God.
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

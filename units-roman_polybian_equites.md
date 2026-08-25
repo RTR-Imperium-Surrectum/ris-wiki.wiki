@@ -56,10 +56,4 @@ A core roster unit for 4 factions, each able to raise it anywhere they hold the 
 
 The Equites were a caste of the Roman elite, who served as cavalry in a Roman legion of this time, and were formed from the 18 centuries of Equites, which were created by the Roman King, Servius Tullius. Those serving were provided with a Public Horse (equus publicus) by the state, and the money for its upkeep.
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

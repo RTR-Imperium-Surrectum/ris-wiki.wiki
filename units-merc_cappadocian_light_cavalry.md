@@ -79,10 +79,4 @@ Well-documented wars of Pontic and Roman generals and internal distrust marked t
 
 The last king, Archelaus, was at first a local noble, who had his palace at Cadena and his treasury at Nora (Strabo, 12.537). His reign (36 B.C.-A.D. 17), which overlapped that of Augustus, brought stability. An emperor’s favour and marriage to the Pontic widow Pythodoris (Diodorus, 57.17; Suetonius, Tiberius 8; Diodorus, 54.9; Strabo, 12.540, 555-56) gave Archelaus a realm equal in size to Datames’ satrapy. Augustus held the king as a man whose political wisdom was to be sought (cf. Josephus, Jewish Antiquities 16.357-60, and Jewish War 1.538). With stability came economic growth; Archelaus developed Elaioussa (Strabo, 12.537, 14.671; Josephus, Jewish Antiquities 16.131), wrote on horses, mining, and agriculture (Pliny, Natural History 1.8, 18.30.73, 36.45.1); to Comana he was savior and founder (OGIS, no. 358). Tiberius summoned him to Rome, where, unconvicted for suspected trouble, he died of old age (Diodorus, 57.17; Suetonius, Tiberius 37; Tacitus, Annals 2.42; Philostratus, Vita Apollonii 1.12). Cappadocia then became part of the princeps’ house, part of Rome.
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

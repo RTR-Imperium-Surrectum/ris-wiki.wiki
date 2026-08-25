@@ -76,10 +76,4 @@ Next in line was his son Aristippos II, the grandson of the older Aristippos. Ag
 
 Little is known about the army of Argos in this period, but in 217 BC the decree of Aratos for the Achaian army mentions that five hundred picked foot soldiers and fifty horsemen (Epilektoi) should be kept under arms at all times (Polyb. V, 91, 6). We can only speculate about their equipment, but since there seem to have been no great military reforms in the 3rd century BC, they were most likely Hoplites. In 418 BC, Argos had established a corps of 1,000 Hoplite Epilektoi (Spence, Dictionary of Ancient Greek Warfare 2002, p. 63). This unit probably survived in reduced form and it is logical that Argos should provide a sizeable elite contingent to the Achaian confederation, just like Megalopolis, the other large member city at the time, did (Kralli, Hellenistic Peloponnese 2017, p. 277).
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

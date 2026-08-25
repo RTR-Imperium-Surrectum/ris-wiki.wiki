@@ -67,10 +67,4 @@ Polybios relates how during the First Punic War, the Syracusan tyrant Hiero II (
 
 This Sicel element is especially present on the selected shield designs, which have been based off contemporary Sicel coin findings. From the 5th century BC onwards, the Hellenization of the Sicilian natives had led them to adopt Greek style coinage, the ‘litra’ being their favoured denomination. Coins from Tauromenion, for instance, depict galloping horses and the letter ‘A’ surrounded by a laurel wreath, while other common symbols were the stag or dolphin (Money Museum, lemma ‘Tauromenium, Litra’, c. 360 BC).
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

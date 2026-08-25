@@ -69,10 +69,4 @@ Any faction holding one of the provinces below can field it.
 
 The "Tarantines" are typical of traditional Greek cavalry, in that they used javelins and fought as mounted skirmishers (‘hippakontistai’). What makes them distinctive, however, is that they use a large round shield; next to the protection that is already offered by their Linothorax armour and Attic or Boiotian helmets. The shield used by Tarantine Cavalry is a heavily rimmed and bowl-shaped Argive aspis (Ueda-Sarson, Tarantine Cavalry, 2004). Their main tactical role is that of mounted javelinmen, typically brigaded with other light cavalry, serving as "experts in wheeling and retreating”. However, their heavy shield enables the Tarentines to not just resist the missiles of enemy skirmishers, but also to better engage in close combat when required (i.e. Diod. 19.39.5).
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

@@ -56,10 +56,4 @@ A core roster unit for one faction, which can raise it anywhere it holds the rig
 
 Antigonid generals are accompanied by their picked Hetairoi or ‘Companions’ – those near the king. The Hetaroi were the elite shock cavalry of the Macedonian kingdom, well-mounted on strong horses, and lavishly equipped with a metal cuirass, greaves, as well as a large (plumed) helmet. The latter are mainly of the Boiotian type, but smaller numbers of the Companions have also been equipped with Crested Phrygian and Konos type helmets. The Hetairoi fought in the ‘Macedonian style’, charging home with the typical one-handed cavalry lance, the xyston. This cavalry spear was about seven to ten feet in length, made of tough cornel wood, and generally used to stab and thrust the enemy. When the shaft broke, it was most likely reversed in order to bring the metal butt spike into play – or it was dropped and the sword was drawn (Sidnell, Warhorse (2007), p. 80). Like all bodyguards, this unit is best committed to the fight at the point of crisis, when the general's inspirational leadership and the combat power of his men can tip the balance in your favour.
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

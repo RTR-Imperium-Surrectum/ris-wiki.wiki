@@ -64,10 +64,4 @@ In 217 BC, the Strategos Aratos of Sikyon (271-213 BC) convinced the federal ass
 
 At least by 217 BC, then, the federal army had 3,000 foot soldiers designated as Epilektoi, the elite of the army. Five hundred of these were Megalopolitan Phalangites and 500 hundred the Epilektoi of Argos, which leaves 2,000 men. Their number may have been lower before 217 BC, but since Argos and Megalopolis only became members of the League well after 270 BC, it would only have been 2,000 men overall instead of the 3,000 attested in the early and mid-3rd century BC. These were likely also armed as Thureophoroi, but with colourful linen armour to underline their status as an elite unit. Since the standing forces were foreign mercenaries, the Achaian officials probably selected the men who made the best impression upon recruitment and had the most experience for the Epilektoi.
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

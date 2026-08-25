@@ -65,10 +65,4 @@ The Sicel or Sikeloi are believed to have migrated to the island named after the
 
 At the centre of the scholarly debate on Thureophoroi has always been the question if they evolved from Peltasts or Hoplites. While authors like Gabriele Esposito (Armies (2019), repeated mentions), Duncan Head (Armies (1982), p. 113) or Simon Elliot (Greeks at War (2021), p. 21) interpret them as light skirmishers who used their pace and agility to their advantage, others like Richard Taylor (Hoplite Phalanx (2021), p. 472) Edward Anson (Land Warfare (2021), p. 51) or Myke Cole (The Bronze Lie (2021), p. 351) assume that they replaced the traditional Hoplite and offered more flexibility as the main heavy infantry of Greek armies. The question cannot ultimately be resolved, but Serrati (World at War (2017), p. 186) is right in pointing at their double function: since Thureophoroi were able to fight both as mobile spearmen who defended the flanks of the phalanx and as skirmishers who could support quick attacks, they were an extremely valuable asset on the battlefield.
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

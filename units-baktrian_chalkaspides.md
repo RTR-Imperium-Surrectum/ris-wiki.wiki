@@ -63,10 +63,4 @@ While the phalanx seems to have been relatively less important to Alexander duri
 
 Some scholars even argue that Macedonian military tactics were used in central Asia as late as 36 BC. While fighting Chinese and allied forces, the defenders of an unnamed city assumed a "fish scale formation" with interlocking shields (Hanshu, 70.3b). This has been interpreted as both a Roman style testudo, possibly being performed by veterans of Crassus’ campaign (Ball, Rome in the East (2016), pp. 132-133) and as a Hellenistic Phalanx (Matthew, ‘Greek Hoplites’, Journal of Asian History, 45-1/2 (2011) pp. 17-37). It is, however, important to remember that a formation of interlocking shields, while possibly a phalanx in the Greek sense, is neither conclusive evidence of these men actually fighting as a traditional Hellenistic phalanx, nor for them to consider themselves culturally or ethnically Greek.
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

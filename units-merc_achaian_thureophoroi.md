@@ -73,10 +73,4 @@ Even though the decree does not state how the mercenaries were armed, it is very
 
 Therefore, these men are equipped with normal-sized Thureos shields, javelins and a thrusting spear and protected by Linothorakes, helmets (mainly of the Pilos type) and greaves instead of the boots of their predecessors. They have also received better training and are a mix of (former) mercenaries and citizen soldiers. Their shield displays a goat above the Alpha and Chi, the letters of Achaia. The goat may be an allusion to a myth according to which Zeus was fed by the goat Amaltheia as a baby (Hes. Theog. 484), since Zeus Homarios was the chief deity of the Achaian League.
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

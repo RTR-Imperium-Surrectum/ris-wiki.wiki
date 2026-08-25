@@ -80,10 +80,4 @@ Orophernes returned to Antioch in the hope that Demetrios would once more invade
 
 The Hippotrophoi are perfectly equipped to deliver a lethal charge on the battlefield. As well-paid soldiers, they would have been able to afford shiny metal muscle cuirasses or reinforced linen cuirasses (linothorakes), greaves and up-to-date helmets such as the Pilos, the Boiotian (some of them are plumed) or the Phrygo-Boiotian types. The Boiotian forms of helmets were especially popular with Greek cavalry in general (Snodgrass, Arms and Armour of the Greeks (1967), p. 94 and 125). Reddish cloaks symbolise the position of the Hippotrophoi as a unit selected for their bravery and skills, and they fight with a long xyston (lance) and machaira (a curved sword) like the cavalry of Alexander the Great (cf. Gabriel, The Madness of Alexander (2015), p. 35).
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

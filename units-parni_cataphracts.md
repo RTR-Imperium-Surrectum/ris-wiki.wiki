@@ -57,10 +57,4 @@ A core roster unit for one faction, which can raise it anywhere it holds the rig
 
 The Parthians are nothing if not inventive, seeking an answer to the heavily armoured infantry of their Seleucid and Bactrian enemies, they have taken the concept of the armoured horseman and perfected it with these metal-clad behemoths. Clad from head to toe in the finest armour available, their steeds likewise covered in scale barding, they are the tanks of the ancient world, fully prepared to smash into infantry formations and deal bloody death with their great kontos lances. Many a line of enemy infantry has turned and fled at the sight of these monstrosities lumbering down on them!
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

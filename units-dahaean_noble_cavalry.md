@@ -62,10 +62,4 @@ Any faction holding one of the provinces below can field it.
 
 The Dahae are not a subtle people....when they arm themselves for close combat, they layer themselves in scale armour, wield an enormous two-handed kontos lance, and as a back-up keep an iron-bound club to bash in the skulls of their enemies. These are the tribal leaders of the Dahae, men as unpleasant as they are ferocious. They prefer to watch from a distance as their countrymen riddle the enemy with arrows, then, when the moment is right, they charge and break the enemy formation like a ripe melon. While not as heavily armed as the Parthian Cataphracts, they move faster and are more easily able to circle round the enemy and find the weak point for their final charge.
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

@@ -45,10 +45,4 @@ _No recruitment route for this unit was found in the building files._
 
 A mob of people angry at the incompetence of the powers that be, and seeking to enact bloody justice for their cause. They are poorly armed and not suited for pitched battles, but very adept at spilling the blood of even those sitting in the tallest and most gilded thrones at the cost of their own lives in hope of a better tomorrow. They are tired, hungry, overworked, and not in the mood for petty concessions. "Recruitable" only if you neglect the people, infrastructure and treasury.
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

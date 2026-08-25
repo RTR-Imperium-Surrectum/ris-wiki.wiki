@@ -62,10 +62,4 @@ Magas of Kyrene (317-250 BC), stepson of Ptolemy I through the latter’s marria
 
 When Alexander the Great passed away, his famed elite soldiers, the Hypaspists and Argyraspides, largely stayed in the East, where they would later become part of the Seleukid army, while some returned to their native Makedon to eventually fight for the Antigonids (Bar-Kochva, Seleucid Army (1976), pp. 58-67). The Ptolemies had to form a new regiment of the best of the best, which would surely be mimicked by Magas of Kyrene if he would have succeeded to conquer the rich Ptolemaic core territories in Egypt. In battle, heavy armoured but relatively mobile infantry like the Hypaspists (literally: ‘shield-bearers’) was crucial to protect the flanks of the large and unwieldy Hellenistic pike phalanx. In RIS, we have opted to represent the Kyrenaian Hypaspists as a variant on the Ptolemaic elite Agema infantry regiment.
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

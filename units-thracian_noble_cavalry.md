@@ -78,10 +78,4 @@ The use of cavalry had a long tradition in Thrace. Homer already called the Thra
 
 Further protection was afforded by body armour. The Homeric king Rhesos was famous for his cuirass, as can be seen in TW:Troy. Beautifully crafted bronze muscle cuirasses in the Greek style remained popular throughout the first millennium BC, but by the Hellenistic period, composite iron armour became even more widespread, as is attested by the Letnitsa treasury horseman or the impressive Zlatinitsa-Malomirovo armour. Harness pieces for the horses were usually also produced from iron, or, spectacularly, from silver, like an example from Sveshtari (National Archaeological Museum Sofia, Inv. no. 3159) which features a human head. Finally, Attic, Chalcidian and Thracian/Phrygian types were the preferred helmets of the Thracian nobility. One model of this unit has been given the unique horned helmet found in a 4th century BC grave at Bryastovets near the Black Sea (Webber (2003), p. 547; Stoyanov, Warfare (2020), pp. 430-431). Most horsemen attacked with spears, as is attested by classical authors and dozens of stelae, though various types of swords could be used in melee (Webber (2003), pp. 549-551).
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

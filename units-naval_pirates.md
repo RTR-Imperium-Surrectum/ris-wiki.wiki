@@ -41,10 +41,4 @@ _No recruitment route for this unit was found in the building files._
 
 The pirate vessel of choice is the bireme, a swift, deadly predator when hunting slow and undefended merchant ships, and one that can outrun larger warships when cornered. A bireme combines power and good handling in a vessel that does not need to large a crew.
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

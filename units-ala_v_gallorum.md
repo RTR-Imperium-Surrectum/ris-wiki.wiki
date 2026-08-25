@@ -45,10 +45,4 @@ _No recruitment route for this unit was found in the building files._
 
 This ala is known to have existed from the time of Augustus or perhaps Caesar, its first record appears in an inscription from Saintes.
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

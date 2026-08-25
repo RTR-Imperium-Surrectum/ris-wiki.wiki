@@ -31,10 +31,4 @@ recruit it — see [all units](/Tarnholm/ris-wiki/wiki/units). Recruitment requi
 > replaces. The rosters do not line up one to one, so there is nothing to compare against
 > unit by unit.
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

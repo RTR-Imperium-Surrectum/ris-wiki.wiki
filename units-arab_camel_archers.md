@@ -66,10 +66,4 @@ Any faction holding one of the provinces below can field it.
 
 > This unit has no written description in the mod yet.
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

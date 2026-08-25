@@ -61,10 +61,4 @@ Pride in its wealth and its coinage, the Kore Soteira, the Milesian origin, and 
 
 Horsemen and Hoplites together usually sufficed to defend Kyzikos from any land based threats. This also seems to have been the case in 278 BC, when the Galatians came to Kyzikos for the first time. A monument erected in this or the next year depicts Herakles himself killing a cowering Celt with his club. The inscription highlights the role of all the various military commanders of the Polis in repelling the 'Barbarians' (Harland, Celts: Kyzikos monument (2023); Gale, Hellenistic Galatians (2018), p. 102). As a thriving community that had survived various threats throughout the ages, Kyzikos would always continue to be defended by its citizens.
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

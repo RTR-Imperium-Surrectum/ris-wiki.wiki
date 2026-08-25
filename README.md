@@ -88,10 +88,4 @@ refresh them. Figures marked **not determined** are ones the generator declined 
 usually because two independent counts of the same thing disagreed, which is a reason to
 fix the generator rather than to trust a number.
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

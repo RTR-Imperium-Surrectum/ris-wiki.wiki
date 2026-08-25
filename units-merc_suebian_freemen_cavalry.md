@@ -58,10 +58,4 @@ At least one of those pools sells to **any faction** that has an army in range â
 
 Even if the sources do not quite specify from which social group these cavalrymen were drawn, their numbers and equipment show that they must have been wealthy freemen.  They cannot simply classified as light or heavy cavalry, but were very flexible and performed both roles with great skills. Surprisingly, despite their complete lack of armor, the Romans ranked Germanic cavalry as among the best cavalry of the ancient world, and often considered them the very best cavalry to serve in Roman armies. In other words, Germanic cavalry performs way above the sum of its parts.
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

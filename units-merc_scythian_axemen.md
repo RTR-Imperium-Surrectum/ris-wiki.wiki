@@ -64,10 +64,4 @@ _…and 20 more._
 
 Axemen are steadfast and aggressive warriors, the 'infantry of the line' for barbarian warlords. They are not very disciplined at times, as their sense of honour and bravery can make them eager to get into any fray, but they are uniformly superb fighters. They are equipped with good axes and small shields.
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

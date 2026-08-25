@@ -63,10 +63,4 @@ While Thracians were already known to the Greeks by the time of Homer, the first
 
 The Odrysian cavalry, fighting as hippakontistai, was armed with javelins of cornel wood (Webber, Odrysian Cavalry Arms (2003), p. 549) and straight long xiphos swords (popular from the 3rd century BC, depicted on the Alexandrovo tomb: Webber (2003), p. 550; earlier, light cavalry only used knives: id., p. 551). Extra protection was offered by their crescent-shaped pelte shields (as on a 5th century BC red figure pelike from Sozopol: Webber (2003), fig. 1). It could be strapped to the back (Xen. Anab. VII.4.14), but from the 3rd century onwards, they also used the shields in battle (Webber (2003), p. 540 – contra Stoyanov (2015), p. 432: there is no reason to believe that Thracians and Greeks would not have used shields earlier). They wore Attic and Chalcidian helmets or Phrygian caps of leather and felt (Stoyanov, Warfare (2015), p. 430) and long mantles (as described by Xen. Anab. VII.4.4 and depicted on the Lukovit treasure) over tunics (reliefs depicting the mounted heros, like in the Teteven or Madara museum in Bulgaria).
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

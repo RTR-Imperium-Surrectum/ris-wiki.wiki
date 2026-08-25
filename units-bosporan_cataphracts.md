@@ -70,10 +70,4 @@ During the Mithridatic Wars, new helmets found their way into the Bosporan Kingd
 
 While most of the horses on the illustrations have very little or no body armour, the cataphracts were still much heavier armed than most other horsemen. Developed under Sarmatian and Pontic influences, they seemingly became the core cavalry of the Bosporan army in the imperial period. Every RIS player will be familiar with cataphracts and their strengths and will surely appreciate their impact. There is little doubt that such excellent horsemen played their role in the long survival of the Bosporan Kingdom over the centuries.
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

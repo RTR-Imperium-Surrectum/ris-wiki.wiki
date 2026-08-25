@@ -73,10 +73,4 @@ The armament and equipment of the Iapodian Swordsmen is inspired by several mate
 
 Furthermore, the Pritoka-Bela Cerkev knife can also be found in archaeological digs west of Croatian-Serbian Danube region valley, whereas Thracian-made or derivative versions of the sica are not. This could be for a multitude of reasons but one of the most compelling is that the Iapodes simply chose to wield the bigger, multifunctional Pritoka-Bela Cerkev knife because it was a larger weapon at 35-55cm, could be used in daily life as a tool, and was not required for cavalry use (Drnic (2018), pp. 74-7). When the evidence is taken together, this goes to show that the Iapodes generally did not have to rely on imported weaponry and they had their own preferences of what was the most efficient choice of armament, but still occasionally displayed the odd item not of their own manufacture. Their helmets are fairly eclectic, and they are equipped with bronze and iron helmets of the Smarjeta type (Stipcevic (1977), p. 177) along with the Montefortino helmets that were brought by the Celts and later likewise adopted by the thieving Romans. In addition, due to the influence of La-Tene and the Scordisci, many Illyrians also began to adopt chainmail, thus some of the Iadpodian Swordsmen don a mail shirt, too, once again drawing on Strabo’s assertion of the Iapodes wearing Celtic armour.
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

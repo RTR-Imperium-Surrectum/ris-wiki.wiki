@@ -56,10 +56,4 @@ A core roster unit for 4 factions, each able to raise it anywhere they hold the 
 
 "Next he tells us that the king (Antiochos III) posted the elephants at some distance in advance of the phalanx together with Antipater’s Tarantines, the spaces between the elephants being filled with bowmen and slingers, while he himself with his horse and foot guards (Hypaspists) took up a position behind the elephants." (Polyb. 16.18.7-8)
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

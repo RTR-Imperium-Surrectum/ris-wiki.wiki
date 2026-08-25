@@ -25,10 +25,4 @@ What each value **does** is read off the clauses the mod conditions on it — a 
 | [Hazards and river trade](/Tarnholm/ris-wiki/wiki/tags-hazards-and-river-trade) | 5 | the navigable-river flag and the disaster tags |
 | [Fertility](/Tarnholm/ris-wiki/wiki/tags-fertility) | 14 | farmland quality, 1–14, and what it does not do |
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

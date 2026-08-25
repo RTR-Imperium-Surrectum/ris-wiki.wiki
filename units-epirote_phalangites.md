@@ -65,10 +65,4 @@ Pyrrhos deployed his Epirote infantry in the centre of the battleline, with the 
 
 Equipment-wise, the Epirote phalangites in RIS are outfitted with bronze helmets of the Thracian, pilos, or konos types. The latter are represented on the coins that Pyrrhos minted in the 2nd quarter of the 3rd century BC (BMC 36; BMC 37). These coins also show patterns typical for Macedonian-style phalanx shields, incised with half-circles, crescent, dots, and a symbolic centre, depicting the monogram of Pyrrhos or the thunderbolt of Zeus (see coin examples above; for thunderbolt: BMC 44). Remains of such shields were also found at the ancient Epirote sanctuary of Dodona (now in the Archaeological Museum of Ioannina, inv. nr. 1951).
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*

@@ -60,10 +60,4 @@ recruitment zones and homeland this ground counts as, are all on
 **[Dorian Chersonesos](/Tarnholm/ris-wiki/wiki/regions-Dorian_Chersonesos)** — stated there once, so the two pages
 cannot disagree.
 
----
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
-
-## Team notes
-
-*Nothing yet. Click **Edit** above and write below the line -- it will survive the next import.*
