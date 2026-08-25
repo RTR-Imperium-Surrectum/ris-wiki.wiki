@@ -4,7 +4,7 @@
 
 The settlement of the region of **[Mattiaca](/Tarnholm/ris-wiki/wiki/regions-Mattiaca)**, held at the campaign start by [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)).
 
-**Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Population:** 700 · **Buildings:** 2
+**Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Population:** 1,300 · **Buildings:** 2
 
 ## What is already built
 
@@ -16,12 +16,5 @@ The settlement of the region of **[Mattiaca](/Tarnholm/ris-wiki/wiki/regions-Mat
 ## What can be recruited here
 
 _Nothing can be raised here at the campaign start._
-
-## The land around it
-
-Terrain, climate, fertility, water, port, the trade goods placed inside the borders, and the
-recruitment zones and homeland this ground counts as, are all on
-**[Mattiaca](/Tarnholm/ris-wiki/wiki/regions-Mattiaca)** — stated there once, so the two pages
-cannot disagree.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

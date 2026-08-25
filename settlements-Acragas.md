@@ -4,7 +4,7 @@
 
 The settlement of the region of **[Akragas](/Tarnholm/ris-wiki/wiki/regions-Akragas)**, held at the campaign start by [Acragas](/Tarnholm/ris-wiki/wiki/factions-acragas) ([Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)) — **their capital**.
 
-**Size:** [City](/Tarnholm/ris-wiki/wiki/sizes-city) · **Population:** 3,000 · **Buildings:** 15
+**Size:** [City](/Tarnholm/ris-wiki/wiki/sizes-city) · **Population:** 5,200 · **Buildings:** 15
 
 ## What is already built
 
@@ -14,28 +14,28 @@ The settlement of the region of **[Akragas](/Tarnholm/ris-wiki/wiki/regions-Akra
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__wooden_wall.png" alt="" width="32"> | [defenses](/Tarnholm/ris-wiki/wiki/buildings-defenses) | [**Small Stone Wall**](/Tarnholm/ris-wiki/wiki/buildings-defenses) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__granary_1.png" alt="" width="32"> | [food storage](/Tarnholm/ris-wiki/wiki/buildings-food_storage) | [**Grain Silos (Food trade)**](/Tarnholm/ris-wiki/wiki/buildings-food_storage) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/greek__gov4.png" alt="" width="32"> | [governmentD](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | [**Homeland**](/Tarnholm/ris-wiki/wiki/buildings-governmentd) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__mill.png" alt="" width="32"> | [grain industry](/Tarnholm/ris-wiki/wiki/buildings-grain_industry) | [**Milling District (Urban)**](/Tarnholm/ris-wiki/wiki/buildings-grain_industry) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/greek__sewers.png" alt="" width="32"> | [health](/Tarnholm/ris-wiki/wiki/buildings-health) | [**Sewers (Sanitation)**](/Tarnholm/ris-wiki/wiki/buildings-health) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/greek__region_base.png" alt="" width="32"> | [hinterland region](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [**Region Information Scroll**](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/greek__paved_roads.png" alt="" width="32"> | [hinterland roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads) | [**Paved Roads**](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__horse_2.png" alt="" width="32"> | [horse trainer](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer) | [**Horse Breeder (Rural)**](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__basin_irrigation.png" alt="" width="32"> | [irrigated farming](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming) | [**Basin Irrigation (Crops)**](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/greek__market.png" alt="" width="32"> | [market](/Tarnholm/ris-wiki/wiki/buildings-market) | [**Local Market**](/Tarnholm/ris-wiki/wiki/buildings-market) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/greek__mic_2.png" alt="" width="32"> | [military industrial complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) | [**Basic Armoury**](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__shipwright.png" alt="" width="32"> | [port buildings](/Tarnholm/ris-wiki/wiki/buildings-port_buildings) | [**Shipwright**](/Tarnholm/ris-wiki/wiki/buildings-port_buildings) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__sulphur_1.png" alt="" width="32"> | [sulphur industry](/Tarnholm/ris-wiki/wiki/buildings-sulphur_industry) | [**Sulphur Mine (Industry)**](/Tarnholm/ris-wiki/wiki/buildings-sulphur_industry) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__temple.png" alt="" width="32"> | [temples standard](/Tarnholm/ris-wiki/wiki/buildings-temples_standard) | [**Temple**](/Tarnholm/ris-wiki/wiki/buildings-temples_standard) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__sulphur_1.png" alt="" width="32"> | [sulphur industry](/Tarnholm/ris-wiki/wiki/buildings-sulphur_industry) | [**Sulphur Mine (Industry)**](/Tarnholm/ris-wiki/wiki/buildings-sulphur_industry) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__mill.png" alt="" width="32"> | [grain industry](/Tarnholm/ris-wiki/wiki/buildings-grain_industry) | [**Milling District (Urban)**](/Tarnholm/ris-wiki/wiki/buildings-grain_industry) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__horse_2.png" alt="" width="32"> | [horse trainer](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer) | [**Horse Breeder (Rural)**](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer) |
 
 ## What can be recruited here
 
 | | Unit | Raised at | Cost | Upkeep |
 |:-:|---|---|---:|---:|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/greek_archers.png" alt="" width="41" height="56"> | [**Greek Archers**](/Tarnholm/ris-wiki/wiki/units-greek_archers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,197 | 438 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/greek_archers.png" alt="" width="41" height="56"> | [**Greek Archers**](/Tarnholm/ris-wiki/wiki/units-greek_archers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,081 | 396 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/greek_general.png" alt="" width="41" height="56"> | [**Greek General's Bodyguard**](/Tarnholm/ris-wiki/wiki/units-greek_general) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 4,720 | 71 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/greek_hoplites.png" alt="" width="41" height="56"> | [**Greek Hoplites**](/Tarnholm/ris-wiki/wiki/units-greek_hoplites) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,607 | 588 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/greek_slingers.png" alt="" width="41" height="56"> | [**Greek Slingers**](/Tarnholm/ris-wiki/wiki/units-greek_slingers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,080 | 395 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/greek_slingers.png" alt="" width="41" height="56"> | [**Greek Slingers**](/Tarnholm/ris-wiki/wiki/units-greek_slingers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 916 | 335 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/prodromoi.png" alt="" width="41" height="56"> | [**Prodromoi**](/Tarnholm/ris-wiki/wiki/units-prodromoi) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,338 | 539 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/sicel_peltophoroi.png" alt="" width="41" height="56"> | [**Sicel Peltophoroi**](/Tarnholm/ris-wiki/wiki/units-sicel_peltophoroi) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,035 | 379 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/sicel_peltophoroi.png" alt="" width="41" height="56"> | [**Sicel Peltophoroi**](/Tarnholm/ris-wiki/wiki/units-sicel_peltophoroi) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 936 | 343 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/sicel_thureophoroi.png" alt="" width="41" height="56"> | [**Sicel Thureophoroi**](/Tarnholm/ris-wiki/wiki/units-sicel_thureophoroi) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,598 | 585 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/xystophoroi.png" alt="" width="41" height="56"> | [**Xystophoroi**](/Tarnholm/ris-wiki/wiki/units-xystophoroi) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 2,065 | 831 |
 
@@ -49,12 +49,5 @@ The settlement of the region of **[Akragas](/Tarnholm/ris-wiki/wiki/regions-Akra
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|
 | <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/large_lithoboloi.png" alt="" width="41" height="56"> | [**Large Lithoboloi**](/Tarnholm/ris-wiki/wiki/units-large_lithoboloi) | [Foundry (Industry)](/Tarnholm/ris-wiki/wiki/buildings-smith) | 3,073 | 1,125 |
-
-## The land around it
-
-Terrain, climate, fertility, water, port, the trade goods placed inside the borders, and the
-recruitment zones and homeland this ground counts as, are all on
-**[Akragas](/Tarnholm/ris-wiki/wiki/regions-Akragas)** — stated there once, so the two pages
-cannot disagree.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

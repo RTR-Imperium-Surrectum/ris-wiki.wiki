@@ -22,7 +22,7 @@ See the [trade goods reference](/Tarnholm/ris-wiki/wiki/trade-goods) for what ea
 | | |
 |---|---|
 | People | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/indian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Indian](/Tarnholm/ris-wiki/wiki/religions-indian) 80%, <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/indo_greek.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Indo-Greek](/Tarnholm/ris-wiki/wiki/religions-indo_greek) 20% |
-| Fertility | [**12** / 14](/Tarnholm/ris-wiki/wiki/tags-fertility#farm-level-12) |
+| Fertility | [**10** / 14](/Tarnholm/ris-wiki/wiki/tags-fertility#farm-level-10) |
 | Terrain | [Floodplains delta](/Tarnholm/ris-wiki/wiki/tags-terrain#floodplains-delta) |
 | Climate | [Dry sub tropical](/Tarnholm/ris-wiki/wiki/tags-climate#dry-sub-tropical) |
 | Irrigation | [Irrigation river](/Tarnholm/ris-wiki/wiki/tags-irrigation#irrigation-river) |

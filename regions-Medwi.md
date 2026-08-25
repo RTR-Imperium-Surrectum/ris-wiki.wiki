@@ -26,7 +26,7 @@ See the [trade goods reference](/Tarnholm/ris-wiki/wiki/trade-goods) for what ea
 | | |
 |---|---|
 | People | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/ethiopian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Ethiopian](/Tarnholm/ris-wiki/wiki/religions-ethiopian) 100% |
-| Fertility | [**11** / 14](/Tarnholm/ris-wiki/wiki/tags-fertility#farm-level-11) |
+| Fertility | [**9** / 14](/Tarnholm/ris-wiki/wiki/tags-fertility#farm-level-9) |
 | Terrain | [Floodplains delta](/Tarnholm/ris-wiki/wiki/tags-terrain#floodplains-delta) |
 | Climate | [Hot semi arid](/Tarnholm/ris-wiki/wiki/tags-climate#hot-semi-arid) |
 | Irrigation | [Irrigation river](/Tarnholm/ris-wiki/wiki/tags-irrigation#irrigation-river) |
@@ -43,7 +43,7 @@ a homeland unlocks, a mineral the mines chain needs.
 |---|---|
 | Recruitment zones | [Ethiopian](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#ethiopian) |
 | Cultural homeland | [Kushite](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#kushite) |
-| Geography and gating | Has mine deposits, Qty copper 1, Qty gold 1, Qty iron 4 |
+| Geography and gating | Has mine deposits, Qty copper 1, Qty gold 1, Qty iron 4, Inland trade centre |
 
 </details>
 

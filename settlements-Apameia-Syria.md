@@ -4,7 +4,7 @@
 
 The settlement of the region of **[Apamene](/Tarnholm/ris-wiki/wiki/regions-Apamene)**, held at the campaign start by [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)).
 
-**Size:** [Large city](/Tarnholm/ris-wiki/wiki/sizes-large_city) · **Population:** 3,500 · **Buildings:** 13
+**Size:** [Large city](/Tarnholm/ris-wiki/wiki/sizes-large_city) · **Population:** 5,600 · **Buildings:** 13
 
 ## What is already built
 
@@ -16,13 +16,13 @@ The settlement of the region of **[Apamene](/Tarnholm/ris-wiki/wiki/regions-Apam
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/e_hellenistic__region_base.png" alt="" width="32"> | [hinterland region](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [**Region Information Scroll**](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/greek__highways.png" alt="" width="32"> | [hinterland roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads) | [**Highways**](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/greek__forum.png" alt="" width="32"> | [market](/Tarnholm/ris-wiki/wiki/buildings-market) | [**Forum**](/Tarnholm/ris-wiki/wiki/buildings-market) |
+|  | [sedentary animal husbandry](/Tarnholm/ris-wiki/wiki/buildings-sedentary_animal_husbandry) | [**Breeding Farms (Husbandry)**](/Tarnholm/ris-wiki/wiki/buildings-sedentary_animal_husbandry) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/e_hellenistic__baths.png" alt="" width="32"> | [health](/Tarnholm/ris-wiki/wiki/buildings-health) | [**Public Baths (Sanitation)**](/Tarnholm/ris-wiki/wiki/buildings-health) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/e_hellenistic__mic_2.png" alt="" width="32"> | [military industrial complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) | [**Basic Armoury**](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__horse_2.png" alt="" width="32"> | [horse trainer](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer) | [**Horse Breeder (Rural)**](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__hides_2.png" alt="" width="32"> | [hides industry](/Tarnholm/ris-wiki/wiki/buildings-hides_industry) | [**Leatherworker (Urban)**](/Tarnholm/ris-wiki/wiki/buildings-hides_industry) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__irrigation_aquaducts.png" alt="" width="32"> | [irrigated farming](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming) | [**Irrigation Aqueducts (Crops)**](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__ludus_magnus.png" alt="" width="32"> | [centralized mint](/Tarnholm/ris-wiki/wiki/buildings-centralized_mint) | [**State Mint (Civic)**](/Tarnholm/ris-wiki/wiki/buildings-centralized_mint) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__large_temple.png" alt="" width="32"> | [temples standard](/Tarnholm/ris-wiki/wiki/buildings-temples_standard) | [**Large Temple**](/Tarnholm/ris-wiki/wiki/buildings-temples_standard) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__hides_2.png" alt="" width="32"> | [hides industry](/Tarnholm/ris-wiki/wiki/buildings-hides_industry) | [**Leatherworker (Urban)**](/Tarnholm/ris-wiki/wiki/buildings-hides_industry) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__horse_2.png" alt="" width="32"> | [horse trainer](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer) | [**Horse Breeder (Rural)**](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/e_hellenistic__mic_2.png" alt="" width="32"> | [military industrial complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) | [**Basic Armoury**](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) |
 
 ## What can be recruited here
 
@@ -31,11 +31,11 @@ The settlement of the region of **[Apamene](/Tarnholm/ris-wiki/wiki/regions-Apam
 
 | | Unit | Raised at | Cost | Upkeep |
 |:-:|---|---|---:|---:|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/psiloi.png" alt="" width="41" height="56"> | [**Akontistai**](/Tarnholm/ris-wiki/wiki/units-psiloi) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 898 | 329 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/greek_archers.png" alt="" width="41" height="56"> | [**Greek Archers**](/Tarnholm/ris-wiki/wiki/units-greek_archers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,197 | 438 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/psiloi.png" alt="" width="41" height="56"> | [**Akontistai**](/Tarnholm/ris-wiki/wiki/units-psiloi) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 803 | 294 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/greek_archers.png" alt="" width="41" height="56"> | [**Greek Archers**](/Tarnholm/ris-wiki/wiki/units-greek_archers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,081 | 396 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/greek_hoplites.png" alt="" width="41" height="56"> | [**Greek Hoplites**](/Tarnholm/ris-wiki/wiki/units-greek_hoplites) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,607 | 588 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/greek_peltasts.png" alt="" width="41" height="56"> | [**Greek Peltasts**](/Tarnholm/ris-wiki/wiki/units-greek_peltasts) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,157 | 423 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/greek_slingers.png" alt="" width="41" height="56"> | [**Greek Slingers**](/Tarnholm/ris-wiki/wiki/units-greek_slingers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,080 | 395 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/greek_peltasts.png" alt="" width="41" height="56"> | [**Greek Peltasts**](/Tarnholm/ris-wiki/wiki/units-greek_peltasts) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,047 | 383 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/greek_slingers.png" alt="" width="41" height="56"> | [**Greek Slingers**](/Tarnholm/ris-wiki/wiki/units-greek_slingers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 916 | 335 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_indian_elephants.png" alt="" width="41" height="56"> | [**Mercenary Indian War Elephants**](/Tarnholm/ris-wiki/wiki/units-merc_indian_elephants) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 6,711 | 1,637 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/prodromoi.png" alt="" width="41" height="56"> | [**Prodromoi**](/Tarnholm/ris-wiki/wiki/units-prodromoi) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,338 | 539 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/argyraspides.png" alt="" width="41" height="56"> | [**Seleucid Argyraspides**](/Tarnholm/ris-wiki/wiki/units-argyraspides) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 2,349 | 860 |
@@ -68,12 +68,5 @@ The settlement of the region of **[Apamene](/Tarnholm/ris-wiki/wiki/regions-Apam
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|
 | <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/large_lithoboloi.png" alt="" width="41" height="56"> | [**Large Lithoboloi**](/Tarnholm/ris-wiki/wiki/units-large_lithoboloi) | [Foundry (Industry)](/Tarnholm/ris-wiki/wiki/buildings-smith) | 3,073 | 1,125 |
-
-## The land around it
-
-Terrain, climate, fertility, water, port, the trade goods placed inside the borders, and the
-recruitment zones and homeland this ground counts as, are all on
-**[Apamene](/Tarnholm/ris-wiki/wiki/regions-Apamene)** — stated there once, so the two pages
-cannot disagree.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

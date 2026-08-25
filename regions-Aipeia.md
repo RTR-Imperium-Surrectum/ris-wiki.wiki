@@ -5,13 +5,13 @@
 **Its settlement is [Soloi](/Tarnholm/ris-wiki/wiki/settlements-Soloi)**, held at the campaign start by [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
-**People:** [Cypriot Greek](/Tarnholm/ris-wiki/wiki/religions-cypriot_greek) 90%, [Phoenician](/Tarnholm/ris-wiki/wiki/religions-phoenician) 10% · **Trade goods:** Copper ×4, Dyes ×2, Honey ×2, Timber ×2
+**People:** [Cypriot Greek](/Tarnholm/ris-wiki/wiki/religions-cypriot_greek) 90%, [Phoenician](/Tarnholm/ris-wiki/wiki/religions-phoenician) 10% · **Trade goods:** Copper ×5, Dyes ×2, Honey ×2, Timber ×2
 
 ## Trade goods
 
 | | Trade good | Amount |
 |:-:|---|---:|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/copper.png" alt="" width="24"> | [**Copper**](/Tarnholm/ris-wiki/wiki/goods-copper) | 4 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/copper.png" alt="" width="24"> | [**Copper**](/Tarnholm/ris-wiki/wiki/goods-copper) | 5 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/dyes.png" alt="" width="24"> | [**Dyes**](/Tarnholm/ris-wiki/wiki/goods-dyes) | 2 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/honey.png" alt="" width="24"> | [**Honey**](/Tarnholm/ris-wiki/wiki/goods-honey) | 2 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/timber.png" alt="" width="24"> | [**Timber**](/Tarnholm/ris-wiki/wiki/goods-timber) | 2 |
@@ -23,7 +23,7 @@ See the [trade goods reference](/Tarnholm/ris-wiki/wiki/trade-goods) for what ea
 | | |
 |---|---|
 | People | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/cypriot_greek.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Cypriot Greek](/Tarnholm/ris-wiki/wiki/religions-cypriot_greek) 90%, <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/phoenician.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Phoenician](/Tarnholm/ris-wiki/wiki/religions-phoenician) 10% |
-| Fertility | [**6** / 14](/Tarnholm/ris-wiki/wiki/tags-fertility#farm-level-6) |
+| Fertility | [**5** / 14](/Tarnholm/ris-wiki/wiki/tags-fertility#farm-level-5) |
 | Terrain | [Mountain valley](/Tarnholm/ris-wiki/wiki/tags-terrain#mountain-valley) |
 | Climate | [Mediterranean](/Tarnholm/ris-wiki/wiki/tags-climate#mediterranean) |
 | Irrigation | [Irrigation springs](/Tarnholm/ris-wiki/wiki/tags-irrigation#irrigation-springs) |

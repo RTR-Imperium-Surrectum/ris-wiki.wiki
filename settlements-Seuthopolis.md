@@ -4,7 +4,7 @@
 
 The settlement of the region of **[Basilike Brenaia](/Tarnholm/ris-wiki/wiki/regions-Odrysia)**, held at the campaign start by [Odrysian Kingdom](/Tarnholm/ris-wiki/wiki/factions-odrysians) ([Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian)) — **their capital**.
 
-**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 1,700 · **Buildings:** 9
+**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 3,200 · **Buildings:** 9
 
 ## What is already built
 
@@ -16,8 +16,8 @@ The settlement of the region of **[Basilike Brenaia](/Tarnholm/ris-wiki/wiki/reg
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__cisterns.png" alt="" width="32"> | [health](/Tarnholm/ris-wiki/wiki/buildings-health) | [**Cisterns (Sanitation)**](/Tarnholm/ris-wiki/wiki/buildings-health) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/thracian__region_base.png" alt="" width="32"> | [hinterland region](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [**Region Information Scroll**](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/greek__roads.png" alt="" width="32"> | [hinterland roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads) | [**Roads**](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/greek__trader.png" alt="" width="32"> | [market](/Tarnholm/ris-wiki/wiki/buildings-market) | [**Local Barter**](/Tarnholm/ris-wiki/wiki/buildings-market) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/greek__mic_2.png" alt="" width="32"> | [military industrial complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) | [**Basic Armoury**](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) |
+|  | [rainfed farming](/Tarnholm/ris-wiki/wiki/buildings-rainfed_farming) | [**Contour Furrows (Crops)**](/Tarnholm/ris-wiki/wiki/buildings-rainfed_farming) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__shrine.png" alt="" width="32"> | [temples standard](/Tarnholm/ris-wiki/wiki/buildings-temples_standard) | [**Shrine**](/Tarnholm/ris-wiki/wiki/buildings-temples_standard) |
 
 ## What can be recruited here
@@ -26,15 +26,15 @@ The settlement of the region of **[Basilike Brenaia](/Tarnholm/ris-wiki/wiki/reg
 |:-:|---|---|---:|---:|
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/odrysian_skirmisher_cavalry.png" alt="" width="41" height="56"> | [**Odrysian Hippakontistai**](/Tarnholm/ris-wiki/wiki/units-odrysian_skirmisher_cavalry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,331 | 536 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/odrysian_royal_warriors.png" alt="" width="41" height="56"> | [**Odrysian Royal Warriors**](/Tarnholm/ris-wiki/wiki/units-odrysian_royal_warriors) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 2,404 | 880 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/thracian_archers.png" alt="" width="41" height="56"> | [**Thracian Archers**](/Tarnholm/ris-wiki/wiki/units-thracian_archers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,340 | 490 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/thracian_archers.png" alt="" width="41" height="56"> | [**Thracian Archers**](/Tarnholm/ris-wiki/wiki/units-thracian_archers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,211 | 443 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/thracian_light_lancers.png" alt="" width="41" height="56"> | [**Thracian Light Lancers**](/Tarnholm/ris-wiki/wiki/units-thracian_light_lancers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,619 | 652 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/thracian_longspearmen.png" alt="" width="41" height="56"> | [**Thracian Longspearmen**](/Tarnholm/ris-wiki/wiki/units-thracian_longspearmen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,494 | 547 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/thracian_noble_cavalry.png" alt="" width="41" height="56"> | [**Thracian Noble Cavalry**](/Tarnholm/ris-wiki/wiki/units-thracian_noble_cavalry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 2,953 | 1,189 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/thracian_peltasts_reform.png" alt="" width="41" height="56"> | [**Thracian Peltasts (Reform)**](/Tarnholm/ris-wiki/wiki/units-thracian_peltasts_reform) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,308 | 479 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/thracian_infantry.png" alt="" width="41" height="56"> | [**Thracian Rhomphaiophoroi**](/Tarnholm/ris-wiki/wiki/units-thracian_infantry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,665 | 609 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/thracian_royal_bodyguards.png" alt="" width="41" height="56"> | [**Thracian Royal Bodyguards**](/Tarnholm/ris-wiki/wiki/units-thracian_royal_bodyguards) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 4,625 | 70 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/thracian_peltasts_reform.png" alt="" width="41" height="56"> | [**Thracian Peltasts (Reform)**](/Tarnholm/ris-wiki/wiki/units-thracian_peltasts_reform) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,186 | 434 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/thracian_infantry.png" alt="" width="41" height="56"> | [**Thracian Rhomphaiophoroi**](/Tarnholm/ris-wiki/wiki/units-thracian_infantry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,655 | 606 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/thracian_royal_bodyguards.png" alt="" width="41" height="56"> | [**Thracian Royal Bodyguards**](/Tarnholm/ris-wiki/wiki/units-thracian_royal_bodyguards) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 4,580 | 69 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/thracian_shieldbearers.png" alt="" width="41" height="56"> | [**Thracian Shieldbearers**](/Tarnholm/ris-wiki/wiki/units-thracian_shieldbearers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,979 | 724 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/thracian_slingers.png" alt="" width="41" height="56"> | [**Thracian Slingers**](/Tarnholm/ris-wiki/wiki/units-thracian_slingers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,075 | 393 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/thracian_slingers.png" alt="" width="41" height="56"> | [**Thracian Slingers**](/Tarnholm/ris-wiki/wiki/units-thracian_slingers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 912 | 334 |
 
 **3 more units once the building is up** — greyed out, with what each needs.
 
@@ -46,12 +46,5 @@ The settlement of the region of **[Basilike Brenaia](/Tarnholm/ris-wiki/wiki/reg
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|
 | <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/large_lithoboloi.png" alt="" width="41" height="56"> | [**Large Lithoboloi**](/Tarnholm/ris-wiki/wiki/units-large_lithoboloi) | [Foundry (Industry)](/Tarnholm/ris-wiki/wiki/buildings-smith) | 3,073 | 1,125 |
-
-## The land around it
-
-Terrain, climate, fertility, water, port, the trade goods placed inside the borders, and the
-recruitment zones and homeland this ground counts as, are all on
-**[Basilike Brenaia](/Tarnholm/ris-wiki/wiki/regions-Odrysia)** — stated there once, so the two pages
-cannot disagree.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

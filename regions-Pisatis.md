@@ -21,7 +21,7 @@ See the [trade goods reference](/Tarnholm/ris-wiki/wiki/trade-goods) for what ea
 | | |
 |---|---|
 | People | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/northwest_greek.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Northwest Greek](/Tarnholm/ris-wiki/wiki/religions-northwest_greek) 100% |
-| Fertility | [**6** / 14](/Tarnholm/ris-wiki/wiki/tags-fertility#farm-level-6) |
+| Fertility | [**5** / 14](/Tarnholm/ris-wiki/wiki/tags-fertility#farm-level-5) |
 | Terrain | [Hills](/Tarnholm/ris-wiki/wiki/tags-terrain#hills) |
 | Climate | [Mediterranean](/Tarnholm/ris-wiki/wiki/tags-climate#mediterranean) |
 | Irrigation | [Irrigation river](/Tarnholm/ris-wiki/wiki/tags-irrigation#irrigation-river) |

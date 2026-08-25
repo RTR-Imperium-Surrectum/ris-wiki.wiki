@@ -25,7 +25,7 @@ See the [trade goods reference](/Tarnholm/ris-wiki/wiki/trade-goods) for what ea
 | | |
 |---|---|
 | People | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/arab.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Arab](/Tarnholm/ris-wiki/wiki/religions-arab) 100% |
-| Fertility | [**5** / 14](/Tarnholm/ris-wiki/wiki/tags-fertility#farm-level-5) |
+| Fertility | [**4** / 14](/Tarnholm/ris-wiki/wiki/tags-fertility#farm-level-4) |
 | Terrain | [Mountain valley](/Tarnholm/ris-wiki/wiki/tags-terrain#mountain-valley) |
 | Climate | [Cold semi arid](/Tarnholm/ris-wiki/wiki/tags-climate#cold-semi-arid) |
 | Irrigation | [Irrigation aquifer](/Tarnholm/ris-wiki/wiki/tags-irrigation#irrigation-aquifer) |
@@ -41,7 +41,7 @@ a homeland unlocks, a mineral the mines chain needs.
 |---|---|
 | Recruitment zones | [Arab](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#arab), [Parthica early](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#parthica-early) |
 | Cultural homeland | [Nabataean](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#nabataean) |
-| Geography and gating | Has mine deposits, Qty gold 1 |
+| Geography and gating | Has mine deposits, Qty gold 1, Inland trade centre |
 
 </details>
 

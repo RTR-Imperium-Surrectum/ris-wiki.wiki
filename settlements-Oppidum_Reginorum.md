@@ -4,7 +4,7 @@
 
 The settlement of the region of **[Reginia Septentrionalis](/Tarnholm/ris-wiki/wiki/regions-Reginia_Septentrionalis)**, held at the campaign start by [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)).
 
-**Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Population:** 1,400 · **Buildings:** 3
+**Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Population:** 2,100 · **Buildings:** 5
 
 ## What is already built
 
@@ -12,17 +12,12 @@ The settlement of the region of **[Reginia Septentrionalis](/Tarnholm/ris-wiki/w
 |:-:|---|---|
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/eastern__governors_house.png" alt="" width="32"> | [core building](/Tarnholm/ris-wiki/wiki/buildings-core_building) | [**Governor's House**](/Tarnholm/ris-wiki/wiki/buildings-core_building) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/libyan__region_base.png" alt="" width="32"> | [hinterland region](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [**Region Information Scroll**](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/eastern__trader.png" alt="" width="32"> | [market](/Tarnholm/ris-wiki/wiki/buildings-market) | [**Local Barter**](/Tarnholm/ris-wiki/wiki/buildings-market) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__shifting_cultivation_fields.png" alt="" width="32"> | [shifting cultivation](/Tarnholm/ris-wiki/wiki/buildings-shifting_cultivation) | [**Slash and Burn (Crops)**](/Tarnholm/ris-wiki/wiki/buildings-shifting_cultivation) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/eastern__awesome_temple.png" alt="" width="32"> | [temples unique](/Tarnholm/ris-wiki/wiki/buildings-temples_unique) | [**Stonehenge**](/Tarnholm/ris-wiki/wiki/buildings-temples_unique) |
 
 ## What can be recruited here
 
 _Nothing can be raised here at the campaign start._
-
-## The land around it
-
-Terrain, climate, fertility, water, port, the trade goods placed inside the borders, and the
-recruitment zones and homeland this ground counts as, are all on
-**[Reginia Septentrionalis](/Tarnholm/ris-wiki/wiki/regions-Reginia_Septentrionalis)** — stated there once, so the two pages
-cannot disagree.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

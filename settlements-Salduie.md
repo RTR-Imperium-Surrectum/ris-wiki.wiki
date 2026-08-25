@@ -4,7 +4,7 @@
 
 The settlement of the region of **[Sedetania](/Tarnholm/ris-wiki/wiki/regions-Sedetania)**, held at the campaign start by [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)).
 
-**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 3,000 · **Buildings:** 9
+**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 3,400 · **Buildings:** 9
 
 ## What is already built
 
@@ -15,20 +15,13 @@ The settlement of the region of **[Sedetania](/Tarnholm/ris-wiki/wiki/regions-Se
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/carthaginian__cisterns.png" alt="" width="32"> | [health](/Tarnholm/ris-wiki/wiki/buildings-health) | [**Cisterns (Sanitation)**](/Tarnholm/ris-wiki/wiki/buildings-health) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/libyan__region_base.png" alt="" width="32"> | [hinterland region](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [**Region Information Scroll**](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/eastern__roads.png" alt="" width="32"> | [hinterland roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads) | [**Roads**](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__horse_1.png" alt="" width="32"> | [horse trainer](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer) | [**Horse Trainer (Rural)**](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__basin_irrigation.png" alt="" width="32"> | [irrigated farming](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming) | [**Basin Irrigation (Crops)**](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/eastern__trader.png" alt="" width="32"> | [market](/Tarnholm/ris-wiki/wiki/buildings-market) | [**Local Barter**](/Tarnholm/ris-wiki/wiki/buildings-market) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__salt_1.png" alt="" width="32"> | [salt production](/Tarnholm/ris-wiki/wiki/buildings-salt_production) | [**Saltworks (Industry)**](/Tarnholm/ris-wiki/wiki/buildings-salt_production) |
+|  | [sedentary animal husbandry](/Tarnholm/ris-wiki/wiki/buildings-sedentary_animal_husbandry) | [**Enclosures (Husbandry)**](/Tarnholm/ris-wiki/wiki/buildings-sedentary_animal_husbandry) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__horse_1.png" alt="" width="32"> | [horse trainer](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer) | [**Horse Trainer (Rural)**](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer) |
 
 ## What can be recruited here
 
 _Nothing can be raised here at the campaign start._
-
-## The land around it
-
-Terrain, climate, fertility, water, port, the trade goods placed inside the borders, and the
-recruitment zones and homeland this ground counts as, are all on
-**[Sedetania](/Tarnholm/ris-wiki/wiki/regions-Sedetania)** — stated there once, so the two pages
-cannot disagree.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

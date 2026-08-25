@@ -4,7 +4,7 @@
 
 The settlement of the region of **[Chonia](/Tarnholm/ris-wiki/wiki/regions-Chonia)**, held at the campaign start by [Bruttians](/Tarnholm/ris-wiki/wiki/factions-bruttians) ([Roman](/Tarnholm/ris-wiki/wiki/cultures-roman)).
 
-**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 1,500 · **Buildings:** 10
+**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 2,200 · **Buildings:** 11
 
 ## What is already built
 
@@ -18,18 +18,19 @@ The settlement of the region of **[Chonia](/Tarnholm/ris-wiki/wiki/regions-Choni
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__trader.png" alt="" width="32"> | [market](/Tarnholm/ris-wiki/wiki/buildings-market) | [**Local Barter**](/Tarnholm/ris-wiki/wiki/buildings-market) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__mic_1.png" alt="" width="32"> | [military industrial complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) | [**Training Grounds**](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__port.png" alt="" width="32"> | [port buildings](/Tarnholm/ris-wiki/wiki/buildings-port_buildings) | [**Trade Port**](/Tarnholm/ris-wiki/wiki/buildings-port_buildings) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__loggers.png" alt="" width="32"> | [timber industry](/Tarnholm/ris-wiki/wiki/buildings-timber_industry) | [**Lumber Camp (Rural)**](/Tarnholm/ris-wiki/wiki/buildings-timber_industry) |
+|  | [sedentary animal husbandry](/Tarnholm/ris-wiki/wiki/buildings-sedentary_animal_husbandry) | [**Open Field Pasturing (Husbandry)**](/Tarnholm/ris-wiki/wiki/buildings-sedentary_animal_husbandry) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__shrine.png" alt="" width="32"> | [temples standard](/Tarnholm/ris-wiki/wiki/buildings-temples_standard) | [**Shrine**](/Tarnholm/ris-wiki/wiki/buildings-temples_standard) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__loggers.png" alt="" width="32"> | [timber industry](/Tarnholm/ris-wiki/wiki/buildings-timber_industry) | [**Lumber Camp (Rural)**](/Tarnholm/ris-wiki/wiki/buildings-timber_industry) |
 
 ## What can be recruited here
 
 | | Unit | Raised at | Cost | Upkeep |
 |:-:|---|---|---:|---:|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/oscan_axemen.png" alt="" width="41" height="56"> | [**Oscan Axemen**](/Tarnholm/ris-wiki/wiki/units-oscan_axemen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,655 | 606 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/oscan_axemen.png" alt="" width="41" height="56"> | [**Oscan Axemen**](/Tarnholm/ris-wiki/wiki/units-oscan_axemen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,646 | 602 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/oscan_cavalry.png" alt="" width="41" height="56"> | [**Oscan Cavalry**](/Tarnholm/ris-wiki/wiki/units-oscan_cavalry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,975 | 795 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/oscan_heavy_skirmisher.png" alt="" width="41" height="56"> | [**Oscan Heavy Skirmishers**](/Tarnholm/ris-wiki/wiki/units-oscan_heavy_skirmisher) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,204 | 441 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/oscan_javelinmen.png" alt="" width="41" height="56"> | [**Oscan Javelinmen**](/Tarnholm/ris-wiki/wiki/units-oscan_javelinmen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 837 | 306 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/oscan_light_cavalry.png" alt="" width="41" height="56"> | [**Oscan Light Cavalry**](/Tarnholm/ris-wiki/wiki/units-oscan_light_cavalry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,316 | 530 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/oscan_heavy_skirmisher.png" alt="" width="41" height="56"> | [**Oscan Heavy Skirmishers**](/Tarnholm/ris-wiki/wiki/units-oscan_heavy_skirmisher) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,091 | 399 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/oscan_javelinmen.png" alt="" width="41" height="56"> | [**Oscan Javelinmen**](/Tarnholm/ris-wiki/wiki/units-oscan_javelinmen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 748 | 274 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/oscan_light_cavalry.png" alt="" width="41" height="56"> | [**Oscan Light Cavalry**](/Tarnholm/ris-wiki/wiki/units-oscan_light_cavalry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,442 | 581 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/oscan_thureophoroi.png" alt="" width="41" height="56"> | [**Oscan Thureophoroi**](/Tarnholm/ris-wiki/wiki/units-oscan_thureophoroi) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,515 | 554 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/oscan_spearmen_southern.png" alt="" width="41" height="56"> | [**Southern Oscan Spearmen**](/Tarnholm/ris-wiki/wiki/units-oscan_spearmen_southern) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,390 | 509 |
 
@@ -43,12 +44,5 @@ The settlement of the region of **[Chonia](/Tarnholm/ris-wiki/wiki/regions-Choni
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|
 | <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/large_lithoboloi.png" alt="" width="41" height="56"> | [**Large Lithoboloi**](/Tarnholm/ris-wiki/wiki/units-large_lithoboloi) | [Foundry (Industry)](/Tarnholm/ris-wiki/wiki/buildings-smith) | 3,073 | 1,125 |
-
-## The land around it
-
-Terrain, climate, fertility, water, port, the trade goods placed inside the borders, and the
-recruitment zones and homeland this ground counts as, are all on
-**[Chonia](/Tarnholm/ris-wiki/wiki/regions-Chonia)** — stated there once, so the two pages
-cannot disagree.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

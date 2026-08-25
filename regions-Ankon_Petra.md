@@ -21,7 +21,7 @@ See the [trade goods reference](/Tarnholm/ris-wiki/wiki/trade-goods) for what ea
 | | |
 |---|---|
 | People | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/dorian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Dorian](/Tarnholm/ris-wiki/wiki/religions-dorian) 70%, <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/italic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Italic](/Tarnholm/ris-wiki/wiki/religions-italic) 30% |
-| Fertility | [**7** / 14](/Tarnholm/ris-wiki/wiki/tags-fertility#farm-level-7) |
+| Fertility | [**6** / 14](/Tarnholm/ris-wiki/wiki/tags-fertility#farm-level-6) |
 | Terrain | [Hills](/Tarnholm/ris-wiki/wiki/tags-terrain#hills) |
 | Climate | [Humid sub tropical](/Tarnholm/ris-wiki/wiki/tags-climate#humid-sub-tropical) |
 | Port | [Port level 3](/Tarnholm/ris-wiki/wiki/tags-ports#port-level-3) |

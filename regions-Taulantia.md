@@ -21,7 +21,7 @@ See the [trade goods reference](/Tarnholm/ris-wiki/wiki/trade-goods) for what ea
 | | |
 |---|---|
 | People | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/illyrian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Illyrian](/Tarnholm/ris-wiki/wiki/religions-illyrian) 100% |
-| Fertility | [**4** / 14](/Tarnholm/ris-wiki/wiki/tags-fertility#farm-level-4) |
+| Fertility | [**3** / 14](/Tarnholm/ris-wiki/wiki/tags-fertility#farm-level-3) |
 | Terrain | [Mountains](/Tarnholm/ris-wiki/wiki/tags-terrain#mountains) |
 | Climate | [Continental](/Tarnholm/ris-wiki/wiki/tags-climate#continental) |
 

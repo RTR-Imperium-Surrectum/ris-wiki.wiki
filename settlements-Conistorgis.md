@@ -4,7 +4,7 @@
 
 The settlement of the region of **[Conia](/Tarnholm/ris-wiki/wiki/regions-Conia)**, held at the campaign start by [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)).
 
-**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 2,000 · **Buildings:** 7
+**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 2,200 · **Buildings:** 7
 
 ## What is already built
 
@@ -21,12 +21,5 @@ The settlement of the region of **[Conia](/Tarnholm/ris-wiki/wiki/regions-Conia)
 ## What can be recruited here
 
 _Nothing can be raised here at the campaign start._
-
-## The land around it
-
-Terrain, climate, fertility, water, port, the trade goods placed inside the borders, and the
-recruitment zones and homeland this ground counts as, are all on
-**[Conia](/Tarnholm/ris-wiki/wiki/regions-Conia)** — stated there once, so the two pages
-cannot disagree.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

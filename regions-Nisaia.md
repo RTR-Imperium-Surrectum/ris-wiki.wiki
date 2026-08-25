@@ -23,13 +23,13 @@ See the [trade goods reference](/Tarnholm/ris-wiki/wiki/trade-goods) for what ea
 | | |
 |---|---|
 | People | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/iranian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Iranian](/Tarnholm/ris-wiki/wiki/religions-iranian) 70%, <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/macedonian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Macedonian](/Tarnholm/ris-wiki/wiki/religions-macedonian) 30% |
-| Fertility | [**6** / 14](/Tarnholm/ris-wiki/wiki/tags-fertility#farm-level-6) |
+| Fertility | [**5** / 14](/Tarnholm/ris-wiki/wiki/tags-fertility#farm-level-5) |
 | Terrain | [Steppe](/Tarnholm/ris-wiki/wiki/tags-terrain#steppe) |
 | Climate | [Hot semi arid](/Tarnholm/ris-wiki/wiki/tags-climate#hot-semi-arid) |
 | Irrigation | [Irrigation aquifer](/Tarnholm/ris-wiki/wiki/tags-irrigation#irrigation-aquifer) |
 
 <details>
-<summary>Which recruitment zones and homelands this region counts as (2)</summary>
+<summary>Which recruitment zones and homelands this region counts as (3)</summary>
 
 These are the tags the building and recruitment files test on this region. Each one is a
 condition somewhere else — a unit that can only be raised in these provinces, a building level
@@ -38,6 +38,7 @@ a homeland unlocks, a mineral the mines chain needs.
 | | |
 |---|---|
 | Recruitment zones | [Dahae](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#dahae), [Scythian](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#scythian) |
+| Cultural homeland | [Parnian](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#parnian) |
 | Geography and gating | Upper satrapies |
 
 </details>

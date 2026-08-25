@@ -4,7 +4,7 @@
 
 The settlement of the region of **[Homeritis](/Tarnholm/ris-wiki/wiki/regions-Homeritis)**, held at the campaign start by [Himyar](/Tarnholm/ris-wiki/wiki/factions-himyar) ([Arab](/Tarnholm/ris-wiki/wiki/cultures-arab)) — **their capital**.
 
-**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 1,750 · **Buildings:** 8
+**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 2,000 · **Buildings:** 9
 
 ## What is already built
 
@@ -17,6 +17,7 @@ The settlement of the region of **[Homeritis](/Tarnholm/ris-wiki/wiki/regions-Ho
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/eastern__roads.png" alt="" width="32"> | [hinterland roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads) | [**Roads**](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/eastern__trader.png" alt="" width="32"> | [market](/Tarnholm/ris-wiki/wiki/buildings-market) | [**Local Barter**](/Tarnholm/ris-wiki/wiki/buildings-market) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/eastern__mic_2.png" alt="" width="32"> | [military industrial complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) | [**Basic Armoury**](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) |
+|  | [rainfed farming](/Tarnholm/ris-wiki/wiki/buildings-rainfed_farming) | [**Contour Furrows (Crops)**](/Tarnholm/ris-wiki/wiki/buildings-rainfed_farming) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/eastern__shrine.png" alt="" width="32"> | [temples standard](/Tarnholm/ris-wiki/wiki/buildings-temples_standard) | [**Shrine**](/Tarnholm/ris-wiki/wiki/buildings-temples_standard) |
 
 ## What can be recruited here
@@ -26,23 +27,23 @@ The settlement of the region of **[Homeritis](/Tarnholm/ris-wiki/wiki/regions-Ho
 
 | | Unit | Raised at | Cost | Upkeep |
 |:-:|---|---|---:|---:|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/arab_archers.png" alt="" width="41" height="56"> | [**Arab Archers**](/Tarnholm/ris-wiki/wiki/units-arab_archers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,275 | 467 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/arab_camel_archers.png" alt="" width="41" height="56"> | [**Arab Camel Archers**](/Tarnholm/ris-wiki/wiki/units-arab_camel_archers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,533 | 617 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/arab_camel_warriors.png" alt="" width="41" height="56"> | [**Arab Camel Warriors**](/Tarnholm/ris-wiki/wiki/units-arab_camel_warriors) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,634 | 658 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/arab_elite_archers.png" alt="" width="41" height="56"> | [**Arab Elite Archers**](/Tarnholm/ris-wiki/wiki/units-arab_elite_archers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,943 | 711 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/arab_general.png" alt="" width="41" height="56"> | [**Arab General's Bodyguard**](/Tarnholm/ris-wiki/wiki/units-arab_general) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 4,069 | 61 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/arab_infantry.png" alt="" width="41" height="56"> | [**Arab Infantry**](/Tarnholm/ris-wiki/wiki/units-arab_infantry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,620 | 593 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/arab_levy_spearmen.png" alt="" width="41" height="56"> | [**Arab Levy Spearmen**](/Tarnholm/ris-wiki/wiki/units-arab_levy_spearmen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,504 | 550 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/arab_skirmishers.png" alt="" width="41" height="56"> | [**Arab Skirmishers**](/Tarnholm/ris-wiki/wiki/units-arab_skirmishers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 907 | 332 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/arab_slingers.png" alt="" width="41" height="56"> | [**Arab Slingers**](/Tarnholm/ris-wiki/wiki/units-arab_slingers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,087 | 398 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/arab_spearmen.png" alt="" width="41" height="56"> | [**Arab Spearmen**](/Tarnholm/ris-wiki/wiki/units-arab_spearmen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,651 | 604 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/arab_warriors.png" alt="" width="41" height="56"> | [**Arab Warriors**](/Tarnholm/ris-wiki/wiki/units-arab_warriors) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,519 | 556 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/sabaean_cavalry.png" alt="" width="41" height="56"> | [**Sabaean Cavalry**](/Tarnholm/ris-wiki/wiki/units-sabaean_cavalry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,632 | 657 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/sabaean_infantry.png" alt="" width="41" height="56"> | [**Sabaean Infantry**](/Tarnholm/ris-wiki/wiki/units-sabaean_infantry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,818 | 665 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/sabaean_lancers.png" alt="" width="41" height="56"> | [**Sabaean Lancers**](/Tarnholm/ris-wiki/wiki/units-sabaean_lancers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,985 | 799 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/sabaean_light_cavalry.png" alt="" width="41" height="56"> | [**Sabaean Light Cavalry**](/Tarnholm/ris-wiki/wiki/units-sabaean_light_cavalry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,255 | 505 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/sabaean_noble_infantry.png" alt="" width="41" height="56"> | [**Sabaean Noble Infantry**](/Tarnholm/ris-wiki/wiki/units-sabaean_noble_infantry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 2,120 | 776 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/sabaean_spearmen.png" alt="" width="41" height="56"> | [**Sabaean Spearmen**](/Tarnholm/ris-wiki/wiki/units-sabaean_spearmen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,815 | 664 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/arab_archers.png" alt="" width="41" height="56"> | [**Arab Archers**](/Tarnholm/ris-wiki/wiki/units-arab_archers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,148 | 420 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/arab_camel_archers.png" alt="" width="41" height="56"> | [**Arab Camel Archers**](/Tarnholm/ris-wiki/wiki/units-arab_camel_archers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,531 | 616 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/arab_camel_warriors.png" alt="" width="41" height="56"> | [**Arab Camel Warriors**](/Tarnholm/ris-wiki/wiki/units-arab_camel_warriors) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,595 | 642 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/arab_elite_archers.png" alt="" width="41" height="56"> | [**Arab Elite Archers**](/Tarnholm/ris-wiki/wiki/units-arab_elite_archers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,760 | 644 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/arab_general.png" alt="" width="41" height="56"> | [**Arab General's Bodyguard**](/Tarnholm/ris-wiki/wiki/units-arab_general) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 3,901 | 59 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/arab_infantry.png" alt="" width="41" height="56"> | [**Arab Infantry**](/Tarnholm/ris-wiki/wiki/units-arab_infantry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,595 | 584 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/arab_levy_spearmen.png" alt="" width="41" height="56"> | [**Arab Levy Spearmen**](/Tarnholm/ris-wiki/wiki/units-arab_levy_spearmen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,493 | 546 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/arab_skirmishers.png" alt="" width="41" height="56"> | [**Arab Skirmishers**](/Tarnholm/ris-wiki/wiki/units-arab_skirmishers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 807 | 295 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/arab_slingers.png" alt="" width="41" height="56"> | [**Arab Slingers**](/Tarnholm/ris-wiki/wiki/units-arab_slingers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 919 | 336 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/arab_spearmen.png" alt="" width="41" height="56"> | [**Arab Spearmen**](/Tarnholm/ris-wiki/wiki/units-arab_spearmen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,627 | 595 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/arab_warriors.png" alt="" width="41" height="56"> | [**Arab Warriors**](/Tarnholm/ris-wiki/wiki/units-arab_warriors) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,510 | 553 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/sabaean_cavalry.png" alt="" width="41" height="56"> | [**Sabaean Cavalry**](/Tarnholm/ris-wiki/wiki/units-sabaean_cavalry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,586 | 639 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/sabaean_infantry.png" alt="" width="41" height="56"> | [**Sabaean Infantry**](/Tarnholm/ris-wiki/wiki/units-sabaean_infantry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,770 | 648 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/sabaean_lancers.png" alt="" width="41" height="56"> | [**Sabaean Lancers**](/Tarnholm/ris-wiki/wiki/units-sabaean_lancers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,924 | 775 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/sabaean_light_cavalry.png" alt="" width="41" height="56"> | [**Sabaean Light Cavalry**](/Tarnholm/ris-wiki/wiki/units-sabaean_light_cavalry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,240 | 499 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/sabaean_noble_infantry.png" alt="" width="41" height="56"> | [**Sabaean Noble Infantry**](/Tarnholm/ris-wiki/wiki/units-sabaean_noble_infantry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 2,075 | 759 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/sabaean_spearmen.png" alt="" width="41" height="56"> | [**Sabaean Spearmen**](/Tarnholm/ris-wiki/wiki/units-sabaean_spearmen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,780 | 651 |
 
 </details>
 
@@ -56,12 +57,5 @@ The settlement of the region of **[Homeritis](/Tarnholm/ris-wiki/wiki/regions-Ho
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|
 | <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/large_lithoboloi.png" alt="" width="41" height="56"> | [**Large Lithoboloi**](/Tarnholm/ris-wiki/wiki/units-large_lithoboloi) | [Foundry (Industry)](/Tarnholm/ris-wiki/wiki/buildings-smith) | 3,073 | 1,125 |
-
-## The land around it
-
-Terrain, climate, fertility, water, port, the trade goods placed inside the borders, and the
-recruitment zones and homeland this ground counts as, are all on
-**[Homeritis](/Tarnholm/ris-wiki/wiki/regions-Homeritis)** — stated there once, so the two pages
-cannot disagree.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

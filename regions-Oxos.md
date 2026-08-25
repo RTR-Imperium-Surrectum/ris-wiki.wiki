@@ -23,7 +23,7 @@ See the [trade goods reference](/Tarnholm/ris-wiki/wiki/trade-goods) for what ea
 | | |
 |---|---|
 | People | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/iranian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Iranian](/Tarnholm/ris-wiki/wiki/religions-iranian) 60%, <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/greco_bactrian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Greco-Bactrian](/Tarnholm/ris-wiki/wiki/religions-greco_bactrian) 30%, <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/macedonian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Macedonian](/Tarnholm/ris-wiki/wiki/religions-macedonian) 10% |
-| Fertility | [**8** / 14](/Tarnholm/ris-wiki/wiki/tags-fertility#farm-level-8) |
+| Fertility | [**7** / 14](/Tarnholm/ris-wiki/wiki/tags-fertility#farm-level-7) |
 | Terrain | [Mountain valley](/Tarnholm/ris-wiki/wiki/tags-terrain#mountain-valley) |
 | Climate | [Cold semi arid](/Tarnholm/ris-wiki/wiki/tags-climate#cold-semi-arid) |
 | Irrigation | [Irrigation river](/Tarnholm/ris-wiki/wiki/tags-irrigation#irrigation-river) |

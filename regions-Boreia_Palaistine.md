@@ -23,7 +23,7 @@ See the [trade goods reference](/Tarnholm/ris-wiki/wiki/trade-goods) for what ea
 | | |
 |---|---|
 | People | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/phoenician.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Phoenician](/Tarnholm/ris-wiki/wiki/religions-phoenician) 80%, <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/ionian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Ionian](/Tarnholm/ris-wiki/wiki/religions-ionian) 15%, <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/macedonian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Macedonian](/Tarnholm/ris-wiki/wiki/religions-macedonian) 5% |
-| Fertility | [**8** / 14](/Tarnholm/ris-wiki/wiki/tags-fertility#farm-level-8) |
+| Fertility | [**7** / 14](/Tarnholm/ris-wiki/wiki/tags-fertility#farm-level-7) |
 | Terrain | [Hills](/Tarnholm/ris-wiki/wiki/tags-terrain#hills) |
 | Climate | [Mediterranean](/Tarnholm/ris-wiki/wiki/tags-climate#mediterranean) |
 | Port | [Port level 2](/Tarnholm/ris-wiki/wiki/tags-ports#port-level-2) |

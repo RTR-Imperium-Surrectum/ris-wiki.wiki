@@ -24,7 +24,7 @@ See the [trade goods reference](/Tarnholm/ris-wiki/wiki/trade-goods) for what ea
 | | |
 |---|---|
 | People | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/venetic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Venetic](/Tarnholm/ris-wiki/wiki/religions-venetic) 100% |
-| Fertility | [**11** / 14](/Tarnholm/ris-wiki/wiki/tags-fertility#farm-level-11) |
+| Fertility | [**9** / 14](/Tarnholm/ris-wiki/wiki/tags-fertility#farm-level-9) |
 | Terrain | [River valley](/Tarnholm/ris-wiki/wiki/tags-terrain#river-valley) |
 | Climate | [Humid sub tropical](/Tarnholm/ris-wiki/wiki/tags-climate#humid-sub-tropical) |
 | Irrigation | [Irrigation river](/Tarnholm/ris-wiki/wiki/tags-irrigation#irrigation-river) |

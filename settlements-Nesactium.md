@@ -4,7 +4,7 @@
 
 The settlement of the region of **[Histria](/Tarnholm/ris-wiki/wiki/regions-Histria)**, held at the campaign start by [Histri](/Tarnholm/ris-wiki/wiki/factions-histri) ([Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian)) — **their capital**.
 
-**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 2,500 · **Buildings:** 10
+**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 2,600 · **Buildings:** 11
 
 ## What is already built
 
@@ -16,25 +16,26 @@ The settlement of the region of **[Histria](/Tarnholm/ris-wiki/wiki/regions-Hist
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/illyrian__region_base.png" alt="" width="32"> | [hinterland region](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [**Region Information Scroll**](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/greek__roads.png" alt="" width="32"> | [hinterland roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads) | [**Roads**](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__irrigation_ditches.png" alt="" width="32"> | [irrigated farming](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming) | [**Irrigation Ditches (Crops)**](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/greek__trader.png" alt="" width="32"> | [market](/Tarnholm/ris-wiki/wiki/buildings-market) | [**Local Barter**](/Tarnholm/ris-wiki/wiki/buildings-market) |
+|  | [market](/Tarnholm/ris-wiki/wiki/buildings-market) | [**Local Market**](/Tarnholm/ris-wiki/wiki/buildings-market) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/greek__mic_2.png" alt="" width="32"> | [military industrial complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) | [**Basic Armoury**](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__port.png" alt="" width="32"> | [port buildings](/Tarnholm/ris-wiki/wiki/buildings-port_buildings) | [**Trade Port**](/Tarnholm/ris-wiki/wiki/buildings-port_buildings) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__shrine.png" alt="" width="32"> | [temples standard](/Tarnholm/ris-wiki/wiki/buildings-temples_standard) | [**Shrine**](/Tarnholm/ris-wiki/wiki/buildings-temples_standard) |
+|  | [salted fish](/Tarnholm/ris-wiki/wiki/buildings-salted_fish) | [**Fish Salter (Urban)**](/Tarnholm/ris-wiki/wiki/buildings-salted_fish) |
 
 ## What can be recruited here
 
 | | Unit | Raised at | Cost | Upkeep |
 |:-:|---|---|---:|---:|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/histri_axe_cavalry.png" alt="" width="41" height="56"> | [**Histri Axe Cavalry**](/Tarnholm/ris-wiki/wiki/units-histri_axe_cavalry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,503 | 605 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/histri_axe_cavalry.png" alt="" width="41" height="56"> | [**Histri Axe Cavalry**](/Tarnholm/ris-wiki/wiki/units-histri_axe_cavalry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,488 | 599 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/histri_swordsmen.png" alt="" width="41" height="56"> | [**Histri Swordsmen**](/Tarnholm/ris-wiki/wiki/units-histri_swordsmen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,829 | 669 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/illyrian_thureophoroi.png" alt="" width="41" height="56"> | [**Northern Illyrian Axemen**](/Tarnholm/ris-wiki/wiki/units-illyrian_thureophoroi) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,679 | 615 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/iapodian_skirmisher_cavalry.png" alt="" width="41" height="56"> | [**Northern Illyrian Cavalry**](/Tarnholm/ris-wiki/wiki/units-iapodian_skirmisher_cavalry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,247 | 502 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/northern_illyrian_general.png" alt="" width="41" height="56"> | [**Northern Illyrian General's Bodyguard**](/Tarnholm/ris-wiki/wiki/units-northern_illyrian_general) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 3,896 | 59 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/illyrian_thureophoroi.png" alt="" width="41" height="56"> | [**Northern Illyrian Axemen**](/Tarnholm/ris-wiki/wiki/units-illyrian_thureophoroi) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,670 | 611 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/iapodian_skirmisher_cavalry.png" alt="" width="41" height="56"> | [**Northern Illyrian Cavalry**](/Tarnholm/ris-wiki/wiki/units-iapodian_skirmisher_cavalry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,239 | 499 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/northern_illyrian_general.png" alt="" width="41" height="56"> | [**Northern Illyrian General's Bodyguard**](/Tarnholm/ris-wiki/wiki/units-northern_illyrian_general) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 3,854 | 58 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/northern_illyrian_warband.png" alt="" width="41" height="56"> | [**Northern Illyrian Levy**](/Tarnholm/ris-wiki/wiki/units-northern_illyrian_warband) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,549 | 567 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/pannonian_warband.png" alt="" width="41" height="56"> | [**Northern Illyrian Skirmishers**](/Tarnholm/ris-wiki/wiki/units-pannonian_warband) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,132 | 414 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/pannonian_warband.png" alt="" width="41" height="56"> | [**Northern Illyrian Skirmishers**](/Tarnholm/ris-wiki/wiki/units-pannonian_warband) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,020 | 373 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/northern_illyrian_spearmen.png" alt="" width="41" height="56"> | [**Northern Illyrian Spearmen**](/Tarnholm/ris-wiki/wiki/units-northern_illyrian_spearmen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,634 | 598 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/illyrian_peltasts.png" alt="" width="41" height="56"> | [**Slave Javelinmen**](/Tarnholm/ris-wiki/wiki/units-illyrian_peltasts) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 900 | 329 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/illyrian_slingers.png" alt="" width="41" height="56"> | [**Slave Slingers**](/Tarnholm/ris-wiki/wiki/units-illyrian_slingers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,082 | 396 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/illyrian_peltasts.png" alt="" width="41" height="56"> | [**Slave Javelinmen**](/Tarnholm/ris-wiki/wiki/units-illyrian_peltasts) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 805 | 295 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/illyrian_slingers.png" alt="" width="41" height="56"> | [**Slave Slingers**](/Tarnholm/ris-wiki/wiki/units-illyrian_slingers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 916 | 335 |
 
 **3 more units once the building is up** — greyed out, with what each needs.
 
@@ -46,12 +47,5 @@ The settlement of the region of **[Histria](/Tarnholm/ris-wiki/wiki/regions-Hist
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|
 | <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/large_lithoboloi.png" alt="" width="41" height="56"> | [**Large Lithoboloi**](/Tarnholm/ris-wiki/wiki/units-large_lithoboloi) | [Foundry (Industry)](/Tarnholm/ris-wiki/wiki/buildings-smith) | 3,073 | 1,125 |
-
-## The land around it
-
-Terrain, climate, fertility, water, port, the trade goods placed inside the borders, and the
-recruitment zones and homeland this ground counts as, are all on
-**[Histria](/Tarnholm/ris-wiki/wiki/regions-Histria)** — stated there once, so the two pages
-cannot disagree.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

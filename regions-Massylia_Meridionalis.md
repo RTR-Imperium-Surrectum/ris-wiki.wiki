@@ -5,12 +5,13 @@
 **Its settlement is [Thala](/Tarnholm/ris-wiki/wiki/settlements-Thala)**, held at the campaign start by [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
-**People:** [Libyan](/Tarnholm/ris-wiki/wiki/religions-libyan) 90%, [Phoenician](/Tarnholm/ris-wiki/wiki/religions-phoenician) 10% · **Trade goods:** Sulphur ×2, Sheep
+**People:** [Libyan](/Tarnholm/ris-wiki/wiki/religions-libyan) 90%, [Phoenician](/Tarnholm/ris-wiki/wiki/religions-phoenician) 10% · **Trade goods:** Olives ×3, Sulphur ×2, Sheep
 
 ## Trade goods
 
 | | Trade good | Amount |
 |:-:|---|---:|
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/olive_oil.png" alt="" width="24"> | [**Olives**](/Tarnholm/ris-wiki/wiki/goods-olive_oil) | 3 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/sulphur.png" alt="" width="24"> | [**Sulphur**](/Tarnholm/ris-wiki/wiki/goods-sulphur) | 2 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/sheep.png" alt="" width="24"> | [**Sheep**](/Tarnholm/ris-wiki/wiki/goods-sheep) | 1 |
 

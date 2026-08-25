@@ -4,7 +4,7 @@
 
 The settlement of the region of **[Marrucinia-Vestinia](/Tarnholm/ris-wiki/wiki/regions-Marrucinia-Vestinia)**, held at the campaign start by [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii) ([Roman](/Tarnholm/ris-wiki/wiki/cultures-roman)).
 
-**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 2,250 · **Buildings:** 10
+**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 1,800 · **Buildings:** 7
 
 ## What is already built
 
@@ -16,30 +16,13 @@ The settlement of the region of **[Marrucinia-Vestinia](/Tarnholm/ris-wiki/wiki/
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__cisterns.png" alt="" width="32"> | [health](/Tarnholm/ris-wiki/wiki/buildings-health) | [**Cisterns (Sanitation)**](/Tarnholm/ris-wiki/wiki/buildings-health) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__slope_herding.png" alt="" width="32"> | [highland pastoralism](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism) | [**Slope Pasturing (Husbandry)**](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__region_base.png" alt="" width="32"> | [hinterland region](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [**Region Information Scroll**](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__roads.png" alt="" width="32"> | [hinterland roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads) | [**Roads**](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__trader.png" alt="" width="32"> | [market](/Tarnholm/ris-wiki/wiki/buildings-market) | [**Local Barter**](/Tarnholm/ris-wiki/wiki/buildings-market) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__mic_1.png" alt="" width="32"> | [military industrial complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) | [**Training Grounds**](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__shrine.png" alt="" width="32"> | [temples standard](/Tarnholm/ris-wiki/wiki/buildings-temples_standard) | [**Shrine**](/Tarnholm/ris-wiki/wiki/buildings-temples_standard) |
 
 ## What can be recruited here
 
-| | Unit | Raised at | Cost | Upkeep |
-|:-:|---|---|---:|---:|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/sabellian_cavalry.png" alt="" width="41" height="56"> | [**Sabellian Cavalry**](/Tarnholm/ris-wiki/wiki/units-sabellian_cavalry) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 1,349 | 543 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/sabellian_hunter.png" alt="" width="41" height="56"> | [**Sabellian Hunters**](/Tarnholm/ris-wiki/wiki/units-sabellian_hunter) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 829 | 303 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/sabellian_slingers.png" alt="" width="41" height="56"> | [**Sabellian Slingers**](/Tarnholm/ris-wiki/wiki/units-sabellian_slingers) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 1,269 | 464 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/sabellian_spearmen.png" alt="" width="41" height="56"> | [**Sabellian Spearmen**](/Tarnholm/ris-wiki/wiki/units-sabellian_spearmen) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 1,476 | 540 |
+_Nothing can be raised here at the campaign start._
 
-**9 more units once the building is up** — greyed out, with what each needs.
-
-| | Unit | Once you have | Cost | Upkeep |
-|:-:|---|---|---:|---:|
-| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/roman_equites_early.png" alt="" width="41" height="56"> | [**Equites (Early)**](/Tarnholm/ris-wiki/wiki/units-roman_equites_early) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 2,020 | 813 |
-| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/roman_funditores.png" alt="" width="41" height="56"> | [**Funditores**](/Tarnholm/ris-wiki/wiki/units-roman_funditores) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 841 | 308 |
-| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/roman_hastati_early.png" alt="" width="41" height="56"> | [**Hastati (Early)**](/Tarnholm/ris-wiki/wiki/units-roman_hastati_early) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,169 | 428 |
-| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/roman_leves.png" alt="" width="41" height="56"> | [**Leves**](/Tarnholm/ris-wiki/wiki/units-roman_leves) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 709 | 259 |
-| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/roman_principes_early.png" alt="" width="41" height="56"> | [**Principes (Early)**](/Tarnholm/ris-wiki/wiki/units-roman_principes_early) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,358 | 497 |
-| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/roman_rorarii.png" alt="" width="41" height="56"> | [**Rorarii**](/Tarnholm/ris-wiki/wiki/units-roman_rorarii) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 889 | 325 |
+**3 more units once the building is up** — greyed out, with what each needs.
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|
@@ -49,12 +32,5 @@ The settlement of the region of **[Marrucinia-Vestinia](/Tarnholm/ris-wiki/wiki/
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|
 | <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/large_lithoboloi.png" alt="" width="41" height="56"> | [**Large Lithoboloi**](/Tarnholm/ris-wiki/wiki/units-large_lithoboloi) | [Foundry (Industry)](/Tarnholm/ris-wiki/wiki/buildings-smith) | 3,073 | 1,125 |
-
-## The land around it
-
-Terrain, climate, fertility, water, port, the trade goods placed inside the borders, and the
-recruitment zones and homeland this ground counts as, are all on
-**[Marrucinia-Vestinia](/Tarnholm/ris-wiki/wiki/regions-Marrucinia-Vestinia)** — stated there once, so the two pages
-cannot disagree.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

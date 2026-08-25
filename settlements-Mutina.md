@@ -4,7 +4,7 @@
 
 The settlement of the region of **[Boia Occidentalis](/Tarnholm/ris-wiki/wiki/regions-Boia_Occidentalis)**, held at the campaign start by [Cisalpine Boii](/Tarnholm/ris-wiki/wiki/factions-cisalpine_boii) ([Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)).
 
-**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 5,000 · **Buildings:** 11
+**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 5,000 · **Buildings:** 12
 
 ## What is already built
 
@@ -18,18 +18,19 @@ The settlement of the region of **[Boia Occidentalis](/Tarnholm/ris-wiki/wiki/re
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/barbarian__region_base.png" alt="" width="32"> | [hinterland region](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [**Region Information Scroll**](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/barbarian__roads.png" alt="" width="32"> | [hinterland roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads) | [**Roads**](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__basin_irrigation.png" alt="" width="32"> | [irrigated farming](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming) | [**Basin Irrigation (Crops)**](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/barbarian__trader.png" alt="" width="32"> | [market](/Tarnholm/ris-wiki/wiki/buildings-market) | [**Local Barter**](/Tarnholm/ris-wiki/wiki/buildings-market) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/barbarian__market.png" alt="" width="32"> | [market](/Tarnholm/ris-wiki/wiki/buildings-market) | [**Local Market**](/Tarnholm/ris-wiki/wiki/buildings-market) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/barbarian__mic_1.png" alt="" width="32"> | [military industrial complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) | [**Training Grounds**](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/barbarian__shrine.png" alt="" width="32"> | [temples standard](/Tarnholm/ris-wiki/wiki/buildings-temples_standard) | [**Shrine**](/Tarnholm/ris-wiki/wiki/buildings-temples_standard) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__textiles_1.png" alt="" width="32"> | [textiles production](/Tarnholm/ris-wiki/wiki/buildings-textiles_production) | [**Weavery (Urban)**](/Tarnholm/ris-wiki/wiki/buildings-textiles_production) |
 
 ## What can be recruited here
 
 | | Unit | Raised at | Cost | Upkeep |
 |:-:|---|---|---:|---:|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/celtic_archers.png" alt="" width="41" height="56"> | [**Celtic Archers**](/Tarnholm/ris-wiki/wiki/units-celtic_archers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,213 | 444 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/celtic_archers.png" alt="" width="41" height="56"> | [**Celtic Archers**](/Tarnholm/ris-wiki/wiki/units-celtic_archers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,095 | 401 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/gallic_light_cavalry.png" alt="" width="41" height="56"> | [**Celtic Light Cavalry**](/Tarnholm/ris-wiki/wiki/units-gallic_light_cavalry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,568 | 631 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/celtic_skirmishers.png" alt="" width="41" height="56"> | [**Celtic Skirmishers**](/Tarnholm/ris-wiki/wiki/units-celtic_skirmishers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 918 | 336 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/celtic_slingers.png" alt="" width="41" height="56"> | [**Celtic Slingers**](/Tarnholm/ris-wiki/wiki/units-celtic_slingers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,080 | 395 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/celtic_skirmishers.png" alt="" width="41" height="56"> | [**Celtic Skirmishers**](/Tarnholm/ris-wiki/wiki/units-celtic_skirmishers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 820 | 300 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/celtic_slingers.png" alt="" width="41" height="56"> | [**Celtic Slingers**](/Tarnholm/ris-wiki/wiki/units-celtic_slingers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 916 | 335 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/bellovacian_infantry.png" alt="" width="41" height="56"> | [**Celtic Spearmen**](/Tarnholm/ris-wiki/wiki/units-bellovacian_infantry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,554 | 569 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/celtic_spearmen.png" alt="" width="41" height="56"> | [**Spear Warband**](/Tarnholm/ris-wiki/wiki/units-celtic_spearmen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,491 | 546 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/celtic_swordsmen.png" alt="" width="41" height="56"> | [**Sword Warband**](/Tarnholm/ris-wiki/wiki/units-celtic_swordsmen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,537 | 563 |
@@ -44,12 +45,5 @@ The settlement of the region of **[Boia Occidentalis](/Tarnholm/ris-wiki/wiki/re
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|
 | <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/large_lithoboloi.png" alt="" width="41" height="56"> | [**Large Lithoboloi**](/Tarnholm/ris-wiki/wiki/units-large_lithoboloi) | [Foundry (Industry)](/Tarnholm/ris-wiki/wiki/buildings-smith) | 3,073 | 1,125 |
-
-## The land around it
-
-Terrain, climate, fertility, water, port, the trade goods placed inside the borders, and the
-recruitment zones and homeland this ground counts as, are all on
-**[Boia Occidentalis](/Tarnholm/ris-wiki/wiki/regions-Boia_Occidentalis)** — stated there once, so the two pages
-cannot disagree.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

@@ -23,13 +23,13 @@ See the [trade goods reference](/Tarnholm/ris-wiki/wiki/trade-goods) for what ea
 | | |
 |---|---|
 | People | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/thracian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Thracian](/Tarnholm/ris-wiki/wiki/religions-thracian) 75%, <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/macedonian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Macedonian](/Tarnholm/ris-wiki/wiki/religions-macedonian) 25% |
-| Fertility | [**9** / 14](/Tarnholm/ris-wiki/wiki/tags-fertility#farm-level-9) |
+| Fertility | [**7** / 14](/Tarnholm/ris-wiki/wiki/tags-fertility#farm-level-7) |
 | Terrain | [River valley](/Tarnholm/ris-wiki/wiki/tags-terrain#river-valley) |
 | Climate | [Humid sub tropical](/Tarnholm/ris-wiki/wiki/tags-climate#humid-sub-tropical) |
 | Irrigation | [Irrigation river](/Tarnholm/ris-wiki/wiki/tags-irrigation#irrigation-river) |
 
 <details>
-<summary>Which recruitment zones and homelands this region counts as (3)</summary>
+<summary>Which recruitment zones and homelands this region counts as (4)</summary>
 
 These are the tags the building and recruitment files test on this region. Each one is a
 condition somewhere else — a unit that can only be raised in these provinces, a building level
@@ -40,6 +40,7 @@ a homeland unlocks, a mineral the mines chain needs.
 | Recruitment zones | [Thracian](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#thracian), [Bessian](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#bessian), [Parthica early](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#parthica-early) |
 | Specialty recruitment | [Thracian hillmen](/Tarnholm/ris-wiki/wiki/tags-specialty-recruitment#thracian-hillmen) |
 | Cultural homeland | [Odrysian](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#odrysian) |
+| Geography and gating | Inland trade centre |
 
 </details>
 

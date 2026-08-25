@@ -4,7 +4,7 @@
 
 The settlement of the region of **[Pedeme](/Tarnholm/ris-wiki/wiki/regions-Pedeme)**, held at the campaign start by [Kush](/Tarnholm/ris-wiki/wiki/factions-kush) ([Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian)).
 
-**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 2,000 · **Buildings:** 11
+**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 2,100 · **Buildings:** 9
 
 ## What is already built
 
@@ -16,8 +16,6 @@ The settlement of the region of **[Pedeme](/Tarnholm/ris-wiki/wiki/regions-Pedem
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__gov4.png" alt="" width="32"> | [governmentD](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | [**Homeland**](/Tarnholm/ris-wiki/wiki/buildings-governmentd) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__cisterns.png" alt="" width="32"> | [health](/Tarnholm/ris-wiki/wiki/buildings-health) | [**Cisterns (Sanitation)**](/Tarnholm/ris-wiki/wiki/buildings-health) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/ethiopian__region_base.png" alt="" width="32"> | [hinterland region](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [**Region Information Scroll**](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/egyptian__roads.png" alt="" width="32"> | [hinterland roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads) | [**Roads**](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/egyptian__trader.png" alt="" width="32"> | [market](/Tarnholm/ris-wiki/wiki/buildings-market) | [**Local Barter**](/Tarnholm/ris-wiki/wiki/buildings-market) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/egyptian__mic_1.png" alt="" width="32"> | [military industrial complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) | [**Training Grounds**](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__nomadic_herding.png" alt="" width="32"> | [nomadic pastoralism](/Tarnholm/ris-wiki/wiki/buildings-nomadic_pastoralism) | [**Nomad Communal Herding (Husbandry)**](/Tarnholm/ris-wiki/wiki/buildings-nomadic_pastoralism) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/egyptian__shrine.png" alt="" width="32"> | [temples standard](/Tarnholm/ris-wiki/wiki/buildings-temples_standard) | [**Shrine**](/Tarnholm/ris-wiki/wiki/buildings-temples_standard) |
@@ -26,8 +24,8 @@ The settlement of the region of **[Pedeme](/Tarnholm/ris-wiki/wiki/regions-Pedem
 
 | | Unit | Raised at | Cost | Upkeep |
 |:-:|---|---|---:|---:|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/kushite_axemen.png" alt="" width="41" height="56"> | [**Kushite Axemen**](/Tarnholm/ris-wiki/wiki/units-kushite_axemen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,587 | 581 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/kushite_javelinmen.png" alt="" width="41" height="56"> | [**Kushite Javelinmen**](/Tarnholm/ris-wiki/wiki/units-kushite_javelinmen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 915 | 335 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/kushite_axemen.png" alt="" width="41" height="56"> | [**Kushite Axemen**](/Tarnholm/ris-wiki/wiki/units-kushite_axemen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,578 | 578 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/kushite_javelinmen.png" alt="" width="41" height="56"> | [**Kushite Javelinmen**](/Tarnholm/ris-wiki/wiki/units-kushite_javelinmen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 815 | 298 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/kushite_light_cavalry.png" alt="" width="41" height="56"> | [**Kushite Light Cavalry**](/Tarnholm/ris-wiki/wiki/units-kushite_light_cavalry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,339 | 539 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/kushite_spearmen.png" alt="" width="41" height="56"> | [**Kushite Spearmen**](/Tarnholm/ris-wiki/wiki/units-kushite_spearmen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,484 | 543 |
 
@@ -41,12 +39,5 @@ The settlement of the region of **[Pedeme](/Tarnholm/ris-wiki/wiki/regions-Pedem
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|
 | <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/large_lithoboloi.png" alt="" width="41" height="56"> | [**Large Lithoboloi**](/Tarnholm/ris-wiki/wiki/units-large_lithoboloi) | [Foundry (Industry)](/Tarnholm/ris-wiki/wiki/buildings-smith) | 3,073 | 1,125 |
-
-## The land around it
-
-Terrain, climate, fertility, water, port, the trade goods placed inside the borders, and the
-recruitment zones and homeland this ground counts as, are all on
-**[Pedeme](/Tarnholm/ris-wiki/wiki/regions-Pedeme)** — stated there once, so the two pages
-cannot disagree.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

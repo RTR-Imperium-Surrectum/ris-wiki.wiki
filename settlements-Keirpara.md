@@ -4,7 +4,7 @@
 
 The settlement of the region of **[Bessike](/Tarnholm/ris-wiki/wiki/regions-Bessike)**, held at the campaign start by [Bessi](/Tarnholm/ris-wiki/wiki/factions-bessi) ([Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian)) — **their capital**.
 
-**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 1,250 · **Buildings:** 11
+**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 3,400 · **Buildings:** 10
 
 ## What is already built
 
@@ -16,26 +16,25 @@ The settlement of the region of **[Bessike](/Tarnholm/ris-wiki/wiki/regions-Bess
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__cisterns.png" alt="" width="32"> | [health](/Tarnholm/ris-wiki/wiki/buildings-health) | [**Cisterns (Sanitation)**](/Tarnholm/ris-wiki/wiki/buildings-health) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__slope_herding.png" alt="" width="32"> | [highland pastoralism](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism) | [**Slope Pasturing (Husbandry)**](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/thracian__region_base.png" alt="" width="32"> | [hinterland region](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [**Region Information Scroll**](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/greek__roads.png" alt="" width="32"> | [hinterland roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads) | [**Roads**](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/greek__trader.png" alt="" width="32"> | [market](/Tarnholm/ris-wiki/wiki/buildings-market) | [**Local Barter**](/Tarnholm/ris-wiki/wiki/buildings-market) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/greek__mic_2.png" alt="" width="32"> | [military industrial complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) | [**Basic Armoury**](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__loggers.png" alt="" width="32"> | [timber industry](/Tarnholm/ris-wiki/wiki/buildings-timber_industry) | [**Lumber Camp (Rural)**](/Tarnholm/ris-wiki/wiki/buildings-timber_industry) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__shrine.png" alt="" width="32"> | [temples standard](/Tarnholm/ris-wiki/wiki/buildings-temples_standard) | [**Shrine**](/Tarnholm/ris-wiki/wiki/buildings-temples_standard) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__loggers.png" alt="" width="32"> | [timber industry](/Tarnholm/ris-wiki/wiki/buildings-timber_industry) | [**Lumber Camp (Rural)**](/Tarnholm/ris-wiki/wiki/buildings-timber_industry) |
 
 ## What can be recruited here
 
 | | Unit | Raised at | Cost | Upkeep |
 |:-:|---|---|---:|---:|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/bessian_swordsmen.png" alt="" width="41" height="56"> | [**Bessian Swordsmen**](/Tarnholm/ris-wiki/wiki/units-bessian_swordsmen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,626 | 595 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/thracian_archers.png" alt="" width="41" height="56"> | [**Thracian Archers**](/Tarnholm/ris-wiki/wiki/units-thracian_archers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,340 | 490 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/bessian_swordsmen.png" alt="" width="41" height="56"> | [**Bessian Swordsmen**](/Tarnholm/ris-wiki/wiki/units-bessian_swordsmen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,618 | 592 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/thracian_archers.png" alt="" width="41" height="56"> | [**Thracian Archers**](/Tarnholm/ris-wiki/wiki/units-thracian_archers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,211 | 443 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/thracian_hillmen.png" alt="" width="41" height="56"> | [**Thracian Hillmen**](/Tarnholm/ris-wiki/wiki/units-thracian_hillmen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,465 | 536 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/thracian_skirmisher_cavalry.png" alt="" width="41" height="56"> | [**Thracian Hippakontistai**](/Tarnholm/ris-wiki/wiki/units-thracian_skirmisher_cavalry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,338 | 539 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/thracian_infantry_guard.png" alt="" width="41" height="56"> | [**Thracian Infantry Guard**](/Tarnholm/ris-wiki/wiki/units-thracian_infantry_guard) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 2,079 | 761 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/thracian_light_lancers.png" alt="" width="41" height="56"> | [**Thracian Light Lancers**](/Tarnholm/ris-wiki/wiki/units-thracian_light_lancers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,619 | 652 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/thracian_noble_cavalry.png" alt="" width="41" height="56"> | [**Thracian Noble Cavalry**](/Tarnholm/ris-wiki/wiki/units-thracian_noble_cavalry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 2,953 | 1,189 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/thracian_peltasts.png" alt="" width="41" height="56"> | [**Thracian Peltasts**](/Tarnholm/ris-wiki/wiki/units-thracian_peltasts) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,141 | 418 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/thracian_royal_bodyguards.png" alt="" width="41" height="56"> | [**Thracian Royal Bodyguards**](/Tarnholm/ris-wiki/wiki/units-thracian_royal_bodyguards) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 4,625 | 70 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/thracian_slingers.png" alt="" width="41" height="56"> | [**Thracian Slingers**](/Tarnholm/ris-wiki/wiki/units-thracian_slingers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,075 | 393 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/thracian_peltasts.png" alt="" width="41" height="56"> | [**Thracian Peltasts**](/Tarnholm/ris-wiki/wiki/units-thracian_peltasts) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,028 | 376 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/thracian_royal_bodyguards.png" alt="" width="41" height="56"> | [**Thracian Royal Bodyguards**](/Tarnholm/ris-wiki/wiki/units-thracian_royal_bodyguards) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 4,580 | 69 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/thracian_slingers.png" alt="" width="41" height="56"> | [**Thracian Slingers**](/Tarnholm/ris-wiki/wiki/units-thracian_slingers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 912 | 334 |
 
 **3 more units once the building is up** — greyed out, with what each needs.
 
@@ -47,12 +46,5 @@ The settlement of the region of **[Bessike](/Tarnholm/ris-wiki/wiki/regions-Bess
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|
 | <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/large_lithoboloi.png" alt="" width="41" height="56"> | [**Large Lithoboloi**](/Tarnholm/ris-wiki/wiki/units-large_lithoboloi) | [Foundry (Industry)](/Tarnholm/ris-wiki/wiki/buildings-smith) | 3,073 | 1,125 |
-
-## The land around it
-
-Terrain, climate, fertility, water, port, the trade goods placed inside the borders, and the
-recruitment zones and homeland this ground counts as, are all on
-**[Bessike](/Tarnholm/ris-wiki/wiki/regions-Bessike)** — stated there once, so the two pages
-cannot disagree.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

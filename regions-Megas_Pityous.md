@@ -21,7 +21,7 @@ See the [trade goods reference](/Tarnholm/ris-wiki/wiki/trade-goods) for what ea
 | | |
 |---|---|
 | People | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/ionian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Ionian](/Tarnholm/ris-wiki/wiki/religions-ionian) 60%, <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/caucasian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Caucasian](/Tarnholm/ris-wiki/wiki/religions-caucasian) 40% |
-| Fertility | [**4** / 14](/Tarnholm/ris-wiki/wiki/tags-fertility#farm-level-4) |
+| Fertility | [**3** / 14](/Tarnholm/ris-wiki/wiki/tags-fertility#farm-level-3) |
 | Terrain | [Karst terrain](/Tarnholm/ris-wiki/wiki/tags-terrain#karst-terrain) |
 | Climate | [Humid sub tropical](/Tarnholm/ris-wiki/wiki/tags-climate#humid-sub-tropical) |
 | Irrigation | [Irrigation river](/Tarnholm/ris-wiki/wiki/tags-irrigation#irrigation-river) |

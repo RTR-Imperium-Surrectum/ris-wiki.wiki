@@ -4,24 +4,24 @@
 
 The settlement of the region of **[Palmyrene](/Tarnholm/ris-wiki/wiki/regions-Palmyrene)**, held at the campaign start by [Palmyra](/Tarnholm/ris-wiki/wiki/factions-palmyra) ([Arab](/Tarnholm/ris-wiki/wiki/cultures-arab)) — **their capital**.
 
-**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 3,000 · **Buildings:** 12
+**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 3,200 · **Buildings:** 12
 
 ## What is already built
 
 | | Building chain | Level |
 |:-:|---|---|
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/eastern__governors_villa.png" alt="" width="32"> | [core building](/Tarnholm/ris-wiki/wiki/buildings-core_building) | [**Governor's Villa**](/Tarnholm/ris-wiki/wiki/buildings-core_building) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/eastern__farms_1.png" alt="" width="32"> | [dates cultivation](/Tarnholm/ris-wiki/wiki/buildings-dates_cultivation) | [**Date Palm Plantation (Rural)**](/Tarnholm/ris-wiki/wiki/buildings-dates_cultivation) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/eastern__wooden_pallisade.png" alt="" width="32"> | [defenses](/Tarnholm/ris-wiki/wiki/buildings-defenses) | [**Wooden Palisade**](/Tarnholm/ris-wiki/wiki/buildings-defenses) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__gov4.png" alt="" width="32"> | [governmentD](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | [**Homeland**](/Tarnholm/ris-wiki/wiki/buildings-governmentd) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/arab__region_base.png" alt="" width="32"> | [hinterland region](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [**Region Information Scroll**](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/eastern__roads.png" alt="" width="32"> | [hinterland roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads) | [**Roads**](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__hospital_1.png" alt="" width="32"> | [hospitals](/Tarnholm/ris-wiki/wiki/buildings-hospitals) | [**Local Healer (Healing)**](/Tarnholm/ris-wiki/wiki/buildings-hospitals) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__irrigation_ditches.png" alt="" width="32"> | [irrigated farming](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming) | [**Irrigation Ditches (Crops)**](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/eastern__trader.png" alt="" width="32"> | [market](/Tarnholm/ris-wiki/wiki/buildings-market) | [**Local Barter**](/Tarnholm/ris-wiki/wiki/buildings-market) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/arab__market.png" alt="" width="32"> | [market](/Tarnholm/ris-wiki/wiki/buildings-market) | [**Local Market**](/Tarnholm/ris-wiki/wiki/buildings-market) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/eastern__mic_2.png" alt="" width="32"> | [military industrial complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) | [**Basic Armoury**](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/eastern__trader.png" alt="" width="32"> | [pitch gathering](/Tarnholm/ris-wiki/wiki/buildings-pitch_gathering) | [**Tar Gatherer (Industry)**](/Tarnholm/ris-wiki/wiki/buildings-pitch_gathering) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/eastern__shrine.png" alt="" width="32"> | [temples standard](/Tarnholm/ris-wiki/wiki/buildings-temples_standard) | [**Shrine**](/Tarnholm/ris-wiki/wiki/buildings-temples_standard) |
+|  | [silk trader](/Tarnholm/ris-wiki/wiki/buildings-silk_trader) | [**Silk Trader (Urban)**](/Tarnholm/ris-wiki/wiki/buildings-silk_trader) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/eastern__farms_1.png" alt="" width="32"> | [dates cultivation](/Tarnholm/ris-wiki/wiki/buildings-dates_cultivation) | [**Date Palm Plantation (Rural)**](/Tarnholm/ris-wiki/wiki/buildings-dates_cultivation) |
 
 ## What can be recruited here
 
@@ -30,23 +30,23 @@ The settlement of the region of **[Palmyrene](/Tarnholm/ris-wiki/wiki/regions-Pa
 
 | | Unit | Raised at | Cost | Upkeep |
 |:-:|---|---|---:|---:|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/arab_archers.png" alt="" width="41" height="56"> | [**Arab Archers**](/Tarnholm/ris-wiki/wiki/units-arab_archers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,275 | 467 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/arab_camel_archers.png" alt="" width="41" height="56"> | [**Arab Camel Archers**](/Tarnholm/ris-wiki/wiki/units-arab_camel_archers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,533 | 617 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/arab_camel_warriors.png" alt="" width="41" height="56"> | [**Arab Camel Warriors**](/Tarnholm/ris-wiki/wiki/units-arab_camel_warriors) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,634 | 658 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/arab_elite_archers.png" alt="" width="41" height="56"> | [**Arab Elite Archers**](/Tarnholm/ris-wiki/wiki/units-arab_elite_archers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,943 | 711 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/arab_general.png" alt="" width="41" height="56"> | [**Arab General's Bodyguard**](/Tarnholm/ris-wiki/wiki/units-arab_general) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 4,069 | 61 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/arab_infantry.png" alt="" width="41" height="56"> | [**Arab Infantry**](/Tarnholm/ris-wiki/wiki/units-arab_infantry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,620 | 593 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/arab_levy_spearmen.png" alt="" width="41" height="56"> | [**Arab Levy Spearmen**](/Tarnholm/ris-wiki/wiki/units-arab_levy_spearmen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,504 | 550 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/arab_skirmishers.png" alt="" width="41" height="56"> | [**Arab Skirmishers**](/Tarnholm/ris-wiki/wiki/units-arab_skirmishers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 907 | 332 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/arab_slingers.png" alt="" width="41" height="56"> | [**Arab Slingers**](/Tarnholm/ris-wiki/wiki/units-arab_slingers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,087 | 398 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/arab_spearmen.png" alt="" width="41" height="56"> | [**Arab Spearmen**](/Tarnholm/ris-wiki/wiki/units-arab_spearmen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,651 | 604 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/arab_warriors.png" alt="" width="41" height="56"> | [**Arab Warriors**](/Tarnholm/ris-wiki/wiki/units-arab_warriors) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,519 | 556 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/nabataean_cavalry.png" alt="" width="41" height="56"> | [**Nabataean Cavalry**](/Tarnholm/ris-wiki/wiki/units-nabataean_cavalry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,910 | 769 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/nabataean_infantry.png" alt="" width="41" height="56"> | [**Nabataean Infantry**](/Tarnholm/ris-wiki/wiki/units-nabataean_infantry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,818 | 665 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/nabataean_lancers.png" alt="" width="41" height="56"> | [**Nabataean Lancers**](/Tarnholm/ris-wiki/wiki/units-nabataean_lancers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 2,275 | 916 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/nabataean_light_cavalry.png" alt="" width="41" height="56"> | [**Nabataean Light Cavalry**](/Tarnholm/ris-wiki/wiki/units-nabataean_light_cavalry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,364 | 549 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/nabataean_spearmen.png" alt="" width="41" height="56"> | [**Nabataean Spearmen**](/Tarnholm/ris-wiki/wiki/units-nabataean_spearmen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,815 | 664 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/arabian_swordsmen.png" alt="" width="41" height="56"> | [**Nabataean Thorakitai**](/Tarnholm/ris-wiki/wiki/units-arabian_swordsmen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 2,120 | 776 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/arab_archers.png" alt="" width="41" height="56"> | [**Arab Archers**](/Tarnholm/ris-wiki/wiki/units-arab_archers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,148 | 420 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/arab_camel_archers.png" alt="" width="41" height="56"> | [**Arab Camel Archers**](/Tarnholm/ris-wiki/wiki/units-arab_camel_archers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,531 | 616 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/arab_camel_warriors.png" alt="" width="41" height="56"> | [**Arab Camel Warriors**](/Tarnholm/ris-wiki/wiki/units-arab_camel_warriors) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,595 | 642 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/arab_elite_archers.png" alt="" width="41" height="56"> | [**Arab Elite Archers**](/Tarnholm/ris-wiki/wiki/units-arab_elite_archers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,760 | 644 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/arab_general.png" alt="" width="41" height="56"> | [**Arab General's Bodyguard**](/Tarnholm/ris-wiki/wiki/units-arab_general) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 3,901 | 59 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/arab_infantry.png" alt="" width="41" height="56"> | [**Arab Infantry**](/Tarnholm/ris-wiki/wiki/units-arab_infantry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,595 | 584 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/arab_levy_spearmen.png" alt="" width="41" height="56"> | [**Arab Levy Spearmen**](/Tarnholm/ris-wiki/wiki/units-arab_levy_spearmen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,493 | 546 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/arab_skirmishers.png" alt="" width="41" height="56"> | [**Arab Skirmishers**](/Tarnholm/ris-wiki/wiki/units-arab_skirmishers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 807 | 295 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/arab_slingers.png" alt="" width="41" height="56"> | [**Arab Slingers**](/Tarnholm/ris-wiki/wiki/units-arab_slingers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 919 | 336 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/arab_spearmen.png" alt="" width="41" height="56"> | [**Arab Spearmen**](/Tarnholm/ris-wiki/wiki/units-arab_spearmen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,627 | 595 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/arab_warriors.png" alt="" width="41" height="56"> | [**Arab Warriors**](/Tarnholm/ris-wiki/wiki/units-arab_warriors) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,510 | 553 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/nabataean_cavalry.png" alt="" width="41" height="56"> | [**Nabataean Cavalry**](/Tarnholm/ris-wiki/wiki/units-nabataean_cavalry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,841 | 741 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/nabataean_infantry.png" alt="" width="41" height="56"> | [**Nabataean Infantry**](/Tarnholm/ris-wiki/wiki/units-nabataean_infantry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,787 | 654 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/nabataean_lancers.png" alt="" width="41" height="56"> | [**Nabataean Lancers**](/Tarnholm/ris-wiki/wiki/units-nabataean_lancers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 2,186 | 880 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/nabataean_light_cavalry.png" alt="" width="41" height="56"> | [**Nabataean Light Cavalry**](/Tarnholm/ris-wiki/wiki/units-nabataean_light_cavalry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,362 | 548 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/nabataean_spearmen.png" alt="" width="41" height="56"> | [**Nabataean Spearmen**](/Tarnholm/ris-wiki/wiki/units-nabataean_spearmen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,780 | 651 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/arabian_swordsmen.png" alt="" width="41" height="56"> | [**Nabataean Thorakitai**](/Tarnholm/ris-wiki/wiki/units-arabian_swordsmen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 2,121 | 776 |
 
 </details>
 
@@ -60,12 +60,5 @@ The settlement of the region of **[Palmyrene](/Tarnholm/ris-wiki/wiki/regions-Pa
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|
 | <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/large_lithoboloi.png" alt="" width="41" height="56"> | [**Large Lithoboloi**](/Tarnholm/ris-wiki/wiki/units-large_lithoboloi) | [Foundry (Industry)](/Tarnholm/ris-wiki/wiki/buildings-smith) | 3,073 | 1,125 |
-
-## The land around it
-
-Terrain, climate, fertility, water, port, the trade goods placed inside the borders, and the
-recruitment zones and homeland this ground counts as, are all on
-**[Palmyrene](/Tarnholm/ris-wiki/wiki/regions-Palmyrene)** — stated there once, so the two pages
-cannot disagree.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

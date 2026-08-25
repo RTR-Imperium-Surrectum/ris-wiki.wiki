@@ -17,11 +17,4 @@ The settlement of the region of **[Roman Rebels 2 Region](/Tarnholm/ris-wiki/wik
 
 _Nothing can be raised here at the campaign start._
 
-## The land around it
-
-Terrain, climate, fertility, water, port, the trade goods placed inside the borders, and the
-recruitment zones and homeland this ground counts as, are all on
-**[Roman Rebels 2 Region](/Tarnholm/ris-wiki/wiki/regions-Roman_Rebels_2_Region)** — stated there once, so the two pages
-cannot disagree.
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

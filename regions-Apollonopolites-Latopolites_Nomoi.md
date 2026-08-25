@@ -23,7 +23,7 @@ See the [trade goods reference](/Tarnholm/ris-wiki/wiki/trade-goods) for what ea
 | | |
 |---|---|
 | People | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/egyptian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Egyptian](/Tarnholm/ris-wiki/wiki/religions-egyptian) 95%, <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/macedonian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Macedonian](/Tarnholm/ris-wiki/wiki/religions-macedonian) 5% |
-| Fertility | [**9** / 14](/Tarnholm/ris-wiki/wiki/tags-fertility#farm-level-9) |
+| Fertility | [**7** / 14](/Tarnholm/ris-wiki/wiki/tags-fertility#farm-level-7) |
 | Terrain | [River valley](/Tarnholm/ris-wiki/wiki/tags-terrain#river-valley) |
 | Climate | [Arid](/Tarnholm/ris-wiki/wiki/tags-climate#arid) |
 | Irrigation | [Irrigation river](/Tarnholm/ris-wiki/wiki/tags-irrigation#irrigation-river) |

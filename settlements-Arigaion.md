@@ -4,7 +4,7 @@
 
 The settlement of the region of **[Aspasia](/Tarnholm/ris-wiki/wiki/regions-Aspasia)**, held at the campaign start by [Indians](/Tarnholm/ris-wiki/wiki/factions-indians) ([Indian](/Tarnholm/ris-wiki/wiki/cultures-indian)).
 
-**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 1,700 · **Buildings:** 11
+**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 2,000 · **Buildings:** 11
 
 ## What is already built
 
@@ -26,11 +26,11 @@ The settlement of the region of **[Aspasia](/Tarnholm/ris-wiki/wiki/regions-Aspa
 
 | | Unit | Raised at | Cost | Upkeep |
 |:-:|---|---|---:|---:|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/indian_archers.png" alt="" width="41" height="56"> | [**Indian Archers**](/Tarnholm/ris-wiki/wiki/units-indian_archers) | [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | 1,116 | 408 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/indian_javelinmen.png" alt="" width="41" height="56"> | [**Indian Javelinmen**](/Tarnholm/ris-wiki/wiki/units-indian_javelinmen) | [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | 785 | 287 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/indian_archers.png" alt="" width="41" height="56"> | [**Indian Archers**](/Tarnholm/ris-wiki/wiki/units-indian_archers) | [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | 1,005 | 368 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/indian_javelinmen.png" alt="" width="41" height="56"> | [**Indian Javelinmen**](/Tarnholm/ris-wiki/wiki/units-indian_javelinmen) | [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | 702 | 257 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/indian_levy_spearmen.png" alt="" width="41" height="56"> | [**Indian Levy Spearmen**](/Tarnholm/ris-wiki/wiki/units-indian_levy_spearmen) | [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | 1,308 | 479 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/indian_light_cavalry.png" alt="" width="41" height="56"> | [**Indian Light Cavalry**](/Tarnholm/ris-wiki/wiki/units-indian_light_cavalry) | [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | 1,354 | 545 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/indian_peltasts.png" alt="" width="41" height="56"> | [**Indian Peltasts**](/Tarnholm/ris-wiki/wiki/units-indian_peltasts) | [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | 990 | 362 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/indian_peltasts.png" alt="" width="41" height="56"> | [**Indian Peltasts**](/Tarnholm/ris-wiki/wiki/units-indian_peltasts) | [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | 891 | 326 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/indian_spearmen.png" alt="" width="41" height="56"> | [**Indian Spearmen**](/Tarnholm/ris-wiki/wiki/units-indian_spearmen) | [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | 1,380 | 505 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/indian_swordsmen.png" alt="" width="41" height="56"> | [**Indian Swordsmen**](/Tarnholm/ris-wiki/wiki/units-indian_swordsmen) | [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | 1,405 | 514 |
 
@@ -44,12 +44,5 @@ The settlement of the region of **[Aspasia](/Tarnholm/ris-wiki/wiki/regions-Aspa
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|
 | <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/large_lithoboloi.png" alt="" width="41" height="56"> | [**Large Lithoboloi**](/Tarnholm/ris-wiki/wiki/units-large_lithoboloi) | [Foundry (Industry)](/Tarnholm/ris-wiki/wiki/buildings-smith) | 3,073 | 1,125 |
-
-## The land around it
-
-Terrain, climate, fertility, water, port, the trade goods placed inside the borders, and the
-recruitment zones and homeland this ground counts as, are all on
-**[Aspasia](/Tarnholm/ris-wiki/wiki/regions-Aspasia)** — stated there once, so the two pages
-cannot disagree.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

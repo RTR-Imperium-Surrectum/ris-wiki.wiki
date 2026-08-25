@@ -4,7 +4,7 @@
 
 The settlement of the region of **[Latobicia](/Tarnholm/ris-wiki/wiki/regions-Latobicia)**, held at the campaign start by [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)).
 
-**Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Population:** 1,500 · **Buildings:** 2
+**Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Population:** 1,900 · **Buildings:** 2
 
 ## What is already built
 
@@ -26,12 +26,5 @@ _Nothing can be raised here at the campaign start._
 | <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/gallic_light_cavalry.png" alt="" width="41" height="56"> | [**Celtic Light Cavalry**](/Tarnholm/ris-wiki/wiki/units-gallic_light_cavalry) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 1,568 | 631 |
 | <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/bellovacian_infantry.png" alt="" width="41" height="56"> | [**Celtic Spearmen**](/Tarnholm/ris-wiki/wiki/units-bellovacian_infantry) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 1,554 | 569 |
 | <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/scordiscian_infantry.png" alt="" width="41" height="56"> | [**Celtic Swordsmen**](/Tarnholm/ris-wiki/wiki/units-scordiscian_infantry) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 1,588 | 581 |
-
-## The land around it
-
-Terrain, climate, fertility, water, port, the trade goods placed inside the borders, and the
-recruitment zones and homeland this ground counts as, are all on
-**[Latobicia](/Tarnholm/ris-wiki/wiki/regions-Latobicia)** — stated there once, so the two pages
-cannot disagree.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

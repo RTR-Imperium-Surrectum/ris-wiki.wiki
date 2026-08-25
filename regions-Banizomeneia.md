@@ -22,7 +22,7 @@ See the [trade goods reference](/Tarnholm/ris-wiki/wiki/trade-goods) for what ea
 | | |
 |---|---|
 | People | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/arab.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Arab](/Tarnholm/ris-wiki/wiki/religions-arab) 100% |
-| Fertility | [**3** / 14](/Tarnholm/ris-wiki/wiki/tags-fertility#farm-level-3) |
+| Fertility | [**2** / 14](/Tarnholm/ris-wiki/wiki/tags-fertility#farm-level-2) |
 | Terrain | [Steppe](/Tarnholm/ris-wiki/wiki/tags-terrain#steppe) |
 | Climate | [Arid](/Tarnholm/ris-wiki/wiki/tags-climate#arid) |
 | Port | [Port level 2](/Tarnholm/ris-wiki/wiki/tags-ports#port-level-2) |

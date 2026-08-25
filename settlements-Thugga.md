@@ -4,7 +4,7 @@
 
 The settlement of the region of **[Tobgaxag](/Tarnholm/ris-wiki/wiki/regions-Tobgaxag)**, held at the campaign start by [Massylii](/Tarnholm/ris-wiki/wiki/factions-massylii) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)) — **their capital**.
 
-**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 2,800 · **Buildings:** 11
+**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 3,000 · **Buildings:** 11
 
 ## What is already built
 
@@ -19,20 +19,20 @@ The settlement of the region of **[Tobgaxag](/Tarnholm/ris-wiki/wiki/regions-Tob
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__irrigation_ditches.png" alt="" width="32"> | [irrigated farming](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming) | [**Irrigation Ditches (Crops)**](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/eastern__trader.png" alt="" width="32"> | [market](/Tarnholm/ris-wiki/wiki/buildings-market) | [**Local Barter**](/Tarnholm/ris-wiki/wiki/buildings-market) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/eastern__mic_2.png" alt="" width="32"> | [military industrial complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) | [**Basic Armoury**](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__olive_1.png" alt="" width="32"> | [olive cultivation](/Tarnholm/ris-wiki/wiki/buildings-olive_cultivation) | [**Olive Grove (Rural)**](/Tarnholm/ris-wiki/wiki/buildings-olive_cultivation) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/eastern__shrine.png" alt="" width="32"> | [temples standard](/Tarnholm/ris-wiki/wiki/buildings-temples_standard) | [**Shrine**](/Tarnholm/ris-wiki/wiki/buildings-temples_standard) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__olive_1.png" alt="" width="32"> | [olive cultivation](/Tarnholm/ris-wiki/wiki/buildings-olive_cultivation) | [**Olive Grove (Rural)**](/Tarnholm/ris-wiki/wiki/buildings-olive_cultivation) |
 
 ## What can be recruited here
 
 | | Unit | Raised at | Cost | Upkeep |
 |:-:|---|---|---:|---:|
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/massylian_royal_bodyguards.png" alt="" width="41" height="56"> | [**Massylian Royal Bodyguards**](/Tarnholm/ris-wiki/wiki/units-massylian_royal_bodyguards) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 4,372 | 66 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/numidian_archers.png" alt="" width="41" height="56"> | [**Numidian Archers**](/Tarnholm/ris-wiki/wiki/units-numidian_archers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,385 | 507 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/numidian_cavalry.png" alt="" width="41" height="56"> | [**Numidian Cavalry**](/Tarnholm/ris-wiki/wiki/units-numidian_cavalry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,582 | 637 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/numidian_javelinmen.png" alt="" width="41" height="56"> | [**Numidian Javelinmen**](/Tarnholm/ris-wiki/wiki/units-numidian_javelinmen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,290 | 472 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/numidian_archers.png" alt="" width="41" height="56"> | [**Numidian Archers**](/Tarnholm/ris-wiki/wiki/units-numidian_archers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,325 | 485 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/numidian_cavalry.png" alt="" width="41" height="56"> | [**Numidian Cavalry**](/Tarnholm/ris-wiki/wiki/units-numidian_cavalry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,667 | 671 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/numidian_javelinmen.png" alt="" width="41" height="56"> | [**Numidian Javelinmen**](/Tarnholm/ris-wiki/wiki/units-numidian_javelinmen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,169 | 428 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/numidian_light_infantry.png" alt="" width="41" height="56"> | [**Numidian Light Infantry**](/Tarnholm/ris-wiki/wiki/units-numidian_light_infantry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,604 | 587 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/numidian_royal_cavalry.png" alt="" width="41" height="56"> | [**Numidian Royal Cavalry**](/Tarnholm/ris-wiki/wiki/units-numidian_royal_cavalry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 2,845 | 1,145 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/numidian_slingers.png" alt="" width="41" height="56"> | [**Numidian Slingers**](/Tarnholm/ris-wiki/wiki/units-numidian_slingers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,394 | 510 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/numidian_slingers.png" alt="" width="41" height="56"> | [**Numidian Slingers**](/Tarnholm/ris-wiki/wiki/units-numidian_slingers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,274 | 466 |
 
 **3 more units once the building is up** — greyed out, with what each needs.
 
@@ -44,12 +44,5 @@ The settlement of the region of **[Tobgaxag](/Tarnholm/ris-wiki/wiki/regions-Tob
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|
 | <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/large_lithoboloi.png" alt="" width="41" height="56"> | [**Large Lithoboloi**](/Tarnholm/ris-wiki/wiki/units-large_lithoboloi) | [Foundry (Industry)](/Tarnholm/ris-wiki/wiki/buildings-smith) | 3,073 | 1,125 |
-
-## The land around it
-
-Terrain, climate, fertility, water, port, the trade goods placed inside the borders, and the
-recruitment zones and homeland this ground counts as, are all on
-**[Tobgaxag](/Tarnholm/ris-wiki/wiki/regions-Tobgaxag)** — stated there once, so the two pages
-cannot disagree.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

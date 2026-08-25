@@ -22,7 +22,7 @@ See the [trade goods reference](/Tarnholm/ris-wiki/wiki/trade-goods) for what ea
 | | |
 |---|---|
 | People | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) 70%, <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/germanic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Germanic](/Tarnholm/ris-wiki/wiki/religions-germanic) 30% |
-| Fertility | [**5** / 14](/Tarnholm/ris-wiki/wiki/tags-fertility#farm-level-5) |
+| Fertility | [**4** / 14](/Tarnholm/ris-wiki/wiki/tags-fertility#farm-level-4) |
 | Terrain | [Hills](/Tarnholm/ris-wiki/wiki/tags-terrain#hills) |
 | Climate | [Continental](/Tarnholm/ris-wiki/wiki/tags-climate#continental) |
 | Irrigation | [Irrigation river](/Tarnholm/ris-wiki/wiki/tags-irrigation#irrigation-river) |
@@ -36,7 +36,7 @@ a homeland unlocks, a mineral the mines chain needs.
 
 | | |
 |---|---|
-| Recruitment zones | [Germanic](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#germanic), [Gallic](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#gallic), [Germanica early](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#germanica-early) |
+| Recruitment zones | [Belgic](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#belgic), [Gallic](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#gallic), [Germanica early](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#germanica-early) |
 | Geography and gating | Has mine deposits, Qty coal 2 |
 
 </details>

@@ -4,7 +4,7 @@
 
 The settlement of the region of **[Kathaia](/Tarnholm/ris-wiki/wiki/regions-Kathaia)**, held at the campaign start by [Maurya Empire](/Tarnholm/ris-wiki/wiki/factions-mauryan) ([Indian](/Tarnholm/ris-wiki/wiki/cultures-indian)).
 
-**Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Population:** 1,300 · **Buildings:** 5
+**Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Population:** 2,600 · **Buildings:** 7
 
 ## What is already built
 
@@ -15,6 +15,8 @@ The settlement of the region of **[Kathaia](/Tarnholm/ris-wiki/wiki/regions-Kath
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__gov3.png" alt="" width="32"> | [governmentC](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | [**Direct Rule**](/Tarnholm/ris-wiki/wiki/buildings-governmentc) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/indian__region_base.png" alt="" width="32"> | [hinterland region](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [**Region Information Scroll**](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__irrigation_ditches.png" alt="" width="32"> | [irrigated farming](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming) | [**Irrigation Ditches (Crops)**](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/eastern__trader.png" alt="" width="32"> | [market](/Tarnholm/ris-wiki/wiki/buildings-market) | [**Local Barter**](/Tarnholm/ris-wiki/wiki/buildings-market) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__agroforestry_1.png" alt="" width="32"> | [agroforestry](/Tarnholm/ris-wiki/wiki/buildings-agroforestry) | [**Orchards (Rural)**](/Tarnholm/ris-wiki/wiki/buildings-agroforestry) |
 
 ## What can be recruited here
 
@@ -30,12 +32,5 @@ _Nothing can be raised here at the campaign start._
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|
 | <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/large_lithoboloi.png" alt="" width="41" height="56"> | [**Large Lithoboloi**](/Tarnholm/ris-wiki/wiki/units-large_lithoboloi) | [Foundry (Industry)](/Tarnholm/ris-wiki/wiki/buildings-smith) | 3,073 | 1,125 |
-
-## The land around it
-
-Terrain, climate, fertility, water, port, the trade goods placed inside the borders, and the
-recruitment zones and homeland this ground counts as, are all on
-**[Kathaia](/Tarnholm/ris-wiki/wiki/regions-Kathaia)** — stated there once, so the two pages
-cannot disagree.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

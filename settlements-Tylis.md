@@ -4,7 +4,7 @@
 
 The settlement of the region of **[Tyle](/Tarnholm/ris-wiki/wiki/regions-Tyle)**, held at the campaign start by [Tylis](/Tarnholm/ris-wiki/wiki/factions-tylis) ([Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)) — **their capital**.
 
-**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 2,000 · **Buildings:** 10
+**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 3,500 · **Buildings:** 9
 
 ## What is already built
 
@@ -13,13 +13,12 @@ The settlement of the region of **[Tyle](/Tarnholm/ris-wiki/wiki/regions-Tyle)**
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/barbarian__governors_villa.png" alt="" width="32"> | [core building](/Tarnholm/ris-wiki/wiki/buildings-core_building) | [**Governor's Villa**](/Tarnholm/ris-wiki/wiki/buildings-core_building) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/barbarian__wooden_pallisade.png" alt="" width="32"> | [defenses](/Tarnholm/ris-wiki/wiki/buildings-defenses) | [**Wooden Palisade**](/Tarnholm/ris-wiki/wiki/buildings-defenses) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/barbarian__gov4.png" alt="" width="32"> | [governmentD](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | [**Homeland**](/Tarnholm/ris-wiki/wiki/buildings-governmentd) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/barbarian__slope_herding.png" alt="" width="32"> | [highland pastoralism](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism) | [**Slope Pasturing (Husbandry)**](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__highland_pasturing.png" alt="" width="32"> | [highland pastoralism](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism) | [**Highland Pasturing (Husbandry)**](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/barbarian__region_base.png" alt="" width="32"> | [hinterland region](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [**Region Information Scroll**](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/barbarian__roads.png" alt="" width="32"> | [hinterland roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads) | [**Roads**](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/barbarian__trader.png" alt="" width="32"> | [market](/Tarnholm/ris-wiki/wiki/buildings-market) | [**Local Barter**](/Tarnholm/ris-wiki/wiki/buildings-market) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/barbarian__mic_2.png" alt="" width="32"> | [military industrial complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) | [**Basic Armoury**](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__loggers.png" alt="" width="32"> | [timber industry](/Tarnholm/ris-wiki/wiki/buildings-timber_industry) | [**Lumber Camp (Rural)**](/Tarnholm/ris-wiki/wiki/buildings-timber_industry) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/barbarian__shrine.png" alt="" width="32"> | [temples standard](/Tarnholm/ris-wiki/wiki/buildings-temples_standard) | [**Shrine**](/Tarnholm/ris-wiki/wiki/buildings-temples_standard) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__loggers.png" alt="" width="32"> | [timber industry](/Tarnholm/ris-wiki/wiki/buildings-timber_industry) | [**Lumber Camp (Rural)**](/Tarnholm/ris-wiki/wiki/buildings-timber_industry) |
 
 ## What can be recruited here
 
@@ -35,13 +34,13 @@ The settlement of the region of **[Tyle](/Tarnholm/ris-wiki/wiki/regions-Tyle)**
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/bellovacian_infantry.png" alt="" width="41" height="56"> | [**Celtic Spearmen**](/Tarnholm/ris-wiki/wiki/units-bellovacian_infantry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) | 1,554 | 569 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/scordiscian_infantry.png" alt="" width="41" height="56"> | [**Celtic Swordsmen**](/Tarnholm/ris-wiki/wiki/units-scordiscian_infantry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) | 1,588 | 581 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/galatian_ambacti.png" alt="" width="41" height="56"> | [**Galatian Ambacti**](/Tarnholm/ris-wiki/wiki/units-galatian_ambacti) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 2,426 | 888 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/galatian_archers.png" alt="" width="41" height="56"> | [**Galatian Archers**](/Tarnholm/ris-wiki/wiki/units-galatian_archers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,213 | 444 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/galatian_archers.png" alt="" width="41" height="56"> | [**Galatian Archers**](/Tarnholm/ris-wiki/wiki/units-galatian_archers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,095 | 401 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/trocmian_charioteers.png" alt="" width="41" height="56"> | [**Galatian Chariots**](/Tarnholm/ris-wiki/wiki/units-trocmian_charioteers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 2,377 | 870 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/galatian_general.png" alt="" width="41" height="56"> | [**Galatian General's Bodyguard**](/Tarnholm/ris-wiki/wiki/units-galatian_general) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 4,678 | 71 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/tolistoboii_naked_fanatics.png" alt="" width="41" height="56"> | [**Galatian Naked Warriors**](/Tarnholm/ris-wiki/wiki/units-tolistoboii_naked_fanatics) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,898 | 695 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/galatian_noble_cavalry.png" alt="" width="41" height="56"> | [**Galatian Noble Cavalry**](/Tarnholm/ris-wiki/wiki/units-galatian_noble_cavalry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 2,976 | 1,198 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/galatian_skirmishers.png" alt="" width="41" height="56"> | [**Galatian Skirmishers**](/Tarnholm/ris-wiki/wiki/units-galatian_skirmishers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 918 | 336 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/galatian_slingers.png" alt="" width="41" height="56"> | [**Galatian Slingers**](/Tarnholm/ris-wiki/wiki/units-galatian_slingers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,080 | 395 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/galatian_skirmishers.png" alt="" width="41" height="56"> | [**Galatian Skirmishers**](/Tarnholm/ris-wiki/wiki/units-galatian_skirmishers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 820 | 300 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/galatian_slingers.png" alt="" width="41" height="56"> | [**Galatian Slingers**](/Tarnholm/ris-wiki/wiki/units-galatian_slingers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 916 | 335 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/galatian_swordsmen.png" alt="" width="41" height="56"> | [**Galatian Swordsmen**](/Tarnholm/ris-wiki/wiki/units-galatian_swordsmen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,533 | 561 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/galatian_warbands.png" alt="" width="41" height="56"> | [**Galatian Warband**](/Tarnholm/ris-wiki/wiki/units-galatian_warbands) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,491 | 546 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/segobrigian_heavy_spearmen.png" alt="" width="41" height="56"> | [**Tylisian Heavy Spearmen**](/Tarnholm/ris-wiki/wiki/units-segobrigian_heavy_spearmen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 2,226 | 815 |
@@ -58,12 +57,5 @@ The settlement of the region of **[Tyle](/Tarnholm/ris-wiki/wiki/regions-Tyle)**
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|
 | <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/large_lithoboloi.png" alt="" width="41" height="56"> | [**Large Lithoboloi**](/Tarnholm/ris-wiki/wiki/units-large_lithoboloi) | [Foundry (Industry)](/Tarnholm/ris-wiki/wiki/buildings-smith) | 3,073 | 1,125 |
-
-## The land around it
-
-Terrain, climate, fertility, water, port, the trade goods placed inside the borders, and the
-recruitment zones and homeland this ground counts as, are all on
-**[Tyle](/Tarnholm/ris-wiki/wiki/regions-Tyle)** — stated there once, so the two pages
-cannot disagree.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

@@ -18,7 +18,7 @@ The settlement of the region of **[Sindike](/Tarnholm/ris-wiki/wiki/regions-Sind
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__cisterns.png" alt="" width="32"> | [health](/Tarnholm/ris-wiki/wiki/buildings-health) | [**Cisterns (Sanitation)**](/Tarnholm/ris-wiki/wiki/buildings-health) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/w_hellenistic__region_base.png" alt="" width="32"> | [hinterland region](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [**Region Information Scroll**](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/greek__roads.png" alt="" width="32"> | [hinterland roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads) | [**Roads**](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__irrigation_ditches.png" alt="" width="32"> | [irrigated farming](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming) | [**Irrigation Ditches (Crops)**](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__basin_irrigation.png" alt="" width="32"> | [irrigated farming](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming) | [**Basin Irrigation (Crops)**](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/greek__trader.png" alt="" width="32"> | [market](/Tarnholm/ris-wiki/wiki/buildings-market) | [**Local Barter**](/Tarnholm/ris-wiki/wiki/buildings-market) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/w_hellenistic__mic_1.png" alt="" width="32"> | [military industrial complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) | [**Training Grounds**](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__port.png" alt="" width="32"> | [port buildings](/Tarnholm/ris-wiki/wiki/buildings-port_buildings) | [**Trade Port**](/Tarnholm/ris-wiki/wiki/buildings-port_buildings) |
@@ -30,12 +30,12 @@ The settlement of the region of **[Sindike](/Tarnholm/ris-wiki/wiki/regions-Sind
 |:-:|---|---|---:|---:|
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/bosporan_hoplites.png" alt="" width="41" height="56"> | [**Bosporan Hoplites**](/Tarnholm/ris-wiki/wiki/units-bosporan_hoplites) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,654 | 605 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/bosporan_thureophoroi.png" alt="" width="41" height="56"> | [**Bosporan Thureophoroi**](/Tarnholm/ris-wiki/wiki/units-bosporan_thureophoroi) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,659 | 607 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_paphlagonian_cavalry.png" alt="" width="41" height="56"> | [**Mercenary Paphlagonian Skirmisher Cavalry**](/Tarnholm/ris-wiki/wiki/units-merc_paphlagonian_cavalry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 2,475 | 664 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_paphlagonian_cavalry.png" alt="" width="41" height="56"> | [**Mercenary Paphlagonian Skirmisher Cavalry**](/Tarnholm/ris-wiki/wiki/units-merc_paphlagonian_cavalry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 2,688 | 721 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/scytho_bosporan_archers.png" alt="" width="41" height="56"> | [**Scytho-Bosporan Archers**](/Tarnholm/ris-wiki/wiki/units-scytho_bosporan_archers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,574 | 576 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/scytho_bosporan_horse_archers.png" alt="" width="41" height="56"> | [**Scytho-Bosporan Horse Archers**](/Tarnholm/ris-wiki/wiki/units-scytho_bosporan_horse_archers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 2,544 | 1,024 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/scytho_bosporan_infantry.png" alt="" width="41" height="56"> | [**Scytho-Bosporan Infantry**](/Tarnholm/ris-wiki/wiki/units-scytho_bosporan_infantry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,633 | 598 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/taurian_archers.png" alt="" width="41" height="56"> | [**Taurian Archers**](/Tarnholm/ris-wiki/wiki/units-taurian_archers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,297 | 475 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/taurian_skirmishers.png" alt="" width="41" height="56"> | [**Taurian Skirmishers**](/Tarnholm/ris-wiki/wiki/units-taurian_skirmishers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 922 | 337 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/taurian_skirmishers.png" alt="" width="41" height="56"> | [**Taurian Skirmishers**](/Tarnholm/ris-wiki/wiki/units-taurian_skirmishers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 821 | 300 |
 
 **1 more unit is raised here once something changes** — greyed out below, grouped by what each is waiting on.
 
@@ -55,12 +55,5 @@ The settlement of the region of **[Sindike](/Tarnholm/ris-wiki/wiki/regions-Sind
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|
 | <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/large_lithoboloi.png" alt="" width="41" height="56"> | [**Large Lithoboloi**](/Tarnholm/ris-wiki/wiki/units-large_lithoboloi) | [Foundry (Industry)](/Tarnholm/ris-wiki/wiki/buildings-smith) | 3,073 | 1,125 |
-
-## The land around it
-
-Terrain, climate, fertility, water, port, the trade goods placed inside the borders, and the
-recruitment zones and homeland this ground counts as, are all on
-**[Sindike](/Tarnholm/ris-wiki/wiki/regions-Sindike)** — stated there once, so the two pages
-cannot disagree.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

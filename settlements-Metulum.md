@@ -4,7 +4,7 @@
 
 The settlement of the region of **[Iapodia](/Tarnholm/ris-wiki/wiki/regions-Iapodia)**, held at the campaign start by [Iapodes](/Tarnholm/ris-wiki/wiki/factions-iapodes) ([Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian)) — **their capital**.
 
-**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 3,000 · **Buildings:** 9
+**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 3,300 · **Buildings:** 9
 
 ## What is already built
 
@@ -25,15 +25,15 @@ The settlement of the region of **[Iapodia](/Tarnholm/ris-wiki/wiki/regions-Iapo
 | | Unit | Raised at | Cost | Upkeep |
 |:-:|---|---|---:|---:|
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/iapodian_elite_spearmen.png" alt="" width="41" height="56"> | [**Iapodian Elite Spearmen**](/Tarnholm/ris-wiki/wiki/units-iapodian_elite_spearmen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 2,176 | 796 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/illyrian_axe_cavalry.png" alt="" width="41" height="56"> | [**Illyrian Axe Cavalry**](/Tarnholm/ris-wiki/wiki/units-illyrian_axe_cavalry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,509 | 608 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/illyrian_thureophoroi.png" alt="" width="41" height="56"> | [**Northern Illyrian Axemen**](/Tarnholm/ris-wiki/wiki/units-illyrian_thureophoroi) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,679 | 615 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/iapodian_skirmisher_cavalry.png" alt="" width="41" height="56"> | [**Northern Illyrian Cavalry**](/Tarnholm/ris-wiki/wiki/units-iapodian_skirmisher_cavalry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,247 | 502 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/northern_illyrian_general.png" alt="" width="41" height="56"> | [**Northern Illyrian General's Bodyguard**](/Tarnholm/ris-wiki/wiki/units-northern_illyrian_general) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 3,896 | 59 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/illyrian_axe_cavalry.png" alt="" width="41" height="56"> | [**Illyrian Axe Cavalry**](/Tarnholm/ris-wiki/wiki/units-illyrian_axe_cavalry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,494 | 601 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/illyrian_thureophoroi.png" alt="" width="41" height="56"> | [**Northern Illyrian Axemen**](/Tarnholm/ris-wiki/wiki/units-illyrian_thureophoroi) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,670 | 611 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/iapodian_skirmisher_cavalry.png" alt="" width="41" height="56"> | [**Northern Illyrian Cavalry**](/Tarnholm/ris-wiki/wiki/units-iapodian_skirmisher_cavalry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,239 | 499 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/northern_illyrian_general.png" alt="" width="41" height="56"> | [**Northern Illyrian General's Bodyguard**](/Tarnholm/ris-wiki/wiki/units-northern_illyrian_general) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 3,854 | 58 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/northern_illyrian_warband.png" alt="" width="41" height="56"> | [**Northern Illyrian Levy**](/Tarnholm/ris-wiki/wiki/units-northern_illyrian_warband) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,549 | 567 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/pannonian_warband.png" alt="" width="41" height="56"> | [**Northern Illyrian Skirmishers**](/Tarnholm/ris-wiki/wiki/units-pannonian_warband) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,132 | 414 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/pannonian_warband.png" alt="" width="41" height="56"> | [**Northern Illyrian Skirmishers**](/Tarnholm/ris-wiki/wiki/units-pannonian_warband) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,020 | 373 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/northern_illyrian_spearmen.png" alt="" width="41" height="56"> | [**Northern Illyrian Spearmen**](/Tarnholm/ris-wiki/wiki/units-northern_illyrian_spearmen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,634 | 598 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/illyrian_peltasts.png" alt="" width="41" height="56"> | [**Slave Javelinmen**](/Tarnholm/ris-wiki/wiki/units-illyrian_peltasts) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 900 | 329 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/illyrian_slingers.png" alt="" width="41" height="56"> | [**Slave Slingers**](/Tarnholm/ris-wiki/wiki/units-illyrian_slingers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,082 | 396 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/illyrian_peltasts.png" alt="" width="41" height="56"> | [**Slave Javelinmen**](/Tarnholm/ris-wiki/wiki/units-illyrian_peltasts) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 805 | 295 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/illyrian_slingers.png" alt="" width="41" height="56"> | [**Slave Slingers**](/Tarnholm/ris-wiki/wiki/units-illyrian_slingers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 916 | 335 |
 
 **1 more unit is raised here once something changes** — greyed out below, grouped by what each is waiting on.
 
@@ -41,7 +41,7 @@ The settlement of the region of **[Iapodia](/Tarnholm/ris-wiki/wiki/regions-Iapo
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|
-| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/iapodian_swordsmen.png" alt="" width="41" height="56"> | [**Iapodian Swordsmen**](/Tarnholm/ris-wiki/wiki/units-iapodian_swordsmen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,863 | 682 |
+| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/iapodian_swordsmen.png" alt="" width="41" height="56"> | [**Iapodian Swordsmen**](/Tarnholm/ris-wiki/wiki/units-iapodian_swordsmen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,854 | 679 |
 
 **3 more units once the building is up** — greyed out, with what each needs.
 
@@ -53,12 +53,5 @@ The settlement of the region of **[Iapodia](/Tarnholm/ris-wiki/wiki/regions-Iapo
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|
 | <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/large_lithoboloi.png" alt="" width="41" height="56"> | [**Large Lithoboloi**](/Tarnholm/ris-wiki/wiki/units-large_lithoboloi) | [Foundry (Industry)](/Tarnholm/ris-wiki/wiki/buildings-smith) | 3,073 | 1,125 |
-
-## The land around it
-
-Terrain, climate, fertility, water, port, the trade goods placed inside the borders, and the
-recruitment zones and homeland this ground counts as, are all on
-**[Iapodia](/Tarnholm/ris-wiki/wiki/regions-Iapodia)** — stated there once, so the two pages
-cannot disagree.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

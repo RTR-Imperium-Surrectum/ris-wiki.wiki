@@ -25,7 +25,7 @@ See the [trade goods reference](/Tarnholm/ris-wiki/wiki/trade-goods) for what ea
 | | |
 |---|---|
 | People | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/assyrian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Assyrian](/Tarnholm/ris-wiki/wiki/religions-assyrian) 30%, <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/ionian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Ionian](/Tarnholm/ris-wiki/wiki/religions-ionian) 25%, <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/macedonian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Macedonian](/Tarnholm/ris-wiki/wiki/religions-macedonian) 25%, <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/judaean.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Judaean](/Tarnholm/ris-wiki/wiki/religions-judaean) 20% |
-| Fertility | [**12** / 14](/Tarnholm/ris-wiki/wiki/tags-fertility#farm-level-12) |
+| Fertility | [**10** / 14](/Tarnholm/ris-wiki/wiki/tags-fertility#farm-level-10) |
 | Terrain | [River valley](/Tarnholm/ris-wiki/wiki/tags-terrain#river-valley) |
 | Climate | [Mediterranean](/Tarnholm/ris-wiki/wiki/tags-climate#mediterranean) |
 | Irrigation | [Irrigation river](/Tarnholm/ris-wiki/wiki/tags-irrigation#irrigation-river) |

@@ -1,0 +1,23 @@
+# Syagrou Phrourion
+
+[← all settlements](/Tarnholm/ris-wiki/wiki/settlements) · [all regions](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+
+The settlement of the region of **[Sachalites Kolpos](/Tarnholm/ris-wiki/wiki/regions-Sachalites_Kolpos)**, held at the campaign start by [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)).
+
+**Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Population:** 1,400 · **Buildings:** 5
+
+## What is already built
+
+| | Building chain | Level |
+|:-:|---|---|
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/eastern__governors_house.png" alt="" width="32"> | [core building](/Tarnholm/ris-wiki/wiki/buildings-core_building) | [**Governor's House**](/Tarnholm/ris-wiki/wiki/buildings-core_building) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/libyan__region_base.png" alt="" width="32"> | [hinterland region](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [**Region Information Scroll**](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/eastern__trader.png" alt="" width="32"> | [market](/Tarnholm/ris-wiki/wiki/buildings-market) | [**Local Barter**](/Tarnholm/ris-wiki/wiki/buildings-market) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/carthaginian__port.png" alt="" width="32"> | [port buildings](/Tarnholm/ris-wiki/wiki/buildings-port_buildings) | [**Trade Port**](/Tarnholm/ris-wiki/wiki/buildings-port_buildings) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/eastern__farms_1.png" alt="" width="32"> | [dates cultivation](/Tarnholm/ris-wiki/wiki/buildings-dates_cultivation) | [**Date Palm Plantation (Rural)**](/Tarnholm/ris-wiki/wiki/buildings-dates_cultivation) |
+
+## What can be recruited here
+
+_Nothing can be raised here at the campaign start._
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

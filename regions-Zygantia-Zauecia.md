@@ -5,7 +5,7 @@
 **Its settlement is [Zygantis](/Tarnholm/ris-wiki/wiki/settlements-Zygantis)**, held at the campaign start by [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
-**People:** [Libyan](/Tarnholm/ris-wiki/wiki/religions-libyan) 100% · **Trade goods:** Dates ×4, Salt ×3, Sheep ×2, Stone ×2, Horses
+**People:** [Libyan](/Tarnholm/ris-wiki/wiki/religions-libyan) 100% · **Trade goods:** Dates ×4, Salt ×3, Sheep ×2
 
 ## Trade goods
 
@@ -14,8 +14,6 @@ its size, its population, what is built there and what it can raise. This one is
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/dates.png" alt="" width="24"> | [**Dates**](/Tarnholm/ris-wiki/wiki/goods-dates) | 4 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/salt.png" alt="" width="24"> | [**Salt**](/Tarnholm/ris-wiki/wiki/goods-salt) | 3 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/sheep.png" alt="" width="24"> | [**Sheep**](/Tarnholm/ris-wiki/wiki/goods-sheep) | 2 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/stone.png" alt="" width="24"> | [**Stone**](/Tarnholm/ris-wiki/wiki/goods-stone) | 2 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/horses.png" alt="" width="24"> | [**Horses**](/Tarnholm/ris-wiki/wiki/goods-horses) | 1 |
 
 See the [trade goods reference](/Tarnholm/ris-wiki/wiki/trade-goods) for what each is worth and what it unlocks.
 
@@ -24,7 +22,7 @@ See the [trade goods reference](/Tarnholm/ris-wiki/wiki/trade-goods) for what ea
 | | |
 |---|---|
 | People | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/libyan.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Libyan](/Tarnholm/ris-wiki/wiki/religions-libyan) 100% |
-| Fertility | [**2** / 14](/Tarnholm/ris-wiki/wiki/tags-fertility#farm-level-2) |
+| Fertility | [**1** / 14](/Tarnholm/ris-wiki/wiki/tags-fertility#farm-level-1) |
 | Terrain | [Desert](/Tarnholm/ris-wiki/wiki/tags-terrain#desert) |
 | Climate | [Arid](/Tarnholm/ris-wiki/wiki/tags-climate#arid) |
 | Irrigation | [Irrigation oasis](/Tarnholm/ris-wiki/wiki/tags-irrigation#irrigation-oasis) |

@@ -4,7 +4,7 @@
 
 The settlement of the region of **[Parthinia](/Tarnholm/ris-wiki/wiki/regions-Parthinia)**, held at the campaign start by [Illyrian Kingdom](/Tarnholm/ris-wiki/wiki/factions-illyrian_kingdom) ([Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian)).
 
-**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 3,500 · **Buildings:** 11
+**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 3,500 · **Buildings:** 12
 
 ## What is already built
 
@@ -19,16 +19,17 @@ The settlement of the region of **[Parthinia](/Tarnholm/ris-wiki/wiki/regions-Pa
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/greek__roads.png" alt="" width="32"> | [hinterland roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads) | [**Roads**](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/greek__trader.png" alt="" width="32"> | [market](/Tarnholm/ris-wiki/wiki/buildings-market) | [**Local Barter**](/Tarnholm/ris-wiki/wiki/buildings-market) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/greek__mic_1.png" alt="" width="32"> | [military industrial complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) | [**Training Grounds**](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/greek__odeon.png" alt="" width="32"> | [theatres](/Tarnholm/ris-wiki/wiki/buildings-theatres) | [**Odeon (Leisure)**](/Tarnholm/ris-wiki/wiki/buildings-theatres) |
+|  | [rainfed farming](/Tarnholm/ris-wiki/wiki/buildings-rainfed_farming) | [**Contour Furrows (Crops)**](/Tarnholm/ris-wiki/wiki/buildings-rainfed_farming) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__shrine.png" alt="" width="32"> | [temples standard](/Tarnholm/ris-wiki/wiki/buildings-temples_standard) | [**Shrine**](/Tarnholm/ris-wiki/wiki/buildings-temples_standard) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/greek__odeon.png" alt="" width="32"> | [theatres](/Tarnholm/ris-wiki/wiki/buildings-theatres) | [**Odeon (Leisure)**](/Tarnholm/ris-wiki/wiki/buildings-theatres) |
 
 ## What can be recruited here
 
 | | Unit | Raised at | Cost | Upkeep |
 |:-:|---|---|---:|---:|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/illyrian_peltasts.png" alt="" width="41" height="56"> | [**Slave Javelinmen**](/Tarnholm/ris-wiki/wiki/units-illyrian_peltasts) | [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) | 900 | 329 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/illyrian_slingers.png" alt="" width="41" height="56"> | [**Slave Slingers**](/Tarnholm/ris-wiki/wiki/units-illyrian_slingers) | [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) | 1,082 | 396 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/southern_illyrian_axemen.png" alt="" width="41" height="56"> | [**Southern Illyrian Axemen**](/Tarnholm/ris-wiki/wiki/units-southern_illyrian_axemen) | [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) | 1,679 | 615 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/illyrian_peltasts.png" alt="" width="41" height="56"> | [**Slave Javelinmen**](/Tarnholm/ris-wiki/wiki/units-illyrian_peltasts) | [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) | 805 | 295 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/illyrian_slingers.png" alt="" width="41" height="56"> | [**Slave Slingers**](/Tarnholm/ris-wiki/wiki/units-illyrian_slingers) | [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) | 916 | 335 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/southern_illyrian_axemen.png" alt="" width="41" height="56"> | [**Southern Illyrian Axemen**](/Tarnholm/ris-wiki/wiki/units-southern_illyrian_axemen) | [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) | 1,670 | 611 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/illyrian_cavalry.png" alt="" width="41" height="56"> | [**Southern Illyrian Cavalry**](/Tarnholm/ris-wiki/wiki/units-illyrian_cavalry) | [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) | 1,291 | 520 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/southern_illyrian_warband.png" alt="" width="41" height="56"> | [**Southern Illyrian Levy**](/Tarnholm/ris-wiki/wiki/units-southern_illyrian_warband) | [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) | 1,549 | 567 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/southern_illyrian_spearmen.png" alt="" width="41" height="56"> | [**Southern Illyrian Spearmen**](/Tarnholm/ris-wiki/wiki/units-southern_illyrian_spearmen) | [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) | 1,651 | 604 |
@@ -43,12 +44,5 @@ The settlement of the region of **[Parthinia](/Tarnholm/ris-wiki/wiki/regions-Pa
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|
 | <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/large_lithoboloi.png" alt="" width="41" height="56"> | [**Large Lithoboloi**](/Tarnholm/ris-wiki/wiki/units-large_lithoboloi) | [Foundry (Industry)](/Tarnholm/ris-wiki/wiki/buildings-smith) | 3,073 | 1,125 |
-
-## The land around it
-
-Terrain, climate, fertility, water, port, the trade goods placed inside the borders, and the
-recruitment zones and homeland this ground counts as, are all on
-**[Parthinia](/Tarnholm/ris-wiki/wiki/regions-Parthinia)** — stated there once, so the two pages
-cannot disagree.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

@@ -5,7 +5,7 @@
 **Its settlement is [Myos Hormos](/Tarnholm/ris-wiki/wiki/settlements-Myos_Hormos)**, held at the campaign start by [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
-**People:** [Arab](/Tarnholm/ris-wiki/wiki/religions-arab) 70%, [Macedonian](/Tarnholm/ris-wiki/wiki/religions-macedonian) 30% · **Trade goods:** Marble ×4, Gold ×3, Copper ×2, Iron ×2, Silk ×2, Spices ×2
+**People:** [Arab](/Tarnholm/ris-wiki/wiki/religions-arab) 70%, [Macedonian](/Tarnholm/ris-wiki/wiki/religions-macedonian) 30% · **Trade goods:** Marble ×4, Gold ×3, Copper ×2, Iron ×2, Silk ×2, Spices ×2, Fish
 
 ## Trade goods
 
@@ -17,6 +17,7 @@ its size, its population, what is built there and what it can raise. This one is
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/iron.png" alt="" width="24"> | [**Iron**](/Tarnholm/ris-wiki/wiki/goods-iron) | 2 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/silk.png" alt="" width="24"> | [**Silk**](/Tarnholm/ris-wiki/wiki/goods-silk) | 2 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/spices.png" alt="" width="24"> | [**Spices**](/Tarnholm/ris-wiki/wiki/goods-spices) | 2 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/fish.png" alt="" width="24"> | [**Fish**](/Tarnholm/ris-wiki/wiki/goods-fish) | 1 |
 
 See the [trade goods reference](/Tarnholm/ris-wiki/wiki/trade-goods) for what each is worth and what it unlocks.
 

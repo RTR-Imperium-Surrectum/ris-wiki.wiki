@@ -4,7 +4,7 @@
 
 The settlement of the region of **[Axoumitis](/Tarnholm/ris-wiki/wiki/regions-Axoumitis)**, held at the campaign start by [Axum](/Tarnholm/ris-wiki/wiki/factions-axum) ([Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian)) — **their capital**.
 
-**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 3,500 · **Buildings:** 10
+**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 3,000 · **Buildings:** 10
 
 ## What is already built
 
@@ -25,12 +25,12 @@ The settlement of the region of **[Axoumitis](/Tarnholm/ris-wiki/wiki/regions-Ax
 
 | | Unit | Raised at | Cost | Upkeep |
 |:-:|---|---|---:|---:|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/kushite_axemen.png" alt="" width="41" height="56"> | [**Kushite Axemen**](/Tarnholm/ris-wiki/wiki/units-kushite_axemen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,587 | 581 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/kushite_axemen.png" alt="" width="41" height="56"> | [**Kushite Axemen**](/Tarnholm/ris-wiki/wiki/units-kushite_axemen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,578 | 578 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/kushite_general.png" alt="" width="41" height="56"> | [**Kushite General's Bodyguard**](/Tarnholm/ris-wiki/wiki/units-kushite_general) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 4,153 | 63 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/kushite_guard_infantry.png" alt="" width="41" height="56"> | [**Kushite Guard Infantry**](/Tarnholm/ris-wiki/wiki/units-kushite_guard_infantry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 2,106 | 771 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/kushite_guard_infantry.png" alt="" width="41" height="56"> | [**Kushite Guard Infantry**](/Tarnholm/ris-wiki/wiki/units-kushite_guard_infantry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 2,095 | 767 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/kushite_heavy_cavalry.png" alt="" width="41" height="56"> | [**Kushite Heavy Cavalry**](/Tarnholm/ris-wiki/wiki/units-kushite_heavy_cavalry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 2,179 | 877 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/kushite_infantry.png" alt="" width="41" height="56"> | [**Kushite Infantry**](/Tarnholm/ris-wiki/wiki/units-kushite_infantry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,828 | 669 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/kushite_javelinmen.png" alt="" width="41" height="56"> | [**Kushite Javelinmen**](/Tarnholm/ris-wiki/wiki/units-kushite_javelinmen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 915 | 335 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/kushite_infantry.png" alt="" width="41" height="56"> | [**Kushite Infantry**](/Tarnholm/ris-wiki/wiki/units-kushite_infantry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,819 | 666 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/kushite_javelinmen.png" alt="" width="41" height="56"> | [**Kushite Javelinmen**](/Tarnholm/ris-wiki/wiki/units-kushite_javelinmen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 815 | 298 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/kushite_light_cavalry.png" alt="" width="41" height="56"> | [**Kushite Light Cavalry**](/Tarnholm/ris-wiki/wiki/units-kushite_light_cavalry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,339 | 539 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/kushite_spearmen.png" alt="" width="41" height="56"> | [**Kushite Spearmen**](/Tarnholm/ris-wiki/wiki/units-kushite_spearmen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,484 | 543 |
 
@@ -44,12 +44,5 @@ The settlement of the region of **[Axoumitis](/Tarnholm/ris-wiki/wiki/regions-Ax
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|
 | <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/large_lithoboloi.png" alt="" width="41" height="56"> | [**Large Lithoboloi**](/Tarnholm/ris-wiki/wiki/units-large_lithoboloi) | [Foundry (Industry)](/Tarnholm/ris-wiki/wiki/buildings-smith) | 3,073 | 1,125 |
-
-## The land around it
-
-Terrain, climate, fertility, water, port, the trade goods placed inside the borders, and the
-recruitment zones and homeland this ground counts as, are all on
-**[Axoumitis](/Tarnholm/ris-wiki/wiki/regions-Axoumitis)** — stated there once, so the two pages
-cannot disagree.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

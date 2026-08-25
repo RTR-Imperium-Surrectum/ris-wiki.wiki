@@ -26,7 +26,7 @@ See the [trade goods reference](/Tarnholm/ris-wiki/wiki/trade-goods) for what ea
 | | |
 |---|---|
 | People | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/iranian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Iranian](/Tarnholm/ris-wiki/wiki/religions-iranian) 85%, <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/greco_bactrian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Greco-Bactrian](/Tarnholm/ris-wiki/wiki/religions-greco_bactrian) 15% |
-| Fertility | [**11** / 14](/Tarnholm/ris-wiki/wiki/tags-fertility#farm-level-11) |
+| Fertility | [**9** / 14](/Tarnholm/ris-wiki/wiki/tags-fertility#farm-level-9) |
 | Terrain | [River valley](/Tarnholm/ris-wiki/wiki/tags-terrain#river-valley) |
 | Climate | [Dry sub tropical](/Tarnholm/ris-wiki/wiki/tags-climate#dry-sub-tropical) |
 | Irrigation | [Irrigation river](/Tarnholm/ris-wiki/wiki/tags-irrigation#irrigation-river) |
@@ -41,7 +41,7 @@ a homeland unlocks, a mineral the mines chain needs.
 | | |
 |---|---|
 | Recruitment zones | [Greek](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#greek), [Sogdian](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#sogdian) |
-| Geography and gating | Upper satrapies, Has mine deposits, Qty tin 1 |
+| Geography and gating | Upper satrapies, Has mine deposits, Qty tin 1, Inland trade centre |
 
 </details>
 

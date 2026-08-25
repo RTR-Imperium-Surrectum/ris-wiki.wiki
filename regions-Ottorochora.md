@@ -24,7 +24,7 @@ See the [trade goods reference](/Tarnholm/ris-wiki/wiki/trade-goods) for what ea
 | | |
 |---|---|
 | People | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/scythian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Scythian](/Tarnholm/ris-wiki/wiki/religions-scythian) 100% |
-| Fertility | [**3** / 14](/Tarnholm/ris-wiki/wiki/tags-fertility#farm-level-3) |
+| Fertility | [**2** / 14](/Tarnholm/ris-wiki/wiki/tags-fertility#farm-level-2) |
 | Terrain | [Desert](/Tarnholm/ris-wiki/wiki/tags-terrain#desert) |
 | Climate | [Arid](/Tarnholm/ris-wiki/wiki/tags-climate#arid) |
 | Irrigation | [Irrigation oasis](/Tarnholm/ris-wiki/wiki/tags-irrigation#irrigation-oasis) |

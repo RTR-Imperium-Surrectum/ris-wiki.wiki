@@ -4,7 +4,7 @@
 
 The settlement of the region of **[Anartia Septentrionalis](/Tarnholm/ris-wiki/wiki/regions-Anartia_Septentrionalis)**, held at the campaign start by [Anartes](/Tarnholm/ris-wiki/wiki/factions-anartes) ([Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)).
 
-**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 4,000 · **Buildings:** 11
+**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 3,900 · **Buildings:** 11
 
 ## What is already built
 
@@ -26,10 +26,10 @@ The settlement of the region of **[Anartia Septentrionalis](/Tarnholm/ris-wiki/w
 
 | | Unit | Raised at | Cost | Upkeep |
 |:-:|---|---|---:|---:|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/celtic_archers.png" alt="" width="41" height="56"> | [**Celtic Archers**](/Tarnholm/ris-wiki/wiki/units-celtic_archers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,213 | 444 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/celtic_archers.png" alt="" width="41" height="56"> | [**Celtic Archers**](/Tarnholm/ris-wiki/wiki/units-celtic_archers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,095 | 401 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/gallic_light_cavalry.png" alt="" width="41" height="56"> | [**Celtic Light Cavalry**](/Tarnholm/ris-wiki/wiki/units-gallic_light_cavalry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,568 | 631 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/celtic_skirmishers.png" alt="" width="41" height="56"> | [**Celtic Skirmishers**](/Tarnholm/ris-wiki/wiki/units-celtic_skirmishers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 918 | 336 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/celtic_slingers.png" alt="" width="41" height="56"> | [**Celtic Slingers**](/Tarnholm/ris-wiki/wiki/units-celtic_slingers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,080 | 395 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/celtic_skirmishers.png" alt="" width="41" height="56"> | [**Celtic Skirmishers**](/Tarnholm/ris-wiki/wiki/units-celtic_skirmishers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 820 | 300 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/celtic_slingers.png" alt="" width="41" height="56"> | [**Celtic Slingers**](/Tarnholm/ris-wiki/wiki/units-celtic_slingers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 916 | 335 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/bellovacian_infantry.png" alt="" width="41" height="56"> | [**Celtic Spearmen**](/Tarnholm/ris-wiki/wiki/units-bellovacian_infantry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,554 | 569 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/celtic_spearmen.png" alt="" width="41" height="56"> | [**Spear Warband**](/Tarnholm/ris-wiki/wiki/units-celtic_spearmen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,491 | 546 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/celtic_swordsmen.png" alt="" width="41" height="56"> | [**Sword Warband**](/Tarnholm/ris-wiki/wiki/units-celtic_swordsmen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,537 | 563 |
@@ -44,12 +44,5 @@ The settlement of the region of **[Anartia Septentrionalis](/Tarnholm/ris-wiki/w
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|
 | <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/large_lithoboloi.png" alt="" width="41" height="56"> | [**Large Lithoboloi**](/Tarnholm/ris-wiki/wiki/units-large_lithoboloi) | [Foundry (Industry)](/Tarnholm/ris-wiki/wiki/buildings-smith) | 3,073 | 1,125 |
-
-## The land around it
-
-Terrain, climate, fertility, water, port, the trade goods placed inside the borders, and the
-recruitment zones and homeland this ground counts as, are all on
-**[Anartia Septentrionalis](/Tarnholm/ris-wiki/wiki/regions-Anartia_Septentrionalis)** — stated there once, so the two pages
-cannot disagree.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

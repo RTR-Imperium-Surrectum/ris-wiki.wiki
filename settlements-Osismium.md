@@ -4,7 +4,7 @@
 
 The settlement of the region of **[Osismia](/Tarnholm/ris-wiki/wiki/regions-Osismia)**, held at the campaign start by [Osismii](/Tarnholm/ris-wiki/wiki/factions-osismii) ([Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)) — **their capital**.
 
-**Size:** [City](/Tarnholm/ris-wiki/wiki/sizes-city) · **Population:** 6,600 · **Buildings:** 12
+**Size:** [City](/Tarnholm/ris-wiki/wiki/sizes-city) · **Population:** 6,900 · **Buildings:** 12
 
 ## What is already built
 
@@ -19,9 +19,9 @@ The settlement of the region of **[Osismia](/Tarnholm/ris-wiki/wiki/regions-Osis
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/barbarian__market.png" alt="" width="32"> | [market](/Tarnholm/ris-wiki/wiki/buildings-market) | [**Local Market**](/Tarnholm/ris-wiki/wiki/buildings-market) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/barbarian__mic_2.png" alt="" width="32"> | [military industrial complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) | [**Basic Armoury**](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/barbarian__shipwright.png" alt="" width="32"> | [port buildings](/Tarnholm/ris-wiki/wiki/buildings-port_buildings) | [**Shipwright**](/Tarnholm/ris-wiki/wiki/buildings-port_buildings) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__textiles_1.png" alt="" width="32"> | [textiles production](/Tarnholm/ris-wiki/wiki/buildings-textiles_production) | [**Weavery (Urban)**](/Tarnholm/ris-wiki/wiki/buildings-textiles_production) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/barbarian__mines.png" alt="" width="32"> | [mines](/Tarnholm/ris-wiki/wiki/buildings-mines) | [**Mines (Industry)**](/Tarnholm/ris-wiki/wiki/buildings-mines) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/barbarian__temple.png" alt="" width="32"> | [temples standard](/Tarnholm/ris-wiki/wiki/buildings-temples_standard) | [**Temple**](/Tarnholm/ris-wiki/wiki/buildings-temples_standard) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/barbarian__mines.png" alt="" width="32"> | [mines](/Tarnholm/ris-wiki/wiki/buildings-mines) | [**Mines (Industry)**](/Tarnholm/ris-wiki/wiki/buildings-mines) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__textiles_1.png" alt="" width="32"> | [textiles production](/Tarnholm/ris-wiki/wiki/buildings-textiles_production) | [**Weavery (Urban)**](/Tarnholm/ris-wiki/wiki/buildings-textiles_production) |
 
 ## What can be recruited here
 
@@ -31,7 +31,7 @@ The settlement of the region of **[Osismia](/Tarnholm/ris-wiki/wiki/regions-Osis
 | | Unit | Raised at | Cost | Upkeep |
 |:-:|---|---|---:|---:|
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/arvernian_ambacti.png" alt="" width="41" height="56"> | [**Ambacti**](/Tarnholm/ris-wiki/wiki/units-arvernian_ambacti) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 2,426 | 888 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/celtic_archers.png" alt="" width="41" height="56"> | [**Celtic Archers**](/Tarnholm/ris-wiki/wiki/units-celtic_archers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,213 | 444 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/celtic_archers.png" alt="" width="41" height="56"> | [**Celtic Archers**](/Tarnholm/ris-wiki/wiki/units-celtic_archers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,095 | 401 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/treverian_noble_cavalry.png" alt="" width="41" height="56"> | [**Celtic Cavalry**](/Tarnholm/ris-wiki/wiki/units-treverian_noble_cavalry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,874 | 754 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/arvernian_champions.png" alt="" width="41" height="56"> | [**Celtic Dismounted General**](/Tarnholm/ris-wiki/wiki/units-arvernian_champions) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 13,082 | 180 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/gallic_royal_bodyguards.png" alt="" width="41" height="56"> | [**Celtic General's Bodyguard**](/Tarnholm/ris-wiki/wiki/units-gallic_royal_bodyguards) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 4,736 | 72 |
@@ -40,8 +40,8 @@ The settlement of the region of **[Osismia](/Tarnholm/ris-wiki/wiki/regions-Osis
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/gallic_light_cavalry.png" alt="" width="41" height="56"> | [**Celtic Light Cavalry**](/Tarnholm/ris-wiki/wiki/units-gallic_light_cavalry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,568 | 631 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/gaesatae.png" alt="" width="41" height="56"> | [**Celtic Naked Warriors**](/Tarnholm/ris-wiki/wiki/units-gaesatae) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,889 | 691 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/arvernian_noble_cavalry.png" alt="" width="41" height="56"> | [**Celtic Noble Cavalry**](/Tarnholm/ris-wiki/wiki/units-arvernian_noble_cavalry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 2,954 | 1,189 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/celtic_skirmishers.png" alt="" width="41" height="56"> | [**Celtic Skirmishers**](/Tarnholm/ris-wiki/wiki/units-celtic_skirmishers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 918 | 336 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/celtic_slingers.png" alt="" width="41" height="56"> | [**Celtic Slingers**](/Tarnholm/ris-wiki/wiki/units-celtic_slingers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,080 | 395 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/celtic_skirmishers.png" alt="" width="41" height="56"> | [**Celtic Skirmishers**](/Tarnholm/ris-wiki/wiki/units-celtic_skirmishers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 820 | 300 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/celtic_slingers.png" alt="" width="41" height="56"> | [**Celtic Slingers**](/Tarnholm/ris-wiki/wiki/units-celtic_slingers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 916 | 335 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/bellovacian_infantry.png" alt="" width="41" height="56"> | [**Celtic Spearmen**](/Tarnholm/ris-wiki/wiki/units-bellovacian_infantry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,554 | 569 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/scordiscian_infantry.png" alt="" width="41" height="56"> | [**Celtic Swordsmen**](/Tarnholm/ris-wiki/wiki/units-scordiscian_infantry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,588 | 581 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/celtic_spearmen.png" alt="" width="41" height="56"> | [**Spear Warband**](/Tarnholm/ris-wiki/wiki/units-celtic_spearmen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,491 | 546 |
@@ -59,12 +59,5 @@ The settlement of the region of **[Osismia](/Tarnholm/ris-wiki/wiki/regions-Osis
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|
 | <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/large_lithoboloi.png" alt="" width="41" height="56"> | [**Large Lithoboloi**](/Tarnholm/ris-wiki/wiki/units-large_lithoboloi) | [Foundry (Industry)](/Tarnholm/ris-wiki/wiki/buildings-smith) | 3,073 | 1,125 |
-
-## The land around it
-
-Terrain, climate, fertility, water, port, the trade goods placed inside the borders, and the
-recruitment zones and homeland this ground counts as, are all on
-**[Osismia](/Tarnholm/ris-wiki/wiki/regions-Osismia)** — stated there once, so the two pages
-cannot disagree.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

@@ -14,11 +14,4 @@ _No faction holds this settlement at the campaign start, so the campaign file re
 
 _Independent regions have no owner, so there is nothing to evaluate._
 
-## The land around it
-
-Terrain, climate, fertility, water, port, the trade goods placed inside the borders, and the
-recruitment zones and homeland this ground counts as, are all on
-**[Ptolemaic Rebels Region](/Tarnholm/ris-wiki/wiki/regions-Ptolemaic_Rebels_Region)** — stated there once, so the two pages
-cannot disagree.
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

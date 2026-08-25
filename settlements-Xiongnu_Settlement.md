@@ -16,11 +16,4 @@ The settlement of the region of **[Xiongnu Region](/Tarnholm/ris-wiki/wiki/regio
 
 _Nothing can be raised here at the campaign start._
 
-## The land around it
-
-Terrain, climate, fertility, water, port, the trade goods placed inside the borders, and the
-recruitment zones and homeland this ground counts as, are all on
-**[Xiongnu Region](/Tarnholm/ris-wiki/wiki/regions-Xiongnu_Region)** — stated there once, so the two pages
-cannot disagree.
-
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

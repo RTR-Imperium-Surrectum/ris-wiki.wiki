@@ -29,7 +29,7 @@ See the [trade goods reference](/Tarnholm/ris-wiki/wiki/trade-goods) for what ea
 | Irrigation | [Irrigation aquifer](/Tarnholm/ris-wiki/wiki/tags-irrigation#irrigation-aquifer) |
 
 <details>
-<summary>Which recruitment zones and homelands this region counts as (2)</summary>
+<summary>Which recruitment zones and homelands this region counts as (3)</summary>
 
 These are the tags the building and recruitment files test on this region. Each one is a
 condition somewhere else — a unit that can only be raised in these provinces, a building level
@@ -38,6 +38,7 @@ a homeland unlocks, a mineral the mines chain needs.
 | | |
 |---|---|
 | Recruitment zones | [Greek](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#greek) |
+| Cultural homeland | [Parnian](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#parnian) |
 | Geography and gating | Upper satrapies, `parthian`, Has mine deposits, Qty gold 1 |
 
 </details>

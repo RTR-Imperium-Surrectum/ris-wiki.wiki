@@ -4,37 +4,39 @@
 
 The settlement of the region of **[Kappadokia](/Tarnholm/ris-wiki/wiki/regions-Kappadokia)**, held at the campaign start by [Cappadocia](/Tarnholm/ris-wiki/wiki/factions-cappadocia) ([Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian)) — **their capital**.
 
-**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 3,000 · **Buildings:** 10
+**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 4,200 · **Buildings:** 12
 
 ## What is already built
 
 | | Building chain | Level |
 |:-:|---|---|
+|  | [capital treasury](/Tarnholm/ris-wiki/wiki/buildings-capital_treasury) | [**Small Treasury**](/Tarnholm/ris-wiki/wiki/buildings-capital_treasury) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/eastern__governors_villa.png" alt="" width="32"> | [core building](/Tarnholm/ris-wiki/wiki/buildings-core_building) | [**Governor's Villa**](/Tarnholm/ris-wiki/wiki/buildings-core_building) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/greek__gov4.png" alt="" width="32"> | [governmentD](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | [**Homeland**](/Tarnholm/ris-wiki/wiki/buildings-governmentd) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__highland_pasturing.png" alt="" width="32"> | [highland pastoralism](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism) | [**Highland Pasturing (Husbandry)**](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/iranian__region_base.png" alt="" width="32"> | [hinterland region](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [**Region Information Scroll**](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/eastern__roads.png" alt="" width="32"> | [hinterland roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads) | [**Roads**](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/eastern__trader.png" alt="" width="32"> | [market](/Tarnholm/ris-wiki/wiki/buildings-market) | [**Local Barter**](/Tarnholm/ris-wiki/wiki/buildings-market) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/iranian__market.png" alt="" width="32"> | [market](/Tarnholm/ris-wiki/wiki/buildings-market) | [**Local Market**](/Tarnholm/ris-wiki/wiki/buildings-market) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/eastern__mic_2.png" alt="" width="32"> | [military industrial complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) | [**Basic Armoury**](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__horse_1.png" alt="" width="32"> | [horse trainer](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer) | [**Horse Trainer (Rural)**](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__highland_pasturing.png" alt="" width="32"> | [highland pastoralism](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism) | [**Highland Pasturing (Husbandry)**](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__stone_1.png" alt="" width="32"> | [stone quarry](/Tarnholm/ris-wiki/wiki/buildings-stone_quarry) | [**Stone Quarry (Industry)**](/Tarnholm/ris-wiki/wiki/buildings-stone_quarry) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/eastern__shrine.png" alt="" width="32"> | [temples standard](/Tarnholm/ris-wiki/wiki/buildings-temples_standard) | [**Shrine**](/Tarnholm/ris-wiki/wiki/buildings-temples_standard) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__hides_1.png" alt="" width="32"> | [hides industry](/Tarnholm/ris-wiki/wiki/buildings-hides_industry) | [**Tannery (Urban)**](/Tarnholm/ris-wiki/wiki/buildings-hides_industry) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__horse_1.png" alt="" width="32"> | [horse trainer](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer) | [**Horse Trainer (Rural)**](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer) |
 
 ## What can be recruited here
 
 | | Unit | Raised at | Cost | Upkeep |
 |:-:|---|---|---:|---:|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/cappadocian_archers.png" alt="" width="41" height="56"> | [**Cappadocian Archers**](/Tarnholm/ris-wiki/wiki/units-cappadocian_archers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,264 | 463 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/cappadocian_archers.png" alt="" width="41" height="56"> | [**Cappadocian Archers**](/Tarnholm/ris-wiki/wiki/units-cappadocian_archers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,142 | 418 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/cappadocian_cavalry.png" alt="" width="41" height="56"> | [**Cappadocian Cavalry**](/Tarnholm/ris-wiki/wiki/units-cappadocian_cavalry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,904 | 767 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/cappadocian_chariots.png" alt="" width="41" height="56"> | [**Cappadocian Chariots**](/Tarnholm/ris-wiki/wiki/units-cappadocian_chariots) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 3,761 | 1,377 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/cappadocian_javelinmen.png" alt="" width="41" height="56"> | [**Cappadocian Javelinmen**](/Tarnholm/ris-wiki/wiki/units-cappadocian_javelinmen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 912 | 334 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/cappadocian_javelinmen.png" alt="" width="41" height="56"> | [**Cappadocian Javelinmen**](/Tarnholm/ris-wiki/wiki/units-cappadocian_javelinmen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 816 | 299 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/cappadocian_levy_spearmen.png" alt="" width="41" height="56"> | [**Cappadocian Levy Spearmen**](/Tarnholm/ris-wiki/wiki/units-cappadocian_levy_spearmen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,482 | 542 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/cappadocian_light_cavalry.png" alt="" width="41" height="56"> | [**Cappadocian Light Cavalry**](/Tarnholm/ris-wiki/wiki/units-cappadocian_light_cavalry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,602 | 645 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/cappadocian_light_infantry.png" alt="" width="41" height="56"> | [**Cappadocian Light Infantry**](/Tarnholm/ris-wiki/wiki/units-cappadocian_light_infantry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,591 | 582 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/cappadocian_royal_infantry_guard.png" alt="" width="41" height="56"> | [**Cappadocian Royal Infantry Guard**](/Tarnholm/ris-wiki/wiki/units-cappadocian_royal_infantry_guard) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 2,140 | 783 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/cappadocian_skirmisher_cavalry.png" alt="" width="41" height="56"> | [**Cappadocian Skirmisher Cavalry**](/Tarnholm/ris-wiki/wiki/units-cappadocian_skirmisher_cavalry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,352 | 544 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/cappadocian_slingers.png" alt="" width="41" height="56"> | [**Cappadocian Slingers**](/Tarnholm/ris-wiki/wiki/units-cappadocian_slingers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,076 | 394 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/cappadocian_slingers.png" alt="" width="41" height="56"> | [**Cappadocian Slingers**](/Tarnholm/ris-wiki/wiki/units-cappadocian_slingers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 913 | 334 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/cappadocian_temple_servants.png" alt="" width="41" height="56"> | [**Cappadocian Temple Servants**](/Tarnholm/ris-wiki/wiki/units-cappadocian_temple_servants) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,398 | 512 |
 
 **4 more units are raised here once something changes** — greyed out below, grouped by what each is waiting on.
@@ -44,8 +46,8 @@ The settlement of the region of **[Kappadokia](/Tarnholm/ris-wiki/wiki/regions-K
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|
 | <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/cappadocian_cataphracts.png" alt="" width="41" height="56"> | [**Cappadocian Cataphracts**](/Tarnholm/ris-wiki/wiki/units-cappadocian_cataphracts) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 3,072 | 1,237 |
-| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/cappadocian_general.png" alt="" width="41" height="56"> | [**Cappadocian General**](/Tarnholm/ris-wiki/wiki/units-cappadocian_general) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 4,440 | 67 |
-| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/cappadocian_general_late.png" alt="" width="41" height="56"> | [**Cappadocian General (Late)**](/Tarnholm/ris-wiki/wiki/units-cappadocian_general_late) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 5,424 | 82 |
+| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/cappadocian_general.png" alt="" width="41" height="56"> | [**Cappadocian General's Bodyguard**](/Tarnholm/ris-wiki/wiki/units-cappadocian_general) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 4,440 | 67 |
+| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/cappadocian_general_late.png" alt="" width="41" height="56"> | [**Cappadocian General's Bodyguard (Late)**](/Tarnholm/ris-wiki/wiki/units-cappadocian_general_late) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 5,424 | 82 |
 | <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/cappadocian_noble_cavalry.png" alt="" width="41" height="56"> | [**Cappadocian Noble Cavalry**](/Tarnholm/ris-wiki/wiki/units-cappadocian_noble_cavalry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 2,796 | 1,126 |
 
 **3 more units once the building is up** — greyed out, with what each needs.
@@ -58,12 +60,5 @@ The settlement of the region of **[Kappadokia](/Tarnholm/ris-wiki/wiki/regions-K
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|
 | <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/large_lithoboloi.png" alt="" width="41" height="56"> | [**Large Lithoboloi**](/Tarnholm/ris-wiki/wiki/units-large_lithoboloi) | [Foundry (Industry)](/Tarnholm/ris-wiki/wiki/buildings-smith) | 3,073 | 1,125 |
-
-## The land around it
-
-Terrain, climate, fertility, water, port, the trade goods placed inside the borders, and the
-recruitment zones and homeland this ground counts as, are all on
-**[Kappadokia](/Tarnholm/ris-wiki/wiki/regions-Kappadokia)** — stated there once, so the two pages
-cannot disagree.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

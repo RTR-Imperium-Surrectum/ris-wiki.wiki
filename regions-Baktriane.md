@@ -25,7 +25,7 @@ See the [trade goods reference](/Tarnholm/ris-wiki/wiki/trade-goods) for what ea
 | | |
 |---|---|
 | People | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/iranian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Iranian](/Tarnholm/ris-wiki/wiki/religions-iranian) 60%, <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/greco_bactrian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Greco-Bactrian](/Tarnholm/ris-wiki/wiki/religions-greco_bactrian) 40% |
-| Fertility | [**11** / 14](/Tarnholm/ris-wiki/wiki/tags-fertility#farm-level-11) |
+| Fertility | [**9** / 14](/Tarnholm/ris-wiki/wiki/tags-fertility#farm-level-9) |
 | Terrain | [Floodplains delta](/Tarnholm/ris-wiki/wiki/tags-terrain#floodplains-delta) |
 | Climate | [Cold semi arid](/Tarnholm/ris-wiki/wiki/tags-climate#cold-semi-arid) |
 | Irrigation | [Irrigation river](/Tarnholm/ris-wiki/wiki/tags-irrigation#irrigation-river) |
@@ -40,7 +40,7 @@ a homeland unlocks, a mineral the mines chain needs.
 | | |
 |---|---|
 | Recruitment zones | [Greco bactrian](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#greco-bactrian), [Greek](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#greek) |
-| Geography and gating | Merc center no port, Upper satrapies |
+| Geography and gating | Merc center no port, Upper satrapies, Inland trade centre |
 
 </details>
 

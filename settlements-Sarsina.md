@@ -4,7 +4,7 @@
 
 The settlement of the region of **[Sassinia](/Tarnholm/ris-wiki/wiki/regions-Sassinia)**, held at the campaign start by [Sarsinates](/Tarnholm/ris-wiki/wiki/factions-sarsinates) ([Roman](/Tarnholm/ris-wiki/wiki/cultures-roman)) — **their capital**.
 
-**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 2,800 · **Buildings:** 12
+**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 3,200 · **Buildings:** 12
 
 ## What is already built
 
@@ -20,20 +20,20 @@ The settlement of the region of **[Sassinia](/Tarnholm/ris-wiki/wiki/regions-Sas
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__mic_2.png" alt="" width="32"> | [military industrial complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) | [**Basic Armoury**](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__port.png" alt="" width="32"> | [port buildings](/Tarnholm/ris-wiki/wiki/buildings-port_buildings) | [**Trade Port**](/Tarnholm/ris-wiki/wiki/buildings-port_buildings) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__shifting_cultivation_fields.png" alt="" width="32"> | [shifting cultivation](/Tarnholm/ris-wiki/wiki/buildings-shifting_cultivation) | [**Slash and Burn (Crops)**](/Tarnholm/ris-wiki/wiki/buildings-shifting_cultivation) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__loggers.png" alt="" width="32"> | [timber industry](/Tarnholm/ris-wiki/wiki/buildings-timber_industry) | [**Lumber Camp (Rural)**](/Tarnholm/ris-wiki/wiki/buildings-timber_industry) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__shrine.png" alt="" width="32"> | [temples standard](/Tarnholm/ris-wiki/wiki/buildings-temples_standard) | [**Shrine**](/Tarnholm/ris-wiki/wiki/buildings-temples_standard) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__loggers.png" alt="" width="32"> | [timber industry](/Tarnholm/ris-wiki/wiki/buildings-timber_industry) | [**Lumber Camp (Rural)**](/Tarnholm/ris-wiki/wiki/buildings-timber_industry) |
 
 ## What can be recruited here
 
 | | Unit | Raised at | Cost | Upkeep |
 |:-:|---|---|---:|---:|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/umbrian_general.png" alt="" width="41" height="56"> | [**Umbrian General**](/Tarnholm/ris-wiki/wiki/units-umbrian_general) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 4,683 | 71 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/umbrian_general.png" alt="" width="41" height="56"> | [**Umbrian General's Bodyguard**](/Tarnholm/ris-wiki/wiki/units-umbrian_general) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 4,683 | 71 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/umbrian_heavy_cavalry.png" alt="" width="41" height="56"> | [**Umbrian Heavy Cavalry**](/Tarnholm/ris-wiki/wiki/units-umbrian_heavy_cavalry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 2,458 | 990 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/umbrian_heavy_spearmen.png" alt="" width="41" height="56"> | [**Umbrian Heavy Spearmen**](/Tarnholm/ris-wiki/wiki/units-umbrian_heavy_spearmen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,530 | 560 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/umbrian_hoplites.png" alt="" width="41" height="56"> | [**Umbrian Hoplites**](/Tarnholm/ris-wiki/wiki/units-umbrian_hoplites) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,787 | 654 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/umbrian_light_cavalry.png" alt="" width="41" height="56"> | [**Umbrian Light Cavalry**](/Tarnholm/ris-wiki/wiki/units-umbrian_light_cavalry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,329 | 535 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/umbrian_light_cavalry.png" alt="" width="41" height="56"> | [**Umbrian Light Cavalry**](/Tarnholm/ris-wiki/wiki/units-umbrian_light_cavalry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,456 | 586 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/umbrian_light_spearmen.png" alt="" width="41" height="56"> | [**Umbrian Light Spearmen**](/Tarnholm/ris-wiki/wiki/units-umbrian_light_spearmen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,389 | 508 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/umbrian_skirmishers.png" alt="" width="41" height="56"> | [**Umbrian Skirmishers**](/Tarnholm/ris-wiki/wiki/units-umbrian_skirmishers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 818 | 299 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/umbrian_skirmishers.png" alt="" width="41" height="56"> | [**Umbrian Skirmishers**](/Tarnholm/ris-wiki/wiki/units-umbrian_skirmishers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 731 | 268 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/umbrian_swordsmen.png" alt="" width="41" height="56"> | [**Umbrian Swordsmen**](/Tarnholm/ris-wiki/wiki/units-umbrian_swordsmen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,474 | 539 |
 
 **3 more units once the building is up** — greyed out, with what each needs.
@@ -46,12 +46,5 @@ The settlement of the region of **[Sassinia](/Tarnholm/ris-wiki/wiki/regions-Sas
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|
 | <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/large_lithoboloi.png" alt="" width="41" height="56"> | [**Large Lithoboloi**](/Tarnholm/ris-wiki/wiki/units-large_lithoboloi) | [Foundry (Industry)](/Tarnholm/ris-wiki/wiki/buildings-smith) | 3,073 | 1,125 |
-
-## The land around it
-
-Terrain, climate, fertility, water, port, the trade goods placed inside the borders, and the
-recruitment zones and homeland this ground counts as, are all on
-**[Sassinia](/Tarnholm/ris-wiki/wiki/regions-Sassinia)** — stated there once, so the two pages
-cannot disagree.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

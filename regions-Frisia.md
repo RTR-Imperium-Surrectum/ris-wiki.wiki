@@ -2,10 +2,10 @@
 
 [← all regions](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-**Its settlement is [Frisium](/Tarnholm/ris-wiki/wiki/settlements-Frisium)**, held at the campaign start by [Frisii](/Tarnholm/ris-wiki/wiki/factions-frisii) ([Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)) — **their capital**. That page has the town —
+**Its settlement is [Frisium](/Tarnholm/ris-wiki/wiki/settlements-Frisium)**, held at the campaign start by [Frisii](/Tarnholm/ris-wiki/wiki/factions-frisii) ([Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic)) — **their capital**. That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
-**People:** [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) 65%, [Germanic](/Tarnholm/ris-wiki/wiki/religions-germanic) 35% · **Trade goods:** Horses ×2, Livestock ×2, Fish
+**People:** [Germanic](/Tarnholm/ris-wiki/wiki/religions-germanic) 65%, [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) 35% · **Trade goods:** Horses ×2, Livestock ×2, Fish
 
 ## Trade goods
 
@@ -21,8 +21,8 @@ See the [trade goods reference](/Tarnholm/ris-wiki/wiki/trade-goods) for what ea
 
 | | |
 |---|---|
-| People | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) 65%, <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/germanic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Germanic](/Tarnholm/ris-wiki/wiki/religions-germanic) 35% |
-| Fertility | [**4** / 14](/Tarnholm/ris-wiki/wiki/tags-fertility#farm-level-4) |
+| People | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/germanic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Germanic](/Tarnholm/ris-wiki/wiki/religions-germanic) 65%, <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) 35% |
+| Fertility | [**3** / 14](/Tarnholm/ris-wiki/wiki/tags-fertility#farm-level-3) |
 | Terrain | [Wetlands](/Tarnholm/ris-wiki/wiki/tags-terrain#wetlands) |
 | Climate | [Oceanic](/Tarnholm/ris-wiki/wiki/tags-climate#oceanic) |
 | Irrigation | [Irrigation lake](/Tarnholm/ris-wiki/wiki/tags-irrigation#irrigation-lake) |
@@ -38,7 +38,7 @@ a homeland unlocks, a mineral the mines chain needs.
 
 | | |
 |---|---|
-| Recruitment zones | [Belgic](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#belgic), [Gallic](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#gallic), [Germanic](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#germanic), [Germanica early](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#germanica-early) |
+| Recruitment zones | [Germanic](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#germanic), [Germanica early](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#germanica-early) |
 | Cultural homeland | [Frisian](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#frisian) |
 
 </details>

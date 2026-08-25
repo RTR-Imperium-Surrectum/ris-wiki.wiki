@@ -24,7 +24,7 @@ See the [trade goods reference](/Tarnholm/ris-wiki/wiki/trade-goods) for what ea
 | | |
 |---|---|
 | People | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/italic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Italic](/Tarnholm/ris-wiki/wiki/religions-italic) 100% |
-| Fertility | [**11** / 14](/Tarnholm/ris-wiki/wiki/tags-fertility#farm-level-11) |
+| Fertility | [**9** / 14](/Tarnholm/ris-wiki/wiki/tags-fertility#farm-level-9) |
 | Terrain | [River valley](/Tarnholm/ris-wiki/wiki/tags-terrain#river-valley) |
 | Climate | [Mediterranean](/Tarnholm/ris-wiki/wiki/tags-climate#mediterranean) |
 | Irrigation | [Irrigation river](/Tarnholm/ris-wiki/wiki/tags-irrigation#irrigation-river) |
@@ -41,7 +41,7 @@ a homeland unlocks, a mineral the mines chain needs.
 |---|---|
 | Recruitment zones | [Etruscan](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#etruscan), [Gallica early](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#gallica-early) |
 | Specialty recruitment | [Camillan](/Tarnholm/ris-wiki/wiki/tags-specialty-recruitment#camillan) |
-| Geography and gating | `italy`, N italy, Has mine deposits, Qty copper 2, Qty iron 1 |
+| Geography and gating | `italy`, N italy, Has mine deposits, Qty copper 2, Qty iron 1, Inland trade centre |
 
 </details>
 

@@ -23,7 +23,7 @@ See the [trade goods reference](/Tarnholm/ris-wiki/wiki/trade-goods) for what ea
 | | |
 |---|---|
 | People | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/scythian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Scythian](/Tarnholm/ris-wiki/wiki/religions-scythian) 100% |
-| Fertility | [**3** / 14](/Tarnholm/ris-wiki/wiki/tags-fertility#farm-level-3) |
+| Fertility | [**2** / 14](/Tarnholm/ris-wiki/wiki/tags-fertility#farm-level-2) |
 | Terrain | [Desert](/Tarnholm/ris-wiki/wiki/tags-terrain#desert) |
 | Climate | [Arid](/Tarnholm/ris-wiki/wiki/tags-climate#arid) |
 | Irrigation | [Irrigation river](/Tarnholm/ris-wiki/wiki/tags-irrigation#irrigation-river) |
@@ -39,7 +39,7 @@ a homeland unlocks, a mineral the mines chain needs.
 |---|---|
 | Recruitment zones | [Yuezhi](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#yuezhi), [Scythian](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#scythian) |
 | Cultural homeland | [Kuchean](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#kuchean) |
-| Geography and gating | Has mine deposits, Qty lead 1 |
+| Geography and gating | Has mine deposits, Qty lead 1, Inland trade centre |
 
 </details>
 

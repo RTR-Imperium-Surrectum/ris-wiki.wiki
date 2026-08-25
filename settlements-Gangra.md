@@ -4,7 +4,7 @@
 
 The settlement of the region of **[Paphlagonia](/Tarnholm/ris-wiki/wiki/regions-Paphlagonia)**, held at the campaign start by [Paphlagonia](/Tarnholm/ris-wiki/wiki/factions-paphlagonia) ([Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian)) — **their capital**.
 
-**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 2,000 · **Buildings:** 9
+**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 3,200 · **Buildings:** 9
 
 ## What is already built
 
@@ -14,9 +14,9 @@ The settlement of the region of **[Paphlagonia](/Tarnholm/ris-wiki/wiki/regions-
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__wooden_pallisade.png" alt="" width="32"> | [defenses](/Tarnholm/ris-wiki/wiki/buildings-defenses) | [**Wooden Palisade**](/Tarnholm/ris-wiki/wiki/buildings-defenses) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/greek__gov4.png" alt="" width="32"> | [governmentD](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | [**Homeland**](/Tarnholm/ris-wiki/wiki/buildings-governmentd) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__cisterns.png" alt="" width="32"> | [health](/Tarnholm/ris-wiki/wiki/buildings-health) | [**Cisterns (Sanitation)**](/Tarnholm/ris-wiki/wiki/buildings-health) |
+|  | [highland pastoralism](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism) | [**Slope Pasturing (Husbandry)**](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/anatolian__region_base.png" alt="" width="32"> | [hinterland region](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [**Region Information Scroll**](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/greek__roads.png" alt="" width="32"> | [hinterland roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads) | [**Roads**](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/greek__trader.png" alt="" width="32"> | [market](/Tarnholm/ris-wiki/wiki/buildings-market) | [**Local Barter**](/Tarnholm/ris-wiki/wiki/buildings-market) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/greek__mic_2.png" alt="" width="32"> | [military industrial complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) | [**Basic Armoury**](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__shrine.png" alt="" width="32"> | [temples standard](/Tarnholm/ris-wiki/wiki/buildings-temples_standard) | [**Shrine**](/Tarnholm/ris-wiki/wiki/buildings-temples_standard) |
 
@@ -26,12 +26,12 @@ The settlement of the region of **[Paphlagonia](/Tarnholm/ris-wiki/wiki/regions-
 |:-:|---|---|---:|---:|
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/masdyenian_infantry.png" alt="" width="41" height="56"> | [**Masdyenian Infantry**](/Tarnholm/ris-wiki/wiki/units-masdyenian_infantry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,888 | 691 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/paphlagonian_general.png" alt="" width="41" height="56"> | [**Paphlagonian General's Bodyguard**](/Tarnholm/ris-wiki/wiki/units-paphlagonian_general) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 3,300 | 50 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/paphlagonian_javelinmen.png" alt="" width="41" height="56"> | [**Paphlagonian Javelinmen**](/Tarnholm/ris-wiki/wiki/units-paphlagonian_javelinmen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 912 | 334 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/paphlagonian_javelinmen.png" alt="" width="41" height="56"> | [**Paphlagonian Javelinmen**](/Tarnholm/ris-wiki/wiki/units-paphlagonian_javelinmen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 816 | 299 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/paphlagonian_levy_spearmen.png" alt="" width="41" height="56"> | [**Paphlagonian Levy Spearmen**](/Tarnholm/ris-wiki/wiki/units-paphlagonian_levy_spearmen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,482 | 542 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/paphlagonian_light_cavalry.png" alt="" width="41" height="56"> | [**Paphlagonian Light Cavalry**](/Tarnholm/ris-wiki/wiki/units-paphlagonian_light_cavalry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,602 | 645 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/paphlagonian_light_infantry.png" alt="" width="41" height="56"> | [**Paphlagonian Light Infantry**](/Tarnholm/ris-wiki/wiki/units-paphlagonian_light_infantry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,307 | 478 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/paphlagonian_cavalry.png" alt="" width="41" height="56"> | [**Paphlagonian Skirmisher Cavalry**](/Tarnholm/ris-wiki/wiki/units-paphlagonian_cavalry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,650 | 664 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/paphlagonian_slingers.png" alt="" width="41" height="56"> | [**Paphlagonian Slingers**](/Tarnholm/ris-wiki/wiki/units-paphlagonian_slingers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,076 | 394 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/paphlagonian_light_infantry.png" alt="" width="41" height="56"> | [**Paphlagonian Light Infantry**](/Tarnholm/ris-wiki/wiki/units-paphlagonian_light_infantry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,185 | 434 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/paphlagonian_cavalry.png" alt="" width="41" height="56"> | [**Paphlagonian Skirmisher Cavalry**](/Tarnholm/ris-wiki/wiki/units-paphlagonian_cavalry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,792 | 721 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/paphlagonian_slingers.png" alt="" width="41" height="56"> | [**Paphlagonian Slingers**](/Tarnholm/ris-wiki/wiki/units-paphlagonian_slingers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 913 | 334 |
 
 **3 more units once the building is up** — greyed out, with what each needs.
 
@@ -43,12 +43,5 @@ The settlement of the region of **[Paphlagonia](/Tarnholm/ris-wiki/wiki/regions-
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|
 | <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/large_lithoboloi.png" alt="" width="41" height="56"> | [**Large Lithoboloi**](/Tarnholm/ris-wiki/wiki/units-large_lithoboloi) | [Foundry (Industry)](/Tarnholm/ris-wiki/wiki/buildings-smith) | 3,073 | 1,125 |
-
-## The land around it
-
-Terrain, climate, fertility, water, port, the trade goods placed inside the borders, and the
-recruitment zones and homeland this ground counts as, are all on
-**[Paphlagonia](/Tarnholm/ris-wiki/wiki/regions-Paphlagonia)** — stated there once, so the two pages
-cannot disagree.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

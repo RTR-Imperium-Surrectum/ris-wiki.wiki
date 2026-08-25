@@ -4,7 +4,7 @@
 
 The settlement of the region of **[Iberia](/Tarnholm/ris-wiki/wiki/regions-Iberia)**, held at the campaign start by [Iberians](/Tarnholm/ris-wiki/wiki/factions-iberians) ([Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern)) — **their capital**.
 
-**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 2,100 · **Buildings:** 10
+**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 2,600 · **Buildings:** 10
 
 ## What is already built
 
@@ -14,7 +14,7 @@ The settlement of the region of **[Iberia](/Tarnholm/ris-wiki/wiki/regions-Iberi
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/eastern__wooden_pallisade.png" alt="" width="32"> | [defenses](/Tarnholm/ris-wiki/wiki/buildings-defenses) | [**Wooden Palisade**](/Tarnholm/ris-wiki/wiki/buildings-defenses) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__gov4.png" alt="" width="32"> | [governmentD](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | [**Homeland**](/Tarnholm/ris-wiki/wiki/buildings-governmentd) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__cisterns.png" alt="" width="32"> | [health](/Tarnholm/ris-wiki/wiki/buildings-health) | [**Cisterns (Sanitation)**](/Tarnholm/ris-wiki/wiki/buildings-health) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__slope_herding.png" alt="" width="32"> | [highland pastoralism](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism) | [**Slope Pasturing (Husbandry)**](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism) |
+|  | [highland pastoralism](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism) | [**Highland Pasturing (Husbandry)**](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/eastern__region_base.png" alt="" width="32"> | [hinterland region](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [**Region Information Scroll**](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/eastern__roads.png" alt="" width="32"> | [hinterland roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads) | [**Roads**](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/eastern__trader.png" alt="" width="32"> | [market](/Tarnholm/ris-wiki/wiki/buildings-market) | [**Local Barter**](/Tarnholm/ris-wiki/wiki/buildings-market) |
@@ -28,20 +28,20 @@ The settlement of the region of **[Iberia](/Tarnholm/ris-wiki/wiki/regions-Iberi
 
 | | Unit | Raised at | Cost | Upkeep |
 |:-:|---|---|---:|---:|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/armenian_cataphract_archers.png" alt="" width="41" height="56"> | [**Armenian Cataphract Archers**](/Tarnholm/ris-wiki/wiki/units-armenian_cataphract_archers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 2,814 | 1,133 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/armenian_cavalry.png" alt="" width="41" height="56"> | [**Armenian Cavalry**](/Tarnholm/ris-wiki/wiki/units-armenian_cavalry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,963 | 790 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/armenian_heavy_cataphracts.png" alt="" width="41" height="56"> | [**Armenian Heavy Cataphracts**](/Tarnholm/ris-wiki/wiki/units-armenian_heavy_cataphracts) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 3,182 | 1,281 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/armenian_heavy_spearmen.png" alt="" width="41" height="56"> | [**Armenian Heavy Spearmen**](/Tarnholm/ris-wiki/wiki/units-armenian_heavy_spearmen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 2,387 | 874 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/armenian_cataphract_archers.png" alt="" width="41" height="56"> | [**Armenian Cataphract Archers**](/Tarnholm/ris-wiki/wiki/units-armenian_cataphract_archers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 2,861 | 1,152 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/armenian_cavalry.png" alt="" width="41" height="56"> | [**Armenian Cavalry**](/Tarnholm/ris-wiki/wiki/units-armenian_cavalry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,956 | 787 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/armenian_heavy_cataphracts.png" alt="" width="41" height="56"> | [**Armenian Heavy Cataphracts**](/Tarnholm/ris-wiki/wiki/units-armenian_heavy_cataphracts) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 3,204 | 1,290 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/armenian_heavy_spearmen.png" alt="" width="41" height="56"> | [**Armenian Heavy Spearmen**](/Tarnholm/ris-wiki/wiki/units-armenian_heavy_spearmen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 2,369 | 867 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/armenian_hoplites.png" alt="" width="41" height="56"> | [**Armenian Hoplites**](/Tarnholm/ris-wiki/wiki/units-armenian_hoplites) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,687 | 617 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/armenian_horse_archers.png" alt="" width="41" height="56"> | [**Armenian Horse Archers**](/Tarnholm/ris-wiki/wiki/units-armenian_horse_archers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,586 | 639 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/armenian_noble_archers.png" alt="" width="41" height="56"> | [**Armenian Noble Archers**](/Tarnholm/ris-wiki/wiki/units-armenian_noble_archers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,978 | 724 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/armenian_royal_bodyguards.png" alt="" width="41" height="56"> | [**Armenian Royal Bodyguards**](/Tarnholm/ris-wiki/wiki/units-armenian_royal_bodyguards) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 4,651 | 70 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/armenian_thureophoroi.png" alt="" width="41" height="56"> | [**Armenian Thureophoroi**](/Tarnholm/ris-wiki/wiki/units-armenian_thureophoroi) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,815 | 664 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/persian_foot_archers.png" alt="" width="41" height="56"> | [**Asian Archers**](/Tarnholm/ris-wiki/wiki/units-persian_foot_archers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,275 | 467 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/armenian_horse_archers.png" alt="" width="41" height="56"> | [**Armenian Horse Archers**](/Tarnholm/ris-wiki/wiki/units-armenian_horse_archers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,590 | 640 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/armenian_noble_archers.png" alt="" width="41" height="56"> | [**Armenian Noble Archers**](/Tarnholm/ris-wiki/wiki/units-armenian_noble_archers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,781 | 652 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/armenian_royal_bodyguards.png" alt="" width="41" height="56"> | [**Armenian Royal Bodyguards**](/Tarnholm/ris-wiki/wiki/units-armenian_royal_bodyguards) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 4,689 | 71 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/armenian_thureophoroi.png" alt="" width="41" height="56"> | [**Armenian Thureophoroi**](/Tarnholm/ris-wiki/wiki/units-armenian_thureophoroi) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,800 | 659 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/persian_foot_archers.png" alt="" width="41" height="56"> | [**Asian Archers**](/Tarnholm/ris-wiki/wiki/units-persian_foot_archers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,151 | 421 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/asian_light_spearmen.png" alt="" width="41" height="56"> | [**Asian Light Spearmen**](/Tarnholm/ris-wiki/wiki/units-asian_light_spearmen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,478 | 541 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/asian_skirmishers.png" alt="" width="41" height="56"> | [**Asian Skirmishers**](/Tarnholm/ris-wiki/wiki/units-asian_skirmishers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 905 | 331 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/asian_slingers.png" alt="" width="41" height="56"> | [**Asian Slingers**](/Tarnholm/ris-wiki/wiki/units-asian_slingers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,078 | 395 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/caucasian_hillmen.png" alt="" width="41" height="56"> | [**Caucasian Hillmen**](/Tarnholm/ris-wiki/wiki/units-caucasian_hillmen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,491 | 546 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/asian_skirmishers.png" alt="" width="41" height="56"> | [**Asian Skirmishers**](/Tarnholm/ris-wiki/wiki/units-asian_skirmishers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 809 | 296 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/asian_slingers.png" alt="" width="41" height="56"> | [**Asian Slingers**](/Tarnholm/ris-wiki/wiki/units-asian_slingers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 916 | 335 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/caucasian_hillmen.png" alt="" width="41" height="56"> | [**Caucasian Hillmen**](/Tarnholm/ris-wiki/wiki/units-caucasian_hillmen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,484 | 543 |
 
 </details>
 
@@ -55,12 +55,5 @@ The settlement of the region of **[Iberia](/Tarnholm/ris-wiki/wiki/regions-Iberi
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|
 | <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/large_lithoboloi.png" alt="" width="41" height="56"> | [**Large Lithoboloi**](/Tarnholm/ris-wiki/wiki/units-large_lithoboloi) | [Foundry (Industry)](/Tarnholm/ris-wiki/wiki/buildings-smith) | 3,073 | 1,125 |
-
-## The land around it
-
-Terrain, climate, fertility, water, port, the trade goods placed inside the borders, and the
-recruitment zones and homeland this ground counts as, are all on
-**[Iberia](/Tarnholm/ris-wiki/wiki/regions-Iberia)** — stated there once, so the two pages
-cannot disagree.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

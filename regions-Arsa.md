@@ -43,7 +43,7 @@ a homeland unlocks, a mineral the mines chain needs.
 |---|---|
 | Recruitment zones | [Indian](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#indian) |
 | Cultural homeland | [Indian](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#indian) |
-| Geography and gating | Has mine deposits, Qty gold 2, Qty iron 1 |
+| Geography and gating | Has mine deposits, Qty gold 2, Qty iron 1, Inland trade centre |
 
 </details>
 

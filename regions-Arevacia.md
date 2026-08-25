@@ -41,7 +41,7 @@ a homeland unlocks, a mineral the mines chain needs.
 |---|---|
 | Recruitment zones | [Iberian](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#iberian), [Hispana early](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#hispana-early) |
 | Cultural homeland | [Arevacian](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#arevacian) |
-| Geography and gating | Has mine deposits, Qty iron 2 |
+| Geography and gating | Has mine deposits, Qty iron 2, Inland trade centre |
 
 </details>
 
