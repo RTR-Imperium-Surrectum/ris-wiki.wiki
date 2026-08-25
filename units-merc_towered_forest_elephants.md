@@ -1,0 +1,66 @@
+# Mercenary Towered Forest Elephants
+
+[← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+
+<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_towered_forest_elephants_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_towered_forest_elephants.png" alt="Mercenary Towered Forest Elephants unit card" width="164" align="right"></a>
+
+> **Mercenary.** Hired from a regional pool, not recruited from a building. The mod already names it as one.
+
+**Class:** heavy · **Category:** cavalry
+
+## Stats
+
+| | | Rank in roster |
+|---|---:|---|
+| Attack | 6 | `█·········` 5% |
+| Charge bonus | 8 | `███·······` 31% |
+| Weapon | none | |
+| Armour | 10 | `██████····` 55% |
+| Defence skill | 13 | `█·········` 14% |
+| Shield | 0 | `█·········` 0% |
+| Morale | 12 | `██████····` 58% |
+| Discipline | normal | |
+| Training | untrained | |
+| Recruitment cost | 6,810 dn | `██████████` 99% |
+| Upkeep per turn | 1,662 dn | `██████████` 99% |
+| Turns to recruit | 3 |  |
+
+
+**In battle:** Frighten nearby enemy infantry · Animals may run amok
+
+<details>
+<summary>The full attribute list, as the unit file writes it (5)</summary>
+
+`sea_faring`, `frighten_foot`, `frighten_mounted`, `can_run_amok`, `mercenary_unit`
+
+The names above are the game's own wording for these flags. A flag the mod's text never
+puts into words is left as the file writes it rather than given a meaning it never states.
+
+</details>
+
+## Where to hire it
+
+This unit is defined as a mercenary but **no mercenary pool anywhere on the map offers
+it**, so there is nowhere on the campaign map to hire it as the mod ships today. It is reachable only through the building route below.
+
+## Who can recruit it
+
+A core roster unit for 2 factions, each able to raise it anywhere they hold the right building:
+
+[Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) · [Ptolemaic Rebels](/Tarnholm/ris-wiki/wiki/factions-non-playable) _(not playable)_
+
+<details>
+<summary>Exactly what a settlement must have, route by route (3)</summary>
+
+| Building | Also requires |
+|---|---|
+| Indirect Rule | Tier 2 Military Industrial Complex · Elephants · Tier 1 Colony |
+| Direct Rule | Tier 2 Military Industrial Complex · Elephants · Tier 1 Colony |
+| Homeland | Tier 2 Military Industrial Complex · Elephants |
+
+</details>
+
+## Description
+
+Elephants are a terrifying spectacle to opposing troops, well able to smash battle lines and toss men aside like dogs.
+

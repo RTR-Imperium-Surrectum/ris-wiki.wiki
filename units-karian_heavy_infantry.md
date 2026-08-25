@@ -1,0 +1,76 @@
+# Karian Heavy Infantry
+
+[← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+
+<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/karian_heavy_infantry_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/karian_heavy_infantry.png" alt="Karian Heavy Infantry unit card" width="164" align="right"></a>
+
+**Class:** heavy · **Category:** infantry
+
+## Stats
+
+| | | Rank in roster |
+|---|---:|---|
+| Attack | 12 | `█████·····` 54% |
+| Charge bonus | 16 | `███████···` 69% |
+| Weapon | sword | |
+| Armour | 10 | `██████····` 55% |
+| Defence skill | 23 | `███████···` 67% |
+| Shield | 7 | `█████████·` 92% |
+| Morale | 14 | `████████··` 80% |
+| Discipline | normal | |
+| Training | highly_trained | |
+| Recruitment cost | 2,117 dn | `██████····` 55% |
+| Upkeep per turn | 775 dn | `████████··` 76% |
+| Turns to recruit | 4 |  |
+
+
+**In battle:** Can sap · Very good stamina
+
+<details>
+<summary>The full attribute list, as the unit file writes it (4)</summary>
+
+`sea_faring`, `hide_forest`, `can_sap`, `very_hardy`
+
+The names above are the game's own wording for these flags. A flag the mod's text never
+puts into words is left as the file writes it rather than given a meaning it never states.
+
+</details>
+
+## Who can recruit it
+
+A core roster unit for one faction, which can raise it anywhere it holds the right building:
+
+[Chrysaorian League](/Tarnholm/ris-wiki/wiki/factions-chrysaoria)
+
+Any faction holding one of the provinces below can field it.
+
+<details>
+<summary>Exactly what a settlement must have, route by route (4)</summary>
+
+| Building | Also requires |
+|---|---|
+| Region Information Scroll | Tier 3 Military Industrial Complex · Karian area of recruitment · Any Government \| Tier 2 Colony not built |
+| Direct Rule | Tier 3 Military Industrial Complex · Tier 2 Colony |
+| Homeland | Tier 2 Military Industrial Complex |
+| Region Information Scroll | Tier 2 Military Industrial Complex · Karian area of recruitment · Dependency only \| Tier 1 Colony not built |
+
+</details>
+
+### Areas of recruitment
+
+| Zone | Provinces |
+|---|---:|
+| [Karian](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#karian) | 6 |
+
+## Description
+
+The region of Karia, famous for its Mausoleum and the city to which it belongs (Halikarnassos), is home to strong and hardy troops. These men are protected by large Aspis shields, Linothorakes, crested Phrygian and Chalcidian helmets, as well as iron greaves, while they are armed with drepana and daggers. Able to hold the line even against phalangites (though not for too long), or punch through one with a swift strike, these troops are a gift to whatever empire rules over the lands of the great Mausolos, and a poison to whomever wishes to conquer it for themselves.
+
+### Historical background
+
+The first mercenary known from history was a Karian. Herodotos relates how the pharaoh Psammetichus I (r. 664-610 BC) hired Karian and Ionian Mercenaries towards the end of his reign, the first such act ever recorded (Hdt. II, 152-154). Karians seem to have been used as mercenaries in Egypt or elsewhere even earlier, as the poet Archilochos (680-645 BC) said "I shall be called a mercenary, like a Karian" (F40). This first use of a word meaning "paid soldiers" shows that even in his time the inhabitants of South Western Anatolia had already gained a certain reputation, and in fact further search shows that Karian mercenaries in Judaean service might be mentioned in the Bible (2 Kings 11.4: they are called Karites here). Pharaoh Amasis (r. 570-526 BC) moved the mercenaries to Memphis, where the Karians built their own neighbourhood in the North West of the city, the Karikon (PSI V, 488). They also retained their own cults and customs, though in the eyes of the Egyptians there were no differences between Ionians and Greeks (cf. Stele of Amasis). They probably saw both as Barbarians – after all, some Karians left graffiti on the walls of Abu Simbel!
+
+Karians continued to migrate to Egypt for pay and land (see e.g. Polyb. V, 36, 5), but they were also popular in other cities and kingdoms. Demetrios Poliorkets made a Karian garrison commander of Athens at the end of the 4th century (Polyaen. V, 17), the Rhodians relied on Karian mercenaries (Berthold (2018), p. 45), and Polybios often mentions Karian soldiers in the armies of the Antigonid kings. Livy (33.18.9) adds that the Macedonians garrisoned their cities in Karia with local soldiers. Herodotos – himself a Greek from Karia – says that the Karians invented three things: shields with handles, devices on shields, and crests on helmets (Hdt. I, 171). Thanks to the latter, the Persians called the Karians "cocks", and cock comb's helmets are still found on Karian paintings from the late 2nd century BC. Most of them were equipped just like Hoplites, but for the primary weapon. The classic spear was replaced with a ‘drepana’, a sickle-like weapon better suited to quick attacks than the close combat of Hoplite warfare. Most Karians still carried daggers to be able to defend themselves in melee, however (Hdt. 7.93).
+
+These Karians fight for whoever pays most. However, don't make the mistake of underestimating them! Fighting has been the job of the Karians for centuries, and they are pretty good at it.
+

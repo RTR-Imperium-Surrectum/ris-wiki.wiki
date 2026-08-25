@@ -1,0 +1,68 @@
+# Caetrati Cavalry
+
+[← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+
+<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/caetrati_cavalry_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/caetrati_cavalry.png" alt="Caetrati Cavalry unit card" width="164" align="right"></a>
+
+**Class:** light · **Category:** cavalry
+
+## Stats
+
+| | | Rank in roster |
+|---|---:|---|
+| Attack | 9 | `█·········` 14% |
+| Charge bonus | 22 | `████████··` 77% |
+| Weapon | spear | |
+| Armour | 6 | `████······` 38% |
+| Defence skill | 18 | `████······` 40% |
+| Shield | 1 | `███·······` 25% |
+| Morale | 10 | `███·······` 30% |
+| Discipline | normal | |
+| Training | trained | |
+| Recruitment cost | 1,694 dn | `███·······` 32% |
+| Upkeep per turn | 682 dn | `██████····` 63% |
+| Turns to recruit | 2 |  |
+
+
+**In battle:** Very good stamina
+
+<details>
+<summary>The full attribute list, as the unit file writes it (3)</summary>
+
+`sea_faring`, `hide_forest`, `very_hardy`
+
+The names above are the game's own wording for these flags. A flag the mod's text never
+puts into words is left as the file writes it rather than given a meaning it never states.
+
+</details>
+
+## Who can recruit it
+
+A core roster unit for 23 factions, each able to raise it anywhere they hold the right building:
+
+[Arevaci](/Tarnholm/ris-wiki/wiki/factions-arevaci) · [Arse](/Tarnholm/ris-wiki/wiki/factions-arse) · [Asta](/Tarnholm/ris-wiki/wiki/factions-asta) · [Astures](/Tarnholm/ris-wiki/wiki/factions-astures) · [Basti](/Tarnholm/ris-wiki/wiki/factions-basti) · [Belli](/Tarnholm/ris-wiki/wiki/factions-belli) · [Cantabri](/Tarnholm/ris-wiki/wiki/factions-cantabri) · [Carmo](/Tarnholm/ris-wiki/wiki/factions-carmo) · [Carpetani](/Tarnholm/ris-wiki/wiki/factions-carpetani) · [Carthage](/Tarnholm/ris-wiki/wiki/factions-carthage) · [Celtici](/Tarnholm/ris-wiki/wiki/factions-celtici) · [Edeta](/Tarnholm/ris-wiki/wiki/factions-edeta) · [Gades](/Tarnholm/ris-wiki/wiki/factions-gades) · [Gallaeci](/Tarnholm/ris-wiki/wiki/factions-gallaeci) · [Ilergetes](/Tarnholm/ris-wiki/wiki/factions-ilergetes) · [Ilici](/Tarnholm/ris-wiki/wiki/factions-ilici) · [Lacetani](/Tarnholm/ris-wiki/wiki/factions-lacetani) · [Lusitanians](/Tarnholm/ris-wiki/wiki/factions-lusitani) · [Oretani](/Tarnholm/ris-wiki/wiki/factions-oretani) · [Sardinians](/Tarnholm/ris-wiki/wiki/factions-sardinians) · [Vaccaei](/Tarnholm/ris-wiki/wiki/factions-vaccaei) · [Vascones](/Tarnholm/ris-wiki/wiki/factions-vascones) · [Vettones](/Tarnholm/ris-wiki/wiki/factions-vettones)
+
+Any faction holding one of the provinces below can field it.
+
+<details>
+<summary>Exactly what a settlement must have, route by route (4)</summary>
+
+| Building | Also requires |
+|---|---|
+| Region Information Scroll | Garrison Building or Tier 1 Military Industrial Complex · Iberian area of recruitment · not Cantabrian area of recruitment · Any Government \| Tier 2 Colony not built |
+| Indirect Rule | Garrison Building or Tier 1 Military Industrial Complex · Tier 1 Colony |
+| Direct Rule | Garrison Building or Tier 1 Military Industrial Complex · Tier 1 Colony |
+| Homeland | Garrison Building or Tier 1 Military Industrial Complex |
+
+</details>
+
+### Areas of recruitment
+
+| Zone | Provinces |
+|---|---:|
+| [Iberian](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#iberian) | 106 |
+
+## Description
+
+The Caetrati Cavalry were a distinctive Iberian unit, valued as swift moving scouts and raiders, strong against enemy cavalry: superb for pursuing broken enemy units, and moving against the enemy flanks and rear. They were able to stand off, skirmishing with javelins, or charge with their falcata and caetra.
+

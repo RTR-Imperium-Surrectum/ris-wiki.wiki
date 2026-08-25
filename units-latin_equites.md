@@ -1,0 +1,63 @@
+# Latin Equites
+
+[← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+
+<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/latin_equites_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/latin_equites.png" alt="Latin Equites unit card" width="164" align="right"></a>
+
+**Class:** heavy · **Category:** cavalry
+
+## Stats
+
+| | | Rank in roster |
+|---|---:|---|
+| Attack | 11 | `████······` 44% |
+| Charge bonus | 28 | `█████████·` 86% |
+| Weapon | spear | |
+| Armour | 12 | `███████···` 71% |
+| Defence skill | 18 | `████······` 40% |
+| Shield | 3 | `████······` 37% |
+| Morale | 12 | `██████····` 58% |
+| Discipline | normal | |
+| Training | trained | |
+| Recruitment cost | 2,433 dn | `███████···` 69% |
+| Upkeep per turn | 980 dn | `█████████·` 88% |
+| Turns to recruit | 3 |  |
+
+
+**In battle:** Good stamina
+
+<details>
+<summary>The full attribute list, as the unit file writes it (3)</summary>
+
+`sea_faring`, `hide_forest`, `hardy`
+
+The names above are the game's own wording for these flags. A flag the mod's text never
+puts into words is left as the file writes it rather than given a meaning it never states.
+
+</details>
+
+## Who can recruit it
+
+No faction has this on its core roster: it can be raised only in the provinces below.
+
+Any faction holding one of the provinces below can field it.
+
+<details>
+<summary>Exactly what a settlement must have, route by route (1)</summary>
+
+| Building | Also requires |
+|---|---|
+| Region Information Scroll | Tier 3 Military Industrial Complex · Latin area of recruitment · Dependency only \| Tier 1 Colony not built · not Polybian reforms · not Marian reforms |
+
+</details>
+
+### Areas of recruitment
+
+| Zone | Provinces |
+|---|---:|
+| [Latin](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#latin) | 3 |
+
+## Description
+
+Needs description
+

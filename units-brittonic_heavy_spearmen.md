@@ -1,0 +1,60 @@
+# Brittonic Heavy Spearmen
+
+[← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+
+<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/brittonic_heavy_spearmen_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/brittonic_heavy_spearmen.png" alt="Brittonic Heavy Spearmen unit card" width="164" align="right"></a>
+
+**Class:** spearmen · **Category:** infantry · **Men per unit:** 40
+
+## Stats
+
+| | | Rank in roster |
+|---|---:|---|
+| Attack | 17 | `█████████·` 90% |
+| Charge bonus | 33 | `██████████` 95% |
+| Weapon | spear | |
+| Armour | 5 | `████······` 36% |
+| Defence skill | 21 | `█████·····` 54% |
+| Shield | 5 | `██████····` 57% |
+| Morale | 15 | `█████████·` 91% |
+| Discipline | impetuous | |
+| Training | untrained | |
+| Men per unit | 40 | `████······` 36% |
+| Recruitment cost | 1,948 dn | `█████·····` 47% |
+| Upkeep per turn | 713 dn | `███████···` 68% |
+| Turns to recruit | 3 |  |
+
+
+**In battle:** Can hide in long grass · Can sap · Frighten nearby enemy infantry · Warcry improves attack · Very good stamina
+
+<details>
+<summary>The full attribute list, as the unit file writes it (7)</summary>
+
+`sea_faring`, `hide_forest`, `hide_long_grass`, `can_sap`, `frighten_foot`, `warcry`, `very_hardy`
+
+The names above are the game's own wording for these flags. A flag the mod's text never
+puts into words is left as the file writes it rather than given a meaning it never states.
+
+</details>
+
+## Who can recruit it
+
+A core roster unit for 10 factions, each able to raise it anywhere they hold the right building:
+
+[Brigantes](/Tarnholm/ris-wiki/wiki/factions-brigantes) · [Caledonii](/Tarnholm/ris-wiki/wiki/factions-caledonii) · [Cantiaci](/Tarnholm/ris-wiki/wiki/factions-cantiaci) · [Catuvellauni](/Tarnholm/ris-wiki/wiki/factions-catuvellauni) · [Dumnonii](/Tarnholm/ris-wiki/wiki/factions-dumnonii) · [Durotriges](/Tarnholm/ris-wiki/wiki/factions-durotriges) · [Iverni](/Tarnholm/ris-wiki/wiki/factions-iverni) · [Ordovices](/Tarnholm/ris-wiki/wiki/factions-ordovices) · [Silures](/Tarnholm/ris-wiki/wiki/factions-silures) · [Trinovantes](/Tarnholm/ris-wiki/wiki/factions-trinovantes)
+
+<details>
+<summary>Exactly what a settlement must have, route by route (3)</summary>
+
+| Building | Also requires |
+|---|---|
+| Indirect Rule | Tier 2 Military Industrial Complex · Tier 1 Colony |
+| Direct Rule | Tier 2 Military Industrial Complex · Tier 1 Colony |
+| Homeland | Tier 2 Military Industrial Complex |
+
+</details>
+
+## Description
+
+The land of the Britons are, like any other Celtic enClaue, ready to send spearmen out by the thousands at the call of their chieftains. The spearmen of Britain are on said to be on par with their continental brothers who also field armies full of spearmen themselves. The Belgae have arrived on their island and settled there, creating a small, yet strong extension of their homelands on the continent. These Brittonic warriors have thrown aside their differences and have allied themselves with their newly arrived brothers and fighting alongside them as equals, not enemies. Clinging to the old ways is a standard among their warrior dress, or lack of it. Fighting naked proves to themselves and to others that they are not afraid to die and that body armour from their armour smiths is certainly not needed to be able to kill you. As old as their tradition is, so is their assurance upon their strong weapons and agility to overcome the enemy in battle.
+

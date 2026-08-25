@@ -1,0 +1,64 @@
+# Thessalian General
+
+[← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+
+<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/thessalian_general_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/thessalian_general.png" alt="Thessalian General unit card" width="164" align="right"></a>
+
+**Class:** heavy · **Category:** cavalry
+
+## Stats
+
+| | | Rank in roster |
+|---|---:|---|
+| Attack | 14 | `███████···` 73% |
+| Charge bonus | 32 | `█████████·` 94% |
+| Weapon | spear | |
+| Armour | 15 | `████████··` 84% |
+| Defence skill | 21 | `█████·····` 54% |
+| Shield | 0 | `█·········` 0% |
+| Morale | 16 | `██████████` 98% |
+| Discipline | normal | |
+| Training | trained | |
+| Recruitment cost | 4,829 dn | `██████████` 97% |
+| Upkeep per turn | 73 dn | `█·········` 3% |
+| Turns to recruit | 4 |  |
+
+
+**In battle:** A unit suitable for a general · Very good stamina · Powerful charge
+
+<details>
+<summary>The full attribute list, as the unit file writes it (5)</summary>
+
+`sea_faring`, `hide_forest`, `general_unit`, `very_hardy`, `power_charge`
+
+The names above are the game's own wording for these flags. A flag the mod's text never
+puts into words is left as the file writes it rather than given a meaning it never states.
+
+</details>
+
+## Who can recruit it
+
+A core roster unit for one faction, which can raise it anywhere it holds the right building:
+
+[Thessalian League](/Tarnholm/ris-wiki/wiki/factions-thessaly)
+
+<details>
+<summary>Exactly what a settlement must have, route by route (2)</summary>
+
+| Building | Also requires |
+|---|---|
+| Direct Rule | Tier 3 Military Industrial Complex · Tier 2 Colony |
+| Homeland | Tier 2 Military Industrial Complex |
+
+</details>
+
+## Description
+
+The Thessalian Cavalry were one of the most important parts of the army of Alexander the Great. After his death, Thessaly remained under Macedonian control, and its horsemen are still available to the Antigonid kings. Armed with xyston lances and kopis swords for melee, and protected by bronze cuirasses as well as shining helmets, they are a true elite force. The Thessalian Cavalry were usually deployed on the left wing of the royal army, while the Hetairoi took the position on the right.
+
+### Historical background
+
+The horses of the plains of Thessaly were long considered the best horses in all of Greece. While most poleis in the South or around the Aegean had very little cavalry forces, if any at all, before the fourth century BC, the Thessalian nobility would rarely fight on foot and was already renowned for their skill as horsemen (e.g., Hdt. 5.63). After the Peloponnesian War, with most of the city states weakened, the aristocrats of Pherai, one of the oldest cities in Thessaly, realised the advantages of their own land. The fertile valleys could sustain a relatively large population as well as a strong, permanent cavalry force, and the lack of polis traditions meant that the way to centralisation was open. Theirs was a country of wealthy landowners ruling over serfs, the Penestai, who would fight as skirmishers, but not as Hoplites (Tarn, Hellenistic Military Developments (2010), p. 56). Starting with Jason in the 370s BC and reaching its culmination under Alexander of Pherai (369-356 BC), tyrants from Pherai formed Thessaly into one of Greece’s most powerful states, at least for a while (cf. Xen. Hell. 6.4.27 seq.).
+
+When the Thessalians were eventually overcome by Philip II of Macedon (Diod. 16.37.3), their formidable horsemen were integrated into the Argead army. Alexander took 1,800 of them on his Asian campaign (Strootman, Alexander's Thessalian Cavalry, 2011). Armed with a long xyston and riding excellent horses, the Thessalians were the perfect strike force. Alexander, however, usually deployed them in a more defensive role on the left wing, as his own Hetairoi would charge the enemy from the right wing (Strootman, 2011). With helmets, breastplates, a kopis sword and two six-foot long javelins, the Thessalians were able to defend themselves well, fighting in a diamond-like formation called the rhomboid (Ashley, Macedonian Empire (2004), p. 32). After Alexander, they seem to have permanently switched the two javelins for a xyston, the most popular cavalry weapon in the early Hellenistic age. They were protected by bronze muscle cuirasses and shining helmets.
+

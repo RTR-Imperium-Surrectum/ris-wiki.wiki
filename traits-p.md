@@ -1,0 +1,5665 @@
+# Traits — P
+
+[← all traits](/Tarnholm/ris-wiki/wiki/traits) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+
+**175** traits whose display name begins with **P**.
+[A](/Tarnholm/ris-wiki/wiki/traits-a) · [B](/Tarnholm/ris-wiki/wiki/traits-b) · [C](/Tarnholm/ris-wiki/wiki/traits-c) · [D](/Tarnholm/ris-wiki/wiki/traits-d) · [E](/Tarnholm/ris-wiki/wiki/traits-e) · [F](/Tarnholm/ris-wiki/wiki/traits-f) · [G](/Tarnholm/ris-wiki/wiki/traits-g) · [H](/Tarnholm/ris-wiki/wiki/traits-h) · [I](/Tarnholm/ris-wiki/wiki/traits-i) · [J](/Tarnholm/ris-wiki/wiki/traits-j) · [K](/Tarnholm/ris-wiki/wiki/traits-k) · [L](/Tarnholm/ris-wiki/wiki/traits-l) · [M](/Tarnholm/ris-wiki/wiki/traits-m) · [N](/Tarnholm/ris-wiki/wiki/traits-n) · [O](/Tarnholm/ris-wiki/wiki/traits-o) · **P** · [Q](/Tarnholm/ris-wiki/wiki/traits-q) · [R](/Tarnholm/ris-wiki/wiki/traits-r) · [S](/Tarnholm/ris-wiki/wiki/traits-s) · [T](/Tarnholm/ris-wiki/wiki/traits-t) · [U](/Tarnholm/ris-wiki/wiki/traits-u) · [V](/Tarnholm/ris-wiki/wiki/traits-v) · [W](/Tarnholm/ris-wiki/wiki/traits-w) · [Y](/Tarnholm/ris-wiki/wiki/traits-y) · [Z](/Tarnholm/ris-wiki/wiki/traits-z)
+
+### Paeonian Culture
+
+Appears on every character, agents included · pulls against [Roman Culture](/Tarnholm/ris-wiki/wiki/traits-r#roman-culture), Greek Culture, [Egyptian Culture](/Tarnholm/ris-wiki/wiki/traits-e#egyptian-culture), [Anatolian Culture](/Tarnholm/ris-wiki/wiki/traits-a#anatolian-culture), [Mesopotamian Culture](/Tarnholm/ris-wiki/wiki/traits-m#mesopotamian-culture), [Germanic Culture](/Tarnholm/ris-wiki/wiki/traits-g#germanic-culture), [Celtic Culture](/Tarnholm/ris-wiki/wiki/traits-c#celtic-culture), [Iberian Culture](/Tarnholm/ris-wiki/wiki/traits-i#iberian-culture), [Scythian Culture](/Tarnholm/ris-wiki/wiki/traits-s#scythian-culture), [Illyrian Culture](/Tarnholm/ris-wiki/wiki/traits-i#illyrian-culture), [Phoenician Culture](/Tarnholm/ris-wiki/wiki/traits-p#phoenician-culture), [Libyan Culture](/Tarnholm/ris-wiki/wiki/traits-l#libyan-culture), [Indian](/Tarnholm/ris-wiki/wiki/traits-i#indian), [Iranian Culture](/Tarnholm/ris-wiki/wiki/traits-i#iranian-culture), [Armenian Roots](/Tarnholm/ris-wiki/wiki/traits-a#armenian-roots), [Arab Roots](/Tarnholm/ris-wiki/wiki/traits-a#arab-roots), [Judaean Roots](/Tarnholm/ris-wiki/wiki/traits-j#judaean-roots), [Ethiopian Roots](/Tarnholm/ris-wiki/wiki/traits-e#ethiopian-roots), [Baltic Roots](/Tarnholm/ris-wiki/wiki/traits-b#baltic-roots), [Assyrian Roots](/Tarnholm/ris-wiki/wiki/traits-a#assyrian-roots), [Caucasian Roots](/Tarnholm/ris-wiki/wiki/traits-c#caucasian-roots), [Mysian Culture](/Tarnholm/ris-wiki/wiki/traits-m#mysian-culture), [Lydian Culture](/Tarnholm/ris-wiki/wiki/traits-l#lydian-culture), [Carian Culture](/Tarnholm/ris-wiki/wiki/traits-c#carian-culture), [Lycian Culture](/Tarnholm/ris-wiki/wiki/traits-l#lycian-culture), [Pamphylian Culture](/Tarnholm/ris-wiki/wiki/traits-p#pamphylian-culture), [Pisidian Culture](/Tarnholm/ris-wiki/wiki/traits-p#pisidian-culture), [Phrygian Culture](/Tarnholm/ris-wiki/wiki/traits-p#phrygian-culture), [Paphlagonian Culture](/Tarnholm/ris-wiki/wiki/traits-p#paphlagonian-culture), [Lycaonian Culture](/Tarnholm/ris-wiki/wiki/traits-l#lycaonian-culture), [Isaurian Culture](/Tarnholm/ris-wiki/wiki/traits-i#isaurian-culture), [Cilician](/Tarnholm/ris-wiki/wiki/traits-c#cilician), [Cappadocian Culture](/Tarnholm/ris-wiki/wiki/traits-c#cappadocian-culture), [Bithynian Culture](/Tarnholm/ris-wiki/wiki/traits-b#bithynian-culture), [Triballian Culture](/Tarnholm/ris-wiki/wiki/traits-t#triballian-culture), [Venetic Roots](/Tarnholm/ris-wiki/wiki/traits-v#venetic-roots), [Delmato-Pannonian Roots](/Tarnholm/ris-wiki/wiki/traits-d#delmato-pannonian-roots), [Dardanian Roots](/Tarnholm/ris-wiki/wiki/traits-d#dardanian-roots), [Liburnian Roots](/Tarnholm/ris-wiki/wiki/traits-l#liburnian-roots), [Cypriot Greek Culture](/Tarnholm/ris-wiki/wiki/traits-c#cypriot-greek-culture), [Epirote Culture](/Tarnholm/ris-wiki/wiki/traits-e#epirote-culture), [Makedonian Culture](/Tarnholm/ris-wiki/wiki/traits-m#makedonian-culture) · sons inherit it 1% of the time.
+
+**Effects:** +1 [Paeonian](/Tarnholm/ris-wiki/wiki/religions-paeonian) belief
+
+> This man is Paeonian. He knows how to handle a spear, and you don't want to know how.
+
+<details>
+<summary>How it is gained — 27 triggers, when offered for adoption, lesser general offered for adoption, when offered for marriage, at the start of the character's turn</summary>
+
+| When | Points | Chance | Conditions |
+|---|---|---:|---|
+| when offered for adoption | +1 | 10% | `FactionType getae and FactionLeaderTrait BeingThracian > 0` |
+| lesser general offered for adoption | +1 | 10% | `FactionType getae and FactionLeaderTrait BeingThracian > 0` |
+| when offered for marriage | +1 | 10% | `FactionType getae and FactionLeaderTrait BeingThracian > 0` |
+| when offered for adoption | +1 | 10% | `FactionType getae and FactionLeaderTrait BeingScythian > 0` |
+| lesser general offered for adoption | +1 | 10% | `FactionType getae and FactionLeaderTrait BeingScythian > 0` |
+| when offered for marriage | +1 | 10% | `FactionType getae and FactionLeaderTrait BeingScythian > 0` |
+| when offered for adoption | +1 | 10% | `FactionType getae and FactionLeaderTrait BeingThracian < 1 and FactionLeaderTrait BeingScythian < 1` |
+| lesser general offered for adoption | +1 | 10% | `FactionType getae and FactionLeaderTrait BeingThracian < 1 and FactionLeaderTrait BeingScythian < 1` |
+| when offered for marriage | +1 | 10% | `FactionType getae and FactionLeaderTrait BeingThracian < 1 and FactionLeaderTrait BeingScythian < 1` |
+| at the start of the character's turn | +1 | 15% | `FactionType getae and Trait BeingThracian < 1 and Trait BeingScythian < 1 and Trait BeingBithynian < 1 and Trait BeingPaeonian < 1 and Trait BeingTriballian < 1` |
+| agent created | +1 | 100% | `AgentType = diplomat and Trait ReligionAssigned < 1 and FactionType paeonia` |
+| agent created | +1 | 100% | `AgentType = assassin and Trait ReligionAssigned < 1 and FactionType paeonia` |
+| agent created | +1 | 100% | `AgentType = spy and Trait ReligionAssigned < 1 and FactionType paeonia` |
+| on coming of age | +1 | 100% | `FatherTrait BeingPaeonian > 0` |
+| when offered for adoption | +1 | 20% | `( FactionType odrysians or FactionType paeonia or FactionType tylis or FactionType bessi or FactionType cabyle or FactionType asti or FactionType triballi or FactionType dentheletae or FactionType maedi ) and FactionLead…` |
+| lesser general offered for adoption | +1 | 20% | `( FactionType odrysians or FactionType paeonia or FactionType tylis or FactionType bessi or FactionType cabyle or FactionType asti or FactionType triballi or FactionType dentheletae or FactionType maedi ) and FactionLead…` |
+| when offered for marriage | +1 | 20% | `( FactionType odrysians or FactionType paeonia or FactionType tylis or FactionType bessi or FactionType cabyle or FactionType asti or FactionType triballi or FactionType dentheletae or FactionType maedi ) and FactionLead…` |
+| when offered for adoption | +1 | 20% | `( FactionType odrysians or FactionType paeonia or FactionType tylis or FactionType bessi or FactionType cabyle or FactionType asti or FactionType triballi or FactionType dentheletae or FactionType maedi ) and FactionLead…` |
+| lesser general offered for adoption | +1 | 10% | `( FactionType odrysians or FactionType paeonia or FactionType tylis or FactionType bessi or FactionType cabyle or FactionType asti or FactionType triballi or FactionType dentheletae or FactionType maedi ) and FactionLead…` |
+| when offered for marriage | +1 | 10% | `( FactionType odrysians or FactionType paeonia or FactionType tylis or FactionType bessi or FactionType cabyle or FactionType asti or FactionType triballi or FactionType dentheletae or FactionType maedi ) and FactionLead…` |
+| when offered for adoption | +1 | 10% | `( FactionType odrysians or FactionType paeonia or FactionType tylis or FactionType bessi or FactionType cabyle or FactionType asti or FactionType triballi or FactionType dentheletae or FactionType maedi ) and FactionLead…` |
+| lesser general offered for adoption | +1 | 10% | `( FactionType odrysians or FactionType paeonia or FactionType tylis or FactionType bessi or FactionType cabyle or FactionType asti or FactionType triballi or FactionType dentheletae or FactionType maedi ) and FactionLead…` |
+| when offered for marriage | +1 | 10% | `( FactionType odrysians or FactionType paeonia or FactionType tylis or FactionType bessi or FactionType cabyle or FactionType asti or FactionType triballi or FactionType dentheletae or FactionType maedi ) and FactionLead…` |
+| at the start of the character's turn | +1 | 30% | `( FactionType odrysians or FactionType paeonia or FactionType tylis or FactionType bessi or FactionType cabyle or FactionType asti or FactionType triballi or FactionType dentheletae or FactionType maedi ) and Trait Relig…` |
+| when offered for adoption | +1 | 5% | `FactionType pontus and Trait BeingPaeonian < 1 and Trait ReligionAssigned < 1` |
+| lesser general offered for adoption | +1 | 5% | `FactionType pontus and Trait BeingPaeonian < 1 and Trait ReligionAssigned < 1` |
+| when offered for marriage | +1 | 5% | `FactionType pontus and Trait BeingPaeonian < 1 and Trait ReligionAssigned < 1` |
+
+</details>
+
+---
+
+### Paionian
+
+Appears on every character, agents included · sons inherit it 1% of the time · never on 12 of the cultures.
+
+**Effects:** no stat effects · grants the epithet _the Paionian_
+
+> This man is a Paionian, a descendent of the legendary Paion. They live in the Axios river basin as far as the Strymon, situated between the Macedonians, Illyrians, Dardanians, and Thracians. After their subjugation by Philip II, they've been known and recruited for their skills as cavalrymen, an ability that allows them to defend themselves against their many dangerous neighbours.
+
+<details>
+<summary>Cultures that never receive it (12)</summary>
+
+[Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) · [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) · [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) · [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) · [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) · [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) · [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) · [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian)
+
+</details>
+
+_No trigger in the file grants this trait. It comes from the campaign script, from birth, or from inheritance — the trait file itself does not say which._
+
+---
+
+### Paioninan
+
+Appears on family members — generals, governors, leaders · sons inherit it 1% of the time · never on 17 of the cultures.
+
+**Effects:** no stat effects · grants the epithet _the Paioninan_
+
+> This man is Paioninan.
+
+<details>
+<summary>Cultures that never receive it (17)</summary>
+
+[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) · [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian) · [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) · [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) · [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) · [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) · [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) · [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) · [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) · [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian)
+
+</details>
+
+_No trigger in the file grants this trait. It comes from the campaign script, from birth, or from inheritance — the trait file itself does not say which._
+
+---
+
+### Pamphylian
+
+Appears on family members — generals, governors, leaders · sons inherit it 1% of the time · never on 17 of the cultures.
+
+**Effects:** no stat effects · grants the epithet _the Pamphylian_
+
+> This man is Pamphylian.
+
+<details>
+<summary>Cultures that never receive it (17)</summary>
+
+[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) · [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian) · [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) · [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) · [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) · [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) · [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) · [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) · [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) · [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian)
+
+</details>
+
+_No trigger in the file grants this trait. It comes from the campaign script, from birth, or from inheritance — the trait file itself does not say which._
+
+---
+
+### Pamphylian Culture
+
+Appears on every character, agents included · pulls against [Roman Culture](/Tarnholm/ris-wiki/wiki/traits-r#roman-culture), Greek Culture, [Egyptian Culture](/Tarnholm/ris-wiki/wiki/traits-e#egyptian-culture), [Mesopotamian Culture](/Tarnholm/ris-wiki/wiki/traits-m#mesopotamian-culture), [Germanic Culture](/Tarnholm/ris-wiki/wiki/traits-g#germanic-culture), [Celtic Culture](/Tarnholm/ris-wiki/wiki/traits-c#celtic-culture), [Iberian Culture](/Tarnholm/ris-wiki/wiki/traits-i#iberian-culture), [Scythian Culture](/Tarnholm/ris-wiki/wiki/traits-s#scythian-culture), [Thracian Culture](/Tarnholm/ris-wiki/wiki/traits-t#thracian-culture), [Illyrian Culture](/Tarnholm/ris-wiki/wiki/traits-i#illyrian-culture), [Phoenician Culture](/Tarnholm/ris-wiki/wiki/traits-p#phoenician-culture), [Libyan Culture](/Tarnholm/ris-wiki/wiki/traits-l#libyan-culture), [Indian](/Tarnholm/ris-wiki/wiki/traits-i#indian), [Iranian Culture](/Tarnholm/ris-wiki/wiki/traits-i#iranian-culture), [Armenian Roots](/Tarnholm/ris-wiki/wiki/traits-a#armenian-roots), [Arab Roots](/Tarnholm/ris-wiki/wiki/traits-a#arab-roots), [Judaean Roots](/Tarnholm/ris-wiki/wiki/traits-j#judaean-roots), [Ethiopian Roots](/Tarnholm/ris-wiki/wiki/traits-e#ethiopian-roots), [Baltic Roots](/Tarnholm/ris-wiki/wiki/traits-b#baltic-roots), [Assyrian Roots](/Tarnholm/ris-wiki/wiki/traits-a#assyrian-roots), [Caucasian Roots](/Tarnholm/ris-wiki/wiki/traits-c#caucasian-roots), [Mysian Culture](/Tarnholm/ris-wiki/wiki/traits-m#mysian-culture), [Lydian Culture](/Tarnholm/ris-wiki/wiki/traits-l#lydian-culture), [Carian Culture](/Tarnholm/ris-wiki/wiki/traits-c#carian-culture), [Lycian Culture](/Tarnholm/ris-wiki/wiki/traits-l#lycian-culture), [Pisidian Culture](/Tarnholm/ris-wiki/wiki/traits-p#pisidian-culture), [Phrygian Culture](/Tarnholm/ris-wiki/wiki/traits-p#phrygian-culture), [Paphlagonian Culture](/Tarnholm/ris-wiki/wiki/traits-p#paphlagonian-culture), [Lycaonian Culture](/Tarnholm/ris-wiki/wiki/traits-l#lycaonian-culture), [Isaurian Culture](/Tarnholm/ris-wiki/wiki/traits-i#isaurian-culture), [Cilician](/Tarnholm/ris-wiki/wiki/traits-c#cilician), [Cappadocian Culture](/Tarnholm/ris-wiki/wiki/traits-c#cappadocian-culture), [Bithynian Culture](/Tarnholm/ris-wiki/wiki/traits-b#bithynian-culture), [Paeonian Culture](/Tarnholm/ris-wiki/wiki/traits-p#paeonian-culture), [Triballian Culture](/Tarnholm/ris-wiki/wiki/traits-t#triballian-culture), [Venetic Roots](/Tarnholm/ris-wiki/wiki/traits-v#venetic-roots), [Delmato-Pannonian Roots](/Tarnholm/ris-wiki/wiki/traits-d#delmato-pannonian-roots), [Dardanian Roots](/Tarnholm/ris-wiki/wiki/traits-d#dardanian-roots), [Liburnian Roots](/Tarnholm/ris-wiki/wiki/traits-l#liburnian-roots), [Makedonian Culture](/Tarnholm/ris-wiki/wiki/traits-m#makedonian-culture) · sons inherit it 1% of the time.
+
+**Effects:** +1 [Pamphylian](/Tarnholm/ris-wiki/wiki/religions-pamphylian) belief
+
+> This man is Pamphylian by birth. He’s well-versed in the art of sailing and complaining about the price of olive oil.
+
+<details>
+<summary>How it is gained — 3 triggers, when offered for adoption, lesser general offered for adoption, when offered for marriage</summary>
+
+| When | Points | Chance | Conditions |
+|---|---|---:|---|
+| when offered for adoption | +1 | 5% | `FactionType pontus and Trait BeingPamphylian < 1 and Trait ReligionAssigned < 1` |
+| lesser general offered for adoption | +1 | 5% | `FactionType pontus and Trait BeingPamphylian < 1 and Trait ReligionAssigned < 1` |
+| when offered for marriage | +1 | 5% | `FactionType pontus and Trait BeingPamphylian < 1 and Trait ReligionAssigned < 1` |
+
+</details>
+
+---
+
+### Pamphylian Greek
+
+Appears on family members — generals, governors, leaders · sons inherit it 1% of the time · never on 17 of the cultures.
+
+**Effects:** no stat effects · grants the epithet _the Pamphylian Greek_
+
+> This man is Pamphylian Greek.
+
+<details>
+<summary>Cultures that never receive it (17)</summary>
+
+[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) · [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian) · [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) · [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) · [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) · [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) · [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) · [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) · [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) · [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian)
+
+</details>
+
+_No trigger in the file grants this trait. It comes from the campaign script, from birth, or from inheritance — the trait file itself does not say which._
+
+---
+
+### Pamphylian Greek Culture
+
+Appears on every character, agents included · pulls against [Dorian Culture](/Tarnholm/ris-wiki/wiki/traits-d#dorian-culture), [Ionian Culture](/Tarnholm/ris-wiki/wiki/traits-i#ionian-culture), [Arcadian Culture](/Tarnholm/ris-wiki/wiki/traits-a#arcadian-culture), [Aeolian Culture](/Tarnholm/ris-wiki/wiki/traits-a#aeolian-culture), [Northwest Greek Culture](/Tarnholm/ris-wiki/wiki/traits-n#northwest-greek-culture), [Epirote Culture](/Tarnholm/ris-wiki/wiki/traits-e#epirote-culture), [Greco-Bactrian Culture](/Tarnholm/ris-wiki/wiki/traits-g#greco-bactrian-culture), [Indo-Greek Culture](/Tarnholm/ris-wiki/wiki/traits-i#indo-greek-culture), [Makedonian Culture](/Tarnholm/ris-wiki/wiki/traits-m#makedonian-culture), [Bosporan Culture](/Tarnholm/ris-wiki/wiki/traits-b#bosporan-culture), [Cypriot Greek Culture](/Tarnholm/ris-wiki/wiki/traits-c#cypriot-greek-culture), [Roman Culture](/Tarnholm/ris-wiki/wiki/traits-r#roman-culture), [Egyptian Culture](/Tarnholm/ris-wiki/wiki/traits-e#egyptian-culture), [Anatolian Culture](/Tarnholm/ris-wiki/wiki/traits-a#anatolian-culture), [Mesopotamian Culture](/Tarnholm/ris-wiki/wiki/traits-m#mesopotamian-culture), [Germanic Culture](/Tarnholm/ris-wiki/wiki/traits-g#germanic-culture), [Celtic Culture](/Tarnholm/ris-wiki/wiki/traits-c#celtic-culture), [Iberian Culture](/Tarnholm/ris-wiki/wiki/traits-i#iberian-culture), [Scythian Culture](/Tarnholm/ris-wiki/wiki/traits-s#scythian-culture), [Thracian Culture](/Tarnholm/ris-wiki/wiki/traits-t#thracian-culture), [Illyrian Culture](/Tarnholm/ris-wiki/wiki/traits-i#illyrian-culture), [Phoenician Culture](/Tarnholm/ris-wiki/wiki/traits-p#phoenician-culture), [Libyan Culture](/Tarnholm/ris-wiki/wiki/traits-l#libyan-culture), [Indian](/Tarnholm/ris-wiki/wiki/traits-i#indian), [Iranian Culture](/Tarnholm/ris-wiki/wiki/traits-i#iranian-culture), [Armenian Roots](/Tarnholm/ris-wiki/wiki/traits-a#armenian-roots), [Arab Roots](/Tarnholm/ris-wiki/wiki/traits-a#arab-roots), [Judaean Roots](/Tarnholm/ris-wiki/wiki/traits-j#judaean-roots), [Ethiopian Roots](/Tarnholm/ris-wiki/wiki/traits-e#ethiopian-roots), [Baltic Roots](/Tarnholm/ris-wiki/wiki/traits-b#baltic-roots), [Assyrian Roots](/Tarnholm/ris-wiki/wiki/traits-a#assyrian-roots), [Caucasian Roots](/Tarnholm/ris-wiki/wiki/traits-c#caucasian-roots), [Mysian Culture](/Tarnholm/ris-wiki/wiki/traits-m#mysian-culture), [Lydian Culture](/Tarnholm/ris-wiki/wiki/traits-l#lydian-culture), [Carian Culture](/Tarnholm/ris-wiki/wiki/traits-c#carian-culture), [Lycian Culture](/Tarnholm/ris-wiki/wiki/traits-l#lycian-culture), [Pamphylian Culture](/Tarnholm/ris-wiki/wiki/traits-p#pamphylian-culture), [Pisidian Culture](/Tarnholm/ris-wiki/wiki/traits-p#pisidian-culture), [Phrygian Culture](/Tarnholm/ris-wiki/wiki/traits-p#phrygian-culture), [Paphlagonian Culture](/Tarnholm/ris-wiki/wiki/traits-p#paphlagonian-culture), [Lycaonian Culture](/Tarnholm/ris-wiki/wiki/traits-l#lycaonian-culture), [Isaurian Culture](/Tarnholm/ris-wiki/wiki/traits-i#isaurian-culture), [Cilician](/Tarnholm/ris-wiki/wiki/traits-c#cilician), [Cappadocian Culture](/Tarnholm/ris-wiki/wiki/traits-c#cappadocian-culture), [Bithynian Culture](/Tarnholm/ris-wiki/wiki/traits-b#bithynian-culture), [Paeonian Culture](/Tarnholm/ris-wiki/wiki/traits-p#paeonian-culture), [Triballian Culture](/Tarnholm/ris-wiki/wiki/traits-t#triballian-culture), [Venetic Roots](/Tarnholm/ris-wiki/wiki/traits-v#venetic-roots), [Delmato-Pannonian Roots](/Tarnholm/ris-wiki/wiki/traits-d#delmato-pannonian-roots), [Dardanian Roots](/Tarnholm/ris-wiki/wiki/traits-d#dardanian-roots), [Liburnian Roots](/Tarnholm/ris-wiki/wiki/traits-l#liburnian-roots) · sons inherit it 1% of the time.
+
+**Effects:** +1 [Pamphylian Greek](/Tarnholm/ris-wiki/wiki/religions-pamphylian_greek) belief
+
+> This man is Pamphylian Greek by birth. Born by the sea, he’s a mix of trader, sailor, and occasional philosopher.
+
+<details>
+<summary>How it is gained — 1 trigger, on coming of age</summary>
+
+| When | Points | Chance | Conditions |
+|---|---|---:|---|
+| on coming of age | +1 | 100% | `FatherTrait BeingPamphylianGreek > 0 and Trait ReligionAssigned < 1 and Trait BeingPamphylianGreek < 1 and FactionType greeks` |
+
+</details>
+
+---
+
+### Panathenaionikes
+
+Appears on family members — generals, governors, leaders · pulls against [Attended the Panathenaia](/Tarnholm/ris-wiki/wiki/traits-a#attended-the-panathenaia), [Winter](/Tarnholm/ris-wiki/wiki/traits-w#winter) · at most **5** characters may hold it · never on 17 of the cultures.
+
+**Effects:** -1 Unrest, +1 Influence
+
+> Nikesas Panathinaikon!\nThis man has brought great honor and fame to himself and his people. It is not a common occurrence to stand before the crowds in Athens and be given the Panathenaic amphora, but he has done it, and won a great victory in the Panathenaia!
+
+<details>
+<summary>Cultures that never receive it (17)</summary>
+
+[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) · [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) · [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) · [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) · [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) · [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) · [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian) · [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) · [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) · [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian)
+
+</details>
+
+Retinue whose arrival is tied to this trait: [Panathenaic Amphora](/Tarnholm/ris-wiki/wiki/ancillaries-p#panathenaic-amphora).
+
+<details>
+<summary>How it is gained — 3 triggers, at the end of the character's turn</summary>
+
+| When | Points | Chance | Conditions |
+|---|---|---:|---|
+| at the end of the character's turn | +1 | 10% | `Trait OlympicCompetitor = 1 and ( I_TurnNumber = 8 or I_TurnNumber = 24 or I_TurnNumber = 40 or I_TurnNumber = 56 or I_TurnNumber = 72 or I_TurnNumber = 88 or I_TurnNumber = 104 or I_TurnNumber = 120 or I_TurnNumber = 13…` |
+| at the end of the character's turn | +1 | 15% | `Trait OlympicCompetitor = 1 and ( I_TurnNumber = 8 or I_TurnNumber = 24 or I_TurnNumber = 40 or I_TurnNumber = 56 or I_TurnNumber = 72 or I_TurnNumber = 88 or I_TurnNumber = 104 or I_TurnNumber = 120 or I_TurnNumber = 13…` |
+| at the end of the character's turn | +1 | 10% | `Trait OlympicCompetitor = 1 and ( I_TurnNumber = 8 or I_TurnNumber = 24 or I_TurnNumber = 40 or I_TurnNumber = 56 or I_TurnNumber = 72 or I_TurnNumber = 88 or I_TurnNumber = 104 or I_TurnNumber = 120 or I_TurnNumber = 13…` |
+
+</details>
+
+---
+
+### Panathenaionikes Statue
+
+Appears on family members — generals, governors, leaders · at most **15** characters may hold it · never on 17 of the cultures.
+
+**Effects:** +1 Influence
+
+> Having been victorious at the Panathenaic Games, this man’s valour and skill have been immortalized in a Parian marble statue in the Agora. For his efforts, he also has privileged seating at every theater and game.
+
+<details>
+<summary>Cultures that never receive it (17)</summary>
+
+[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) · [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian) · [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) · [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) · [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) · [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) · [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) · [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) · [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) · [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian) · [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian)
+
+</details>
+
+<details>
+<summary>How it is gained — 1 trigger, at the start of the character's turn</summary>
+
+| When | Points | Chance | Conditions |
+|---|---|---:|---|
+| at the start of the character's turn | +1 | 5% | `Trait Panathenaic_Winner > 0 and Trait Agora_Statue2 < 1` |
+
+</details>
+
+---
+
+### Panticapaeumite
+
+Appears on family members — generals, governors, leaders · sons inherit it 1% of the time · never on 17 of the cultures.
+
+**Effects:** +5 Trading · grants the epithet _of Panticapaeum_
+
+> This man is a citizen of Panticapaeum. The main economy of Panticapaeum relies on exporting grain from Scythian lands to the Hellenic world.
+
+<details>
+<summary>Cultures that never receive it (17)</summary>
+
+[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) · [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian) · [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) · [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) · [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) · [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) · [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) · [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) · [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) · [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian)
+
+</details>
+
+_No trigger in the file grants this trait. It comes from the campaign script, from birth, or from inheritance — the trait file itself does not say which._
+
+---
+
+### Pantikapaian
+
+Appears on every character, agents included · sons inherit it 1% of the time · never on 17 of the cultures.
+
+**Effects:** no stat effects · grants the epithet _of Pantikapaion_
+
+> This man is from Pantikapaion on the Kimmerian Bosporos. The city on the Tauric Chersonesos became the primary residence of the Archaianaktids, the rulers of the Bosporan kingdom, before they were replaced by the Spartokid dynasty of Thracian origin.
+
+<details>
+<summary>Cultures that never receive it (17)</summary>
+
+[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) · [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian) · [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) · [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) · [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) · [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) · [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) · [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) · [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) · [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian)
+
+</details>
+
+_No trigger in the file grants this trait. It comes from the campaign script, from birth, or from inheritance — the trait file itself does not say which._
+
+---
+
+### Paphlagonian
+
+Appears on family members — generals, governors, leaders · sons inherit it 1% of the time · never on 17 of the cultures.
+
+**Effects:** no stat effects · grants the epithet _the Paphlagonian_
+
+> This man is Paphlagonian.
+
+<details>
+<summary>Cultures that never receive it (17)</summary>
+
+[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) · [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian) · [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) · [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) · [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) · [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) · [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) · [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) · [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) · [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian)
+
+</details>
+
+_No trigger in the file grants this trait. It comes from the campaign script, from birth, or from inheritance — the trait file itself does not say which._
+
+---
+
+### Paphlagonian Culture
+
+Appears on every character, agents included · pulls against [Roman Culture](/Tarnholm/ris-wiki/wiki/traits-r#roman-culture), Greek Culture, [Egyptian Culture](/Tarnholm/ris-wiki/wiki/traits-e#egyptian-culture), [Mesopotamian Culture](/Tarnholm/ris-wiki/wiki/traits-m#mesopotamian-culture), [Germanic Culture](/Tarnholm/ris-wiki/wiki/traits-g#germanic-culture), [Celtic Culture](/Tarnholm/ris-wiki/wiki/traits-c#celtic-culture), [Iberian Culture](/Tarnholm/ris-wiki/wiki/traits-i#iberian-culture), [Scythian Culture](/Tarnholm/ris-wiki/wiki/traits-s#scythian-culture), [Thracian Culture](/Tarnholm/ris-wiki/wiki/traits-t#thracian-culture), [Illyrian Culture](/Tarnholm/ris-wiki/wiki/traits-i#illyrian-culture), [Phoenician Culture](/Tarnholm/ris-wiki/wiki/traits-p#phoenician-culture), [Libyan Culture](/Tarnholm/ris-wiki/wiki/traits-l#libyan-culture), [Indian](/Tarnholm/ris-wiki/wiki/traits-i#indian), [Iranian Culture](/Tarnholm/ris-wiki/wiki/traits-i#iranian-culture), [Armenian Roots](/Tarnholm/ris-wiki/wiki/traits-a#armenian-roots), [Arab Roots](/Tarnholm/ris-wiki/wiki/traits-a#arab-roots), [Judaean Roots](/Tarnholm/ris-wiki/wiki/traits-j#judaean-roots), [Ethiopian Roots](/Tarnholm/ris-wiki/wiki/traits-e#ethiopian-roots), [Baltic Roots](/Tarnholm/ris-wiki/wiki/traits-b#baltic-roots), [Assyrian Roots](/Tarnholm/ris-wiki/wiki/traits-a#assyrian-roots), [Caucasian Roots](/Tarnholm/ris-wiki/wiki/traits-c#caucasian-roots), [Mysian Culture](/Tarnholm/ris-wiki/wiki/traits-m#mysian-culture), [Lydian Culture](/Tarnholm/ris-wiki/wiki/traits-l#lydian-culture), [Carian Culture](/Tarnholm/ris-wiki/wiki/traits-c#carian-culture), [Lycian Culture](/Tarnholm/ris-wiki/wiki/traits-l#lycian-culture), [Pamphylian Culture](/Tarnholm/ris-wiki/wiki/traits-p#pamphylian-culture), [Pisidian Culture](/Tarnholm/ris-wiki/wiki/traits-p#pisidian-culture), [Phrygian Culture](/Tarnholm/ris-wiki/wiki/traits-p#phrygian-culture), [Lycaonian Culture](/Tarnholm/ris-wiki/wiki/traits-l#lycaonian-culture), [Isaurian Culture](/Tarnholm/ris-wiki/wiki/traits-i#isaurian-culture), [Cilician](/Tarnholm/ris-wiki/wiki/traits-c#cilician), [Cappadocian Culture](/Tarnholm/ris-wiki/wiki/traits-c#cappadocian-culture), [Bithynian Culture](/Tarnholm/ris-wiki/wiki/traits-b#bithynian-culture), [Paeonian Culture](/Tarnholm/ris-wiki/wiki/traits-p#paeonian-culture), [Triballian Culture](/Tarnholm/ris-wiki/wiki/traits-t#triballian-culture), [Venetic Roots](/Tarnholm/ris-wiki/wiki/traits-v#venetic-roots), [Delmato-Pannonian Roots](/Tarnholm/ris-wiki/wiki/traits-d#delmato-pannonian-roots), [Dardanian Roots](/Tarnholm/ris-wiki/wiki/traits-d#dardanian-roots), [Liburnian Roots](/Tarnholm/ris-wiki/wiki/traits-l#liburnian-roots), [Makedonian Culture](/Tarnholm/ris-wiki/wiki/traits-m#makedonian-culture) · sons inherit it 1% of the time.
+
+**Effects:** +1 [Paphlagonian](/Tarnholm/ris-wiki/wiki/religions-paphlagonian) belief
+
+> This man is Paphlagonian. He’s good with numbers, and even better with making sure he’s always the one on top.
+
+Retinue whose arrival is tied to this trait: [Wild Mule](/Tarnholm/ris-wiki/wiki/ancillaries-w#wild-mule).
+
+<details>
+<summary>How it is gained — 3 triggers, when offered for adoption, lesser general offered for adoption, when offered for marriage</summary>
+
+| When | Points | Chance | Conditions |
+|---|---|---:|---|
+| when offered for adoption | +1 | 5% | `FactionType pontus and Trait BeingPaphlagonian < 1 and Trait ReligionAssigned < 1` |
+| lesser general offered for adoption | +1 | 5% | `FactionType pontus and Trait BeingPaphlagonian < 1 and Trait ReligionAssigned < 1` |
+| when offered for marriage | +1 | 5% | `FactionType pontus and Trait BeingPaphlagonian < 1 and Trait ReligionAssigned < 1` |
+
+</details>
+
+---
+
+### Parian
+
+Appears on every character, agents included · sons inherit it 1% of the time · never on 17 of the cultures.
+
+**Effects:** no stat effects · grants the epithet _of Paros_
+
+> This man is from Paros in the Cyclades, once settled by a guy called Paros with Arcadians and famed for its marble. The homonymous Polis sided with the Persians during the Persian Wars and it was where Miltiades the Younger of Athens received the wound that would kill him.
+
+<details>
+<summary>Cultures that never receive it (17)</summary>
+
+[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) · [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian) · [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) · [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) · [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) · [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) · [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) · [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) · [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) · [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian)
+
+</details>
+
+<details>
+<summary>How it is gained — 12 triggers, when offered for marriage, when offered for adoption, lesser general offered for adoption</summary>
+
+| When | Points | Chance | Conditions |
+|---|---|---:|---|
+| when offered for marriage | +1 | 100% | `FactionType athens and Trait GreekCityAssigned < 1 and I_SettlementOwner Myrina = athens and RandomPercent < 3` |
+| when offered for adoption | +1 | 100% | `FactionType athens and Trait GreekCityAssigned < 1 and I_SettlementOwner Myrina = athens and RandomPercent < 3` |
+| lesser general offered for adoption | +1 | 100% | `FactionType athens and Trait GreekCityAssigned < 1 and I_SettlementOwner Myrina = athens and RandomPercent < 3` |
+| when offered for marriage | +1 | 100% | `FactionType seleucid and Trait GreekCityAssigned < 1 and I_SettlementOwner Zakynthos = seleucid and RandomPercent < 3` |
+| when offered for adoption | +1 | 100% | `FactionType seleucid and Trait GreekCityAssigned < 1 and I_SettlementOwner Zakynthos = seleucid and RandomPercent < 3` |
+| lesser general offered for adoption | +1 | 100% | `FactionType seleucid and Trait GreekCityAssigned < 1 and I_SettlementOwner Zakynthos = seleucid and RandomPercent < 3` |
+| when offered for marriage | +1 | 100% | `FactionType ptolemaic and Trait GreekCityAssigned < 1 and I_SettlementOwner Zakynthos = ptolemaic and RandomPercent < 3` |
+| when offered for adoption | +1 | 100% | `FactionType ptolemaic and Trait GreekCityAssigned < 1 and I_SettlementOwner Zakynthos = ptolemaic and RandomPercent < 3` |
+| lesser general offered for adoption | +1 | 100% | `FactionType ptolemaic and Trait GreekCityAssigned < 1 and I_SettlementOwner Zakynthos = ptolemaic and RandomPercent < 3` |
+| when offered for marriage | +1 | 100% | `FactionType antigonid and Trait GreekCityAssigned < 1 and I_SettlementOwner Zakynthos = antigonid and RandomPercent < 3` |
+| when offered for adoption | +1 | 100% | `FactionType antigonid and Trait GreekCityAssigned < 1 and I_SettlementOwner Zakynthos = antigonid and RandomPercent < 3` |
+| lesser general offered for adoption | +1 | 100% | `FactionType antigonid and Trait GreekCityAssigned < 1 and I_SettlementOwner Zakynthos = antigonid and RandomPercent < 3` |
+
+</details>
+
+---
+
+### Parthinoi
+
+Appears on every character, agents included · sons inherit it 1% of the time · never on 12 of the cultures.
+
+**Effects:** no stat effects · grants the epithet _the Parthinian_
+
+> This man hails from the Parthinoi, a major Illyrian tribe located between the Greek cities of Apollonia and Epidamnos to the west, the Taulantioi to the north and the Dassaretoi to the east. With their capital in Dimale, they have settled in a powerful position, controlling the area between the Dassaretis, the access point to Macedonia, and the Adriatic Sea.
+
+<details>
+<summary>Cultures that never receive it (12)</summary>
+
+[Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) · [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) · [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) · [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) · [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) · [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) · [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) · [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian)
+
+</details>
+
+_No trigger in the file grants this trait. It comes from the campaign script, from birth, or from inheritance — the trait file itself does not say which._
+
+---
+
+### Partially Integrated
+
+Appears on every character, agents included · pulls against [Rootless](/Tarnholm/ris-wiki/wiki/traits-r#rootless), Fully Integrated.
+
+**Effects:** no stat effects
+
+> Although his family has no roots in our empire, his family is slowly establishing a base here.
+
+_No trigger in the file grants this trait. It comes from the campaign script, from birth, or from inheritance — the trait file itself does not say which._
+
+---
+
+### Partly Redeemed
+
+Appears on family members — generals, governors, leaders · **2** levels · pulls against [Disgraced](/Tarnholm/ris-wiki/wiki/traits-d#disgraced-losteagle) · cannot fall back below level 3 · never on 6 of the cultures.
+
+| Level | At points | Effects |
+|---|---:|---|
+| **Partly Redeemed** | 1 | +2 Influence, +15 Popular Standing |
+| **Mostly Redeemed** · epithet _Signifer_ | 2 | +4 Influence, +30 Popular Standing |
+
+<details>
+<summary>What the game says at each level</summary>
+
+**Partly Redeemed** — Regaining a lost Eagle goes some way to removing the stain on this man's record. Even so it is not forgotten.
+
+**Mostly Redeemed** — Regaining two Eagles goes a long way to restoring this man's stained reputation, but the people are not quick to forgive.
+
+
+</details>
+
+<details>
+<summary>Cultures that never receive it (6)</summary>
+
+[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) · [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) · [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) · [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian)
+
+</details>
+
+<details>
+<summary>How it is gained — 1 trigger, recaptured legionary eagle</summary>
+
+| When | Points | Chance | Conditions |
+|---|---|---:|---|
+| recaptured legionary eagle | +1 | 100% | always |
+
+</details>
+
+---
+
+### Passed Agoge
+
+Appears on family members — generals, governors, leaders · pulls against [Failed Agoge](/Tarnholm/ris-wiki/wiki/traits-f#failed-agoge) · never on 17 of the cultures.
+
+**Effects:** no stat effects
+
+> The man has completed his years of training successfully.
+
+<details>
+<summary>Cultures that never receive it (17)</summary>
+
+[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) · [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian) · [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) · [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) · [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) · [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) · [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) · [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) · [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) · [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian)
+
+</details>
+
+_No trigger in the file grants this trait. It comes from the campaign script, from birth, or from inheritance — the trait file itself does not say which._
+
+---
+
+### Passed Under the Yoke
+
+Appears on family members — generals, governors, leaders.
+
+**Effects:** -3 Influence, -1 Command, +2 Unrest
+
+> This general’s army has suffered the ultimate humiliation, an abhorrence to Roman dignitas. He has surrendered his army to the enemy, and been made to pass under the oxen’s yoke made by the enemy’s spears. The whole of the City is in an uproar over this ultimate of humiliations, and the plebs are demanding blood in vengeance. This loss will taint his family for generations to come.\n\n Very early Roman or Etruscan armies would have their defeated enemies stripped of their arms and armor and forced them to march beneath a yoke made of crossed spears. This forced the defeated men to kneel as they passed beneath it, as if to a king, which was the ultimate humiliation.\n\n Unfortunately, Rome's enemies adopted the idea as well, with the result that from time to time a Roman army was forced to pass beneath the yoke. To do this was an intolerable humiliation, so much so that the Senate would have preferred an army to fight to the last man than suffer such a fate.
+
+<details>
+<summary>How it is gained — 2 triggers, after a battle</summary>
+
+| When | Points | Chance | Conditions |
+|---|---|---:|---|
+| after a battle | +1 | 15% | `CultureType roman and not WonBattle and BattleSuccess = crushing and I_ConflictType Normal and not BattleOdds < 1.5 and CharacterIsLocal` |
+| after a battle | +1 | 5% | `CultureType roman and not WonBattle and BattleSuccess = crushing and I_ConflictType Normal and not BattleOdds < 1.5` |
+
+</details>
+
+---
+
+### Passionate Hunter
+
+Appears on family members — generals, governors, leaders · pulls against [Mighty Hunter](/Tarnholm/ris-wiki/wiki/traits-m#mighty-hunter), [Heroic Huntsman](/Tarnholm/ris-wiki/wiki/traits-h#heroic-huntsman), [Hunting Disaster](/Tarnholm/ris-wiki/wiki/traits-h#hunting-disaster), [Wounded While Hunting](/Tarnholm/ris-wiki/wiki/traits-w#wounded-while-hunting), [Administrator](/Tarnholm/ris-wiki/wiki/traits-a#administrator), [Feeling Poorly](/Tarnholm/ris-wiki/wiki/traits-f#feeling-poorly), [Lily-Livered](/Tarnholm/ris-wiki/wiki/traits-l#lily-livered), [Firm Personal Morality](/Tarnholm/ris-wiki/wiki/traits-f#firm-personal-morality), [Calm](/Tarnholm/ris-wiki/wiki/traits-c#calm), [Gloomy](/Tarnholm/ris-wiki/wiki/traits-g#gloomy), [Doubtful Courage](/Tarnholm/ris-wiki/wiki/traits-d#doubtful-courage), [Rather Lazy](/Tarnholm/ris-wiki/wiki/traits-r#rather-lazy), [Socially Awkward](/Tarnholm/ris-wiki/wiki/traits-s#socially-awkward), [Resolute Governor](/Tarnholm/ris-wiki/wiki/traits-r#resolute-governor), [Focused](/Tarnholm/ris-wiki/wiki/traits-f#focused) · at most **2** characters may hold it.
+
+**Effects:** +2 Line of Sight, +1 Ambush, -1 Management
+
+> This man seems to care for little else beyond hunting and appears to resent anything that keeps him away from his sport. As companions, he chooses those expert in the sport rather than wise men that would help a ruler. He is able put some of his experiences as a huntsman to good use in war, but at times he forgets he is not facing deer as enemies. His people receives abundant meat, but suffer from the neglect of other affairs. Also, he is making himself more prone to "hunting accidents".
+
+<details>
+<summary>How it is gained — 3 triggers, ending a turn in a settlement</summary>
+
+| When | Points | Chance | Conditions |
+|---|---|---:|---|
+| ending a turn in a settlement | +1 | 1% | `Trait Brave > 1 and Trait Hunter_Governor > 0 and Trait Tireless < 1 and Trait Mighty_Hunter < 1 and Trait Passionate_Hunter < 1 and Trait Hypochondriac < 1 and Trait GoodAdministrator < 1 and Trait Hunt_Gone_Wrong < 1 a…` |
+| ending a turn in a settlement | +1 | 1% | `Trait Brave > 1 and Trait Hunter_Governor > 0 and Trait Tireless < 1 and Trait Heroic_Hunter < 1 and Trait Passionate_Hunter < 1 and Trait Hypochondriac < 1 and Trait Selflessness > 2 and Trait Hunt_Gone_Wrong < 1 and Tr…` |
+| ending a turn in a settlement | +1 | 1% | `Trait HaleAndHearty > 1 and Trait Hunter_Governor > 0 and Trait Tireless < 1 and Trait Heroic_Hunter < 1 and Trait Passionate_Hunter < 1 and Trait Hypochondriac < 1 and Trait Selflessness > 2 and Trait Hunt_Gone_Wrong < …` |
+
+</details>
+
+---
+
+### Patellae
+
+Appears on family members — generals, governors, leaders · **3** levels · pulls against [Doubtful Courage](/Tarnholm/ris-wiki/wiki/traits-d#doubtful-courage), [Disgraced](/Tarnholm/ris-wiki/wiki/traits-d#disgraced-losteagle) · cannot fall back below level 4 · never on 21 of the cultures.
+
+| Level | At points | Effects |
+|---|---:|---|
+| **Patellae** | 1 | no stat effects |
+| **Second Patellae** | 2 | no stat effects |
+| **Third Patellae** | 3 | no stat effects |
+
+<details>
+<summary>What the game says at each level</summary>
+
+**Patellae** — This man has been awarded the Patella, a set of small discs of glass, paste or metal, sometimes painted or stamped. The Patella are awarded in sets and worn attached to a harnass on the chest.
+
+**Second Patellae** — This man has been awarded the Patella, a set of small discs of glass, paste or metal, sometimes painted or stamped. The Patella are awarded in sets and worn attached to a harnass on the chest.
+
+**Third Patellae** — This man has been awarded the Patella, a set of small discs of glass, paste or metal, sometimes painted or stamped. The Patella are awarded in sets and worn attached to a harnass on the chest.
+
+
+</details>
+
+<details>
+<summary>Cultures that never receive it (21)</summary>
+
+[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) · [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) · [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) · [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) · [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) · [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) · [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian) · [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) · [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) · [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian) · [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic) · [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) · [Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian) · [Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian)
+
+</details>
+
+<details>
+<summary>How it is gained — 9 triggers, after a battle</summary>
+
+| When | Points | Chance | Conditions |
+|---|---|---:|---|
+| after a battle | +1 | 100% | `IsGeneral and WonBattle and Trait Plebeian = 1 and Trait Plebeian_Military_Tree = 0` |
+| after a battle | +1 | 20% | `IsGeneral and WonBattle and GeneralFoughtInCombat and Trait Centurion = 1 and BattleSuccess = crushing and BattleOdds > 1.0 and BattleOdds < 1.4 and not Trait Coward > 0` |
+| after a battle | +1 | 33% | `IsGeneral and WonBattle and GeneralFoughtInCombat and Trait Centurion = 1 and BattleSuccess >= clear and BattleOdds > 0.9 and BattleOdds < 1.1 and not Trait Coward > 0` |
+| after a battle | +1 | 48% | `IsGeneral and WonBattle and GeneralFoughtInCombat and Trait Centurion = 1 and BattleOdds > 0.7 and BattleOdds < 1.0 and BattleSuccess >= average and not Trait Coward > 0` |
+| after a battle | +1 | 60% | `IsGeneral and WonBattle and GeneralFoughtInCombat and Trait Centurion = 1 and BattleOdds < 0.8 and BattleSuccess >= close and not Trait Coward > 0` |
+| after a battle | +1 | 10% | `IsGeneral and WonBattle and not GeneralFoughtInCombat and Trait Centurion = 1 and BattleSuccess = crushing and BattleOdds > 1.0 and BattleOdds < 1.4 and not Trait Coward > 0` |
+| after a battle | +1 | 16% | `IsGeneral and WonBattle and not GeneralFoughtInCombat and Trait Centurion = 1 and BattleSuccess >= clear and BattleOdds > 0.9 and BattleOdds < 1.1 and not Trait Coward > 0` |
+| after a battle | +1 | 24% | `IsGeneral and WonBattle and not GeneralFoughtInCombat and Trait Centurion = 1 and BattleOdds > 0.7 and BattleOdds < 1.0 and BattleSuccess >= average and not Trait Coward > 0` |
+| after a battle | +1 | 30% | `IsGeneral and WonBattle and not GeneralFoughtInCombat and Trait Centurion = 1 and BattleOdds < 0.8 and BattleSuccess >= close and not Trait Coward > 0` |
+
+</details>
+
+---
+
+### Patrician
+
+Appears on family members — generals, governors, leaders · pulls against [Equestrian](/Tarnholm/ris-wiki/wiki/traits-e#equestrian), [Plebeian](/Tarnholm/ris-wiki/wiki/traits-p#plebeian) · never on 21 of the cultures.
+
+**Effects:** +2 Personal Security
+
+> This man is a member of Rome’s patrician class, the ancient and noble families who once held absolute control over the Republic. Though their political dominance has decreased over time, they continue to wield considerable influence through tradition and family prestige. Some patricians may have fallen on hard times, but even in poverty, their lineage commands respect among lesser men.
+
+<details>
+<summary>Cultures that never receive it (21)</summary>
+
+[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) · [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) · [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) · [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) · [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) · [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) · [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian) · [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) · [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) · [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian) · [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic) · [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) · [Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian) · [Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian)
+
+</details>
+
+Retinue whose arrival is tied to this trait: [Valerius Catullus](/Tarnholm/ris-wiki/wiki/ancillaries-v#valerius-catullus).
+
+<details>
+<summary>How it is gained — 10 triggers, at the start of the character's turn, on coming of age, when offered for adoption, when offered for marriage</summary>
+
+| When | Points | Chance | Conditions |
+|---|---|---:|---|
+| at the start of the character's turn | +3 | 10% | `IsGeneral and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 ) and Trait Plebeian = 0 and Trait Equestrian = 0 and Trait Patrician = 0` |
+| at the start of the character's turn | +3 | 33% | `IsGeneral and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 ) and Trait Plebeian = 0 and Trait Equestrian = 0 and Trait Patrician = 0` |
+| at the start of the character's turn | +3 | 45% | `IsGeneral and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 ) and Trait Plebeian = 0 and Trait Equestrian = 0 and Trait Patrician = 0` |
+| at the start of the character's turn | +3 | 20% | `IsGeneral and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 ) and Trait Plebeian = 0 and Trait Equestrian = 0 and Trait Patrician = 0` |
+| at the start of the character's turn | +3 | 25% | `IsGeneral and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 ) and Trait Plebeian = 0 and Trait Equestrian = 0 and Trait Patrician = 0` |
+| on coming of age | +3 | 100% | `FatherTrait Patrician = 1 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
+| when offered for adoption | +3 | 100% | `FatherTrait Patrician = 1 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 ) and Trait Equestrian = 1` |
+| when offered for adoption | +3 | 100% | `FatherTrait Patrician = 1 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 ) and Trait Plebeian = 1` |
+| when offered for marriage | +3 | 100% | `FatherTrait Patrician = 1 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 ) and Trait Equestrian = 1` |
+| when offered for marriage | +3 | 100% | `FatherTrait Patrician = 1 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 ) and Trait Plebeian = 1` |
+
+</details>
+
+---
+
+### Pawn of the Gods
+
+Appears on family members — generals, governors, leaders · **3** levels · cannot fall back below level 2.
+
+| Level | At points | Effects |
+|---|---:|---|
+| **Pawn of the Gods** | 1 | -1 Influence |
+| **Falling Sickness** | 3 | -2 Influence |
+| **Touched by the Gods** | 4 | -3 Influence |
+
+<details>
+<summary>What the game says at each level</summary>
+
+**Pawn of the Gods** — This man’s life is clearly in the hands of the gods. Unfortunately, the gods seem to be playing a game of dice with it, and no one’s quite sure whether he’s winning or losing.
+
+**Falling Sickness** — Chosen by the gods for greatness, or at least for spectacular fall from grace. This man’s sudden collapses to the ground are either divine trances or a very dramatic way of avoiding doing any work.
+
+**Touched by the Gods** — The gods have their eye on this man, though whether it's out of affection or amusement is anyone’s guess. His fate is bound for greatness… or at the very least, a front-row seat to disaster.
+
+
+</details>
+
+Retinue whose arrival is tied to this trait: [Blind Prophet](/Tarnholm/ris-wiki/wiki/ancillaries-b#blind-prophet), [Healer](/Tarnholm/ris-wiki/wiki/ancillaries-h#healer).
+
+<details>
+<summary>How it is gained — 3 triggers, on coming of age, at the end of the character's turn, ending a turn in a settlement</summary>
+
+| When | Points | Chance | Conditions |
+|---|---|---:|---|
+| on coming of age | +1 | 2% | `Trait ICERating >= 4` |
+| at the end of the character's turn | +1 | 1% | `Trait TouchedByTheGods >= 1` |
+| ending a turn in a settlement | +1 | 2% | `SettlementHasPlague and Trait TouchedByTheGods < 3 and IsGeneral` |
+
+</details>
+
+---
+
+### Pelagone
+
+Appears on every character, agents included · sons inherit it 1% of the time · never on 12 of the cultures.
+
+**Effects:** no stat effects · grants the epithet _the Pelagone_
+
+> This man is a member of the Pelagones Tribe
+
+<details>
+<summary>Cultures that never receive it (12)</summary>
+
+[Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) · [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) · [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) · [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) · [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) · [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) · [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) · [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian)
+
+</details>
+
+_No trigger in the file grants this trait. It comes from the campaign script, from birth, or from inheritance — the trait file itself does not say which._
+
+---
+
+### Penestai
+
+Appears on every character, agents included · sons inherit it 1% of the time · never on 12 of the cultures.
+
+**Effects:** no stat effects · grants the epithet _the Penestian_
+
+> This man hails from the Penestai, an Illyrian tribe inhabiting the chora around the city of Uskana, north of lake Lychnidos. This city sits in a strategic position that has been of great importance to Macedonian kings wanting to protect their inland or Illyrians planning to invade.
+
+<details>
+<summary>Cultures that never receive it (12)</summary>
+
+[Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) · [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) · [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) · [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) · [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) · [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) · [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) · [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian)
+
+</details>
+
+_No trigger in the file grants this trait. It comes from the campaign script, from birth, or from inheritance — the trait file itself does not say which._
+
+---
+
+### Pentarch
+
+Appears on family members — generals, governors, leaders · pulls against [Pentarch](/Tarnholm/ris-wiki/wiki/traits-p#pentarch-pentarchies) · never on 17 of the cultures.
+
+**Effects:** +1 Influence
+
+> The Pentarchs are five magistrates who hold great power, and might the real power in Carthage. \nThe magistrates of five have under them many important matters: choosing the supreme council of One Hundred and Four (who answer to these men), and should hold office longer than other magistrates (for they are virtually rulers both before and after they hold office). These are oligarchical features, but their being without salary and not elected by lot are characteristic of aristocracy, thus the two forms of government are mixed together.
+
+<details>
+<summary>Cultures that never receive it (17)</summary>
+
+[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) · [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) · [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) · [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) · [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) · [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) · [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian) · [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) · [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) · [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) · [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian)
+
+</details>
+
+<details>
+<summary>How it is gained — 1 trigger, at the end of the character's turn</summary>
+
+| When | Points | Chance | Conditions |
+|---|---|---:|---|
+| at the end of the character's turn | +2 | 100% | `FactionType carthage and Trait Pentarchies = 1 and Trait Pentarchies_Term = 2 and Trait Former_Pentarchies = 0` |
+
+</details>
+
+---
+
+### Pentarch (Pentarchies)
+
+Appears on family members — generals, governors, leaders · pulls against [The People's Assembly](/Tarnholm/ris-wiki/wiki/traits-t#the-people-s-assembly), [Shophet](/Tarnholm/ris-wiki/wiki/traits-s#shophet), [Pentarch](/Tarnholm/ris-wiki/wiki/traits-p#pentarch) · at most **5** characters may hold it · never on 17 of the cultures.
+
+**Effects:** +1 Influence, +1 Law
+
+> The Pentarchs are five magistrates who hold great power, and might the real power in Carthage. \nThe magistrates of five have under them many important matters: choosing the supreme council of One Hundred and Four (who answer to these men), and should hold office longer than other magistrates (for they are virtually rulers both before and after they hold office). These are oligarchical features, but their being without salary and not elected by lot are characteristic of aristocracy, thus the two forms of government are mixed together.
+
+<details>
+<summary>Cultures that never receive it (17)</summary>
+
+[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) · [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) · [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) · [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) · [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) · [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) · [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian) · [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) · [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) · [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) · [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian)
+
+</details>
+
+<details>
+<summary>How it is gained — 3 triggers, at the end of the character's turn</summary>
+
+| When | Points | Chance | Conditions |
+|---|---|---:|---|
+| at the end of the character's turn | +1 | 40% | `FactionType carthage and Trait Carthaginian_Aristocrat = 1 and Trait Suffetes = 0 and Trait Pentarchies = 0 and Trait CarthWarLeader = 0 and Trait PoliticalSupport >= 3 and Trait NoPoliticsSkill < 1 and Trait Wealthy >= …` |
+| at the end of the character's turn | +1 | 50% | `FactionType carthage and Trait Carthaginian_Aristocrat = 1 and Trait Suffetes = 0 and Trait Pentarchies = 0 and Trait PoliticalSupport >= 3 and Trait CarthWarLeader = 0 and Trait NoPoliticsSkill < 2 and Trait WifeFamilyW…` |
+| at the end of the character's turn | +1 | 50% | `FactionType carthage and Trait Carthaginian_Aristocrat = 1 and Trait Suffetes = 0 and Trait Pentarchies = 0 and Trait PoliticalSupport >= 3 and Trait CarthWarLeader = 0 and Trait NoPoliticsSkill < 2 and Trait Duty >= 1` |
+
+</details>
+
+---
+
+### People-Pleaser
+
+Appears on family members — generals, governors, leaders · at most **1** character may hold it.
+
+**Effects:** -2 Unrest, -1 Law, -1 Command
+
+> This man is so desperate to be liked by everyone that he ends up agreeing to every suggestion, no matter how ridiculous. His lack of conviction makes him an easy target for manipulation.
+
+<details>
+<summary>How it is gained — 3 triggers, ending a turn in a settlement</summary>
+
+| When | Points | Chance | Conditions |
+|---|---|---:|---|
+| ending a turn in a settlement | +1 | 1% | `Trait YellowBileHumour < 1 and Trait BlackBileHumour > 0 and Trait Selflessness > 3 and Trait Eager_to_Please < 1 and Trait Duty < 1 and Trait Deranged < 1 and Trait Reclusive < 2 and Trait Aloof < 1` |
+| ending a turn in a settlement | +1 | 1% | `Trait Focused < 1 and Trait Coward > 0 and Trait Selflessness > 3 and Trait Eager_to_Please < 1 and Trait Duty < 1 and Trait Deranged < 1 and Trait Reclusive < 2 and Trait Aloof < 1` |
+| ending a turn in a settlement | +1 | 1% | `Trait Focused < 1 and Trait Gregarious > 1 and Trait Selflessness > 3 and Trait Eager_to_Please < 1 and Trait Duty < 1 and Trait Deranged < 1 and Trait Reclusive < 2 and Trait Aloof < 1` |
+
+</details>
+
+---
+
+### Perfectionist
+
+Appears on family members — generals, governors, leaders · at most **10** characters may hold it.
+
+**Effects:** -2 Influence, -1 Troop Morale, +1 Unrest, +10 Tax Collection, +2 Management
+
+> This man wants everything to be perfect and demands the highest standards possible at all times! His attempts to control situations and people often leads to several problems and conflicts in his life.
+
+<details>
+<summary>How it is gained — 5 triggers, on coming of age, when offered for adoption, when offered for marriage, at the end of the character's turn</summary>
+
+| When | Points | Chance | Conditions |
+|---|---|---:|---|
+| on coming of age | +1 | 3% | `Trait Selflessness < 2` |
+| on coming of age | +1 | 5% | `Trait NaturalIntelligence > 3 and Trait Selflessness < 4 and Trait NaturalEnergy > 3 and Trait NaturalCharisma > 3 and Trait Temperament < 4` |
+| when offered for adoption | +1 | 5% | `Trait Selflessness < 4 and Trait NaturalIntelligence > 3 and Trait NaturalEnergy > 3 and Trait NaturalCharisma > 3 and Trait Temperament < 4` |
+| when offered for marriage | +1 | 5% | `Trait Selflessness < 4 and Trait NaturalIntelligence > 3 and Trait NaturalEnergy > 3 and Trait NaturalCharisma > 3 and Trait Temperament < 4` |
+| at the end of the character's turn | +1 | 1% | `IsGeneral and Trait Selflessness < 4 and Trait NaturalIntelligence > 3 and Trait NaturalEnergy > 3 and Trait NaturalCharisma > 3 and Trait Temperament < 4 and RandomPercent < 15` |
+
+</details>
+
+---
+
+### Pergamene
+
+Appears on family members — generals, governors, leaders · sons inherit it 1% of the time · never on 17 of the cultures.
+
+**Effects:** no stat effects · grants the epithet _of Pergamon_
+
+> This man is a citizen of Pergamon. Pergamon’s lords rule by intelligence as well as generosity, its library being one of the very best in the entire Hellenic world.
+
+<details>
+<summary>Cultures that never receive it (17)</summary>
+
+[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) · [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian) · [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) · [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) · [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) · [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) · [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) · [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) · [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) · [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian)
+
+</details>
+
+_No trigger in the file grants this trait. It comes from the campaign script, from birth, or from inheritance — the trait file itself does not say which._
+
+---
+
+### Perinthian
+
+Appears on every character, agents included · sons inherit it 1% of the time · never on 17 of the cultures.
+
+**Effects:** no stat effects · grants the epithet _of Perinthos_
+
+> This man is from Perinthos on the Thracian coast of the Propontis. Originally a Thracian settlement on which the Samians superimposed a colony which became a central trade node between Thrace and Greece.
+
+<details>
+<summary>Cultures that never receive it (17)</summary>
+
+[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) · [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian) · [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) · [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) · [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) · [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) · [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) · [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) · [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) · [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian)
+
+</details>
+
+<details>
+<summary>How it is gained — 9 triggers, when offered for marriage, when offered for adoption, lesser general offered for adoption</summary>
+
+| When | Points | Chance | Conditions |
+|---|---|---:|---|
+| when offered for marriage | +1 | 100% | `FactionType seleucid and Trait GreekCityAssigned < 1 and I_SettlementOwner Perinthos = seleucid and RandomPercent < 3` |
+| when offered for adoption | +1 | 100% | `FactionType seleucid and Trait GreekCityAssigned < 1 and I_SettlementOwner Perinthos = seleucid and RandomPercent < 3` |
+| lesser general offered for adoption | +1 | 100% | `FactionType seleucid and Trait GreekCityAssigned < 1 and I_SettlementOwner Perinthos = seleucid and RandomPercent < 3` |
+| when offered for marriage | +1 | 100% | `FactionType ptolemaic and Trait GreekCityAssigned < 1 and I_SettlementOwner Perinthos = ptolemaic and RandomPercent < 3` |
+| when offered for adoption | +1 | 100% | `FactionType ptolemaic and Trait GreekCityAssigned < 1 and I_SettlementOwner Perinthos = ptolemaic and RandomPercent < 3` |
+| lesser general offered for adoption | +1 | 100% | `FactionType ptolemaic and Trait GreekCityAssigned < 1 and I_SettlementOwner Perinthos = ptolemaic and RandomPercent < 3` |
+| when offered for marriage | +1 | 100% | `FactionType antigonid and Trait GreekCityAssigned < 1 and I_SettlementOwner Perinthos = antigonid and RandomPercent < 3` |
+| when offered for adoption | +1 | 100% | `FactionType antigonid and Trait GreekCityAssigned < 1 and I_SettlementOwner Perinthos = antigonid and RandomPercent < 3` |
+| lesser general offered for adoption | +1 | 100% | `FactionType antigonid and Trait GreekCityAssigned < 1 and I_SettlementOwner Perinthos = antigonid and RandomPercent < 3` |
+
+</details>
+
+---
+
+### Perioikos
+
+Appears on every character, agents included · pulls against [Spartiates](/Tarnholm/ris-wiki/wiki/traits-s#spartiates), [Neodamodeis](/Tarnholm/ris-wiki/wiki/traits-n#neodamodeis) · never on 17 of the cultures.
+
+**Effects:** +1 Management, +5 Trading, -1 Influence
+
+> Under the rule of Sparta, the perioikoi ‘dwellers round about’, were neighbouring people, often constituting groups of subjects or half-citizens, normally with local self-government. The best known group of perioikoi are those of the Spartan state. The origins of their status and ethnic affiliation are unclear, though their dialect was the Laconian Doric common to all the state's inhabitants.\nLike the full citizen Spartiates, perioikoi were counted as Lacedaemonians in military contexts, serving not only in the Spartan army but even in the same regiments. But they had no say in the making of Spartan policy and seem to have been subject to special taxation, and so can be considered at best second-class citizens of Sparta. Their status in Sparta was akin to that of an ally in the Peloponnesian League. The perioikic poleis possessed local autonomy and their own religious sanctuaries but were entirely subject to Sparta in foreign policy. Social stratification within the perioikic communities is on record; we read in Xenophon both of ‘gentlemen’ perioikoi and of a named perioikic cavalryman; they were presumably substantial landowners. But humbler perioikoi profited from the Spartans' abstention from all economic activity, by providing them with raw materials (notably iron) and objects of manufacture and trade. Gytheum, the most important community, served Sparta both as chief port and as naval dockyard and muster station.\n\nThis man would make a good Governor, as he can acquire the economic traits and professions that Spartiates cannot, and he can be used as a General if necessary.
+
+<details>
+<summary>Cultures that never receive it (17)</summary>
+
+[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) · [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian) · [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) · [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) · [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) · [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) · [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) · [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) · [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) · [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian)
+
+</details>
+
+<details>
+<summary>How it is gained — 1 trigger, at the end of the character's turn</summary>
+
+| When | Points | Chance | Conditions |
+|---|---|---:|---|
+| at the end of the character's turn | +1 | 100% | `FactionType sparta and AgentType = family and EndedInSettlement and SettlementName Sparta and not Trait Spartiates > 0` |
+
+</details>
+
+---
+
+### Perrhaibian
+
+Appears on family members — generals, governors, leaders · sons inherit it 1% of the time · never on 17 of the cultures.
+
+**Effects:** no stat effects · grants the epithet _the Perrhaibian_
+
+> This man is Perrhaibian.
+
+<details>
+<summary>Cultures that never receive it (17)</summary>
+
+[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) · [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian) · [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) · [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) · [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) · [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) · [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) · [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) · [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) · [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian)
+
+</details>
+
+_No trigger in the file grants this trait. It comes from the campaign script, from birth, or from inheritance — the trait file itself does not say which._
+
+---
+
+### Pezon Taksies
+
+Appears on family members — generals, governors, leaders · pulls against [Eutaksian](/Tarnholm/ris-wiki/wiki/traits-e#eutaksian) · never on 16 of the cultures.
+
+**Effects:** +2 Movement Points
+
+> This man, with his veteran trainer, marches his infantry a lot, honing their skills in formations and movement as part of the "Pezon taksies" training.
+
+<details>
+<summary>Cultures that never receive it (16)</summary>
+
+[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) · [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian) · [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) · [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) · [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) · [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) · [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) · [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) · [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) · [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian)
+
+</details>
+
+<details>
+<summary>How it is gained — 1 trigger, ending a turn in a settlement</summary>
+
+| When | Points | Chance | Conditions |
+|---|---|---:|---|
+| ending a turn in a settlement | +1 | 50% | `Trait Gymnasiarches = 1 and Trait Pezon_Taksies = 0 and Trait Eutaksian = 0 and SettlementBuildingExists = academy and SettlementBuildingExists = stone_amphitheatre` |
+
+</details>
+
+---
+
+### Phalerae
+
+Appears on family members — generals, governors, leaders · **3** levels · pulls against [Doubtful Courage](/Tarnholm/ris-wiki/wiki/traits-d#doubtful-courage), [Disgraced](/Tarnholm/ris-wiki/wiki/traits-d#disgraced-losteagle) · cannot fall back below level 4 · never on 21 of the cultures.
+
+| Level | At points | Effects |
+|---|---:|---|
+| **Phalerae** | 1 | +1 Cavalry Command |
+| **Second Phalerae** | 2 | +1 Cavalry Command |
+| **Third Phalerae** | 3 | +1 Cavalry Command |
+
+<details>
+<summary>What the game says at each level</summary>
+
+**Phalerae** — This man has been awarded the Phalerae, a set of small discs of glass, paste or metal, sometimes painted or stamped, commonly of nine, but seven and five are also attested. During the early Republican days, this was awarded to infantry, but the award became more common to cavalry and Equestrians.
+
+**Second Phalerae** — This man has been awarded the Phalerae, a set of small discs of glass, paste or metal, sometimes painted or stamped, commonly of nine, but seven and five are also attested. During the early Republican days, this was awarded to infantry, but the award became more common to cavalry and Equestrians.
+
+**Third Phalerae** — This man has been awarded the Phalerae, a set of small discs of glass, paste or metal, sometimes painted or stamped, commonly of nine, but seven and five are also attested. During the early Republican days, this was awarded to infantry, but the award became more common to cavalry and Equestrians.
+
+
+</details>
+
+<details>
+<summary>Cultures that never receive it (21)</summary>
+
+[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) · [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) · [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) · [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) · [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) · [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) · [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian) · [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) · [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) · [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian) · [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic) · [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) · [Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian) · [Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian)
+
+</details>
+
+<details>
+<summary>How it is gained — 10 triggers, after a battle</summary>
+
+| When | Points | Chance | Conditions |
+|---|---|---:|---|
+| after a battle | +1 | 100% | `IsGeneral and Trait Equestrian = 1 and Trait Marian_Reforms_Legatus_Trait2 = 0 and Trait Patrician_Military_Tree = 0 and Trait Roman_Cavalry_Decurion = 0` |
+| after a battle | +1 | 100% | `IsGeneral and Trait Equestrian = 1 and Trait Marian_Reforms_Legatus_Trait2 = 1 and Trait Equestrian_Military_Tree = 0 and Trait Equestrian_Praefectus_Cohortis = 0` |
+| after a battle | +1 | 20% | `IsGeneral and GeneralFoughtInCombat and WonBattle and Trait Equestrian = 1 and BattleSuccess = crushing and BattleOdds > 1.0 and BattleOdds < 1.4 and not Trait Coward > 0` |
+| after a battle | +1 | 33% | `IsGeneral and GeneralFoughtInCombat and WonBattle and Trait Equestrian = 1 and BattleSuccess >= clear and BattleOdds > 0.9 and BattleOdds < 1.1 and not Trait Coward > 0` |
+| after a battle | +1 | 48% | `IsGeneral and GeneralFoughtInCombat and WonBattle and Trait Equestrian = 1 and BattleOdds > 0.7 and BattleOdds < 1.0 and BattleSuccess >= average and not Trait Coward > 0` |
+| after a battle | +1 | 60% | `IsGeneral and GeneralFoughtInCombat and WonBattle and Trait Equestrian = 1 and BattleOdds < 0.8 and BattleSuccess >= close and not Trait Coward > 0` |
+| after a battle | +1 | 10% | `IsGeneral and not GeneralFoughtInCombat and WonBattle and Trait Equestrian = 1 and BattleSuccess = crushing and BattleOdds > 1.0 and BattleOdds < 1.4 and not Trait Coward > 0` |
+| after a battle | +1 | 16% | `IsGeneral and not GeneralFoughtInCombat and WonBattle and Trait Equestrian = 1 and BattleSuccess >= clear and BattleOdds > 0.9 and BattleOdds < 1.1 and not Trait Coward > 0` |
+| after a battle | +1 | 24% | `IsGeneral and not GeneralFoughtInCombat and WonBattle and Trait Equestrian = 1 and BattleOdds > 0.7 and BattleOdds < 1.0 and BattleSuccess >= average and not Trait Coward > 0` |
+| after a battle | +1 | 30% | `IsGeneral and not GeneralFoughtInCombat and WonBattle and Trait Equestrian = 1 and BattleOdds < 0.8 and BattleSuccess >= close and not Trait Coward > 0` |
+
+</details>
+
+---
+
+### Phanagoreian
+
+Appears on every character, agents included · sons inherit it 1% of the time · never on 17 of the cultures.
+
+**Effects:** no stat effects · grants the epithet _of Phanagoreia_
+
+> This man is from Phanagoreia, the largest Greek city on the Korokondamitis limne.
+
+<details>
+<summary>Cultures that never receive it (17)</summary>
+
+[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) · [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian) · [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) · [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) · [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) · [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) · [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) · [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) · [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) · [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian)
+
+</details>
+
+_No trigger in the file grants this trait. It comes from the campaign script, from birth, or from inheritance — the trait file itself does not say which._
+
+---
+
+### Phanagorian
+
+Appears on family members — generals, governors, leaders · sons inherit it 1% of the time · never on 17 of the cultures.
+
+**Effects:** +5 Trading · grants the epithet _of Phanagoria_
+
+> This man is a citizen of Phanagoria, the largest Greek colony on the Taman peninsula. Phanagoria became the great emporium for all traffic between the coast of Palus Maeotis and the countries on the southern side of the Caucasus.
+
+<details>
+<summary>Cultures that never receive it (17)</summary>
+
+[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) · [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian) · [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) · [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) · [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) · [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) · [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) · [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) · [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) · [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian)
+
+</details>
+
+_No trigger in the file grants this trait. It comes from the campaign script, from birth, or from inheritance — the trait file itself does not say which._
+
+---
+
+### Pharian
+
+Appears on every character, agents included · sons inherit it 1% of the time · never on 17 of the cultures.
+
+**Effects:** no stat effects · grants the epithet _of Pharos_
+
+> This man is from Pharos, centre of the sailing routes in the Adriatic. This location was spear won after the Greeks and their allies defeated the Iadasinoi in the vicinity.
+
+<details>
+<summary>Cultures that never receive it (17)</summary>
+
+[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) · [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian) · [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) · [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) · [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) · [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) · [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) · [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) · [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) · [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian)
+
+</details>
+
+<details>
+<summary>How it is gained — 15 triggers, when offered for marriage, when offered for adoption, lesser general offered for adoption</summary>
+
+| When | Points | Chance | Conditions |
+|---|---|---:|---|
+| when offered for marriage | +1 | 100% | `FactionType athens and Trait GreekCityAssigned < 1 and I_SettlementOwner Pharos = athens and RandomPercent < 3` |
+| when offered for adoption | +1 | 100% | `FactionType athens and Trait GreekCityAssigned < 1 and I_SettlementOwner Pharos = athens and RandomPercent < 3` |
+| lesser general offered for adoption | +1 | 100% | `FactionType athens and Trait GreekCityAssigned < 1 and I_SettlementOwner Pharos = athens and RandomPercent < 3` |
+| when offered for marriage | +1 | 100% | `FactionType syracuse and Trait GreekCityAssigned < 1 and I_SettlementOwner Pharos = syracuse and RandomPercent < 4` |
+| when offered for adoption | +1 | 100% | `FactionType syracuse and Trait GreekCityAssigned < 1 and I_SettlementOwner Pharos = syracuse and RandomPercent < 4` |
+| lesser general offered for adoption | +1 | 100% | `FactionType syracuse and Trait GreekCityAssigned < 1 and I_SettlementOwner Pharos = syracuse and RandomPercent < 4` |
+| when offered for marriage | +1 | 100% | `FactionType seleucid and Trait GreekCityAssigned < 1 and I_SettlementOwner Pharos = seleucid and RandomPercent < 3` |
+| when offered for adoption | +1 | 100% | `FactionType seleucid and Trait GreekCityAssigned < 1 and I_SettlementOwner Pharos = seleucid and RandomPercent < 3` |
+| lesser general offered for adoption | +1 | 100% | `FactionType seleucid and Trait GreekCityAssigned < 1 and I_SettlementOwner Pharos = seleucid and RandomPercent < 3` |
+| when offered for marriage | +1 | 100% | `FactionType ptolemaic and Trait GreekCityAssigned < 1 and I_SettlementOwner Pharos = ptolemaic and RandomPercent < 3` |
+| when offered for adoption | +1 | 100% | `FactionType ptolemaic and Trait GreekCityAssigned < 1 and I_SettlementOwner Pharos = ptolemaic and RandomPercent < 3` |
+| lesser general offered for adoption | +1 | 100% | `FactionType ptolemaic and Trait GreekCityAssigned < 1 and I_SettlementOwner Pharos = ptolemaic and RandomPercent < 3` |
+| when offered for marriage | +1 | 100% | `FactionType antigonid and Trait GreekCityAssigned < 1 and I_SettlementOwner Pharos = antigonid and RandomPercent < 3` |
+| when offered for adoption | +1 | 100% | `FactionType antigonid and Trait GreekCityAssigned < 1 and I_SettlementOwner Pharos = antigonid and RandomPercent < 3` |
+| lesser general offered for adoption | +1 | 100% | `FactionType antigonid and Trait GreekCityAssigned < 1 and I_SettlementOwner Pharos = antigonid and RandomPercent < 3` |
+
+</details>
+
+---
+
+### Phasian
+
+Appears on every character, agents included · sons inherit it 1% of the time · never on 17 of the cultures.
+
+**Effects:** no stat effects · grants the epithet _of Phasis_
+
+> This man is from Phasis, a mixed Helleno-Barbaric city on the mouth of the homonymous river.
+
+<details>
+<summary>Cultures that never receive it (17)</summary>
+
+[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) · [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian) · [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) · [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) · [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) · [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) · [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) · [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) · [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) · [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian)
+
+</details>
+
+<details>
+<summary>How it is gained — 12 triggers, when offered for marriage, when offered for adoption, lesser general offered for adoption</summary>
+
+| When | Points | Chance | Conditions |
+|---|---|---:|---|
+| when offered for marriage | +1 | 100% | `FactionType athens and Trait GreekCityAssigned < 1 and I_SettlementOwner Phasis = athens and RandomPercent < 3` |
+| when offered for adoption | +1 | 100% | `FactionType athens and Trait GreekCityAssigned < 1 and I_SettlementOwner Phasis = athens and RandomPercent < 3` |
+| lesser general offered for adoption | +1 | 100% | `FactionType athens and Trait GreekCityAssigned < 1 and I_SettlementOwner Phasis = athens and RandomPercent < 3` |
+| when offered for marriage | +1 | 100% | `FactionType seleucid and Trait GreekCityAssigned < 1 and I_SettlementOwner Phasis = seleucid and RandomPercent < 3` |
+| when offered for adoption | +1 | 100% | `FactionType seleucid and Trait GreekCityAssigned < 1 and I_SettlementOwner Phasis = seleucid and RandomPercent < 3` |
+| lesser general offered for adoption | +1 | 100% | `FactionType seleucid and Trait GreekCityAssigned < 1 and I_SettlementOwner Phasis = seleucid and RandomPercent < 3` |
+| when offered for marriage | +1 | 100% | `FactionType ptolemaic and Trait GreekCityAssigned < 1 and I_SettlementOwner Phasis = ptolemaic and RandomPercent < 3` |
+| when offered for adoption | +1 | 100% | `FactionType ptolemaic and Trait GreekCityAssigned < 1 and I_SettlementOwner Phasis = ptolemaic and RandomPercent < 3` |
+| lesser general offered for adoption | +1 | 100% | `FactionType ptolemaic and Trait GreekCityAssigned < 1 and I_SettlementOwner Phasis = ptolemaic and RandomPercent < 3` |
+| when offered for marriage | +1 | 100% | `FactionType antigonid and Trait GreekCityAssigned < 1 and I_SettlementOwner Phasis = antigonid and RandomPercent < 3` |
+| when offered for adoption | +1 | 100% | `FactionType antigonid and Trait GreekCityAssigned < 1 and I_SettlementOwner Phasis = antigonid and RandomPercent < 3` |
+| lesser general offered for adoption | +1 | 100% | `FactionType antigonid and Trait GreekCityAssigned < 1 and I_SettlementOwner Phasis = antigonid and RandomPercent < 3` |
+
+</details>
+
+---
+
+### Philadelphos
+
+Appears on family members — generals, governors, leaders · at most **4** characters may hold it · never on 17 of the cultures.
+
+**Effects:** +1 Influence · grants the epithet _Philadelphos_
+
+> This man's has added the epithet of "Philadelphos" ('Brother Loving') to his name. \nHe is known for his loyalty and devotion to his brother, and from this day forward in all official documents he will have this epithet added to his name.
+
+<details>
+<summary>Cultures that never receive it (17)</summary>
+
+[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) · [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian) · [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) · [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) · [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) · [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) · [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) · [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) · [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) · [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian)
+
+</details>
+
+<details>
+<summary>How it is gained — 1 trigger, at the end of the character's turn</summary>
+
+| When | Points | Chance | Conditions |
+|---|---|---:|---|
+| at the end of the character's turn | +1 | 5% | `IsGeneral and CultureType greek and Trait Selflessness > 3 and Trait Temperament > 3 and Trait Philometor = 0 and Trait Philadelphos = 0 and Trait Philopator = 0 and ( Trait Hierax = 0 or Trait Aniketos < 1 or Trait Mono…` |
+
+</details>
+
+---
+
+### Philellenos
+
+Appears on family members — generals, governors, leaders · at most **5** characters may hold it · never on 16 of the cultures.
+
+**Effects:** no stat effects · grants the epithet _Philellenos_
+
+> This man has been hailed as lover/friend of Greeks. Whether it's reciting Homer, debating philosophy in the agora, or feasting on olives and fine wine under the eye of Athena, this man has dedicated himself to the Greek ways. His admiration for their art and their gods knows no bounds. While others might see him as overly infatuated with the Hellenes, he insists he’s merely appreciating excellence.
+
+<details>
+<summary>Cultures that never receive it (16)</summary>
+
+[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) · [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian) · [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) · [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) · [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) · [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) · [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) · [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) · [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) · [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian)
+
+</details>
+
+<details>
+<summary>How it is gained — 2 triggers, ending a turn in a settlement</summary>
+
+| When | Points | Chance | Conditions |
+|---|---|---:|---|
+| ending a turn in a settlement | +1 | 5% | `Trait Xenophilia > 1 and not CultureType greek and not CultureType w_hellenistic and not CultureType e_hellenistic and HasResource aor_greek and SettlementOrderLevel law >= 10 and Trait Philellenos = 0` |
+| ending a turn in a settlement | +1 | 5% | `Trait LikesLocalCulture > 1 and not CultureType greek and not CultureType w_hellenistic and not CultureType e_hellenistic and HasResource aor_greek and SettlementOrderLevel law >= 10 and Trait Philellenos = 0` |
+
+</details>
+
+---
+
+### Philhellenos
+
+Appears on family members — generals, governors, leaders · pulls against [Unwilling to Learn](/Tarnholm/ris-wiki/wiki/traits-u#unwilling-to-learn), [Ignorant](/Tarnholm/ris-wiki/wiki/traits-i#ignorant), [Mishellene](/Tarnholm/ris-wiki/wiki/traits-m#mishellene).
+
+**Effects:** +1 Influence
+
+> This man has acquired a fondness and appreciation for Greek culture and manners, especially their wine. He even imitates their customs in his behaviour and appearance, which gives him a certain aura of sophistication gaining him recognition among his peers, although some denounce him for abandoning the ways of the ancestors.
+
+Retinue whose arrival is tied to this trait: [Greek Architect](/Tarnholm/ris-wiki/wiki/ancillaries-g#greek-architect).
+
+<details>
+<summary>How it is gained — 39 triggers, on coming of age, when offered for adoption, lesser general offered for adoption, when offered for marriage</summary>
+
+| When | Points | Chance | Conditions |
+|---|---|---:|---|
+| on coming of age | +1 | 10% | `CultureType carthaginian and Trait Ignorance < 1 and Trait Scholarly < 1 and Trait Unschooled < 1 and Trait NaturalIntelligence > 3` |
+| when offered for adoption | +1 | 10% | `( FactionType odrysians or FactionType paeonia or FactionType tylis or FactionType bessi or FactionType cabyle or FactionType asti or FactionType triballi or FactionType dentheletae or FactionType maedi ) and FactionLead…` |
+| lesser general offered for adoption | +1 | 10% | `( FactionType odrysians or FactionType paeonia or FactionType tylis or FactionType bessi or FactionType cabyle or FactionType asti or FactionType triballi or FactionType dentheletae or FactionType maedi ) and FactionLead…` |
+| when offered for marriage | +1 | 10% | `( FactionType odrysians or FactionType paeonia or FactionType tylis or FactionType bessi or FactionType cabyle or FactionType asti or FactionType triballi or FactionType dentheletae or FactionType maedi ) and FactionLead…` |
+| when offered for adoption | +1 | 10% | `( FactionType odrysians or FactionType paeonia or FactionType tylis or FactionType bessi or FactionType cabyle or FactionType asti or FactionType triballi or FactionType dentheletae or FactionType maedi ) and FactionLead…` |
+| lesser general offered for adoption | +1 | 15% | `( FactionType odrysians or FactionType paeonia or FactionType tylis or FactionType bessi or FactionType cabyle or FactionType asti or FactionType triballi or FactionType dentheletae or FactionType maedi ) and FactionLead…` |
+| lesser general offered for adoption | +1 | 15% | `( FactionType odrysians or FactionType paeonia or FactionType tylis or FactionType bessi or FactionType cabyle or FactionType asti or FactionType triballi or FactionType dentheletae or FactionType maedi ) and FactionLead…` |
+| when offered for marriage | +1 | 15% | `( FactionType odrysians or FactionType paeonia or FactionType tylis or FactionType bessi or FactionType cabyle or FactionType asti or FactionType triballi or FactionType dentheletae or FactionType maedi ) and FactionLead…` |
+| on coming of age | +1 | 15% | `( FactionType odrysians or FactionType paeonia or FactionType tylis or FactionType bessi or FactionType cabyle or FactionType asti or FactionType triballi or FactionType dentheletae or FactionType maedi ) and Trait Being…` |
+| when offered for adoption | +1 | 5% | `FactionType carthage and FactionLeaderTrait BeingPhoenician > 0` |
+| when offered for marriage | +1 | 5% | `FactionType carthage and FactionLeaderTrait BeingPhoenician > 0` |
+| when offered for marriage | +1 | 20% | `FactionType carthage and FactionLeaderTrait BeingDorian > 0` |
+| when offered for adoption | +1 | 20% | `FactionType carthage and FactionLeaderTrait BeingDorian > 0` |
+| at the start of the character's turn | +1 | 3% | `FactionType carthage and Trait ReligionAssigned < 1` |
+| when offered for adoption | +1 | 5% | `( FactionType illyrian_kingdom or FactionType ardiaei or FactionType labeatae )` |
+| when offered for marriage | +1 | 5% | `( FactionType illyrian_kingdom or FactionType ardiaei or FactionType labeatae )` |
+| lesser general offered for adoption | +1 | 5% | `( FactionType illyrian_kingdom or FactionType ardiaei or FactionType labeatae )` |
+| accept bribe | +1 | 5% | `( FactionType illyrian_kingdom or FactionType ardiaei or FactionType labeatae ) and Trait ReligionAssigned < 1` |
+| at the start of the character's turn | +1 | 5% | `( FactionType illyrian_kingdom or FactionType iapodes or FactionType ardiaei or FactionType labeatae ) and Trait ReligionAssigned < 1` |
+| when offered for adoption | +1 | 5% | `FactionType histri` |
+| when offered for marriage | +1 | 5% | `FactionType histri` |
+| lesser general offered for adoption | +1 | 5% | `FactionType histri` |
+| accept bribe | +1 | 5% | `FactionType histri and Trait ReligionAssigned < 1` |
+| at the start of the character's turn | +1 | 5% | `FactionType histri and Trait ReligionAssigned < 1` |
+| when offered for adoption | +1 | 5% | `FactionType liburni` |
+| when offered for marriage | +1 | 5% | `FactionType liburni` |
+| lesser general offered for adoption | +1 | 5% | `FactionType liburni` |
+| accept bribe | +1 | 5% | `FactionType liburni and Trait ReligionAssigned < 1` |
+| at the start of the character's turn | +1 | 5% | `FactionType liburni and Trait ReligionAssigned < 1` |
+| when offered for adoption | +1 | 5% | `FactionType dardania` |
+| when offered for marriage | +1 | 5% | `FactionType dardania` |
+| lesser general offered for adoption | +1 | 5% | `FactionType dardania` |
+| accept bribe | +1 | 5% | `FactionType dardania and Trait ReligionAssigned < 1` |
+| at the start of the character's turn | +1 | 5% | `FactionType dardania and Trait ReligionAssigned < 1` |
+| when offered for marriage | +1 | 5% | `( FactionType delmatae or FactionType daesitiates or FactionType iapodes )` |
+| lesser general offered for adoption | +1 | 5% | `( FactionType delmatae or FactionType daesitiates or FactionType iapodes )` |
+| accept bribe | +1 | 5% | `( FactionType delmatae or FactionType daesitiates or FactionType iapodes ) and Trait ReligionAssigned < 1` |
+| at the start of the character's turn | +1 | 5% | `( FactionType delmatae or FactionType daesitiates or FactionType iapodes ) and Trait ReligionAssigned < 1` |
+| ending a turn in a settlement | +1 | 1% | `Trait Pious > 1 and Attribute Influence >= 2 and ( FactionType odrysians or FactionType paeonia or FactionType bithynia or FactionType tylis or FactionType bessi or FactionType cabyle or FactionType asti or FactionType t…` |
+
+</details>
+
+---
+
+### Philometor
+
+Appears on family members — generals, governors, leaders · at most **4** characters may hold it · never on 17 of the cultures.
+
+**Effects:** +1 Influence · grants the epithet _Philometor_
+
+> This man's has added the epithet of "Philometor" (meaning "mother-loving") to his name. \nHe is known for his loyalty and devotion to his mother, and from this day forward in all official documents he will have this epithet added to his name.
+
+<details>
+<summary>Cultures that never receive it (17)</summary>
+
+[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) · [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian) · [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) · [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) · [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) · [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) · [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) · [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) · [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) · [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian)
+
+</details>
+
+<details>
+<summary>How it is gained — 1 trigger, at the end of the character's turn</summary>
+
+| When | Points | Chance | Conditions |
+|---|---|---:|---|
+| at the end of the character's turn | +1 | 5% | `IsGeneral and CultureType greek and Trait Selflessness > 3 and Trait Temperament > 3 and Trait Philometor = 0 and Trait Philadelphos = 0 and Trait Philopator = 0 and ( Trait Hierax = 0 or Trait Aniketos < 1 or Trait Mono…` |
+
+</details>
+
+---
+
+### Philopator
+
+Appears on family members — generals, governors, leaders · at most **4** characters may hold it · never on 17 of the cultures.
+
+**Effects:** +1 Influence · grants the epithet _Philopator_
+
+> This man's has added the epithet of "Philopator" ('Father Loving') to his name. \nHe is known for his loyalty and devotion to his father and from this day forward in all official documents he will have this epithet added to his name.
+
+<details>
+<summary>Cultures that never receive it (17)</summary>
+
+[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) · [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian) · [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) · [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) · [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) · [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) · [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) · [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) · [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) · [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian)
+
+</details>
+
+<details>
+<summary>How it is gained — 1 trigger, at the end of the character's turn</summary>
+
+| When | Points | Chance | Conditions |
+|---|---|---:|---|
+| at the end of the character's turn | +1 | 5% | `IsGeneral and CultureType greek and Trait Selflessness > 3 and Trait Temperament > 3 and Trait Philometor = 0 and Trait Philadelphos = 0 and Trait Philopator = 0 and ( Trait Hierax = 0 or Trait Aniketos < 1 or Trait Mono…` |
+
+</details>
+
+---
+
+### Philopatris
+
+Appears on family members — generals, governors, leaders · at most **3** characters may hold it · never on 17 of the cultures.
+
+**Effects:** +1 Influence, +10 Bribe Resistance · grants the epithet _Philopatris_
+
+> Recognized as someone who truly loves his fatherland, this man has received the epithet of Philopatris, meaning 'lover of his fatherland'. This is an honorific bestowed on him by either grateful cities, by the kings on their deceased parents or in some cases, siblings and from the middle of the 2nd century BC, by kings on themselves.
+
+<details>
+<summary>Cultures that never receive it (17)</summary>
+
+[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) · [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian) · [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) · [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) · [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) · [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) · [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) · [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) · [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) · [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian)
+
+</details>
+
+<details>
+<summary>How it is gained — 1 trigger, ending a turn in a settlement</summary>
+
+| When | Points | Chance | Conditions |
+|---|---|---:|---|
+| ending a turn in a settlement | +1 | 1% | `IsGeneral and FactionType cappadocia and EndedInSettlement and SettlementOrderLevel law >= 10 and Trait LoyaltyLevel > 5 and Trait Selflessness > 3 and Attribute Influence >= 3 and Trait Philopatris = 0` |
+
+</details>
+
+---
+
+### Philorhomaios
+
+Appears on family members — generals, governors, leaders · at most **2** characters may hold it · never on 16 of the cultures.
+
+**Effects:** no stat effects · grants the epithet _Philorhomaios_
+
+> This man has been hailed as a friend of the Romans, some might even say too friendly. With a talent for understanding Roman customs, gaining favour with their senators, the people see him as a bridge to the might of Rome, while his detractors say that he might also be a bridge for Rome to march across. Nevertheless, his charm, diplomacy, and occasional adoption of Roman customs have made him beloved by the Romans.
+
+<details>
+<summary>Cultures that never receive it (16)</summary>
+
+[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) · [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian) · [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) · [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) · [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) · [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) · [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) · [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) · [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) · [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian)
+
+</details>
+
+<details>
+<summary>How it is gained — 3 triggers, ending a turn in a settlement, at the end of the character's turn</summary>
+
+| When | Points | Chance | Conditions |
+|---|---|---:|---|
+| ending a turn in a settlement | +1 | 10% | `Trait Xenophilia > 1 and CultureType greek and not FactionType greeks and SettlementName Rome and Trait AttunedGovernor = 1 and Trait Philorhomaios = 0` |
+| ending a turn in a settlement | +1 | 10% | `Trait Xenophilia > 1 and CultureType w_hellenistic and not FactionType greeks and SettlementName Rome and Trait AttunedGovernor = 1 and Trait Philorhomaios = 0` |
+| at the end of the character's turn | +1 | 1% | `IsFactionLeader and CultureType greek and not FactionType greeks and not Trait HatesRoman > 0 and Trait Xenophilia > 1 and DiplomaticStanceFromCharacter romans_julii = Allied and Trait Philorhomaios = 0` |
+
+</details>
+
+---
+
+### Philos
+
+Appears on family members — generals, governors, leaders · pulls against [Setepenrameriamen](/Tarnholm/ris-wiki/wiki/traits-s#setepenrameriamen) · at most **10** characters may hold it.
+
+**Effects:** +1 Influence, +10 Bribe Resistance
+
+> This man is among the Philoi, the closest friends and advisers of the Pharaoh and thus part of his inner circle. Being part of the Philoi is a great boon to any man.
+
+<details>
+<summary>How it is gained — 2 triggers, at the end of the character's turn</summary>
+
+| When | Points | Chance | Conditions |
+|---|---|---:|---|
+| at the end of the character's turn | +1 | 10% | `Trait NaturalIntelligence > 2 and FactionType ptolemaic and not IsFactionLeader and not IsFactionHeir and Trait Philos < 1 and Trait NaturalCharisma > 3 and Attribute Influence >= 5 and Trait LoyaltyLevel > 4 and Trait D…` |
+| at the end of the character's turn | +1 | 5% | `Trait NaturalIntelligence > 2 and FactionType ptolemaic and not IsFactionLeader and not IsFactionHeir and Trait Philos < 1 and Trait NaturalCharisma > 3 and Attribute Influence >= 5 and Trait LoyaltyLevel > 4` |
+
+</details>
+
+---
+
+### Philos Tou Basileus
+
+Appears on family members — generals, governors, leaders · at most **15** characters may hold it · never on 16 of the cultures.
+
+**Effects:** +1 Command, +1 Influence
+
+> This man is a Senior General, and known as the 'King's Friend'.
+
+<details>
+<summary>Cultures that never receive it (16)</summary>
+
+[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) · [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian) · [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) · [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) · [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) · [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) · [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) · [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) · [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) · [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian)
+
+</details>
+
+<details>
+<summary>How it is gained — 1 trigger, at the end of the character's turn</summary>
+
+| When | Points | Chance | Conditions |
+|---|---|---:|---|
+| at the end of the character's turn | +1 | 1% | `IsGeneral and ( FactionType seleucid or FactionType ptolemaic or FactionType antigonid or FactionType bactria or FactionType seleucid_rebels or FactionType seleucid_rebels2 or FactionType ptolemaic_rebels or FactionType …` |
+
+</details>
+
+---
+
+### Philosophically Inclined
+
+Appears on family members — generals, governors, leaders · **3** levels · pulls against [Ignorant](/Tarnholm/ris-wiki/wiki/traits-i#ignorant) · cannot fall back below level 1 · never on 13 of the cultures.
+
+| Level | At points | Effects |
+|---|---:|---|
+| **Philosophically Inclined** | 4 | +1 Law, +10 Bribe Resistance |
+| **Philosopher** | 8 | +1 Management, +1 Law, +15 Bribe Resistance |
+| **Abstruse Philosopher** · epithet _the Philosopher_ | 12 | +2 Management, +1 Law, +20 Bribe Resistance |
+
+<details>
+<summary>What the game says at each level</summary>
+
+**Philosophically Inclined** — This man's reading and study have given him a good understanding of the complex problems of existence itself.
+
+**Philosopher** — This man has sought out knowledge and learning for its own sake, but the skills he has can be used for mundane matters.
+
+**Abstruse Philosopher** — This man has a deep understanding of philosophy, so much so that his reasoning is almost impenetrable to lesser men.
+
+
+</details>
+
+<details>
+<summary>Cultures that never receive it (13)</summary>
+
+[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) · [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian) · [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) · [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) · [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) · [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) · [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian)
+
+</details>
+
+Retinue whose arrival is tied to this trait: [Antigonus of Carystus](/Tarnholm/ris-wiki/wiki/ancillaries-a#antigonus-of-carystus), [Berossus](/Tarnholm/ris-wiki/wiki/ancillaries-b#berossus), [Chrysippus](/Tarnholm/ris-wiki/wiki/ancillaries-c#chrysippus), [Eratosthenes](/Tarnholm/ris-wiki/wiki/ancillaries-e#eratosthenes), [Philo of Larissa](/Tarnholm/ris-wiki/wiki/ancillaries-p#philo-of-larissa), [Philosopher](/Tarnholm/ris-wiki/wiki/ancillaries-p#philosopher), [Publius Nigidius Figulus](/Tarnholm/ris-wiki/wiki/ancillaries-p#publius-nigidius-figulus).
+
+<details>
+<summary>How it is gained — 22 triggers, on coming of age, ending a turn in a settlement</summary>
+
+| When | Points | Chance | Conditions |
+|---|---|---:|---|
+| on coming of age | +1 | 8% | `CultureType greek` |
+| on coming of age | +1 | 5% | `Trait Scholarly > 0 and Trait Ignorance < 1 and FatherTrait Scholarly > 1 and Trait Unschooled < 1 and Trait NaturalIntelligence > 3` |
+| ending a turn in a settlement | +1 | 1% | `Trait NaturalIntelligence > 3 and RandomPercent < 10 and SettlementBuildingExists >= academy and Trait Ignorance < 1 and Trait Insane <= 1 and not RemasteredEducation and Trait TurnsAlive < 4` |
+| ending a turn in a settlement | +1 | 2% | `Trait NaturalIntelligence > 3 and RandomPercent < 40 and SettlementBuildingExists >= academy and Trait Ignorance < 1 and Trait Insane <= 1 and RemasteredEducation and Trait TurnsAlive < 4` |
+| ending a turn in a settlement | +1 | 2% | `Trait NaturalIntelligence > 2 and RandomPercent < 40 and SettlementBuildingExists >= scriptorium and Trait Ignorance < 1 and Trait Insane <= 1 and not RemasteredEducation and Trait TurnsAlive < 5` |
+| ending a turn in a settlement | +1 | 2% | `Trait NaturalIntelligence > 2 and RandomPercent < 40 and SettlementBuildingExists >= scriptorium and Trait Ignorance < 1 and Trait Insane <= 1 and RemasteredEducation and Trait TurnsAlive < 5` |
+| ending a turn in a settlement | +1 | 1% | `Trait NaturalIntelligence > 2 and Trait Ignorance < 1 and Trait Insane <= 1 and SettlementBuildingExists = ludus_magnus and not RemasteredEducation and Trait NaturalEnergy > 2 and Trait TurnsAlive < 5` |
+| ending a turn in a settlement | +1 | 1% | `Trait NaturalIntelligence > 2 and Trait Ignorance < 1 and Trait Insane <= 1 and SettlementBuildingExists = ludus_magnus and not RemasteredEducation and Trait NaturalEnergy > 2 and Trait TurnsAlive < 5` |
+| ending a turn in a settlement | +1 | 1% | `Trait NaturalIntelligence > 2 and Trait Ignorance < 1 and Trait Insane <= 1 and SettlementName Alexandria and Trait NaturalEnergy > 2 and Trait TurnsAlive < 3` |
+| ending a turn in a settlement | +1 | 1% | `Trait NaturalIntelligence > 2 and Trait Ignorance < 1 and Trait Insane <= 1 and SettlementName Alexandria and Trait NaturalEnergy > 2 and Trait TurnsAlive < 3` |
+| ending a turn in a settlement | +1 | 1% | `Trait NaturalIntelligence > 2 and Trait Ignorance < 1 and Trait Insane <= 1 and SettlementName Syracuse and Trait NaturalEnergy > 2 and Trait TurnsAlive < 3` |
+| ending a turn in a settlement | +1 | 1% | `Trait NaturalIntelligence > 2 and Trait Ignorance < 1 and Trait Insane <= 1 and SettlementName Syracuse and Trait NaturalEnergy > 2 and Trait TurnsAlive < 3` |
+| ending a turn in a settlement | +1 | 1% | `Trait NaturalIntelligence > 2 and Trait Ignorance < 1 and Trait Insane <= 1 and SettlementName Carthage and Trait NaturalEnergy > 2 and Trait TurnsAlive < 3` |
+| ending a turn in a settlement | +1 | 1% | `Trait NaturalIntelligence > 2 and Trait Ignorance < 1 and Trait Insane <= 1 and SettlementName Carthage and Trait NaturalEnergy > 2 and Trait TurnsAlive < 3` |
+| ending a turn in a settlement | +1 | 1% | `Trait NaturalIntelligence > 2 and Trait Ignorance < 1 and Trait Insane <= 1 and SettlementName Pergamon and Trait NaturalEnergy > 2 and Trait TurnsAlive < 3` |
+| ending a turn in a settlement | +1 | 1% | `Trait NaturalIntelligence > 2 and Trait Ignorance < 1 and Trait Insane <= 1 and SettlementName Pergamon and Trait NaturalEnergy > 2 and Trait TurnsAlive < 3` |
+| ending a turn in a settlement | +1 | 1% | `Trait NaturalIntelligence > 2 and Trait Ignorance < 1 and Trait Insane <= 1 and SettlementName Athens and Trait NaturalEnergy > 2 and Trait TurnsAlive < 3` |
+| ending a turn in a settlement | +1 | 1% | `Trait NaturalIntelligence > 2 and Trait Ignorance < 1 and Trait Insane <= 1 and SettlementName Athens and Trait NaturalEnergy > 2 and Trait TurnsAlive < 3` |
+| ending a turn in a settlement | +1 | 1% | `Trait NaturalIntelligence > 2 and Trait Ignorance < 1 and Trait Insane <= 1 and SettlementBuildingExists = ludus_magnus and CultureType roman and RemasteredEducation and Trait NaturalEnergy > 2 and Trait TurnsAlive < 5` |
+| ending a turn in a settlement | +1 | 1% | `Trait NaturalIntelligence > 2 and Trait Ignorance < 1 and Trait Insane <= 1 and SettlementBuildingExists = ludus_magnus and CultureType roman and RemasteredEducation and Trait NaturalEnergy > 2 and Trait TurnsAlive < 5` |
+| ending a turn in a settlement | +1 | 1% | `IsGeneral and Trait Ignorance < 1 and Trait Insane <= 1 and SettlementBuildingExists = ludus_magnus and Trait Scholarly_Upbringing > 0 and Trait TurnsAlive < 5 and RandomPercent < 10` |
+| ending a turn in a settlement | +1 | 1% | `IsGeneral and Trait Ignorance < 1 and Trait Insane <= 1 and SettlementBuildingExists = ludus_magnus and Trait Scholarly_Upbringing > 0 and Trait TurnsAlive < 5 and RandomPercent < 10` |
+
+</details>
+
+---
+
+### Phoenician Culture
+
+Appears on every character, agents included · **3** levels · pulls against [Roman Culture](/Tarnholm/ris-wiki/wiki/traits-r#roman-culture), Greek Culture, [Egyptian Culture](/Tarnholm/ris-wiki/wiki/traits-e#egyptian-culture), [Anatolian Culture](/Tarnholm/ris-wiki/wiki/traits-a#anatolian-culture), [Mesopotamian Culture](/Tarnholm/ris-wiki/wiki/traits-m#mesopotamian-culture), [Germanic Culture](/Tarnholm/ris-wiki/wiki/traits-g#germanic-culture), [Celtic Culture](/Tarnholm/ris-wiki/wiki/traits-c#celtic-culture), [Iberian Culture](/Tarnholm/ris-wiki/wiki/traits-i#iberian-culture), [Scythian Culture](/Tarnholm/ris-wiki/wiki/traits-s#scythian-culture), [Thracian Culture](/Tarnholm/ris-wiki/wiki/traits-t#thracian-culture), [Illyrian Culture](/Tarnholm/ris-wiki/wiki/traits-i#illyrian-culture), [Libyan Culture](/Tarnholm/ris-wiki/wiki/traits-l#libyan-culture), [Indian](/Tarnholm/ris-wiki/wiki/traits-i#indian), [Iranian Culture](/Tarnholm/ris-wiki/wiki/traits-i#iranian-culture), [Armenian Roots](/Tarnholm/ris-wiki/wiki/traits-a#armenian-roots), [Arab Roots](/Tarnholm/ris-wiki/wiki/traits-a#arab-roots), [Judaean Roots](/Tarnholm/ris-wiki/wiki/traits-j#judaean-roots), [Ethiopian Roots](/Tarnholm/ris-wiki/wiki/traits-e#ethiopian-roots), [Baltic Roots](/Tarnholm/ris-wiki/wiki/traits-b#baltic-roots), [Assyrian Roots](/Tarnholm/ris-wiki/wiki/traits-a#assyrian-roots), [Caucasian Roots](/Tarnholm/ris-wiki/wiki/traits-c#caucasian-roots), [Mysian Culture](/Tarnholm/ris-wiki/wiki/traits-m#mysian-culture), [Lydian Culture](/Tarnholm/ris-wiki/wiki/traits-l#lydian-culture), [Carian Culture](/Tarnholm/ris-wiki/wiki/traits-c#carian-culture), [Lycian Culture](/Tarnholm/ris-wiki/wiki/traits-l#lycian-culture), [Pamphylian Culture](/Tarnholm/ris-wiki/wiki/traits-p#pamphylian-culture), [Pisidian Culture](/Tarnholm/ris-wiki/wiki/traits-p#pisidian-culture), [Phrygian Culture](/Tarnholm/ris-wiki/wiki/traits-p#phrygian-culture), [Paphlagonian Culture](/Tarnholm/ris-wiki/wiki/traits-p#paphlagonian-culture), [Lycaonian Culture](/Tarnholm/ris-wiki/wiki/traits-l#lycaonian-culture), [Isaurian Culture](/Tarnholm/ris-wiki/wiki/traits-i#isaurian-culture), [Cilician](/Tarnholm/ris-wiki/wiki/traits-c#cilician), [Cappadocian Culture](/Tarnholm/ris-wiki/wiki/traits-c#cappadocian-culture), [Bithynian Culture](/Tarnholm/ris-wiki/wiki/traits-b#bithynian-culture), [Paeonian Culture](/Tarnholm/ris-wiki/wiki/traits-p#paeonian-culture), [Triballian Culture](/Tarnholm/ris-wiki/wiki/traits-t#triballian-culture), [Venetic Roots](/Tarnholm/ris-wiki/wiki/traits-v#venetic-roots), [Delmato-Pannonian Roots](/Tarnholm/ris-wiki/wiki/traits-d#delmato-pannonian-roots), [Dardanian Roots](/Tarnholm/ris-wiki/wiki/traits-d#dardanian-roots), [Liburnian Roots](/Tarnholm/ris-wiki/wiki/traits-l#liburnian-roots), [Cypriot Greek Culture](/Tarnholm/ris-wiki/wiki/traits-c#cypriot-greek-culture), [Makedonian Culture](/Tarnholm/ris-wiki/wiki/traits-m#makedonian-culture), [Epirote Culture](/Tarnholm/ris-wiki/wiki/traits-e#epirote-culture) · sons inherit it 1% of the time · cannot fall back below level 2.
+
+| Level | At points | Effects |
+|---|---:|---|
+| **Phoenician Culture** | 1 | +1 [Phoenician](/Tarnholm/ris-wiki/wiki/religions-phoenician) belief |
+| **True Phoenician** | 6 | +1 Farming, +1 [Phoenician](/Tarnholm/ris-wiki/wiki/religions-phoenician) belief |
+| **Respected Pillar of Phoenician Society** | 14 | +10 Trading, +2 Farming, +1 Cavalry Command, -1 Infantry Command, +1 Hit Points, +1 [Phoenician](/Tarnholm/ris-wiki/wiki/religions-phoenician) belief |
+
+<details>
+<summary>What the game says at each level</summary>
+
+**Phoenician Culture** — This man is proud of his rich Cannanite/Phoenician cultural heritage. He never misses a chance to casually dominate the Mediterranean.
+
+**True Phoenician** — With sea salt in his veins and a talent for reading the stars, this man is a true Phoenician.
+
+**Respected Pillar of Phoenician Society** — Regarded as a pillar of the Cannanite/Phoenician society, this man commands the utmost respect and admiration among his peers.
+
+
+</details>
+
+Retinue whose arrival is tied to this trait: [Trade Union Leader](/Tarnholm/ris-wiki/wiki/ancillaries-t#trade-union-leader), [Tribune Judge](/Tarnholm/ris-wiki/wiki/ancillaries-t#tribune-judge).
+
+<details>
+<summary>How it is gained — 49 triggers, agent created, when offered for adoption, when offered for marriage, lesser general offered for adoption</summary>
+
+| When | Points | Chance | Conditions |
+|---|---|---:|---|
+| agent created | +1 | 100% | `AgentType = diplomat and Trait ReligionAssigned < 1 and FactionType carthage` |
+| agent created | +1 | 100% | `AgentType = assassin and Trait ReligionAssigned < 1 and FactionType carthage` |
+| agent created | +1 | 100% | `AgentType = spy and Trait ReligionAssigned < 1 and FactionType carthage` |
+| when offered for adoption | +1 | 75% | `FactionType carthage and FactionLeaderTrait BeingPhoenician > 0` |
+| when offered for adoption | +2 | 25% | `FactionType carthage and FactionLeaderTrait BeingPhoenician > 0` |
+| when offered for marriage | +1 | 75% | `FactionType carthage and FactionLeaderTrait BeingPhoenician > 0` |
+| when offered for marriage | +2 | 20% | `FactionType carthage and FactionLeaderTrait BeingPhoenician > 0` |
+| when offered for marriage | +1 | 50% | `FactionType carthage and FactionLeaderTrait BeingLibyan > 0` |
+| when offered for adoption | +1 | 50% | `FactionType carthage and FactionLeaderTrait BeingLibyan > 0` |
+| when offered for marriage | +1 | 45% | `FactionType carthage and FactionLeaderTrait BeingDorian > 0` |
+| when offered for adoption | +1 | 45% | `FactionType carthage and FactionLeaderTrait BeingDorian > 0` |
+| when offered for marriage | +1 | 100% | `FactionType carthage and FactionLeaderTrait BeingPhoenician < 1 and FactionLeaderTrait BeingLibyan < 1 and FactionLeaderTrait BeingIberian < 1 and FactionLeaderTrait BeingCeltic < 1 and FactionLeaderTrait BeingDorian < 1` |
+| when offered for adoption | +1 | 100% | `FactionType carthage and FactionLeaderTrait BeingPhoenician < 1 and FactionLeaderTrait BeingLibyan < 1 and FactionLeaderTrait BeingIberian < 1 and FactionLeaderTrait BeingCeltic < 1 and FactionLeaderTrait BeingDorian < 1` |
+| lesser general offered for adoption | +1 | 15% | `FactionType carthage` |
+| lesser general offered for adoption | +1 | 100% | `FactionType carthage and Trait BeingPhoenician < 1 and Trait BeingLibyan < 1 and Trait BeingIberian < 1 and Trait BeingCeltic < 1 and Trait BeingDorian < 1` |
+| when offered for marriage | +1 | 100% | `FactionType carthage and FactionLeaderTrait BeingPhoenician > 0 and Trait BeingPhoenician < 1 and Trait BeingLibyan < 1 and Trait BeingIberian < 1 and Trait BeingCeltic < 1 and Trait BeingDorian < 1` |
+| when offered for marriage | +1 | 100% | `FactionType carthage and FactionLeaderTrait BeingLibyan > 0 and Trait BeingPhoenician < 1 and Trait BeingLibyan < 1 and Trait BeingIberian < 1 and Trait BeingCeltic < 1 and Trait BeingDorian < 1` |
+| when offered for marriage | +1 | 100% | `FactionType carthage and FactionLeaderTrait BeingIberian > 0 and Trait BeingPhoenician < 1 and Trait BeingLibyan < 1 and Trait BeingIberian < 1 and Trait BeingCeltic < 1 and Trait BeingDorian < 1` |
+| when offered for marriage | +1 | 100% | `FactionType carthage and FactionLeaderTrait BeingCeltic > 0 and Trait BeingPhoenician < 1 and Trait BeingLibyan < 1 and Trait BeingIberian < 1 and Trait BeingCeltic < 1 and Trait BeingDorian < 1` |
+| when offered for marriage | +1 | 100% | `FactionType carthage and FactionLeaderTrait BeingDorian > 0 and Trait BeingPhoenician < 1 and Trait BeingLibyan < 1 and Trait BeingIberian < 1 and Trait BeingCeltic < 1 and Trait BeingDorian < 1` |
+| when offered for marriage | +1 | 100% | `FactionType carthage and FactionLeaderTrait BeingPhoenician < 1 and FactionLeaderTrait BeingLibyan < 1 and FactionLeaderTrait BeingIberian < 1 and FactionLeaderTrait BeingCeltic < 1 and FactionLeaderTrait BeingDorian < 1…` |
+| when offered for adoption | +1 | 100% | `FactionType carthage and FactionLeaderTrait BeingPhoenician > 0 and Trait BeingPhoenician < 1 and Trait BeingLibyan < 1 and Trait BeingIberian < 1 and Trait BeingCeltic < 1 and Trait BeingDorian < 1` |
+| when offered for adoption | +1 | 100% | `FactionType carthage and FactionLeaderTrait BeingPhoenician < 1 and FactionLeaderTrait BeingLibyan < 1 and FactionLeaderTrait BeingIberian < 1 and FactionLeaderTrait BeingCeltic < 1 and FactionLeaderTrait BeingDorian < 1…` |
+| lesser general offered for adoption | +1 | 100% | `FactionType carthage and FactionLeaderTrait BeingPhoenician > 0 and Trait BeingPhoenician < 1 and Trait BeingLibyan < 1 and Trait BeingIberian < 1 and Trait BeingCeltic < 1 and Trait BeingDorian < 1` |
+| lesser general offered for adoption | +1 | 100% | `FactionType carthage and FactionLeaderTrait BeingLibyan > 0 and Trait BeingPhoenician < 1 and Trait BeingLibyan < 1 and Trait BeingIberian < 1 and Trait BeingCeltic < 1 and Trait BeingDorian < 1` |
+| lesser general offered for adoption | +1 | 100% | `FactionType carthage and FactionLeaderTrait BeingIberian > 0 and Trait BeingPhoenician < 1 and Trait BeingLibyan < 1 and Trait BeingIberian < 1 and Trait BeingCeltic < 1 and Trait BeingDorian < 1` |
+| lesser general offered for adoption | +1 | 100% | `FactionType carthage and FactionLeaderTrait BeingCeltic > 0 and Trait BeingPhoenician < 1 and Trait BeingLibyan < 1 and Trait BeingIberian < 1 and Trait BeingCeltic < 1 and Trait BeingDorian < 1` |
+| lesser general offered for adoption | +1 | 100% | `FactionType carthage and FactionLeaderTrait BeingPhoenician < 1 and FactionLeaderTrait BeingLibyan < 1 and FactionLeaderTrait BeingIberian < 1 and FactionLeaderTrait BeingCeltic < 1 and FactionLeaderTrait BeingDorian < 1…` |
+| accept bribe | +1 | 100% | `FactionType carthage and Trait ReligionAssigned < 1` |
+| at the start of the character's turn | +1 | 100% | `FactionType carthage and Trait ReligionAssigned < 1` |
+| when offered for adoption | +1 | 10% | `FactionType massylii and FactionLeaderTrait BeingLibyan > 0` |
+| when offered for adoption | +1 | 40% | `FactionType massylii and FactionLeaderTrait BeingPhoenician > 0` |
+| when offered for adoption | +2 | 17% | `FactionType massylii and FactionLeaderTrait BeingPhoenician > 0` |
+| when offered for marriage | +1 | 10% | `FactionType massylii and FactionLeaderTrait BeingLibyan > 0` |
+| when offered for marriage | +1 | 40% | `FactionType massylii and FactionLeaderTrait BeingPhoenician > 0` |
+| when offered for marriage | +2 | 17% | `FactionType massylii and FactionLeaderTrait BeingPhoenician > 0` |
+| when offered for marriage | +1 | 15% | `FactionType massylii and FactionLeaderTrait BeingPhoenician < 1 and FactionLeaderTrait BeingLibyan < 1` |
+| when offered for adoption | +1 | 10% | `FactionLeaderTrait BeingPhoenician < 1 and FactionLeaderTrait BeingLibyan < 1 and ( FactionType massylii or FactionType masaesyli )` |
+| lesser general offered for adoption | +1 | 40% | `FactionType massylii` |
+| lesser general offered for adoption | +1 | 40% | `FactionType masaesyli` |
+| when offered for marriage | +1 | 100% | `FactionType massylii and FactionLeaderTrait BeingPhoenician > 0 and Trait BeingPhoenician < 1 and Trait BeingLibyan < 1` |
+| when offered for adoption | +1 | 100% | `FactionType massylii and FactionLeaderTrait BeingPhoenician > 0 and Trait BeingPhoenician < 1 and Trait BeingLibyan < 1` |
+| lesser general offered for adoption | +1 | 100% | `FactionType massylii and FactionLeaderTrait BeingPhoenician > 0 and Trait BeingPhoenician < 1 and Trait BeingLibyan < 1` |
+| leader ordered bribery | +2 | 10% | `Trait BeingPhoenician > 0 and IsGeneral` |
+| refuse bribe | +3 | 20% | `Trait BeingPhoenician > 0 and IsGeneral` |
+| after a battle | +1 | 5% | `IsGeneral and WonBattle and Trait BeingPhoenician > 0` |
+| on capturing a settlement | +1 | 10% | `Trait BeingPhoenician > 0` |
+| leader destroyed faction | +2 | 100% | `Trait BeingPhoenician > 0 and IsGeneral` |
+| at the end of the character's turn | +1 | 3% | `Trait BeingPhoenician > 0 and Trait CapturedEagle > 1` |
+
+</details>
+
+---
+
+### Phokian
+
+Appears on family members — generals, governors, leaders · sons inherit it 1% of the time · never on 17 of the cultures.
+
+**Effects:** no stat effects · grants the epithet _the Phokian_
+
+> This man is Phokian.
+
+<details>
+<summary>Cultures that never receive it (17)</summary>
+
+[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) · [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian) · [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) · [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) · [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) · [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) · [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) · [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) · [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) · [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian)
+
+</details>
+
+_No trigger in the file grants this trait. It comes from the campaign script, from birth, or from inheritance — the trait file itself does not say which._
+
+---
+
+### Phrygian
+
+Appears on family members — generals, governors, leaders · sons inherit it 1% of the time · never on 17 of the cultures.
+
+**Effects:** no stat effects · grants the epithet _the Phrygian_
+
+> This man is Phrygian.
+
+<details>
+<summary>Cultures that never receive it (17)</summary>
+
+[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) · [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian) · [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) · [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) · [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) · [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) · [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) · [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) · [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) · [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian)
+
+</details>
+
+_No trigger in the file grants this trait. It comes from the campaign script, from birth, or from inheritance — the trait file itself does not say which._
+
+---
+
+### Phrygian Culture
+
+Appears on every character, agents included · pulls against [Roman Culture](/Tarnholm/ris-wiki/wiki/traits-r#roman-culture), Greek Culture, [Egyptian Culture](/Tarnholm/ris-wiki/wiki/traits-e#egyptian-culture), [Mesopotamian Culture](/Tarnholm/ris-wiki/wiki/traits-m#mesopotamian-culture), [Germanic Culture](/Tarnholm/ris-wiki/wiki/traits-g#germanic-culture), [Celtic Culture](/Tarnholm/ris-wiki/wiki/traits-c#celtic-culture), [Iberian Culture](/Tarnholm/ris-wiki/wiki/traits-i#iberian-culture), [Scythian Culture](/Tarnholm/ris-wiki/wiki/traits-s#scythian-culture), [Thracian Culture](/Tarnholm/ris-wiki/wiki/traits-t#thracian-culture), [Illyrian Culture](/Tarnholm/ris-wiki/wiki/traits-i#illyrian-culture), [Phoenician Culture](/Tarnholm/ris-wiki/wiki/traits-p#phoenician-culture), [Libyan Culture](/Tarnholm/ris-wiki/wiki/traits-l#libyan-culture), [Indian](/Tarnholm/ris-wiki/wiki/traits-i#indian), [Iranian Culture](/Tarnholm/ris-wiki/wiki/traits-i#iranian-culture), [Armenian Roots](/Tarnholm/ris-wiki/wiki/traits-a#armenian-roots), [Arab Roots](/Tarnholm/ris-wiki/wiki/traits-a#arab-roots), [Judaean Roots](/Tarnholm/ris-wiki/wiki/traits-j#judaean-roots), [Ethiopian Roots](/Tarnholm/ris-wiki/wiki/traits-e#ethiopian-roots), [Baltic Roots](/Tarnholm/ris-wiki/wiki/traits-b#baltic-roots), [Assyrian Roots](/Tarnholm/ris-wiki/wiki/traits-a#assyrian-roots), [Caucasian Roots](/Tarnholm/ris-wiki/wiki/traits-c#caucasian-roots), [Mysian Culture](/Tarnholm/ris-wiki/wiki/traits-m#mysian-culture), [Lydian Culture](/Tarnholm/ris-wiki/wiki/traits-l#lydian-culture), [Carian Culture](/Tarnholm/ris-wiki/wiki/traits-c#carian-culture), [Lycian Culture](/Tarnholm/ris-wiki/wiki/traits-l#lycian-culture), [Pamphylian Culture](/Tarnholm/ris-wiki/wiki/traits-p#pamphylian-culture), [Pisidian Culture](/Tarnholm/ris-wiki/wiki/traits-p#pisidian-culture), [Paphlagonian Culture](/Tarnholm/ris-wiki/wiki/traits-p#paphlagonian-culture), [Lycaonian Culture](/Tarnholm/ris-wiki/wiki/traits-l#lycaonian-culture), [Isaurian Culture](/Tarnholm/ris-wiki/wiki/traits-i#isaurian-culture), [Cilician](/Tarnholm/ris-wiki/wiki/traits-c#cilician), [Cappadocian Culture](/Tarnholm/ris-wiki/wiki/traits-c#cappadocian-culture), [Bithynian Culture](/Tarnholm/ris-wiki/wiki/traits-b#bithynian-culture), [Paeonian Culture](/Tarnholm/ris-wiki/wiki/traits-p#paeonian-culture), [Triballian Culture](/Tarnholm/ris-wiki/wiki/traits-t#triballian-culture), [Venetic Roots](/Tarnholm/ris-wiki/wiki/traits-v#venetic-roots), [Delmato-Pannonian Roots](/Tarnholm/ris-wiki/wiki/traits-d#delmato-pannonian-roots), [Dardanian Roots](/Tarnholm/ris-wiki/wiki/traits-d#dardanian-roots), [Liburnian Roots](/Tarnholm/ris-wiki/wiki/traits-l#liburnian-roots), [Makedonian Culture](/Tarnholm/ris-wiki/wiki/traits-m#makedonian-culture) · sons inherit it 1% of the time.
+
+**Effects:** +1 [Phrygian](/Tarnholm/ris-wiki/wiki/religions-phrygian) belief
+
+> This man is a Phrygian by birth. He carries the legends of his people wherever he goes, even if no one asked.
+
+<details>
+<summary>How it is gained — 3 triggers, when offered for adoption, lesser general offered for adoption, when offered for marriage</summary>
+
+| When | Points | Chance | Conditions |
+|---|---|---:|---|
+| when offered for adoption | +1 | 5% | `FactionType pontus and Trait BeingPhrygian < 1 and Trait ReligionAssigned < 1` |
+| lesser general offered for adoption | +1 | 5% | `FactionType pontus and Trait BeingPhrygian < 1 and Trait ReligionAssigned < 1` |
+| when offered for marriage | +1 | 5% | `FactionType pontus and Trait BeingPhrygian < 1 and Trait ReligionAssigned < 1` |
+
+</details>
+
+---
+
+### Phthiotian Achaian
+
+Appears on family members — generals, governors, leaders · sons inherit it 1% of the time · never on 17 of the cultures.
+
+**Effects:** no stat effects · grants the epithet _the Phthiotian Achaian_
+
+> This man is Phthiotian Achaian.
+
+<details>
+<summary>Cultures that never receive it (17)</summary>
+
+[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) · [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian) · [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) · [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) · [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) · [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) · [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) · [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) · [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) · [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian)
+
+</details>
+
+_No trigger in the file grants this trait. It comes from the campaign script, from birth, or from inheritance — the trait file itself does not say which._
+
+---
+
+### Physkon
+
+Appears on family members — generals, governors, leaders · at most **10** characters may hold it · never on 17 of the cultures.
+
+**Effects:** -1 Influence · grants the epithet _Physkon_
+
+> This man has been cursed with a figure that inspires both ridicule and affection, earning him the nickname 'the Fatty'. While his size has made him a frequent target of jesters and poets, it has also earned him an air of approachable charm. He may be slow on the battlefield, but his appetite for feasts and life itself is unmatched. Unfortunately, his indulgence leaves little room for ambition, and his political influence shrinks as his belt expands.
+
+<details>
+<summary>Cultures that never receive it (17)</summary>
+
+[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) · [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian) · [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) · [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) · [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) · [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) · [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) · [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) · [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) · [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian)
+
+</details>
+
+<details>
+<summary>How it is gained — 1 trigger, at the end of the character's turn</summary>
+
+| When | Points | Chance | Conditions |
+|---|---|---:|---|
+| at the end of the character's turn | +1 | 5% | `Trait Fitness_Overweight > 1 and CultureType greek and Trait NaturalEnergy < 3 and Trait Physkon < 1 and Trait Eukairos < 1 and Trait Monophthalmus < 1 and Trait Keraunos < 1` |
+
+</details>
+
+---
+
+### Piarensoi
+
+Appears on every character, agents included · sons inherit it 1% of the time · never on 12 of the cultures.
+
+**Effects:** no stat effects · grants the epithet _the Piarensian_
+
+> This man hails from the Piarensoi, an obscure Thracian tribe, whose territory lies in northern Thrace and has been occupied by the Tylian Celts.
+
+<details>
+<summary>Cultures that never receive it (12)</summary>
+
+[Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) · [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) · [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) · [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) · [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) · [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) · [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) · [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian)
+
+</details>
+
+_No trigger in the file grants this trait. It comes from the campaign script, from birth, or from inheritance — the trait file itself does not say which._
+
+---
+
+### Picky Eater
+
+Appears on family members — generals, governors, leaders · pulls against [Frugal](/Tarnholm/ris-wiki/wiki/traits-f#frugal), [Lover of Feasts](/Tarnholm/ris-wiki/wiki/traits-l#lover-of-feasts) · at most **3** characters may hold it.
+
+**Effects:** +1 Hit Points, -1 Influence, +1 Public Security
+
+> This general refuses to eat anything that isn’t prepared exactly to his liking, leading to frequent complaints and long dinners.
+
+<details>
+<summary>How it is gained — 1 trigger, ending a turn in a settlement</summary>
+
+| When | Points | Chance | Conditions |
+|---|---|---:|---|
+| ending a turn in a settlement | +1 | 1% | `Trait Drink < 2 and Trait Fitness_Normal > 0 and Trait GoodFarmer < 1 and Trait Picky_Eater < 1 and Trait Cheapskate < 1 and Trait Epicurean < 1 and Trait Wealthy > 0 and Attribute Influence >= 5` |
+
+</details>
+
+---
+
+### Pillager
+
+Appears on family members — generals, governors, leaders · **3** levels · pulls against [Poor Raider](/Tarnholm/ris-wiki/wiki/traits-p#poor-raider) · cannot fall back below level 4.
+
+| Level | At points | Effects |
+|---|---:|---|
+| **Pillager** | 3 | +10 Looting |
+| **Plunderer** | 6 | +20 Looting |
+| **Despoiler** | 9 | +30 Looting |
+
+<details>
+<summary>What the game says at each level</summary>
+
+**Pillager** — This man has a talent for pillaging, treating it less as a cruel necessity and more as a fun distraction. To him, the destruction of enemy cities is just another good day’s work.
+
+**Plunderer** — This man finds no greater joy than stripping the enemy lands of their wealth, encouraging his men as they plunder to their hearts' content.
+
+**Despoiler** — This man has turned looting in to an art form, systematically pillaging and destroying to achieve the maximum effect. He strips enemy lands bare, leaving nothing but ashes in his path.
+
+
+</details>
+
+Retinue whose arrival is tied to this trait: [Autaritus](/Tarnholm/ris-wiki/wiki/ancillaries-a#autaritus), [Barbarian Slave](/Tarnholm/ris-wiki/wiki/ancillaries-b#barbarian-slave), [Egyptian Slave](/Tarnholm/ris-wiki/wiki/ancillaries-e#egyptian-slave), [Lagoras](/Tarnholm/ris-wiki/wiki/ancillaries-l#lagoras), [Master of Archers](/Tarnholm/ris-wiki/wiki/ancillaries-m#master-of-archers), [Renowned Archer](/Tarnholm/ris-wiki/wiki/ancillaries-r#renowned-archer).
+
+<details>
+<summary>How it is gained — 5 triggers, leader ordered sabotage, governor building destroyed, enslave population, general devastates tile</summary>
+
+| When | Points | Chance | Conditions |
+|---|---|---:|---|
+| leader ordered sabotage | +1 | 5% | always |
+| governor building destroyed | +1 | 5% | always |
+| governor building destroyed | +1 | 5% | always |
+| enslave population | +1 | 20% | always |
+| general devastates tile | +1 | 10% | `Trait Despoiler < 3` |
+
+</details>
+
+---
+
+### Pirate
+
+Appears on family members — generals, governors, leaders · **3** levels · pulls against [Poor Raider](/Tarnholm/ris-wiki/wiki/traits-p#poor-raider) · at most **15** characters may hold it · cannot fall back below level 4.
+
+| Level | At points | Effects |
+|---|---:|---|
+| **Pirate** | 2 | +5 Looting, -1 Law |
+| **Infamous Pirate** | 10 | +10 Looting, +1 Attack, -2 Law, +1 Influence |
+| **Legendary Pirate** · epithet _the Pirate_ | 30 | +15 Looting, +1 Attack, +1 Troop Morale, -2 Defence, +2 Bodyguard Valour, -3 Law, +2 Influence |
+
+<details>
+<summary>What the game says at each level</summary>
+
+**Pirate** — This man prefers to live his life with the wind against his chest and free of the yolk of others.
+
+**Infamous Pirate** — His deeds are echoed throughout the ports and cities of the Mediterranean. His flag spells death.
+
+**Legendary Pirate** — The dawn comes and the first waves bring blood and ashe on the shores wherever he throts. His scores only matched by his thirst for more, this man has earned his reputation.
+
+
+</details>
+
+<details>
+<summary>How it is gained — 2 triggers, enslave population, general devastates tile</summary>
+
+| When | Points | Chance | Conditions |
+|---|---|---:|---|
+| enslave population | +1 | 50% | `Trait Pirate < 3 and IsGeneral and Trait Supervisor < 1 and Trait NaturalEnergy > 2 and ( FactionType aetolia or FactionType liburni or FactionType iapodes or FactionType delmatae or FactionType daesitiates or FactionTyp…` |
+| general devastates tile | +1 | 50% | `Trait Pirate < 3 and IsGeneral and Trait Supervisor < 1 and Trait NaturalEnergy > 2 and ( FactionType aetolia or FactionType liburni or FactionType iapodes or FactionType delmatae or FactionType daesitiates or FactionTyp…` |
+
+</details>
+
+---
+
+### Pirustai
+
+Appears on every character, agents included · sons inherit it 1% of the time · never on 12 of the cultures.
+
+**Effects:** no stat effects · grants the epithet _the Pirustaian_
+
+> This man hails from the Pirustai, an Illyrian tribe located near the Drinus. Their region is rich in ores and was probably fought over in the past by the Ardiaei and the once powerful Autariatae.
+
+<details>
+<summary>Cultures that never receive it (12)</summary>
+
+[Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) · [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) · [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) · [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) · [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) · [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) · [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) · [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian)
+
+</details>
+
+_No trigger in the file grants this trait. It comes from the campaign script, from birth, or from inheritance — the trait file itself does not say which._
+
+---
+
+### Pisidian
+
+Appears on family members — generals, governors, leaders · sons inherit it 1% of the time · never on 17 of the cultures.
+
+**Effects:** no stat effects · grants the epithet _the Pisidian_
+
+> This man is Pisidian.
+
+<details>
+<summary>Cultures that never receive it (17)</summary>
+
+[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) · [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian) · [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) · [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) · [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) · [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) · [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) · [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) · [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) · [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian)
+
+</details>
+
+_No trigger in the file grants this trait. It comes from the campaign script, from birth, or from inheritance — the trait file itself does not say which._
+
+---
+
+### Pisidian Culture
+
+Appears on every character, agents included · pulls against [Roman Culture](/Tarnholm/ris-wiki/wiki/traits-r#roman-culture), Greek Culture, [Egyptian Culture](/Tarnholm/ris-wiki/wiki/traits-e#egyptian-culture), [Mesopotamian Culture](/Tarnholm/ris-wiki/wiki/traits-m#mesopotamian-culture), [Germanic Culture](/Tarnholm/ris-wiki/wiki/traits-g#germanic-culture), [Celtic Culture](/Tarnholm/ris-wiki/wiki/traits-c#celtic-culture), [Iberian Culture](/Tarnholm/ris-wiki/wiki/traits-i#iberian-culture), [Scythian Culture](/Tarnholm/ris-wiki/wiki/traits-s#scythian-culture), [Thracian Culture](/Tarnholm/ris-wiki/wiki/traits-t#thracian-culture), [Illyrian Culture](/Tarnholm/ris-wiki/wiki/traits-i#illyrian-culture), [Phoenician Culture](/Tarnholm/ris-wiki/wiki/traits-p#phoenician-culture), [Libyan Culture](/Tarnholm/ris-wiki/wiki/traits-l#libyan-culture), [Indian](/Tarnholm/ris-wiki/wiki/traits-i#indian), [Iranian Culture](/Tarnholm/ris-wiki/wiki/traits-i#iranian-culture), [Armenian Roots](/Tarnholm/ris-wiki/wiki/traits-a#armenian-roots), [Arab Roots](/Tarnholm/ris-wiki/wiki/traits-a#arab-roots), [Judaean Roots](/Tarnholm/ris-wiki/wiki/traits-j#judaean-roots), [Ethiopian Roots](/Tarnholm/ris-wiki/wiki/traits-e#ethiopian-roots), [Baltic Roots](/Tarnholm/ris-wiki/wiki/traits-b#baltic-roots), [Assyrian Roots](/Tarnholm/ris-wiki/wiki/traits-a#assyrian-roots), [Caucasian Roots](/Tarnholm/ris-wiki/wiki/traits-c#caucasian-roots), [Mysian Culture](/Tarnholm/ris-wiki/wiki/traits-m#mysian-culture), [Lydian Culture](/Tarnholm/ris-wiki/wiki/traits-l#lydian-culture), [Carian Culture](/Tarnholm/ris-wiki/wiki/traits-c#carian-culture), [Lycian Culture](/Tarnholm/ris-wiki/wiki/traits-l#lycian-culture), [Pamphylian Culture](/Tarnholm/ris-wiki/wiki/traits-p#pamphylian-culture), [Phrygian Culture](/Tarnholm/ris-wiki/wiki/traits-p#phrygian-culture), [Paphlagonian Culture](/Tarnholm/ris-wiki/wiki/traits-p#paphlagonian-culture), [Lycaonian Culture](/Tarnholm/ris-wiki/wiki/traits-l#lycaonian-culture), [Isaurian Culture](/Tarnholm/ris-wiki/wiki/traits-i#isaurian-culture), [Cilician](/Tarnholm/ris-wiki/wiki/traits-c#cilician), [Cappadocian Culture](/Tarnholm/ris-wiki/wiki/traits-c#cappadocian-culture), [Bithynian Culture](/Tarnholm/ris-wiki/wiki/traits-b#bithynian-culture), [Paeonian Culture](/Tarnholm/ris-wiki/wiki/traits-p#paeonian-culture), [Triballian Culture](/Tarnholm/ris-wiki/wiki/traits-t#triballian-culture), [Venetic Roots](/Tarnholm/ris-wiki/wiki/traits-v#venetic-roots), [Delmato-Pannonian Roots](/Tarnholm/ris-wiki/wiki/traits-d#delmato-pannonian-roots), [Dardanian Roots](/Tarnholm/ris-wiki/wiki/traits-d#dardanian-roots), [Liburnian Roots](/Tarnholm/ris-wiki/wiki/traits-l#liburnian-roots), [Makedonian Culture](/Tarnholm/ris-wiki/wiki/traits-m#makedonian-culture) · sons inherit it 1% of the time.
+
+**Effects:** +1 [Pisidian](/Tarnholm/ris-wiki/wiki/religions-pisidian) belief
+
+> This man is Pisidian. From the highlands, he’s used to rough terrain and even rougher neighbours.
+
+Retinue whose arrival is tied to this trait: [Priest of Zeus Solymeus](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods), [Styrax Fragrance Producer](/Tarnholm/ris-wiki/wiki/ancillaries-s#styrax-fragrance-producer), [Styrax Javelin Maker](/Tarnholm/ris-wiki/wiki/ancillaries-s#styrax-javelin-maker).
+
+<details>
+<summary>How it is gained — 3 triggers, when offered for adoption, lesser general offered for adoption, when offered for marriage</summary>
+
+| When | Points | Chance | Conditions |
+|---|---|---:|---|
+| when offered for adoption | +1 | 5% | `FactionType pontus and Trait BeingPisidian < 1 and Trait ReligionAssigned < 1` |
+| lesser general offered for adoption | +1 | 5% | `FactionType pontus and Trait BeingPisidian < 1 and Trait ReligionAssigned < 1` |
+| when offered for marriage | +1 | 5% | `FactionType pontus and Trait BeingPisidian < 1 and Trait ReligionAssigned < 1` |
+
+</details>
+
+---
+
+### Pityousan
+
+Appears on every character, agents included · sons inherit it 1% of the time · never on 17 of the cultures.
+
+**Effects:** no stat effects · grants the epithet _of Pityous_
+
+> This man is from Pityous, a large and wealthy Greek emporion on the east coast of the Euxine Sea.
+
+<details>
+<summary>Cultures that never receive it (17)</summary>
+
+[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) · [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian) · [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) · [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) · [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) · [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) · [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) · [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) · [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) · [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian)
+
+</details>
+
+<details>
+<summary>How it is gained — 15 triggers, when offered for marriage, when offered for adoption, lesser general offered for adoption</summary>
+
+| When | Points | Chance | Conditions |
+|---|---|---:|---|
+| when offered for marriage | +1 | 100% | `FactionType athens and Trait GreekCityAssigned < 1 and I_SettlementOwner Pityous = athens and RandomPercent < 3` |
+| when offered for adoption | +1 | 100% | `FactionType athens and Trait GreekCityAssigned < 1 and I_SettlementOwner Pityous = athens and RandomPercent < 3` |
+| lesser general offered for adoption | +1 | 100% | `FactionType athens and Trait GreekCityAssigned < 1 and I_SettlementOwner Pityous = athens and RandomPercent < 3` |
+| when offered for marriage | +1 | 100% | `FactionType syracuse and Trait GreekCityAssigned < 1 and I_SettlementOwner Pityous = syracuse and RandomPercent < 4` |
+| when offered for adoption | +1 | 100% | `FactionType syracuse and Trait GreekCityAssigned < 1 and I_SettlementOwner Pityous = syracuse and RandomPercent < 4` |
+| lesser general offered for adoption | +1 | 100% | `FactionType syracuse and Trait GreekCityAssigned < 1 and I_SettlementOwner Pityous = syracuse and RandomPercent < 4` |
+| when offered for marriage | +1 | 100% | `FactionType seleucid and Trait GreekCityAssigned < 1 and I_SettlementOwner Pityous = seleucid and RandomPercent < 3` |
+| when offered for adoption | +1 | 100% | `FactionType seleucid and Trait GreekCityAssigned < 1 and I_SettlementOwner Pityous = seleucid and RandomPercent < 3` |
+| lesser general offered for adoption | +1 | 100% | `FactionType seleucid and Trait GreekCityAssigned < 1 and I_SettlementOwner Pityous = seleucid and RandomPercent < 3` |
+| when offered for marriage | +1 | 100% | `FactionType ptolemaic and Trait GreekCityAssigned < 1 and I_SettlementOwner Pityous = ptolemaic and RandomPercent < 3` |
+| when offered for adoption | +1 | 100% | `FactionType ptolemaic and Trait GreekCityAssigned < 1 and I_SettlementOwner Pityous = ptolemaic and RandomPercent < 3` |
+| lesser general offered for adoption | +1 | 100% | `FactionType ptolemaic and Trait GreekCityAssigned < 1 and I_SettlementOwner Pityous = ptolemaic and RandomPercent < 3` |
+| when offered for marriage | +1 | 100% | `FactionType antigonid and Trait GreekCityAssigned < 1 and I_SettlementOwner Pityous = antigonid and RandomPercent < 3` |
+| when offered for adoption | +1 | 100% | `FactionType antigonid and Trait GreekCityAssigned < 1 and I_SettlementOwner Pityous = antigonid and RandomPercent < 3` |
+| lesser general offered for adoption | +1 | 100% | `FactionType antigonid and Trait GreekCityAssigned < 1 and I_SettlementOwner Pityous = antigonid and RandomPercent < 3` |
+
+</details>
+
+---
+
+### Plain
+
+Appears on family members — generals, governors, leaders · **5** levels · pulls against [Good Looking](/Tarnholm/ris-wiki/wiki/traits-g#good-looking) · cannot fall back below level 1.
+
+| Level | At points | Effects |
+|---|---:|---|
+| **Plain** | 1 | -1 Influence |
+| **Homely** | 2 | -2 Influence |
+| **Ugly** | 3 | -3 Influence |
+| **Repellent** | 4 | -4 Influence |
+| **Scares Small Children** · epithet _the Ugly_ | 5 | -5 Influence |
+
+<details>
+<summary>What the game says at each level</summary>
+
+**Plain** — This man's appearance, though unremarkable, doesn't interfere with his ambitions, he’s well aware that there are more important things than looks. After all, not everyone can be a statue-worthy hero, and he’s perfectly fine with that. At least his personality doesn’t frighten the horses.
+
+**Homely** — Some call him ugly, but he insists he's just 'ruggedly handsome.' Unfortunately, it seems the world is blind to his unique charm, leaving him to win hearts through sheer persistence, or at least silence his critics with a glare.
+
+**Ugly** — This man would like to think of himself as "rugged", but "as ugly as the north end of a pig going south" would be closer to the truth. While he tries his best to compensate with wit and bravery, the odds are not in his favor.
+
+**Repellent** — His face is a force of nature, and not in a good way. Even a well-timed joke or persuading speech can’t distract from the unfortunate truth, that his appearance, while unique, is not one that endears him to others, no matter how kind his heart or how sharp his mind is.
+
+**Scares Small Children** — When he enters a room, children flee and grown men avoid his eyes. There’s ugly, and then there’s this, an appearance so shocking it makes young children cry at the mere sight of him, and even the bravest of adults struggle to maintain eye contact. Some say even statues tremble in his presence.
+
+
+</details>
+
+<details>
+<summary>How it is gained — 20 triggers, when offered for marriage, when offered for adoption, lesser general offered for adoption, on coming of age</summary>
+
+| When | Points | Chance | Conditions |
+|---|---|---:|---|
+| when offered for marriage | +1 | 5% | `Trait Selflessness < 3 and Trait LoyaltyLevel > 5` |
+| when offered for marriage | +2 | 5% | `Trait Selflessness < 3 and Trait LoyaltyLevel > 5` |
+| when offered for adoption | +1 | 5% | `Trait Selflessness < 3 and Trait LoyaltyLevel < 5` |
+| lesser general offered for adoption | +1 | 5% | `Trait Selflessness < 3 and Trait LoyaltyLevel < 5` |
+| on coming of age | +1 | 50% | `FatherTrait Ugly >= 1` |
+| on coming of age | +1 | 35% | `FatherTrait Ugly >= 1` |
+| on coming of age | +1 | 30% | `FatherTrait Ugly >= 1` |
+| on coming of age | +1 | 80% | `FatherTrait Ugly >= 2` |
+| on coming of age | +1 | 35% | `FatherTrait Ugly >= 2` |
+| on coming of age | +1 | 30% | `FatherTrait Ugly >= 2` |
+| on coming of age | +1 | 80% | `FatherTrait Ugly >= 3` |
+| on coming of age | +2 | 35% | `FatherTrait Ugly >= 3` |
+| on coming of age | +2 | 30% | `FatherTrait Ugly >= 3` |
+| on coming of age | +1 | 3% | `Trait NaturalEnergy < 3` |
+| on coming of age | +2 | 3% | `Trait NaturalEnergy < 3` |
+| on coming of age | +1 | 40% | `Trait Ugly >= 1` |
+| on coming of age | +1 | 50% | `Trait Ugly >= 2` |
+| on coming of age | +1 | 50% | `Trait Ugly >= 3` |
+| on coming of age | +1 | 50% | `Trait Ugly >= 4` |
+| at the end of the character's turn | +1 | 5% | `Trait BattleScarred > 2 and Trait Ugly < 5` |
+
+</details>
+
+---
+
+### Plebeian
+
+Appears on family members — generals, governors, leaders · pulls against [Equestrian](/Tarnholm/ris-wiki/wiki/traits-e#equestrian), [Patrician](/Tarnholm/ris-wiki/wiki/traits-p#patrician) · never on 21 of the cultures.
+
+**Effects:** -1 Unrest
+
+> This man comes from the plebeian class, the lowest class of Roman citizens. With the passing of the Lex Hortensia in 287 BC, the plebeians gained formal political equality with the patricians, but this "equality" is often more a legal fiction than a lived reality, as the Consilium Plebis is headed by the Tribunes of the Plebs who are usually close to those of senatorial class. In the majority of the time, the patricians and those who are influential work together in the Senate to maintain their grip on power.
+
+<details>
+<summary>Cultures that never receive it (21)</summary>
+
+[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) · [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) · [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) · [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) · [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) · [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) · [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian) · [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) · [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) · [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian) · [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic) · [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) · [Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian) · [Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian)
+
+</details>
+
+<details>
+<summary>How it is gained — 10 triggers, at the start of the character's turn, on coming of age, when offered for adoption, when offered for marriage</summary>
+
+| When | Points | Chance | Conditions |
+|---|---|---:|---|
+| at the start of the character's turn | +1 | 25% | `IsGeneral and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 ) and Trait Plebeian = 0 and Trait Equestrian = 0 and Trait Patrician = 0` |
+| at the start of the character's turn | +1 | 33% | `IsGeneral and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 ) and Trait Plebeian = 0 and Trait Equestrian = 0 and Trait Patrician = 0` |
+| at the start of the character's turn | +1 | 45% | `IsGeneral and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 ) and Trait Plebeian = 0 and Trait Equestrian = 0 and Trait Patrician = 0` |
+| at the start of the character's turn | +1 | 60% | `IsGeneral and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 ) and Trait Plebeian = 0 and Trait Equestrian = 0 and Trait Patrician = 0` |
+| at the start of the character's turn | +1 | 25% | `IsGeneral and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 ) and Trait Plebeian = 0 and Trait Equestrian = 0 and Trait Patrician = 0` |
+| at the start of the character's turn | +1 | 100% | `IsGeneral and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 ) and Trait Plebeian = 0 and Trait Equestrian = 0 and Trait Patrician = 0` |
+| on coming of age | +1 | 100% | `FatherTrait Plebeian = 1 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
+| when offered for adoption | +1 | 100% | `FatherTrait Plebeian = 1 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 ) and not Trait Equestrian = 1 and not Trait Patrician = 1` |
+| when offered for marriage | +1 | 100% | `FatherTrait Plebeian = 1 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 ) and not Trait Equestrian = 1 and not Trait Patrician = 1` |
+| at the end of the character's turn | +1 | 75% | `IsGeneral and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 ) and Trait Plebeian = 0 and Trait Equestrian = 0 and Trait Patrician = 0` |
+
+</details>
+
+---
+
+### Plerai
+
+Appears on every character, agents included · sons inherit it 1% of the time · never on 12 of the cultures.
+
+**Effects:** no stat effects · grants the epithet _the Pleraian_
+
+> This man hails from the Plerai, long-time allies of the Ardiaei. They have only recently started settling the coast but their pirate activities are already a thorn in the side of Greek traders.
+
+<details>
+<summary>Cultures that never receive it (12)</summary>
+
+[Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) · [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) · [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) · [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) · [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) · [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) · [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) · [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian)
+
+</details>
+
+_No trigger in the file grants this trait. It comes from the campaign script, from birth, or from inheritance — the trait file itself does not say which._
+
+---
+
+### Plotter
+
+Appears on every character, agents included · **3** levels · pulls against [Foolish Conspirator](/Tarnholm/ris-wiki/wiki/traits-f#foolish-conspirator) · cannot fall back below level 4.
+
+| Level | At points | Effects |
+|---|---:|---|
+| **Plotter** | 2 | +1 Subterfuge |
+| **Schemer** | 4 | +2 Subterfuge |
+| **Conspirator** | 8 | +3 Subterfuge |
+
+<details>
+<summary>What the game says at each level</summary>
+
+**Plotter** — Plots and schemes come naturally to this man, much like breathing...
+
+**Schemer** — This man indulges his conspiratorial urges, even when there is no need! Some men play dice, this one plays with lives.
+
+**Conspirator** — This man’s right hand would scheme against his left, but he’d likely forget which hand was which halfway through the plot.
+
+
+</details>
+
+<details>
+<summary>How it is gained — 6 triggers, spy mission, sabotage mission, insurrection, agent created</summary>
+
+| When | Points | Chance | Conditions |
+|---|---|---:|---|
+| spy mission | +1 | 50% | `MissionSuccessLevel = highly_successful` |
+| sabotage mission | +1 | 100% | `MissionSucceeded` |
+| sabotage mission | +1 | 30% | `MissionSucceeded` |
+| sabotage mission | +2 | 25% | `MissionSucceeded` |
+| insurrection | +1 | 15% | always |
+| agent created | +1 | 25% | `AgentType = spy` |
+
+</details>
+
+---
+
+### Pogon
+
+Appears on family members — generals, governors, leaders · at most **3** characters may hold it · never on 17 of the cultures.
+
+**Effects:** no stat effects · grants the epithet _Pogon_
+
+> This philosopher, with a beard that could shelter a small family of sparrows, is the embodiment of ancient wisdom. His whiskers flow as freely as his thoughts, and both are subjects of great admiration. While others rely on scrolls to make their arguments, he merely strokes his beard and imparts wisdom so profound that listeners are left awestruck. Some say his beard is a source of divine inspiration.
+
+<details>
+<summary>Cultures that never receive it (17)</summary>
+
+[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) · [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian) · [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) · [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) · [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) · [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) · [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) · [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) · [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) · [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian)
+
+</details>
+
+<details>
+<summary>How it is gained — 2 triggers, at the end of the character's turn</summary>
+
+| When | Points | Chance | Conditions |
+|---|---|---:|---|
+| at the end of the character's turn | +1 | 1% | `Trait PhilosophySkill = 3 and ( CultureType greek or CultureType w_hellenistic or CultureType e_hellenistic ) and Trait Aniketos < 1 and Trait Monophthalmus < 1 and Trait Kalos < 1 and Trait Poliorketes < 1 and Trait Pog…` |
+| at the end of the character's turn | +1 | 1% | `Trait Scholarly >= 3 and ( CultureType greek or CultureType w_hellenistic or CultureType e_hellenistic ) and Trait Aniketos < 1 and Trait Monophthalmus < 1 and Trait Kalos < 1 and Trait Poliorketes < 1 and Trait Pogon < …` |
+
+</details>
+
+---
+
+### Poietes
+
+Appears on family members — generals, governors, leaders · at most **2** characters may hold it · never on 17 of the cultures.
+
+**Effects:** +1 Influence · grants the epithet _Poietes_
+
+> Poietes, 'the Epic Poet,' has a passion for writing heroic tales that inspire armies and enrage critics. Whether recounting the glories of his ancestors or composing odes to his own victories, his verses are as bold as they are memorable.
+
+<details>
+<summary>Cultures that never receive it (17)</summary>
+
+[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) · [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian) · [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) · [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) · [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) · [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) · [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) · [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) · [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) · [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian)
+
+</details>
+
+<details>
+<summary>How it is gained — 1 trigger, at the end of the character's turn</summary>
+
+| When | Points | Chance | Conditions |
+|---|---|---:|---|
+| at the end of the character's turn | +1 | 1% | `Trait PoeticSkill = 3 and CultureType greek and Attribute Influence > 4 and ( Trait Hierax = 0 or Trait Aniketos < 1 or Trait Monophthalmus < 1 or Trait Kalos < 1 or Trait Poliorketes < 1 or Trait Pogon < 1 or Trait Kera…` |
+
+</details>
+
+---
+
+### Poliorketes
+
+Appears on family members — generals, governors, leaders · at most **2** characters may hold it · never on 17 of the cultures.
+
+**Effects:** +2 Siege Attack · grants the epithet _Poliorketes_
+
+> This man is so good at taking cities from their former owners that he has been hailed with the title Poliorketes, meaning 'good besieger'. Whether through relentless siege engines, cunning stratagems, or sheer persistence, his name strikes fear into those behind city walls. While grateful cities may bestow the title in admiration, his enemies probably mutter it with fear while preparing their defences.
+
+<details>
+<summary>Cultures that never receive it (17)</summary>
+
+[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) · [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian) · [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) · [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) · [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) · [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) · [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) · [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) · [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) · [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian)
+
+</details>
+
+<details>
+<summary>How it is gained — 1 trigger, at the end of the character's turn</summary>
+
+| When | Points | Chance | Conditions |
+|---|---|---:|---|
+| at the end of the character's turn | +1 | 1% | `Trait GoodSiegeAttacker >= 3 and ( CultureType greek or CultureType w_hellenistic or CultureType e_hellenistic ) and Trait Aniketos < 1 and Trait Monophthalmus < 1 and Trait Kalos < 1 and Trait Poliorketes < 1 and Trait …` |
+
+</details>
+
+---
+
+### Political Enemies
+
+Appears on family members — generals, governors, leaders · **3** levels · pulls against [Rivals Prone to Misfortunes](/Tarnholm/ris-wiki/wiki/traits-r#rivals-prone-to-misfortunes) · cannot fall back below level 4 · never on 13 of the cultures.
+
+| Level | At points | Effects |
+|---|---:|---|
+| **Political Enemies** | 2 | -1 Influence, -2 Personal Security |
+| **Destroyed Reputation** | 4 | -3 Influence, -4 Personal Security, -2 Local Popularity |
+| **Retired from Public Life** | 8 | -5 Influence, -4 Personal Security, -4 Management |
+
+<details>
+<summary>What the game says at each level</summary>
+
+**Political Enemies** — This man’s success has drawn more than just admirers, his peers have started to actively conspire against him. Political plots and backroom deals have become the norm as they try to destroy his political career.
+
+**Destroyed Reputation** — Vicious rumors and accusations have been spread about this man by his political enemies, highly damaging his public image. Now the locals are all talking about his “questionable” actions.
+
+**Retired from Public Life** — Having fallen from grace and endured public shame, this man has been forced into a bitter retirement from public life. Stripped of his former glory, he now stays in the shadows, his presence a reminder of past failures or injustices done to him. In his heart, he has resentment rather than peace.
+
+
+</details>
+
+<details>
+<summary>Cultures that never receive it (13)</summary>
+
+[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian) · [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) · [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) · [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) · [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) · [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian) · [Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian)
+
+</details>
+
+<details>
+<summary>How it is gained — 9 triggers, at the end of the character's turn, after a battle</summary>
+
+| When | Points | Chance | Conditions |
+|---|---|---:|---|
+| at the end of the character's turn | +1 | 1% | `IsGeneral and Trait Political_Enemies < 3 and Trait NaturalCharisma < 5 and Trait NoPoliticsSkill > 1 and Attribute Influence > 7 and Trait Wealthy > 1 and not IsFactionLeader and not IsFactionHeir` |
+| at the end of the character's turn | +1 | 1% | `IsGeneral and Trait Political_Enemies < 2 and Trait NaturalCharisma < 5 and Attribute Influence > 7 and Trait NoPoliticsSkill > 1 and Trait Wealthy > 1` |
+| at the end of the character's turn | +1 | 1% | `IsGeneral and Trait Political_Enemies < 3 and Trait NaturalCharisma < 5 and Attribute Influence > 7 and Trait NoPoliticsSkill > 1 and Trait Wealthy > 1 and not IsFactionLeader and not IsFactionHeir and InEnemyLands` |
+| at the end of the character's turn | +1 | 1% | `IsGeneral and Trait Political_Enemies < 3 and Trait NaturalCharisma < 5 and Trait PoliticalSupport > 2 and Trait PoliticalSupport < 7 and Attribute Influence > 7 and InEnemyLands and FactionType carthage` |
+| at the end of the character's turn | +1 | 1% | `IsGeneral and Trait Political_Enemies < 2 and Trait Favoritism > 0 and Attribute Influence > 7` |
+| at the end of the character's turn | +1 | 1% | `IsGeneral and Trait Political_Enemies < 2 and Trait Cronyism > 0 and Attribute Influence > 7` |
+| at the end of the character's turn | +1 | 1% | `IsGeneral and Trait Political_Enemies < 2 and Trait Nepotism > 0 and Attribute Influence > 7` |
+| at the end of the character's turn | +1 | 3% | `IsGeneral and Trait Political_Enemies < 2 and Trait Meritocratic > 0 and Attribute Influence > 7` |
+| after a battle | +1 | 5% | `Trait Political_Enemies < 3 and PercentageOfArmyKilled > 20 and Trait Meritocratic > 0 and Attribute Influence > 7 and not IsFactionLeader and not IsFactionHeir` |
+
+</details>
+
+---
+
+### Political General
+
+Appears on family members — generals, governors, leaders · pulls against [Dedicated Trainer](/Tarnholm/ris-wiki/wiki/traits-d#dedicated-trainer) · at most **1** character may hold it · never on 12 of the cultures.
+
+**Effects:** -1 Command, +1 Influence
+
+> Having the ability to influence those around him with words means this man gets given command when more proven men than he may be available. Success in politics however, does not mean success on the battlefield, and those under his command know it. He has great influence, but his command abilities keep being questioned.
+
+<details>
+<summary>Cultures that never receive it (12)</summary>
+
+[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian) · [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) · [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) · [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) · [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) · [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian)
+
+</details>
+
+Retinue whose arrival is tied to this trait: [Orator](/Tarnholm/ris-wiki/wiki/ancillaries-o#orator).
+
+<details>
+<summary>How it is gained — 2 triggers, ending a turn in a settlement</summary>
+
+| When | Points | Chance | Conditions |
+|---|---|---:|---|
+| ending a turn in a settlement | +1 | 1% | `Trait GoodGeneral < 1 and Trait GeneralExperience < 5 and Trait Political_General < 1 and Trait Disciplinarian < 1 and Trait GoodCommander < 2 and Trait TacticalSkill < 2 and Attribute Influence < 5 and Trait PoliticsSki…` |
+| ending a turn in a settlement | +1 | 1% | `Trait GoodGeneral < 1 and Trait GeneralExperience < 5 and Trait Political_General < 1 and Trait Disciplinarian < 1 and Trait GoodCommander < 2 and Trait TacticalSkill < 2 and Trait NoPoliticsSkill < 1 and not IsFactionLe…` |
+
+</details>
+
+---
+
+### Polygamous
+
+Appears on family members — generals, governors, leaders · at most **50** characters may hold it · never on 15 of the cultures.
+
+**Effects:** +3 Fertility
+
+> This man has embraced polygamy with open arms. By marrying multiple wives, he has achieved a rare and enviable status, but how he keeps up with their names remains a mystery.
+
+<details>
+<summary>Cultures that never receive it (15)</summary>
+
+[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian) · [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) · [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) · [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) · [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) · [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) · [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) · [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) · [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian) · [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian)
+
+</details>
+
+<details>
+<summary>How it is gained — 1 trigger, ending a turn in a settlement</summary>
+
+| When | Points | Chance | Conditions |
+|---|---|---:|---|
+| ending a turn in a settlement | +1 | 10% | `Trait NaturalEnergy > 3 and Attribute Influence >= 3 and CultureType thracian and Trait NaturalCharisma > 3 and Trait Kapnobates < 1 and Trait Thracian_Trigamous = 1` |
+
+</details>
+
+---
+
+### Pontic Apollonian
+
+Appears on every character, agents included · sons inherit it 1% of the time · never on 17 of the cultures.
+
+**Effects:** no stat effects · grants the epithet _of Apollonia Pontos_
+
+> This man is from Apollonia Pontos, Megale Apollonia, member of the Pentapolis.
+
+<details>
+<summary>Cultures that never receive it (17)</summary>
+
+[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) · [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian) · [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) · [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) · [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) · [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) · [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) · [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) · [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) · [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian)
+
+</details>
+
+<details>
+<summary>How it is gained — 9 triggers, when offered for marriage, when offered for adoption, lesser general offered for adoption</summary>
+
+| When | Points | Chance | Conditions |
+|---|---|---:|---|
+| when offered for marriage | +1 | 100% | `FactionType seleucid and Trait GreekCityAssigned < 1 and I_SettlementOwner Apollonia-Pontos = seleucid and RandomPercent < 3` |
+| when offered for adoption | +1 | 100% | `FactionType seleucid and Trait GreekCityAssigned < 1 and I_SettlementOwner Apollonia-Pontos = seleucid and RandomPercent < 3` |
+| lesser general offered for adoption | +1 | 100% | `FactionType seleucid and Trait GreekCityAssigned < 1 and I_SettlementOwner Apollonia-Pontos = seleucid and RandomPercent < 3` |
+| when offered for marriage | +1 | 100% | `FactionType ptolemaic and Trait GreekCityAssigned < 1 and I_SettlementOwner Apollonia-Pontos = ptolemaic and RandomPercent < 3` |
+| when offered for adoption | +1 | 100% | `FactionType ptolemaic and Trait GreekCityAssigned < 1 and I_SettlementOwner Apollonia-Pontos = ptolemaic and RandomPercent < 3` |
+| lesser general offered for adoption | +1 | 100% | `FactionType ptolemaic and Trait GreekCityAssigned < 1 and I_SettlementOwner Apollonia-Pontos = ptolemaic and RandomPercent < 3` |
+| when offered for marriage | +1 | 100% | `FactionType antigonid and Trait GreekCityAssigned < 1 and I_SettlementOwner Apollonia-Pontos = antigonid and RandomPercent < 3` |
+| when offered for adoption | +1 | 100% | `FactionType antigonid and Trait GreekCityAssigned < 1 and I_SettlementOwner Apollonia-Pontos = antigonid and RandomPercent < 3` |
+| lesser general offered for adoption | +1 | 100% | `FactionType antigonid and Trait GreekCityAssigned < 1 and I_SettlementOwner Apollonia-Pontos = antigonid and RandomPercent < 3` |
+
+</details>
+
+---
+
+### Pontoherakleian
+
+Appears on every character, agents included · sons inherit it 1% of the time · never on 17 of the cultures.
+
+**Effects:** no stat effects · grants the epithet _of Herakleia Pontos_
+
+> This man is from Herakleia Pontike, the most powerful city on the southern coast of the Black Sea. Under the tyrant Dionysios, the home of the famous philosopher Herakleides Pontikos once ruled most of the Black Sea basin and it strives to restore this realm.
+
+<details>
+<summary>Cultures that never receive it (17)</summary>
+
+[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) · [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian) · [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) · [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) · [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) · [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) · [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) · [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) · [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) · [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian)
+
+</details>
+
+<details>
+<summary>How it is gained — 12 triggers, when offered for marriage, when offered for adoption, lesser general offered for adoption</summary>
+
+| When | Points | Chance | Conditions |
+|---|---|---:|---|
+| when offered for marriage | +1 | 100% | `FactionType athens and Trait GreekCityAssigned < 1 and I_SettlementOwner Herakleia-Pontos = athens and RandomPercent < 3` |
+| when offered for adoption | +1 | 100% | `FactionType athens and Trait GreekCityAssigned < 1 and I_SettlementOwner Herakleia-Pontos = athens and RandomPercent < 3` |
+| lesser general offered for adoption | +1 | 100% | `FactionType athens and Trait GreekCityAssigned < 1 and I_SettlementOwner Herakleia-Pontos = athens and RandomPercent < 3` |
+| when offered for marriage | +1 | 100% | `FactionType seleucid and Trait GreekCityAssigned < 1 and I_SettlementOwner Herakleia-Pontos = seleucid and RandomPercent < 3` |
+| when offered for adoption | +1 | 100% | `FactionType seleucid and Trait GreekCityAssigned < 1 and I_SettlementOwner Herakleia-Pontos = seleucid and RandomPercent < 3` |
+| lesser general offered for adoption | +1 | 100% | `FactionType seleucid and Trait GreekCityAssigned < 1 and I_SettlementOwner Herakleia-Pontos = seleucid and RandomPercent < 3` |
+| when offered for marriage | +1 | 100% | `FactionType ptolemaic and Trait GreekCityAssigned < 1 and I_SettlementOwner Herakleia-Pontos = ptolemaic and RandomPercent < 3` |
+| when offered for adoption | +1 | 100% | `FactionType ptolemaic and Trait GreekCityAssigned < 1 and I_SettlementOwner Herakleia-Pontos = ptolemaic and RandomPercent < 3` |
+| lesser general offered for adoption | +1 | 100% | `FactionType ptolemaic and Trait GreekCityAssigned < 1 and I_SettlementOwner Herakleia-Pontos = ptolemaic and RandomPercent < 3` |
+| when offered for marriage | +1 | 100% | `FactionType antigonid and Trait GreekCityAssigned < 1 and I_SettlementOwner Herakleia-Pontos = antigonid and RandomPercent < 3` |
+| when offered for adoption | +1 | 100% | `FactionType antigonid and Trait GreekCityAssigned < 1 and I_SettlementOwner Herakleia-Pontos = antigonid and RandomPercent < 3` |
+| lesser general offered for adoption | +1 | 100% | `FactionType antigonid and Trait GreekCityAssigned < 1 and I_SettlementOwner Herakleia-Pontos = antigonid and RandomPercent < 3` |
+
+</details>
+
+---
+
+### Poor Ambusher
+
+Appears on family members — generals, governors, leaders · **3** levels · pulls against [Good Ambusher](/Tarnholm/ris-wiki/wiki/traits-g#good-ambusher) · cannot fall back below level 4.
+
+| Level | At points | Effects |
+|---|---:|---|
+| **Poor Ambusher** | 2 | -1 Ambush |
+| **Rotten Ambusher** | 5 | -2 Ambush |
+| **Pathetic Ambusher** | 8 | -3 Ambush |
+
+<details>
+<summary>What the game says at each level</summary>
+
+**Poor Ambusher** — The element of surprise tends to come as a bit of a surprise to this man when it really counts, such as when setting up an ambush.
+
+**Rotten Ambusher** — Seldom has this man triumphed during an ambush. His hamfisted attempts at cunning plans rarely come to fruition.
+
+**Pathetic Ambusher** — This man couldn't organise the proverbial "nosh-up in a vomitorium", let alone a surprise attack under cover of darkness.
+
+
+</details>
+
+<details>
+<summary>How it is gained — 15 triggers, after a battle, on coming of age, ending a turn in a settlement, at the end of the character's turn</summary>
+
+| When | Points | Chance | Conditions |
+|---|---|---:|---|
+| after a battle | +1 | 10% | `WasAttacker and IsGeneral and not WonBattle and BattleSuccess = crushing and BattleOdds < 0.5 and BattleOdds > 0.16 and Toggled gradual trait loss and Trait GoodRiskyAttacker = 0` |
+| after a battle | +1 | 15% | `WasAttacker and IsGeneral and not WonBattle and BattleSuccess = crushing and BattleOdds <= 0.16 and not Toggled gradual trait loss` |
+| after a battle | +1 | 15% | `WasAttacker and IsGeneral and not WonBattle and BattleSuccess = crushing and BattleOdds <= 0.16 and Toggled gradual trait loss and Trait GoodRiskyAttacker = 0` |
+| after a battle | +1 | 15% | `WasAttacker and IsGeneral and not WonBattle and BattleSuccess = crushing and BattleOdds <= 0.16 and Toggled gradual trait loss and Trait GoodRiskyAttacker > 0` |
+| after a battle | +1 | 100% | `not WasAttacker and not WonBattle and I_ConflictType SuccessfulAmbush` |
+| after a battle | +1 | 100% | `WasAttacker and I_ConflictType FailedAmbush` |
+| after a battle | +1 | 15% | `WasAttacker and I_ConflictType FailedAmbush` |
+| on coming of age | +3 | 3% | `Trait NaturalIntelligence < 4` |
+| on coming of age | +3 | 2% | `Trait NaturalEnergy < 3` |
+| ending a turn in a settlement | +1 | 2% | `IsGeneral and Trait Uninterested_Military = 1 and RandomPercent < 10` |
+| ending a turn in a settlement | +1 | 2% | `Trait Uninterested_Geography = 1 and RandomPercent < 10` |
+| ending a turn in a settlement | +1 | 2% | `Trait Interested_Sciences > 1 and Attribute Command < 3 and Trait NaturalMilitarySkill < 1 and Trait GeneralExperience < 4 and Trait Scholarly > 1 and RandomPercent < 10` |
+| at the end of the character's turn | +1 | 2% | `Trait Uninterested_Military > 1 and Attribute Command < 5` |
+| at the end of the character's turn | +1 | 20% | `Trait SpoilsRaided > 0` |
+| at the end of the character's turn | +1 | 10% | `Trait Ambushed_Foraging > 0` |
+
+</details>
+
+---
+
+### Poor Cavalry Commander
+
+Appears on family members — generals, governors, leaders · **3** levels · pulls against [Skilled Cavalry Commander](/Tarnholm/ris-wiki/wiki/traits-s#skilled-cavalry-commander) · cannot fall back below level 4.
+
+| Level | At points | Effects |
+|---|---:|---|
+| **Poor Cavalry Commander** | 2 | -1 Cavalry Command |
+| **Inferior Cavalry Commander** | 4 | -2 Cavalry Command |
+| **Useless Cavalry Commander** | 8 | -3 Cavalry Command, -1 Troop Morale |
+
+<details>
+<summary>What the game says at each level</summary>
+
+**Poor Cavalry Commander** — This man shows little skill when placed in command of cavalry. His riders would be better off taking advice from their horses.
+
+**Inferior Cavalry Commander** — This man lacks even rudimentary knowledge about cavalry tactics, making him a risk to all.
+
+**Useless Cavalry Commander** — This man's lack of talent when given command of cavalry soldiers is disheartening and potentially lethal!
+
+
+</details>
+
+<details>
+<summary>How it is gained — 16 triggers, after a battle, on coming of age, at the end of the character's turn, ending a turn in a settlement (1 remove points)</summary>
+
+| When | Points | Chance | Conditions |
+|---|---|---:|---|
+| after a battle | loses1 | 50% | `IsGeneral and WonBattle and BattleSuccess = crushing and PercentageUnitCategory cavalry > 30 and Toggled gradual trait loss and Trait BadCavalryGeneral > 0` |
+| after a battle | +1 | 15% | `IsGeneral and not WonBattle and BattleSuccess = crushing and PercentageUnitCategory cavalry > 20 and not Toggled gradual trait loss` |
+| after a battle | +1 | 15% | `IsGeneral and not WonBattle and BattleSuccess = crushing and PercentageUnitCategory cavalry > 20 and Toggled gradual trait loss and Trait GoodCavalryGeneral = 0` |
+| after a battle | +1 | 5% | `IsGeneral and PercentageOfArmyKilled > 40 and not WonBattle` |
+| on coming of age | +3 | 5% | always |
+| on coming of age | +3 | 5% | `Trait NaturalEnergy < 3` |
+| on coming of age | +5 | 10% | `CultureType roman` |
+| on coming of age | +3 | 2% | `CultureType barbarian` |
+| on coming of age | +3 | 10% | `CultureType greek and Trait Ignorance < 1 and Trait Scholarly < 1 and Trait Unschooled < 1 and Trait NaturalIntelligence > 3` |
+| on coming of age | +8 | 3% | `CultureType greek and Trait Ignorance < 1 and Trait Scholarly < 1 and Trait Unschooled < 1 and Trait NaturalIntelligence > 3` |
+| on coming of age | +3 | 20% | `CultureType greek and Trait Ignorance > 0 and Trait Scholarly < 1 and Trait Unschooled < 1 and Trait NaturalIntelligence < 3` |
+| on coming of age | +8 | 3% | `CultureType greek and Trait Ignorance > 0 and Trait Scholarly < 1 and Trait Unschooled < 1 and Trait NaturalIntelligence < 3` |
+| at the end of the character's turn | +1 | 1% | `Trait GeneralExperience < 5 and RandomPercent < 40 and Trait BadCavalryGeneral > 0 and Trait BadCavalryGeneral < 3 and ( Trait BadCommander > 0 or Trait BadDisciplinarian > 1 or Trait BadInfantryGeneral > 1 or Trait Natu…` |
+| at the end of the character's turn | +1 | 1% | `Trait GoodAdministrator > 1 and CultureType greek and Trait Selflessness > 4 and Trait Generous >= 2 and Trait Wealthy > 0 and Trait Patron < 2 and Trait AttunedGovernor > 0 and RandomPercent < 10` |
+| ending a turn in a settlement | +1 | 1% | `Trait Slothful > 1 and Trait Fitness_Overweight < 4 and Trait AttunedGovernor > 0 and CharacterIsLocal` |
+| ending a turn in a settlement | +1 | 1% | `Trait NaturalEnergy < 3 and Trait Fitness_Overweight < 4 and Trait AttunedGovernor > 0` |
+
+</details>
+
+---
+
+### Poor Disciplinarian
+
+Appears on family members — generals, governors, leaders · **3** levels · pulls against [Dedicated Trainer](/Tarnholm/ris-wiki/wiki/traits-d#dedicated-trainer), [Forced Marching Expert](/Tarnholm/ris-wiki/wiki/traits-f#forced-marching-expert) · cannot fall back below level 2.
+
+| Level | At points | Effects |
+|---|---:|---|
+| **Poor Disciplinarian** | 3 | -2 Movement Points, -30 Siege Engineering, -1 Troop Morale, -1 Line of Sight |
+| **Too Considerate** | 6 | -1 Command, -1 Siege Attack, -4 Movement Points, -60 Siege Engineering, -2 Line of Sight |
+| **Kills With Kindness** | 9 | -2 Command, +1 Troop Morale, -1 Siege Attack, -6 Movement Points, -90 Siege Engineering, -3 Line of Sight, -1 Night Battle |
+
+<details>
+<summary>What the game says at each level</summary>
+
+**Poor Disciplinarian** — A kind word and a smile do not win battles. This man would do well to learn this simple fact.
+
+**Too Considerate** — This man puts his personal popularity with the rank and file above getting the job done properly. Discipline suffers.
+
+**Kills With Kindness** — Too concerned for the comfort of his soldiers, this man is a popular but ineffectual leader.
+
+
+</details>
+
+<details>
+<summary>How it is gained — 14 triggers, after a battle, on coming of age, ending a turn in a settlement, at the end of the character's turn</summary>
+
+| When | Points | Chance | Conditions |
+|---|---|---:|---|
+| after a battle | +1 | 20% | `IsGeneral and not WonBattle and BattleOdds > 1.5 and not Toggled gradual trait loss and PercentageOfArmyKilled > 15` |
+| after a battle | +1 | 25% | `IsGeneral and not WonBattle and BattleOdds > 1.5 and Toggled gradual trait loss and Trait GoodCommander = 0 and PercentageOfArmyKilled > 15` |
+| after a battle | +1 | 25% | `IsGeneral and not WonBattle and BattleOdds > 1.5 and Toggled gradual trait loss and Trait GoodCommander > 0 and CharacterIsLocal` |
+| after a battle | +1 | 10% | `WasAttacker and IsGeneral and not WonBattle and BattleSuccess = crushing and BattleOdds < 0.5 and BattleOdds > 0.16 and not Toggled gradual trait loss` |
+| after a battle | +1 | 10% | `WasAttacker and IsGeneral and not WonBattle and BattleSuccess = crushing and BattleOdds < 0.5 and BattleOdds > 0.16 and Toggled gradual trait loss and Trait GoodRiskyAttacker = 0` |
+| after a battle | +1 | 20% | `WasAttacker and IsGeneral and not WonBattle and BattleSuccess = crushing and BattleOdds < 0.5 and BattleOdds > 0.16 and Toggled gradual trait loss and Trait GoodRiskyAttacker > 0` |
+| after a battle | +1 | 15% | `not WasAttacker and not WonBattle and I_ConflictType SuccessfulAmbush` |
+| on coming of age | +3 | 4% | `Trait NaturalEnergy < 3` |
+| on coming of age | +3 | 2% | always |
+| ending a turn in a settlement | +1 | 1% | `Trait Interested_Sciences > 1 and Attribute Command < 3 and Trait NaturalMilitarySkill < 1 and Trait GeneralExperience < 4 and Trait Scholarly > 1 and RandomPercent < 10` |
+| at the end of the character's turn | +1 | 1% | `Trait Uninterested_Military > 1 and Attribute Command < 5` |
+| enslave population | +1 | 10% | always |
+| at the end of the character's turn | +1 | 1% | `Trait Selflessness > 3 and Trait NaturalIntelligence < 4 and not InEnemyLands and not EndedInSettlement and RandomPercent < 10 and CharacterIsLocal and RemainingMPPercentage = 100` |
+| at the end of the character's turn | +1 | 10% | `Trait SpoilsRaided > 0` |
+
+</details>
+
+---
+
+### Poor Infantry Commander
+
+Appears on family members — generals, governors, leaders · **3** levels · pulls against [Skilled Infantry Commander](/Tarnholm/ris-wiki/wiki/traits-s#skilled-infantry-commander) · cannot fall back below level 4.
+
+| Level | At points | Effects |
+|---|---:|---|
+| **Poor Infantry Commander** | 2 | -1 Infantry Command |
+| **Inferior Infantry Commander** | 4 | -2 Infantry Command |
+| **Useless Infantry Commander** | 8 | -3 Infantry Command, -1 Troop Morale |
+
+<details>
+<summary>What the game says at each level</summary>
+
+**Poor Infantry Commander** — This commander struggles with the fundamentals of infantry deployment, often positioning his men in vulnerable formations that sacrifice their natural advantages.
+
+**Inferior Infantry Commander** — If there was an award for getting infantry tactics wrong, this man would win it. His soldiers grow increasingly reluctant to hold position, knowing their commander's poor judgment often places them in untenable situations without clear purpose or escape route.
+
+**Useless Infantry Commander** — This man’s lack of leadership has his troops wondering if they’re part of a plot to lose the battle on purpose. His terrible understanding of formations, timing, and battlefield positioning consistently transforms advantageous situations into disasters.
+
+
+</details>
+
+<details>
+<summary>How it is gained — 22 triggers, after a battle, on coming of age, at the end of the character's turn, ending a turn in a settlement (1 remove points)</summary>
+
+| When | Points | Chance | Conditions |
+|---|---|---:|---|
+| after a battle | loses1 | 60% | `IsGeneral and WonBattle and BattleSuccess = crushing and PercentageUnitCategory infantry > 60 and Toggled gradual trait loss and Trait BadInfantryGeneral > 0` |
+| after a battle | +1 | 20% | `IsGeneral and not WonBattle and BattleSuccess = crushing and PercentageUnitCategory infantry > 60 and not Toggled gradual trait loss` |
+| after a battle | +1 | 20% | `IsGeneral and not WonBattle and BattleSuccess = crushing and PercentageUnitCategory infantry > 60 and Toggled gradual trait loss and Trait GoodInfantryGeneral = 0` |
+| after a battle | +1 | 20% | `IsGeneral and not WonBattle and PercentageUnitCategory infantry > 60 and Toggled gradual trait loss and Trait GoodInfantryGeneral = 0` |
+| after a battle | +1 | 5% | `IsGeneral and PercentageOfArmyKilled > 40 and not WonBattle` |
+| on coming of age | +3 | 2% | always |
+| on coming of age | +1 | 5% | always |
+| on coming of age | +3 | 2% | `CultureType eastern` |
+| on coming of age | +3 | 10% | `CultureType carthaginian` |
+| on coming of age | +3 | 2% | `CultureType barbarian` |
+| on coming of age | +3 | 2% | `CultureType scythian` |
+| on coming of age | +2 | 5% | `CultureType carthaginian and Trait Ignorance < 1 and Trait Scholarly < 1 and Trait Unschooled < 1 and Trait NaturalIntelligence > 3` |
+| on coming of age | +3 | 30% | `CultureType carthaginian and Trait Ignorance > 0 and Trait Scholarly < 1 and Trait Unschooled < 1 and Trait CarthageEducation < 1 and Trait NaturalIntelligence < 3` |
+| at the end of the character's turn | +1 | 1% | `Trait GeneralExperience < 5 and RandomPercent < 40 and Trait BadInfantryGeneral > 0 and ( Trait BadCommander > 0 or Trait BadDisciplinarian > 1 or Trait BadCavalryGeneral > 1 or Trait NaturalEnergy < 4 ) and Trait BadInf…` |
+| ending a turn in a settlement | +1 | 1% | `Trait Slothful > 1 and Trait Fitness_Overweight < 4 and Trait AttunedGovernor > 0 and CharacterIsLocal` |
+| ending a turn in a settlement | +1 | 1% | `Trait NaturalEnergy < 3 and Trait Fitness_Overweight < 4 and Trait AttunedGovernor > 0` |
+| when offered for adoption | +2 | 15% | `FactionType carthage and FatherTrait Carthaginian_Aristocrat = 1` |
+| lesser general offered for adoption | +2 | 15% | `FactionType carthage and FatherTrait Carthaginian_Aristocrat = 1` |
+| when offered for marriage | +2 | 15% | `FactionType carthage and Trait Carthaginian_Aristocrat = 0` |
+| on coming of age | +1 | 15% | `FactionType carthage and FatherTrait Hannonid > 0` |
+| on coming of age | +2 | 30% | `FactionType carthage and FatherTrait Neutral > 0` |
+| on coming of age | +2 | 15% | `FactionType carthage and FatherTrait Magonnid > 0` |
+
+</details>
+
+---
+
+### Poor Planner
+
+Appears on family members — generals, governors, leaders · **3** levels · pulls against [Understanding of Logistics](/Tarnholm/ris-wiki/wiki/traits-u#understanding-of-logistics), [Forced Marching Expert](/Tarnholm/ris-wiki/wiki/traits-f#forced-marching-expert) · cannot fall back below level 4.
+
+| Level | At points | Effects |
+|---|---:|---|
+| **Poor Planner** | 2 | -1 Movement Points, -2 Battle Surgery, -1 Troop Morale |
+| **Disorganized Planner** | 4 | -2 Movement Points, -4 Battle Surgery, -2 Troop Morale |
+| **Logistical Nightmare** | 8 | -3 Movement Points, -6 Battle Surgery, -3 Troop Morale, +1 Squalor |
+
+<details>
+<summary>What the game says at each level</summary>
+
+**Poor Planner** — This man's bad understanding of logistics frequently leaves his army poorly supplied and underfed. His soldiers often march on empty stomachs, forced to forage or go without food.
+
+**Disorganized Planner** — This man's inability to manage supplies forces his troops to march slower, tire faster, and fight with empty stomachs, while his enemies easily outmanoeuvre him.
+
+**Logistical Nightmare** — This man has a complete lack of understanding when it comes to supply lines and provisions. His poor planning ensures that troops under his command are often hungry and demoralized on the march, a weakness as bad as poor battlefield tactics when on campaign.
+
+
+</details>
+
+<details>
+<summary>How it is gained — 8 triggers, on coming of age, at the end of the character's turn, when offered for marriage, when offered for adoption</summary>
+
+| When | Points | Chance | Conditions |
+|---|---|---:|---|
+| on coming of age | +2 | 2% | `Trait NaturalIntelligence < 4` |
+| at the end of the character's turn | +1 | 1% | `not EndedInSettlement and RemainingMPPercentage < 20 and InBarbarianLands and RandomPercent < 10 and Trait NaturalIntelligence < 4 and Trait NaturalEnergy < 4 and Trait Bad_Logistics < 3` |
+| at the end of the character's turn | +1 | 1% | `InEnemyLands and RemainingMPPercentage < 20 and Attribute Management < 4 and Trait NaturalIntelligence < 4 and Trait NaturalEnergy < 4` |
+| at the end of the character's turn | +1 | 10% | `Trait SpoilsRaided > 0` |
+| when offered for marriage | +2 | 1% | always |
+| when offered for adoption | +2 | 1% | always |
+| lesser general offered for adoption | +2 | 1% | always |
+| at the end of the character's turn | +1 | 5% | `IsGeneral and IsBesieging and Trait Supplies < 4 and Trait Bad_Logistics < 3` |
+
+</details>
+
+---
+
+### Poor Raider
+
+Appears on family members — generals, governors, leaders · **3** levels · pulls against [Promising Raider](/Tarnholm/ris-wiki/wiki/traits-p#promising-raider), [Pillager](/Tarnholm/ris-wiki/wiki/traits-p#pillager) · cannot fall back below level 4.
+
+| Level | At points | Effects |
+|---|---:|---|
+| **Poor Raider** | 2 | -5 Looting |
+| **Uninspiring Raider** | 6 | -10 Looting, -1 Attack |
+| **Horrid Raider** | 12 | -15 Looting, -2 Attack, -1 Troop Morale, +5 Trading |
+
+<details>
+<summary>What the game says at each level</summary>
+
+**Poor Raider** — This man has shown little promise as a raider, though it is still too early to judge how lacking he will be...
+
+**Uninspiring Raider** — This man is a truly uninspiring raid leader. His men know how unlikely they are to see any loot, and have little confidence in him. Many wonder why he continues to lead raids...
+
+**Horrid Raider** — This man is a truly awful raid leader. The few times he has produced loot, it was ill-distributed, and he has likely known more defeat and failure in this area than any form of success. At the very least, his lack of talent in this area has led him to focus more on trade than the raid; as relying solely on raiding would leave him impoverished. He may be skilled in other areas, but leading raids is something he is atrocious at.
+
+
+</details>
+
+<details>
+<summary>How it is gained — 11 triggers, general devastates tile, enslave population, after a battle, on capturing a settlement</summary>
+
+| When | Points | Chance | Conditions |
+|---|---|---:|---|
+| general devastates tile | +1 | 20% | `Trait Raid > 0 and Trait GoodRaider < 1 and Trait NaturalEnergy < 3` |
+| enslave population | +1 | 20% | `Trait Raid > 0 and IsGeneral and Trait GoodRaider < 2 and Trait BadRaider > 0` |
+| enslave population | +1 | 15% | `Trait Raid > 0 and IsGeneral and Trait GoodRaider < 2 and Trait BadRaider > 0` |
+| enslave population | +1 | 15% | `Trait Raid > 0 and IsGeneral and Trait GoodRaider < 2 and Trait BadRaider > 0` |
+| after a battle | +1 | 20% | `not WonBattle and Trait Raid > 0 and Trait GoodRaider < 2 and IsGeneral` |
+| enslave population | +1 | 30% | `Trait Raid > 0 and Trait Selflessness > 3 and Trait GoodRaider < 1` |
+| enslave population | +1 | 20% | `Trait Raid > 0 and Trait Selflessness > 3 and Trait GoodRaider < 1` |
+| on capturing a settlement | +1 | 35% | `Trait Raid > 0 and Trait GoodRaider < 2` |
+| on capturing a settlement | +1 | 20% | `Trait Raid > 0 and Trait GoodRaider < 2` |
+| general devastates tile | +1 | 20% | `Trait Raid > 0 and Trait Supervisor > 0` |
+| general devastates tile | +1 | 10% | `Trait Raid > 0 and Trait BadCommander > 0` |
+
+</details>
+
+---
+
+### Poor Trader
+
+Appears on family members — generals, governors, leaders · **3** levels · pulls against [Apprentice Trader](/Tarnholm/ris-wiki/wiki/traits-a#apprentice-trader) · cannot fall back below level 2.
+
+| Level | At points | Effects |
+|---|---:|---|
+| **Poor Trader** | 1 | -10 Trading |
+| **Inferior Trader** | 3 | -20 Trading |
+| **Appalling Trader** | 6 | -30 Trading |
+
+<details>
+<summary>What the game says at each level</summary>
+
+**Poor Trader** — This man has no real interest in trade, and the creation of wealth suffers as a result.
+
+**Inferior Trader** — To this man, trade is a matter for the lower classes, and he cannot be bothered to sully his hands with it.
+
+**Appalling Trader** — This man has an aversion to the filthy matter of trade, and does much to discourage merchants.
+
+
+</details>
+
+Retinue whose arrival is tied to this trait: [Bad Copper Trader](/Tarnholm/ris-wiki/wiki/ancillaries-b#bad-copper-trader).
+
+<details>
+<summary>How it is gained — 10 triggers, on coming of age, when offered for marriage, when offered for adoption, lesser general offered for adoption</summary>
+
+| When | Points | Chance | Conditions |
+|---|---|---:|---|
+| on coming of age | +1 | 5% | `Trait NaturalIntelligence > 2 and Trait NaturalCharisma < 3 and Trait NaturalEnergy < 3` |
+| when offered for marriage | +1 | 5% | `Trait NaturalIntelligence < 3 and Trait NaturalCharisma < 3 and Trait NaturalEnergy < 3` |
+| when offered for adoption | +1 | 8% | `Trait NaturalIntelligence < 3 and Trait NaturalCharisma < 3 and Trait NaturalEnergy < 3` |
+| when offered for adoption | +1 | 4% | `Trait NaturalIntelligence > 2 and Trait NaturalCharisma < 3 and Trait NaturalEnergy < 3` |
+| lesser general offered for adoption | +1 | 10% | `Trait NaturalIntelligence < 3 and Trait NaturalCharisma < 3 and Trait NaturalEnergy < 3` |
+| lesser general offered for adoption | +1 | 10% | `Trait NaturalIntelligence < 3 and Trait NaturalCharisma < 3 and Trait NaturalEnergy > 2` |
+| lesser general offered for adoption | +1 | 15% | `Trait NaturalIntelligence > 2 and Trait NaturalCharisma < 3 and Trait NaturalEnergy < 3` |
+| lesser general offered for adoption | +1 | 4% | `Trait NaturalIntelligence > 2 and Trait NaturalCharisma > 2 and Trait NaturalEnergy < 3` |
+| on coming of age | +1 | 15% | `Trait NaturalIntelligence < 3` |
+| at the end of the character's turn | +1 | 1% | `Trait BeingPhoenician > 0 and Trait Carthaginian_Aristocrat > 0 and Trait NaturalIntelligence < 3 and not EndedInSettlement` |
+
+</details>
+
+---
+
+### Popular Patron
+
+Appears on family members — generals, governors, leaders · at most **4** characters may hold it · never on 18 of the cultures.
+
+**Effects:** -1 Unrest, +1 Influence
+
+> This man is known for his patronage or participation in popular Etruscan sports like boxing and chariot racing. Despite being expensive, his patronage of the games improves the public opinion and support for his cause.
+
+<details>
+<summary>Cultures that never receive it (18)</summary>
+
+[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) · [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian) · [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) · [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) · [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) · [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) · [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian) · [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) · [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic) · [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) · [Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian) · [Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian)
+
+</details>
+
+<details>
+<summary>How it is gained — 2 triggers, ending a turn in a settlement</summary>
+
+| When | Points | Chance | Conditions |
+|---|---|---:|---|
+| ending a turn in a settlement | +1 | 2% | `Trait Generous > 1 and Trait Etruscan_Gamesmaster = 0 and Trait Wealthy > 0 and FactionType volsinii` |
+| ending a turn in a settlement | +1 | 2% | `Trait Selflessness > 3 and Trait Etruscan_Gamesmaster = 0 and Trait Wealthy > 0 and FactionType volsinii` |
+
+</details>
+
+---
+
+### Popularis
+
+Appears on family members — generals, governors, leaders · pulls against [Optimas](/Tarnholm/ris-wiki/wiki/traits-o#optimas) · never on 21 of the cultures.
+
+**Effects:** no stat effects
+
+> This man belongs to the Popularis, who "favour the people", the popular assemblies, as opposed to the Optimates and the Senate. He thinks those governed should have more say in their governance, especially if that means weakening the power of the Nobiles.
+
+<details>
+<summary>Cultures that never receive it (21)</summary>
+
+[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) · [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) · [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) · [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) · [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) · [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) · [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian) · [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) · [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) · [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian) · [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic) · [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) · [Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian) · [Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian)
+
+</details>
+
+<details>
+<summary>How it is gained — 4 triggers, at the end of the character's turn</summary>
+
+| When | Points | Chance | Conditions |
+|---|---|---:|---|
+| at the end of the character's turn | +1 | 10% | `Trait Selflessness > 2 and Trait Patrician > 0 and Trait Optimate < 1 and Trait Popularis < 1 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
+| at the end of the character's turn | +1 | 15% | `Trait Plebeian > 0 and Trait Optimate < 1 and Trait Popularis < 1 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
+| at the end of the character's turn | +1 | 15% | `Trait PoliticsSkill > 1 and Attribute Influence > 4 and Trait Optimate < 1 and Trait Popularis < 1 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
+| at the end of the character's turn | +1 | 15% | `Trait Xenophilia > 0 and Attribute Influence > 4 and Trait Optimate < 1 and Trait Popularis < 1 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
+
+</details>
+
+---
+
+### Populist Despoiler
+
+Appears on family members — generals, governors, leaders.
+
+**Effects:** -1 Troop Morale, +1 Unrest
+
+> In vain is this man distributing the spoils of war among his soldiers. It makes them neither more satisfied nor him more respected. Everyone knows that he rewards more those who flatter him most, rather than those who fight most bravely.
+
+<details>
+<summary>How it is gained — 3 triggers, at the end of the character's turn, after a battle (1 remove points)</summary>
+
+| When | Points | Chance | Conditions |
+|---|---|---:|---|
+| at the end of the character's turn | loses1 | 100% | `Trait SpoilsPopulist > 0` |
+| after a battle | +1 | 100% | `WonBattle and Trait SpoilsManager < 1 and Trait SpoilsScrooge < 1 and Trait SpoilsPopular < 1 and Trait SpoilsPopulist < 1 and Trait SpoilsChampion < 1 and Trait SpoilsPatriot < 1 and Trait SpoilsIncompetent < 1 and Trai…` |
+| after a battle | +1 | 100% | `WonBattle and Trait SpoilsManager < 1 and Trait SpoilsScrooge < 1 and Trait SpoilsPopular < 1 and Trait SpoilsPopulist < 1 and Trait SpoilsChampion < 1 and Trait SpoilsPatriot < 1 and Trait SpoilsIncompetent < 1 and Trai…` |
+
+</details>
+
+---
+
+### Poseidonian
+
+Appears on every character, agents included · sons inherit it 1% of the time · never on 17 of the cultures.
+
+**Effects:** no stat effects · grants the epithet _of Poseidonia_
+
+> This man is from Poseidonia, a colony of Sybaris in a plain full of flowers.
+
+<details>
+<summary>Cultures that never receive it (17)</summary>
+
+[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) · [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian) · [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) · [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) · [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) · [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) · [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) · [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) · [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) · [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian)
+
+</details>
+
+<details>
+<summary>How it is gained — 15 triggers, when offered for marriage, when offered for adoption, lesser general offered for adoption</summary>
+
+| When | Points | Chance | Conditions |
+|---|---|---:|---|
+| when offered for marriage | +1 | 100% | `FactionType athens and Trait GreekCityAssigned < 1 and I_SettlementOwner Paestum = athens and RandomPercent < 3` |
+| when offered for adoption | +1 | 100% | `FactionType athens and Trait GreekCityAssigned < 1 and I_SettlementOwner Paestum = athens and RandomPercent < 3` |
+| lesser general offered for adoption | +1 | 100% | `FactionType athens and Trait GreekCityAssigned < 1 and I_SettlementOwner Paestum = athens and RandomPercent < 3` |
+| when offered for marriage | +1 | 100% | `FactionType syracuse and Trait GreekCityAssigned < 1 and I_SettlementOwner Paestum = syracuse and RandomPercent < 4` |
+| when offered for adoption | +1 | 100% | `FactionType syracuse and Trait GreekCityAssigned < 1 and I_SettlementOwner Paestum = syracuse and RandomPercent < 4` |
+| lesser general offered for adoption | +1 | 100% | `FactionType syracuse and Trait GreekCityAssigned < 1 and I_SettlementOwner Paestum = syracuse and RandomPercent < 4` |
+| when offered for marriage | +1 | 100% | `FactionType seleucid and Trait GreekCityAssigned < 1 and I_SettlementOwner Paestum = seleucid and RandomPercent < 3` |
+| when offered for adoption | +1 | 100% | `FactionType seleucid and Trait GreekCityAssigned < 1 and I_SettlementOwner Paestum = seleucid and RandomPercent < 3` |
+| lesser general offered for adoption | +1 | 100% | `FactionType seleucid and Trait GreekCityAssigned < 1 and I_SettlementOwner Paestum = seleucid and RandomPercent < 3` |
+| when offered for marriage | +1 | 100% | `FactionType ptolemaic and Trait GreekCityAssigned < 1 and I_SettlementOwner Paestum = ptolemaic and RandomPercent < 3` |
+| when offered for adoption | +1 | 100% | `FactionType ptolemaic and Trait GreekCityAssigned < 1 and I_SettlementOwner Paestum = ptolemaic and RandomPercent < 3` |
+| lesser general offered for adoption | +1 | 100% | `FactionType ptolemaic and Trait GreekCityAssigned < 1 and I_SettlementOwner Paestum = ptolemaic and RandomPercent < 3` |
+| when offered for marriage | +1 | 100% | `FactionType antigonid and Trait GreekCityAssigned < 1 and I_SettlementOwner Paestum = antigonid and RandomPercent < 3` |
+| when offered for adoption | +1 | 100% | `FactionType antigonid and Trait GreekCityAssigned < 1 and I_SettlementOwner Paestum = antigonid and RandomPercent < 3` |
+| lesser general offered for adoption | +1 | 100% | `FactionType antigonid and Trait GreekCityAssigned < 1 and I_SettlementOwner Paestum = antigonid and RandomPercent < 3` |
+
+</details>
+
+---
+
+### Potential Unifier
+
+Appears on family members — generals, governors, leaders · **2** levels · pulls against Not Uniter · cannot fall back below level 2 · never on 14 of the cultures.
+
+| Level | At points | Effects |
+|---|---:|---|
+| **Potential Unifier** | 1 | no stat effects |
+| **Hegemon of Thrace** | 2 | +1 Influence, +2 Training Units, +1 Law |
+
+<details>
+<summary>What the game says at each level</summary>
+
+**Potential Unifier** — This ruler comes to power with the tribes disunited. Does he have the might and command skills to bring them all under his rule?
+
+**Hegemon of Thrace** — Herodotus once wrote that if ever the people of Thrace would be unified, then they would become the most powerful state in the world. Now that has at last been achieved. By his deeds, this man is the Hegemon of Thrace for eternity, and all the world will tremble under the might of the united Thracians. May the arrogant Hellenes regret the day they called us barbaroi!
+
+
+</details>
+
+<details>
+<summary>Cultures that never receive it (14)</summary>
+
+[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian) · [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) · [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) · [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) · [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) · [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) · [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) · [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) · [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian)
+
+</details>
+
+<details>
+<summary>How it is gained — 36 triggers, on becoming faction leader, at the end of the character's turn, at the start of the character's turn</summary>
+
+| When | Points | Chance | Conditions |
+|---|---|---:|---|
+| on becoming faction leader | +1 | 100% | `FactionType getae and IsFactionLeader and not I_SettlementOwner Bizye = getae and Trait Thracian_Uniter < 1` |
+| on becoming faction leader | +1 | 100% | `FactionType getae and IsFactionLeader and not I_SettlementOwner Philippopolis = getae and Trait Thracian_Uniter < 1` |
+| on becoming faction leader | +1 | 100% | `FactionType getae and IsFactionLeader and not I_SettlementOwner Kabyle = getae and Trait Thracian_Uniter < 1` |
+| on becoming faction leader | +1 | 100% | `FactionType getae and IsFactionLeader and not I_SettlementOwner Lysimacheia = getae and Trait Thracian_Uniter < 1` |
+| at the end of the character's turn | +1 | 100% | `Trait Thracian_Uniter = 1 and I_SettlementOwner Bizye = getae and I_SettlementOwner Philippopolis = getae and I_SettlementOwner Kabyle = getae and I_SettlementOwner Lysimacheia = getae` |
+| on becoming faction leader | +1 | 100% | `FactionType odrysians and IsFactionLeader and not I_SettlementOwner Bizye = odrysians and Trait Thracian_Uniter < 1` |
+| on becoming faction leader | +1 | 100% | `FactionType odrysians and IsFactionLeader and not I_SettlementOwner Philippopolis = odrysians and Trait Thracian_Uniter < 1` |
+| on becoming faction leader | +1 | 100% | `FactionType odrysians and IsFactionLeader and not I_SettlementOwner Kabyle = odrysians and Trait Thracian_Uniter < 1` |
+| on becoming faction leader | +1 | 100% | `FactionType odrysians and IsFactionLeader and not I_SettlementOwner Lysimacheia = odrysians and Trait Thracian_Uniter < 1` |
+| at the end of the character's turn | +1 | 100% | `Trait Thracian_Uniter = 1 and I_SettlementOwner Bizye = odrysians and I_SettlementOwner Philippopolis = odrysians and I_SettlementOwner Kabyle = odrysians and I_SettlementOwner Lysimacheia = odrysians` |
+| on becoming faction leader | +1 | 100% | `FactionType triballi and IsFactionLeader and not I_SettlementOwner Bizye = triballi and Trait Thracian_Uniter < 1` |
+| on becoming faction leader | +1 | 100% | `FactionType triballi and IsFactionLeader and not I_SettlementOwner Philippopolis = triballi and Trait Thracian_Uniter < 1` |
+| on becoming faction leader | +1 | 100% | `FactionType triballi and IsFactionLeader and not I_SettlementOwner Kabyle = triballi and Trait Thracian_Uniter < 1` |
+| on becoming faction leader | +1 | 100% | `FactionType triballi and IsFactionLeader and not I_SettlementOwner Lysimacheia = triballi and Trait Thracian_Uniter < 1` |
+| at the end of the character's turn | +1 | 100% | `Trait Thracian_Uniter = 1 and I_SettlementOwner Bizye = triballi and I_SettlementOwner Philippopolis = triballi and I_SettlementOwner Kabyle = triballi and I_SettlementOwner Lysimacheia = triballi` |
+| at the start of the character's turn | +1 | 100% | `FactionType triballi and IsFactionLeader and Trait Thracian_Uniter = 1` |
+| on becoming faction leader | +1 | 100% | `FactionType cabyle and IsFactionLeader and not I_SettlementOwner Bizye = cabyle and Trait Thracian_Uniter < 1` |
+| on becoming faction leader | +1 | 100% | `FactionType cabyle and IsFactionLeader and not I_SettlementOwner Philippopolis = cabyle and Trait Thracian_Uniter < 1` |
+| on becoming faction leader | +1 | 100% | `FactionType cabyle and IsFactionLeader and not I_SettlementOwner Kabyle = cabyle and Trait Thracian_Uniter < 1` |
+| on becoming faction leader | +1 | 100% | `FactionType cabyle and IsFactionLeader and not I_SettlementOwner Lysimacheia = cabyle and Trait Thracian_Uniter < 1` |
+| at the end of the character's turn | +1 | 100% | `Trait Thracian_Uniter = 1 and I_SettlementOwner Bizye = cabyle and I_SettlementOwner Philippopolis = cabyle and I_SettlementOwner Kabyle = cabyle and I_SettlementOwner Lysimacheia = cabyle` |
+| on becoming faction leader | +1 | 100% | `FactionType bessi and IsFactionLeader and not I_SettlementOwner Bizye = bessi and Trait Thracian_Uniter < 1` |
+| on becoming faction leader | +1 | 100% | `FactionType bessi and IsFactionLeader and not I_SettlementOwner Philippopolis = bessi and Trait Thracian_Uniter < 1` |
+| on becoming faction leader | +1 | 100% | `FactionType bessi and IsFactionLeader and not I_SettlementOwner Kabyle = bessi and Trait Thracian_Uniter < 1` |
+| on becoming faction leader | +1 | 100% | `FactionType bessi and IsFactionLeader and not I_SettlementOwner Lysimacheia = bessi and Trait Thracian_Uniter < 1` |
+| at the end of the character's turn | +1 | 100% | `Trait Thracian_Uniter = 1 and I_SettlementOwner Bizye = bessi and I_SettlementOwner Philippopolis = bessi and I_SettlementOwner Kabyle = bessi and I_SettlementOwner Lysimacheia = bessi` |
+| on becoming faction leader | +1 | 100% | `FactionType bithynia and IsFactionLeader and not I_SettlementOwner Bizye = bithynia and Trait Thracian_Uniter < 1` |
+| on becoming faction leader | +1 | 100% | `FactionType bithynia and IsFactionLeader and not I_SettlementOwner Philippopolis = bithynia and Trait Thracian_Uniter < 1` |
+| on becoming faction leader | +1 | 100% | `FactionType bithynia and IsFactionLeader and not I_SettlementOwner Kabyle = bithynia and Trait Thracian_Uniter < 1` |
+| on becoming faction leader | +1 | 100% | `FactionType bithynia and IsFactionLeader and not I_SettlementOwner Lysimacheia = bithynia and Trait Thracian_Uniter < 1` |
+| at the end of the character's turn | +1 | 100% | `FactionType bithynia and Trait Thracian_Uniter = 1 and I_SettlementOwner Bizye = bithynia and I_SettlementOwner Philippopolis = bithynia and I_SettlementOwner Kabyle = bithynia and I_SettlementOwner Lysimacheia = bithyni…` |
+| on becoming faction leader | +1 | 100% | `FactionType paeonia and IsFactionLeader and not I_SettlementOwner Bizye = paeonia and Trait Thracian_Uniter < 1` |
+| on becoming faction leader | +1 | 100% | `FactionType paeonia and IsFactionLeader and not I_SettlementOwner Philippopolis = paeonia and Trait Thracian_Uniter < 1` |
+| on becoming faction leader | +1 | 100% | `FactionType paeonia and IsFactionLeader and not I_SettlementOwner Kabyle = paeonia and Trait Thracian_Uniter < 1` |
+| on becoming faction leader | +1 | 100% | `FactionType paeonia and IsFactionLeader and not I_SettlementOwner Lysimacheia = paeonia and Trait Thracian_Uniter < 1` |
+| at the end of the character's turn | +1 | 100% | `Trait Thracian_Uniter = 1 and I_SettlementOwner Bizye = paeonia and I_SettlementOwner Philippopolis = paeonia and I_SettlementOwner Kabyle = paeonia and I_SettlementOwner Lysimacheia = paeonia` |
+
+</details>
+
+---
+
+### Praefectus Aegypto
+
+Appears on family members — generals, governors, leaders · **3** levels · pulls against Remove Imperial Provincial_Governor A 1 · at most **1** character may hold it · cannot fall back below level 4 · never on 21 of the cultures.
+
+| Level | At points | Effects |
+|---|---:|---|
+| **Praefectus Aegypto** | 1 | no stat effects |
+| **Praefectus Aegypto** | 2 | +2 Influence |
+| **Praefectus Aegypto** | 3 | +2 Influence, +1 Farming, +2 Trading |
+
+<details>
+<summary>What the game says at each level</summary>
+
+**Praefectus Aegypto** — This man is the Prefect of Egypt, established as a province in 30 BC, after Octavian defeated his rival Mark Antony, deposed Queen Cleopatra VII, and annexed the Ptolemaic kingdom of Egypt. The province encompasses most of modern-day Egypt except for the Sinai Peninsula (which would later be conquered by Trajan). Egypt would come to serve as a major producer of grain for the empire. As a province it was ruled by a prefect instead of the traditional senatorial governor of other Roman provinces. The prefect was a man of equestrian rank and was appointed by the Emperor. From the reign of Nero onward Egypt enjoyed an era of prosperity which lasted a century. Much trouble was caused by religious conflicts between the Greeks and the Jews, particularly in Alexandria, which after the destruction of Jerusalem in 70 AD became the world centre of Jewish religion and culture. \nThe effect of the Roman conquest was at first to strengthen the position of the Greeks and of Hellenism against Egyptian influences. The Romans introduced important changes in the administrative system, aimed at achieving a high level of efficiency and maximizing revenue. The duties of the prefect of Egypt combined responsibility for military security through command of the legions and cohorts, for the organization of finance and taxation, and for the administration of justice.
+
+**Praefectus Aegypto** — This man is the Prefect of Egypt, established as a province in 30 BC, after Octavian defeated his rival Mark Antony, deposed Queen Cleopatra VII, and annexed the Ptolemaic kingdom of Egypt. The province encompasses most of modern-day Egypt except for the Sinai Peninsula (which would later be conquered by Trajan). Egypt would come to serve as a major producer of grain for the empire. As a province it was ruled by a prefect instead of the traditional senatorial governor of other Roman provinces. The prefect was a man of equestrian rank and was appointed by the Emperor. From the reign of Nero onward Egypt enjoyed an era of prosperity which lasted a century. Much trouble was caused by religious conflicts between the Greeks and the Jews, particularly in Alexandria, which after the destruction of Jerusalem in 70 AD became the world centre of Jewish religion and culture. \nThe effect of the Roman conquest was at first to strengthen the position of the Greeks and of Hellenism against Egyptian influences. The Romans introduced important changes in the administrative system, aimed at achieving a high level of efficiency and maximizing revenue. The duties of the prefect of Egypt combined responsibility for military security through command of the legions and cohorts, for the organization of finance and taxation, and for the administration of justice.
+
+**Praefectus Aegypto** — This man is the Prefect of Egypt, established as a province in 30 BC, after Octavian defeated his rival Mark Antony, deposed Queen Cleopatra VII, and annexed the Ptolemaic kingdom of Egypt. The province encompasses most of modern-day Egypt except for the Sinai Peninsula (which would later be conquered by Trajan). Egypt would come to serve as a major producer of grain for the empire. As a province it was ruled by a prefect instead of the traditional senatorial governor of other Roman provinces. The prefect was a man of equestrian rank and was appointed by the Emperor. From the reign of Nero onward Egypt enjoyed an era of prosperity which lasted a century. Much trouble was caused by religious conflicts between the Greeks and the Jews, particularly in Alexandria, which after the destruction of Jerusalem in 70 AD became the world centre of Jewish religion and culture. \nThe effect of the Roman conquest was at first to strengthen the position of the Greeks and of Hellenism against Egyptian influences. The Romans introduced important changes in the administrative system, aimed at achieving a high level of efficiency and maximizing revenue. The duties of the prefect of Egypt combined responsibility for military security through command of the legions and cohorts, for the organization of finance and taxation, and for the administration of justice.
+
+
+</details>
+
+<details>
+<summary>Cultures that never receive it (21)</summary>
+
+[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) · [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian) · [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) · [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) · [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) · [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) · [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) · [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) · [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) · [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian) · [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic) · [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) · [Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian) · [Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian)
+
+</details>
+
+<details>
+<summary>How it is gained — 4 triggers, at the end of the character's turn</summary>
+
+| When | Points | Chance | Conditions |
+|---|---|---:|---|
+| at the end of the character's turn | +3 | 100% | `IsGeneral and EndedInSettlement and Trait Propraetor_of_Aegypti = 0 and FactionLeaderTrait Imperator = 1 and SettlementName Alexandria and I_SettlementOwner Ptolemais-Hermeiou = romans_julii and I_SettlementOwner Memphis…` |
+| at the end of the character's turn | +2 | 100% | `IsGeneral and EndedInSettlement and SettlementName Alexandria and Trait Propraetor_of_Aegypti = 1` |
+| at the end of the character's turn | +1 | 100% | `IsGeneral and EndedInSettlement and SettlementName Alexandria and Trait Propraetor_of_Aegypti = 2` |
+| at the end of the character's turn | +1 | 100% | `IsGeneral and not EndedInSettlement and I_SettlementOwner Alexandria = romans_julii and Trait Propraetor_of_Aegypti = 1` |
+
+</details>
+
+---
+
+### Praefectus Alae (Prefect of the Wing)
+
+Appears on family members — generals, governors, leaders · pulls against [Praefectus Legionis](/Tarnholm/ris-wiki/wiki/traits-p#praefectus-legionis), [Praefectus Praetorio](/Tarnholm/ris-wiki/wiki/traits-p#praefectus-praetorio), [Procurator Sexegenarius](/Tarnholm/ris-wiki/wiki/traits-p#procurator-sexegenarius), [Procurator Centenarius](/Tarnholm/ris-wiki/wiki/traits-p#procurator-centenarius), [Procurator Ducenarius](/Tarnholm/ris-wiki/wiki/traits-p#procurator-ducenarius), [Tribunus Militi](/Tarnholm/ris-wiki/wiki/traits-t#tribunus-militi), [Legatus](/Tarnholm/ris-wiki/wiki/traits-l#legatus), [Legatus Legionis](/Tarnholm/ris-wiki/wiki/traits-l#legatus-legionis), [Imperator Caesar](/Tarnholm/ris-wiki/wiki/traits-i#imperator-caesar) · never on 17 of the cultures.
+
+**Effects:** +1 Cavalry Command, +1 Infantry Command
+
+> This man is the commander of one of Rome's auxiliary cavalry units, the auxiliary elite, and the highest military rank normally achievable by the Roman equestrian class, the Knights of Rome. The prefect of an ala milliaria ranks above all other auxiliary commanders.
+
+<details>
+<summary>Cultures that never receive it (17)</summary>
+
+[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) · [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) · [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) · [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) · [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) · [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) · [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian) · [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) · [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) · [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian)
+
+</details>
+
+<details>
+<summary>How it is gained — 2 triggers, at the end of the character's turn, at the start of the character's turn</summary>
+
+| When | Points | Chance | Conditions |
+|---|---|---:|---|
+| at the end of the character's turn | +2 | 100% | `CultureType roman and not EndedInSettlement and Trait Marian_Reforms_Legatus_Trait2 = 1 and Trait Equestrian = 1 and Trait Senator = 0 and Trait Equestrian_Military_Tree >= 3 and Trait Roman_Provincial_Governor = 0 and T…` |
+| at the start of the character's turn | +2 | 100% | `CultureType roman and IsUnderSiege and Trait Marian_Reforms_Legatus_Trait2 = 1 and Trait Equestrian = 1 and Trait Senator = 0 and Trait Equestrian_Military_Tree >= 3 and Trait Roman_Provincial_Governor = 0 and Trait Proc…` |
+
+</details>
+
+---
+
+### Praefectus Augusti Iudaeae
+
+Appears on family members — generals, governors, leaders · **3** levels · pulls against Remove Imperial Provincial_Governor A 1 · at most **1** character may hold it · cannot fall back below level 4 · never on 21 of the cultures.
+
+| Level | At points | Effects |
+|---|---:|---|
+| **Praefectus Augusti Iudaeae** | 1 | no stat effects |
+| **Praefectus Augusti Iudaeae** | 2 | +1 Influence, +40 Bribe Resistance |
+| **Praefectus Augusti Iudaeae** | 3 | +1 Influence, +4 Unrest, -2 Law, +40 Bribe Resistance, +10 Tax Collection |
+
+<details>
+<summary>What the game says at each level</summary>
+
+**Praefectus Augusti Iudaeae** — This man is the Imperial Prefect of Judea, which isn't a senatorial province, nor an imperial province, but instead a "satellite of Syria", governed by a prefect who is a knight of the Equestrian Order.\nIn in 4 CE, a messianic revolt erupted in Judea because of Archelaus's incompetence; the revolt was brutally crushed by the Legate of Syria, Publius Quinctilius Varus, who occupied Jerusalem and crucified 2000 Jewish rebels. Because of his failure to properly rule Judea, in 6 CE Archelaus was removed from his post by Augustus and Judea, Samaria and Idumea came under direct Roman administration; the Roman governor was given authority to punish by execution, while the general population also began to be taxed by Rome.\nJudea’s revenue was of little importance to the Roman treasury, but it controlled the land and coastal sea routes to the "bread basket" of Egypt and was a buffer against the Parthian Empire. The capital was also moved from Jerusalem to Caesarea Maritima.\nBetween 41 and 44 CE, Judea regained its nominal autonomy when Herod Agrippa was made “King of the Jews” by the emperor Claudius. Following Agrippa's death in 44, the province returned to direct Roman control, incorporating Agrippa's personal territories of Galilee and Peraea, under a row of procurators, but from 70 until 135 Judea's rebelliousness required a governing Roman legate capable of commanding legions.
+
+**Praefectus Augusti Iudaeae** — This man is the Imperial Prefect of Judea, which isn't a senatorial province, nor an imperial province, but instead a "satellite of Syria", governed by a prefect who is a knight of the Equestrian Order.\nIn in 4 CE, a messianic revolt erupted in Judea because of Archelaus's incompetence; the revolt was brutally crushed by the Legate of Syria, Publius Quinctilius Varus, who occupied Jerusalem and crucified 2000 Jewish rebels. Because of his failure to properly rule Judea, in 6 CE Archelaus was removed from his post by Augustus and Judea, Samaria and Idumea came under direct Roman administration; the Roman governor was given authority to punish by execution, while the general population also began to be taxed by Rome.\nJudea’s revenue was of little importance to the Roman treasury, but it controlled the land and coastal sea routes to the "bread basket" of Egypt and was a buffer against the Parthian Empire. The capital was also moved from Jerusalem to Caesarea Maritima.\nBetween 41 and 44 CE, Judea regained its nominal autonomy when Herod Agrippa was made “King of the Jews” by the emperor Claudius. Following Agrippa's death in 44, the province returned to direct Roman control, incorporating Agrippa's personal territories of Galilee and Peraea, under a row of procurators, but from 70 until 135 Judea's rebelliousness required a governing Roman legate capable of commanding legions.
+
+**Praefectus Augusti Iudaeae** — This man is the Imperial Prefect of Judea, which isn't a senatorial province, nor an imperial province, but instead a "satellite of Syria", governed by a prefect who is a knight of the Equestrian Order.\nIn in 4 CE, a messianic revolt erupted in Judea because of Archelaus's incompetence; the revolt was brutally crushed by the Legate of Syria, Publius Quinctilius Varus, who occupied Jerusalem and crucified 2000 Jewish rebels. Because of his failure to properly rule Judea, in 6 CE Archelaus was removed from his post by Augustus and Judea, Samaria and Idumea came under direct Roman administration; the Roman governor was given authority to punish by execution, while the general population also began to be taxed by Rome.\nJudea’s revenue was of little importance to the Roman treasury, but it controlled the land and coastal sea routes to the "bread basket" of Egypt and was a buffer against the Parthian Empire. The capital was also moved from Jerusalem to Caesarea Maritima.\nBetween 41 and 44 CE, Judea regained its nominal autonomy when Herod Agrippa was made “King of the Jews” by the emperor Claudius. Following Agrippa's death in 44, the province returned to direct Roman control, incorporating Agrippa's personal territories of Galilee and Peraea, under a row of procurators, but from 70 until 135 Judea's rebelliousness required a governing Roman legate capable of commanding legions.
+
+
+</details>
+
+<details>
+<summary>Cultures that never receive it (21)</summary>
+
+[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) · [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian) · [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) · [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) · [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) · [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) · [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) · [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) · [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) · [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian) · [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic) · [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) · [Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian) · [Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian)
+
+</details>
+
+<details>
+<summary>How it is gained — 4 triggers, at the end of the character's turn</summary>
+
+| When | Points | Chance | Conditions |
+|---|---|---:|---|
+| at the end of the character's turn | +3 | 100% | `IsGeneral and EndedInSettlement and Trait Imperial_Propraetor_of_Iudaea = 0 and FactionLeaderTrait Imperator = 1 and SettlementName Jerusalem and I_SettlementOwner Gaza = romans_julii` |
+| at the end of the character's turn | +2 | 100% | `IsGeneral and EndedInSettlement and SettlementName Jerusalem and Trait Imperial_Propraetor_of_Iudaea = 1` |
+| at the end of the character's turn | +1 | 100% | `IsGeneral and EndedInSettlement and SettlementName Jerusalem and Trait Imperial_Propraetor_of_Iudaea = 2` |
+| at the end of the character's turn | +1 | 100% | `IsGeneral and not EndedInSettlement and I_SettlementOwner Jerusalem = romans_julii and Trait Imperial_Propraetor_of_Iudaea = 1` |
+
+</details>
+
+---
+
+### Praefectus Augusti Mesopotamiae
+
+Appears on family members — generals, governors, leaders · **3** levels · pulls against Remove Imperial Provincial_Governor B 1 · at most **1** character may hold it · cannot fall back below level 4 · never on 21 of the cultures.
+
+| Level | At points | Effects |
+|---|---:|---|
+| **Praefectus Augusti Mesopotamiae** | 1 | no stat effects |
+| **Praefectus Augusti Mesopotamiae** | 2 | +2 Influence |
+| **Praefectus Augusti Mesopotamiae** | 3 | +3 Law, +2 Influence, +4 Unrest, +2 Trading, +1 Farming |
+
+<details>
+<summary>What the game says at each level</summary>
+
+**Praefectus Augusti Mesopotamiae** — This man is the Imperial Prefect of Mesopotamia.\nIn 113 Emperor Trajan (r. 98-117) launched a war against Rome's long-time eastern rival, the Parthian Empire. In 114, he conquered Armenia, which was made into a province, and by the end of 115 he had conquered northern Mesopotamia. This too was organized as a province in early 116 when coins were minted to celebrate the fact.\nLater in the same year, Trajan marched into central and southern Mesopotamia (enlarging and completing the province of Mesopotamia) and across the river Tigris to Adiabene, which he annexed into another Roman province Assyria.\n\nBut he did not stop there. In the last months of 116, he captured the great Persian city of Susa, deposed the Parthian king Osroes I and put his own puppet ruler Parthamaspates on the Parthian throne. Never again would the Roman Empire advance so far to the east.\nAs soon as Trajan died, his successor Hadrian (r. 117-138) relinquished his conquests east of the Euphrates river, which again became the Roman Empire's eastern boundary.\n\nNow your turn has come. Will you try and keep the region under your control, or will this be too much of a burden for your Empire?
+
+**Praefectus Augusti Mesopotamiae** — This man is the Imperial Prefect of Mesopotamia.\nIn 113 Emperor Trajan (r. 98-117) launched a war against Rome's long-time eastern rival, the Parthian Empire. In 114, he conquered Armenia, which was made into a province, and by the end of 115 he had conquered northern Mesopotamia. This too was organized as a province in early 116 when coins were minted to celebrate the fact.\nLater in the same year, Trajan marched into central and southern Mesopotamia (enlarging and completing the province of Mesopotamia) and across the river Tigris to Adiabene, which he annexed into another Roman province Assyria.\n\nBut he did not stop there. In the last months of 116, he captured the great Persian city of Susa, deposed the Parthian king Osroes I and put his own puppet ruler Parthamaspates on the Parthian throne. Never again would the Roman Empire advance so far to the east.\nAs soon as Trajan died, his successor Hadrian (r. 117-138) relinquished his conquests east of the Euphrates river, which again became the Roman Empire's eastern boundary.\n\nNow your turn has come. Will you try and keep the region under your control, or will this be too much of a burden for your Empire?
+
+**Praefectus Augusti Mesopotamiae** — This man is the Imperial Prefect of Mesopotamia.\nIn 113 Emperor Trajan (r. 98-117) launched a war against Rome's long-time eastern rival, the Parthian Empire. In 114, he conquered Armenia, which was made into a province, and by the end of 115 he had conquered northern Mesopotamia. This too was organized as a province in early 116 when coins were minted to celebrate the fact.\nLater in the same year, Trajan marched into central and southern Mesopotamia (enlarging and completing the province of Mesopotamia) and across the river Tigris to Adiabene, which he annexed into another Roman province Assyria.\n\nBut he did not stop there. In the last months of 116, he captured the great Persian city of Susa, deposed the Parthian king Osroes I and put his own puppet ruler Parthamaspates on the Parthian throne. Never again would the Roman Empire advance so far to the east.\nAs soon as Trajan died, his successor Hadrian (r. 117-138) relinquished his conquests east of the Euphrates river, which again became the Roman Empire's eastern boundary.\n\nNow your turn has come. Will you try and keep the region under your control, or will this be too much of a burden for your Empire?
+
+
+</details>
+
+<details>
+<summary>Cultures that never receive it (21)</summary>
+
+[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) · [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian) · [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) · [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) · [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) · [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) · [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) · [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) · [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) · [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian) · [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic) · [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) · [Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian) · [Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian)
+
+</details>
+
+<details>
+<summary>How it is gained — 4 triggers, at the end of the character's turn</summary>
+
+| When | Points | Chance | Conditions |
+|---|---|---:|---|
+| at the end of the character's turn | +3 | 100% | `IsGeneral and EndedInSettlement and Trait Praefectus_Mesopotamiae = 0 and FactionLeaderTrait Imperator = 1 and SettlementName Seleucia and I_SettlementOwner Doura-Europos = romans_julii and I_SettlementOwner Uruk = roman…` |
+| at the end of the character's turn | +2 | 100% | `IsGeneral and EndedInSettlement and SettlementName Seleucia and Trait Praefectus_Mesopotamiae = 1` |
+| at the end of the character's turn | +1 | 100% | `IsGeneral and EndedInSettlement and SettlementName Seleucia and Trait Praefectus_Mesopotamiae = 2` |
+| at the end of the character's turn | +1 | 100% | `IsGeneral and not EndedInSettlement and I_SettlementOwner Seleucia = romans_julii and Trait Praefectus_Mesopotamiae = 1` |
+
+</details>
+
+---
+
+### Praefectus Castrorum
+
+Appears on family members — generals, governors, leaders · pulls against [Decurion](/Tarnholm/ris-wiki/wiki/traits-d#decurion), [Praefectus Cohortis](/Tarnholm/ris-wiki/wiki/traits-p#praefectus-cohortis), [Tribunus Cohortis](/Tarnholm/ris-wiki/wiki/traits-t#tribunus-cohortis), [Tribunus Angusticlavius](/Tarnholm/ris-wiki/wiki/traits-t#tribunus-angusticlavius), [Praefectus Alae (Prefect of the Wing)](/Tarnholm/ris-wiki/wiki/traits-p#praefectus-alae-prefect-of-the-wing), [Praefectus Legionis](/Tarnholm/ris-wiki/wiki/traits-p#praefectus-legionis), [Praefectus Praetorio](/Tarnholm/ris-wiki/wiki/traits-p#praefectus-praetorio), [Procurator Sexegenarius](/Tarnholm/ris-wiki/wiki/traits-p#procurator-sexegenarius), [Procurator Centenarius](/Tarnholm/ris-wiki/wiki/traits-p#procurator-centenarius), [Procurator Ducenarius](/Tarnholm/ris-wiki/wiki/traits-p#procurator-ducenarius), [Tribunus Militi](/Tarnholm/ris-wiki/wiki/traits-t#tribunus-militi), [Legatus](/Tarnholm/ris-wiki/wiki/traits-l#legatus), [Legatus Legionis](/Tarnholm/ris-wiki/wiki/traits-l#legatus-legionis), [Imperator Caesar](/Tarnholm/ris-wiki/wiki/traits-i#imperator-caesar) · never on 21 of the cultures.
+
+**Effects:** +1 Law, +1 Troop Morale, +5 Bribe Resistance
+
+> Usually an ex-Primus Pilus, this man has risen through the ranks to become the Camp Prefect.\nThe Praefectus Castrorum is the third-most senior commander of the Roman legion, after the Legate (Legatus) and the senior military tribune (Tribunus Laticlavius). He's responsible for looking after equipment and building works, but can command the legion when his superiors are absent.
+
+<details>
+<summary>Cultures that never receive it (21)</summary>
+
+[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) · [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) · [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) · [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) · [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) · [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) · [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian) · [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) · [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) · [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian) · [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic) · [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) · [Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian) · [Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian)
+
+</details>
+
+<details>
+<summary>How it is gained — 2 triggers, at the end of the character's turn, at the start of the character's turn</summary>
+
+| When | Points | Chance | Conditions |
+|---|---|---:|---|
+| at the end of the character's turn | +2 | 100% | `CultureType roman and not EndedInSettlement and Trait Plebeian = 1 and Trait Plebeian_Military_Tree > 4 and Trait Quaestor = 0 and Trait Aedile = 0 and Trait Curule_Aedile = 0 and Trait Praetor = 0 and Trait Propraetor =…` |
+| at the start of the character's turn | +2 | 100% | `CultureType roman and Trait Plebeian = 1 and Trait Plebeian_Military_Tree > 4 and IsUnderSiege and Trait Quaestor = 0 and Trait Aedile = 0 and Trait Curule_Aedile = 0 and Trait Praetor = 0 and Trait Propraetor = 0 and Tr…` |
+
+</details>
+
+---
+
+### Praefectus Cohortis
+
+Appears on family members — generals, governors, leaders · pulls against [Tribunus Cohortis](/Tarnholm/ris-wiki/wiki/traits-t#tribunus-cohortis), [Tribunus Angusticlavius](/Tarnholm/ris-wiki/wiki/traits-t#tribunus-angusticlavius), [Praefectus Alae (Prefect of the Wing)](/Tarnholm/ris-wiki/wiki/traits-p#praefectus-alae-prefect-of-the-wing), [Praefectus Legionis](/Tarnholm/ris-wiki/wiki/traits-p#praefectus-legionis), [Praefectus Praetorio](/Tarnholm/ris-wiki/wiki/traits-p#praefectus-praetorio), [Procurator Sexegenarius](/Tarnholm/ris-wiki/wiki/traits-p#procurator-sexegenarius), [Procurator Centenarius](/Tarnholm/ris-wiki/wiki/traits-p#procurator-centenarius), [Procurator Ducenarius](/Tarnholm/ris-wiki/wiki/traits-p#procurator-ducenarius), [Tribunus Militi](/Tarnholm/ris-wiki/wiki/traits-t#tribunus-militi), [Legatus](/Tarnholm/ris-wiki/wiki/traits-l#legatus), [Legatus Legionis](/Tarnholm/ris-wiki/wiki/traits-l#legatus-legionis), [Imperator Caesar](/Tarnholm/ris-wiki/wiki/traits-i#imperator-caesar) · never on 17 of the cultures.
+
+**Effects:** +1 Infantry Command
+
+> Praefectus Cohortis. Commander of an auxilary infantry unit or mixed unit with organic horsemen (Cohors Equitatae). Usually the first post in the equestrian military career (tres militiae), following assessment in a legion, and for some the last, it appears to have been of equal status and remuneration as the legionary centurionate. Men with good service records or influential friends could go on to a command a more prestigious cavalry unit or post of tribunus cohortis. A post of subpraefectus is known from the early principate, though its precise details are unclear.
+
+<details>
+<summary>Cultures that never receive it (17)</summary>
+
+[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) · [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) · [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) · [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) · [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) · [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) · [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian) · [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) · [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) · [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian)
+
+</details>
+
+<details>
+<summary>How it is gained — 3 triggers, after a battle, at the end of the character's turn, at the start of the character's turn</summary>
+
+| When | Points | Chance | Conditions |
+|---|---|---:|---|
+| after a battle | +1 | 100% | `IsGeneral and Trait Equestrian = 1 and Trait Marian_Reforms_Legatus_Trait2 = 1 and Trait Equestrian_Military_Tree = 0 and Trait Equestrian_Praefectus_Cohortis = 0` |
+| at the end of the character's turn | +1 | 100% | `CultureType roman and not EndedInSettlement and Trait Marian_Reforms_Legatus_Trait2 > 0 and Trait Equestrian = 1 and Trait Senator = 0 and Trait Equestrian_Military_Tree > 0 and Trait Roman_Provincial_Governor = 0 and Tr…` |
+| at the start of the character's turn | +1 | 100% | `CultureType roman and IsUnderSiege and Trait Marian_Reforms_Legatus_Trait2 > 0 and Trait Equestrian = 1 and Trait Senator = 0 and Trait Equestrian_Military_Tree > 0 and Trait Roman_Provincial_Governor = 0 and Trait Procu…` |
+
+</details>
+
+---
+
+### Praefectus Legionis
+
+Appears on family members — generals, governors, leaders · pulls against [Praefectus Praetorio](/Tarnholm/ris-wiki/wiki/traits-p#praefectus-praetorio), [Procurator Sexegenarius](/Tarnholm/ris-wiki/wiki/traits-p#procurator-sexegenarius), [Procurator Centenarius](/Tarnholm/ris-wiki/wiki/traits-p#procurator-centenarius), [Procurator Ducenarius](/Tarnholm/ris-wiki/wiki/traits-p#procurator-ducenarius), [Tribunus Militi](/Tarnholm/ris-wiki/wiki/traits-t#tribunus-militi), [Legatus](/Tarnholm/ris-wiki/wiki/traits-l#legatus), [Legatus Legionis](/Tarnholm/ris-wiki/wiki/traits-l#legatus-legionis), [Imperator Caesar](/Tarnholm/ris-wiki/wiki/traits-i#imperator-caesar) · never on 17 of the cultures.
+
+**Effects:** +2 Cavalry Command, +1 Infantry Command
+
+> This man has reached the pinnacle of the Equestrian military career and secured a special promotion to command one of the legions. Under the early empire this was restricted to the command of one of the two legions defending Egypt and the essential grain supply, which was not to be entrusted to scheming Senators! Under the later empire, this was used more as Senators were slowly removed from legion command possibilities.
+
+<details>
+<summary>Cultures that never receive it (17)</summary>
+
+[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) · [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) · [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) · [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) · [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) · [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) · [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian) · [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) · [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) · [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian)
+
+</details>
+
+<details>
+<summary>How it is gained — 2 triggers, at the end of the character's turn, at the start of the character's turn</summary>
+
+| When | Points | Chance | Conditions |
+|---|---|---:|---|
+| at the end of the character's turn | +2 | 100% | `CultureType roman and not EndedInSettlement and Trait Marian_Reforms_Legatus_Trait2 = 1 and Trait Equestrian = 1 and Trait Senator = 0 and Trait Equestrian_Military_Tree = 4 and Trait Roman_Provincial_Governor = 0 and Tr…` |
+| at the start of the character's turn | +2 | 100% | `CultureType roman and IsUnderSiege and Trait Marian_Reforms_Legatus_Trait2 = 1 and Trait Equestrian = 1 and Trait Senator = 0 and Trait Equestrian_Military_Tree = 4 and Trait Roman_Provincial_Governor = 0 and Trait Procu…` |
+
+</details>
+
+---
+
+### Praefectus Praetorio
+
+Appears on family members — generals, governors, leaders · pulls against [Praefectus Legionis](/Tarnholm/ris-wiki/wiki/traits-p#praefectus-legionis), [Procurator Sexegenarius](/Tarnholm/ris-wiki/wiki/traits-p#procurator-sexegenarius), [Procurator Centenarius](/Tarnholm/ris-wiki/wiki/traits-p#procurator-centenarius), [Procurator Ducenarius](/Tarnholm/ris-wiki/wiki/traits-p#procurator-ducenarius), [Tribunus Militi](/Tarnholm/ris-wiki/wiki/traits-t#tribunus-militi), [Legatus](/Tarnholm/ris-wiki/wiki/traits-l#legatus), [Legatus Legionis](/Tarnholm/ris-wiki/wiki/traits-l#legatus-legionis), [Imperator Caesar](/Tarnholm/ris-wiki/wiki/traits-i#imperator-caesar) · never on 17 of the cultures.
+
+**Effects:** +1 Cavalry Command, +2 Infantry Command
+
+> Originating as the commander of the Praetorian Guard, the Praetorian Prefect gradually acquired extensive legal and administrative functions, with its holders becoming the Emperor's chief aides.\nThe praetorians or imperial guards are commanded by one, two, or even three praefecti praetorio, who are chosen by the emperor from among the equites, and hold office at his pleasure. From the time of Alexander Severus, the post was open to senators as well, and if an equestrian was appointed he was at the same time raised to the senate. Down to the time of Constantine, who deprived the office of its military character, the prefecture of the guards was regularly held by tried soldiers, often by men who had fought their way up from the ranks. Eventually, the command seems to have been enlarged so as to include all the troops in Italy except the corps commanded by the city praefect (cohortes urbanae).
+
+<details>
+<summary>Cultures that never receive it (17)</summary>
+
+[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) · [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) · [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) · [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) · [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) · [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) · [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian) · [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) · [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) · [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian)
+
+</details>
+
+<details>
+<summary>How it is gained — 2 triggers, at the end of the character's turn, at the start of the character's turn</summary>
+
+| When | Points | Chance | Conditions |
+|---|---|---:|---|
+| at the end of the character's turn | +2 | 100% | `CultureType roman and not EndedInSettlement and Trait Marian_Reforms_Legatus_Trait2 = 1 and Trait Equestrian = 1 and Trait Senator = 0 and Trait Equestrian_Military_Tree = 4 and Trait Roman_Provincial_Governor = 0 and Tr…` |
+| at the start of the character's turn | +2 | 100% | `CultureType roman and IsUnderSiege and Trait Marian_Reforms_Legatus_Trait2 = 1 and Trait Equestrian = 1 and Trait Senator = 0 and Trait Equestrian_Military_Tree = 4 and Trait Roman_Provincial_Governor = 0 and Trait Procu…` |
+
+</details>
+
+---
+
+### Praetor
+
+Appears on family members — generals, governors, leaders · pulls against [Propraetor](/Tarnholm/ris-wiki/wiki/traits-p#propraetor), [Imperator Caesar](/Tarnholm/ris-wiki/wiki/traits-i#imperator-caesar), Restore Praetor · at most **2** characters may hold it · never on 21 of the cultures.
+
+**Effects:** +1 Influence, +1 Law, +1 Command
+
+> This man has succeeded in becoming a Praetor, a title granted by the Republic to men acting in one of two official capacities: The commander of an army, usually in the field, or the named commander before mustering the army; and an elected magistratus (magistrate) with various duties.
+
+<details>
+<summary>Cultures that never receive it (21)</summary>
+
+[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) · [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) · [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) · [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) · [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) · [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) · [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian) · [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) · [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) · [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian) · [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic) · [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) · [Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian) · [Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian)
+
+</details>
+
+<details>
+<summary>How it is gained — 10 triggers, on taking office, at the end of the character's turn, at the start of the character's turn</summary>
+
+| When | Points | Chance | Conditions |
+|---|---|---:|---|
+| on taking office | +1 | 100% | `HasOffice Praetor and Trait Praetor = 0` |
+| on taking office | +2 | 100% | `HasOffice Praetor and Trait notPraetor >= 1` |
+| at the end of the character's turn | +1 | 100% | `Trait Equestrian = 1 and Trait Plebeian = 0 and Trait Patrician = 0 and Trait Adlectus = 1 and Trait Senator = 0 and Trait Quaestor = 0 and Trait Procurator_Ducenarius = 1` |
+| at the start of the character's turn | +2 | 30% | `Trait Senatorial = 1 and FactionLeaderTrait Praetor_Election > 0 and Trait Patrician = 1 and Trait Clients > 1 and Trait Civil_Career_Restriction > 3 and Trait Quaestor = 0 and Trait Former_Quaestor = 0 and Trait Aedile …` |
+| at the start of the character's turn | +2 | 40% | `Trait Senatorial = 1 and FactionLeaderTrait Praetor_Election > 0 and Trait Patrician = 1 and Trait Estates > 1 and Trait Civil_Career_Restriction > 3 and Trait Quaestor = 0 and Trait Former_Quaestor = 0 and Trait Aedile …` |
+| at the start of the character's turn | +2 | 40% | `Trait Senatorial = 1 and FactionLeaderTrait Praetor_Election > 0 and Trait Patrician = 1 and Trait Civil_Career_Restriction > 3 and Trait Quaestor = 0 and Trait Former_Quaestor = 0 and Trait Aedile = 0 and Trait Former_A…` |
+| at the start of the character's turn | +2 | 30% | `Trait Senatorial = 1 and FactionLeaderTrait Praetor_Election > 0 and Trait Equestrian = 1 and Trait Jurist > 0 and Trait Civil_Career_Restriction > 3 and Trait Quaestor = 0 and Trait Former_Quaestor = 0 and Trait Aedile …` |
+| at the start of the character's turn | +2 | 20% | `Trait Senatorial = 1 and FactionLeaderTrait Praetor_Election > 0 and Trait Equestrian = 1 and Trait Publicani > 0 and Trait Civil_Career_Restriction > 3 and Trait Quaestor = 0 and Trait Former_Quaestor = 0 and Trait Aedi…` |
+| at the start of the character's turn | +2 | 30% | `Trait Senatorial = 1 and FactionLeaderTrait Praetor_Election > 0 and Trait Equestrian = 1 and Trait Civil_Career_Restriction > 3 and Trait Quaestor = 0 and Trait Former_Quaestor = 0 and Trait Aedile = 0 and Trait Former_…` |
+| at the start of the character's turn | +2 | 100% | `IsGeneral and Trait Restore_Praetor = 1 and Trait Roman_Provincial_Governor = 0` |
+
+</details>
+
+---
+
+### Prefers the Countryside
+
+Appears on family members — generals, governors, leaders · pulls against [Enjoys Urban Life](/Tarnholm/ris-wiki/wiki/traits-e#enjoys-urban-life), [Local Raider](/Tarnholm/ris-wiki/wiki/traits-l#local-raider) · at most **5** characters may hold it.
+
+**Effects:** +2 Defence, +1 Management
+
+> This man dislikes the chaos of the city and prefers the peace of the countryside. He lives in a fortified villa, surrounded by his followers, where he guards his land, and hosts great feasts, complete with wild hunts and far too much mead.
+
+<details>
+<summary>How it is gained — 2 triggers, ending a turn in a settlement</summary>
+
+| When | Points | Chance | Conditions |
+|---|---|---:|---|
+| ending a turn in a settlement | +1 | 5% | `IsGeneral and ( Trait Low_Hellenic_Hybridization > 0 or Trait High_Hellenic_Hybridization > 0 or Trait Low_Roman_Hybridization > 0 or Trait High_Roman_Hybridization > 0 or Trait Low_Cultural_Hybridization > 0 or Trait Hi…` |
+| ending a turn in a settlement | +1 | 5% | `IsGeneral and ( Trait Low_Hellenic_Hybridization > 0 or Trait High_Hellenic_Hybridization > 0 or Trait Low_Roman_Hybridization > 0 or Trait High_Roman_Hybridization > 0 or Trait Low_Cultural_Hybridization > 0 or Trait Hi…` |
+
+</details>
+
+---
+
+### Preoccupied
+
+Appears on family members — generals, governors, leaders · **4** levels · pulls against [Focused](/Tarnholm/ris-wiki/wiki/traits-f#focused), [Determined](/Tarnholm/ris-wiki/wiki/traits-d#determined) · at most **40** characters may hold it · cannot fall back below level 5.
+
+| Level | At points | Effects |
+|---|---:|---|
+| **Preoccupied** | 1 | -1 Influence |
+| **Distracted** | 2 | -1 Management, -1 Influence |
+| **Distant** | 3 | -2 Management, -2 Influence, -1 Command |
+| **Oblivious** | 4 | -3 Management, -3 Command, -3 Influence |
+
+<details>
+<summary>What the game says at each level</summary>
+
+**Preoccupied** — This man always seems to have something else on his mind, while he still manages to handle his duties most of the time it is obvious that he would often rather be doing something else.
+
+**Distracted** — His head might not be in the clouds but it’s certainly keeping the birds company. He still manages to drag himself back to earth often enough to keep the essentials in hand but many of his lesser responsibilities are usually forgotten.
+
+**Distant** — It is obvious that this man has other interests and just doesn’t really care about fulfilling his duties. He sees such things as burdens and deals with them only when absolutely necessary.
+
+**Oblivious** — His body is present, but his mind seems have left its proper domicile. He rarely even knows what’s going on around him, much less what he is supposed to do about it. He is both amusing and infuriating, but at least he seems to be happy.
+
+
+</details>
+
+<details>
+<summary>How it is gained — 5 triggers, ending a turn in a settlement, at the end of the character's turn</summary>
+
+| When | Points | Chance | Conditions |
+|---|---|---:|---|
+| ending a turn in a settlement | +1 | 1% | `Trait LoyaltyLevel < 6 and DistanceCapital > 160 and not IsFactionLeader and not IsFactionHeir and Trait Humble < 1 and Trait Bored > 1 and CharacterIsLocal and RandomPercent < 30` |
+| at the end of the character's turn | +1 | 1% | `Trait RestlessSleeper > 0 and Trait Distracted < 4 and RandomPercent < 10` |
+| at the end of the character's turn | +1 | 1% | `Trait NaturalIntelligence < 3 and Trait Distracted < 4 and Trait Focused < 1 and Trait Duty < 1 and Trait Temperament < 5 and RandomPercent < 10` |
+| at the end of the character's turn | +1 | 1% | `Trait NaturalIntelligence < 3 and Trait Distracted < 4 and Trait Focused < 1 and Trait Duty < 1 and Trait Temperament < 5 and Trait Absentminded_Professor > 0 and RandomPercent < 10` |
+| at the end of the character's turn | +1 | 1% | `Trait TurnsAlive > 5 and RandomPercent < 20` |
+
+</details>
+
+---
+
+### Previous Hostage of Carthage
+
+Appears on family members — generals, governors, leaders · at most **10** characters may hold it · never on 14 of the cultures.
+
+**Effects:** +1 Combat vs Carthage, +1 Management, -1 Influence
+
+> This man has spent his youth as hostage of an important Carthaginian general stationed in the provinces of Ispanya. During this time, he has learned about the Carthaginian culture, their ways, and military tactics. This makes him particularly useful when facing Carthaginian armies or when governing cities.
+
+<details>
+<summary>Cultures that never receive it (14)</summary>
+
+[Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) · [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) · [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) · [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) · [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) · [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) · [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian) · [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) · [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) · [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian)
+
+</details>
+
+<details>
+<summary>How it is gained — 6 triggers, on coming of age, when offered for marriage, when offered for adoption</summary>
+
+| When | Points | Chance | Conditions |
+|---|---|---:|---|
+| on coming of age | +1 | 2% | `Trait Hostage_Carthage_Iberia < 1 and ( CultureType iberian or CultureType celtiberian ) and I_SettlementOwner Carthage = carthage and I_SettlementOwner Mastia = carthage and not DiplomaticStanceFromCharacter carthage = …` |
+| on coming of age | +1 | 10% | `Trait Hostage_Carthage_Iberia < 1 and ( CultureType iberian or CultureType celtiberian ) and I_SettlementOwner Carthage = carthage and I_SettlementOwner Mastia = carthage and DiplomaticStanceFromCharacter carthage = Alli…` |
+| when offered for marriage | +1 | 2% | `Trait Hostage_Carthage_Iberia < 1 and ( CultureType iberian or CultureType celtiberian ) and I_SettlementOwner Carthage = carthage and I_SettlementOwner Mastia = carthage and not DiplomaticStanceFromCharacter carthage = …` |
+| when offered for marriage | +1 | 10% | `Trait Hostage_Carthage_Iberia < 1 and ( CultureType iberian or CultureType celtiberian ) and I_SettlementOwner Carthage = carthage and I_SettlementOwner Mastia = carthage and DiplomaticStanceFromCharacter carthage = Alli…` |
+| when offered for adoption | +1 | 2% | `Trait Hostage_Carthage_Iberia < 1 and ( CultureType iberian or CultureType celtiberian ) and I_SettlementOwner Carthage = carthage and I_SettlementOwner Mastia = carthage and not DiplomaticStanceFromCharacter carthage = …` |
+| when offered for adoption | +1 | 10% | `Trait Hostage_Carthage_Iberia < 1 and ( CultureType iberian or CultureType celtiberian ) and I_SettlementOwner Carthage = carthage and I_SettlementOwner Mastia = carthage and DiplomaticStanceFromCharacter carthage = Alli…` |
+
+</details>
+
+---
+
+### Previous Hostage of Carthage (Hostage Carthage Libya)
+
+Appears on family members — generals, governors, leaders · at most **5** characters may hold it · never on 14 of the cultures.
+
+**Effects:** +1 Combat vs Carthage, +1 Management, -1 Influence
+
+> This man has spent his youth as hostage of an important Carthaginian general stationed in the provinces of Libya. During this time, he has learned about the Carthaginian culture, their ways, and military tactics. This makes him particularly useful when facing Carthaginian armies or when governing cities.
+
+<details>
+<summary>Cultures that never receive it (14)</summary>
+
+[Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) · [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) · [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) · [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) · [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) · [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) · [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian) · [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) · [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) · [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian)
+
+</details>
+
+<details>
+<summary>How it is gained — 6 triggers, on coming of age, when offered for marriage, when offered for adoption</summary>
+
+| When | Points | Chance | Conditions |
+|---|---|---:|---|
+| on coming of age | +1 | 2% | `Trait Hostage_Carthage_Libya < 1 and CultureType libyan and I_SettlementOwner Carthage = carthage and not DiplomaticStanceFromCharacter carthage = AtWar` |
+| on coming of age | +1 | 10% | `Trait Hostage_Carthage_Libya < 1 and CultureType libyan and I_SettlementOwner Carthage = carthage and DiplomaticStanceFromCharacter carthage = Allied` |
+| when offered for marriage | +1 | 2% | `Trait Hostage_Carthage_Libya < 1 and CultureType libyan and I_SettlementOwner Carthage = carthage and not DiplomaticStanceFromCharacter carthage = AtWar` |
+| when offered for marriage | +1 | 10% | `Trait Hostage_Carthage_Libya < 1 and CultureType libyan and I_SettlementOwner Carthage = carthage and DiplomaticStanceFromCharacter carthage = Allied` |
+| when offered for adoption | +1 | 2% | `Trait Hostage_Carthage_Libya < 1 and CultureType libyan and I_SettlementOwner Carthage = carthage and not DiplomaticStanceFromCharacter carthage = AtWar` |
+| when offered for adoption | +1 | 10% | `Trait Hostage_Carthage_Libya < 1 and CultureType libyan and I_SettlementOwner Carthage = carthage and DiplomaticStanceFromCharacter carthage = Allied` |
+
+</details>
+
+---
+
+### Previous Hostage of Rome
+
+Appears on family members — generals, governors, leaders · at most **8** characters may hold it · never on 12 of the cultures.
+
+**Effects:** +1 Combat vs Rome, +1 Management, -1 Influence
+
+> This man has spent his youth as a political hostage of Rome. During this time, he has learned about the Roman culture, their ways, and military tactics. This makes him particularly useful when facing Roman armies.
+
+<details>
+<summary>Cultures that never receive it (12)</summary>
+
+[Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) · [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) · [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) · [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) · [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) · [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian) · [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) · [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) · [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian)
+
+</details>
+
+<details>
+<summary>How it is gained — 17 triggers, on coming of age, when offered for marriage</summary>
+
+| When | Points | Chance | Conditions |
+|---|---|---:|---|
+| on coming of age | +1 | 2% | `Trait Hostage_Rome < 1 and ( CultureType iberian or CultureType celtiberian ) and I_SettlementOwner Cissa = romans_julii and not DiplomaticStanceFromCharacter romans_julii = AtWar` |
+| on coming of age | +1 | 10% | `Trait Hostage_Rome < 1 and ( CultureType iberian or CultureType celtiberian ) and I_SettlementOwner Cissa = romans_julii and DiplomaticStanceFromCharacter romans_julii = Allied` |
+| on coming of age | +1 | 2% | `Trait Hostage_Rome < 1 and CultureType germanic and I_SettlementOwner Nervium = romans_julii and not DiplomaticStanceFromCharacter romans_julii = AtWar` |
+| on coming of age | +1 | 10% | `Trait Hostage_Rome < 1 and CultureType germanic and I_SettlementOwner Nervium = romans_julii and DiplomaticStanceFromCharacter romans_julii = Allied` |
+| on coming of age | +1 | 2% | `Trait Hostage_Rome < 1 and CultureType brittonic and I_SettlementOwner Castrum_Cantiacorum = romans_julii and not DiplomaticStanceFromCharacter romans_julii = AtWar` |
+| on coming of age | +1 | 10% | `Trait Hostage_Rome < 1 and CultureType brittonic and I_SettlementOwner Castrum_Cantiacorum = romans_julii and DiplomaticStanceFromCharacter romans_julii = Allied` |
+| when offered for marriage | +1 | 2% | `Trait Hostage_Rome < 1 and CultureType germanic and I_SettlementOwner Nervium = romans_julii and not DiplomaticStanceFromCharacter romans_julii = AtWar` |
+| when offered for marriage | +1 | 2% | `Trait Hostage_Rome < 1 and CultureType germanic and I_SettlementOwner Nervium = romans_julii and DiplomaticStanceFromCharacter romans_julii = Allied` |
+| when offered for marriage | +1 | 10% | `Trait Hostage_Rome < 1 and CultureType brittonic and I_SettlementOwner Castrum_Cantiacorum = romans_julii and DiplomaticStanceFromCharacter romans_julii = Allied` |
+| when offered for marriage | +1 | 2% | `Trait Hostage_Rome < 1 and CultureType brittonic and I_SettlementOwner Castrum_Cantiacorum = romans_julii and not DiplomaticStanceFromCharacter romans_julii = AtWar` |
+| when offered for marriage | +1 | 10% | `Trait Hostage_Rome < 1 and ( CultureType iberian or CultureType celtiberian ) and I_SettlementOwner Cissa = romans_julii and DiplomaticStanceFromCharacter romans_julii = Allied` |
+| when offered for marriage | +1 | 2% | `Trait Hostage_Rome < 1 and ( CultureType iberian or CultureType celtiberian ) and I_SettlementOwner Cissa = romans_julii and not DiplomaticStanceFromCharacter romans_julii = AtWar` |
+| on coming of age | +1 | 2% | `Trait Hostage_Rome < 1 and CultureType w_hellenistic and I_SettlementOwner Pella = romans_julii and not DiplomaticStanceFromCharacter romans_julii = AtWar` |
+| on coming of age | +1 | 10% | `Trait Hostage_Rome < 1 and CultureType w_hellenistic and I_SettlementOwner Pella = romans_julii and DiplomaticStanceFromCharacter romans_julii = Allied` |
+| on coming of age | +1 | 2% | `Trait Hostage_Rome < 1 and CultureType greek and I_SettlementOwner Argos = romans_julii and not DiplomaticStanceFromCharacter romans_julii = AtWar` |
+| on coming of age | +1 | 10% | `Trait Hostage_Rome < 1 and CultureType greek and I_SettlementOwner Argos = romans_julii and DiplomaticStanceFromCharacter romans_julii = Allied` |
+| on coming of age | +1 | 5% | `Trait Hostage_Rome < 1 and CultureType greek and I_SettlementOwner Athens = romans_julii and DiplomaticStanceFromCharacter romans_julii = Allied` |
+
+</details>
+
+---
+
+### Priapian
+
+Appears on every character, agents included · sons inherit it 1% of the time · never on 17 of the cultures.
+
+**Effects:** no stat effects · grants the epithet _of Priapos_
+
+> This man is from Priapos on the Hellespont, which is famous for its wine. It is said that the Greek god of sex and fertility, Priapos, named the city after himself; what that means for the male residents of the city is not entirely clear.
+
+<details>
+<summary>Cultures that never receive it (17)</summary>
+
+[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) · [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian) · [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) · [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) · [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) · [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) · [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) · [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) · [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) · [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian)
+
+</details>
+
+<details>
+<summary>How it is gained — 12 triggers, when offered for marriage, when offered for adoption, lesser general offered for adoption</summary>
+
+| When | Points | Chance | Conditions |
+|---|---|---:|---|
+| when offered for marriage | +1 | 100% | `FactionType athens and Trait GreekCityAssigned < 1 and I_SettlementOwner Skepsis = athens and RandomPercent < 3` |
+| when offered for adoption | +1 | 100% | `FactionType athens and Trait GreekCityAssigned < 1 and I_SettlementOwner Skepsis = athens and RandomPercent < 3` |
+| lesser general offered for adoption | +1 | 100% | `FactionType athens and Trait GreekCityAssigned < 1 and I_SettlementOwner Skepsis = athens and RandomPercent < 3` |
+| when offered for marriage | +1 | 100% | `FactionType seleucid and Trait GreekCityAssigned < 1 and I_SettlementOwner Hypaipa = seleucid and RandomPercent < 3` |
+| when offered for adoption | +1 | 100% | `FactionType seleucid and Trait GreekCityAssigned < 1 and I_SettlementOwner Hypaipa = seleucid and RandomPercent < 3` |
+| lesser general offered for adoption | +1 | 100% | `FactionType seleucid and Trait GreekCityAssigned < 1 and I_SettlementOwner Hypaipa = seleucid and RandomPercent < 3` |
+| when offered for marriage | +1 | 100% | `FactionType ptolemaic and Trait GreekCityAssigned < 1 and I_SettlementOwner Hypaipa = ptolemaic and RandomPercent < 3` |
+| when offered for adoption | +1 | 100% | `FactionType ptolemaic and Trait GreekCityAssigned < 1 and I_SettlementOwner Hypaipa = ptolemaic and RandomPercent < 3` |
+| lesser general offered for adoption | +1 | 100% | `FactionType ptolemaic and Trait GreekCityAssigned < 1 and I_SettlementOwner Hypaipa = ptolemaic and RandomPercent < 3` |
+| when offered for marriage | +1 | 100% | `FactionType antigonid and Trait GreekCityAssigned < 1 and I_SettlementOwner Hypaipa = antigonid and RandomPercent < 3` |
+| when offered for adoption | +1 | 100% | `FactionType antigonid and Trait GreekCityAssigned < 1 and I_SettlementOwner Hypaipa = antigonid and RandomPercent < 3` |
+| lesser general offered for adoption | +1 | 100% | `FactionType antigonid and Trait GreekCityAssigned < 1 and I_SettlementOwner Hypaipa = antigonid and RandomPercent < 3` |
+
+</details>
+
+---
+
+### Prienian
+
+Appears on every character, agents included · sons inherit it 1% of the time · never on 17 of the cultures.
+
+**Effects:** no stat effects · grants the epithet _of Priene_
+
+> This man is from Priene, capital of the Ionian League. Famed for its radical democracy and egalitarian society, Priene would never cease its fight against the arrogant and decadent oligarchs of neighbouring Miletos.
+
+<details>
+<summary>Cultures that never receive it (17)</summary>
+
+[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) · [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian) · [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) · [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) · [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) · [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) · [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) · [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) · [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) · [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian)
+
+</details>
+
+<details>
+<summary>How it is gained — 15 triggers, when offered for marriage, when offered for adoption, lesser general offered for adoption</summary>
+
+| When | Points | Chance | Conditions |
+|---|---|---:|---|
+| when offered for marriage | +1 | 100% | `FactionType athens and Trait GreekCityAssigned < 1 and I_SettlementOwner Priene = athens and RandomPercent < 3` |
+| when offered for adoption | +1 | 100% | `FactionType athens and Trait GreekCityAssigned < 1 and I_SettlementOwner Priene = athens and RandomPercent < 3` |
+| lesser general offered for adoption | +1 | 100% | `FactionType athens and Trait GreekCityAssigned < 1 and I_SettlementOwner Priene = athens and RandomPercent < 3` |
+| when offered for marriage | +1 | 100% | `FactionType seleucid and Trait GreekCityAssigned < 1 and I_SettlementOwner Priene = seleucid and RandomPercent < 3` |
+| when offered for adoption | +1 | 100% | `FactionType seleucid and Trait GreekCityAssigned < 1 and I_SettlementOwner Priene = seleucid and RandomPercent < 3` |
+| lesser general offered for adoption | +1 | 100% | `FactionType seleucid and Trait GreekCityAssigned < 1 and I_SettlementOwner Priene = seleucid and RandomPercent < 3` |
+| when offered for marriage | +1 | 100% | `FactionType ptolemaic and Trait GreekCityAssigned < 1 and I_SettlementOwner Priene = ptolemaic and RandomPercent < 3` |
+| when offered for adoption | +1 | 100% | `FactionType ptolemaic and Trait GreekCityAssigned < 1 and I_SettlementOwner Priene = ptolemaic and RandomPercent < 3` |
+| lesser general offered for adoption | +1 | 100% | `FactionType ptolemaic and Trait GreekCityAssigned < 1 and I_SettlementOwner Priene = ptolemaic and RandomPercent < 3` |
+| when offered for marriage | +1 | 100% | `FactionType antigonid and Trait GreekCityAssigned < 1 and I_SettlementOwner Priene = antigonid and RandomPercent < 3` |
+| when offered for adoption | +1 | 100% | `FactionType antigonid and Trait GreekCityAssigned < 1 and I_SettlementOwner Priene = antigonid and RandomPercent < 3` |
+| lesser general offered for adoption | +1 | 100% | `FactionType antigonid and Trait GreekCityAssigned < 1 and I_SettlementOwner Priene = antigonid and RandomPercent < 3` |
+| when offered for marriage | +1 | 100% | `FactionType priene and Trait GreekCityAssigned < 1 and RandomPercent < 40` |
+| when offered for adoption | +1 | 100% | `FactionType priene and Trait GreekCityAssigned < 1 and RandomPercent < 40` |
+| lesser general offered for adoption | +1 | 100% | `FactionType priene and Trait GreekCityAssigned < 1 and RandomPercent < 40` |
+
+</details>
+
+---
+
+### Priest of Alexandros
+
+Appears on family members — generals, governors, leaders · pulls against [Former Priest of Alexandros](/Tarnholm/ris-wiki/wiki/traits-f#former-priest-of-alexandros) · at most **1** character may hold it.
+
+**Effects:** +1 Influence, +10 Bribe Resistance
+
+> This man holds the title of priest of Alexandros, the head priest of all Aigyptian priesthoods and close confidant of the Pharaoh and his name will be counted with the Pharaoh in any official documents and counting of years. Truly, a great honour.
+
+<details>
+<summary>How it is gained — 1 trigger, at the end of the character's turn</summary>
+
+| When | Points | Chance | Conditions |
+|---|---|---:|---|
+| at the end of the character's turn | +1 | 10% | `Trait NaturalIntelligence > 2 and FactionType ptolemaic and not IsFactionLeader and Trait PublicFaith > 2 and Trait ExPriestOfAlexandros < 1 and Trait PriestOfAlexandros < 1 and Trait NaturalCharisma > 2 and Attribute In…` |
+
+</details>
+
+---
+
+### Priest of the Perasian Artemis
+
+Appears on family members — generals, governors, leaders · pulls against [Follower of Zeus Labraundios](/Tarnholm/ris-wiki/wiki/traits-f#follower-of-zeus-labraundios), [Follower of Sinuri](/Tarnholm/ris-wiki/wiki/traits-f#follower-of-sinuri), [Follower of Koloënian Artemis](/Tarnholm/ris-wiki/wiki/traits-f#follower-of-kolo-nian-artemis), [Follower of Zeus Chrysaoreus](/Tarnholm/ris-wiki/wiki/traits-f#follower-of-zeus-chrysaoreus), [Follower of Kybêlê](/Tarnholm/ris-wiki/wiki/traits-f#follower-of-kyb-l) · at most **1** character may hold it · never on 15 of the cultures.
+
+**Effects:** +1 Influence, -1 Unrest
+
+> This man is the priest of the Perasian Artemis at Kastabala in the borderland of Cappadocia and Cilicia. \n\nHis priestesses can walk with naked feet over hot embers without pain, proving to everyone that they have a special connection to the goddess!
+
+<details>
+<summary>Cultures that never receive it (15)</summary>
+
+[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) · [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian) · [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) · [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) · [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) · [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) · [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) · [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian) · [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian)
+
+</details>
+
+<details>
+<summary>How it is gained — 1 trigger, ending a turn in a settlement</summary>
+
+| When | Points | Chance | Conditions |
+|---|---|---:|---|
+| ending a turn in a settlement | +1 | 100% | `IsGeneral and Attribute Influence >= 3 and ( FactionType pontus or FactionType cappadocia ) and SettlementName Kastabala and Trait Kastabala_Priest = 0` |
+
+</details>
+
+---
+
+### Priest of the Temple of the Venasian Zeus
+
+Appears on family members — generals, governors, leaders · pulls against [Follower of Zeus Labraundios](/Tarnholm/ris-wiki/wiki/traits-f#follower-of-zeus-labraundios), [Follower of Sinuri](/Tarnholm/ris-wiki/wiki/traits-f#follower-of-sinuri), [Follower of Koloënian Artemis](/Tarnholm/ris-wiki/wiki/traits-f#follower-of-kolo-nian-artemis), [Follower of Zeus Chrysaoreus](/Tarnholm/ris-wiki/wiki/traits-f#follower-of-zeus-chrysaoreus), [Follower of Kybêlê](/Tarnholm/ris-wiki/wiki/traits-f#follower-of-kyb-l) · at most **1** character may hold it · never on 15 of the cultures.
+
+**Effects:** +1 Influence, -1 Unrest
+
+> This man is the priest of the temple of the Venasian Zeus in the Morimene in Cappadocia. \n\nAfter the king and the priest of Ma at Komana, he is the most powerful man in the kingdom, having three thousand temple servants under him and earning great revenues from the fertile temple land.
+
+<details>
+<summary>Cultures that never receive it (15)</summary>
+
+[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) · [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian) · [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) · [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) · [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) · [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) · [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) · [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian) · [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian)
+
+</details>
+
+<details>
+<summary>How it is gained — 1 trigger, ending a turn in a settlement</summary>
+
+| When | Points | Chance | Conditions |
+|---|---|---:|---|
+| ending a turn in a settlement | +1 | 100% | `IsGeneral and Attribute Influence >= 3 and ( FactionType pontus or FactionType cappadocia ) and SettlementName Ouenasa and Trait Ouenasa_Priest = 0` |
+
+</details>
+
+---
+
+### Primus Pilus
+
+Appears on family members — generals, governors, leaders · pulls against [Praefectus Castrorum](/Tarnholm/ris-wiki/wiki/traits-p#praefectus-castrorum), [Decurion](/Tarnholm/ris-wiki/wiki/traits-d#decurion), [Praefectus Cohortis](/Tarnholm/ris-wiki/wiki/traits-p#praefectus-cohortis), [Tribunus Cohortis](/Tarnholm/ris-wiki/wiki/traits-t#tribunus-cohortis), [Tribunus Angusticlavius](/Tarnholm/ris-wiki/wiki/traits-t#tribunus-angusticlavius), [Praefectus Alae (Prefect of the Wing)](/Tarnholm/ris-wiki/wiki/traits-p#praefectus-alae-prefect-of-the-wing), [Praefectus Legionis](/Tarnholm/ris-wiki/wiki/traits-p#praefectus-legionis), [Praefectus Praetorio](/Tarnholm/ris-wiki/wiki/traits-p#praefectus-praetorio), [Procurator Sexegenarius](/Tarnholm/ris-wiki/wiki/traits-p#procurator-sexegenarius), [Procurator Centenarius](/Tarnholm/ris-wiki/wiki/traits-p#procurator-centenarius), [Procurator Ducenarius](/Tarnholm/ris-wiki/wiki/traits-p#procurator-ducenarius), [Tribunus Militi](/Tarnholm/ris-wiki/wiki/traits-t#tribunus-militi), [Legatus](/Tarnholm/ris-wiki/wiki/traits-l#legatus), [Legatus Legionis](/Tarnholm/ris-wiki/wiki/traits-l#legatus-legionis), [Imperator Caesar](/Tarnholm/ris-wiki/wiki/traits-i#imperator-caesar) · never on 21 of the cultures.
+
+**Effects:** +1 Troop Morale, +5 Bribe Resistance
+
+> The senior centurion of the legion and commander of the first cohort is called the Primus Pilus (First Spear), a career soldier and advisor to the legate. While every regular cohort is composed of 6 centuries, the one that's led by the Primus Pilus (the first) has 5 double-strength centuries or 800 men, and responsibility for the Eagle.
+
+<details>
+<summary>Cultures that never receive it (21)</summary>
+
+[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) · [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) · [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) · [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) · [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) · [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) · [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian) · [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) · [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) · [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian) · [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic) · [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) · [Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian) · [Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian)
+
+</details>
+
+<details>
+<summary>How it is gained — 2 triggers, at the end of the character's turn, at the start of the character's turn</summary>
+
+| When | Points | Chance | Conditions |
+|---|---|---:|---|
+| at the end of the character's turn | +2 | 100% | `CultureType roman and not EndedInSettlement and Trait Plebeian = 1 and Trait Plebeian_Military_Tree > 3 and Trait Quaestor = 0 and Trait Aedile = 0 and Trait Curule_Aedile = 0 and Trait Praetor = 0 and Trait Propraetor =…` |
+| at the start of the character's turn | +2 | 100% | `CultureType roman and Trait Plebeian = 1 and Trait Plebeian_Military_Tree > 3 and IsUnderSiege and Trait Quaestor = 0 and Trait Aedile = 0 and Trait Curule_Aedile = 0 and Trait Praetor = 0 and Trait Propraetor = 0 and Tr…` |
+
+</details>
+
+---
+
+### Princeps
+
+Appears on family members — generals, governors, leaders · never on 14 of the cultures.
+
+**Effects:** +1 Command, +2 Personal Security, +1 Influence, +1 Law, +1 Hit Points, +9 Electability
+
+> This man is currently acknowledged as the most powerful and influential individual within the Roman people.
+
+<details>
+<summary>Cultures that never receive it (14)</summary>
+
+[Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) · [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) · [Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) · [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian) · [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) · [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) · [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) · [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)
+
+</details>
+
+<details>
+<summary>How it is gained — 1 trigger, on becoming faction leader</summary>
+
+| When | Points | Chance | Conditions |
+|---|---|---:|---|
+| on becoming faction leader | +2 | 100% | `not Trait RomanFactionleader = 1 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
+
+</details>
+
+---
+
+### Princeps Senatus
+
+Appears on family members — generals, governors, leaders · pulls against [Former Censor](/Tarnholm/ris-wiki/wiki/traits-f#former-censor), [Former Princeps Senatus](/Tarnholm/ris-wiki/wiki/traits-f#former-princeps-senatus) · at most **1** character may hold it · never on 21 of the cultures.
+
+**Effects:** +2 Influence, +1 Law
+
+> This man has succeeded in becoming the Princeps Senatus (leader of the Senate).\nAlthough not officially a step in the cursus honorum, the Princeps Senatus is an extremely prestigious office, serving as the leader of the Senate and chosen to serve a five year term by each pair of Censors every five years. Censors can, however, confirm a Princeps Senatus for a period of another five years. He is chosen from all Patricians who have served as Consuls, with former Censors usually holding the office. The office originally granted the ability to speak first at session on the topic presented by the presiding magistrate, but eventually gained the power to open and close the senate sessions, decide the agenda, decide where the session should take place, impose order and other rules of the session, meet in the name of the senate with embassies of foreign countries, and write in the name of the senate letters and dispatches.
+
+<details>
+<summary>Cultures that never receive it (21)</summary>
+
+[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) · [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) · [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) · [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) · [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) · [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) · [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian) · [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) · [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) · [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian) · [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic) · [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) · [Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian) · [Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian)
+
+</details>
+
+<details>
+<summary>How it is gained — 4 triggers, at the end of the character's turn, at the start of the character's turn</summary>
+
+| When | Points | Chance | Conditions |
+|---|---|---:|---|
+| at the end of the character's turn | +10 | 100% | `FactionType romans_julii and IsFactionLeader and Trait HouseCaesar = 1 and Trait Dictator > 1 and not Trait Imperator > 0 and I_SettlementOwner Rome = romans_julii` |
+| at the end of the character's turn | +10 | 100% | `FactionType romans_julii and IsFactionLeader and Trait HouseCaesar = 1 and not Trait Imperator > 0 and not Trait Dictator > 1 and I_SettlementOwner Rome = romans_julii` |
+| at the start of the character's turn | +2 | 5% | `Trait Patrician = 1 and not Trait Senate_Outcome_Bad > 2 and Trait Civil_Career_Restriction > 5 and Trait Quaestor = 0 and Trait Former_Quaestor = 0 and Trait Aedile = 0 and Trait Former_Aedile = 0 and Trait Curule_Aedil…` |
+| at the start of the character's turn | +2 | 40% | `Trait Patrician = 1 and not Trait Senate_Outcome_Bad > 2 and Trait Civil_Career_Restriction > 5 and Trait Quaestor = 0 and Trait Former_Quaestor = 0 and Trait Aedile = 0 and Trait Former_Aedile = 0 and Trait Curule_Aedil…` |
+
+</details>
+
+---
+
+### Pro-Carthaginian
+
+Appears on family members — generals, governors, leaders.
+
+**Effects:** +10 Trading
+
+> This man favours collaboration with Carthage when designing his community's local strategies. According to him, allowing the use of local ports by Carthage and accepting and maintaining Carthaginian garrisons in times of turmoil is beneficial to the stability, security, and progress of Gades.
+
+<details>
+<summary>How it is gained — 9 triggers, at the end of the character's turn</summary>
+
+| When | Points | Chance | Conditions |
+|---|---|---:|---|
+| at the end of the character's turn | +1 | 10% | `FactionType gades and Trait Pro_Carthaginian < 1 and Trait Anti_Carthaginian < 1 and Attribute Command > 2 and Trait NaturalIntelligence > 2 and Trait Wealthy > 0 and I_SettlementOwner Carthage = carthage` |
+| at the end of the character's turn | +1 | 10% | `FactionType gades and Trait Pro_Carthaginian < 1 and Trait Anti_Carthaginian < 1 and Trait Selflessness > 2 and Trait NaturalIntelligence > 2 and Trait Wealthy > 0 and I_SettlementOwner Carthage = carthage` |
+| at the end of the character's turn | +1 | 20% | `FactionType gades and Trait Pro_Carthaginian < 1 and Trait Anti_Carthaginian < 1 and Trait Selflessness > 2 and Trait NaturalIntelligence > 2 and Trait Wealthy > 0 and I_SettlementOwner Carthage = carthage and I_Settleme…` |
+| at the end of the character's turn | +1 | 10% | `FactionType gades and Trait Pro_Carthaginian < 1 and Trait Anti_Carthaginian < 1 and Trait NoPoliticsSkill > 0 and I_SettlementOwner Carthage = carthage and I_SettlementOwner Baria = carthage` |
+| at the end of the character's turn | +1 | 10% | `FactionType gades and Trait Pro_Carthaginian < 1 and Trait Anti_Carthaginian < 1 and Trait Pompous > 0 and I_SettlementOwner Carthage = carthage and I_SettlementOwner Baria = carthage` |
+| at the end of the character's turn | +1 | 10% | `FactionType gades and Trait Pro_Carthaginian < 1 and Trait Anti_Carthaginian < 1 and Trait Slothful > 0 and I_SettlementOwner Carthage = carthage and I_SettlementOwner Baria = carthage` |
+| at the end of the character's turn | +1 | 10% | `FactionType gades and Trait Pro_Carthaginian < 1 and Trait Anti_Carthaginian < 1 and Trait Coward > 0 and I_SettlementOwner Carthage = carthage` |
+| at the end of the character's turn | +1 | 10% | `FactionType gades and Trait Pro_Carthaginian < 1 and Trait Anti_Carthaginian < 1 and Trait Brave > 0 and I_SettlementOwner Carthage = carthage` |
+| at the end of the character's turn | +1 | 10% | `FactionType gades and Trait Pro_Carthaginian < 1 and Trait Anti_Carthaginian < 1 and Trait NaturalIntelligence > 2 and Trait GoodTrader > 1 and I_SettlementOwner Carthage = carthage and I_SettlementOwner Baria = carthage` |
+
+</details>
+
+---
+
+### Pro-Carthaginian (Pro Numidian Carthaginian)
+
+Appears on family members — generals, governors, leaders · pulls against [Despises Carthaginian Ways](/Tarnholm/ris-wiki/wiki/traits-fears-and-hatreds#the-traits).
+
+**Effects:** -1 Combat vs Carthage
+
+> This man thinks that Carthaginians aren't the enemy but allies and that Numidians should benefit from them through all the possible ways based on the mutual collaboration and marriage alliances.
+
+<details>
+<summary>How it is gained — 3 triggers, on coming of age, when offered for adoption, when offered for marriage</summary>
+
+| When | Points | Chance | Conditions |
+|---|---|---:|---|
+| on coming of age | +1 | 10% | `Trait NaturalIntelligence > 2 and ( FactionType massylii or FactionType masaesyli )` |
+| when offered for adoption | +1 | 10% | `Trait NaturalIntelligence > 2 and ( FactionType massylii or FactionType masaesyli )` |
+| when offered for marriage | +1 | 10% | `Trait NaturalIntelligence > 2 and ( FactionType massylii or FactionType masaesyli )` |
+
+</details>
+
+---
+
+### Proconsul
+
+Appears on family members — generals, governors, leaders · pulls against [Consul](/Tarnholm/ris-wiki/wiki/traits-c#consul), [Censor](/Tarnholm/ris-wiki/wiki/traits-c#censor), [Imperator Caesar](/Tarnholm/ris-wiki/wiki/traits-i#imperator-caesar), Restore Proconsul · never on 21 of the cultures.
+
+**Effects:** +2 Influence, +2 Management
+
+> Though not part of the Cursus Honorum, upon completing a term as either Praetor or Consul, he is required to serve a term as Propraetor and Proconsul, respectively, in one of Rome's many provinces. The Propraetors and Proconsuls have near autocratic authority within their selected province, and can only be vetoed by the current Consul or Praetor. Their abilities to govern are only limited by the decrees of the Senate or the people's assemblies, and the Tribune of the Plebs is unable to veto their acts as long as the governor remains at least a mile outside of Rome.
+
+<details>
+<summary>Cultures that never receive it (21)</summary>
+
+[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) · [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) · [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) · [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) · [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) · [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) · [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian) · [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) · [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) · [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian) · [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic) · [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) · [Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian) · [Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian)
+
+</details>
+
+<details>
+<summary>How it is gained — 2 triggers, at the start of the character's turn</summary>
+
+| When | Points | Chance | Conditions |
+|---|---|---:|---|
+| at the start of the character's turn | +2 | 100% | `IsGeneral and CultureType roman and FactionLeaderTrait Consul_Election > 0 and Trait Consul > 0 and Trait Roman_Provincial_Governor = 0 and Trait Restore_Former_Censor = 0 and Trait Restore_Censor = 0 and Trait Restore_P…` |
+| at the start of the character's turn | +2 | 100% | `IsGeneral and Trait Restore_Proconsul = 1 and Trait Roman_Provincial_Governor = 0` |
+
+</details>
+
+---
+
+### Proconsul Africae Proconsulari
+
+Appears on family members — generals, governors, leaders · **3** levels · pulls against Remove Republican Provincial_Governor 1 · at most **1** character may hold it · cannot fall back below level 4 · never on 21 of the cultures.
+
+| Level | At points | Effects |
+|---|---:|---|
+| **Proconsul Africae Proconsulari** | 1 | no stat effects |
+| **Proconsul Africae Proconsulari** | 2 | +1 Influence |
+| **Proconsul Africae Proconsulari** | 3 | +1 Trading, +1 Influence, +1 Farming |
+
+<details>
+<summary>What the game says at each level</summary>
+
+**Proconsul Africae Proconsulari** — This man is the Proconsul of Africa Proconsularis, established in the most fertile part of what was formerly Carthaginian territory, after the Romans defeated Carthage in the Third Punic War. Utica was formed as the administrative capital, being awarded for its loyalty with a territorial increase stretching from Carthage to Hippo. Called the ‘granary of the empire’, North Africa, produced around one million tons of cereals each year, one-quarter of which was exported.
+
+**Proconsul Africae Proconsulari** — This man is the Proconsul of Africa Proconsularis, established in the most fertile part of what was formerly Carthaginian territory, after the Romans defeated Carthage in the Third Punic War. Utica was formed as the administrative capital, being awarded for its loyalty with a territorial increase stretching from Carthage to Hippo. Called the ‘granary of the empire’, North Africa, produced around one million tons of cereals each year, one-quarter of which was exported.
+
+**Proconsul Africae Proconsulari** — This man is the Proconsul of Africa Proconsularis, established in the most fertile part of what was formerly Carthaginian territory, after the Romans defeated Carthage in the Third Punic War. Utica was formed as the administrative capital, being awarded for its loyalty with a territorial increase stretching from Carthage to Hippo. Called the ‘granary of the empire’, North Africa, produced around one million tons of cereals each year, one-quarter of which was exported.
+
+
+</details>
+
+<details>
+<summary>Cultures that never receive it (21)</summary>
+
+[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) · [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian) · [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) · [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) · [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) · [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) · [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) · [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) · [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) · [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian) · [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic) · [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) · [Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian) · [Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian)
+
+</details>
+
+<details>
+<summary>How it is gained — 4 triggers, at the end of the character's turn</summary>
+
+| When | Points | Chance | Conditions |
+|---|---|---:|---|
+| at the end of the character's turn | +3 | 100% | `IsGeneral and EndedInSettlement and Trait Senator = 1 and Trait Propraetor_of_Africa = 0 and not FactionLeaderTrait Imperator = 1 and SettlementName Carthage and I_SettlementOwner Hadrumetum = romans_julii and I_Settleme…` |
+| at the end of the character's turn | +2 | 100% | `IsGeneral and EndedInSettlement and SettlementName Carthage and Trait Propraetor_of_Africa = 1` |
+| at the end of the character's turn | +1 | 100% | `IsGeneral and EndedInSettlement and SettlementName Carthage and Trait Propraetor_of_Africa = 2` |
+| at the end of the character's turn | +1 | 100% | `IsGeneral and not EndedInSettlement and I_SettlementOwner Carthage = romans_julii and Trait Propraetor_of_Africa = 1` |
+
+</details>
+
+---
+
+### Proconsul Asiae
+
+Appears on family members — generals, governors, leaders · **3** levels · pulls against Remove Republican Provincial_Governor 1 · at most **1** character may hold it · cannot fall back below level 4 · never on 21 of the cultures.
+
+| Level | At points | Effects |
+|---|---:|---|
+| **Proconsul Asiae** | 1 | no stat effects |
+| **Proconsul Asiae** | 2 | +1 Influence |
+| **Proconsul Asiae** | 3 | +1 Trading, +1 Influence, +1 Law |
+
+<details>
+<summary>What the game says at each level</summary>
+
+**Proconsul Asiae** — This man is the Proconsul of Asia, created after Antiochos the Great had to give up Asia when the Romans crushed his army at the battle of Magnesia in 190 BC. After the Treaty of Apamea (188 BC), the entire territory was surrendered to Rome and placed under the control of a client king of Pergamon. With no apparent heir, Attalus III of Pergamon, having been a close ally, chose to bequeath his kingdom to Rome. Upon Attalus’s passing, in 133 BC, Manius Aquillius formally established the region as Asia province.
+
+**Proconsul Asiae** — This man is the Proconsul of Asia, created after Antiochos the Great had to give up Asia when the Romans crushed his army at the battle of Magnesia in 190 BC. After the Treaty of Apamea (188 BC), the entire territory was surrendered to Rome and placed under the control of a client king of Pergamon. With no apparent heir, Attalus III of Pergamon, having been a close ally, chose to bequeath his kingdom to Rome. Upon Attalus’s passing, in 133 BC, Manius Aquillius formally established the region as Asia province.
+
+**Proconsul Asiae** — This man is the Proconsul of Asia, created after Antiochos the Great had to give up Asia when the Romans crushed his army at the battle of Magnesia in 190 BC. After the Treaty of Apamea (188 BC), the entire territory was surrendered to Rome and placed under the control of a client king of Pergamon. With no apparent heir, Attalus III of Pergamon, having been a close ally, chose to bequeath his kingdom to Rome. Upon Attalus’s passing, in 133 BC, Manius Aquillius formally established the region as Asia province.
+
+
+</details>
+
+<details>
+<summary>Cultures that never receive it (21)</summary>
+
+[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) · [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian) · [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) · [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) · [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) · [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) · [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) · [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) · [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) · [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian) · [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic) · [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) · [Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian) · [Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian)
+
+</details>
+
+<details>
+<summary>How it is gained — 4 triggers, at the end of the character's turn</summary>
+
+| When | Points | Chance | Conditions |
+|---|---|---:|---|
+| at the end of the character's turn | +3 | 100% | `IsGeneral and EndedInSettlement and Trait Senator = 1 and Trait Propraetor_of_Asia = 0 and not FactionLeaderTrait Imperator = 1 and SettlementName Ephesos and I_SettlementOwner Mytilene = romans_julii and I_SettlementOwn…` |
+| at the end of the character's turn | +2 | 100% | `IsGeneral and EndedInSettlement and SettlementName Ephesos and Trait Propraetor_of_Asia = 1` |
+| at the end of the character's turn | +1 | 100% | `IsGeneral and EndedInSettlement and SettlementName Ephesos and Trait Propraetor_of_Asia = 2` |
+| at the end of the character's turn | +1 | 100% | `IsGeneral and not EndedInSettlement and I_SettlementOwner Ephesos = romans_julii and Trait Propraetor_of_Asia = 1` |
+
+</details>
+
+---
+
+### Proconsul Galliae Comatae
+
+Appears on family members — generals, governors, leaders · **3** levels · pulls against Remove Republican Provincial_Governor 1 · at most **1** character may hold it · cannot fall back below level 4 · never on 21 of the cultures.
+
+| Level | At points | Effects |
+|---|---:|---|
+| **Proconsul Galliae Comatae** | 1 | no stat effects |
+| **Proconsul Galliae Comatae** | 2 | +1 Combat vs Gallic |
+| **Proconsul Galliae Comatae** | 3 | +3 Influence, +1 Combat vs Gallic |
+
+<details>
+<summary>What the game says at each level</summary>
+
+**Proconsul Galliae Comatae** — This man is the Proconsul of Gallia Comata (Latin: Long-haired Gaul), also called Tres Galliae, (Three Gauls), in Roman antiquity, the land of Gaul that included the three provinces of Aquitania, bordered by the Bay of Biscay on the west and the Pyrenees on the south; Celtica (or Gallia Lugdunensis), with Lugdunum (Lyon) as its capital, on the eastern border of Gaul and extending northwest to include Brittany; and Belgica (or Gallia Belgica), in the north, where Trier and Reims were the chief towns and many of the people were Germanic in origin. The only garrison in this province was a single cohort at Lugdunum to guard the imperial mint, but the Rhine army could and did move rapidly into the Gallia Comata if trouble occurred.
+
+**Proconsul Galliae Comatae** — This man is the Proconsul of Gallia Comata (Latin: Long-haired Gaul), also called Tres Galliae, (Three Gauls), in Roman antiquity, the land of Gaul that included the three provinces of Aquitania, bordered by the Bay of Biscay on the west and the Pyrenees on the south; Celtica (or Gallia Lugdunensis), with Lugdunum (Lyon) as its capital, on the eastern border of Gaul and extending northwest to include Brittany; and Belgica (or Gallia Belgica), in the north, where Trier and Reims were the chief towns and many of the people were Germanic in origin. The only garrison in this province was a single cohort at Lugdunum to guard the imperial mint, but the Rhine army could and did move rapidly into the Gallia Comata if trouble occurred.
+
+**Proconsul Galliae Comatae** — This man is the Proconsul of Gallia Comata (Latin: Long-haired Gaul), also called Tres Galliae, (Three Gauls), in Roman antiquity, the land of Gaul that included the three provinces of Aquitania, bordered by the Bay of Biscay on the west and the Pyrenees on the south; Celtica (or Gallia Lugdunensis), with Lugdunum (Lyon) as its capital, on the eastern border of Gaul and extending northwest to include Brittany; and Belgica (or Gallia Belgica), in the north, where Trier and Reims were the chief towns and many of the people were Germanic in origin. The only garrison in this province was a single cohort at Lugdunum to guard the imperial mint, but the Rhine army could and did move rapidly into the Gallia Comata if trouble occurred.
+
+
+</details>
+
+<details>
+<summary>Cultures that never receive it (21)</summary>
+
+[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) · [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian) · [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) · [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) · [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) · [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) · [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) · [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) · [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) · [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian) · [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic) · [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) · [Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian) · [Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian)
+
+</details>
+
+<details>
+<summary>How it is gained — 4 triggers, ending a turn in a settlement, at the end of the character's turn</summary>
+
+| When | Points | Chance | Conditions |
+|---|---|---:|---|
+| ending a turn in a settlement | +3 | 100% | `Trait Senator = 1 and Trait Propraetor_of_Gallia = 0 and not FactionLeaderTrait Imperator = 1 and SettlementName Alesia and I_SettlementOwner Limonum = romans_julii and I_SettlementOwner Vienna = romans_julii and I_Settl…` |
+| ending a turn in a settlement | +2 | 100% | `Trait Propraetor_of_Gallia = 1 and SettlementName Alesia` |
+| ending a turn in a settlement | +1 | 100% | `Trait Propraetor_of_Gallia = 2 and SettlementName Alesia` |
+| at the end of the character's turn | +1 | 100% | `IsGeneral and not EndedInSettlement and I_SettlementOwner Alesia = romans_julii and Trait Propraetor_of_Gallia = 1` |
+
+</details>
+
+---
+
+### Proconsul Senatorius Achaeae
+
+Appears on family members — generals, governors, leaders · **3** levels · pulls against Remove Imperial Provincial_Governor A 1 · at most **1** character may hold it · cannot fall back below level 4 · never on 21 of the cultures.
+
+| Level | At points | Effects |
+|---|---:|---|
+| **Proconsul Senatorius Achaeae** | 1 | no stat effects |
+| **Proconsul Senatorius Achaeae** | 2 | +2 Influence |
+| **Proconsul Senatorius Achaeae** | 3 | +2 Trading, +2 Law, +2 Influence |
+
+<details>
+<summary>What the game says at each level</summary>
+
+**Proconsul Senatorius Achaeae** — This man is the Proconsul of the senatorial province of Achaea, controled by Rome since 146 BC when general Lucius Mummius sacked Corinth. There was peace until 88 BC, when Pontic king Mithridates VI began a campaign against Rome and obtained the support of many Greek City-States, but Lucius Cornelius Sulla crushed the rebellion and forced Mithridates out of Greece. Athens and Thebes were sacked and many artworks were destroyed or taken to Rome.\nAfter the defeat of Antony and Cleopatra, about 31 BC, Augustus separated Macedonia from Achaea, though it remained a Senatorial province, as under the Republic.\nThe land was devastated and remained so (with the exception of some larger cities) until Emperor Hadrian's restoration which triggered the Greek renaissance. He beautified Athens and restored many of the ruined Greek cities. The province remained prosperous and peaceful throughout Roman occupation. As it was a senatorial province, thus free from military men and legions, it was one of the most prestigious and sought-after provinces for senators to govern. Athens was the primary center of education for the imperial elite, rivaled only by Alexandria, and one of the most important cities in the Empire.
+
+**Proconsul Senatorius Achaeae** — This man is the Proconsul of the senatorial province of Achaea, controled by Rome since 146 BC when general Lucius Mummius sacked Corinth. There was peace until 88 BC, when Pontic king Mithridates VI began a campaign against Rome and obtained the support of many Greek City-States, but Lucius Cornelius Sulla crushed the rebellion and forced Mithridates out of Greece. Athens and Thebes were sacked and many artworks were destroyed or taken to Rome.\nAfter the defeat of Antony and Cleopatra, about 31 BC, Augustus separated Macedonia from Achaea, though it remained a Senatorial province, as under the Republic.\nThe land was devastated and remained so (with the exception of some larger cities) until Emperor Hadrian's restoration which triggered the Greek renaissance. He beautified Athens and restored many of the ruined Greek cities. The province remained prosperous and peaceful throughout Roman occupation. As it was a senatorial province, thus free from military men and legions, it was one of the most prestigious and sought-after provinces for senators to govern. Athens was the primary center of education for the imperial elite, rivaled only by Alexandria, and one of the most important cities in the Empire.
+
+**Proconsul Senatorius Achaeae** — This man is the Proconsul of the senatorial province of Achaea, controled by Rome since 146 BC when general Lucius Mummius sacked Corinth. There was peace until 88 BC, when Pontic king Mithridates VI began a campaign against Rome and obtained the support of many Greek City-States, but Lucius Cornelius Sulla crushed the rebellion and forced Mithridates out of Greece. Athens and Thebes were sacked and many artworks were destroyed or taken to Rome.\nAfter the defeat of Antony and Cleopatra, about 31 BC, Augustus separated Macedonia from Achaea, though it remained a Senatorial province, as under the Republic.\nThe land was devastated and remained so (with the exception of some larger cities) until Emperor Hadrian's restoration which triggered the Greek renaissance. He beautified Athens and restored many of the ruined Greek cities. The province remained prosperous and peaceful throughout Roman occupation. As it was a senatorial province, thus free from military men and legions, it was one of the most prestigious and sought-after provinces for senators to govern. Athens was the primary center of education for the imperial elite, rivaled only by Alexandria, and one of the most important cities in the Empire.
+
+
+</details>
+
+<details>
+<summary>Cultures that never receive it (21)</summary>
+
+[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) · [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian) · [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) · [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) · [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) · [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) · [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) · [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) · [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) · [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian) · [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic) · [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) · [Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian) · [Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian)
+
+</details>
+
+<details>
+<summary>How it is gained — 4 triggers, at the end of the character's turn</summary>
+
+| When | Points | Chance | Conditions |
+|---|---|---:|---|
+| at the end of the character's turn | +3 | 100% | `IsGeneral and EndedInSettlement and Trait Senatorial_Propraetor_of_Achaea = 0 and FactionLeaderTrait Imperator = 1 and SettlementName Athens and I_SettlementOwner Corinth = romans_julii and I_SettlementOwner Chalkis = ro…` |
+| at the end of the character's turn | +2 | 100% | `IsGeneral and EndedInSettlement and SettlementName Athens and Trait Senatorial_Propraetor_of_Achaea = 1` |
+| at the end of the character's turn | +1 | 100% | `IsGeneral and EndedInSettlement and SettlementName Athens and Trait Senatorial_Propraetor_of_Achaea = 2` |
+| at the end of the character's turn | +1 | 100% | `IsGeneral and not EndedInSettlement and I_SettlementOwner Athens = romans_julii and Trait Senatorial_Propraetor_of_Achaea = 1` |
+
+</details>
+
+---
+
+### Proconsul Senatorius Africae Proconsulari
+
+Appears on family members — generals, governors, leaders · **3** levels · pulls against Remove Imperial Provincial_Governor A 1 · at most **1** character may hold it · cannot fall back below level 4 · never on 21 of the cultures.
+
+| Level | At points | Effects |
+|---|---:|---|
+| **Proconsul Senatorius Africae Proconsulari** | 1 | no stat effects |
+| **Proconsul Senatorius Africae Proconsulari** | 2 | +2 Influence |
+| **Proconsul Senatorius Africae Proconsulari** | 3 | +2 Trading, +2 Influence, +1 Farming |
+
+<details>
+<summary>What the game says at each level</summary>
+
+**Proconsul Senatorius Africae Proconsulari** — This man is the Proconsul of the senatorial province of Africa, a senatorial province after 27 BC, when the Republic had transformed into an Empire. During the reign of Augustus, the seat of provincial government was moved to a since rebuilt Carthage, although Utica did not lose its status as one of the foremost cities in the province. Nearly a century after the fall of Carthage, a new "Roman Carthage" was built on the same site by Julius Caesar between 49 and 44 BC. It soon became the center of the province. By the first century, Carthago had grown to be the second-largest city in the western Roman Empire, with a peak population of 500,000.
+
+**Proconsul Senatorius Africae Proconsulari** — This man is the Proconsul of the senatorial province of Africa, a senatorial province after 27 BC, when the Republic had transformed into an Empire. During the reign of Augustus, the seat of provincial government was moved to a since rebuilt Carthage, although Utica did not lose its status as one of the foremost cities in the province. Nearly a century after the fall of Carthage, a new "Roman Carthage" was built on the same site by Julius Caesar between 49 and 44 BC. It soon became the center of the province. By the first century, Carthago had grown to be the second-largest city in the western Roman Empire, with a peak population of 500,000.
+
+**Proconsul Senatorius Africae Proconsulari** — This man is the Proconsul of the senatorial province of Africa, a senatorial province after 27 BC, when the Republic had transformed into an Empire. During the reign of Augustus, the seat of provincial government was moved to a since rebuilt Carthage, although Utica did not lose its status as one of the foremost cities in the province. Nearly a century after the fall of Carthage, a new "Roman Carthage" was built on the same site by Julius Caesar between 49 and 44 BC. It soon became the center of the province. By the first century, Carthago had grown to be the second-largest city in the western Roman Empire, with a peak population of 500,000.
+
+
+</details>
+
+<details>
+<summary>Cultures that never receive it (21)</summary>
+
+[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) · [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian) · [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) · [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) · [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) · [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) · [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) · [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) · [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) · [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian) · [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic) · [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) · [Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian) · [Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian)
+
+</details>
+
+<details>
+<summary>How it is gained — 4 triggers, ending a turn in a settlement, at the end of the character's turn</summary>
+
+| When | Points | Chance | Conditions |
+|---|---|---:|---|
+| ending a turn in a settlement | +3 | 100% | `IsGeneral and Trait Senatorial_Propraetor_of_Africa = 0 and FactionLeaderTrait Imperator = 1 and SettlementName Carthage and I_SettlementOwner Hadrumetum = romans_julii and I_SettlementOwner Leptis = romans_julii and I_S…` |
+| ending a turn in a settlement | +2 | 100% | `IsGeneral and SettlementName Carthage and Trait Senatorial_Propraetor_of_Africa = 1` |
+| ending a turn in a settlement | +1 | 100% | `IsGeneral and SettlementName Carthage and Trait Senatorial_Propraetor_of_Africa = 2` |
+| at the end of the character's turn | +1 | 100% | `IsGeneral and not EndedInSettlement and I_SettlementOwner Carthage = romans_julii and Trait Senatorial_Propraetor_of_Africa = 1` |
+
+</details>
+
+---
+
+### Proconsul Senatorius Asiae
+
+Appears on family members — generals, governors, leaders · **3** levels · pulls against Remove Imperial Provincial_Governor A 1 · at most **1** character may hold it · cannot fall back below level 4 · never on 21 of the cultures.
+
+| Level | At points | Effects |
+|---|---:|---|
+| **Proconsul Senatorius Asiae** | 1 | no stat effects |
+| **Proconsul Senatorius Asiae** | 2 | +1 Influence |
+| **Proconsul Senatorius Asiae** | 3 | +1 Trading, +1 Influence, +1 Law |
+
+<details>
+<summary>What the game says at each level</summary>
+
+**Proconsul Senatorius Asiae** — This man is the Proconsul of the senatorial province of Asia. The proconsul spends much of his year-long term traveling throughout the province hearing cases and conducting other judicial business at each of the assize centres. The beginning of the principate of Augustus signaled the rise of new cities in Mysia, Lydia and Phrygia, and saw an important change in the role of existing provincial cities, which evolved from autonomous city-states to Imperial administrative centres. The province became an elaborate system of self-governing cities, each responsible for its own economics, taxes, and law in its territory. The reign of Augustus further signaled the start of urbanization of Asia province, as public building became the defining characteristic of a city.
+
+**Proconsul Senatorius Asiae** — This man is the Proconsul of the senatorial province of Asia. The proconsul spends much of his year-long term traveling throughout the province hearing cases and conducting other judicial business at each of the assize centres. The beginning of the principate of Augustus signaled the rise of new cities in Mysia, Lydia and Phrygia, and saw an important change in the role of existing provincial cities, which evolved from autonomous city-states to Imperial administrative centres. The province became an elaborate system of self-governing cities, each responsible for its own economics, taxes, and law in its territory. The reign of Augustus further signaled the start of urbanization of Asia province, as public building became the defining characteristic of a city.
+
+**Proconsul Senatorius Asiae** — This man is the Proconsul of the senatorial province of Asia. The proconsul spends much of his year-long term traveling throughout the province hearing cases and conducting other judicial business at each of the assize centres. The beginning of the principate of Augustus signaled the rise of new cities in Mysia, Lydia and Phrygia, and saw an important change in the role of existing provincial cities, which evolved from autonomous city-states to Imperial administrative centres. The province became an elaborate system of self-governing cities, each responsible for its own economics, taxes, and law in its territory. The reign of Augustus further signaled the start of urbanization of Asia province, as public building became the defining characteristic of a city.
+
+
+</details>
+
+<details>
+<summary>Cultures that never receive it (21)</summary>
+
+[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) · [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian) · [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) · [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) · [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) · [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) · [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) · [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) · [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) · [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian) · [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic) · [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) · [Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian) · [Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian)
+
+</details>
+
+<details>
+<summary>How it is gained — 4 triggers, ending a turn in a settlement, at the end of the character's turn</summary>
+
+| When | Points | Chance | Conditions |
+|---|---|---:|---|
+| ending a turn in a settlement | +3 | 100% | `IsGeneral and Trait Senatorial_Propraetor_of_Asia = 0 and FactionLeaderTrait Imperator = 1 and SettlementName Ephesos and I_SettlementOwner Mytilene = romans_julii and I_SettlementOwner Sardis = romans_julii and I_Settle…` |
+| ending a turn in a settlement | +2 | 100% | `IsGeneral and SettlementName Ephesos and Trait Senatorial_Propraetor_of_Asia = 1` |
+| ending a turn in a settlement | +1 | 100% | `IsGeneral and SettlementName Ephesos and Trait Senatorial_Propraetor_of_Asia = 2` |
+| at the end of the character's turn | +1 | 100% | `IsGeneral and not EndedInSettlement and I_SettlementOwner Ephesos = romans_julii and Trait Senatorial_Propraetor_of_Asia = 1` |
+
+</details>
+
+---
+
+### Proconsul Senatorius Baeticae
+
+Appears on family members — generals, governors, leaders · **3** levels · pulls against Remove Imperial Provincial_Governor A 1 · at most **1** character may hold it · cannot fall back below level 4 · never on 21 of the cultures.
+
+| Level | At points | Effects |
+|---|---:|---|
+| **Proconsul Senatorius Baeticae** | 1 | no stat effects |
+| **Proconsul Senatorius Baeticae** | 2 | +2 Influence |
+| **Proconsul Senatorius Baeticae** | 3 | +2 Trading, +1 Law, +2 Influence, -3 Unrest |
+
+<details>
+<summary>What the game says at each level</summary>
+
+**Proconsul Senatorius Baeticae** — This man is the Proconsul of the senatorial province of Baetica, an adjectival form of Baetis, the Roman name for the Guadalquivir River, whose fertile valley forms one of the most important parts of the province. In the reorganization of the Empire, in 14 BC, Hispania was remade into three Imperial provinces. \nFortune smiled on rich Baetica, also called Baetica Felix, and a dynamic, upwardly-mobile social and economic middling stratum developed there, which absorbed freed slaves and far outnumbered the rich elite.\nThe Senatorial province of Baetica became so secure that no Roman legion was required to be permanently stationed there. The south of the Iberian peninsula was agriculturally rich, providing exports of wine, olive oil and the fermented fish sauce called garum that were staples of the Mediterranean diet. Baetica was rich and utterly Romanized, so that the Emperor Vespasian granted the Ius latii that extended the rights pertaining to Roman citizenship (latinitas) to the inhabitants of Hispania, an honour that secured the loyalty of the Baetian elite and its middle class.
+
+**Proconsul Senatorius Baeticae** — This man is the Proconsul of the senatorial province of Baetica, an adjectival form of Baetis, the Roman name for the Guadalquivir River, whose fertile valley forms one of the most important parts of the province. In the reorganization of the Empire, in 14 BC, Hispania was remade into three Imperial provinces. \nFortune smiled on rich Baetica, also called Baetica Felix, and a dynamic, upwardly-mobile social and economic middling stratum developed there, which absorbed freed slaves and far outnumbered the rich elite.\nThe Senatorial province of Baetica became so secure that no Roman legion was required to be permanently stationed there. The south of the Iberian peninsula was agriculturally rich, providing exports of wine, olive oil and the fermented fish sauce called garum that were staples of the Mediterranean diet. Baetica was rich and utterly Romanized, so that the Emperor Vespasian granted the Ius latii that extended the rights pertaining to Roman citizenship (latinitas) to the inhabitants of Hispania, an honour that secured the loyalty of the Baetian elite and its middle class.
+
+**Proconsul Senatorius Baeticae** — This man is the Proconsul of the senatorial province of Baetica, an adjectival form of Baetis, the Roman name for the Guadalquivir River, whose fertile valley forms one of the most important parts of the province. In the reorganization of the Empire, in 14 BC, Hispania was remade into three Imperial provinces. \nFortune smiled on rich Baetica, also called Baetica Felix, and a dynamic, upwardly-mobile social and economic middling stratum developed there, which absorbed freed slaves and far outnumbered the rich elite.\nThe Senatorial province of Baetica became so secure that no Roman legion was required to be permanently stationed there. The south of the Iberian peninsula was agriculturally rich, providing exports of wine, olive oil and the fermented fish sauce called garum that were staples of the Mediterranean diet. Baetica was rich and utterly Romanized, so that the Emperor Vespasian granted the Ius latii that extended the rights pertaining to Roman citizenship (latinitas) to the inhabitants of Hispania, an honour that secured the loyalty of the Baetian elite and its middle class.
+
+
+</details>
+
+<details>
+<summary>Cultures that never receive it (21)</summary>
+
+[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) · [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian) · [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) · [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) · [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) · [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) · [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) · [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) · [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) · [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian) · [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic) · [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) · [Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian) · [Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian)
+
+</details>
+
+<details>
+<summary>How it is gained — 4 triggers, at the end of the character's turn</summary>
+
+| When | Points | Chance | Conditions |
+|---|---|---:|---|
+| at the end of the character's turn | +3 | 100% | `IsGeneral and EndedInSettlement and Trait Imperial_Proconsul_Baetica = 0 and FactionLeaderTrait Imperator = 1 and SettlementName Ilipa and I_SettlementOwner Gades = romans_julii and I_SettlementOwner Malaca = romans_juli…` |
+| at the end of the character's turn | +2 | 100% | `IsGeneral and EndedInSettlement and SettlementName Ilipa and Trait Imperial_Proconsul_Baetica = 1` |
+| at the end of the character's turn | +1 | 100% | `IsGeneral and EndedInSettlement and SettlementName Ilipa and Trait Imperial_Proconsul_Baetica = 2` |
+| at the end of the character's turn | +1 | 100% | `IsGeneral and not EndedInSettlement and I_SettlementOwner Ilipa = romans_julii and Trait Imperial_Proconsul_Baetica = 1` |
+
+</details>
+
+---
+
+### Proconsul Senatorius Bithyniae Pontoque
+
+Appears on family members — generals, governors, leaders · **3** levels · pulls against Remove Imperial Provincial_Governor B 1 · at most **1** character may hold it · cannot fall back below level 4 · never on 21 of the cultures.
+
+| Level | At points | Effects |
+|---|---:|---|
+| **Proconsul Senatorius Bithyniae Pontoque** | 1 | no stat effects |
+| **Proconsul Senatorius Bithyniae Pontoque** | 2 | +1 Influence |
+| **Proconsul Senatorius Bithyniae Pontoque** | 3 | +2 Trading, +2 Law, +1 Influence |
+
+<details>
+<summary>What the game says at each level</summary>
+
+**Proconsul Senatorius Bithyniae Pontoque** — This man is the Proconsul of the senatorial province of Bithynia and Pontus.\nBithynia et Pontus was the name of a province of the Roman empire on the Black Sea coast of Anatolia. It was formed by the amalgamation of the former kingdoms of Bithynia (annexed by Rome 74 BC) and Pontus (annexed 64 BC). With the subjection of Pontus by Pompey in 64 BC little changed in the structuring of life, either for the oligarchies that controlled the cities or for the common people in cities or hinterland. The meaning of the name Pontus however underwent a change.\n\nPart of the kingdom was now annexed to the Roman Empire, being united with Bithynia in a double province called Pontus and Bithynia. After the reforms of Augustus, the province became senatorial. However, the eastern half of the old kingdom was administered as a client kingdom together with Colchis, its last king being Polemon II. (12 BC-74 AD). In AD 62 the country was constituted by Nero as a Roman province.
+
+**Proconsul Senatorius Bithyniae Pontoque** — This man is the Proconsul of the senatorial province of Bithynia and Pontus.\nBithynia et Pontus was the name of a province of the Roman empire on the Black Sea coast of Anatolia. It was formed by the amalgamation of the former kingdoms of Bithynia (annexed by Rome 74 BC) and Pontus (annexed 64 BC). With the subjection of Pontus by Pompey in 64 BC little changed in the structuring of life, either for the oligarchies that controlled the cities or for the common people in cities or hinterland. The meaning of the name Pontus however underwent a change.\n\nPart of the kingdom was now annexed to the Roman Empire, being united with Bithynia in a double province called Pontus and Bithynia. After the reforms of Augustus, the province became senatorial. However, the eastern half of the old kingdom was administered as a client kingdom together with Colchis, its last king being Polemon II. (12 BC-74 AD). In AD 62 the country was constituted by Nero as a Roman province.
+
+**Proconsul Senatorius Bithyniae Pontoque** — This man is the Proconsul of the senatorial province of Bithynia and Pontus.\nBithynia et Pontus was the name of a province of the Roman empire on the Black Sea coast of Anatolia. It was formed by the amalgamation of the former kingdoms of Bithynia (annexed by Rome 74 BC) and Pontus (annexed 64 BC). With the subjection of Pontus by Pompey in 64 BC little changed in the structuring of life, either for the oligarchies that controlled the cities or for the common people in cities or hinterland. The meaning of the name Pontus however underwent a change.\n\nPart of the kingdom was now annexed to the Roman Empire, being united with Bithynia in a double province called Pontus and Bithynia. After the reforms of Augustus, the province became senatorial. However, the eastern half of the old kingdom was administered as a client kingdom together with Colchis, its last king being Polemon II. (12 BC-74 AD). In AD 62 the country was constituted by Nero as a Roman province.
+
+
+</details>
+
+<details>
+<summary>Cultures that never receive it (21)</summary>
+
+[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) · [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian) · [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) · [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) · [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) · [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) · [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) · [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) · [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) · [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian) · [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic) · [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) · [Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian) · [Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian)
+
+</details>
+
+<details>
+<summary>How it is gained — 4 triggers, at the end of the character's turn</summary>
+
+| When | Points | Chance | Conditions |
+|---|---|---:|---|
+| at the end of the character's turn | +3 | 100% | `IsGeneral and EndedInSettlement and Trait Senatorial_Propraetor_of_Bithynia = 0 and FactionLeaderTrait Imperator = 1 and SettlementName Nikomedia and I_SettlementOwner Herakleia-Pontos = romans_julii and I_SettlementOwne…` |
+| at the end of the character's turn | +2 | 100% | `IsGeneral and EndedInSettlement and SettlementName Nikomedia and Trait Senatorial_Propraetor_of_Bithynia = 1` |
+| at the end of the character's turn | +1 | 100% | `IsGeneral and EndedInSettlement and SettlementName Nikomedia and Trait Senatorial_Propraetor_of_Bithynia = 2` |
+| at the end of the character's turn | +1 | 100% | `IsGeneral and not EndedInSettlement and I_SettlementOwner Nikomedia = romans_julii and Trait Senatorial_Propraetor_of_Bithynia = 1` |
+
+</details>
+
+---
+
+### Proconsul Senatorius Ciliciae Cyproque
+
+Appears on family members — generals, governors, leaders · **3** levels · pulls against Remove Imperial Provincial_Governor A 1 · at most **1** character may hold it · cannot fall back below level 4 · never on 21 of the cultures.
+
+| Level | At points | Effects |
+|---|---:|---|
+| **Proconsul Senatorius Ciliciae Cyproque** | 1 | no stat effects |
+| **Proconsul Senatorius Ciliciae Cyproque** | 2 | +1 Influence |
+| **Proconsul Senatorius Ciliciae Cyproque** | 3 | +1 Influence, +1 Trading, +3 Unrest |
+
+<details>
+<summary>What the game says at each level</summary>
+
+**Proconsul Senatorius Ciliciae Cyproque** — This man is the Proconsul of the senatorial province of Cilicia and Cyprus, reorganized by Julius Caesar in 47 BC, and in 27 BC by Augustus, who made further changes, reducing the province of Cilicia further. Cyprus was made a separate province; and Pamphylia with Isauria and Pisidia, after the death of Amyntas in 25 BC, was also made a separate province (the province of Galatia), to which Lycaonia was also attached. The result was that Cilicia was reduced to the original parts Campestris and Aspera, and renamed Syria-Cilicia Phoenice. From 22 BCE onwards, Cyprus was a senatorial province, divided into four districts centred around Paphus, Salamis, Amathus and Lapethus.
+
+**Proconsul Senatorius Ciliciae Cyproque** — This man is the Proconsul of the senatorial province of Cilicia and Cyprus, reorganized by Julius Caesar in 47 BC, and in 27 BC by Augustus, who made further changes, reducing the province of Cilicia further. Cyprus was made a separate province; and Pamphylia with Isauria and Pisidia, after the death of Amyntas in 25 BC, was also made a separate province (the province of Galatia), to which Lycaonia was also attached. The result was that Cilicia was reduced to the original parts Campestris and Aspera, and renamed Syria-Cilicia Phoenice. From 22 BCE onwards, Cyprus was a senatorial province, divided into four districts centred around Paphus, Salamis, Amathus and Lapethus.
+
+**Proconsul Senatorius Ciliciae Cyproque** — This man is the Proconsul of the senatorial province of Cilicia and Cyprus, reorganized by Julius Caesar in 47 BC, and in 27 BC by Augustus, who made further changes, reducing the province of Cilicia further. Cyprus was made a separate province; and Pamphylia with Isauria and Pisidia, after the death of Amyntas in 25 BC, was also made a separate province (the province of Galatia), to which Lycaonia was also attached. The result was that Cilicia was reduced to the original parts Campestris and Aspera, and renamed Syria-Cilicia Phoenice. From 22 BCE onwards, Cyprus was a senatorial province, divided into four districts centred around Paphus, Salamis, Amathus and Lapethus.
+
+
+</details>
+
+<details>
+<summary>Cultures that never receive it (21)</summary>
+
+[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) · [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian) · [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) · [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) · [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) · [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) · [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) · [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) · [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) · [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian) · [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic) · [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) · [Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian) · [Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian)
+
+</details>
+
+<details>
+<summary>How it is gained — 4 triggers, at the end of the character's turn</summary>
+
+| When | Points | Chance | Conditions |
+|---|---|---:|---|
+| at the end of the character's turn | +3 | 100% | `IsGeneral and EndedInSettlement and Trait Senatorial_Propraetor_of_Cilicia = 0 and FactionLeaderTrait Imperator = 1 and SettlementName Tarsos and I_SettlementOwner Paphos = romans_julii` |
+| at the end of the character's turn | +2 | 100% | `IsGeneral and EndedInSettlement and SettlementName Tarsos and Trait Senatorial_Propraetor_of_Cilicia = 1` |
+| at the end of the character's turn | +1 | 100% | `IsGeneral and EndedInSettlement and SettlementName Tarsos and Trait Senatorial_Propraetor_of_Cilicia = 2` |
+| at the end of the character's turn | +1 | 100% | `IsGeneral and not EndedInSettlement and I_SettlementOwner Tarsos = romans_julii and Trait Senatorial_Propraetor_of_Cilicia = 1` |
+
+</details>
+
+---
+
+### Proconsul Senatorius Corsicae Sardiniaeque
+
+Appears on family members — generals, governors, leaders · **3** levels · pulls against Remove Imperial Provincial_Governor A 1 · at most **1** character may hold it · cannot fall back below level 4 · never on 21 of the cultures.
+
+| Level | At points | Effects |
+|---|---:|---|
+| **Proconsul Senatorius Corsicae Sardiniaeque** | 1 | no stat effects |
+| **Proconsul Senatorius Corsicae Sardiniaeque** | 2 | +1 Influence |
+| **Proconsul Senatorius Corsicae Sardiniaeque** | 3 | +1 Farming, +1 Influence, +1 Law |
+
+<details>
+<summary>What the game says at each level</summary>
+
+**Proconsul Senatorius Corsicae Sardiniaeque** — This man is the Proconsul of the senatorial province of Corsica and Sardinia.\nDuring the civil wars, as control of the islands became a strategic weapon in the hands of powerful generals, the wheat supply fed the armies of Sulla, Caesar and Octavian. Between 40 and 38 BC, Sextus Pompey captured Corsica and established strongholds on the island, from where he could threaten Italy with his pirate fleet, causing shortage of wheat supply in the capital. It was only after the battle of Naulochus in 36 BC, when Agrippa defeated Pompey’s fleet, that the islands were again under control of Augustus.\n\nThe Romans regarded both the islands and their people as backward and unhealthy, in all likelihood due to the long-standing presence of malaria. Strabo mentioned that the populations residing in the mountains were still not completely pacified during his time and eventually resorted to live off plunder, pillaging other Sardinian communities and sailing with their ships to raid the Etrurian shores.\nCorsica and Sardinia were kept in a scarcely urbanised state and came mostly to be used as places of exile. While neglected, the islands still provided Rome with much of the grain supply, wax, great number of sailors for her military fleets, while Sardinia was also one of the main suppliers of metal.
+
+**Proconsul Senatorius Corsicae Sardiniaeque** — This man is the Proconsul of the senatorial province of Corsica and Sardinia.\nDuring the civil wars, as control of the islands became a strategic weapon in the hands of powerful generals, the wheat supply fed the armies of Sulla, Caesar and Octavian. Between 40 and 38 BC, Sextus Pompey captured Corsica and established strongholds on the island, from where he could threaten Italy with his pirate fleet, causing shortage of wheat supply in the capital. It was only after the battle of Naulochus in 36 BC, when Agrippa defeated Pompey’s fleet, that the islands were again under control of Augustus.\n\nThe Romans regarded both the islands and their people as backward and unhealthy, in all likelihood due to the long-standing presence of malaria. Strabo mentioned that the populations residing in the mountains were still not completely pacified during his time and eventually resorted to live off plunder, pillaging other Sardinian communities and sailing with their ships to raid the Etrurian shores.\nCorsica and Sardinia were kept in a scarcely urbanised state and came mostly to be used as places of exile. While neglected, the islands still provided Rome with much of the grain supply, wax, great number of sailors for her military fleets, while Sardinia was also one of the main suppliers of metal.
+
+**Proconsul Senatorius Corsicae Sardiniaeque** — This man is the Proconsul of the senatorial province of Corsica and Sardinia.\nDuring the civil wars, as control of the islands became a strategic weapon in the hands of powerful generals, the wheat supply fed the armies of Sulla, Caesar and Octavian. Between 40 and 38 BC, Sextus Pompey captured Corsica and established strongholds on the island, from where he could threaten Italy with his pirate fleet, causing shortage of wheat supply in the capital. It was only after the battle of Naulochus in 36 BC, when Agrippa defeated Pompey’s fleet, that the islands were again under control of Augustus.\n\nThe Romans regarded both the islands and their people as backward and unhealthy, in all likelihood due to the long-standing presence of malaria. Strabo mentioned that the populations residing in the mountains were still not completely pacified during his time and eventually resorted to live off plunder, pillaging other Sardinian communities and sailing with their ships to raid the Etrurian shores.\nCorsica and Sardinia were kept in a scarcely urbanised state and came mostly to be used as places of exile. While neglected, the islands still provided Rome with much of the grain supply, wax, great number of sailors for her military fleets, while Sardinia was also one of the main suppliers of metal.
+
+
+</details>
+
+<details>
+<summary>Cultures that never receive it (21)</summary>
+
+[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) · [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian) · [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) · [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) · [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) · [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) · [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) · [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) · [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) · [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian) · [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic) · [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) · [Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian) · [Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian)
+
+</details>
+
+<details>
+<summary>How it is gained — 4 triggers, at the end of the character's turn</summary>
+
+| When | Points | Chance | Conditions |
+|---|---|---:|---|
+| at the end of the character's turn | +3 | 100% | `IsGeneral and EndedInSettlement and Trait Senatorial_Propraetor_of_Corsica = 0 and FactionLeaderTrait Imperator = 1 and SettlementName Aleria and I_SettlementOwner Caralis = romans_julii and I_SettlementOwner Venicum = r…` |
+| at the end of the character's turn | +2 | 100% | `IsGeneral and EndedInSettlement and SettlementName Aleria and Trait Senatorial_Propraetor_of_Corsica = 1` |
+| at the end of the character's turn | +1 | 100% | `IsGeneral and EndedInSettlement and SettlementName Aleria and Trait Senatorial_Propraetor_of_Corsica = 2` |
+| at the end of the character's turn | +1 | 100% | `IsGeneral and not EndedInSettlement and I_SettlementOwner Aleria = romans_julii and Trait Senatorial_Propraetor_of_Corsica = 1` |
+
+</details>
+
+---
+
+### Proconsul Senatorius Cretae Cyrenaicaeque
+
+Appears on family members — generals, governors, leaders · **3** levels · pulls against Remove Republican Provincial_Governor 1 · at most **1** character may hold it · cannot fall back below level 4 · never on 21 of the cultures.
+
+| Level | At points | Effects |
+|---|---:|---|
+| **Proconsul Senatorius Cretae Cyrenaicaeque** | 1 | no stat effects |
+| **Proconsul Senatorius Cretae Cyrenaicaeque** | 2 | +1 Influence |
+| **Proconsul Senatorius Cretae Cyrenaicaeque** | 3 | +1 Trading, +1 Law, +1 Influence |
+
+<details>
+<summary>What the game says at each level</summary>
+
+**Proconsul Senatorius Cretae Cyrenaicaeque** — This man is the Proconsul of the senatorial province of Crete and Cyrenaica, a senatorial province of the Roman empire created in 20 BC. It comprises the island of Crete and the region of Cyrenaica in North Africa.\nPtolemy Apion, the last king of the Hellenistic Kingdom of Cyrenaica left his kingdom to the Roman Republic when he died childless in 96 BC. Rome readily accepted this inheritance from Ptolemy Apion but preferred to leave the administration to local rulers, rather than enforcing direct control. However, by the 70s BC, civil uprisings by Jewish settlers began to destabilise the province and the Senate was forced to take action.\nMarcus Antonius Creticus attacked Crete in 71 BC and was repelled. Rome sent Quintus Caecilius Metellus with three legions to the island and after a ferocious three-year campaign, Crete was conquered, with Metellus earning the agnomen "Creticus" for his efforts. Gortyn seems to have been pro-Roman and was rewarded by being made the capital of the joint province of Creta et Cyrenaica.
+
+**Proconsul Senatorius Cretae Cyrenaicaeque** — This man is the Proconsul of the senatorial province of Crete and Cyrenaica, a senatorial province of the Roman empire created in 20 BC. It comprises the island of Crete and the region of Cyrenaica in North Africa.\nPtolemy Apion, the last king of the Hellenistic Kingdom of Cyrenaica left his kingdom to the Roman Republic when he died childless in 96 BC. Rome readily accepted this inheritance from Ptolemy Apion but preferred to leave the administration to local rulers, rather than enforcing direct control. However, by the 70s BC, civil uprisings by Jewish settlers began to destabilise the province and the Senate was forced to take action.\nMarcus Antonius Creticus attacked Crete in 71 BC and was repelled. Rome sent Quintus Caecilius Metellus with three legions to the island and after a ferocious three-year campaign, Crete was conquered, with Metellus earning the agnomen "Creticus" for his efforts. Gortyn seems to have been pro-Roman and was rewarded by being made the capital of the joint province of Creta et Cyrenaica.
+
+**Proconsul Senatorius Cretae Cyrenaicaeque** — This man is the Proconsul of the senatorial province of Crete and Cyrenaica, a senatorial province of the Roman empire created in 20 BC. It comprises the island of Crete and the region of Cyrenaica in North Africa.\nPtolemy Apion, the last king of the Hellenistic Kingdom of Cyrenaica left his kingdom to the Roman Republic when he died childless in 96 BC. Rome readily accepted this inheritance from Ptolemy Apion but preferred to leave the administration to local rulers, rather than enforcing direct control. However, by the 70s BC, civil uprisings by Jewish settlers began to destabilise the province and the Senate was forced to take action.\nMarcus Antonius Creticus attacked Crete in 71 BC and was repelled. Rome sent Quintus Caecilius Metellus with three legions to the island and after a ferocious three-year campaign, Crete was conquered, with Metellus earning the agnomen "Creticus" for his efforts. Gortyn seems to have been pro-Roman and was rewarded by being made the capital of the joint province of Creta et Cyrenaica.
+
+
+</details>
+
+<details>
+<summary>Cultures that never receive it (21)</summary>
+
+[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) · [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian) · [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) · [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) · [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) · [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) · [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) · [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) · [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) · [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian) · [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic) · [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) · [Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian) · [Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian)
+
+</details>
+
+<details>
+<summary>How it is gained — 4 triggers, at the end of the character's turn</summary>
+
+| When | Points | Chance | Conditions |
+|---|---|---:|---|
+| at the end of the character's turn | +3 | 100% | `IsGeneral and EndedInSettlement and FactionLeaderTrait Imperator = 1 and Trait Senator = 1 and Trait Propraetor_of_Crete = 0 and SettlementName Gortyna and I_SettlementOwner Kyrene = romans_julii` |
+| at the end of the character's turn | +2 | 100% | `IsGeneral and EndedInSettlement and SettlementName Gortyna and Trait Propraetor_of_Crete = 1` |
+| at the end of the character's turn | +1 | 100% | `IsGeneral and EndedInSettlement and SettlementName Gortyna and Trait Propraetor_of_Crete = 2` |
+| at the end of the character's turn | +1 | 100% | `IsGeneral and not EndedInSettlement and I_SettlementOwner Gortyna = romans_julii and Trait Propraetor_of_Crete = 1` |
+
+</details>
+
+---
+
+### Proconsul Senatorius Galliae Narbonensi
+
+Appears on family members — generals, governors, leaders · **3** levels · pulls against Remove Imperial Provincial_Governor A 1 · at most **1** character may hold it · cannot fall back below level 4 · never on 21 of the cultures.
+
+| Level | At points | Effects |
+|---|---:|---|
+| **Proconsul Senatorius Galliae Narbonensi** | 1 | no stat effects |
+| **Proconsul Senatorius Galliae Narbonensi** | 2 | +1 Influence |
+| **Proconsul Senatorius Galliae Narbonensi** | 3 | +1 Trading, +1 Influence, +1 Law |
+
+<details>
+<summary>What the game says at each level</summary>
+
+**Proconsul Senatorius Galliae Narbonensi** — This man is the Proconsul of the senatorial province of Gallia Narbonensis, from where Julius Caesar began his Gallic Wars. Caesar rebuilt Narbonne (the provincial capital) and built the cities of Forum Julium and Arles, while also granting citizenship to many communities in the province. In 49 BCE, the city of Massalia sided with the Pompeians during the civil war. After the war ended, Massalia lost all of its independence and was fully subject to Roman rule. After becoming Emperor, Augustus made Gallia Narbonensis a senatorial province governed by a Proconsul.\nBordering directly on Italy, control of the province gives the Roman state several advantages such as control of the land route between Italy and the Iberian peninsula and control of the lucrative trade routes of the Rhone valley through which flow commercial goods between Gaul and the trading centre of Massalia.
+
+**Proconsul Senatorius Galliae Narbonensi** — This man is the Proconsul of the senatorial province of Gallia Narbonensis, from where Julius Caesar began his Gallic Wars. Caesar rebuilt Narbonne (the provincial capital) and built the cities of Forum Julium and Arles, while also granting citizenship to many communities in the province. In 49 BCE, the city of Massalia sided with the Pompeians during the civil war. After the war ended, Massalia lost all of its independence and was fully subject to Roman rule. After becoming Emperor, Augustus made Gallia Narbonensis a senatorial province governed by a Proconsul.\nBordering directly on Italy, control of the province gives the Roman state several advantages such as control of the land route between Italy and the Iberian peninsula and control of the lucrative trade routes of the Rhone valley through which flow commercial goods between Gaul and the trading centre of Massalia.
+
+**Proconsul Senatorius Galliae Narbonensi** — This man is the Proconsul of the senatorial province of Gallia Narbonensis, from where Julius Caesar began his Gallic Wars. Caesar rebuilt Narbonne (the provincial capital) and built the cities of Forum Julium and Arles, while also granting citizenship to many communities in the province. In 49 BCE, the city of Massalia sided with the Pompeians during the civil war. After the war ended, Massalia lost all of its independence and was fully subject to Roman rule. After becoming Emperor, Augustus made Gallia Narbonensis a senatorial province governed by a Proconsul.\nBordering directly on Italy, control of the province gives the Roman state several advantages such as control of the land route between Italy and the Iberian peninsula and control of the lucrative trade routes of the Rhone valley through which flow commercial goods between Gaul and the trading centre of Massalia.
+
+
+</details>
+
+<details>
+<summary>Cultures that never receive it (21)</summary>
+
+[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) · [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian) · [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) · [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) · [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) · [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) · [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) · [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) · [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) · [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian) · [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic) · [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) · [Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian) · [Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian)
+
+</details>
+
+<details>
+<summary>How it is gained — 4 triggers, ending a turn in a settlement, at the end of the character's turn</summary>
+
+| When | Points | Chance | Conditions |
+|---|---|---:|---|
+| ending a turn in a settlement | +3 | 100% | `IsGeneral and Trait Senatorial_Propraetor_of_Transalpina = 0 and FactionLeaderTrait Imperator = 1 and SettlementName Nemausus and I_SettlementOwner Massalia = romans_julii and I_SettlementOwner Antipolis = romans_julii` |
+| ending a turn in a settlement | +2 | 100% | `IsGeneral and SettlementName Nemausus and Trait Senatorial_Propraetor_of_Transalpina = 1` |
+| ending a turn in a settlement | +1 | 100% | `IsGeneral and SettlementName Nemausus and Trait Senatorial_Propraetor_of_Transalpina = 2` |
+| at the end of the character's turn | +1 | 100% | `IsGeneral and not EndedInSettlement and I_SettlementOwner Nemausus = romans_julii and Trait Senatorial_Propraetor_of_Transalpina = 1` |
+
+</details>
+
+---
+
+### Proconsul Senatorius Macedoniae Epiroque
+
+Appears on family members — generals, governors, leaders · **3** levels · pulls against Remove Imperial Provincial_Governor A 1 · at most **1** character may hold it · cannot fall back below level 4 · never on 21 of the cultures.
+
+| Level | At points | Effects |
+|---|---:|---|
+| **Proconsul Senatorius Macedoniae Epiroque** | 1 | no stat effects |
+| **Proconsul Senatorius Macedoniae Epiroque** | 2 | +2 Influence |
+| **Proconsul Senatorius Macedoniae Epiroque** | 3 | +2 Trading, +2 Influence, +2 Law |
+
+<details>
+<summary>What the game says at each level</summary>
+
+**Proconsul Senatorius Macedoniae Epiroque** — This man is the Proconsul of the senatorial province of Macedonia, one of the main arenas of the civil wars at the end of the Roman Republic. After Pompey left Italy at the onset of the Civil War, the fleeing senators set themselves up in Thessalonica as a senate in exile, until Caesar defeated Pompey at Pharsalus. In 42 BC, the Second Triumvirate defeated the forces of Brutus and Cassius at the battle of Philippi. Then, after the battle of Actium in 31 BC, Macedonia ultimatelly came under Octavian’s control.\nAugustus later split Greece (which became the province Achaea) from Macedonia. The establishment of new provinces to the north and the consolidation of Roman control in the Balkans in general led to a decline in the military importance of Macedonia to Rome, as the legions defending the northern border were henceforth based in Dalmatia, Moesia, and Thrace. Nevertheless, the province continued to provide a vital role in the transport of supplies from Italy to the northern and eastern borders of the Empire, as well as serving as a source of manpower.\n\nThe reign of Augustus began a long period of peace, prosperity and wealth for Macedonia, although its importance in the economic standing of the Roman world diminished when compared to its neighbor Asia Minor.
+
+**Proconsul Senatorius Macedoniae Epiroque** — This man is the Proconsul of the senatorial province of Macedonia, one of the main arenas of the civil wars at the end of the Roman Republic. After Pompey left Italy at the onset of the Civil War, the fleeing senators set themselves up in Thessalonica as a senate in exile, until Caesar defeated Pompey at Pharsalus. In 42 BC, the Second Triumvirate defeated the forces of Brutus and Cassius at the battle of Philippi. Then, after the battle of Actium in 31 BC, Macedonia ultimatelly came under Octavian’s control.\nAugustus later split Greece (which became the province Achaea) from Macedonia. The establishment of new provinces to the north and the consolidation of Roman control in the Balkans in general led to a decline in the military importance of Macedonia to Rome, as the legions defending the northern border were henceforth based in Dalmatia, Moesia, and Thrace. Nevertheless, the province continued to provide a vital role in the transport of supplies from Italy to the northern and eastern borders of the Empire, as well as serving as a source of manpower.\n\nThe reign of Augustus began a long period of peace, prosperity and wealth for Macedonia, although its importance in the economic standing of the Roman world diminished when compared to its neighbor Asia Minor.
+
+**Proconsul Senatorius Macedoniae Epiroque** — This man is the Proconsul of the senatorial province of Macedonia, one of the main arenas of the civil wars at the end of the Roman Republic. After Pompey left Italy at the onset of the Civil War, the fleeing senators set themselves up in Thessalonica as a senate in exile, until Caesar defeated Pompey at Pharsalus. In 42 BC, the Second Triumvirate defeated the forces of Brutus and Cassius at the battle of Philippi. Then, after the battle of Actium in 31 BC, Macedonia ultimatelly came under Octavian’s control.\nAugustus later split Greece (which became the province Achaea) from Macedonia. The establishment of new provinces to the north and the consolidation of Roman control in the Balkans in general led to a decline in the military importance of Macedonia to Rome, as the legions defending the northern border were henceforth based in Dalmatia, Moesia, and Thrace. Nevertheless, the province continued to provide a vital role in the transport of supplies from Italy to the northern and eastern borders of the Empire, as well as serving as a source of manpower.\n\nThe reign of Augustus began a long period of peace, prosperity and wealth for Macedonia, although its importance in the economic standing of the Roman world diminished when compared to its neighbor Asia Minor.
+
+
+</details>
+
+<details>
+<summary>Cultures that never receive it (21)</summary>
+
+[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) · [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian) · [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) · [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) · [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) · [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) · [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) · [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) · [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) · [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian) · [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic) · [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) · [Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian) · [Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian)
+
+</details>
+
+<details>
+<summary>How it is gained — 4 triggers, at the end of the character's turn</summary>
+
+| When | Points | Chance | Conditions |
+|---|---|---:|---|
+| at the end of the character's turn | +3 | 100% | `IsGeneral and EndedInSettlement and Trait Senatorial_Propraetor_of_Macedonia = 0 and FactionLeaderTrait Imperator = 1 and SettlementName Pella and I_SettlementOwner Larissa = romans_julii and I_SettlementOwner Amphipolis…` |
+| at the end of the character's turn | +2 | 100% | `IsGeneral and EndedInSettlement and SettlementName Pella and Trait Senatorial_Propraetor_of_Macedonia = 1` |
+| at the end of the character's turn | +1 | 100% | `IsGeneral and EndedInSettlement and SettlementName Pella and Trait Senatorial_Propraetor_of_Macedonia = 2` |
+| at the end of the character's turn | +1 | 100% | `IsGeneral and not EndedInSettlement and I_SettlementOwner Pella = romans_julii and Trait Senatorial_Propraetor_of_Macedonia = 1` |
+
+</details>
+
+---
+
+### Proconsul Senatorius Siciliae
+
+Appears on family members — generals, governors, leaders · **3** levels · pulls against Remove Imperial Provincial_Governor A 1 · at most **1** character may hold it · cannot fall back below level 4 · never on 21 of the cultures.
+
+| Level | At points | Effects |
+|---|---:|---|
+| **Proconsul Senatorius Siciliae** | 1 | no stat effects |
+| **Proconsul Senatorius Siciliae** | 2 | +1 Influence |
+| **Proconsul Senatorius Siciliae** | 3 | +1 Farming, +1 Influence, -2 Unrest |
+
+<details>
+<summary>What the game says at each level</summary>
+
+**Proconsul Senatorius Siciliae** — This man is the Proconsul of the senatorial province of Sicily.\nAfter the death of Julius Caesar, Sicily soon fell into the hands of Sextus Pompey, who began collecting proscribed individuals and slaves and carrying out various acts of piracy. It was only after the battle of Naulochus in 36 BC that his pirate navy was defeated by Agrippa, after which Sicily was harshly punished by Augustus and left devastated. The island became an imperial property, with Augustus settling his veterans in newly established coloniae -- at the end of his reorganisation of the empire, six Sicilian cities had become coloniae: Syracuse, Tauromenium, Panormus, Catania, Tyndaris, and Thermae Himerenses, while Messina, Lipara, and perhaps Lilybaion, Agregentum, and Halaesa were made into municipiae – a status significantly lower than that of colonia.\n\nThe influx of population represented by these foundations may have been intended to compensate for a demographic slump resulting from the war with Sextus Pompey, or from Augustus' excorciation of the island after his victory, but in any case the influx of Italian veterans played a decisive role in the diffusion of Latin language in Sicily.\nFiscally, the grain tithe (decuma) was replaced by the stipendium, a property tax, and there may also have been a poll tax introduced.
+
+**Proconsul Senatorius Siciliae** — This man is the Proconsul of the senatorial province of Sicily.\nAfter the death of Julius Caesar, Sicily soon fell into the hands of Sextus Pompey, who began collecting proscribed individuals and slaves and carrying out various acts of piracy. It was only after the battle of Naulochus in 36 BC that his pirate navy was defeated by Agrippa, after which Sicily was harshly punished by Augustus and left devastated. The island became an imperial property, with Augustus settling his veterans in newly established coloniae -- at the end of his reorganisation of the empire, six Sicilian cities had become coloniae: Syracuse, Tauromenium, Panormus, Catania, Tyndaris, and Thermae Himerenses, while Messina, Lipara, and perhaps Lilybaion, Agregentum, and Halaesa were made into municipiae – a status significantly lower than that of colonia.\n\nThe influx of population represented by these foundations may have been intended to compensate for a demographic slump resulting from the war with Sextus Pompey, or from Augustus' excorciation of the island after his victory, but in any case the influx of Italian veterans played a decisive role in the diffusion of Latin language in Sicily.\nFiscally, the grain tithe (decuma) was replaced by the stipendium, a property tax, and there may also have been a poll tax introduced.
+
+**Proconsul Senatorius Siciliae** — This man is the Proconsul of the senatorial province of Sicily.\nAfter the death of Julius Caesar, Sicily soon fell into the hands of Sextus Pompey, who began collecting proscribed individuals and slaves and carrying out various acts of piracy. It was only after the battle of Naulochus in 36 BC that his pirate navy was defeated by Agrippa, after which Sicily was harshly punished by Augustus and left devastated. The island became an imperial property, with Augustus settling his veterans in newly established coloniae -- at the end of his reorganisation of the empire, six Sicilian cities had become coloniae: Syracuse, Tauromenium, Panormus, Catania, Tyndaris, and Thermae Himerenses, while Messina, Lipara, and perhaps Lilybaion, Agregentum, and Halaesa were made into municipiae – a status significantly lower than that of colonia.\n\nThe influx of population represented by these foundations may have been intended to compensate for a demographic slump resulting from the war with Sextus Pompey, or from Augustus' excorciation of the island after his victory, but in any case the influx of Italian veterans played a decisive role in the diffusion of Latin language in Sicily.\nFiscally, the grain tithe (decuma) was replaced by the stipendium, a property tax, and there may also have been a poll tax introduced.
+
+
+</details>
+
+<details>
+<summary>Cultures that never receive it (21)</summary>
+
+[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) · [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian) · [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) · [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) · [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) · [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) · [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) · [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) · [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) · [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian) · [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic) · [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) · [Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian) · [Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian)
+
+</details>
+
+<details>
+<summary>How it is gained — 4 triggers, at the end of the character's turn</summary>
+
+| When | Points | Chance | Conditions |
+|---|---|---:|---|
+| at the end of the character's turn | +3 | 100% | `IsGeneral and EndedInSettlement and Trait Senatorial_Propraetor_of_Sicily = 0 and FactionLeaderTrait Imperator = 1 and SettlementName Syracuse and I_SettlementOwner Acragas = romans_julii and I_SettlementOwner Lilybaion …` |
+| at the end of the character's turn | +2 | 100% | `IsGeneral and EndedInSettlement and SettlementName Syracuse and Trait Senatorial_Propraetor_of_Sicily = 1` |
+| at the end of the character's turn | +1 | 100% | `IsGeneral and EndedInSettlement and SettlementName Syracuse and Trait Senatorial_Propraetor_of_Sicily = 2` |
+| at the end of the character's turn | +1 | 100% | `IsGeneral and not EndedInSettlement and I_SettlementOwner Syracuse = romans_julii and Trait Senatorial_Propraetor_of_Sicily = 1` |
+
+</details>
+
+---
+
+### Procrastinator
+
+Appears on family members — generals, governors, leaders · pulls against [Focused](/Tarnholm/ris-wiki/wiki/traits-f#focused), [Determined](/Tarnholm/ris-wiki/wiki/traits-d#determined), [Dedicated Trainer](/Tarnholm/ris-wiki/wiki/traits-d#dedicated-trainer) · at most **1** character may hold it.
+
+**Effects:** -1 Management, -1 Command, -2 Movement Points · grants the epithet _the Delayer_
+
+> Famous for his inability to make a decision, this man spends hours, if not days, deliberating over the smallest details, often leading to missed opportunities and frustrated officers.
+
+<details>
+<summary>How it is gained — 3 triggers, ending a turn in a settlement</summary>
+
+| When | Points | Chance | Conditions |
+|---|---|---:|---|
+| ending a turn in a settlement | +1 | 1% | `Trait Disciplinarian < 1 and Trait GeneralExperience < 5 and Trait Slothful > 0 and Trait Endless_Procrastinator < 1 and Trait StrategicSkill < 2 and Trait GoodAttacker < 1 and RandomPercent < 10 and Attribute Command >=…` |
+| ending a turn in a settlement | +1 | 1% | `Trait Disciplinarian < 1 and Trait GeneralExperience < 5 and Trait Endless_Procrastinator < 1 and Trait StrategicSkill < 2 and Trait GoodAttacker < 1 and Trait Focused < 1 and RandomPercent < 10` |
+| ending a turn in a settlement | +1 | 1% | `Trait Distracted > 1 and Trait GeneralExperience < 5 and Trait Endless_Procrastinator < 1 and Trait StrategicSkill < 2 and Trait GoodAttacker < 1 and Trait Focused < 1 and Trait Disciplinarian < 1 and RandomPercent < 10` |
+
+</details>
+
+---
+
+### Procurator Augusti Cappadociae
+
+Appears on family members — generals, governors, leaders · **3** levels · pulls against Remove Imperial Provincial_Governor B 1 · at most **1** character may hold it · cannot fall back below level 4 · never on 21 of the cultures.
+
+| Level | At points | Effects |
+|---|---:|---|
+| **Procurator Augusti Cappadociae** | 1 | no stat effects |
+| **Procurator Augusti Cappadociae** | 2 | +1 Influence, +2 Combat vs Caucasian |
+| **Procurator Augusti Cappadociae** | 3 | -2 Unrest, +2 Law, +1 Influence, +2 Combat vs Caucasian |
+
+<details>
+<summary>What the game says at each level</summary>
+
+**Procurator Augusti Cappadociae** — This man is the Imperial Procurator of Cappadocia, a province of the Roman empire in Anatolia with its capital at Caesarea (Mazaka, today Kayseri). The Cappadocians, supported by Rome against Mithridates VI of Pontus, elected a native lord, Ariobarzanes, to become king (93 BC). His dynasty came to an end when a certain Archelaus was installed in its stead by favour first of Antony and then of Octavian and maintained tributary relations until AD 17 when emperor Tiberius, on Archelaus' death in disgrace, reduced Cappadocia at last to a Roman province.\nUpon annexation, the province was governed by a governor of Equestrian rank with the title Procurator. The Procurators commanded only auxiliary military units and looked to the Senatorial ranked Imperial Legate of Syria for direction.\nFollowing the Roman civil war of 69, the Emperor Vespasian upgraded the province to Senatorial rank, making its governor equal in rank with that of Syria. As a Senatorial province during the middle of the second century AD, Cappadocia retained a permanent military garrison of three legions and several auxiliary units, totally over 28,000 troops. The military presence in Cappadocia served as an important response force against invasions from the Parthian Empire and allowed the Roman's easy intervention into the affairs of their client kingdom of Armenia.
+
+**Procurator Augusti Cappadociae** — This man is the Imperial Procurator of Cappadocia, a province of the Roman empire in Anatolia with its capital at Caesarea (Mazaka, today Kayseri). The Cappadocians, supported by Rome against Mithridates VI of Pontus, elected a native lord, Ariobarzanes, to become king (93 BC). His dynasty came to an end when a certain Archelaus was installed in its stead by favour first of Antony and then of Octavian and maintained tributary relations until AD 17 when emperor Tiberius, on Archelaus' death in disgrace, reduced Cappadocia at last to a Roman province.\nUpon annexation, the province was governed by a governor of Equestrian rank with the title Procurator. The Procurators commanded only auxiliary military units and looked to the Senatorial ranked Imperial Legate of Syria for direction.\nFollowing the Roman civil war of 69, the Emperor Vespasian upgraded the province to Senatorial rank, making its governor equal in rank with that of Syria. As a Senatorial province during the middle of the second century AD, Cappadocia retained a permanent military garrison of three legions and several auxiliary units, totally over 28,000 troops. The military presence in Cappadocia served as an important response force against invasions from the Parthian Empire and allowed the Roman's easy intervention into the affairs of their client kingdom of Armenia.
+
+**Procurator Augusti Cappadociae** — This man is the Imperial Procurator of Cappadocia, a province of the Roman empire in Anatolia with its capital at Caesarea (Mazaka, today Kayseri). The Cappadocians, supported by Rome against Mithridates VI of Pontus, elected a native lord, Ariobarzanes, to become king (93 BC). His dynasty came to an end when a certain Archelaus was installed in its stead by favour first of Antony and then of Octavian and maintained tributary relations until AD 17 when emperor Tiberius, on Archelaus' death in disgrace, reduced Cappadocia at last to a Roman province.\nUpon annexation, the province was governed by a governor of Equestrian rank with the title Procurator. The Procurators commanded only auxiliary military units and looked to the Senatorial ranked Imperial Legate of Syria for direction.\nFollowing the Roman civil war of 69, the Emperor Vespasian upgraded the province to Senatorial rank, making its governor equal in rank with that of Syria. As a Senatorial province during the middle of the second century AD, Cappadocia retained a permanent military garrison of three legions and several auxiliary units, totally over 28,000 troops. The military presence in Cappadocia served as an important response force against invasions from the Parthian Empire and allowed the Roman's easy intervention into the affairs of their client kingdom of Armenia.
+
+
+</details>
+
+<details>
+<summary>Cultures that never receive it (21)</summary>
+
+[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) · [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian) · [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) · [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) · [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) · [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) · [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) · [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) · [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) · [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian) · [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic) · [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) · [Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian) · [Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian)
+
+</details>
+
+<details>
+<summary>How it is gained — 4 triggers, at the end of the character's turn</summary>
+
+| When | Points | Chance | Conditions |
+|---|---|---:|---|
+| at the end of the character's turn | +3 | 100% | `IsGeneral and EndedInSettlement and Trait Imperial_Propraetor_Cappadocia = 0 and FactionLeaderTrait Imperator = 1 and SettlementName Mazaka and I_SettlementOwner Amaseia = romans_julii and I_SettlementOwner Trapezous = r…` |
+| at the end of the character's turn | +2 | 100% | `IsGeneral and EndedInSettlement and SettlementName Mazaka and Trait Imperial_Propraetor_Cappadocia = 1` |
+| at the end of the character's turn | +1 | 100% | `IsGeneral and EndedInSettlement and SettlementName Mazaka and Trait Imperial_Propraetor_Cappadocia = 2` |
+| at the end of the character's turn | +1 | 100% | `IsGeneral and not EndedInSettlement and I_SettlementOwner Mazaka = romans_julii and Trait Imperial_Propraetor_Cappadocia = 1` |
+
+</details>
+
+---
+
+### Procurator Augusti Regno Bosporo
+
+Appears on family members — generals, governors, leaders · **3** levels · pulls against Remove Imperial Provincial_Governor B 1 · at most **1** character may hold it · cannot fall back below level 4 · never on 21 of the cultures.
+
+| Level | At points | Effects |
+|---|---:|---|
+| **Procurator Augusti Regno Bosporo** | 1 | no stat effects |
+| **Procurator Augusti Regno Bosporo** | 2 | +2 Influence |
+| **Procurator Augusti Regno Bosporo** | 3 | +2 Law, +2 Influence, -2 Unrest |
+
+<details>
+<summary>What the game says at each level</summary>
+
+**Procurator Augusti Regno Bosporo** — This man is the Imperial Procurator of the Kingdom of Bosporos.\nMithridates VI. entrusted the Bosporus Cimmerius to his son Machares who however deserted to the Romans. Even when driven out of his own kingdom by Pompey, Mithridates VI. was strong enough to regain the Cimmerian Bosporus and Machares slew himself. Subsequently the Bosporans again rose in revolt under Pharnaces II. After the death of Mithridates VI. (63 BC), Pharnaces II. (63-47 BC) made his submission to Pompey, then tried to regain his dominion during the civil war, but was defeated by Roman Dictator Gaius Julius Caesar at Zela and was later killed by his former governor and son-in-law Asander. \nThe Bosporan Kingdom of Aspurgus was a "Client State" of the Roman Empire, helped by Roman garrisons. Aspurgus (8 BC-38 AD) founded a line of kings which endured with certain interruptions until 341. Aspurgus adopted the Roman name Tiberius Julius because he received Roman citizenship and enjoyed the patronage of the first two Roman Emperors, Augustus and Tiberius.\nThey carried on a perpetual war with the native tribes and in this were supported by their Roman suzerains who even lent the assistance of a garrison and a fleet. Control of this area brings with it the very real possibility of war with the Sarmatians, so it may be difficult to hold.
+
+**Procurator Augusti Regno Bosporo** — This man is the Imperial Procurator of the Kingdom of Bosporos.\nMithridates VI. entrusted the Bosporus Cimmerius to his son Machares who however deserted to the Romans. Even when driven out of his own kingdom by Pompey, Mithridates VI. was strong enough to regain the Cimmerian Bosporus and Machares slew himself. Subsequently the Bosporans again rose in revolt under Pharnaces II. After the death of Mithridates VI. (63 BC), Pharnaces II. (63-47 BC) made his submission to Pompey, then tried to regain his dominion during the civil war, but was defeated by Roman Dictator Gaius Julius Caesar at Zela and was later killed by his former governor and son-in-law Asander. \nThe Bosporan Kingdom of Aspurgus was a "Client State" of the Roman Empire, helped by Roman garrisons. Aspurgus (8 BC-38 AD) founded a line of kings which endured with certain interruptions until 341. Aspurgus adopted the Roman name Tiberius Julius because he received Roman citizenship and enjoyed the patronage of the first two Roman Emperors, Augustus and Tiberius.\nThey carried on a perpetual war with the native tribes and in this were supported by their Roman suzerains who even lent the assistance of a garrison and a fleet. Control of this area brings with it the very real possibility of war with the Sarmatians, so it may be difficult to hold.
+
+**Procurator Augusti Regno Bosporo** — This man is the Imperial Procurator of the Kingdom of Bosporos.\nMithridates VI. entrusted the Bosporus Cimmerius to his son Machares who however deserted to the Romans. Even when driven out of his own kingdom by Pompey, Mithridates VI. was strong enough to regain the Cimmerian Bosporus and Machares slew himself. Subsequently the Bosporans again rose in revolt under Pharnaces II. After the death of Mithridates VI. (63 BC), Pharnaces II. (63-47 BC) made his submission to Pompey, then tried to regain his dominion during the civil war, but was defeated by Roman Dictator Gaius Julius Caesar at Zela and was later killed by his former governor and son-in-law Asander. \nThe Bosporan Kingdom of Aspurgus was a "Client State" of the Roman Empire, helped by Roman garrisons. Aspurgus (8 BC-38 AD) founded a line of kings which endured with certain interruptions until 341. Aspurgus adopted the Roman name Tiberius Julius because he received Roman citizenship and enjoyed the patronage of the first two Roman Emperors, Augustus and Tiberius.\nThey carried on a perpetual war with the native tribes and in this were supported by their Roman suzerains who even lent the assistance of a garrison and a fleet. Control of this area brings with it the very real possibility of war with the Sarmatians, so it may be difficult to hold.
+
+
+</details>
+
+<details>
+<summary>Cultures that never receive it (21)</summary>
+
+[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) · [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian) · [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) · [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) · [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) · [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) · [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) · [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) · [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) · [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian) · [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic) · [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) · [Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian) · [Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian)
+
+</details>
+
+<details>
+<summary>How it is gained — 4 triggers, at the end of the character's turn</summary>
+
+| When | Points | Chance | Conditions |
+|---|---|---:|---|
+| at the end of the character's turn | +3 | 100% | `IsGeneral and EndedInSettlement and Trait Imperial_Procurator_Bosporus = 0 and FactionLeaderTrait Imperator = 1 and SettlementName Pantikapaion and I_SettlementOwner Chersonesos = romans_julii and I_SettlementOwner Tanai…` |
+| at the end of the character's turn | +2 | 100% | `IsGeneral and EndedInSettlement and SettlementName Pantikapaion and Trait Imperial_Procurator_Bosporus = 1` |
+| at the end of the character's turn | +1 | 100% | `IsGeneral and EndedInSettlement and SettlementName Pantikapaion and Trait Imperial_Procurator_Bosporus = 2` |
+| at the end of the character's turn | +1 | 100% | `IsGeneral and not EndedInSettlement and I_SettlementOwner Pantikapaion = romans_julii and Trait Imperial_Procurator_Bosporus = 1` |
+
+</details>
+
+---
+
+### Procurator Augusti Thraciae
+
+Appears on family members — generals, governors, leaders · **3** levels · pulls against Remove Imperial Provincial_Governor B 1 · at most **1** character may hold it · cannot fall back below level 4 · never on 21 of the cultures.
+
+| Level | At points | Effects |
+|---|---:|---|
+| **Procurator Augusti Thraciae** | 1 | no stat effects |
+| **Procurator Augusti Thraciae** | 2 | +1 Influence |
+| **Procurator Augusti Thraciae** | 3 | +10 Tax Collection, +1 Influence, +2 Law |
+
+<details>
+<summary>What the game says at each level</summary>
+
+**Procurator Augusti Thraciae** — This man is the Imperial Procurator of Thracia.\nThe Odrysian kingdom of Thrace was ruled independentally by the native hellenized kings until the Roman civil war when they sided with Pompey. After the latter's defeat, Thrace was at least nominally a client state of Rome. The Odrysian kingdom of Thrace became a Roman client kingdom c. 20 BC, while the Greek city-states on the Black Sea coast came under Roman control as civitates foederatae ("allied" cities with internal autonomy). After the death of the Thracian king Rhoemetalces III in 46 AD and an unsuccessful anti-Roman revolt, the kingdom was annexed as the Roman province of Thracia.\n\nThe new province encompassed not only the lands of the former Odrysian realm, but also the north-eastern portion of the province of Macedonia as well as the islands of Thasos, Samothrace and Imbros in the Aegean Sea. To the north, Thracia bordered the province of Moesia; initially, the provincial boundary ran at a line north of the Haeumus Mountains, including the cities of Nicopolis ad Istrum and Marcianopolis in Thracia, but by the end of the 2nd century AD the border had moved south along the Haemus.\nThe province's first capital, where the Roman governor resided, was Heraclea Perinthus. \nThracia was an imperial province, headed initially by a procurator, and after 107/109 by a legatus Augusti pro praetore. Otherwise, the internal structure of the old Thracian kingdom was retained and only gradually superseded by Roman institutions.\nAs it was an interior province, far from the borders of the Empire, and having a major Roman road (Via Egnatia) that passed through the region, Thrace remained peaceful and prosperous until the Crisis of the Third Century.
+
+**Procurator Augusti Thraciae** — This man is the Imperial Procurator of Thracia.\nThe Odrysian kingdom of Thrace was ruled independentally by the native hellenized kings until the Roman civil war when they sided with Pompey. After the latter's defeat, Thrace was at least nominally a client state of Rome. The Odrysian kingdom of Thrace became a Roman client kingdom c. 20 BC, while the Greek city-states on the Black Sea coast came under Roman control as civitates foederatae ("allied" cities with internal autonomy). After the death of the Thracian king Rhoemetalces III in 46 AD and an unsuccessful anti-Roman revolt, the kingdom was annexed as the Roman province of Thracia.\n\nThe new province encompassed not only the lands of the former Odrysian realm, but also the north-eastern portion of the province of Macedonia as well as the islands of Thasos, Samothrace and Imbros in the Aegean Sea. To the north, Thracia bordered the province of Moesia; initially, the provincial boundary ran at a line north of the Haeumus Mountains, including the cities of Nicopolis ad Istrum and Marcianopolis in Thracia, but by the end of the 2nd century AD the border had moved south along the Haemus.\nThe province's first capital, where the Roman governor resided, was Heraclea Perinthus. \nThracia was an imperial province, headed initially by a procurator, and after 107/109 by a legatus Augusti pro praetore. Otherwise, the internal structure of the old Thracian kingdom was retained and only gradually superseded by Roman institutions.\nAs it was an interior province, far from the borders of the Empire, and having a major Roman road (Via Egnatia) that passed through the region, Thrace remained peaceful and prosperous until the Crisis of the Third Century.
+
+**Procurator Augusti Thraciae** — This man is the Imperial Procurator of Thracia.\nThe Odrysian kingdom of Thrace was ruled independentally by the native hellenized kings until the Roman civil war when they sided with Pompey. After the latter's defeat, Thrace was at least nominally a client state of Rome. The Odrysian kingdom of Thrace became a Roman client kingdom c. 20 BC, while the Greek city-states on the Black Sea coast came under Roman control as civitates foederatae ("allied" cities with internal autonomy). After the death of the Thracian king Rhoemetalces III in 46 AD and an unsuccessful anti-Roman revolt, the kingdom was annexed as the Roman province of Thracia.\n\nThe new province encompassed not only the lands of the former Odrysian realm, but also the north-eastern portion of the province of Macedonia as well as the islands of Thasos, Samothrace and Imbros in the Aegean Sea. To the north, Thracia bordered the province of Moesia; initially, the provincial boundary ran at a line north of the Haeumus Mountains, including the cities of Nicopolis ad Istrum and Marcianopolis in Thracia, but by the end of the 2nd century AD the border had moved south along the Haemus.\nThe province's first capital, where the Roman governor resided, was Heraclea Perinthus. \nThracia was an imperial province, headed initially by a procurator, and after 107/109 by a legatus Augusti pro praetore. Otherwise, the internal structure of the old Thracian kingdom was retained and only gradually superseded by Roman institutions.\nAs it was an interior province, far from the borders of the Empire, and having a major Roman road (Via Egnatia) that passed through the region, Thrace remained peaceful and prosperous until the Crisis of the Third Century.
+
+
+</details>
+
+<details>
+<summary>Cultures that never receive it (21)</summary>
+
+[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) · [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian) · [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) · [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) · [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) · [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) · [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) · [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) · [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) · [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian) · [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic) · [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) · [Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian) · [Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian)
+
+</details>
+
+<details>
+<summary>How it is gained — 4 triggers, at the end of the character's turn</summary>
+
+| When | Points | Chance | Conditions |
+|---|---|---:|---|
+| at the end of the character's turn | +3 | 100% | `IsGeneral and EndedInSettlement and Trait Imperial_Proconsul_Thracia = 0 and FactionLeaderTrait Imperator = 1 and SettlementName Philippopolis and I_SettlementOwner Byzantium = romans_julii and I_SettlementOwner Argos_Or…` |
+| at the end of the character's turn | +2 | 100% | `IsGeneral and EndedInSettlement and SettlementName Philippopolis and Trait Imperial_Proconsul_Thracia = 1` |
+| at the end of the character's turn | +1 | 100% | `IsGeneral and EndedInSettlement and SettlementName Philippopolis and Trait Imperial_Proconsul_Thracia = 2` |
+| at the end of the character's turn | +1 | 100% | `IsGeneral and not EndedInSettlement and I_SettlementOwner Philippopolis = romans_julii and Trait Imperial_Proconsul_Thracia = 1` |
+
+</details>
+
+---
+
+### Procurator Centenarius
+
+Appears on family members — generals, governors, leaders · pulls against [Procurator Ducenarius](/Tarnholm/ris-wiki/wiki/traits-p#procurator-ducenarius), Remove_Procurator, [Senator](/Tarnholm/ris-wiki/wiki/traits-s#senator), [Tribunus Militi](/Tarnholm/ris-wiki/wiki/traits-t#tribunus-militi), [Legatus](/Tarnholm/ris-wiki/wiki/traits-l#legatus), [Legatus Legionis](/Tarnholm/ris-wiki/wiki/traits-l#legatus-legionis), [Imperator Caesar](/Tarnholm/ris-wiki/wiki/traits-i#imperator-caesar) · never on 21 of the cultures.
+
+**Effects:** +2 Influence, +1 Management
+
+> The word 'procurator' is derived from the Latin verb procurare, which means 'to take care'. When the Emperor Augustus had to organize the empire, he used procurators to manage his extensive private and public domains. He had to. In the provinces that were directly under his control, he could not employ quaestors, because no senator would think of serving under someone who was technically his equal. Therefore, he made procurators responsible for the taxation. Other procurators administered Augustus' private finances and his possessions in and near Rome and in the senatorial provinces. The procurators serving in the senatorial provinces increasingly received juridical powers, a practice that was made lawful in 53 by the Emperor Claudius. During his reign, we also encounter the first procurators with the full powers of a provincial governor. For example, when Judaea was annexed in 41, a procurator was appointed as its ruler, second only to the emperor. There Were 49 known positions of this type, and they were paid 100000 denarii (Centenarius) a year.
+
+<details>
+<summary>Cultures that never receive it (21)</summary>
+
+[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) · [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) · [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) · [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) · [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) · [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) · [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian) · [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) · [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) · [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian) · [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic) · [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) · [Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian) · [Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian)
+
+</details>
+
+<details>
+<summary>How it is gained — 1 trigger, ending a turn in a settlement</summary>
+
+| When | Points | Chance | Conditions |
+|---|---|---:|---|
+| ending a turn in a settlement | +2 | 100% | `CultureType roman and Trait Marian_Reforms_Legatus_Trait2 = 1 and Trait Equestrian = 1 and Trait Senator = 0 and Trait Equestrian_Military_Tree > 3 and Trait Roman_Provincial_Governor = 0 and Trait Procurator_Sexegenariu…` |
+
+</details>
+
+---
+
+### Procurator Ducenarius
+
+Appears on family members — generals, governors, leaders · pulls against Remove_Procurator, [Senator](/Tarnholm/ris-wiki/wiki/traits-s#senator), [Tribunus Militi](/Tarnholm/ris-wiki/wiki/traits-t#tribunus-militi), [Legatus](/Tarnholm/ris-wiki/wiki/traits-l#legatus), [Legatus Legionis](/Tarnholm/ris-wiki/wiki/traits-l#legatus-legionis), [Imperator Caesar](/Tarnholm/ris-wiki/wiki/traits-i#imperator-caesar) · never on 21 of the cultures.
+
+**Effects:** +2 Influence, +2 Management
+
+> The word 'procurator' is derived from the Latin verb procurare, which means 'to take care'. When the Emperor Augustus had to organize the empire, he used procurators to manage his extensive private and public domains. He had to. In the provinces that were directly under his control, he could not employ quaestors, because no senator would think of serving under someone who was technically his equal. Therefore, he made procurators responsible for the taxation. Other procurators administered Augustus' private finances and his possessions in and near Rome and in the senatorial provinces. The procurators serving in the senatorial provinces increasingly received juridical powers, a practice that was made lawful in 53 by the Emperor Claudius. During his reign, we also encounter the first procurators with the full powers of a provincial governor. For example, when Judaea was annexed in 41, a procurator was appointed as its ruler, second only to the emperor. There Were 33 known positions of this type, and they were paid 200000 denarii (Ducenarius) a year.
+
+<details>
+<summary>Cultures that never receive it (21)</summary>
+
+[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) · [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) · [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) · [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) · [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) · [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) · [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian) · [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) · [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) · [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian) · [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic) · [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) · [Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian) · [Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian)
+
+</details>
+
+<details>
+<summary>How it is gained — 1 trigger, ending a turn in a settlement</summary>
+
+| When | Points | Chance | Conditions |
+|---|---|---:|---|
+| ending a turn in a settlement | +2 | 100% | `CultureType roman and Trait Marian_Reforms_Legatus_Trait2 = 1 and Trait Equestrian = 1 and Trait Senator = 0 and Trait Equestrian_Military_Tree > 3 and Trait Roman_Provincial_Governor = 0 and Trait Procurator_Sexegenariu…` |
+
+</details>
+
+---
+
+### Procurator Iudaeae
+
+Appears on family members — generals, governors, leaders · **3** levels · pulls against Remove Republican Provincial_Governor 1 · at most **1** character may hold it · cannot fall back below level 4 · never on 21 of the cultures.
+
+| Level | At points | Effects |
+|---|---:|---|
+| **Procurator Iudaeae** | 1 | no stat effects |
+| **Procurator Iudaeae** | 2 | +2 Influence, +40 Bribe Resistance |
+| **Procurator Iudaeae** | 3 | +2 Influence, +3 Unrest, +40 Bribe Resistance |
+
+<details>
+<summary>What the game says at each level</summary>
+
+**Procurator Iudaeae** — This man is the Procurator of Iudaea, established after the Third Mithridatic War, with Pompey's restructuring of the Hellenistic kingdoms in the East. Pompey remained there to secure the area and subsequently Judaea became a client state of Rome. The region at the time was not a peaceful place. Queen Salome Alexandra had recently died and her sons Hyrcanus II and Aristobulus II fought against each other in a civil war. In 63 BC Aristobulus was besieged in Jerusalem by his brother's armies. He sent an envoy to Marcus Aemilius Scaurus, Pompey's representative in the area. Aristobulus offered a massive bribe to be rescued, which Pompey promptly accepted. Afterwards Aristobulus accused Scaurus of extortion. Since Scaurus was Pompey's brother in law and protégée, the general retaliated by putting Hyrcanus in charge of the kingdom as Prince and High Priest. When Pompey was defeated by Julius Caesar, Hyrcanus was succeeded by his courtier Antipater the Idumaean also known as Antipas as the first Roman Procurator.\n\nBetween 57-55 BC Aulus Gabinius, proconsul of Syria, split the former Hasmonean Kingdom of Israel into five districts of Sanhedrin/Synedrion (councils of law). Both Caesar and Antipater were killed in 44 BC and the Idumean Herod the Great, Antipater's son, was designated "King of the Jews" by the Roman Senate in 40 BC, but didn't gain military control until 37 BC. During his reign the last representatives of the Maccabees were eliminated and the great port of Caesarea Maritima was built. He died in 4 BC and his kingdom was divided among his sons who became tetrarchs ("rulers of a quarter part").
+
+**Procurator Iudaeae** — This man is the Procurator of Iudaea, established after the Third Mithridatic War, with Pompey's restructuring of the Hellenistic kingdoms in the East. Pompey remained there to secure the area and subsequently Judaea became a client state of Rome. The region at the time was not a peaceful place. Queen Salome Alexandra had recently died and her sons Hyrcanus II and Aristobulus II fought against each other in a civil war. In 63 BC Aristobulus was besieged in Jerusalem by his brother's armies. He sent an envoy to Marcus Aemilius Scaurus, Pompey's representative in the area. Aristobulus offered a massive bribe to be rescued, which Pompey promptly accepted. Afterwards Aristobulus accused Scaurus of extortion. Since Scaurus was Pompey's brother in law and protégée, the general retaliated by putting Hyrcanus in charge of the kingdom as Prince and High Priest. When Pompey was defeated by Julius Caesar, Hyrcanus was succeeded by his courtier Antipater the Idumaean also known as Antipas as the first Roman Procurator.\n\nBetween 57-55 BC Aulus Gabinius, proconsul of Syria, split the former Hasmonean Kingdom of Israel into five districts of Sanhedrin/Synedrion (councils of law). Both Caesar and Antipater were killed in 44 BC and the Idumean Herod the Great, Antipater's son, was designated "King of the Jews" by the Roman Senate in 40 BC, but didn't gain military control until 37 BC. During his reign the last representatives of the Maccabees were eliminated and the great port of Caesarea Maritima was built. He died in 4 BC and his kingdom was divided among his sons who became tetrarchs ("rulers of a quarter part").
+
+**Procurator Iudaeae** — This man is the Procurator of Iudaea, established after the Third Mithridatic War, with Pompey's restructuring of the Hellenistic kingdoms in the East. Pompey remained there to secure the area and subsequently Judaea became a client state of Rome. The region at the time was not a peaceful place. Queen Salome Alexandra had recently died and her sons Hyrcanus II and Aristobulus II fought against each other in a civil war. In 63 BC Aristobulus was besieged in Jerusalem by his brother's armies. He sent an envoy to Marcus Aemilius Scaurus, Pompey's representative in the area. Aristobulus offered a massive bribe to be rescued, which Pompey promptly accepted. Afterwards Aristobulus accused Scaurus of extortion. Since Scaurus was Pompey's brother in law and protégée, the general retaliated by putting Hyrcanus in charge of the kingdom as Prince and High Priest. When Pompey was defeated by Julius Caesar, Hyrcanus was succeeded by his courtier Antipater the Idumaean also known as Antipas as the first Roman Procurator.\n\nBetween 57-55 BC Aulus Gabinius, proconsul of Syria, split the former Hasmonean Kingdom of Israel into five districts of Sanhedrin/Synedrion (councils of law). Both Caesar and Antipater were killed in 44 BC and the Idumean Herod the Great, Antipater's son, was designated "King of the Jews" by the Roman Senate in 40 BC, but didn't gain military control until 37 BC. During his reign the last representatives of the Maccabees were eliminated and the great port of Caesarea Maritima was built. He died in 4 BC and his kingdom was divided among his sons who became tetrarchs ("rulers of a quarter part").
+
+
+</details>
+
+<details>
+<summary>Cultures that never receive it (21)</summary>
+
+[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) · [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian) · [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) · [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) · [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) · [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) · [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) · [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) · [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) · [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian) · [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic) · [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) · [Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian) · [Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian)
+
+</details>
+
+<details>
+<summary>How it is gained — 4 triggers, at the end of the character's turn</summary>
+
+| When | Points | Chance | Conditions |
+|---|---|---:|---|
+| at the end of the character's turn | +3 | 100% | `IsGeneral and EndedInSettlement and Trait Senator = 1 and Trait Propraetor_of_Iudaea = 0 and not FactionLeaderTrait Imperator = 1 and SettlementName Jerusalem and I_SettlementOwner Gaza = romans_julii` |
+| at the end of the character's turn | +2 | 100% | `IsGeneral and EndedInSettlement and SettlementName Jerusalem and Trait Propraetor_of_Iudaea = 1` |
+| at the end of the character's turn | +1 | 100% | `IsGeneral and EndedInSettlement and SettlementName Jerusalem and Trait Propraetor_of_Iudaea = 2` |
+| at the end of the character's turn | +1 | 100% | `IsGeneral and not EndedInSettlement and I_SettlementOwner Jerusalem = romans_julii and Trait Propraetor_of_Iudaea = 1` |
+
+</details>
+
+---
+
+### Procurator Sexegenarius
+
+Appears on family members — generals, governors, leaders · pulls against [Procurator Centenarius](/Tarnholm/ris-wiki/wiki/traits-p#procurator-centenarius), [Procurator Ducenarius](/Tarnholm/ris-wiki/wiki/traits-p#procurator-ducenarius), Remove_Procurator, [Senator](/Tarnholm/ris-wiki/wiki/traits-s#senator), [Tribunus Militi](/Tarnholm/ris-wiki/wiki/traits-t#tribunus-militi), [Legatus](/Tarnholm/ris-wiki/wiki/traits-l#legatus), [Legatus Legionis](/Tarnholm/ris-wiki/wiki/traits-l#legatus-legionis), [Imperator Caesar](/Tarnholm/ris-wiki/wiki/traits-i#imperator-caesar) · never on 17 of the cultures.
+
+**Effects:** +1 Influence
+
+> When the Emperor Augustus had to organize the empire, he used procurators to manage his extensive private and public domains. He had to. In the provinces that were directly under his control, he could not employ quaestors, because no senator would think of serving under someone who was technically his equal. Therefore, he made procurators responsible for the taxation. Other procurators administered Augustus' private finances and his possessions in and near Rome and in the senatorial provinces. The procurators serving in the senatorial provinces increasingly received juridical powers, a practice that was made lawful in 53 by the Emperor Claudius. During his reign, we also encounter the first procurators with the full powers of a provincial governor. For example, when Judaea was annexed in 41, a procurator was appointed as its ruler, second only to the emperor. There Were 42 known positions of this type, and they were paid 60000 denarii (Sexegenarius) a year.
+
+<details>
+<summary>Cultures that never receive it (17)</summary>
+
+[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) · [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) · [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) · [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) · [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) · [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) · [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian) · [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) · [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) · [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian)
+
+</details>
+
+<details>
+<summary>How it is gained — 1 trigger, ending a turn in a settlement</summary>
+
+| When | Points | Chance | Conditions |
+|---|---|---:|---|
+| ending a turn in a settlement | +1 | 100% | `CultureType roman and Trait Marian_Reforms_Legatus_Trait2 = 1 and Trait Equestrian = 1 and Trait Senator = 0 and Trait Equestrian_Military_Tree > 3 and Trait Roman_Provincial_Governor = 0 and Trait Procurator_Sexegenariu…` |
+
+</details>
+
+---
+
+### Professional Besieger
+
+Appears on every character, agents included.
+
+**Effects:** +90 Siege Engineering
+
+> This general is a great besieger, he destroys walls and assaults cities with the same ease that his children play at soldiers.
+
+<details>
+<summary>How it is gained — 1 trigger, at the start of the character's turn</summary>
+
+| When | Points | Chance | Conditions |
+|---|---|---:|---|
+| at the start of the character's turn | +1 | 100% | `IsGeneral and Trait AI_Siege_Support < 1 and not CharacterIsLocal` |
+
+</details>
+
+---
+
+### Promised Lands
+
+Appears on family members — generals, governors, leaders · at most **2** characters may hold it · never on 17 of the cultures.
+
+**Effects:** -10 Tax Collection, -2 Influence, +1 Training Units, +1 Troop Morale, +1 Farming
+
+> This general has promised his troops tax-free land as a reward for their loyalty and service. While his soldiers are dreaming of green fields and fertile farms, the other nobles complain about such populist move, knowing that armies bound by such oaths may prove more loyal to their commander than to the state itself.
+
+<details>
+<summary>Cultures that never receive it (17)</summary>
+
+[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) · [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) · [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) · [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) · [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) · [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) · [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian) · [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) · [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) · [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) · [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian)
+
+</details>
+
+<details>
+<summary>How it is gained — 1 trigger, at the end of the character's turn</summary>
+
+| When | Points | Chance | Conditions |
+|---|---|---:|---|
+| at the end of the character's turn | +1 | 1% | `Trait NaturalCharisma > 2 and Trait Carthage_Disgrace < 0 and Trait Promised_Lands < 1 and FactionType carthage and Trait Selflessness > 3 and Trait GeneralExperience > 3 and InEnemyLands` |
+
+</details>
+
+---
+
+### Promising Commander
+
+Appears on family members — generals, governors, leaders · **5** levels · pulls against [Inferior Commander](/Tarnholm/ris-wiki/wiki/traits-i#inferior-commander) · cannot fall back below level 6.
+
+| Level | At points | Effects |
+|---|---:|---|
+| **Promising Commander** | 2 | +1 Command |
+| **Good Commander** | 4 | +2 Command |
+| **Superior Commander** | 10 | +3 Command, +10 Siege Engineering |
+| **Great Commander** | 16 | +4 Command, +20 Siege Engineering |
+| **Legendary Commander** | 30 | +5 Command, +30 Siege Engineering |
+
+<details>
+<summary>What the game says at each level</summary>
+
+**Promising Commander** — This man shows the early spark of a competent military commander, gradually improving his skills and growing more confident in his role.
+
+**Good Commander** — Victory after victory, this man has proven himself a competent military leader on the battlefield.
+
+**Superior Commander** — This man has developed a talent for command, making him the sort of leader soldiers are proud to follow. Where his standard rises, victory soon follows.
+
+**Great Commander** — This man has an almost unsurpassed ability to command in battle and this confidence inspires his troops. His enemies pray to their gods when they hear he marches against them.
+
+**Legendary Commander** — His proven ability to command in battle has made this man a legend among his troops, who see him as a giant among men. Future generations will invoke his name before battle as one calls upon the gods.
+
+
+</details>
+
+Retinue whose arrival is tied to this trait: [Asclepiodotus the Philosopher](/Tarnholm/ris-wiki/wiki/ancillaries-a#asclepiodotus-the-philosopher), [Celtic Ally](/Tarnholm/ris-wiki/wiki/ancillaries-c#celtic-ally), [Scout](/Tarnholm/ris-wiki/wiki/ancillaries-s#scout).
+
+<details>
+<summary>How it is gained — 122 triggers, when offered for marriage, when offered for adoption, lesser general offered for adoption, at the end of the character's turn (1 remove points)</summary>
+
+| When | Points | Chance | Conditions |
+|---|---|---:|---|
+| when offered for marriage | +2 | 10% | `Trait Selflessness < 3 and Trait LoyaltyLevel > 5` |
+| when offered for adoption | +2 | 10% | `Trait Selflessness < 3 and Trait LoyaltyLevel < 5` |
+| when offered for adoption | +2 | 15% | `Trait STRating < 1 and Trait Selflessness = 3 and Trait Temperament > 3` |
+| when offered for adoption | +2 | 15% | `Trait STRating < 1 and Trait Selflessness = 3 and Trait Temperament = 3` |
+| lesser general offered for adoption | +2 | 10% | `Trait Selflessness < 3 and Trait LoyaltyLevel < 5` |
+| lesser general offered for adoption | +2 | 15% | `Trait STRating < 1 and Trait Temperament = 2 and Trait Selflessness = 2` |
+| lesser general offered for adoption | +2 | 10% | `Trait STRating < 1 and Trait Selflessness < 3 and Trait Temperament > 2` |
+| at the end of the character's turn | +1 | 2% | `not CharacterIsLocal and IsGeneral and InEnemyLands` |
+| at the end of the character's turn | +1 | 30% | `not CharacterIsLocal and IsGeneral and InEnemyLands and Trait NaturalEnergy > 2 and Trait NaturalIntelligence > 2 and RandomPercent < 40` |
+| at the end of the character's turn | +1 | 20% | `IsGeneral and CultureType roman and RandomPercent < 20 and not CharacterIsLocal` |
+| at the end of the character's turn | +1 | 10% | `IsGeneral and CultureType roman and RandomPercent < 20 and not CharacterIsLocal` |
+| after a battle | +1 | 25% | `not WasAttacker and IsGeneral and WonBattle and BattleSuccess = clear and I_ConflictType Normal and Toggled gradual trait loss and Trait BadDefender > 0` |
+| after a battle | +1 | 60% | `IsGeneral and WonBattle and not Toggled gradual trait loss` |
+| after a battle | +1 | 25% | `IsGeneral and WonBattle and not Toggled gradual trait loss` |
+| after a battle | +1 | 60% | `IsGeneral and WonBattle and Toggled gradual trait loss and Trait BadCommander = 0` |
+| after a battle | +1 | 25% | `IsGeneral and WonBattle and Toggled gradual trait loss and Trait BadCommander = 0` |
+| after a battle | +1 | 100% | `IsGeneral and WonBattle and BattleOdds >= 1.6 and BattleOdds < 2.4 and BattleSuccess >= clear and not Toggled gradual trait loss` |
+| after a battle | +1 | 100% | `IsGeneral and WonBattle and BattleOdds >= 1.2 and BattleOdds < 2.4 and BattleSuccess >= clear and Toggled gradual trait loss and Trait BadCommander = 0` |
+| after a battle | loses1 | 50% | `IsGeneral and not WonBattle and BattleOdds > 1.5 and Toggled gradual trait loss and Trait GoodCommander > 0 and CharacterIsLocal` |
+| after a battle | +1 | 100% | `IsGeneral and Trait NaturalMilitarySkill > 1 and Trait GoodCommander < 5 and PercentageOfArmyKilled < 15 and WonBattle` |
+| after a battle | +1 | 100% | `IsGeneral and Trait GeneralExperience > 2 and Trait GoodCommander < 5 and PercentageOfArmyKilled < 20 and WonBattle` |
+| at the end of the character's turn | +1 | 2% | `Trait Interested_Military > 1 and Trait NaturalEnergy > 3 and Attribute Command > 2 and Trait GeneralExperience > 2 and Trait Duty > 0` |
+| on capturing a settlement | +1 | 50% | `IsGeneral and Trait NaturalIntelligence > 3` |
+| on capturing a settlement | +1 | 5% | `not CultureType roman and not CultureType barbarian and not CultureType dacian and not CultureType brittonic and not CultureType germanic and not CultureType celtiberian` |
+| on capturing a settlement | +1 | 20% | `IsGeneral and Trait Raid > 0 and Trait GoodRaider < 3` |
+| lesser general offered for adoption | +2 | 60% | always |
+| lesser general offered for adoption | +2 | 30% | always |
+| lesser general offered for adoption | +2 | 30% | `IsGeneral and Trait NaturalIntelligence > 2` |
+| lesser general offered for adoption | +2 | 30% | always |
+| on capturing a settlement | +1 | 20% | `Trait BeingPhoenician > 0` |
+| on capturing a settlement | +1 | 20% | `Trait BeingLibyan > 0` |
+| on capturing a settlement | +1 | 100% | `SettlementName Mastia and FactionType carthage and Trait MastiaConqueror < 1` |
+| on capturing a settlement | +1 | 100% | `SettlementName Syracuse and FactionType carthage and Trait SyracuseConqueror < 1` |
+| on capturing a settlement | +1 | 100% | `SettlementName Capua and FactionType carthage and Trait CapuaConqueror < 1` |
+| on capturing a settlement | +1 | 100% | `SettlementName Capua and not FactionType carthage and Trait Capua_Taken < 1` |
+| on capturing a settlement | +1 | 100% | `SettlementName Tarentum and FactionType carthage and Trait TarasConqueror < 1` |
+| on capturing a settlement | +1 | 100% | `SettlementName Tarentum and not FactionType carthage and Trait TarasConqueror < 1` |
+| on capturing a settlement | +1 | 100% | `SettlementName Massalia and FactionType carthage and Trait MassaliaConqueror < 1` |
+| on capturing a settlement | +1 | 100% | `SettlementName Arse and FactionType carthage and Trait ArseConqueror < 1` |
+| on capturing a settlement | +1 | 100% | `SettlementName Cirta and FactionType carthage and Trait CirtaConqueror < 1` |
+| on capturing a settlement | +1 | 100% | `SettlementName Thugga and FactionType carthage and Trait ThuggaConqueror < 1` |
+| on capturing a settlement | +1 | 100% | `SettlementName Rome and FactionType carthage and Trait CarthageCapturedRoma < 1` |
+| on capturing a settlement | +1 | 100% | `SettlementName Athens and FactionType carthage and Trait CapturedAthenai < 1` |
+| on capturing a settlement | +1 | 100% | `SettlementName Tyre and FactionType carthage and Trait CapturedPhoenicia < 1` |
+| on capturing a settlement | +1 | 100% | `SettlementName Hermandica and FactionType carthage and Trait Captured_Hermandica < 1` |
+| on capturing a settlement | +1 | 100% | `SettlementName Salacia and FactionType carthage and Trait Captured_Salacia < 1` |
+| on capturing a settlement | +1 | 100% | `SettlementName Asta and FactionType carthage and Trait Captured_Asta < 1` |
+| on capturing a settlement | +1 | 100% | `SettlementName Carmo and FactionType carthage and Trait Captured_Carmo < 1` |
+| on capturing a settlement | +1 | 100% | `SettlementName Nertobriga_Celticorum and FactionType carthage and Trait Captured_Nertobriga < 1` |
+| on capturing a settlement | +1 | 100% | `SettlementName Gades and FactionType carthage and Trait Captured_Gades < 1` |
+| on capturing a settlement | +1 | 100% | `SettlementName Pella and Trait Makedonia_Captured < 1 and ( CultureType e_hellenistic or CultureType w_hellenistic or CultureType greek )` |
+| on capturing a settlement | +1 | 100% | `SettlementName Rhodes and Trait Rhodes_Captured < 1 and ( CultureType e_hellenistic or CultureType w_hellenistic or CultureType greek )` |
+| on capturing a settlement | +1 | 100% | `SettlementName Adramyttion and Trait Mysia_Captured < 1 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
+| on capturing a settlement | +1 | 100% | `SettlementName Athens and Trait Athens_Captured_Romans < 1 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
+| on capturing a settlement | +1 | 100% | `SettlementName Ammonion and Trait Ammonion_Captured < 1 and ( CultureType e_hellenistic or CultureType w_hellenistic or CultureType greek )` |
+| on capturing a settlement | +1 | 100% | `SettlementName Pasargadai and Trait Pasargadai_Captured < 1` |
+| on capturing a settlement | +1 | 100% | `SettlementName Babylon and Trait Babylon_Captured < 1 and not FactionType antigonid` |
+| on capturing a settlement | +1 | 100% | `SettlementName Babylon and Trait Babylon_Captured_A < 1 and FactionType antigonid` |
+| on capturing a settlement | +1 | 100% | `SettlementName Delphoi and Trait Delphoi_Captured < 1` |
+| on capturing a settlement | +1 | 100% | `SettlementName Olympia and Trait Olympia_Captured < 1` |
+| _…and 62 more_ | | | |
+
+</details>
+
+---
+
+### Promising Raider
+
+Appears on family members — generals, governors, leaders · **3** levels · pulls against [Poor Raider](/Tarnholm/ris-wiki/wiki/traits-p#poor-raider) · cannot fall back below level 4.
+
+| Level | At points | Effects |
+|---|---:|---|
+| **Promising Raider** | 2 | +5 Looting |
+| **Accomplished Raider** | 5 | +10 Looting, +1 Attack, -1 Law |
+| **Great Raider** | 10 | +15 Looting, +1 Attack, +1 Troop Morale, -5 Trading, +2 Bodyguard Valour, -2 Law, +1 Influence |
+
+<details>
+<summary>What the game says at each level</summary>
+
+**Promising Raider** — This man has shown some promise as a raider, though how truly skilled he is at this art remains unclear...
+
+**Accomplished Raider** — This man is an accomplished raider, and understands the implicit 'theory' and mechanisms behind raiding and acquiring booty from his enemies. While no legend at the art, he is well-respected amongst his peers and especially his men for his aptitude and experience in this area.
+
+**Great Raider** — This man's name is synonymous with raiding, pillaging and sacking, and the men who join him on his raids have total faith in him. He has total command of the mechanisms behind a successful raid, and is a true legend in the art of raiding. Inexperienced leaders of raiding bands and fellow raid leaders alike follow his fine example... Or are jealous of his immense success. Unfortunately, this penchant for raiding has come at the cost of trade, as he does not agree with trading with other peoples. Instead, he believes in raiding them!
+
+
+</details>
+
+<details>
+<summary>How it is gained — 13 triggers, enslave population, general devastates tile, at the end of the character's turn, after a battle</summary>
+
+| When | Points | Chance | Conditions |
+|---|---|---:|---|
+| enslave population | +1 | 80% | `Trait Raid > 0 and IsGeneral and Trait Supervisor < 1 and Trait GoodRaider > 0 and Trait GoodRaider < 3 and Trait NaturalEnergy > 1` |
+| enslave population | +1 | 60% | `Trait Raid > 0 and IsGeneral and Trait Supervisor < 1 and Trait GoodRaider > 0 and Trait GoodRaider < 3 and Trait NaturalEnergy > 1` |
+| enslave population | +2 | 40% | `Trait Raid > 0 and IsGeneral and Trait Supervisor < 1 and Trait GoodRaider > 0 and Trait GoodRaider < 3 and Trait NaturalEnergy > 1` |
+| enslave population | +2 | 10% | `Trait Raid > 0 and IsGeneral and Trait Supervisor < 1 and Trait GoodRaider > 0 and Trait GoodRaider < 3 and Trait NaturalEnergy > 1` |
+| enslave population | +1 | 50% | `Trait Raid > 0 and IsGeneral and Trait Supervisor < 1 and Trait BadRaider > 0 and Trait NaturalEnergy > 1` |
+| enslave population | +1 | 30% | `Trait Raid > 0 and IsGeneral and Trait Supervisor < 1 and Trait BadRaider > 0 and Trait NaturalEnergy > 1` |
+| enslave population | +2 | 20% | `Trait Raid > 0 and IsGeneral and Trait Supervisor < 1 and Trait BadRaider > 0 and Trait NaturalEnergy > 1` |
+| general devastates tile | +1 | 25% | `IsGeneral and Trait Raid > 0 and Trait Supervisor < 1 and Trait BadRaider < 1 and Trait NaturalEnergy > 1 and Trait GoodRaider < 3` |
+| at the end of the character's turn | +1 | 75% | `Trait Raid > 0 and IsGeneral and Trait Supervisor < 1 and Trait BadRaider < 2 and Trait EnemyCampCaptured > 0 and Trait GoodRaider < 3` |
+| after a battle | +1 | 30% | `WonBattle and PercentageEnemyKilled < 60 and Trait Raid > 0 and IsGeneral and Trait Supervisor < 1 and Trait GoodRaider > 1 and Trait GoodRaider < 3` |
+| general devastates tile | +1 | 15% | `IsGeneral and Trait Raid > 0 and Trait Supervisor < 1 and Attribute Command > 3 and Trait BadRaider < 1 and Trait GoodRaider < 3` |
+| general devastates tile | +1 | 10% | `IsGeneral and Trait Raid > 0 and Trait Despoiler > 1 and Attribute Command > 3 and Trait BadRaider < 1 and Trait GoodRaider < 3` |
+| on capturing a settlement | +1 | 15% | `IsGeneral and Trait Raid > 0 and Trait GoodRaider < 3` |
+
+</details>
+
+---
+
+### Propraetor
+
+Appears on family members — generals, governors, leaders · pulls against [Praetor](/Tarnholm/ris-wiki/wiki/traits-p#praetor), [Consul](/Tarnholm/ris-wiki/wiki/traits-c#consul), [Imperator Caesar](/Tarnholm/ris-wiki/wiki/traits-i#imperator-caesar), Restore Propraetor · never on 21 of the cultures.
+
+**Effects:** +1 Influence, +1 Law, +1 Command
+
+> Though not part of the Cursus Honorum, upon completing a term as either Praetor or Consul, this man is required to serve a term as Propraetor and Proconsul in one of Rome's many provinces. He has near autocratic authority within the assigned province, and can only be vetoed by the current Consul or Praetor. His abilities to govern are only limited by the decrees of the Senate or the people's assemblies, and the Tribune of the Plebs is unable to veto his acts as long as he remains at least a mile outside of Rome.
+
+<details>
+<summary>Cultures that never receive it (21)</summary>
+
+[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) · [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) · [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) · [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) · [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) · [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) · [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian) · [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) · [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) · [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian) · [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic) · [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) · [Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian) · [Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian)
+
+</details>
+
+<details>
+<summary>How it is gained — 2 triggers, at the start of the character's turn</summary>
+
+| When | Points | Chance | Conditions |
+|---|---|---:|---|
+| at the start of the character's turn | +2 | 100% | `Trait Praetor = 1 and FactionLeaderTrait Praetor_Election > 0 and Trait Roman_Provincial_Governor = 0 and Trait Restore_Former_Censor = 0 and Trait Restore_Censor = 0 and Trait Restore_Proconsul = 0 and Trait Restore_Con…` |
+| at the start of the character's turn | +2 | 100% | `IsGeneral and Trait Restore_Propraetor = 1 and Trait Roman_Provincial_Governor = 0` |
+
+</details>
+
+---
+
+### Propraetor Bithyniae
+
+Appears on family members — generals, governors, leaders · **3** levels · pulls against Remove Republican Provincial_Governor 1 · at most **1** character may hold it · cannot fall back below level 4 · never on 21 of the cultures.
+
+| Level | At points | Effects |
+|---|---:|---|
+| **Propraetor Bithyniae** | 1 | no stat effects |
+| **Propraetor Bithyniae** | 2 | +2 Influence |
+| **Propraetor Bithyniae** | 3 | +2 Trading, +2 Influence |
+
+<details>
+<summary>What the game says at each level</summary>
+
+**Propraetor Bithyniae** — This man is the Propraetor of Bithynia. In 74 BC, King Nicomedes died and, hoping to secure his kingdom from further Pontic aggression, bequeathed his kingdom to Rome. The Senate immediately voted to annex the kingdom as a province directly governed by the Republic, but it was only after 64 BC, as Pompey returned from the conclusion of the Third Mithridatic War, that Rome officially annexed Bithynia. As a Roman province, the boundaries of Bithynia frequently varied and for administrative purposes, it was commonly united with the province of Pontus.
+
+**Propraetor Bithyniae** — This man is the Propraetor of Bithynia. In 74 BC, King Nicomedes died and, hoping to secure his kingdom from further Pontic aggression, bequeathed his kingdom to Rome. The Senate immediately voted to annex the kingdom as a province directly governed by the Republic, but it was only after 64 BC, as Pompey returned from the conclusion of the Third Mithridatic War, that Rome officially annexed Bithynia. As a Roman province, the boundaries of Bithynia frequently varied and for administrative purposes, it was commonly united with the province of Pontus.
+
+**Propraetor Bithyniae** — This man is the Propraetor of Bithynia. In 74 BC, King Nicomedes died and, hoping to secure his kingdom from further Pontic aggression, bequeathed his kingdom to Rome. The Senate immediately voted to annex the kingdom as a province directly governed by the Republic, but it was only after 64 BC, as Pompey returned from the conclusion of the Third Mithridatic War, that Rome officially annexed Bithynia. As a Roman province, the boundaries of Bithynia frequently varied and for administrative purposes, it was commonly united with the province of Pontus.
+
+
+</details>
+
+<details>
+<summary>Cultures that never receive it (21)</summary>
+
+[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) · [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian) · [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) · [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) · [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) · [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) · [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) · [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) · [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) · [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian) · [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic) · [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) · [Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian) · [Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian)
+
+</details>
+
+<details>
+<summary>How it is gained — 4 triggers, at the end of the character's turn</summary>
+
+| When | Points | Chance | Conditions |
+|---|---|---:|---|
+| at the end of the character's turn | +3 | 100% | `IsGeneral and EndedInSettlement and Trait Senator = 1 and Trait Propraetor_of_Bithynia = 0 and not FactionLeaderTrait Imperator = 1 and SettlementName Nikomedia and I_SettlementOwner Herakleia-Pontos = romans_julii` |
+| at the end of the character's turn | +2 | 100% | `IsGeneral and EndedInSettlement and SettlementName Nikomedia and Trait Propraetor_of_Bithynia = 1` |
+| at the end of the character's turn | +1 | 100% | `IsGeneral and EndedInSettlement and SettlementName Nikomedia and Trait Propraetor_of_Bithynia = 2` |
+| at the end of the character's turn | +1 | 100% | `IsGeneral and not EndedInSettlement and I_SettlementOwner Nikomedia = romans_julii and Trait Propraetor_of_Bithynia = 1` |
+
+</details>
+
+---
+
+### Propraetor Ciliciae Cyproque
+
+Appears on family members — generals, governors, leaders · **3** levels · pulls against Remove Republican Provincial_Governor 1 · at most **1** character may hold it · cannot fall back below level 4 · never on 21 of the cultures.
+
+| Level | At points | Effects |
+|---|---:|---|
+| **Propraetor Ciliciae Cyproque** | 1 | no stat effects |
+| **Propraetor Ciliciae Cyproque** | 2 | +1 Influence |
+| **Propraetor Ciliciae Cyproque** | 3 | +1 Mining, -2 Law, +1 Influence |
+
+<details>
+<summary>What the game says at each level</summary>
+
+**Propraetor Ciliciae Cyproque** — This man is the Propraetor of Cilicia and Cyprus. Cilicia Trachea became the haunt of pirates who were only subdued by Pompey in 67 BC following the Battle of Korakesion, and Tarsus was made the capital of the Roman province of Cilicia. Cilicia Pedias became Roman territory in 103 BC, first conquered by Marcus Antonius Orator in his campaign against pirates, with Sulla acting as its first governor, foiling an invasion of Mithridates.
+
+**Propraetor Ciliciae Cyproque** — This man is the Propraetor of Cilicia and Cyprus. Cilicia Trachea became the haunt of pirates who were only subdued by Pompey in 67 BC following the Battle of Korakesion, and Tarsus was made the capital of the Roman province of Cilicia. Cilicia Pedias became Roman territory in 103 BC, first conquered by Marcus Antonius Orator in his campaign against pirates, with Sulla acting as its first governor, foiling an invasion of Mithridates.
+
+**Propraetor Ciliciae Cyproque** — This man is the Propraetor of Cilicia and Cyprus. Cilicia Trachea became the haunt of pirates who were only subdued by Pompey in 67 BC following the Battle of Korakesion, and Tarsus was made the capital of the Roman province of Cilicia. Cilicia Pedias became Roman territory in 103 BC, first conquered by Marcus Antonius Orator in his campaign against pirates, with Sulla acting as its first governor, foiling an invasion of Mithridates.
+
+
+</details>
+
+<details>
+<summary>Cultures that never receive it (21)</summary>
+
+[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) · [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian) · [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) · [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) · [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) · [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) · [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) · [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) · [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) · [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian) · [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic) · [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) · [Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian) · [Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian)
+
+</details>
+
+<details>
+<summary>How it is gained — 4 triggers, at the end of the character's turn</summary>
+
+| When | Points | Chance | Conditions |
+|---|---|---:|---|
+| at the end of the character's turn | +3 | 100% | `IsGeneral and EndedInSettlement and Trait Senator = 1 and Trait Propraetor_of_Cilicia = 0 and not FactionLeaderTrait Imperator = 1 and SettlementName Tarsos and I_SettlementOwner Side = romans_julii and I_SettlementOwner…` |
+| at the end of the character's turn | +2 | 100% | `IsGeneral and EndedInSettlement and SettlementName Tarsos and Trait Propraetor_of_Cilicia = 1` |
+| at the end of the character's turn | +1 | 100% | `IsGeneral and EndedInSettlement and SettlementName Tarsos and Trait Propraetor_of_Cilicia = 2` |
+| at the end of the character's turn | +1 | 100% | `IsGeneral and not EndedInSettlement and I_SettlementOwner Tarsos = romans_julii and Trait Propraetor_of_Cilicia = 1` |
+
+</details>
+
+---
+
+### Propraetor Corsicae Sardiniaeque
+
+Appears on family members — generals, governors, leaders · **3** levels · pulls against Remove Republican Provincial_Governor 1 · at most **1** character may hold it · cannot fall back below level 4 · never on 21 of the cultures.
+
+| Level | At points | Effects |
+|---|---:|---|
+| **Propraetor Corsicae Sardiniaeque** | 1 | no stat effects |
+| **Propraetor Corsicae Sardiniaeque** | 2 | +1 Influence |
+| **Propraetor Corsicae Sardiniaeque** | 3 | +1 Farming, +1 Influence, -3 Law |
+
+<details>
+<summary>What the game says at each level</summary>
+
+**Propraetor Corsicae Sardiniaeque** — This man is the Propraetor of Corsica and Sardinia. Sardinia provided much of the grain supply during the time of the Roman Republic, while Corsica provided wax to the empire, as that was all that could be found on the island. Later, many generals tried to control the grain supply to gain control of the city of Rome.
+
+**Propraetor Corsicae Sardiniaeque** — This man is the Propraetor of Corsica and Sardinia. Sardinia provided much of the grain supply during the time of the Roman Republic, while Corsica provided wax to the empire, as that was all that could be found on the island. Later, many generals tried to control the grain supply to gain control of the city of Rome.
+
+**Propraetor Corsicae Sardiniaeque** — This man is the Propraetor of Corsica and Sardinia. Sardinia provided much of the grain supply during the time of the Roman Republic, while Corsica provided wax to the empire, as that was all that could be found on the island. Later, many generals tried to control the grain supply to gain control of the city of Rome.
+
+
+</details>
+
+<details>
+<summary>Cultures that never receive it (21)</summary>
+
+[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) · [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian) · [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) · [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) · [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) · [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) · [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) · [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) · [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) · [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian) · [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic) · [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) · [Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian) · [Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian)
+
+</details>
+
+<details>
+<summary>How it is gained — 4 triggers, at the end of the character's turn</summary>
+
+| When | Points | Chance | Conditions |
+|---|---|---:|---|
+| at the end of the character's turn | +3 | 100% | `IsGeneral and EndedInSettlement and Trait Senator = 1 and Trait Propraetor_of_Corsica = 0 and not FactionLeaderTrait Imperator = 1 and SettlementName Aleria and I_SettlementOwner Caralis = romans_julii and I_SettlementOw…` |
+| at the end of the character's turn | +2 | 100% | `IsGeneral and EndedInSettlement and SettlementName Aleria and Trait Propraetor_of_Corsica = 1` |
+| at the end of the character's turn | +1 | 100% | `IsGeneral and EndedInSettlement and SettlementName Aleria and Trait Propraetor_of_Corsica = 2` |
+| at the end of the character's turn | +1 | 100% | `IsGeneral and not EndedInSettlement and I_SettlementOwner Aleria = romans_julii and Trait Propraetor_of_Corsica = 1` |
+
+</details>
+
+---
+
+### Propraetor Galliae Cisalpinae
+
+Appears on family members — generals, governors, leaders · **3** levels · pulls against Remove Republican Provincial_Governor 1 · at most **1** character may hold it · cannot fall back below level 4 · never on 21 of the cultures.
+
+| Level | At points | Effects |
+|---|---:|---|
+| **Propraetor Galliae Cisalpinae** | 1 | no stat effects |
+| **Propraetor Galliae Cisalpinae** | 2 | +1 Combat vs Gallic |
+| **Propraetor Galliae Cisalpinae** | 3 | +1 Farming, +1 Combat vs Gallic |
+
+<details>
+<summary>What the game says at each level</summary>
+
+**Propraetor Galliae Cisalpinae** — This man is the Propraetor of Cisalpine Gaul (meaning Gaul on this side of the Alps), a geographical area in the territory of northern Italy mainly inhabited by Celts. Sometimes referred to as Gallia Citerior ("Hither Gaul"), Provincia Ariminum, or Gallia Togata ("Toga-wearing Gaul", indicating the region's early Romanization). Gallia Transpadana denoted that part of Cisalpine Gaul between the Padus (now the Po River) and the Alps, while Gallia Cispadana was the part to the south of the river.
+
+**Propraetor Galliae Cisalpinae** — This man is the Propraetor of Cisalpine Gaul (meaning Gaul on this side of the Alps), a geographical area in the territory of northern Italy mainly inhabited by Celts. Sometimes referred to as Gallia Citerior ("Hither Gaul"), Provincia Ariminum, or Gallia Togata ("Toga-wearing Gaul", indicating the region's early Romanization). Gallia Transpadana denoted that part of Cisalpine Gaul between the Padus (now the Po River) and the Alps, while Gallia Cispadana was the part to the south of the river.
+
+**Propraetor Galliae Cisalpinae** — This man is the Propraetor of Cisalpine Gaul (meaning Gaul on this side of the Alps), a geographical area in the territory of northern Italy mainly inhabited by Celts. Sometimes referred to as Gallia Citerior ("Hither Gaul"), Provincia Ariminum, or Gallia Togata ("Toga-wearing Gaul", indicating the region's early Romanization). Gallia Transpadana denoted that part of Cisalpine Gaul between the Padus (now the Po River) and the Alps, while Gallia Cispadana was the part to the south of the river.
+
+
+</details>
+
+<details>
+<summary>Cultures that never receive it (21)</summary>
+
+[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) · [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian) · [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) · [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) · [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) · [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) · [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) · [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) · [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) · [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian) · [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic) · [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) · [Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian) · [Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian)
+
+</details>
+
+<details>
+<summary>How it is gained — 4 triggers, at the end of the character's turn</summary>
+
+| When | Points | Chance | Conditions |
+|---|---|---:|---|
+| at the end of the character's turn | +3 | 100% | `IsGeneral and EndedInSettlement and Trait Senator = 1 and Trait Propraetor_of_Cisalpine = 0 and not FactionLeaderTrait Imperator = 1 and SettlementName Bononia and I_SettlementOwner Mediolanum = romans_julii and I_Settle…` |
+| at the end of the character's turn | +2 | 100% | `IsGeneral and EndedInSettlement and SettlementName Bononia and Trait Propraetor_of_Cisalpine = 1` |
+| at the end of the character's turn | +1 | 100% | `IsGeneral and EndedInSettlement and SettlementName Bononia and Trait Propraetor_of_Cisalpine = 2` |
+| at the end of the character's turn | +1 | 100% | `IsGeneral and not EndedInSettlement and I_SettlementOwner Bononia = romans_julii and Trait Propraetor_of_Cisalpine = 1` |
+
+</details>
+
+---
+
+### Propraetor Galliae Transalpinae
+
+Appears on family members — generals, governors, leaders · **3** levels · pulls against Remove Republican Provincial_Governor 1 · at most **1** character may hold it · cannot fall back below level 4 · never on 21 of the cultures.
+
+| Level | At points | Effects |
+|---|---:|---|
+| **Propraetor Galliae Transalpinae** | 1 | no stat effects |
+| **Propraetor Galliae Transalpinae** | 2 | +1 Combat vs Gallic |
+| **Propraetor Galliae Transalpinae** | 3 | +2 Trading, +1 Combat vs Gallic |
+
+<details>
+<summary>What the game says at each level</summary>
+
+**Propraetor Galliae Transalpinae** — This man is the Propraetor of Gallia Transalpina, a Roman province since 121 BC. Its name was chosen to distinguish it from Cisalpine Gaul, the part of Gaul on the near side of the Alps to Rome.
+
+**Propraetor Galliae Transalpinae** — This man is the Propraetor of Gallia Transalpina, a Roman province since 121 BC. Its name was chosen to distinguish it from Cisalpine Gaul, the part of Gaul on the near side of the Alps to Rome.
+
+**Propraetor Galliae Transalpinae** — This man is the Propraetor of Gallia Transalpina, a Roman province since 121 BC. Its name was chosen to distinguish it from Cisalpine Gaul, the part of Gaul on the near side of the Alps to Rome.
+
+
+</details>
+
+<details>
+<summary>Cultures that never receive it (21)</summary>
+
+[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) · [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian) · [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) · [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) · [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) · [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) · [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) · [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) · [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) · [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian) · [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic) · [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) · [Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian) · [Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian)
+
+</details>
+
+<details>
+<summary>How it is gained — 4 triggers, at the end of the character's turn</summary>
+
+| When | Points | Chance | Conditions |
+|---|---|---:|---|
+| at the end of the character's turn | +3 | 100% | `IsGeneral and EndedInSettlement and Trait Senator = 1 and Trait Propraetor_of_Transalpina = 0 and not FactionLeaderTrait Imperator = 1 and SettlementName Nemausus and I_SettlementOwner Massalia = romans_julii and I_Settl…` |
+| at the end of the character's turn | +2 | 100% | `IsGeneral and EndedInSettlement and SettlementName Nemausus and Trait Propraetor_of_Transalpina = 1` |
+| at the end of the character's turn | +1 | 100% | `IsGeneral and EndedInSettlement and SettlementName Nemausus and Trait Propraetor_of_Transalpina = 2` |
+| at the end of the character's turn | +1 | 100% | `IsGeneral and not EndedInSettlement and I_SettlementOwner Nemausus = romans_julii and Trait Propraetor_of_Transalpina = 1` |
+
+</details>
+
+---
+
+### Propraetor Hispaniae Citeriori
+
+Appears on family members — generals, governors, leaders · **3** levels · pulls against Remove Republican Provincial_Governor 1 · at most **1** character may hold it · cannot fall back below level 4 · never on 21 of the cultures.
+
+| Level | At points | Effects |
+|---|---:|---|
+| **Propraetor Hispaniae Citeriori** | 1 | no stat effects |
+| **Propraetor Hispaniae Citeriori** | 2 | +1 Influence |
+| **Propraetor Hispaniae Citeriori** | 3 | +1 Mining, +1 Trading, +1 Influence |
+
+<details>
+<summary>What the game says at each level</summary>
+
+**Propraetor Hispaniae Citeriori** — This man is the Propraetor of Hispania Citerior ("Nearer Hispania"), a region of Hispania roughly occupying the northeastern coast and the Ebro Valley of what is now Spain. Its capital is at Tarraco (modern Tarragona, Catalonia).
+
+**Propraetor Hispaniae Citeriori** — This man is the Propraetor of Hispania Citerior ("Nearer Hispania"), a region of Hispania roughly occupying the northeastern coast and the Ebro Valley of what is now Spain. Its capital is at Tarraco (modern Tarragona, Catalonia).
+
+**Propraetor Hispaniae Citeriori** — This man is the Propraetor of Hispania Citerior ("Nearer Hispania"), a region of Hispania roughly occupying the northeastern coast and the Ebro Valley of what is now Spain. Its capital is at Tarraco (modern Tarragona, Catalonia).
+
+
+</details>
+
+<details>
+<summary>Cultures that never receive it (21)</summary>
+
+[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) · [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian) · [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) · [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) · [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) · [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) · [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) · [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) · [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) · [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian) · [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic) · [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) · [Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian) · [Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian)
+
+</details>
+
+<details>
+<summary>How it is gained — 4 triggers, at the end of the character's turn</summary>
+
+| When | Points | Chance | Conditions |
+|---|---|---:|---|
+| at the end of the character's turn | +3 | 100% | `IsGeneral and EndedInSettlement and Trait Senator = 1 and Trait Propraetor_of_Hispania = 0 and not FactionLeaderTrait Imperator = 1 and SettlementName Arse and I_SettlementOwner Emporion = romans_julii and I_SettlementOw…` |
+| at the end of the character's turn | +2 | 100% | `IsGeneral and EndedInSettlement and SettlementName Arse and Trait Propraetor_of_Hispania = 1` |
+| at the end of the character's turn | +1 | 100% | `IsGeneral and EndedInSettlement and SettlementName Arse and Trait Propraetor_of_Hispania = 2` |
+| at the end of the character's turn | +1 | 100% | `IsGeneral and not EndedInSettlement and I_SettlementOwner Arse = romans_julii and Trait Propraetor_of_Hispania = 1` |
+
+</details>
+
+---
+
+### Propraetor Hispaniae Ulteriori
+
+Appears on family members — generals, governors, leaders · **3** levels · pulls against Remove Republican Provincial_Governor 1 · at most **1** character may hold it · cannot fall back below level 4 · never on 21 of the cultures.
+
+| Level | At points | Effects |
+|---|---:|---|
+| **Propraetor Hispaniae Ulteriori** | 1 | no stat effects |
+| **Propraetor Hispaniae Ulteriori** | 2 | +1 Combat vs Gallic |
+| **Propraetor Hispaniae Ulteriori** | 3 | +2 Mining, +1 Combat vs Gallic |
+
+<details>
+<summary>What the game says at each level</summary>
+
+**Propraetor Hispaniae Ulteriori** — This man is the Propraetor of Hispania Ulterior. In 197 BC, the peninsula was divided into two provinces because of the presence of two military forces during its conquest. These two regions were Hispania Citerior (Nearer Hispania) and Hispania Ulterior (Further Hispania). The boundary was generally along a line passing from Carthago Nova to the Cantabrian Sea.
+
+**Propraetor Hispaniae Ulteriori** — This man is the Propraetor of Hispania Ulterior. In 197 BC, the peninsula was divided into two provinces because of the presence of two military forces during its conquest. These two regions were Hispania Citerior (Nearer Hispania) and Hispania Ulterior (Further Hispania). The boundary was generally along a line passing from Carthago Nova to the Cantabrian Sea.
+
+**Propraetor Hispaniae Ulteriori** — This man is the Propraetor of Hispania Ulterior. In 197 BC, the peninsula was divided into two provinces because of the presence of two military forces during its conquest. These two regions were Hispania Citerior (Nearer Hispania) and Hispania Ulterior (Further Hispania). The boundary was generally along a line passing from Carthago Nova to the Cantabrian Sea.
+
+
+</details>
+
+<details>
+<summary>Cultures that never receive it (21)</summary>
+
+[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) · [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian) · [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) · [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) · [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) · [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) · [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) · [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) · [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) · [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian) · [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic) · [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) · [Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian) · [Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian)
+
+</details>
+
+<details>
+<summary>How it is gained — 4 triggers, at the end of the character's turn</summary>
+
+| When | Points | Chance | Conditions |
+|---|---|---:|---|
+| at the end of the character's turn | +3 | 100% | `IsGeneral and EndedInSettlement and Trait Senator = 1 and Trait Propraetor_of_Hispania_Ulterior = 0 and not FactionLeaderTrait Imperator = 1 and SettlementName Ilipa and I_SettlementOwner Gades = romans_julii` |
+| at the end of the character's turn | +2 | 100% | `IsGeneral and EndedInSettlement and SettlementName Ilipa and Trait Propraetor_of_Hispania_Ulterior = 1` |
+| at the end of the character's turn | +1 | 100% | `IsGeneral and EndedInSettlement and SettlementName Ilipa and Trait Propraetor_of_Hispania_Ulterior = 2` |
+| at the end of the character's turn | +1 | 100% | `IsGeneral and not EndedInSettlement and I_SettlementOwner Ilipa = romans_julii and Trait Propraetor_of_Hispania_Ulterior = 1` |
+
+</details>
+
+---
+
+### Propraetor Illyrico
+
+Appears on family members — generals, governors, leaders · **3** levels · pulls against Remove Republican Provincial_Governor 1 · at most **1** character may hold it · cannot fall back below level 4 · never on 21 of the cultures.
+
+| Level | At points | Effects |
+|---|---:|---|
+| **Propraetor Illyrico** | 1 | no stat effects |
+| **Propraetor Illyrico** | 2 | no stat effects |
+| **Propraetor Illyrico** | 3 | +2 Trading |
+
+<details>
+<summary>What the game says at each level</summary>
+
+**Propraetor Illyrico** — This man is the Propraetor of Illyricum, established as a province after Octavian's wars in Illyricum in the period 35-33 BC. The first mention of the province of Illyricum occurs in the context of Augustan settlement of 27 BC, when it was assigned as a propraetorial province to imperial control.
+
+**Propraetor Illyrico** — This man is the Propraetor of Illyricum, established as a province after Octavian's wars in Illyricum in the period 35-33 BC. The first mention of the province of Illyricum occurs in the context of Augustan settlement of 27 BC, when it was assigned as a propraetorial province to imperial control.
+
+**Propraetor Illyrico** — This man is the Propraetor of Illyricum, established as a province after Octavian's wars in Illyricum in the period 35-33 BC. The first mention of the province of Illyricum occurs in the context of Augustan settlement of 27 BC, when it was assigned as a propraetorial province to imperial control.
+
+
+</details>
+
+<details>
+<summary>Cultures that never receive it (21)</summary>
+
+[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) · [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian) · [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) · [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) · [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) · [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) · [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) · [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) · [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) · [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian) · [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic) · [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) · [Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian) · [Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian)
+
+</details>
+
+<details>
+<summary>How it is gained — 4 triggers, at the end of the character's turn</summary>
+
+| When | Points | Chance | Conditions |
+|---|---|---:|---|
+| at the end of the character's turn | +3 | 100% | `IsGeneral and EndedInSettlement and Trait Senator = 1 and Trait Propraetor_of_Illyricum = 0 and not FactionLeaderTrait Imperator = 1 and SettlementName Epetion-Salona and I_SettlementOwner Skodra = romans_julii and I_Set…` |
+| at the end of the character's turn | +2 | 100% | `IsGeneral and EndedInSettlement and SettlementName Epetion-Salona and Trait Propraetor_of_Illyricum = 1` |
+| at the end of the character's turn | +1 | 100% | `IsGeneral and EndedInSettlement and SettlementName Epetion-Salona and Trait Propraetor_of_Illyricum = 2` |
+| at the end of the character's turn | +1 | 100% | `IsGeneral and not EndedInSettlement and I_SettlementOwner Epetion-Salona = romans_julii and Trait Propraetor_of_Illyricum = 1` |
+
+</details>
+
+---
+
+### Propraetor Macedoniae
+
+Appears on family members — generals, governors, leaders · **3** levels · pulls against Remove Republican Provincial_Governor 1 · at most **1** character may hold it · cannot fall back below level 4 · never on 21 of the cultures.
+
+| Level | At points | Effects |
+|---|---:|---|
+| **Propraetor Macedoniae** | 1 | no stat effects |
+| **Propraetor Macedoniae** | 2 | +2 Influence |
+| **Propraetor Macedoniae** | 3 | +2 Trading, +2 Influence |
+
+<details>
+<summary>What the game says at each level</summary>
+
+**Propraetor Macedoniae** — This man is the Propraetor of Macedonia, established in 146 BC after the Roman general Quintus Caecilius Metellus defeated Andriscus of Macedon, the last King of Macedon in 148 BC, and after the four client republics (‘tetrarchies’) established by Rome in the region were dissolved. During the Republican period, the province was of great military significance, as the main bulwark protecting the Aegean region from attacks from the north.
+
+**Propraetor Macedoniae** — This man is the Propraetor of Macedonia, established in 146 BC after the Roman general Quintus Caecilius Metellus defeated Andriscus of Macedon, the last King of Macedon in 148 BC, and after the four client republics (‘tetrarchies’) established by Rome in the region were dissolved. During the Republican period, the province was of great military significance, as the main bulwark protecting the Aegean region from attacks from the north.
+
+**Propraetor Macedoniae** — This man is the Propraetor of Macedonia, established in 146 BC after the Roman general Quintus Caecilius Metellus defeated Andriscus of Macedon, the last King of Macedon in 148 BC, and after the four client republics (‘tetrarchies’) established by Rome in the region were dissolved. During the Republican period, the province was of great military significance, as the main bulwark protecting the Aegean region from attacks from the north.
+
+
+</details>
+
+<details>
+<summary>Cultures that never receive it (21)</summary>
+
+[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) · [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian) · [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) · [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) · [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) · [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) · [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) · [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) · [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) · [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian) · [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic) · [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) · [Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian) · [Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian)
+
+</details>
+
+<details>
+<summary>How it is gained — 4 triggers, at the end of the character's turn</summary>
+
+| When | Points | Chance | Conditions |
+|---|---|---:|---|
+| at the end of the character's turn | +3 | 100% | `IsGeneral and EndedInSettlement and Trait Senator = 1 and Trait Propraetor_of_Macedonia = 0 and not FactionLeaderTrait Imperator = 1 and SettlementName Pella and I_SettlementOwner Larissa = romans_julii and I_SettlementO…` |
+| at the end of the character's turn | +2 | 100% | `IsGeneral and EndedInSettlement and SettlementName Pella and Trait Propraetor_of_Macedonia = 1` |
+| at the end of the character's turn | +1 | 100% | `IsGeneral and EndedInSettlement and SettlementName Pella and Trait Propraetor_of_Macedonia = 2` |
+| at the end of the character's turn | +1 | 100% | `IsGeneral and not EndedInSettlement and I_SettlementOwner Pella = romans_julii and Trait Propraetor_of_Macedonia = 1` |
+
+</details>
+
+---
+
+### Propraetor Siciliae
+
+Appears on family members — generals, governors, leaders · **3** levels · pulls against Remove Republican Provincial_Governor 1 · at most **1** character may hold it · cannot fall back below level 4 · never on 21 of the cultures.
+
+| Level | At points | Effects |
+|---|---:|---|
+| **Propraetor Siciliae** | 1 | no stat effects |
+| **Propraetor Siciliae** | 2 | +1 Influence |
+| **Propraetor Siciliae** | 3 | +1 Farming, +1 Influence, -2 Unrest |
+
+<details>
+<summary>What the game says at each level</summary>
+
+**Propraetor Siciliae** — This man is the Propraetor of Sicily, the first province acquired by the Roman Republic, and organized in 241 BC as a propraetorial governed territory in the aftermath of the First Punic War. It includes Sicily and Malta. Regarded as a rural territory, it's extremely important for its grain fields, which are a mainstay of the food supply for the city of Rome.
+
+**Propraetor Siciliae** — This man is the Propraetor of Sicily, the first province acquired by the Roman Republic, and organized in 241 BC as a propraetorial governed territory in the aftermath of the First Punic War. It includes Sicily and Malta. Regarded as a rural territory, it's extremely important for its grain fields, which are a mainstay of the food supply for the city of Rome.
+
+**Propraetor Siciliae** — This man is the Propraetor of Sicily, the first province acquired by the Roman Republic, and organized in 241 BC as a propraetorial governed territory in the aftermath of the First Punic War. It includes Sicily and Malta. Regarded as a rural territory, it's extremely important for its grain fields, which are a mainstay of the food supply for the city of Rome.
+
+
+</details>
+
+<details>
+<summary>Cultures that never receive it (21)</summary>
+
+[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) · [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian) · [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) · [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) · [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) · [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) · [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) · [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) · [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) · [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian) · [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic) · [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) · [Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian) · [Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian)
+
+</details>
+
+<details>
+<summary>How it is gained — 4 triggers, at the end of the character's turn</summary>
+
+| When | Points | Chance | Conditions |
+|---|---|---:|---|
+| at the end of the character's turn | +3 | 100% | `IsGeneral and EndedInSettlement and Trait Senator = 1 and not FactionLeaderTrait Imperator = 1 and Trait Propraetor_of_Sicily = 0 and SettlementName Syracuse and I_SettlementOwner Messana = romans_julii and I_SettlementO…` |
+| at the end of the character's turn | +2 | 100% | `IsGeneral and EndedInSettlement and SettlementName Syracuse and Trait Propraetor_of_Sicily = 1` |
+| at the end of the character's turn | +1 | 100% | `IsGeneral and EndedInSettlement and SettlementName Syracuse and Trait Propraetor_of_Sicily = 2` |
+| at the end of the character's turn | +1 | 100% | `IsGeneral and not EndedInSettlement and I_SettlementOwner Syracuse = romans_julii and Trait Propraetor_of_Sicily = 1` |
+
+</details>
+
+---
+
+### Propraetor Syriae
+
+Appears on family members — generals, governors, leaders · **3** levels · pulls against Remove Republican Provincial_Governor 1 · at most **1** character may hold it · cannot fall back below level 4 · never on 21 of the cultures.
+
+| Level | At points | Effects |
+|---|---:|---|
+| **Propraetor Syriae** | 1 | no stat effects |
+| **Propraetor Syriae** | 2 | no stat effects |
+| **Propraetor Syriae** | 3 | +1 Trading, +1 Law |
+
+<details>
+<summary>What the game says at each level</summary>
+
+**Propraetor Syriae** — This man is the Propraetor of Syria, a province created by Pompey out of the remains of the once formidable Seleucid Empire, who saw the Seleucids as too troublesome to continue ruling the region, due to their constant civil wars.
+
+**Propraetor Syriae** — This man is the Propraetor of Syria, a province created by Pompey out of the remains of the once formidable Seleucid Empire, who saw the Seleucids as too troublesome to continue ruling the region, due to their constant civil wars.
+
+**Propraetor Syriae** — This man is the Propraetor of Syria, a province created by Pompey out of the remains of the once formidable Seleucid Empire, who saw the Seleucids as too troublesome to continue ruling the region, due to their constant civil wars.
+
+
+</details>
+
+<details>
+<summary>Cultures that never receive it (21)</summary>
+
+[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) · [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian) · [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) · [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) · [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) · [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) · [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) · [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) · [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) · [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian) · [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic) · [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) · [Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian) · [Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian)
+
+</details>
+
+<details>
+<summary>How it is gained — 4 triggers, at the end of the character's turn</summary>
+
+| When | Points | Chance | Conditions |
+|---|---|---:|---|
+| at the end of the character's turn | +3 | 100% | `IsGeneral and EndedInSettlement and Trait Senator = 1 and Trait Propraetor_of_Syria = 0 and not FactionLeaderTrait Imperator = 1 and SettlementName Antioch and I_SettlementOwner Sidon = romans_julii and I_SettlementOwner…` |
+| at the end of the character's turn | +2 | 100% | `IsGeneral and EndedInSettlement and SettlementName Antioch and Trait Propraetor_of_Syria = 1` |
+| at the end of the character's turn | +1 | 100% | `IsGeneral and EndedInSettlement and SettlementName Antioch and Trait Propraetor_of_Syria = 2` |
+| at the end of the character's turn | +1 | 100% | `IsGeneral and not EndedInSettlement and I_SettlementOwner Antioch = romans_julii and Trait Propraetor_of_Syria = 1` |
+
+</details>
+
+---
+
+### Protector of the Frontier
+
+Appears on family members — generals, governors, leaders · pulls against [Fortune Seeker](/Tarnholm/ris-wiki/wiki/traits-f#fortune-seeker), [Frontier Dweller](/Tarnholm/ris-wiki/wiki/traits-f#frontier-dweller), [Hero of the Frontier](/Tarnholm/ris-wiki/wiki/traits-h#hero-of-the-frontier), [Feels Neglected](/Tarnholm/ris-wiki/wiki/traits-f#feels-neglected) · at most **2** characters may hold it · never on 10 of the cultures.
+
+**Effects:** +1 Personal Security, +1 Command
+
+> On the distant, desolate edges of the world, where civilization feels like a distant dream, this general has become the shield that keeps the barbarians out.
+
+<details>
+<summary>Cultures that never receive it (10)</summary>
+
+[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian) · [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) · [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) · [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) · [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian)
+
+</details>
+
+<details>
+<summary>How it is gained — 3 triggers, at the end of the character's turn</summary>
+
+| When | Points | Chance | Conditions |
+|---|---|---:|---|
+| at the end of the character's turn | +1 | 15% | `Trait BadCommander < 1 and DistanceCapital > 180 and Trait Frontier_Hero < 1 and Trait Unknown_Conqueror < 1 and Trait Frontier_Defender < 1 and Trait Fortune_Seeker < 1 and Trait BadGeneral < 1 and Trait CombatCasualtie…` |
+| at the end of the character's turn | +1 | 15% | `Trait BadCommander < 1 and DistanceCapital > 180 and Trait Frontier_Hero < 1 and Trait Unknown_Conqueror < 1 and Trait Frontier_Defender < 1 and Trait Fortune_Seeker < 1 and Trait BadGeneral < 1 and Trait EnemyCampCaptur…` |
+| at the end of the character's turn | +1 | 15% | `Trait BadCommander < 1 and DistanceCapital > 180 and Trait Frontier_Hero < 1 and Trait Unknown_Conqueror < 1 and Trait Frontier_Defender < 1 and Trait Fortune_Seeker < 1 and Trait BadGeneral < 1 and Trait DefCampCaptured…` |
+
+</details>
+
+---
+
+### Proud Capuan
+
+Appears on family members — generals, governors, leaders · **2** levels.
+
+| Level | At points | Effects |
+|---|---:|---|
+| **Proud Capuan** | 1 | +1 Influence |
+| **Hegemon of Italy** | 2 | +1 Law, +1 Command, +2 Influence |
+
+<details>
+<summary>What the game says at each level</summary>
+
+**Proud Capuan** — Deeply proud of his Oscan heritage and no longer content with regional autonomy, this man actively plots to overthrow the Roman yoke. He is forming alliances among the Samnites, Lucanians, and Bruttians, using Capua’s treasury to finance anti-Roman factions. He openly claims that Capua will soon surpass Rome.
+
+**Hegemon of Italy** — Having broken the legions and taken control of the Senate, this man has achieved what was considered impossible and Capua is now the true centre of Mediterranean diplomacy, culture, and wealth. The Roman Senate has been reduced to a small council, while the Meddix of Capua dictates the fate of Italy!
+
+
+</details>
+
+<details>
+<summary>How it is gained — 5 triggers, ending a turn in a settlement, at the end of the character's turn</summary>
+
+| When | Points | Chance | Conditions |
+|---|---|---:|---|
+| ending a turn in a settlement | +1 | 5% | `Trait Brave > 0 and FactionType capua and Trait Capuan_Ambition = 0 and IsFactionLeader and Trait GeneralExperience > 2 and Trait Roman_Sympathizer_Oscan = 0 and not I_SettlementOwner Rome = capua` |
+| ending a turn in a settlement | +1 | 5% | `Trait Duty > 0 and FactionType capua and Trait Capuan_Ambition = 0 and IsFactionLeader and Trait GeneralExperience > 2 and Trait Roman_Sympathizer_Oscan = 0 and not I_SettlementOwner Rome = capua` |
+| ending a turn in a settlement | +1 | 5% | `Trait NaturalCharisma > 3 and FactionType capua and Trait Capuan_Ambition = 0 and IsFactionLeader and Trait GeneralExperience > 2 and Trait Roman_Sympathizer_Oscan = 0 and not I_SettlementOwner Rome = capua` |
+| at the end of the character's turn | +2 | 100% | `FactionType capua and IsFactionLeader and Trait Capuan_Ambition = 0 and I_SettlementOwner Rome = capua` |
+| at the end of the character's turn | +1 | 100% | `FactionType capua and IsFactionLeader and Trait Capuan_Ambition = 1 and I_SettlementOwner Rome = capua` |
+
+</details>
+
+---
+
+### Proudly Scarred
+
+Appears on family members — generals, governors, leaders · **4** levels.
+
+| Level | At points | Effects |
+|---|---:|---|
+| **Proudly Scarred** | 1 | +1 Hit Points |
+| **Scarred** | 3 | +2 Hit Points |
+| **Horribly Scarred** | 5 | -1 Influence, +3 Hit Points |
+| **Cruelly Scarred** · epithet _"the Scarred"_ | 6 | -3 Influence, +4 Hit Points |
+
+<details>
+<summary>What the game says at each level</summary>
+
+**Proudly Scarred** — This man carries the scars of his battles with pride, showing to others the risks he has taken to achieve victory.
+
+**Scarred** — This man carries many great scars, all honourably earned in battle.
+
+**Horribly Scarred** — This man has so many battle scars that children and pets shy away from him in horror. "Now THIS scar is from when I took an arrow to the..."
+
+**Cruelly Scarred** — Fate, and his enemies, have dealt this man more than his fair share of cruel blows. Low blows too, but he prefers not to talk about those.
+
+
+</details>
+
+Retinue whose arrival is tied to this trait: [Armourer](/Tarnholm/ris-wiki/wiki/ancillaries-a#armourer), [Artist](/Tarnholm/ris-wiki/wiki/ancillaries-a#artist), [Old Battle Companion](/Tarnholm/ris-wiki/wiki/ancillaries-o#old-battle-companion), [Priest of Agin](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods), [Priest of Ares](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods), [Priest of Hebeleysis](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods), [Priest of Maahes](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods), [Priest of Mehr](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods), [Priest of Mithra](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods), [Priest of Rudianus](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods), [Priest of Runesocesius](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods), [Priest of Sandan](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods), and 3 more.
+
+<details>
+<summary>How it is gained — 11 triggers, at the end of the character's turn, after a battle, battle general routed</summary>
+
+| When | Points | Chance | Conditions |
+|---|---|---:|---|
+| at the end of the character's turn | +1 | 3% | `not CharacterIsLocal and IsGeneral and InEnemyLands and Trait NaturalIntelligence > 2 and Trait NaturalEnergy > 2 and RandomPercent < 30` |
+| after a battle | +1 | 12% | `GeneralHPLostRatioinBattle > 0.2 and GeneralHPLostRatioinBattle < 0.4 and Trait Wounded < 4 and CharacterIsLocal` |
+| after a battle | +1 | 25% | `GeneralHPLostRatioinBattle > 0.4 and GeneralHPLostRatioinBattle < 0.6 and Trait Wounded < 4 and CharacterIsLocal` |
+| after a battle | +1 | 50% | `GeneralHPLostRatioinBattle > 0.6 and GeneralHPLostRatioinBattle < 0.8 and Trait Wounded < 4 and CharacterIsLocal` |
+| after a battle | +1 | 100% | `GeneralHPLostRatioinBattle > 0.8 and Trait Wounded < 4 and CharacterIsLocal` |
+| after a battle | +1 | 10% | `GeneralHPLostRatioinBattle > 0.3 and Trait Berserker >= 1` |
+| after a battle | +1 | 10% | `GeneralHPLostRatioinBattle > 0.3 and CultureType roman` |
+| after a battle | +1 | 5% | `GeneralNumKillsInBattle > 6` |
+| after a battle | +1 | 10% | `GeneralNumKillsInBattle > 8` |
+| battle general routed | +1 | 15% | `IsGeneral and CharacterIsLocal` |
+| after a battle | +1 | 20% | `GeneralHPLostRatioinBattle >= 0.3 and GeneralFoughtInCombat and Trait Fighter > 1` |
+
+</details>
+
+---
+
+### Prudent Commander
+
+Appears on family members — generals, governors, leaders · **5** levels · pulls against [Chancer](/Tarnholm/ris-wiki/wiki/traits-c#chancer), [Confident of Victory](/Tarnholm/ris-wiki/wiki/traits-c#confident-of-victory), [Over-Enthusiastic Charger](/Tarnholm/ris-wiki/wiki/traits-o#over-enthusiastic-charger), [Hasty Commander](/Tarnholm/ris-wiki/wiki/traits-h#hasty-commander) · cannot fall back below level 6.
+
+| Level | At points | Effects |
+|---|---:|---|
+| **Prudent Commander** | 2 | +1 Line of Sight, -2 Movement Points |
+| **Cautious Commander** | 4 | +2 Line of Sight, -3 Movement Points, +1 Defence, -1 Attack |
+| **Very Cautious Commander** | 8 | +3 Line of Sight, -4 Movement Points, +2 Defence, +1 Ambush |
+| **Extremely Cautious Commander** · epithet _the Delayer_ | 16 | +4 Line of Sight, -5 Movement Points, +3 Defence, +2 Ambush |
+| **Overly Cautious Commander** · epithet _the Great Delayer_ | 24 | +5 Line of Sight, -6 Movement Points, +4 Defence, +3 Ambush, -1 Influence |
+
+<details>
+<summary>What the game says at each level</summary>
+
+**Prudent Commander** — Known for his cautiousness and slow marches while in campaign, this man prefers a war of maneuver and attrition against his enemies, rather than risky pitched battles.
+
+**Cautious Commander** — This man has learned that the best battles are the ones won before they even begin. He prefers to scout, plan, and wait until the perfect opportunity arises.
+
+**Very Cautious Commander** — This general knows that patience is the greatest virtue in battle, and that rushing in only benefits the enemy, so he’d rather scout, plan and wait until they make the first mistake.
+
+**Extremely Cautious Commander** — This general avoids unnecessary engagements, planning every move to the last detail. Why fight a battle when you can simply wait out the enemy’s supplies?
+
+**Overly Cautious Commander** — This general has gained a reputation for almost never making a move unless victory is absolutely certain, which tends to work but frustrates many who prefer to bring the war to the enemy.
+
+
+</details>
+
+<details>
+<summary>How it is gained — 26 triggers, pre battle withdrawal, after a battle, at the end of the character's turn, on coming of age</summary>
+
+| When | Points | Chance | Conditions |
+|---|---|---:|---|
+| pre battle withdrawal | +1 | 1% | `IsGeneral and I_WithdrawsBeforeBattle and BattleOdds > 0.8 and BattleOdds < 3` |
+| pre battle withdrawal | +1 | 1% | `IsGeneral and I_WithdrawsBeforeBattle and BattleOdds > 2` |
+| after a battle | +1 | 5% | `IsGeneral and PercentageOfArmyKilled > 40 and not WonBattle` |
+| after a battle | +1 | 2% | `IsGeneral and PercentageOfArmyKilled > 40 and Trait Survivor < 3 and Trait Selflessness > 2 and GeneralFoughtInCombat and CharacterIsLocal` |
+| at the end of the character's turn | +1 | 1% | `not EndedInSettlement and RemainingMPPercentage = 100 and Trait Bad_Scout < 3 and Trait NaturalEnergy < 4 and RandomPercent < 10` |
+| after a battle | +1 | 35% | `WasAttacker and WonBattle and I_ConflictType SuccessfulAmbush` |
+| on coming of age | +2 | 6% | always |
+| at the end of the character's turn | +1 | 1% | `not EndedInSettlement and RemainingMPPercentage > 80 and InBarbarianLands and RandomPercent < 10 and Trait NaturalIntelligence > 3` |
+| at the end of the character's turn | +1 | 1% | `not EndedInSettlement and InBarbarianLands and RandomPercent < 10 and Trait NaturalIntelligence > 2 and Trait Resourceful < 3 and Trait BadAdministrator < 1 and Trait BadCommander < 1 and Trait BadDisciplinarian < 1` |
+| at the end of the character's turn | +1 | 1% | `EndedInEnemyZOC and CharacterIsLocal` |
+| battle general routed | +1 | 10% | `IsGeneral and CharacterIsLocal` |
+| after a battle | +1 | 1% | `not GeneralFoughtInCombat and CharacterIsLocal and Trait Brave < 2` |
+| pre battle withdrawal | +1 | 1% | `WasAttacker` |
+| at the end of the character's turn | +1 | 1% | `Trait NaturalEnergy < 4 and RandomPercent < 10` |
+| at the end of the character's turn | +1 | 1% | `Trait Slothful >= 1 and Trait NaturalEnergy < 4` |
+| at the end of the character's turn | +1 | 1% | `Trait Stoic >= 1` |
+| at the end of the character's turn | +1 | 1% | `Trait NaturalEnergy < 4 and RandomPercent < 5 and RemainingMPPercentage = 100` |
+| at the end of the character's turn | +1 | 1% | `Trait Disciplinarian > 2 and Trait BadGeneral < 3 and RandomPercent < 10` |
+| at the end of the character's turn | +1 | 3% | `FactionType carthage and Trait Cautious_Commander < 5 and Trait PoliticalSupport < 5` |
+| after a battle | +1 | 10% | `Trait Over_Confidence > 0 and not WonBattle and CharacterIsLocal` |
+| at the start of the character's turn | +1 | 1% | `IsGeneral and Trait GeneralExperience < 3 and Attribute Command < 4 and RandomPercent < 10 and Trait Cautious_Commander < 1 and Trait Hasty_Commander < 1 and Trait Over_Confidence < 1 and InEnemyLands and CharacterIsLoca…` |
+| at the start of the character's turn | +1 | 1% | `Trait AnxiousGeneral > 0 and Trait GeneralExperience < 3 and Attribute Command < 4 and RandomPercent < 10 and Trait Cautious_Commander < 1 and Trait Hasty_Commander < 1 and Trait Over_Confidence < 1 and InEnemyLands and …` |
+| at the start of the character's turn | +1 | 1% | `Trait Scout > 1 and Trait GeneralExperience < 4 and Attribute Command < 4 and RandomPercent < 10 and Trait Cautious_Commander < 1 and Trait Hasty_Commander < 1 and Trait Over_Confidence < 1 and InEnemyLands and Character…` |
+| at the start of the character's turn | +1 | 1% | `Trait Cautious_Commander > 1 and Trait GeneralExperience < 3 and Attribute Command < 4 and RandomPercent < 10 and Trait Cautious_Commander < 1 and Trait Hasty_Commander < 1 and Trait Over_Confidence < 1 and InEnemyLands …` |
+| at the start of the character's turn | +1 | 1% | `Trait IndecisiveAttacker > 1 and Trait GoodRiskyAttacker < 2 and Trait Over_Confidence < 2 and Trait Over_Enthusiastic < 1 and Trait Hasty_Commander < 1 and RandomPercent < 10 and Trait Cautious_Commander < 5 and InEnemy…` |
+| at the start of the character's turn | +1 | 1% | `Trait Coward > 1 and Trait GoodRiskyAttacker < 2 and Trait Over_Confidence < 2 and Trait Over_Enthusiastic < 1 and Trait Hasty_Commander < 1 and RandomPercent < 10 and Trait Cautious_Commander < 5 and InEnemyLands` |
+
+</details>
+
+---
+
+### Prudent Despoiler
+
+Appears on family members — generals, governors, leaders.
+
+**Effects:** +1 Management, +10 Looting
+
+> Although he took the biggest share of the spoils of war for himself, his soldiers saw it as a just reward for his conduct of the military campaign. For the sake of public good, the spoils taken after battle were discreetly taken away and sold, enriching both his personal estate and the state's coffers.
+
+<details>
+<summary>How it is gained — 2 triggers, at the end of the character's turn, after a battle (1 remove points)</summary>
+
+| When | Points | Chance | Conditions |
+|---|---|---:|---|
+| at the end of the character's turn | loses1 | 100% | `Trait SpoilsManager > 0` |
+| after a battle | +1 | 100% | `WonBattle and Trait SpoilsManager < 1 and Trait SpoilsScrooge < 1 and Trait SpoilsPopular < 1 and Trait SpoilsPopulist < 1 and Trait SpoilsChampion < 1 and Trait SpoilsPatriot < 1 and Trait SpoilsIncompetent < 1 and Trai…` |
+
+</details>
+
+---
+
+### Ptolemaic
+
+Appears on family members — generals, governors, leaders · sons inherit it 1% of the time · never on 9 of the cultures.
+
+**Effects:** +1 Influence, +1 Fertility
+
+> This man is a direct descendant from Ptolemy I Soter, one of the generals of Alexander the Great. His lineage grants him privileges and influence over others.
+
+<details>
+<summary>Cultures that never receive it (9)</summary>
+
+[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) · [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) · [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman)
+
+</details>
+
+<details>
+<summary>How it is gained — 1 trigger, on coming of age</summary>
+
+| When | Points | Chance | Conditions |
+|---|---|---:|---|
+| on coming of age | +1 | 100% | `FatherTrait Ptolemaic > 0` |
+
+</details>
+
+---
+
+### Ptolemy of the Lysimachid Dynasty
+
+Appears on family members — generals, governors, leaders.
+
+**Effects:** +1 Influence · grants the epithet _the Son_
+
+> This man is Ptolemy, the Son, of the Lysimachid Dynasty. His bloodline ensures he’s treated with respect, whether or not he deserves it.
+
+_No trigger in the file grants this trait. It comes from the campaign script, from birth, or from inheritance — the trait file itself does not say which._
+
+---
+
+### Public Mourning in Carthage
+
+Appears on family members — generals, governors, leaders.
+
+**Effects:** -1 Troop Morale
+
+> Following the recent loss of a great number of Carthaginian citizens in battle, the city of Carthage has declared a period of public mourning to honour their memory. Now, the city walls are draped with black fabrics, a reminder of the lives lost. Citizens walk around in silence, and the marketplace feels quieter than ever. Those brave enough to laugh in public find themselves silenced by the stares of fellow citizens paying their respects.
+
+<details>
+<summary>How it is gained — 2 triggers, at the end of the character's turn, after a battle (1 remove points)</summary>
+
+| When | Points | Chance | Conditions |
+|---|---|---:|---|
+| at the end of the character's turn | loses1 | 100% | `FactionType carthage and Trait Mourning_Carthage > 0` |
+| after a battle | +1 | 100% | `FactionType carthage and IsGeneral and not WonBattle and PercentageOfArmyKilled > 30 and Trait Mourning_Carthage < 1` |
+
+</details>
+
+---
+
+### Public Romantic Life
+
+Appears on family members — generals, governors, leaders · pulls against [Firm Personal Morality](/Tarnholm/ris-wiki/wiki/traits-f#firm-personal-morality), [Trustworthy](/Tarnholm/ris-wiki/wiki/traits-t#trustworthy), [Scandalous Romantic](/Tarnholm/ris-wiki/wiki/traits-s#scandalous-romantic) · at most **1** character may hold it.
+
+**Effects:** -1 Influence, -1 Unrest
+
+> Whether it's passionate verses to foreign queens or intimate messages to senators' wives, this man's romantic life has become the talk of the city.
+
+<details>
+<summary>How it is gained — 1 trigger, ending a turn in a settlement</summary>
+
+| When | Points | Chance | Conditions |
+|---|---|---:|---|
+| ending a turn in a settlement | +1 | 1% | `Trait NaturalCharisma > 3 and Trait NaturalIntelligence < 5 and Trait NaturalEnergy > 2 and Trait Handsome > 1 and Trait Scandalous_Romantic < 1 and Trait Upright < 1 and Trait Girls > 1 and Trait Roman_Scandal < 1 and (…` |
+
+</details>
+
+---
+
+### Publicani - Minority Share Tax Farmer
+
+Appears on family members — generals, governors, leaders · **3** levels · pulls against [Lawyer](/Tarnholm/ris-wiki/wiki/traits-l#lawyer) · cannot fall back below level 4 · never on 21 of the cultures.
+
+| Level | At points | Effects |
+|---|---:|---|
+| **Publicani - Minority Share Tax Farmer** | 1 | +8 Tax Collection |
+| **Publicani - Medium Share Tax Farmer** | 8 | +12 Tax Collection |
+| **Publicani - Majority Share Tax Farmer** | 20 | +16 Tax Collection |
+
+<details>
+<summary>What the game says at each level</summary>
+
+**Publicani - Minority Share Tax Farmer** — Being a member of the Equestrian Order gives this man the right to collect taxes for the Roman state. The expense of buying a license for this has driven him to buy a minority stake in a societas (company). Although small, it will no doubt be very lucrative. Perhaps too soon for magisterial ambitions. Publicani are known primarily for their role as state contracted tax collectors. However, although this ended up being their primary function they often supply the army and supervise public building projects.
+
+**Publicani - Medium Share Tax Farmer** — This man has been able to acquire a larger share of the societas, meaning more revenue. With the increased wealth he may be able to run for a magisterial office.
+
+**Publicani - Majority Share Tax Farmer** — Owning a very large share of the societas he is involved in, has amassed great wealth for this man. Although generally reviled by the majority of the population, he can easily afford to run for office and forge a path into the Senate.
+
+
+</details>
+
+<details>
+<summary>Cultures that never receive it (21)</summary>
+
+[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) · [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) · [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) · [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) · [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) · [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) · [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian) · [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) · [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) · [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian) · [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic) · [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) · [Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian) · [Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian)
+
+</details>
+
+<details>
+<summary>How it is gained — 11 triggers, at the end of the character's turn, on coming of age, when offered for marriage, ending a turn in a settlement</summary>
+
+| When | Points | Chance | Conditions |
+|---|---|---:|---|
+| at the end of the character's turn | +1 | 10% | `CultureType roman and Trait Equestrian = 1 and Trait Publicani = 0 and Trait Jurist = 0` |
+| at the end of the character's turn | +1 | 3% | `CultureType roman and Trait Equestrian = 1 and Trait Publicani = 0 and Trait Jurist = 0` |
+| at the end of the character's turn | +1 | 3% | `CultureType roman and Trait Equestrian = 1 and Trait Publicani = 0 and Trait Jurist = 0` |
+| at the end of the character's turn | +1 | 5% | `CultureType roman and Trait Equestrian = 1 and Trait Publicani = 0 and Trait Jurist = 0` |
+| on coming of age | +1 | 100% | `CultureType roman and Trait Equestrian > 0 and Trait Jurist < 1` |
+| when offered for marriage | +1 | 100% | `CultureType roman and Trait Equestrian = 1 and Trait Jurist = 0` |
+| ending a turn in a settlement | +1 | 15% | `Trait Publicani > 0 and SettlementBuildingExists >= river_port1` |
+| ending a turn in a settlement | +1 | 10% | `Trait Publicani > 0 and SettlementBuildingExists >= port` |
+| ending a turn in a settlement | +1 | 10% | `Trait Publicani > 0 and SettlementBuildingExists >= basin_irrigation` |
+| ending a turn in a settlement | +1 | 15% | `Trait Publicani > 0 and SettlementBuildingExists = roads` |
+| ending a turn in a settlement | +1 | 15% | `Trait Publicani > 0 and SettlementBuildingExists >= contour_furrows` |
+
+</details>
+
+---
+
+### Publicly Loyal
+
+Appears on family members — generals, governors, leaders · **4** levels · pulls against [Apparently Loyal](/Tarnholm/ris-wiki/wiki/traits-a#apparently-loyal) · cannot fall back below level 4.
+
+| Level | At points | Effects |
+|---|---:|---|
+| **Publicly Loyal** | 1 | +10 Bribe Resistance |
+| **Proven Loyalties** | 2 | +20 Bribe Resistance |
+| **Loyal** | 5 | +30 Bribe Resistance |
+| **Fanatically Loyal** | 8 | +40 Bribe Resistance |
+
+<details>
+<summary>What the game says at each level</summary>
+
+**Publicly Loyal** — This man's loyalty is quietly admired, mostly by others.
+
+**Proven Loyalties** — There are no real doubts as to this man's loyalties.
+
+**Loyal** — This man instinctively understands the concept of loyalty.
+
+**Fanatically Loyal** — This man's watchword is loyalty.
+
+
+</details>
+
+_No trigger in the file grants this trait. It comes from the campaign script, from birth, or from inheritance — the trait file itself does not say which._
+
+---
+
+### Punisher Judge
+
+Appears on family members — generals, governors, leaders · **3** levels · pulls against [Lenient Judge](/Tarnholm/ris-wiki/wiki/traits-l#lenient-judge), [Impartial Judge](/Tarnholm/ris-wiki/wiki/traits-i#impartial-judge) · cannot fall back below level 1.
+
+| Level | At points | Effects |
+|---|---:|---|
+| **Punisher Judge** | 2 | +1 Unrest, +2 Law |
+| **Severe** | 3 | +2 Unrest, +4 Law |
+| **Merciless Judge** | 7 | +3 Unrest, +6 Law |
+
+<details>
+<summary>What the game says at each level</summary>
+
+**Punisher Judge** — In this man's opinion true justice is about proper punishment of all the guilty.
+
+**Severe** — Justice and mercy are mutually exclusive in this man's eyes, regardless of the facts. Before stepping into his court, people have started making sacrifices in the temples not to appease the gods, but so that the gods may appease this man.
+
+**Merciless Judge** — Anyone hoping for leniency from this man would have better luck pleading their case to a rock. In fact, the only people happy to see him are the executioners, who he keeps in regular work.
+
+
+</details>
+
+Retinue whose arrival is tied to this trait: [Erasistratus](/Tarnholm/ris-wiki/wiki/ancillaries-e#erasistratus), [Pet Lion](/Tarnholm/ris-wiki/wiki/ancillaries-p#pet-lion), [Zurvanist Priest](/Tarnholm/ris-wiki/wiki/ancillaries-z#zurvanist-priest).
+
+<details>
+<summary>How it is gained — 16 triggers, ending a turn in a settlement, on coming of age, when the governed city riots, when the governed city rebels</summary>
+
+| When | Points | Chance | Conditions |
+|---|---|---:|---|
+| ending a turn in a settlement | +1 | 2% | `RemainingMPPercentage = 100 and SettlementBuildingExists >= magistrate_court and Trait Selflessness < 3 and Trait Temperament < 3` |
+| ending a turn in a settlement | +1 | 2% | `RemainingMPPercentage = 100 and SettlementBuildingExists >= magistrate_court and Trait Selflessness < 5 and Trait Temperament > 3` |
+| on coming of age | +1 | 5% | `Trait Temperament < 2` |
+| on coming of age | +1 | 2% | `Trait Temperament < 4` |
+| on coming of age | +1 | 3% | `Trait Selflessness < 2` |
+| on coming of age | +1 | 3% | `Trait Selflessness < 4` |
+| on coming of age | +1 | 3% | `Trait Selflessness < 4` |
+| on coming of age | +1 | 4% | `CultureType egyptian` |
+| when the governed city riots | +1 | 2% | `CultureType roman` |
+| when the governed city rebels | +1 | 5% | `CultureType roman` |
+| when the governed city riots | +1 | 5% | `not CultureType roman` |
+| when the governed city rebels | +1 | 2% | `not CultureType roman` |
+| ending a turn in a settlement | +1 | 1% | `CharacterIsLocal and SettlementOrderLevel law <= 4 and RandomPercent < 11` |
+| enslave population | +1 | 6% | always |
+| at the end of the character's turn | +1 | 1% | `Trait Prim >= 1` |
+| at the end of the character's turn | +1 | 1% | `Trait Selflessness < 4 and RandomPercent < 10` |
+
+</details>
+
+---
+
+### Punisher of Capua
+
+Appears on family members — generals, governors, leaders.
+
+**Effects:** +1 Influence, +10 Looting
+
+> Capua made its choice when it opened its gates to our enemies, and now it paid the price. Its ruling class has been executed, its citizens enslaved, its land stripped and handed to Roman colonists. Rome does not forget betrayal, and it does not forgive it. Let every allied city remember what happened here.
+
+<details>
+<summary>How it is gained — 2 triggers, exterminate population, enslave population</summary>
+
+| When | Points | Chance | Conditions |
+|---|---|---:|---|
+| exterminate population | +1 | 100% | `SettlementName Capua and Trait Capua_Destroyer < 1 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
+| enslave population | +1 | 100% | `SettlementName Capua and Trait Capua_Destroyer < 1 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
+
+</details>
+
+---
+
+### Puno-Bruttian
+
+Appears on every character, agents included · pulls against [Carthaginian Aristocrat](/Tarnholm/ris-wiki/wiki/traits-c#carthaginian-aristocrat), [Carthaginian Citizen](/Tarnholm/ris-wiki/wiki/traits-c#carthaginian-citizen), [Puno-Numidian](/Tarnholm/ris-wiki/wiki/traits-p#puno-numidian), [Cannanite](/Tarnholm/ris-wiki/wiki/traits-c#cannanite), [Puno-Iberian](/Tarnholm/ris-wiki/wiki/traits-p#puno-iberian), [Puno-Nuraghic](/Tarnholm/ris-wiki/wiki/traits-p#puno-nuraghic), [Puno-Libyan](/Tarnholm/ris-wiki/wiki/traits-p#puno-libyan), ['Amm Gades](/Tarnholm/ris-wiki/wiki/traits-a#amm-gades), ['Amm Iboshim](/Tarnholm/ris-wiki/wiki/traits-a#amm-iboshim), [Liby-Phoenician](/Tarnholm/ris-wiki/wiki/traits-l#liby-phoenician), [Puno-Campanian](/Tarnholm/ris-wiki/wiki/traits-p#puno-campanian), [Puno-Rasenna](/Tarnholm/ris-wiki/wiki/traits-p#puno-rasenna).
+
+**Effects:** no stat effects
+
+> This man is the rare child of a Carthaginian citizen and one of the wealthy or reputable families of Bruttians under their command, brought into the Carthaginian side. Carthaginian culture is an important component of its ruling society and aristocracy, though such is not the case in some of their conquered territories.
+
+<details>
+<summary>How it is gained — 2 triggers, agent created</summary>
+
+| When | Points | Chance | Conditions |
+|---|---|---:|---|
+| agent created | +1 | 100% | `AgentType = diplomat and FactionType carthage and Trait Puno_Bruttian < 1 and SettlementName Petelia` |
+| agent created | +1 | 100% | `AgentType = diplomat and FactionType carthage and Trait Puno_Bruttian < 1 and SettlementName Rhegium` |
+
+</details>
+
+---
+
+### Puno-Campanian
+
+Appears on every character, agents included · pulls against [Carthaginian Aristocrat](/Tarnholm/ris-wiki/wiki/traits-c#carthaginian-aristocrat), [Carthaginian Citizen](/Tarnholm/ris-wiki/wiki/traits-c#carthaginian-citizen), [Puno-Numidian](/Tarnholm/ris-wiki/wiki/traits-p#puno-numidian), [Cannanite](/Tarnholm/ris-wiki/wiki/traits-c#cannanite), [Puno-Iberian](/Tarnholm/ris-wiki/wiki/traits-p#puno-iberian), [Puno-Nuraghic](/Tarnholm/ris-wiki/wiki/traits-p#puno-nuraghic), [Puno-Libyan](/Tarnholm/ris-wiki/wiki/traits-p#puno-libyan), ['Amm Gades](/Tarnholm/ris-wiki/wiki/traits-a#amm-gades), ['Amm Iboshim](/Tarnholm/ris-wiki/wiki/traits-a#amm-iboshim), [Liby-Phoenician](/Tarnholm/ris-wiki/wiki/traits-l#liby-phoenician), [Puno-Rasenna](/Tarnholm/ris-wiki/wiki/traits-p#puno-rasenna), [Puno-Bruttian](/Tarnholm/ris-wiki/wiki/traits-p#puno-bruttian).
+
+**Effects:** no stat effects
+
+> This man is the rare child of a Carthaginian citizen and one of the wealthy or reputable families of Campanian equestrians under their command, brought into the Carthaginian side. Carthaginian culture is an important component of its ruling society and aristocracy, though such is not the case in some of their conquered territories.
+
+<details>
+<summary>How it is gained — 2 triggers, agent created</summary>
+
+| When | Points | Chance | Conditions |
+|---|---|---:|---|
+| agent created | +1 | 100% | `AgentType = diplomat and FactionType carthage and Trait Puno_Campanian < 1 and SettlementName Capua` |
+| agent created | +1 | 100% | `AgentType = diplomat and FactionType carthage and Trait Puno_Campanian < 1 and SettlementName Neapolis` |
+
+</details>
+
+---
+
+### Puno-Hellene
+
+Appears on every character, agents included · pulls against [Carthaginian Aristocrat](/Tarnholm/ris-wiki/wiki/traits-c#carthaginian-aristocrat), [Carthaginian Citizen](/Tarnholm/ris-wiki/wiki/traits-c#carthaginian-citizen), [Puno-Numidian](/Tarnholm/ris-wiki/wiki/traits-p#puno-numidian), [Cannanite](/Tarnholm/ris-wiki/wiki/traits-c#cannanite), [Puno-Nuraghic](/Tarnholm/ris-wiki/wiki/traits-p#puno-nuraghic), [Puno-Libyan](/Tarnholm/ris-wiki/wiki/traits-p#puno-libyan), [Puno-Sikel](/Tarnholm/ris-wiki/wiki/traits-p#puno-sikel), ['Amm Gades](/Tarnholm/ris-wiki/wiki/traits-a#amm-gades), ['Amm Iboshim](/Tarnholm/ris-wiki/wiki/traits-a#amm-iboshim), [Liby-Phoenician](/Tarnholm/ris-wiki/wiki/traits-l#liby-phoenician), [Puno-Rasenna](/Tarnholm/ris-wiki/wiki/traits-p#puno-rasenna), [Puno-Campanian](/Tarnholm/ris-wiki/wiki/traits-p#puno-campanian), [Puno-Bruttian](/Tarnholm/ris-wiki/wiki/traits-p#puno-bruttian) · sons inherit it 1% of the time · never on 17 of the cultures.
+
+**Effects:** no stat effects
+
+> This man is the child of a union between a Carthaginian and a Hellenic inhabitant of their empire, perhaps a merchant or a mercenary attracted by the promise of riches in Carthage. Speaking both Punic and Greek, he’s just as comfortable bartering in the Hellenic markets as he is on the Carthaginian one, though he remains forever the “foreigner” in both worlds.
+
+<details>
+<summary>Cultures that never receive it (17)</summary>
+
+[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) · [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) · [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) · [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) · [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) · [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) · [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian) · [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) · [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) · [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) · [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian)
+
+</details>
+
+<details>
+<summary>How it is gained — 5 triggers, agent created</summary>
+
+| When | Points | Chance | Conditions |
+|---|---|---:|---|
+| agent created | +1 | 30% | `AgentType = diplomat and FactionType carthage and Trait Punic_Hellene < 1 and Trait Puno_Sikel < 1 and Trait Carthaginian_Citizens < 1 and Trait Punic_Citizen < 1 and SettlementName Lilybaion` |
+| agent created | +1 | 100% | `AgentType = diplomat and FactionType carthage and Trait Punic_Hellene < 1 and Trait Puno_Sikel < 1 and Trait Carthaginian_Citizens < 1 and Trait Punic_Citizen < 1 and SettlementName Panormos` |
+| agent created | +1 | 100% | `AgentType = diplomat and FactionType carthage and Trait Puno_Bruttian < 1 and Trait Puno_Campanian < 1 and Trait Punic_Hellene < 1 and SettlementName Tarentum` |
+| agent created | +1 | 20% | `AgentType = spy and FactionType carthage and Trait Punic_Hellene < 1 and Trait Carthaginian_Citizens < 1 and Trait Punic_Citizen < 1 and Trait Previous_Slave < 1 and SettlementName Carthage` |
+| agent created | +1 | 20% | `AgentType = assassin and FactionType carthage and Trait Punic_Hellene < 1 and Trait CarthDetermined < 1 and Trait Carthaginian_Citizens < 1 and Trait Punic_Citizen < 1 and Trait Previous_Slave < 1 and SettlementName Cart…` |
+
+</details>
+
+---
+
+### Puno-Iberian
+
+Appears on every character, agents included · pulls against [Carthaginian Aristocrat](/Tarnholm/ris-wiki/wiki/traits-c#carthaginian-aristocrat), [Carthaginian Citizen](/Tarnholm/ris-wiki/wiki/traits-c#carthaginian-citizen), [Puno-Numidian](/Tarnholm/ris-wiki/wiki/traits-p#puno-numidian), [Cannanite](/Tarnholm/ris-wiki/wiki/traits-c#cannanite), [Puno-Nuraghic](/Tarnholm/ris-wiki/wiki/traits-p#puno-nuraghic), [Puno-Libyan](/Tarnholm/ris-wiki/wiki/traits-p#puno-libyan), [Puno-Sikel](/Tarnholm/ris-wiki/wiki/traits-p#puno-sikel), ['Amm Gades](/Tarnholm/ris-wiki/wiki/traits-a#amm-gades), ['Amm Iboshim](/Tarnholm/ris-wiki/wiki/traits-a#amm-iboshim), [Liby-Phoenician](/Tarnholm/ris-wiki/wiki/traits-l#liby-phoenician), [Puno-Rasenna](/Tarnholm/ris-wiki/wiki/traits-p#puno-rasenna), [Puno-Campanian](/Tarnholm/ris-wiki/wiki/traits-p#puno-campanian), [Puno-Bruttian](/Tarnholm/ris-wiki/wiki/traits-p#puno-bruttian).
+
+**Effects:** no stat effects
+
+> Among the earliest trade partners of Carthage, the Iberians helped lay the foundation for Carthage’s profitable western routes. This man is descended from Iberian traders and warriors who maintained strong ties with Carthage, securing an honoured place within the Carthaginian world.
+
+<details>
+<summary>How it is gained — 6 triggers, agent created</summary>
+
+| When | Points | Chance | Conditions |
+|---|---|---:|---|
+| agent created | +1 | 100% | `AgentType = spy and FactionType carthage and Trait Liby_Phoenician < 1 and Trait Puno_Iberian < 1 and Trait Punic_Citizen < 1 and SettlementName Ilipa` |
+| agent created | +1 | 100% | `AgentType = assassin and FactionType carthage and Trait Liby_Phoenician < 1 and Trait Punic_Citizen < 1 and Trait CarthDetermined < 1 and SettlementName Ilipa` |
+| agent created | +1 | 100% | `AgentType = spy and FactionType carthage and Trait Liby_Phoenician < 1 and Trait Puno_Iberian < 1 and Trait Punic_Citizen < 1 and SettlementName Arse` |
+| agent created | +1 | 100% | `AgentType = assassin and FactionType carthage and Trait Liby_Phoenician < 1 and Trait Punic_Citizen < 1 and Trait CarthDetermined < 1 and SettlementName Arse` |
+| agent created | +1 | 100% | `AgentType = spy and FactionType carthage and Trait Liby_Phoenician < 1 and Trait Puno_Iberian < 1 and Trait Punic_Citizen < 1 and SettlementName Mastia` |
+| agent created | +1 | 100% | `AgentType = assassin and FactionType carthage and Trait Liby_Phoenician < 1 and Trait Punic_Citizen < 1 and Trait CarthDetermined < 1 and SettlementName Mastia` |
+
+</details>
+
+---
+
+### Puno-Libyan
+
+Appears on every character, agents included · pulls against [Carthaginian Aristocrat](/Tarnholm/ris-wiki/wiki/traits-c#carthaginian-aristocrat), [Carthaginian Citizen](/Tarnholm/ris-wiki/wiki/traits-c#carthaginian-citizen), [Puno-Numidian](/Tarnholm/ris-wiki/wiki/traits-p#puno-numidian), [Cannanite](/Tarnholm/ris-wiki/wiki/traits-c#cannanite), [Puno-Iberian](/Tarnholm/ris-wiki/wiki/traits-p#puno-iberian), [Puno-Nuraghic](/Tarnholm/ris-wiki/wiki/traits-p#puno-nuraghic), [Puno-Sikel](/Tarnholm/ris-wiki/wiki/traits-p#puno-sikel), ['Amm Gades](/Tarnholm/ris-wiki/wiki/traits-a#amm-gades), ['Amm Iboshim](/Tarnholm/ris-wiki/wiki/traits-a#amm-iboshim), [Liby-Phoenician](/Tarnholm/ris-wiki/wiki/traits-l#liby-phoenician), [Puno-Rasenna](/Tarnholm/ris-wiki/wiki/traits-p#puno-rasenna), [Puno-Campanian](/Tarnholm/ris-wiki/wiki/traits-p#puno-campanian), [Puno-Bruttian](/Tarnholm/ris-wiki/wiki/traits-p#puno-bruttian).
+
+**Effects:** no stat effects
+
+> The child of a Carthaginian citizen and a Libyan noblewoman, this man is familiar with both the formalities of Carthaginian politics and the subtleties of the Libyan tribes. Though he may look at home in silk robes, he’s got the skills of his Libyan kin, a trait that often takes his more urbane Punic peers by surprise.
+
+<details>
+<summary>How it is gained — 1 trigger, agent created</summary>
+
+| When | Points | Chance | Conditions |
+|---|---|---:|---|
+| agent created | +1 | 100% | `AgentType = diplomat and FactionType carthage and Trait Liby_Phoenician < 1 and Trait Puno_Libyan < 1 and Trait Carthaginian_Citizens < 1 and Trait Punic_Citizen < 1 and SettlementName Hadrumetum` |
+
+</details>
+
+---
+
+### Puno-Numidian
+
+Appears on every character, agents included · pulls against [Carthaginian Aristocrat](/Tarnholm/ris-wiki/wiki/traits-c#carthaginian-aristocrat), [Carthaginian Citizen](/Tarnholm/ris-wiki/wiki/traits-c#carthaginian-citizen), [Puno-Hellene](/Tarnholm/ris-wiki/wiki/traits-p#puno-hellene), [Cannanite](/Tarnholm/ris-wiki/wiki/traits-c#cannanite), [Puno-Rasenna](/Tarnholm/ris-wiki/wiki/traits-p#puno-rasenna), [Puno-Campanian](/Tarnholm/ris-wiki/wiki/traits-p#puno-campanian), [Puno-Bruttian](/Tarnholm/ris-wiki/wiki/traits-p#puno-bruttian) · sons inherit it 1% of the time · never on 17 of the cultures.
+
+**Effects:** -2 Influence, +1 Command, +1 Cavalry Command, -1 Management
+
+> This man is the fruit of a union between the most influential pro-Punic Numidian families and the Carthaginian aristocracy. His knowledge of Numidian traditions will be invaluable when calling upon their help. Educated in Carthage, he stands poised for a high-ranking position in Carthage’s political arena. In war, these individuals are known for their skill as cavalry commanders.
+
+<details>
+<summary>Cultures that never receive it (17)</summary>
+
+[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) · [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) · [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) · [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) · [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) · [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) · [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian) · [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) · [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) · [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) · [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian)
+
+</details>
+
+_No trigger in the file grants this trait. It comes from the campaign script, from birth, or from inheritance — the trait file itself does not say which._
+
+---
+
+### Puno-Nuraghic
+
+Appears on every character, agents included · pulls against [Carthaginian Aristocrat](/Tarnholm/ris-wiki/wiki/traits-c#carthaginian-aristocrat), [Carthaginian Citizen](/Tarnholm/ris-wiki/wiki/traits-c#carthaginian-citizen), [Puno-Numidian](/Tarnholm/ris-wiki/wiki/traits-p#puno-numidian), [Cannanite](/Tarnholm/ris-wiki/wiki/traits-c#cannanite), [Puno-Iberian](/Tarnholm/ris-wiki/wiki/traits-p#puno-iberian), [Puno-Libyan](/Tarnholm/ris-wiki/wiki/traits-p#puno-libyan), [Puno-Sikel](/Tarnholm/ris-wiki/wiki/traits-p#puno-sikel), ['Amm Gades](/Tarnholm/ris-wiki/wiki/traits-a#amm-gades), ['Amm Iboshim](/Tarnholm/ris-wiki/wiki/traits-a#amm-iboshim), [Liby-Phoenician](/Tarnholm/ris-wiki/wiki/traits-l#liby-phoenician), [Puno-Rasenna](/Tarnholm/ris-wiki/wiki/traits-p#puno-rasenna), [Puno-Campanian](/Tarnholm/ris-wiki/wiki/traits-p#puno-campanian), [Puno-Bruttian](/Tarnholm/ris-wiki/wiki/traits-p#puno-bruttian).
+
+**Effects:** no stat effects
+
+> Though the chiefs of the Nuraghic towns and cities are not elevated to high positions in the Carthaginian administration, this man is the child of a rare union between Nuraghic chiefs and Carthaginian citizens. Raised, at least for a time, among the vast forests and hills of Sardinia, he is at home in rugged landscapes, and all too familiar with the methods of warfare. Although he holds Carthaginian beliefs, his roots make him more comfortable in the company of soldiers and scouts than among senators.
+
+<details>
+<summary>How it is gained — 1 trigger, agent created</summary>
+
+| When | Points | Chance | Conditions |
+|---|---|---:|---|
+| agent created | +1 | 30% | `AgentType = diplomat and FactionType carthage and Trait Liby_Phoenician < 1 and Trait Puno_Nuraghic < 1 and Trait Punic_Citizen < 1 and SettlementName Caralis` |
+
+</details>
+
+---
+
+### Puno-Rasenna
+
+Appears on every character, agents included · pulls against [Carthaginian Aristocrat](/Tarnholm/ris-wiki/wiki/traits-c#carthaginian-aristocrat), [Carthaginian Citizen](/Tarnholm/ris-wiki/wiki/traits-c#carthaginian-citizen), [Puno-Numidian](/Tarnholm/ris-wiki/wiki/traits-p#puno-numidian), [Cannanite](/Tarnholm/ris-wiki/wiki/traits-c#cannanite), [Puno-Iberian](/Tarnholm/ris-wiki/wiki/traits-p#puno-iberian), [Puno-Nuraghic](/Tarnholm/ris-wiki/wiki/traits-p#puno-nuraghic), [Puno-Libyan](/Tarnholm/ris-wiki/wiki/traits-p#puno-libyan), ['Amm Gades](/Tarnholm/ris-wiki/wiki/traits-a#amm-gades), ['Amm Iboshim](/Tarnholm/ris-wiki/wiki/traits-a#amm-iboshim), [Liby-Phoenician](/Tarnholm/ris-wiki/wiki/traits-l#liby-phoenician), [Puno-Campanian](/Tarnholm/ris-wiki/wiki/traits-p#puno-campanian), [Puno-Bruttian](/Tarnholm/ris-wiki/wiki/traits-p#puno-bruttian).
+
+**Effects:** no stat effects
+
+> In the ancient days of Carthaginian ascendancy, one of their closest allies and trading partners was the Italian Kingdom of Etruria, settled just North of their off and on Roman rivals. While the days of their kingdom are far in the past, a cultural memory of the relationship does exist, and wealthy members of Etrurian society are acceptable spouses for members of the new Carthaginian aristocracy arising on the peninsula.
+
+<details>
+<summary>How it is gained — 1 trigger, agent created</summary>
+
+| When | Points | Chance | Conditions |
+|---|---|---:|---|
+| agent created | +1 | 100% | `AgentType = diplomat and FactionType carthage and Trait Puno_Rasenna < 1 and SettlementName Arretium` |
+
+</details>
+
+---
+
+### Puno-Sikel
+
+Appears on every character, agents included · pulls against [Carthaginian Aristocrat](/Tarnholm/ris-wiki/wiki/traits-c#carthaginian-aristocrat), [Carthaginian Citizen](/Tarnholm/ris-wiki/wiki/traits-c#carthaginian-citizen), [Puno-Numidian](/Tarnholm/ris-wiki/wiki/traits-p#puno-numidian), [Cannanite](/Tarnholm/ris-wiki/wiki/traits-c#cannanite), [Puno-Iberian](/Tarnholm/ris-wiki/wiki/traits-p#puno-iberian), [Puno-Nuraghic](/Tarnholm/ris-wiki/wiki/traits-p#puno-nuraghic), [Puno-Libyan](/Tarnholm/ris-wiki/wiki/traits-p#puno-libyan), ['Amm Gades](/Tarnholm/ris-wiki/wiki/traits-a#amm-gades), ['Amm Iboshim](/Tarnholm/ris-wiki/wiki/traits-a#amm-iboshim), [Liby-Phoenician](/Tarnholm/ris-wiki/wiki/traits-l#liby-phoenician), [Puno-Rasenna](/Tarnholm/ris-wiki/wiki/traits-p#puno-rasenna), [Puno-Campanian](/Tarnholm/ris-wiki/wiki/traits-p#puno-campanian), [Puno-Bruttian](/Tarnholm/ris-wiki/wiki/traits-p#puno-bruttian).
+
+**Effects:** no stat effects
+
+> For hundreds of years, the Carthaginian people, merchants, senate, and armies have invested their energy and money in the great Sicilian Island, making its Western half, if nothing else, a stronghold of the Carthaginian cause. Despite a general atmosphere of tension and hostility with the Sicilian-Hellenes, many prominent Carthaginian citizens there occasionally might take a Sicilian-Greek for his wife.
+
+<details>
+<summary>How it is gained — 1 trigger, agent created</summary>
+
+| When | Points | Chance | Conditions |
+|---|---|---:|---|
+| agent created | +1 | 100% | `AgentType = diplomat and FactionType carthage and Trait Punic_Hellene < 1 and Trait Puno_Sikel < 1 and Trait Carthaginian_Citizens < 1 and Trait Punic_Citizen < 1 and SettlementName Lilybaion` |
+
+</details>
+
+---
+
+### Pylaimenian
+
+Appears on family members — generals, governors, leaders · sons inherit it 1% of the time · never on 9 of the cultures.
+
+**Effects:** +1 Influence, +1 Fertility
+
+> This man is a descendant of the proud king Pylaimenes of the Paphlagonian Eneti, who bravely fought under the walls of sacred Troy. Pylaimenes gave his life in honourable battle with Menelaos of Sparta, while his son Harpalion was killed by the wicked Cretan Meriones. These sacrifices have not been forgotten, and the royal house of Pylaimenes has ruled Paphlagonia until the present day, taking great pride in their past.
+
+<details>
+<summary>Cultures that never receive it (9)</summary>
+
+[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) · [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) · [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman)
+
+</details>
+
+_No trigger in the file grants this trait. It comes from the campaign script, from birth, or from inheritance — the trait file itself does not say which._
+
+---
+
+### Pythionikes
+
+Appears on family members — generals, governors, leaders · pulls against [Winter](/Tarnholm/ris-wiki/wiki/traits-w#winter) · at most **5** characters may hold it · never on 17 of the cultures.
+
+**Effects:** -1 Unrest, +1 Influence
+
+> Pythiois Nikesas!\nThis man has brought great honor and fame to himself and his people. It is not a common occurrence to stand before the crowds in Delphi and be crowned with the wreath of bay laurel, but he has done it, and won a great victory in the Pythionikes! The Pythian Games may be second only to the Olympics, but you’d never know it from the way he talks about his win.
+
+<details>
+<summary>Cultures that never receive it (17)</summary>
+
+[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) · [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) · [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) · [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) · [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) · [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) · [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian) · [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) · [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) · [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian)
+
+</details>
+
+<details>
+<summary>How it is gained — 1 trigger, ending a turn in a settlement</summary>
+
+| When | Points | Chance | Conditions |
+|---|---|---:|---|
+| ending a turn in a settlement | +1 | 20% | `Trait NaturalIntelligence > 2 and ( FactionType antigonid or FactionType seleucid or FactionType pergamon or FactionType bosporan or FactionType sparta or FactionType bithynia or FactionType ptolemaic or FactionType syra…` |
+
+</details>
+
+---
+
+### Pythionikes Statue
+
+Appears on family members — generals, governors, leaders · at most **15** characters may hold it · never on 17 of the cultures.
+
+**Effects:** +1 Influence
+
+> Having been victorious at the Pythian Games, this man’s valour and skill have been immortalized in a Parian marble statue in the Agora. For his efforts, he also has privileged seating at every theater and game.
+
+<details>
+<summary>Cultures that never receive it (17)</summary>
+
+[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) · [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian) · [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) · [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) · [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) · [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) · [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) · [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) · [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) · [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian) · [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian)
+
+</details>
+
+<details>
+<summary>How it is gained — 1 trigger, at the start of the character's turn</summary>
+
+| When | Points | Chance | Conditions |
+|---|---|---:|---|
+| at the start of the character's turn | +1 | 5% | `Trait Pythian_Winner > 0 and Trait Agora_Statue3 < 1` |
+
+</details>

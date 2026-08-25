@@ -1,0 +1,46 @@
+# Iaxartes
+
+[← all regions](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+
+**Its settlement is [Antiocheia-Skythia](/Tarnholm/ris-wiki/wiki/settlements-Antiocheia-Skythia)**, held at the campaign start by [Bactria](/Tarnholm/ris-wiki/wiki/factions-bactria) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)). That page has the town —
+its size, its population, what is built there and what it can raise. This one is the land.
+
+**People:** [Macedonian](/Tarnholm/ris-wiki/wiki/religions-macedonian) 60%, [Iranian](/Tarnholm/ris-wiki/wiki/religions-iranian) 30%, [Scythian](/Tarnholm/ris-wiki/wiki/religions-scythian) 10% · **Trade goods:** Grain ×2, Silk ×2, Silver ×2, Grapes ×2, Livestock
+
+## Trade goods
+
+| | Trade good | Amount |
+|:-:|---|---:|
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/grain.png" alt="" width="24"> | [**Grain**](/Tarnholm/ris-wiki/wiki/goods-grain) | 2 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/silk.png" alt="" width="24"> | [**Silk**](/Tarnholm/ris-wiki/wiki/goods-silk) | 2 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/silver.png" alt="" width="24"> | [**Silver**](/Tarnholm/ris-wiki/wiki/goods-silver) | 2 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/wine.png" alt="" width="24"> | [**Grapes**](/Tarnholm/ris-wiki/wiki/goods-wine) | 2 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/livestock.png" alt="" width="24"> | [**Livestock**](/Tarnholm/ris-wiki/wiki/goods-livestock) | 1 |
+
+See the [trade goods reference](/Tarnholm/ris-wiki/wiki/trade-goods) for what each is worth and what it unlocks.
+
+## Resources and character
+
+| | |
+|---|---|
+| People | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/macedonian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Macedonian](/Tarnholm/ris-wiki/wiki/religions-macedonian) 60%, <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/iranian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Iranian](/Tarnholm/ris-wiki/wiki/religions-iranian) 30%, <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/scythian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Scythian](/Tarnholm/ris-wiki/wiki/religions-scythian) 10% |
+| Fertility | [**8** / 14](/Tarnholm/ris-wiki/wiki/tags-fertility#farm-level-8) |
+| Terrain | [Mountain valley](/Tarnholm/ris-wiki/wiki/tags-terrain#mountain-valley) |
+| Climate | [Dry sub tropical](/Tarnholm/ris-wiki/wiki/tags-climate#dry-sub-tropical) |
+| Irrigation | [Irrigation river](/Tarnholm/ris-wiki/wiki/tags-irrigation#irrigation-river) |
+| Hazards and river trade | [Rivertrade](/Tarnholm/ris-wiki/wiki/tags-hazards-and-river-trade#rivertrade) |
+
+<details>
+<summary>Which recruitment zones and homelands this region counts as (2)</summary>
+
+These are the tags the building and recruitment files test on this region. Each one is a
+condition somewhere else — a unit that can only be raised in these provinces, a building level
+a homeland unlocks, a mineral the mines chain needs.
+
+| | |
+|---|---|
+| Recruitment zones | [Asian](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#asian), [Sogdian](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#sogdian) |
+| Geography and gating | Upper satrapies, Has mine deposits, Qty silver 2 |
+
+</details>
+

@@ -1,0 +1,62 @@
+# Mercenary Armenian Horse Archers
+
+[← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+
+<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_armenian_horse_archers_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_armenian_horse_archers.png" alt="Mercenary Armenian Horse Archers unit card" width="164" align="right"></a>
+
+> **Mercenary.** Hired from a regional pool, not recruited from a building. The mod already names it as one.
+
+**Class:** missile · **Category:** cavalry · **Men per unit:** 32
+
+## Stats
+
+| | | Rank in roster |
+|---|---:|---|
+| Attack | 9 | `█·········` 14% |
+| Charge bonus | 15 | `██████····` 64% |
+| Weapon | none | |
+| Armour | 1 | `█·········` 0% |
+| Defence skill | 13 | `█·········` 14% |
+| Shield | 0 | `█·········` 0% |
+| Morale | 8 | `██········` 19% |
+| Discipline | normal | |
+| Training | trained | |
+| Men per unit | 32 | `██········` 18% |
+| Recruitment cost | 2,379 dn | `███████···` 66% |
+| Upkeep per turn | 639 dn | `█████·····` 52% |
+| Turns to recruit | 2 |  |
+
+
+**In battle:** Can form Cantabrian circle · Very good stamina
+
+<details>
+<summary>The full attribute list, as the unit file writes it (5)</summary>
+
+`sea_faring`, `hide_forest`, `cantabrian_circle`, `mercenary_unit`, `very_hardy`
+
+The names above are the game's own wording for these flags. A flag the mod's text never
+puts into words is left as the file writes it rather than given a meaning it never states.
+
+</details>
+
+## Where to hire it
+
+Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
+offered by **2 pools** covering **15 regions**, at **4,316 dn** to hire and **1 experience**.
+
+At least one of those pools sells to **any faction** that has an army in range — no faction restriction.
+
+<details>
+<summary>The 15 regions where this unit appears in a mercenary pool</summary>
+
+[Akilisene](/Tarnholm/ris-wiki/wiki/regions-Akilisene) · [Ano Araxes](/Tarnholm/ris-wiki/wiki/regions-Ano_Araxes) · [Ano Euphrates](/Tarnholm/ris-wiki/wiki/regions-Ano_Euphrates) · [Basoropeda](/Tarnholm/ris-wiki/wiki/regions-Basoropeda) · [Boreia Lychnitis](/Tarnholm/ris-wiki/wiki/regions-Boreia_Lychnitis) · [Hesperos Sophene](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Sophene) · [Karanitis](/Tarnholm/ris-wiki/wiki/regions-Karanitis) · [Kato Kommagene](/Tarnholm/ris-wiki/wiki/regions-Kato_Kommagene) · [Kommagene](/Tarnholm/ris-wiki/wiki/regions-Kommagene) · [Lychnitis](/Tarnholm/ris-wiki/wiki/regions-Lychnitis) · [Megale Armenia](/Tarnholm/ris-wiki/wiki/regions-Megale_Armenia) · [Mikra Armenia](/Tarnholm/ris-wiki/wiki/regions-Mikra_Armenia) · [Sakasene](/Tarnholm/ris-wiki/wiki/regions-Sakasene) · [Sophene](/Tarnholm/ris-wiki/wiki/regions-Sophene) · [Taronitis](/Tarnholm/ris-wiki/wiki/regions-Taronitis)
+
+</details>
+
+> The **Recruitment cost** in the stats table above is the EDU figure the engine uses for
+> building-recruited units. What you actually pay for this unit is the pool price above.
+
+## Description
+
+The Horse archer had a very wide and varied reign. Deadly with a bow and highly mobile, horse archers are thorns in the side of any opponent. The first were the Scythians, who, at the invitation of the Assyrians wrought havoc on all they met. This, in turn aided many of the Assyrian neighbours to join forces and destroy them utterly. Then the Neo-Babylonian empire rose along with the Median one to the North. Persians (dwelling in present day S. Iran to N. Iran) took power and they, in turn, under Cyrus annihilated the Neo-Babylonian empire. Horse archer armies have found considerable success throughout the ages. The combination of speed, range and mobility make these troops difficult to deal with, even for the most skilled of generals.
+

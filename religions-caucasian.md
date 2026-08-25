@@ -1,0 +1,151 @@
+# <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/caucasian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> Caucasian
+
+[← all beliefs](/Tarnholm/ris-wiki/wiki/religions) · [all cultures](/Tarnholm/ris-wiki/wiki/cultures) · [all regions](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+
+Internal token `caucasian`, in the Caucasian group. **35** of 1,311 regions · named as a people in **35** · **0** factions default to it
+
+<details>
+<summary>Where these answers come from</summary>
+
+descr_beliefs.txt declares the belief, its pip and its localised name. **Where it is** is the `rel_<belief>_<tier>` tag on a region's tag line in descr_regions.txt — the trailing digit is a 1-4 strength tier and never a percentage. **Who the people are** is that same file's ancestry field, whose shares do sum to 100. **Who follows it** is stated twice, by descr_sm_factions.txt's `default religion` and by export_descr_buildings.txt's `faction_religion_<belief>` alias, and where the two disagree both are shown. **What the mod does with it** is read off export_descr_buildings.txt, with the clauses that GENERATE the belief kept apart from the clauses the belief GATES.
+
+</details>
+
+## Where it is on the map
+
+**35** of the 1,311 regions carry a `rel_caucasian_…` tag — **2.7%** of the map. What matters is whether it is the **majority** belief in the settlement or a **minority** one. The file records a finer number behind that, and it is not a percentage — the one place it shows is how much `religious_belief` a building generates, which is the table further down.
+
+| Strength | Regions | Share of its regions |
+|---|---:|---:|
+| Majority | 27 | 77% |
+| Minority | 8 | 23% |
+
+<details>
+<summary>Majority — 27 regions</summary>
+
+[Albania](/Tarnholm/ris-wiki/wiki/regions-Albania) · [Anatolike Albania](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Albania) · [Chaldaia-Pontos](/Tarnholm/ris-wiki/wiki/regions-Chaldaia-Pontos) · [Chalybia](/Tarnholm/ris-wiki/wiki/regions-Chalybia) · [Chorzene](/Tarnholm/ris-wiki/wiki/regions-Chorzene) · [Didouria-Touskia](/Tarnholm/ris-wiki/wiki/regions-Didouria-Touskia) · [Drilaia](/Tarnholm/ris-wiki/wiki/regions-Drilaia) · [Egritike](/Tarnholm/ris-wiki/wiki/regions-Egritike) · [Heniochia](/Tarnholm/ris-wiki/wiki/regions-Heniochia) · [Hesperos Iberia](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Iberia) · [Iberia](/Tarnholm/ris-wiki/wiki/regions-Iberia) · [Kambysene-Gogarene](/Tarnholm/ris-wiki/wiki/regions-Kambysene-Gogarene) · [Kerketaia](/Tarnholm/ris-wiki/wiki/regions-Kerketaia) · [Kolchis](/Tarnholm/ris-wiki/wiki/regions-Kolchis) · [Lazia](/Tarnholm/ris-wiki/wiki/regions-Lazia) · [Legaia-Gelaia](/Tarnholm/ris-wiki/wiki/regions-Legaia-Gelaia) · [Makronia](/Tarnholm/ris-wiki/wiki/regions-Makronia) · [Moschia](/Tarnholm/ris-wiki/wiki/regions-Moschia) · [Mossynoikia](/Tarnholm/ris-wiki/wiki/regions-Mossynoikia) · [Notia Kolchis](/Tarnholm/ris-wiki/wiki/regions-Notia_Kolchis) · [Sanaraia](/Tarnholm/ris-wiki/wiki/regions-Sanaraia) · [Skythenia](/Tarnholm/ris-wiki/wiki/regions-Skythenia) · [Soanaia](/Tarnholm/ris-wiki/wiki/regions-Soanaia) · [Syspiritis](/Tarnholm/ris-wiki/wiki/regions-Syspiritis) · [Taochia](/Tarnholm/ris-wiki/wiki/regions-Taochia) · [Tibarenia](/Tarnholm/ris-wiki/wiki/regions-Tibarenia) · [Zygia-Achaia](/Tarnholm/ris-wiki/wiki/regions-Zygia-Achaia)
+
+</details>
+
+<details>
+<summary>Minority — 8 regions</summary>
+
+[Boreia Lychnitis](/Tarnholm/ris-wiki/wiki/regions-Boreia_Lychnitis) · [Hellenike Makronia](/Tarnholm/ris-wiki/wiki/regions-Hellenike_Makronia) · [Hellenike Mossynoikia](/Tarnholm/ris-wiki/wiki/regions-Hellenike_Mossynoikia) · [Hellenike Tibarenia](/Tarnholm/ris-wiki/wiki/regions-Hellenike_Tibarenia) · [Koraxia](/Tarnholm/ris-wiki/wiki/regions-Koraxia) · [Megas Pityous](/Tarnholm/ris-wiki/wiki/regions-Megas_Pityous) · [Phasis](/Tarnholm/ris-wiki/wiki/regions-Phasis) · [Themiskyra Pedion](/Tarnholm/ris-wiki/wiki/regions-Themiskyra_Pedion)
+
+</details>
+
+## The people it belongs to
+
+descr_regions.txt names **Caucasian** as a people living in **35** regions, 27 of them as the majority. Those shares come from the region's own ancestry field, which sums to 100 — they are a different measurement from the strength tier above and are not comparable with it.
+
+<details>
+<summary>Where its people live (35)</summary>
+
+| Region | Share |
+|---|---:|
+| [Albania](/Tarnholm/ris-wiki/wiki/regions-Albania) | 100% |
+| [Anatolike Albania](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Albania) | 100% |
+| [Chaldaia-Pontos](/Tarnholm/ris-wiki/wiki/regions-Chaldaia-Pontos) | 100% |
+| [Chalybia](/Tarnholm/ris-wiki/wiki/regions-Chalybia) | 100% |
+| [Chorzene](/Tarnholm/ris-wiki/wiki/regions-Chorzene) | 100% |
+| [Didouria-Touskia](/Tarnholm/ris-wiki/wiki/regions-Didouria-Touskia) | 100% |
+| [Drilaia](/Tarnholm/ris-wiki/wiki/regions-Drilaia) | 100% |
+| [Heniochia](/Tarnholm/ris-wiki/wiki/regions-Heniochia) | 100% |
+| [Hesperos Iberia](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Iberia) | 100% |
+| [Kambysene-Gogarene](/Tarnholm/ris-wiki/wiki/regions-Kambysene-Gogarene) | 100% |
+| [Kerketaia](/Tarnholm/ris-wiki/wiki/regions-Kerketaia) | 100% |
+| [Kolchis](/Tarnholm/ris-wiki/wiki/regions-Kolchis) | 100% |
+| [Lazia](/Tarnholm/ris-wiki/wiki/regions-Lazia) | 100% |
+| [Legaia-Gelaia](/Tarnholm/ris-wiki/wiki/regions-Legaia-Gelaia) | 100% |
+| [Makronia](/Tarnholm/ris-wiki/wiki/regions-Makronia) | 100% |
+| [Moschia](/Tarnholm/ris-wiki/wiki/regions-Moschia) | 100% |
+| [Mossynoikia](/Tarnholm/ris-wiki/wiki/regions-Mossynoikia) | 100% |
+| [Notia Kolchis](/Tarnholm/ris-wiki/wiki/regions-Notia_Kolchis) | 100% |
+| [Sanaraia](/Tarnholm/ris-wiki/wiki/regions-Sanaraia) | 100% |
+| [Skythenia](/Tarnholm/ris-wiki/wiki/regions-Skythenia) | 100% |
+| [Soanaia](/Tarnholm/ris-wiki/wiki/regions-Soanaia) | 100% |
+| [Taochia](/Tarnholm/ris-wiki/wiki/regions-Taochia) | 100% |
+| [Tibarenia](/Tarnholm/ris-wiki/wiki/regions-Tibarenia) | 100% |
+| [Zygia-Achaia](/Tarnholm/ris-wiki/wiki/regions-Zygia-Achaia) | 100% |
+| [Iberia](/Tarnholm/ris-wiki/wiki/regions-Iberia) | 90% |
+| [Syspiritis](/Tarnholm/ris-wiki/wiki/regions-Syspiritis) | 80% |
+| [Egritike](/Tarnholm/ris-wiki/wiki/regions-Egritike) | 60% |
+| [Boreia Lychnitis](/Tarnholm/ris-wiki/wiki/regions-Boreia_Lychnitis) | 40% |
+| [Megas Pityous](/Tarnholm/ris-wiki/wiki/regions-Megas_Pityous) | 40% |
+| [Phasis](/Tarnholm/ris-wiki/wiki/regions-Phasis) | 40% |
+| [Hellenike Makronia](/Tarnholm/ris-wiki/wiki/regions-Hellenike_Makronia) | 20% |
+| [Hellenike Tibarenia](/Tarnholm/ris-wiki/wiki/regions-Hellenike_Tibarenia) | 20% |
+| [Koraxia](/Tarnholm/ris-wiki/wiki/regions-Koraxia) | 20% |
+| [Hellenike Mossynoikia](/Tarnholm/ris-wiki/wiki/regions-Hellenike_Mossynoikia) | 10% |
+| [Themiskyra Pedion](/Tarnholm/ris-wiki/wiki/regions-Themiskyra_Pedion) | 10% |
+
+</details>
+
+Every region that names this people also carries its belief tag, and every region that carries the tag names the people.
+
+## Who follows it
+
+_No faction states this as its default religion. All 239 faction blocks were read and 239 `default religion` lines found._
+
+export_descr_buildings.txt answers the same question separately, with `alias faction_religion_caucasian`, and that alias is what the temples and government levels actually test. It names **2** entries.
+
+**The two files disagree, and this page does not resolve it.** The alias names [Heniochi](/Tarnholm/ris-wiki/wiki/factions-heniochi), [Mossynoeci](/Tarnholm/ris-wiki/wiki/factions-mossynoeci), whose faction blocks give a different default religion.
+
+## What builds it
+
+These building levels generate the belief in a region that already carries its tag, and the amount is what the tier decides. This is what the 1-4 tier is *for*.
+
+| Where | 1 | 2 | 3 | majority |
+|---|---:|---:|---:|---:|
+| [**Dependency**](/Tarnholm/ris-wiki/wiki/buildings-governmenta) | +4 | +8 | +12 | +16 |
+| [**Direct Rule**](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | +2 | +4 | +6 | +8 |
+| [**Indirect Rule**](/Tarnholm/ris-wiki/wiki/buildings-governmentb) | +4 | +8 | +12 | +16 |
+| [**Large Colony**](/Tarnholm/ris-wiki/wiki/buildings-colony) | +10 | +10 | +10 | +10 |
+| [**Region Information Scroll**](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | +2 | +4 | +6 | +8 |
+| [**Small Colony**](/Tarnholm/ris-wiki/wiki/buildings-colony) | +6 | +6 | +6 | +6 |
+
+
+2 further grants are made only where the belief is **not** already present — that is the conversion path, and it stops once the belief is there.
+
+| Where | What |
+|---|---|
+| [**Large Colony**](/Tarnholm/ris-wiki/wiki/buildings-colony) | Caucasian belief +16 |
+| [**Small Colony**](/Tarnholm/ris-wiki/wiki/buildings-colony) | Caucasian belief +8 |
+
+### Spread by conversion — 28 lines
+
+Beyond the tier table, **28** further `religious_belief caucasian` lines grant it on conditions that are not about the tier — who owns the settlement, what government it has, whether the belief is present at all. These are the conversion and temple rules.
+
+| Where | Lines | Amounts |
+|---|---:|---|
+| [**Shrine**](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [**Temple**](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [**Large Temple**](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [**Awesome Temple**](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [**Pantheion**](/Tarnholm/ris-wiki/wiki/buildings-temples_standard) | 11 | +1, +2, +4, +6, +8, +10 |
+| [**Small Colony**](/Tarnholm/ris-wiki/wiki/buildings-colony), [**Large Colony**](/Tarnholm/ris-wiki/wiki/buildings-colony) | 6 | +2, +4, +6, +8, +10, +16 |
+| [**Racing Course (Leisure)**](/Tarnholm/ris-wiki/wiki/buildings-racing_stadium), [**Stadion (Leisure)**](/Tarnholm/ris-wiki/wiki/buildings-racing_stadium), [**Hippodrome (Leisure)**](/Tarnholm/ris-wiki/wiki/buildings-racing_stadium), [**Huge Hippodrome (Leisure)**](/Tarnholm/ris-wiki/wiki/buildings-racing_stadium) | 4 | +1, +2 |
+| [**Town Theatre (Leisure)**](/Tarnholm/ris-wiki/wiki/buildings-theatres), [**Odeon (Leisure)**](/Tarnholm/ris-wiki/wiki/buildings-theatres), [**Theatre (Leisure)**](/Tarnholm/ris-wiki/wiki/buildings-theatres), [**Great Theatre (Leisure)**](/Tarnholm/ris-wiki/wiki/buildings-theatres) | 4 | +2, +5, +7 |
+| [**Amber Exports (Urban)**](/Tarnholm/ris-wiki/wiki/buildings-amber_trader) | 1 | +2 |
+| [**Homeland**](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1 | +16 |
+| [**Region Information Scroll**](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 1 | +16 |
+
+## What it gates
+
+_**Nothing.** No building level and no recruitment line in the mod is conditioned on a belief:
+all 273 building level blocks and all 29,894 `recruit` lines were checked against every
+`rel_<belief>_<tier>` token, and **0** levels and **0** recruit lines came back. A belief is a
+number a settlement carries, not a key that opens anything._
+
+## Unrest and identity
+
+| | |
+|---|---|
+| Group | Caucasian (`caucasian`) |
+| Character trait | `BeingCaucasian` |
+| Unrest against its own group | **0** |
+| Unrest against other groups | **0** |
+| Hidden at zero presence | yes |
+| Unrest message | “Caucasian culture is causing unrest in this settlement” |
+
+Every one of the 53 beliefs RIS declares sets both multipliers to **0**. No belief in this mod creates unrest against another, whether they share a group or not — the religious tension of the base game is switched off across the board, and what the belief system is used for instead is the numbers above.
+
+## Its group
+
+The **Caucasian** group (`caucasian`) holds this belief alone — no other belief in descr_beliefs.txt names it.

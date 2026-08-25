@@ -1,0 +1,60 @@
+# Galatian Archers
+
+[← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+
+<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/galatian_archers_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/galatian_archers.png" alt="Galatian Archers unit card" width="164" align="right"></a>
+
+**Class:** missile · **Category:** infantry · **Men per unit:** 40
+
+## Stats
+
+| | | Rank in roster |
+|---|---:|---|
+| Attack | 7 | `█·········` 8% |
+| Charge bonus | 2 | `█·········` 8% |
+| Weapon | none | |
+| Armour | 1 | `█·········` 0% |
+| Defence skill | 15 | `██········` 24% |
+| Shield | 0 | `█·········` 0% |
+| Morale | 4 | `█·········` 0% |
+| Discipline | low | |
+| Training | untrained | |
+| Men per unit | 40 | `████······` 36% |
+| Recruitment cost | 1,213 dn | `█·········` 7% |
+| Upkeep per turn | 444 dn | `██········` 15% |
+| Turns to recruit | 2 |  |
+
+
+**In battle:** Can swim · Can hide in long grass · Very good stamina
+
+<details>
+<summary>The full attribute list, as the unit file writes it (5)</summary>
+
+`sea_faring`, `can_swim`, `hide_forest`, `hide_long_grass`, `very_hardy`
+
+The names above are the game's own wording for these flags. A flag the mod's text never
+puts into words is left as the file writes it rather than given a meaning it never states.
+
+</details>
+
+## Who can recruit it
+
+A core roster unit for 3 factions, each able to raise it anywhere they hold the right building:
+
+[Galatians](/Tarnholm/ris-wiki/wiki/factions-galatians) · [Scordisci](/Tarnholm/ris-wiki/wiki/factions-scordisci) · [Tylis](/Tarnholm/ris-wiki/wiki/factions-tylis)
+
+<details>
+<summary>Exactly what a settlement must have, route by route (3)</summary>
+
+| Building | Also requires |
+|---|---|
+| Indirect Rule | Garrison Building or Tier 1 Military Industrial Complex · Tier 1 Colony |
+| Direct Rule | Garrison Building or Tier 1 Military Industrial Complex · Tier 1 Colony |
+| Homeland | Garrison Building or Tier 1 Military Industrial Complex |
+
+</details>
+
+## Description
+
+Recruited from among the poorest in Galatian society, these archers are armed with a small bow and quiver, as well as a typical Celtic long sword.
+

@@ -1,0 +1,69 @@
+# Massaliote Thorakitai
+
+[← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+
+<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/massaliote_thorakitai_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/massaliote_thorakitai.png" alt="Massaliote Thorakitai unit card" width="164" align="right"></a>
+
+**Class:** heavy · **Category:** infantry
+
+## Stats
+
+| | | Rank in roster |
+|---|---:|---|
+| Attack | 14 | `███████···` 73% |
+| Charge bonus | 12 | `████······` 43% |
+| Weapon | spear | |
+| Armour | 14 | `████████··` 81% |
+| Defence skill | 26 | `████████··` 78% |
+| Shield | 5 | `██████····` 57% |
+| Morale | 12 | `██████····` 58% |
+| Discipline | normal | |
+| Training | highly_trained | |
+| Recruitment cost | 2,030 dn | `█████·····` 52% |
+| Upkeep per turn | 743 dn | `███████···` 73% |
+| Turns to recruit | 3 |  |
+
+
+**In battle:** Can sap · Very good stamina
+
+<details>
+<summary>The full attribute list, as the unit file writes it (4)</summary>
+
+`sea_faring`, `hide_forest`, `can_sap`, `very_hardy`
+
+The names above are the game's own wording for these flags. A flag the mod's text never
+puts into words is left as the file writes it rather than given a meaning it never states.
+
+</details>
+
+## Who can recruit it
+
+A core roster unit for one faction, which can raise it anywhere it holds the right building:
+
+[Massalia](/Tarnholm/ris-wiki/wiki/factions-massalia)
+
+Any faction holding one of the provinces below can field it.
+
+<details>
+<summary>Exactly what a settlement must have, route by route (5)</summary>
+
+| Building | Also requires |
+|---|---|
+| Region Information Scroll | Tier 2 Military Industrial Complex · Reforms · Massaliote area of recruitment · Any Government \| Tier 2 Colony not built |
+| Indirect Rule | Tier 2 Military Industrial Complex · Massalia reforms 2 · Tier 1 Colony |
+| Direct Rule | Tier 2 Military Industrial Complex · Massalia reforms 2 · Tier 1 Colony |
+| Homeland | Tier 2 Military Industrial Complex · Massalia reforms 2 |
+| Region Information Scroll | Tier 2 Military Industrial Complex · Reforms · Massaliote area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built |
+
+</details>
+
+### Areas of recruitment
+
+| Zone | Provinces |
+|---|---:|
+| [Massaliote](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#massaliote) | 3 |
+
+## Description
+
+Having drawn inspiration from the foreign lands their city was built in, the Massaliote Thorakitai look similar to the Gallic warriors they are constantly facing in battle. As a heavy infantry unit that is both strong and flexible, it can either hold firm against numerous waves of warriors or attack the flanks of the enemy lines. Apart from their mail and thureos shield, the Thorakitai still retain iconic elements of a Hoplite: wearing a Chalcidian type helmet, a dory (a 2-3m/ 6-9 ft spear) in their hand and a xiphos on their hip, they are ready to strike at any foe who gets too close.
+

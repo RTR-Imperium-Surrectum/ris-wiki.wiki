@@ -1,0 +1,64 @@
+# Scythian Royal Infantry
+
+[← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+
+<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/scythian_royal_infantry_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/scythian_royal_infantry.png" alt="Scythian Royal Infantry unit card" width="164" align="right"></a>
+
+**Class:** missile · **Category:** infantry · **Men per unit:** 40
+
+## Stats
+
+| | | Rank in roster |
+|---|---:|---|
+| Attack | 12 | `█████·····` 54% |
+| Charge bonus | 5 | `███·······` 26% |
+| Weapon | none | |
+| Armour | 9 | `█████·····` 50% |
+| Defence skill | 18 | `████······` 40% |
+| Shield | 0 | `█·········` 0% |
+| Morale | 10 | `███·······` 30% |
+| Discipline | normal | |
+| Training | untrained | |
+| Men per unit | 40 | `████······` 36% |
+| Recruitment cost | 2,113 dn | `██████····` 55% |
+| Upkeep per turn | 773 dn | `████████··` 76% |
+| Turns to recruit | 4 |  |
+
+
+**In battle:** Can hide in long grass · Very good stamina
+
+<details>
+<summary>The full attribute list, as the unit file writes it (6)</summary>
+
+`sea_faring`, `hide_forest`, `hide_long_grass`, `no_custom`, `mercenary_unit`, `very_hardy`
+
+The names above are the game's own wording for these flags. A flag the mod's text never
+puts into words is left as the file writes it rather than given a meaning it never states.
+
+</details>
+
+## Who can recruit it
+
+No faction has this on its core roster: it can be raised only in the provinces below.
+
+Any faction holding one of the provinces below can field it.
+
+<details>
+<summary>Exactly what a settlement must have, route by route (1)</summary>
+
+| Building | Also requires |
+|---|---|
+| Region Information Scroll | Tier 2 Military Industrial Complex · Scythian area of recruitment · Dependency only \| Tier 1 Colony not built |
+
+</details>
+
+### Areas of recruitment
+
+| Zone | Provinces |
+|---|---:|
+| [Scythian](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#scythian) | 68 |
+
+## Description
+
+If the Scythians are the greatest of all men - and who can deny that? - Then the Royal Scythians are the greatest of all Scythians. They are a small tribe, true, but their men are bred for war and leadership. They commission the best weapons and armour from the Greek metal smiths, and their bravery is legendary. While most Royal Scythians fight on horseback, in the manner of our ancestors, the Guards are drilled to fight on foot. These men are trained to confront the horsemen of Sarmatia. On foot, they use their composite bows to deadly effect, and when the enemy cavalry charge, they close ranks and fend them off with long spears. But more than this, these men are born leaders -- their status as members of the Royal tribe inspires confidence in their brother Scythians.
+

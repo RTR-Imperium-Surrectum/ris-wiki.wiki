@@ -1,0 +1,59 @@
+# Mercenary Sindian Mounted Archers
+
+[← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+
+<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_sindian_mounted_archers_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_sindian_mounted_archers.png" alt="Mercenary Sindian Mounted Archers unit card" width="164" align="right"></a>
+
+> **Mercenary.** Hired from a regional pool, not recruited from a building. The mod already names it as one.
+
+**Class:** missile · **Category:** cavalry
+
+## Stats
+
+| | | Rank in roster |
+|---|---:|---|
+| Attack | 10 | `███·······` 27% |
+| Charge bonus | 15 | `██████····` 64% |
+| Weapon | none | |
+| Armour | 8 | `█████·····` 47% |
+| Defence skill | 13 | `█·········` 14% |
+| Shield | 0 | `█·········` 0% |
+| Morale | 9 | `███·······` 28% |
+| Discipline | normal | |
+| Training | trained | |
+| Recruitment cost | 2,914 dn | `████████··` 83% |
+| Upkeep per turn | 782 dn | `████████··` 77% |
+| Turns to recruit | 2 |  |
+
+
+**In battle:** Can form Cantabrian circle · Very good stamina
+
+<details>
+<summary>The full attribute list, as the unit file writes it (5)</summary>
+
+`sea_faring`, `hide_forest`, `cantabrian_circle`, `mercenary_unit`, `very_hardy`
+
+The names above are the game's own wording for these flags. A flag the mod's text never
+puts into words is left as the file writes it rather than given a meaning it never states.
+
+</details>
+
+## Where to hire it
+
+This unit is defined as a mercenary but **no mercenary pool anywhere on the map offers
+it**, so there is nowhere on the campaign map to hire it as the mod ships today.
+
+## Description
+
+In the lands beyond the Black Sea, only two things matter: the bow and the horse. Every boy learns how to ride and how to shoot arrows from a young age, and this constant training and practice produces excellent warriors. The Sindians, who live on the eastern coast of Lake Maiotis (Sea of Azov), are no exception. Accordingly, they use the advanced composite bow of the steppe, and they possess a quick and agile force of light cavalry. In a gorytos on their hip, they always carry a huge reservoir of arrows around. Their thick tunics with long sleeves, as well as their flying cloaks, trousers, and woollen caps all keep them warm during the harsh winters of the Sindike. While many horse archers keep their equipment light, wearing no body armour or shields, quite a few of them were able to afford konos, Pseudo-Illyrian, or Pseudo-Chalcidian helmets with cheek guards, or even a linothorax or Scythian-style scale tunic. Occasionally, greaves can be seen protecting their legs, and the small, round Greek pelte shield has found some popularity. Short swords are their weapon of choice for melee, either the curved Greek machaira or the straight Scythian akinakes. While deadly, they are not the most efficient weapons when fighting from horseback, and a clear weakness when facing heavier horse- or footmen. These Sindian horse archers should thus ideally be kept outside of the enemy’s range. Sindian belts and typical Scythian boots complete their equipment.
+
+### Historical background
+
+The ancient Greeks called the strait between the Black Sea and the Sea of Azov the Kimmerian Bosporos. The Ionian settlers, who arrived on these shores mostly from Miletos in the late 6th and early 5th century BC, named their land and later their kingdom after the strait. On the eastern side of the Bosporos, they founded a major city in Phanagoreia, alongside a string of smaller towns (Strab. 7.4.4C309–310). These lands were not uninhabited: Greek sources call the peninsula now known as Taman “Sindike”, and the Sindians were the native population (Ps.-Scyl. 2.72). In the early 4th century BC, about a century before the start of the RIS campaign, the area was annexed by the Bosporan ruler Leukon I (see description: Sindian Infantry). Its inhabitants now became subjects of Leukon and his successors, and many of them had to serve in the Bosporan army when war reared its ugly head.n
+
+While no literary description of Sindian warriors exists, there is plenty of material evidence. A famous limestone statue from the Kuban wears a Sindian cap and Sindian clothes with long sleeves and trousers (Medvedeva/Musin, The Imperial Archaeological Commission (1859–1917) (2019), p. 477). He is armed with a bow and a gorytos, and perhaps akinakes. His tunic could also be interpreted as a linothorax (as the wise Jorellaf suggested). In nearby Elizavetovskoe, an ancient settlement has been unearthed by archaeologists in an area that may have been Siracian, Maiotian or Sindian. The burials contain spears, swords, arrowheads, a muscle cuirass with a gorgon, scale armour and a shield covered with iron stripes (Shilov, Novye dannye ob Elizavetinskom gorodiŝe po raskopkam [1952]; Anfimov, Meotskij mogilʹnik I–II vv. n. è. bliz stanicy Elizavetinskoj [1984]). In nearby Scythian lands, scale armour shirts were sometimes made from rawhide  (Mielczarek (1999), p. 53, n. 204). A similar collection was found in the tumuli from Semibratnee, a modern town located 30 km from Gorgippia, the capital of the Sindian kingdom. It contains typically Scytho-Sindian items, while others reflect interactions with the Hellenic world and Persia. Among these are shoulder straps on scale armour, Medusa decorations on cuirasses, Greek plate greaves for the legs, and both machaira and xiphos swords (Goronćarowskij, Sindian Arms and Armour of the 5h-4th centuries BC [2016]). Aside from these, bows and gorytoi in the graves of nobles demonstrate that horse archers formed the main part of the Sindian cavalry both in the time before and after the integration into the Bosporan Arche (Goronćarowskij [2016]).
+
+Machaira and akinakes swords were also found in impressive quantities at the Soviet farmstead of Rassvet in 1958 (Krushkol, Description of burial associations (2010), fig. 197.142.1; Novichikhin, Grave goods from the Rassvet necropolis (2010), p. 225). Machaira swords were also common among the Greek soldiers of the Bosporan army and were most likely first introduced in the Sindike by Bosporan Greeks (Goronćarowskij [2016]). After the annexation of the Sindian realm, they would have probably found even more widespread use in this region. Helmet finds are usually later, indicating that not everyone used them yet in the 4th or early 3rd century BC. So-called Pseudo-Illyrian and Pseudo-Chalcidian helmets with cheek guards as well as types similar to the konos and pilos dominate the archaeological record from the 3rd to 1st century BC (Symonenko, Sarmatian age helmets (2015), p. 296). Finally, the pelte shields of some of the horse archers are inspired by a terracotta figure of a rider with a roundshield found in a Bosporan burial (Agrafonov/Spiridonova/Tchekanova, Severnoye Prichernomor'yev antichnuyu epokhu: arkheologiya i mifologiya (2006), fig. 14.8).
+
+Accordingly, the Sindian horse archers have a few helmets, linothorakes, and scale cuirasses, while some only bear caps and long-sleeved tunics. Trousers, belts, and boots are based on the limestone statue and nearby Scythian evidence, while bow, gorytos, akinakes, and machaira are the logical choice after our overview of the archaeological research. The pelte shields are only used by some riders since their depiction is uncommon, but it provides the Sindian horse archers with some additional protection against enemy missile fire.
+

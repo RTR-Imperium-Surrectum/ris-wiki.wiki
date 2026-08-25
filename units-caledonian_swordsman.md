@@ -1,0 +1,69 @@
+# Caledonian Swordsmen
+
+[← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+
+<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/caledonian_swordsman_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/caledonian_swordsman.png" alt="Caledonian Swordsmen unit card" width="164" align="right"></a>
+
+**Class:** light · **Category:** infantry · **Men per unit:** 40
+
+## Stats
+
+| | | Rank in roster |
+|---|---:|---|
+| Attack | 9 | `█·········` 14% |
+| Charge bonus | 15 | `██████····` 64% |
+| Weapon | spear | |
+| Armour | 3 | `██········` 22% |
+| Defence skill | 20 | `█████·····` 49% |
+| Shield | 4 | `█████·····` 48% |
+| Morale | 10 | `███·······` 30% |
+| Discipline | normal | |
+| Training | untrained | |
+| Men per unit | 40 | `████······` 36% |
+| Recruitment cost | 1,558 dn | `██········` 20% |
+| Upkeep per turn | 570 dn | `███·······` 33% |
+| Turns to recruit | 2 |  |
+
+
+**In battle:** Can hide in long grass · Can sap · Good stamina
+
+<details>
+<summary>The full attribute list, as the unit file writes it (5)</summary>
+
+`sea_faring`, `hide_forest`, `hide_long_grass`, `can_sap`, `hardy`
+
+The names above are the game's own wording for these flags. A flag the mod's text never
+puts into words is left as the file writes it rather than given a meaning it never states.
+
+</details>
+
+## Who can recruit it
+
+A core roster unit for one faction, which can raise it anywhere it holds the right building:
+
+[Caledonii](/Tarnholm/ris-wiki/wiki/factions-caledonii)
+
+Any faction holding one of the provinces below can field it.
+
+<details>
+<summary>Exactly what a settlement must have, route by route (4)</summary>
+
+| Building | Also requires |
+|---|---|
+| Region Information Scroll | Garrison Building or Tier 1 Military Industrial Complex · Caledonian area of recruitment · Any Government \| Tier 2 Colony not built |
+| Indirect Rule | Garrison Building or Tier 1 Military Industrial Complex · Tier 1 Colony |
+| Direct Rule | Garrison Building or Tier 1 Military Industrial Complex · Tier 1 Colony |
+| Homeland | Garrison Building or Tier 1 Military Industrial Complex |
+
+</details>
+
+### Areas of recruitment
+
+| Zone | Provinces |
+|---|---:|
+| [Caledonian](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#caledonian) | 12 |
+
+## Description
+
+In the temperate hills and cold mountains of the north of Britannia, the woods have eyes, and they are treacherous. Armed with a small round shield, some javelins, and a short sword, these Caledonian swordsmen are vicious ambushers of any who dare tread in their homeland uninvited. Painted and tattooed as is customary for many of the inhabitants of Britannia, they display their finely
+

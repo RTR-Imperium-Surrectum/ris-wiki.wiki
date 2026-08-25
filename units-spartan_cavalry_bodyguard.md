@@ -1,0 +1,58 @@
+# Spartan Cavalry Bodyguard
+
+[← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+
+<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/spartan_cavalry_bodyguard_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/spartan_cavalry_bodyguard.png" alt="Spartan Cavalry Bodyguard unit card" width="164" align="right"></a>
+
+**Class:** heavy · **Category:** cavalry
+
+## Stats
+
+| | | Rank in roster |
+|---|---:|---|
+| Attack | 10 | `███·······` 27% |
+| Charge bonus | 34 | `██████████` 96% |
+| Weapon | spear | |
+| Armour | 19 | `██████████` 97% |
+| Defence skill | 20 | `█████·····` 49% |
+| Shield | 0 | `█·········` 0% |
+| Morale | 14 | `████████··` 80% |
+| Discipline | normal | |
+| Training | highly_trained | |
+| Recruitment cost | 4,334 dn | `█████████·` 94% |
+| Upkeep per turn | 65 dn | `█·········` 1% |
+| Turns to recruit | 4 |  |
+
+
+**In battle:** Good stamina · Powerful charge
+
+<details>
+<summary>The full attribute list, as the unit file writes it (5)</summary>
+
+`sea_faring`, `hide_forest`, `general_unit_upgrade "sparta_reforms_1"`, `hardy`, `power_charge`
+
+The names above are the game's own wording for these flags. A flag the mod's text never
+puts into words is left as the file writes it rather than given a meaning it never states.
+
+</details>
+
+## Who can recruit it
+
+A core roster unit for one faction, which can raise it anywhere it holds the right building:
+
+[Sparta](/Tarnholm/ris-wiki/wiki/factions-sparta)
+
+<details>
+<summary>Exactly what a settlement must have, route by route (2)</summary>
+
+| Building | Also requires |
+|---|---|
+| Direct Rule | Tier 3 Military Industrial Complex · Sparta reforms 1 · Tier 2 Colony |
+| Homeland | Tier 2 Military Industrial Complex · Sparta reforms 1 |
+
+</details>
+
+## Description
+
+The military reforms of Kleomenes III during the 220s BC also seem to have included the introduction of a cavalry bodyguard for the king. For convenience, Kleomenes trained some of his bodyguards to fight as horsemen in the style of Alexander’s Hetairoi.
+

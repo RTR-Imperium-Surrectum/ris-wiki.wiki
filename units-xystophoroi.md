@@ -1,0 +1,92 @@
+# Xystophoroi
+
+[← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+
+<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/xystophoroi_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/xystophoroi.png" alt="Xystophoroi unit card" width="164" align="right"></a>
+
+**Class:** heavy · **Category:** cavalry
+
+## Stats
+
+| | | Rank in roster |
+|---|---:|---|
+| Attack | 11 | `████······` 44% |
+| Charge bonus | 27 | `█████████·` 85% |
+| Weapon | spear | |
+| Armour | 13 | `████████··` 77% |
+| Defence skill | 18 | `████······` 40% |
+| Shield | 0 | `█·········` 0% |
+| Morale | 12 | `██████····` 58% |
+| Discipline | normal | |
+| Training | untrained | |
+| Recruitment cost | 2,065 dn | `█████·····` 53% |
+| Upkeep per turn | 831 dn | `████████··` 81% |
+| Turns to recruit | 3 |  |
+
+
+**In battle:** Very good stamina
+
+<details>
+<summary>The full attribute list, as the unit file writes it (3)</summary>
+
+`sea_faring`, `hide_forest`, `very_hardy`
+
+The names above are the game's own wording for these flags. A flag the mod's text never
+puts into words is left as the file writes it rather than given a meaning it never states.
+
+</details>
+
+## Who can recruit it
+
+A core roster unit for 30 factions, each able to raise it anywhere they hold the right building:
+
+[Acarnanian League](/Tarnholm/ris-wiki/wiki/factions-acarnania) · [Acragas](/Tarnholm/ris-wiki/wiki/factions-acragas) · [Antigonid Kingdom](/Tarnholm/ris-wiki/wiki/factions-antigonid) · [Argos](/Tarnholm/ris-wiki/wiki/factions-argos) · [Boeotians](/Tarnholm/ris-wiki/wiki/factions-boeotia) · [Byzantium](/Tarnholm/ris-wiki/wiki/factions-byzantium) · [Chersonesus](/Tarnholm/ris-wiki/wiki/factions-chersonesus) · [Chios](/Tarnholm/ris-wiki/wiki/factions-chios) · [Chrysaorian League](/Tarnholm/ris-wiki/wiki/factions-chrysaoria) · [Cius](/Tarnholm/ris-wiki/wiki/factions-cius) · [Cyrene](/Tarnholm/ris-wiki/wiki/factions-cyrene) · [Cyzicus](/Tarnholm/ris-wiki/wiki/factions-cyzicus) · [Elis](/Tarnholm/ris-wiki/wiki/factions-elis) · [Epirus](/Tarnholm/ris-wiki/wiki/factions-epirus) · [Heraclea Pontica](/Tarnholm/ris-wiki/wiki/factions-heraclea_pontica) · [Histria](/Tarnholm/ris-wiki/wiki/factions-histria) · [Issa](/Tarnholm/ris-wiki/wiki/factions-issa) · [Kydonia](/Tarnholm/ris-wiki/wiki/factions-kydonia) · [Lycian League](/Tarnholm/ris-wiki/wiki/factions-lycia) · [Lyttos](/Tarnholm/ris-wiki/wiki/factions-lyttos) · [Megalopolis](/Tarnholm/ris-wiki/wiki/factions-megalopolis) · [Messene](/Tarnholm/ris-wiki/wiki/factions-messene) · [Miletus](/Tarnholm/ris-wiki/wiki/factions-miletus) · [Olbia](/Tarnholm/ris-wiki/wiki/factions-olbia) · [Pontic Pentapolis](/Tarnholm/ris-wiki/wiki/factions-pentapolis) · [Selge](/Tarnholm/ris-wiki/wiki/factions-selge) · [Sinope](/Tarnholm/ris-wiki/wiki/factions-sinope) · [Taras](/Tarnholm/ris-wiki/wiki/factions-taras) · [Thessalian League](/Tarnholm/ris-wiki/wiki/factions-thessaly) · [Trapezus](/Tarnholm/ris-wiki/wiki/factions-trapezus)
+
+Any faction holding one of the provinces below can field it.
+
+<details>
+<summary>Exactly what a settlement must have, route by route (28)</summary>
+
+| Building | Also requires |
+|---|---|
+| Region Information Scroll | Tier 2 Military Industrial Complex · Greek area of recruitment · not Achaian area of recruitment · not Athenian area of recruitment · not Cilician area of recruitment · Any Government \| Tier 2 Colony not built · Requires horses resource, if not available locally you can build Fine Horse Exports to supply it |
+| Indirect Rule | Tier 2 Military Industrial Complex · not Aspidophoroi three reforms · Tier 1 Colony · Requires horses resource, if not available locally you can build Fine Horse Exports to supply it |
+| Indirect Rule | Tier 2 Military Industrial Complex · not Aspidophoroi one reforms · Tier 1 Colony · Requires horses resource, if not available locally you can build Fine Horse Exports to supply it |
+| Indirect Rule | Tier 2 Military Industrial Complex · not Antigonid reforms 1 · Tier 1 Colony · Requires horses resource, if not available locally you can build Fine Horse Exports to supply it |
+| Indirect Rule | Tier 2 Military Industrial Complex · not Boeotia reforms 2 · Tier 1 Colony · Requires horses resource, if not available locally you can build Fine Horse Exports to supply it |
+| Indirect Rule | Tier 2 Military Industrial Complex · not Aspidophoroi two reforms · Tier 1 Colony · Requires horses resource, if not available locally you can build Fine Horse Exports to supply it |
+| Indirect Rule | Tier 2 Military Industrial Complex · Tier 1 Colony · Requires horses resource, if not available locally you can build Fine Horse Exports to supply it |
+| Indirect Rule | Tier 2 Military Industrial Complex · not Epirus reforms · Tier 1 Colony · Requires horses resource, if not available locally you can build Fine Horse Exports to supply it |
+| Indirect Rule | Tier 2 Military Industrial Complex · not Selge reforms 2 · Tier 1 Colony · Requires horses resource, if not available locally you can build Fine Horse Exports to supply it |
+| Indirect Rule | Tier 2 Military Industrial Complex · not Pontus reforms 2 · Greek area of recruitment · Tier 1 Colony · Requires horses resource, if not available locally you can build Fine Horse Exports to supply it |
+| Direct Rule | Tier 2 Military Industrial Complex · not Aspidophoroi three reforms · Tier 1 Colony · Requires horses resource, if not available locally you can build Fine Horse Exports to supply it |
+| Direct Rule | Tier 2 Military Industrial Complex · not Aspidophoroi one reforms · Tier 1 Colony · Requires horses resource, if not available locally you can build Fine Horse Exports to supply it |
+| Direct Rule | Tier 2 Military Industrial Complex · not Antigonid reforms 1 · Tier 1 Colony · Requires horses resource, if not available locally you can build Fine Horse Exports to supply it |
+| Direct Rule | Tier 2 Military Industrial Complex · not Boeotia reforms 2 · Tier 1 Colony · Requires horses resource, if not available locally you can build Fine Horse Exports to supply it |
+| Direct Rule | Tier 2 Military Industrial Complex · not Aspidophoroi two reforms · Tier 1 Colony · Requires horses resource, if not available locally you can build Fine Horse Exports to supply it |
+| Direct Rule | Tier 2 Military Industrial Complex · Tier 1 Colony · Requires horses resource, if not available locally you can build Fine Horse Exports to supply it |
+| Direct Rule | Tier 2 Military Industrial Complex · not Epirus reforms · Tier 1 Colony · Requires horses resource, if not available locally you can build Fine Horse Exports to supply it |
+| Direct Rule | Tier 2 Military Industrial Complex · not Selge reforms 2 · Tier 1 Colony · Requires horses resource, if not available locally you can build Fine Horse Exports to supply it |
+| Direct Rule | Tier 2 Military Industrial Complex · not Pontus reforms 2 · Greek area of recruitment · Tier 1 Colony · Requires horses resource, if not available locally you can build Fine Horse Exports to supply it |
+| Homeland | Tier 2 Military Industrial Complex · not Aspidophoroi three reforms |
+| Homeland | Tier 2 Military Industrial Complex · not Aspidophoroi one reforms |
+| Homeland | Tier 2 Military Industrial Complex · not Antigonid reforms 1 |
+| Homeland | Tier 2 Military Industrial Complex · not Boeotia reforms 2 |
+| Homeland | Tier 2 Military Industrial Complex · not Aspidophoroi two reforms |
+| Homeland | Tier 2 Military Industrial Complex |
+| Homeland | Tier 2 Military Industrial Complex · not Epirus reforms |
+| Homeland | Tier 2 Military Industrial Complex · not Selge reforms 2 |
+| Homeland | Tier 2 Military Industrial Complex · not Pontus reforms 2 · Greek area of recruitment |
+
+</details>
+
+### Areas of recruitment
+
+| Zone | Provinces |
+|---|---:|
+| [Greek](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#greek) | 263 |
+
+## Description
+
+The Xystophoroi are a heavy cavalry unit named after their iconic weapon, the Xyston: a 3-4m/ 11-14 ft long lance with a bronze butt-spike, used in case it broke during a powerful charge (Sekunda, Macedonian Armies (2012), p. 9). They operate shield-less, using both hands to hold the lance steady while charging the enemy, whereafter they change their fighting style to a one-handed grip in close combat. The Xystophoroi wear heavy armour, either bronze muscle cuirasses or colourful linothorakes; decorated Phrygian, Attic, or Boiotian helmets; and protect their legs with bronze greaves. Their main strength as heavy shock cavalry lies in a devastating charge into enemy cavalry, or the flanks and backs of infantry engaged in melee. Though they can hold their own for a while, the Xystophoroi should not stay in close combat too long. Especially against spear units or under heavy fire by skirmishers, they might face heavy losses due to their lack of shields.
+

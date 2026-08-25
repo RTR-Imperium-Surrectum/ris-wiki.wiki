@@ -1,0 +1,47 @@
+# Roman Evocati
+
+[← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+
+<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/roman_evocatii_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/roman_evocatii.png" alt="Roman Evocati unit card" width="164" align="right"></a>
+
+**Class:** heavy · **Category:** infantry · **Men per unit:** 40
+
+## Stats
+
+| | | Rank in roster |
+|---|---:|---|
+| Attack | 17 | `█████████·` 90% |
+| Charge bonus | 13 | `█████·····` 53% |
+| Weapon | spear | |
+| Armour | 15 | `████████··` 84% |
+| Defence skill | 22 | `██████····` 60% |
+| Shield | 7 | `█████████·` 92% |
+| Morale | 13 | `███████···` 71% |
+| Discipline | normal | |
+| Training | highly_trained | |
+| Men per unit | 40 | `████······` 36% |
+| Recruitment cost | 1,690 dn | `███·······` 32% |
+| Upkeep per turn | 619 dn | `█████·····` 48% |
+| Turns to recruit | 16 |  |
+
+
+**In battle:** Can sap · Very good stamina
+
+<details>
+<summary>The full attribute list, as the unit file writes it (5)</summary>
+
+`sea_faring`, `hide_forest`, `can_sap`, `no_custom`, `very_hardy`
+
+The names above are the game's own wording for these flags. A flag the mod's text never
+puts into words is left as the file writes it rather than given a meaning it never states.
+
+</details>
+
+## Who can recruit it
+
+_No recruitment route for this unit was found in the building files._
+
+## Description
+
+Every Roman soldier, once he is armed and ready, is able to meet an attack from any quarter, at any time or place. He is equally prepared and in condition to fight as part of the whole army, or a section of it, or in maniples, or singly. (Polybius)
+

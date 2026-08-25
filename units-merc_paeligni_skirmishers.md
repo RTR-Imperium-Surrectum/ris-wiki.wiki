@@ -1,0 +1,59 @@
+# Mercenary Paeligni Skirmishers
+
+[← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+
+> **Mercenary.** Hired from a regional pool, not recruited from a building. The mod already names it as one.
+
+**Class:** missile · **Category:** infantry
+
+## Stats
+
+| | | Rank in roster |
+|---|---:|---|
+| Attack | 11 | `████······` 44% |
+| Charge bonus | 2 | `█·········` 8% |
+| Weapon | spear | |
+| Armour | 4 | `███·······` 33% |
+| Defence skill | 11 | `█·········` 5% |
+| Shield | 4 | `█████·····` 48% |
+| Morale | 6 | `█·········` 6% |
+| Discipline | low | |
+| Training | untrained | |
+| Recruitment cost | 1,560 dn | `██········` 20% |
+| Upkeep per turn | 381 dn | `█·········` 10% |
+| Turns to recruit | 2 |  |
+
+
+**In battle:** Can swim · Very good stamina
+
+<details>
+<summary>The full attribute list, as the unit file writes it (5)</summary>
+
+`sea_faring`, `can_swim`, `hide_forest`, `mercenary_unit`, `very_hardy`
+
+The names above are the game's own wording for these flags. A flag the mod's text never
+puts into words is left as the file writes it rather than given a meaning it never states.
+
+</details>
+
+## Where to hire it
+
+Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
+offered by **1 pool** covering **9 regions**, at **2,552 dn** to hire and **0 experience**.
+
+At least one of those pools sells to **any faction** that has an army in range — no faction restriction.
+
+<details>
+<summary>The 9 regions where this unit appears in a mercenary pool</summary>
+
+[Ankon Petra](/Tarnholm/ris-wiki/wiki/regions-Ankon_Petra) · [Frentania](/Tarnholm/ris-wiki/wiki/regions-Frentania) · [Latium](/Tarnholm/ris-wiki/wiki/regions-Latium) · [Latium Novum](/Tarnholm/ris-wiki/wiki/regions-Latium_Novum) · [Marrucinia-Vestinia](/Tarnholm/ris-wiki/wiki/regions-Marrucinia-Vestinia) · [Paelignia-Marsica](/Tarnholm/ris-wiki/wiki/regions-Paelignia-Marsica) · [Picenum](/Tarnholm/ris-wiki/wiki/regions-Picenum) · [Roma](/Tarnholm/ris-wiki/wiki/regions-Roma) · [Sabinia-Aequia](/Tarnholm/ris-wiki/wiki/regions-Sabinia-Aequia)
+
+</details>
+
+> The **Recruitment cost** in the stats table above is the EDU figure the engine uses for
+> building-recruited units. What you actually pay for this unit is the pool price above.
+
+## Description
+
+Needs description
+

@@ -1,0 +1,59 @@
+# Seleucid Xystophoroi
+
+[← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+
+<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/seleucid_xystophoroi_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/seleucid_xystophoroi.png" alt="Seleucid Xystophoroi unit card" width="164" align="right"></a>
+
+**Class:** heavy · **Category:** cavalry
+
+## Stats
+
+| | | Rank in roster |
+|---|---:|---|
+| Attack | 11 | `████······` 44% |
+| Charge bonus | 28 | `█████████·` 86% |
+| Weapon | spear | |
+| Armour | 13 | `████████··` 77% |
+| Defence skill | 18 | `████······` 40% |
+| Shield | 0 | `█·········` 0% |
+| Morale | 12 | `██████····` 58% |
+| Discipline | normal | |
+| Training | highly_trained | |
+| Recruitment cost | 2,079 dn | `█████·····` 53% |
+| Upkeep per turn | 837 dn | `████████··` 82% |
+| Turns to recruit | 3 |  |
+
+
+**In battle:** Very good stamina
+
+<details>
+<summary>The full attribute list, as the unit file writes it (3)</summary>
+
+`sea_faring`, `hide_forest`, `very_hardy`
+
+The names above are the game's own wording for these flags. A flag the mod's text never
+puts into words is left as the file writes it rather than given a meaning it never states.
+
+</details>
+
+## Who can recruit it
+
+A core roster unit for 4 factions, each able to raise it anywhere they hold the right building:
+
+[Lysiad Kingdom](/Tarnholm/ris-wiki/wiki/factions-lysiad) · [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) · [Seleucid Rebels `seleucid_rebels`](/Tarnholm/ris-wiki/wiki/factions-non-playable) _(not playable)_ · [Seleucid Rebels `seleucid_rebels2`](/Tarnholm/ris-wiki/wiki/factions-non-playable) _(not playable)_
+
+<details>
+<summary>Exactly what a settlement must have, route by route (3)</summary>
+
+| Building | Also requires |
+|---|---|
+| Indirect Rule | Tier 2 Military Industrial Complex · Tier 1 Colony · Requires horses resource, if not available locally you can build Fine Horse Exports to supply it |
+| Direct Rule | Tier 2 Military Industrial Complex · Tier 1 Colony · Requires horses resource, if not available locally you can build Fine Horse Exports to supply it |
+| Homeland | Tier 2 Military Industrial Complex |
+
+</details>
+
+## Description
+
+The Xystophoroi are a heavy cavalry unit named after their iconic weapon, the Xyston: a 3-4m/ 11-14 ft long lance with a bronze butt-spike, used in case it broke during a powerful charge (Sekunda, Macedonian Armies (2012), p. 9). They operate shield-less, using both hands to hold the lance steady while charging the enemy, whereafter they change their fighting style to a one-handed grip in close combat. The Xystophoroi wear heavy armour, either bronze muscle cuirasses or colourful linothorakes; decorated Phrygian, Attic, or Boiotian helmets; and protect their legs with bronze greaves. Their main strength as heavy shock cavalry lies in a devastating charge into enemy cavalry, or the flanks and backs of infantry engaged in melee. Though they can hold their own for a while, the Xystophoroi should not stay in close combat too long. Especially against spear units or under heavy fire by skirmishers, they might face heavy losses due to their lack of shields.
+

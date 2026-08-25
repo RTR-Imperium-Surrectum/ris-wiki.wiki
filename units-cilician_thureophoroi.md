@@ -1,0 +1,69 @@
+# Cilician Thureophoroi
+
+[← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+
+<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/cilician_thureophoroi_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/cilician_thureophoroi.png" alt="Cilician Thureophoroi unit card" width="164" align="right"></a>
+
+**Class:** spearmen · **Category:** infantry
+
+## Stats
+
+| | | Rank in roster |
+|---|---:|---|
+| Attack | 14 | `███████···` 73% |
+| Charge bonus | 9 | `███·······` 33% |
+| Weapon | spear | |
+| Armour | 9 | `█████·····` 50% |
+| Defence skill | 25 | `███████···` 74% |
+| Shield | 5 | `██████····` 57% |
+| Morale | 12 | `██████····` 58% |
+| Discipline | normal | |
+| Training | highly_trained | |
+| Recruitment cost | 1,853 dn | `████······` 42% |
+| Upkeep per turn | 678 dn | `██████····` 63% |
+| Turns to recruit | 3 |  |
+
+
+**In battle:** Can sap · Very good stamina
+
+<details>
+<summary>The full attribute list, as the unit file writes it (4)</summary>
+
+`sea_faring`, `hide_forest`, `can_sap`, `very_hardy`
+
+The names above are the game's own wording for these flags. A flag the mod's text never
+puts into words is left as the file writes it rather than given a meaning it never states.
+
+</details>
+
+## Who can recruit it
+
+A core roster unit for one faction, which can raise it anywhere it holds the right building:
+
+[Cilician Pirates](/Tarnholm/ris-wiki/wiki/factions-cilicians)
+
+Any faction holding one of the provinces below can field it.
+
+<details>
+<summary>Exactly what a settlement must have, route by route (5)</summary>
+
+| Building | Also requires |
+|---|---|
+| Region Information Scroll | Tier 2 Military Industrial Complex · Reforms 2 · Cilician area of recruitment · Any Government \| Tier 2 Colony not built |
+| Indirect Rule | Tier 2 Military Industrial Complex · Cilician thureophoroi reforms · Tier 1 Colony |
+| Direct Rule | Tier 2 Military Industrial Complex · Cilician thureophoroi reforms · Tier 1 Colony |
+| Homeland | Tier 2 Military Industrial Complex · Cilician thureophoroi reforms |
+| Region Information Scroll | Tier 2 Military Industrial Complex · Reforms 2 · Cilician area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built |
+
+</details>
+
+### Areas of recruitment
+
+| Zone | Provinces |
+|---|---:|
+| [Cilician](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#cilician) | 9 |
+
+## Description
+
+To Do
+

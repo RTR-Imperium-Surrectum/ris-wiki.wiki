@@ -1,0 +1,64 @@
+# Scythian Horse Archers
+
+[← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+
+<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/scythian_horse_archers_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/scythian_horse_archers.png" alt="Scythian Horse Archers unit card" width="164" align="right"></a>
+
+**Class:** missile · **Category:** cavalry · **Men per unit:** 32
+
+## Stats
+
+| | | Rank in roster |
+|---|---:|---|
+| Attack | 10 | `███·······` 27% |
+| Charge bonus | 15 | `██████····` 64% |
+| Weapon | none | |
+| Armour | 3 | `██········` 22% |
+| Defence skill | 13 | `█·········` 14% |
+| Shield | 0 | `█·········` 0% |
+| Morale | 9 | `███·······` 28% |
+| Discipline | normal | |
+| Training | trained | |
+| Men per unit | 32 | `██········` 18% |
+| Recruitment cost | 1,766 dn | `████······` 36% |
+| Upkeep per turn | 711 dn | `███████···` 68% |
+| Turns to recruit | 2 |  |
+
+
+**In battle:** Can form Cantabrian circle · Very good stamina
+
+<details>
+<summary>The full attribute list, as the unit file writes it (6)</summary>
+
+`sea_faring`, `hide_forest`, `cantabrian_circle`, `no_custom`, `mercenary_unit`, `very_hardy`
+
+The names above are the game's own wording for these flags. A flag the mod's text never
+puts into words is left as the file writes it rather than given a meaning it never states.
+
+</details>
+
+## Who can recruit it
+
+No faction has this on its core roster: it can be raised only in the provinces below.
+
+Any faction holding one of the provinces below can field it.
+
+<details>
+<summary>Exactly what a settlement must have, route by route (1)</summary>
+
+| Building | Also requires |
+|---|---|
+| Region Information Scroll | Garrison Building or Tier 1 Military Industrial Complex · Scythian area of recruitment · not Dahae area of recruitment · not Alanic area of recruitment · Any Government \| Tier 2 Colony not built |
+
+</details>
+
+### Areas of recruitment
+
+| Zone | Provinces |
+|---|---:|
+| [Scythian](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#scythian) | 68 |
+
+## Description
+
+While it is true we have lost some of our old ways, even now many a common Scythian man is raised on horseback, with a bow in his hand. When the need arises, we shall call upon the Scythian Levy Horsemen. While they have no armour and are not trained to fight in formation, they are numerous, and they are expert bowmen. As long as these men are kept out of close combat, they will do us great service, raining clouds of arrows upon our hated enemies!
+

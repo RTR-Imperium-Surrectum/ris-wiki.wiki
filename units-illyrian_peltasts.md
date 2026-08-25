@@ -1,0 +1,67 @@
+# Slave Javelinmen
+
+[← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+
+<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/illyrian_peltasts_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/illyrian_peltasts.png" alt="Slave Javelinmen unit card" width="164" align="right"></a>
+
+**Class:** missile · **Category:** infantry
+
+## Stats
+
+| | | Rank in roster |
+|---|---:|---|
+| Attack | 9 | `█·········` 14% |
+| Charge bonus | 2 | `█·········` 8% |
+| Weapon | spear | |
+| Armour | 1 | `█·········` 0% |
+| Defence skill | 12 | `█·········` 10% |
+| Shield | 0 | `█·········` 0% |
+| Morale | 4 | `█·········` 0% |
+| Discipline | low | |
+| Training | untrained | |
+| Recruitment cost | 900 dn | `█·········` 2% |
+| Upkeep per turn | 329 dn | `█·········` 8% |
+| Turns to recruit | 2 |  |
+
+
+**In battle:** Can swim · Can hide in long grass · Very good stamina
+
+<details>
+<summary>The full attribute list, as the unit file writes it (5)</summary>
+
+`sea_faring`, `can_swim`, `hide_forest`, `hide_long_grass`, `very_hardy`
+
+The names above are the game's own wording for these flags. A flag the mod's text never
+puts into words is left as the file writes it rather than given a meaning it never states.
+
+</details>
+
+## Who can recruit it
+
+A core roster unit for 9 factions, each able to raise it anywhere they hold the right building:
+
+[Ardiaei](/Tarnholm/ris-wiki/wiki/factions-ardiaei) · [Daesitiates](/Tarnholm/ris-wiki/wiki/factions-daesitiates) · [Dardania](/Tarnholm/ris-wiki/wiki/factions-dardania) · [Delmatae](/Tarnholm/ris-wiki/wiki/factions-delmatae) · [Histri](/Tarnholm/ris-wiki/wiki/factions-histri) · [Iapodes](/Tarnholm/ris-wiki/wiki/factions-iapodes) · [Illyrian Kingdom](/Tarnholm/ris-wiki/wiki/factions-illyrian_kingdom) · [Labeatae](/Tarnholm/ris-wiki/wiki/factions-labeatae) · [Liburni](/Tarnholm/ris-wiki/wiki/factions-liburni)
+
+<details>
+<summary>Exactly what a settlement must have, route by route (3)</summary>
+
+| Building | Also requires |
+|---|---|
+| Indirect Rule | Garrison Building or Tier 1 Military Industrial Complex · Tier 1 Colony |
+| Direct Rule | Garrison Building or Tier 1 Military Industrial Complex · Tier 1 Colony |
+| Homeland | Garrison Building or Tier 1 Military Industrial Complex |
+
+</details>
+
+## Description
+
+One peculiarity of the Illyrians’ style of warfare was that their slaves fought alongside them, with some rich individuals being able to field several hundred slaves. Deployed as skirmishers, and equipped with neither shield nor armour, these men are expected to harass enemy formations prior to the proper infantry’s engaging the enemy line of battle. Only suitable for ambushing, missile combat, and harassing the enemy flanks and rear, these slave-conscripts are generally unable to engage in close combat for any duration of time.
+
+### Historical background
+
+Slavery was an important part of the economy for many ancient societies, with the Illyrians being no exception. Their local ‘big men’ or elites often traded local resources such as cereals, hides, timber, metal ores, as well as human resources like mercenaries and, of course, slaves (Wilkes, The Illyrians (1996), p. 109). Strabo’s account of Italic and later Roman commercial activity in Istria, possibly with the Histri, also provides valuable information on what the Illyrians could have been trading. They “load on wagons and carry inland the products of the sea, and wine stored in wooden jars, and also olive oil, while the former [the Italics] get in exchange slaves, cattle, and hides” (Strab. 5.1.8.).
+
+Slave trade could provide a large income, and the Illyrians' regular pillaging and raiding of their neighbours must have provided numerous slaves. In 231 BC, the Ardiaei under Queen Teuta bribed a garrison of 800 Gallic mercenaries to allow them to enter the Epirote city of Phoinike (Phoenice). Subsequently, the Illyrians looted and enslaved its entire population, forcing the Epirotes to offer attractive peace terms (Wilkes (1996), pp. 157-8). This action sent shockwaves around Greece, as Polybius (2.6) tells of the widespread horror among the Greeks to find “the most securely placed and powerful city of Epirus thus unexpectedly reduced to slavery, they one and all began to feel anxious, not merely as in former times for their property in open country, but for the safety of their own persons and cities”. How dare the barbarian enslave the civilised Greek! This relationship was not entirely one-sided, however, as Livy notes that in 170 BC during the Third Macedonian War, the Macedonians under Perseus took the Penestae settlement of Uscana (Hyskana), capturing the entire population of “Uscanians and Illyrians [who] were sold as slaves to the Penestae” (Liv. 43.18). Not every Illyrian society treated slaves the same. Pseudo-Skylax (21.1/2) describes Liburnian society as an oddity “ruled by women; and the women are (wives) of free men, but mingle with their own slaves and with the men of the nearby lands”.
+
+Those slaves who formed a part of Illyrian armies were, of course, given the most menial tasks, and were the most expendable component of the Illyrian host. According to Theopompus (FGrH 115 F40), the Ardiaei were supposed to have possessed more than 300,000 serfs at the height of their power, whose legal situation was identical to that of the Helots of Sparta, and was therefore a significant source of potential manpower during war. According to Agatharchidis, the Dardanoi also possessed many slaves; some of them more than a thousand each. As a final illustration of this phenomenon, Justin notes that one Dardanian raid upon Macedonia resulting in over 20,000 prisoners being taken (Justin, 29.4). These slaves were primarily responsible for agricultural labour, but, like the helots of Sparta, could also be forced to accompany their masters to war.
+

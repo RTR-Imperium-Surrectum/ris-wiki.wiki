@@ -1,0 +1,64 @@
+# Mercenary Median Light Cavalry
+
+[← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+
+<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_sogdian_mounted_javelineers_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_sogdian_mounted_javelineers.png" alt="Mercenary Median Light Cavalry unit card" width="164" align="right"></a>
+
+> **Mercenary.** Hired from a regional pool, not recruited from a building. The mod already names it as one.
+
+**Class:** missile · **Category:** cavalry · **Men per unit:** 32
+
+## Stats
+
+| | | Rank in roster |
+|---|---:|---|
+| Attack | 9 | `█·········` 14% |
+| Charge bonus | 16 | `███████···` 69% |
+| Weapon | spear | |
+| Armour | 3 | `██········` 22% |
+| Defence skill | 13 | `█·········` 14% |
+| Shield | 3 | `████······` 37% |
+| Morale | 8 | `██········` 19% |
+| Discipline | normal | |
+| Training | trained | |
+| Men per unit | 32 | `██········` 18% |
+| Recruitment cost | 2,092 dn | `█████·····` 54% |
+| Upkeep per turn | 562 dn | `███·······` 31% |
+| Turns to recruit | 2 |  |
+
+
+**In battle:** Can form Cantabrian circle · Very good stamina
+
+<details>
+<summary>The full attribute list, as the unit file writes it (5)</summary>
+
+`sea_faring`, `hide_forest`, `cantabrian_circle`, `mercenary_unit`, `very_hardy`
+
+The names above are the game's own wording for these flags. A flag the mod's text never
+puts into words is left as the file writes it rather than given a meaning it never states.
+
+</details>
+
+## Where to hire it
+
+Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
+offered by **2 pools** covering **9 regions**, at **3,832–4,282 dn** to hire and **1–2 experience**.
+
+At least one of those pools sells to **any faction** that has an army in range — no faction restriction.
+
+Some pools additionally restrict it to [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) · [Seleucid Rebels `seleucid_rebels`](/Tarnholm/ris-wiki/wiki/factions-non-playable) _(not playable)_ · [Seleucid Rebels `seleucid_rebels2`](/Tarnholm/ris-wiki/wiki/factions-non-playable) _(not playable)_.
+
+<details>
+<summary>The 9 regions where this unit appears in a mercenary pool</summary>
+
+[Kadousia](/Tarnholm/ris-wiki/wiki/regions-Kadousia) · [Matiane](/Tarnholm/ris-wiki/wiki/regions-Matiane) · [Media](/Tarnholm/ris-wiki/wiki/regions-Media) · [Notia Parthia](/Tarnholm/ris-wiki/wiki/regions-Notia_Parthia) · [Pedias Atropatene](/Tarnholm/ris-wiki/wiki/regions-Pedias_Atropatene) · [Rhagiane](/Tarnholm/ris-wiki/wiki/regions-Rhagiane) · [Sagartia](/Tarnholm/ris-wiki/wiki/regions-Sagartia) · [Syromedia](/Tarnholm/ris-wiki/wiki/regions-Syromedia) · [Tracheia Atropatene](/Tarnholm/ris-wiki/wiki/regions-Tracheia_Atropatene)
+
+</details>
+
+> The **Recruitment cost** in the stats table above is the EDU figure the engine uses for
+> building-recruited units. What you actually pay for this unit is the pool price above.
+
+## Description
+
+These are low-tier light cavalry, but their speed makes them perfect for harassing the flanks of the enemy line.
+

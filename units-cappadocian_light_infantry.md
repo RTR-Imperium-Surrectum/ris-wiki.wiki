@@ -1,0 +1,79 @@
+# Cappadocian Light Infantry
+
+[← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+
+<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/cappadocian_light_infantry_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/cappadocian_light_infantry.png" alt="Cappadocian Light Infantry unit card" width="164" align="right"></a>
+
+**Class:** spearmen · **Category:** infantry
+
+## Stats
+
+| | | Rank in roster |
+|---|---:|---|
+| Attack | 10 | `███·······` 27% |
+| Charge bonus | 9 | `███·······` 33% |
+| Weapon | spear | |
+| Armour | 2 | `█·········` 13% |
+| Defence skill | 25 | `███████···` 74% |
+| Shield | 2 | `███·······` 26% |
+| Morale | 11 | `████······` 40% |
+| Discipline | impetuous | |
+| Training | trained | |
+| Recruitment cost | 1,591 dn | `██········` 23% |
+| Upkeep per turn | 582 dn | `████······` 36% |
+| Turns to recruit | 2 |  |
+
+
+**In battle:** Can sap · Very good stamina
+
+<details>
+<summary>The full attribute list, as the unit file writes it (4)</summary>
+
+`sea_faring`, `hide_forest`, `can_sap`, `very_hardy`
+
+The names above are the game's own wording for these flags. A flag the mod's text never
+puts into words is left as the file writes it rather than given a meaning it never states.
+
+</details>
+
+## Who can recruit it
+
+A core roster unit for one faction, which can raise it anywhere it holds the right building:
+
+[Cappadocia](/Tarnholm/ris-wiki/wiki/factions-cappadocia)
+
+Any faction holding one of the provinces below can field it.
+
+<details>
+<summary>Exactly what a settlement must have, route by route (7)</summary>
+
+| Building | Also requires |
+|---|---|
+| Region Information Scroll | Garrison Building or Tier 1 Military Industrial Complex · Cappadocian area of recruitment · Any Government \| Tier 2 Colony not built |
+| Indirect Rule | Garrison Building or Tier 1 Military Industrial Complex · Tier 1 Colony |
+| Indirect Rule | Garrison Building or Tier 1 Military Industrial Complex · not Greek area of recruitment · Tier 1 Colony |
+| Direct Rule | Garrison Building or Tier 1 Military Industrial Complex · Tier 1 Colony |
+| Direct Rule | Garrison Building or Tier 1 Military Industrial Complex · not Greek area of recruitment · Tier 1 Colony |
+| Homeland | Garrison Building or Tier 1 Military Industrial Complex |
+| Homeland | Garrison Building or Tier 1 Military Industrial Complex · not Greek area of recruitment |
+
+</details>
+
+### Areas of recruitment
+
+| Zone | Provinces |
+|---|---:|
+| [Cappadocian](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#cappadocian) | 19 |
+
+## Description
+
+While history often remembers Cappadocia for its formidable cavalry, when war comes to this land, the core of its regional defence and local levies relies on the hardy men of its interior villages who take up arms to fight as flexible light infantry. Though not strong enough to serve in the main battle line, they perform extremely well in flanking manoeuvres, skirmishes, and chasing after enemy light units. When thus pelting the enemy with their javelins, Cappadocian Light Infantry are most capable of using their home region's mountainous terrain to their advantage. Indeed, their main weapon is the javelin, and they go into battle with a bundle of these, along with short spears, daggers, and small shields for their protection. After all, Cappadocia, the land of beautiful horses, also needs beautiful infantry in its armies to survive against the empires that border its lands and threaten its autonomy.
+
+### Historical background
+
+Cappadocia’s military reputation was demonstrated during the Wars of the Diadochi and against the great empires of the East. At the Battle of Gaugamela (331 BC), Cappadocian forces proved their martial skills by overwhelming Alexander the Great's Asian and Greek mercenary cavalry, only being stopped when the elite Thessalians halted their advance (Arr. Anab. 3.7-16). Following the collapse of the Achaemenid Empire, Eumenes of Cardia was appointed satrap of the region. To secure his fragile new domain, Eumenes distributed cities to his associates and famously raised thousands of local troops through tax exemptions and gifts. Significantly, both Eumenes and the subsequent Seleucid Basileis aggressively colonised the Cappadocian interior, but unlike in other regions of Asia Minor where the Greeks formed great poleis, Hellenistic settlement in Cappadocia took the form of fortified rural villages. Over the decades, these Greek and hybridised settlements integrated with the surrounding native Anatolian population, creating a fertile and deeply militarised recruiting ground for regional rulers (Cohen, The Hellenistic Settlements in Europe, the Islands, and Asia Minor (1995), pp. 43-4).
+
+For centuries, Cappadocia became caught up in geopolitical power struggles between the dominating empires of the time. During the Seleucid and Pergamene era, its local rulers like Ariarathes III and IV focused on maintaining good relations with western powers, shifting alliances between the Seleucids to Pergamon and Rome to survive (182-79 BC; Polybius, 23.9, 24.1, 14-15, 25.2, 27.7). Later, during the 2nd and 1st centuries BC, the region was conquered and ravaged by Mithridates VI of Pontos. He used a combined strategy  of marriage (it is quite likely that queen Laodike, the wife of Mithridates V of Pontos, belonged to the dynasty of the Cappadocian Ariarathids), assassination, and the installation of puppet kings (Mithridates placed his own son, Ariarathes IX, on the throne of Cappadocia) to dominate Cappadocia and challenge the status quo (Ballesteros-pastor, “The Meeting Between Marius and Mithridates and the Pontic Policy in Cappadocia”, in: Cedrus 2 (2014), pp. 225-39). Once Mithridates was defeated, the region gradually transitioned to Roman rule. After decades of civil war, noble disaffection, and Roman interventions, the kingdom was heavily indebted until its last king, Archelaos, restored economic stability (Strabo, 12.537, 14.671; Josephus, Jewish Antiquities 16.131). Archelaos was eventually summoned to Rome, where he was put on trial for suspected trouble but was exonerated, eventually dying of old age (Diodorus, 57.17; Suetonius, Tiberius 37; Tacitus, Annals 2.42; Philostratus, Vita Apollonii 1.12). Cappadocia was then annexed into the Roman Empire under Emperor Tiberius in 17 AD.
+
+As a basis for this unit’s equipment in RIS, finally, we might cite Herodotos, who writes: "The Paphlagonians in the army had woven helmets on their heads, and small shields and short spears, and also javelins and daggers; they wore their native shoes that reach midway to the knee. The Ligyes and Matieni and Mariandyni and Syrians were equipped like the Paphlagonians. These Syrians are called by the Persians, Cappadocians" (Hdt. 7.72.1).
+

@@ -1,0 +1,69 @@
+# Caucasian Hillmen
+
+[← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+
+<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/caucasian_hillmen_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/caucasian_hillmen.png" alt="Caucasian Hillmen unit card" width="164" align="right"></a>
+
+**Class:** light · **Category:** infantry · **Men per unit:** 60
+
+## Stats
+
+| | | Rank in roster |
+|---|---:|---|
+| Attack | 5 | `█·········` 0% |
+| Charge bonus | 11 | `████······` 39% |
+| Weapon | axe | |
+| Armour | 1 | `█·········` 0% |
+| Defence skill | 15 | `██········` 24% |
+| Shield | 4 | `█████·····` 48% |
+| Morale | 7 | `█·········` 12% |
+| Discipline | impetuous | |
+| Training | untrained | |
+| Men per unit | 60 | `████████··` 84% |
+| Recruitment cost | 1,491 dn | `██········` 16% |
+| Upkeep per turn | 546 dn | `███·······` 26% |
+| Turns to recruit | 2 |  |
+
+
+**In battle:** Can hide in long grass · Can sap · Very good stamina
+
+<details>
+<summary>The full attribute list, as the unit file writes it (5)</summary>
+
+`sea_faring`, `hide_forest`, `hide_long_grass`, `can_sap`, `very_hardy`
+
+The names above are the game's own wording for these flags. A flag the mod's text never
+puts into words is left as the file writes it rather than given a meaning it never states.
+
+</details>
+
+## Who can recruit it
+
+A core roster unit for 9 factions, each able to raise it anywhere they hold the right building:
+
+[Albanians](/Tarnholm/ris-wiki/wiki/factions-albanians) · [Armenia](/Tarnholm/ris-wiki/wiki/factions-armenia) · [Armenia Minor](/Tarnholm/ris-wiki/wiki/factions-armenia_minor) · [Colchians](/Tarnholm/ris-wiki/wiki/factions-colchians) · [Commagene](/Tarnholm/ris-wiki/wiki/factions-commagene) · [Heniochi](/Tarnholm/ris-wiki/wiki/factions-heniochi) · [Iberians](/Tarnholm/ris-wiki/wiki/factions-iberians) · [Mossynoeci](/Tarnholm/ris-wiki/wiki/factions-mossynoeci) · [Sophene](/Tarnholm/ris-wiki/wiki/factions-sophene)
+
+Any faction holding one of the provinces below can field it.
+
+<details>
+<summary>Exactly what a settlement must have, route by route (4)</summary>
+
+| Building | Also requires |
+|---|---|
+| Region Information Scroll | Garrison Building or Tier 1 Military Industrial Complex · Caucasian area of recruitment · Any Government \| Tier 2 Colony not built |
+| Indirect Rule | Garrison Building or Tier 1 Military Industrial Complex · Tier 1 Colony |
+| Direct Rule | Garrison Building or Tier 1 Military Industrial Complex · Tier 1 Colony |
+| Homeland | Garrison Building or Tier 1 Military Industrial Complex |
+
+</details>
+
+### Areas of recruitment
+
+| Zone | Provinces |
+|---|---:|
+| [Caucasian](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#caucasian) | 29 |
+
+## Description
+
+These men come from the heart of the mountains around Armenia. They are armed with a Scythian axe. They are effective in ambushes and are decent at holding their own against other infantry, but it is best not to rely on them for every situation, as they are not professional troops. Their defense leaves a lot to be desired due to the small shield, but on offense they can cause a lot of damage.
+

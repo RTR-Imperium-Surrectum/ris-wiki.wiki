@@ -1,0 +1,59 @@
+# Galatian Ambacti
+
+[← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+
+<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/galatian_ambacti_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/galatian_ambacti.png" alt="Galatian Ambacti unit card" width="164" align="right"></a>
+
+**Class:** heavy · **Category:** infantry · **Men per unit:** 40
+
+## Stats
+
+| | | Rank in roster |
+|---|---:|---|
+| Attack | 15 | `████████··` 84% |
+| Charge bonus | 24 | `████████··` 80% |
+| Weapon | spear | |
+| Armour | 14 | `████████··` 81% |
+| Defence skill | 27 | `█████████·` 85% |
+| Shield | 5 | `██████····` 57% |
+| Morale | 14 | `████████··` 80% |
+| Discipline | normal | |
+| Training | untrained | |
+| Men per unit | 40 | `████······` 36% |
+| Recruitment cost | 2,426 dn | `███████···` 68% |
+| Upkeep per turn | 888 dn | `█████████·` 85% |
+| Turns to recruit | 4 |  |
+
+
+**In battle:** Can sap · Very good stamina
+
+<details>
+<summary>The full attribute list, as the unit file writes it (4)</summary>
+
+`sea_faring`, `hide_forest`, `can_sap`, `very_hardy`
+
+The names above are the game's own wording for these flags. A flag the mod's text never
+puts into words is left as the file writes it rather than given a meaning it never states.
+
+</details>
+
+## Who can recruit it
+
+A core roster unit for 3 factions, each able to raise it anywhere they hold the right building:
+
+[Galatians](/Tarnholm/ris-wiki/wiki/factions-galatians) · [Scordisci](/Tarnholm/ris-wiki/wiki/factions-scordisci) · [Tylis](/Tarnholm/ris-wiki/wiki/factions-tylis)
+
+<details>
+<summary>Exactly what a settlement must have, route by route (2)</summary>
+
+| Building | Also requires |
+|---|---|
+| Direct Rule | Tier 3 Military Industrial Complex · Tier 2 Colony |
+| Homeland | Tier 2 Military Industrial Complex |
+
+</details>
+
+## Description
+
+Protected by iron helmets and metal chainmail as well as a reinforced thureos shield, these men can easily survive the first attack of the enemy’s skirmishers before charging onto his line and hacking their way through with their long swords that are made by the famed Celtic ironsmiths.
+

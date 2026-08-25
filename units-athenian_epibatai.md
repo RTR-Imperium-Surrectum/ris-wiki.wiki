@@ -1,0 +1,69 @@
+# Athenian Epibatai
+
+[← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+
+<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/athenian_epibatai_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/athenian_epibatai.png" alt="Athenian Epibatai unit card" width="164" align="right"></a>
+
+**Class:** light · **Category:** infantry
+
+## Stats
+
+| | | Rank in roster |
+|---|---:|---|
+| Attack | 10 | `███·······` 27% |
+| Charge bonus | 10 | `████······` 36% |
+| Weapon | spear | |
+| Armour | 9 | `█████·····` 50% |
+| Defence skill | 20 | `█████·····` 49% |
+| Shield | 5 | `██████····` 57% |
+| Morale | 11 | `████······` 40% |
+| Discipline | normal | |
+| Training | trained | |
+| Recruitment cost | 1,711 dn | `███·······` 33% |
+| Upkeep per turn | 626 dn | `█████·····` 49% |
+| Turns to recruit | 3 |  |
+
+
+**In battle:** Can sap · Very good stamina
+
+<details>
+<summary>The full attribute list, as the unit file writes it (4)</summary>
+
+`sea_faring`, `hide_forest`, `can_sap`, `very_hardy`
+
+The names above are the game's own wording for these flags. A flag the mod's text never
+puts into words is left as the file writes it rather than given a meaning it never states.
+
+</details>
+
+## Who can recruit it
+
+A core roster unit for one faction, which can raise it anywhere it holds the right building:
+
+[Athens](/Tarnholm/ris-wiki/wiki/factions-athens)
+
+Any faction holding one of the provinces below can field it.
+
+<details>
+<summary>Exactly what a settlement must have, route by route (5)</summary>
+
+| Building | Also requires |
+|---|---|
+| Region Information Scroll | Trade Port · Athenian area of recruitment · Any Government \| Tier 2 Colony not built |
+| Indirect Rule | Trade Port · Tier 1 Colony |
+| Direct Rule | Trade Port · Tier 1 Colony |
+| Homeland | Trade Port |
+| Region Information Scroll | Trade Port · Athenian area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built |
+
+</details>
+
+### Areas of recruitment
+
+| Zone | Provinces |
+|---|---:|
+| [Athenian](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#athenian) | 4 |
+
+## Description
+
+Athenian Marines or Epibatai were never numerous, but they are trained to fight with every possible weapon in every kind of situation. These men of the Hoplite class serve aboard Athenian warships, but can also be used for landing operations or to defend your coasts and harbours against the enemy. Protected by reinforced Linothorakes, a round Aspis shield and Attic helmets produced in the Kerameikos, they use their curved Kopis swords to hack at the enemy at close quarters, the usual way of fighting on the board of a triere. Their shield portrays a dolphin jumping over a trident against a background that resembles a sun disc lighting up the open sea. Such devotions were supposed to appease the sea god Poseidon, whom the Athenians had rejected in his competition with Athena.
+

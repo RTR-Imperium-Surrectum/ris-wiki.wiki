@@ -1,0 +1,75 @@
+# Cypriote Tarentine Cavalry
+
+[← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+
+<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/cypriot_tarentine_cavalry_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/cypriot_tarentine_cavalry.png" alt="Cypriote Tarentine Cavalry unit card" width="164" align="right"></a>
+
+**Class:** missile · **Category:** cavalry
+
+## Stats
+
+| | | Rank in roster |
+|---|---:|---|
+| Attack | 10 | `███·······` 27% |
+| Charge bonus | 23 | `████████··` 79% |
+| Weapon | spear | |
+| Armour | 3 | `██········` 22% |
+| Defence skill | 12 | `█·········` 10% |
+| Shield | 5 | `██████····` 57% |
+| Morale | 12 | `██████····` 58% |
+| Discipline | normal | |
+| Training | untrained | |
+| Recruitment cost | 1,728 dn | `███·······` 34% |
+| Upkeep per turn | 696 dn | `███████···` 65% |
+| Turns to recruit | 2 |  |
+
+
+**In battle:** Can form Cantabrian circle · Very good stamina
+
+<details>
+<summary>The full attribute list, as the unit file writes it (4)</summary>
+
+`sea_faring`, `hide_forest`, `cantabrian_circle`, `very_hardy`
+
+The names above are the game's own wording for these flags. A flag the mod's text never
+puts into words is left as the file writes it rather than given a meaning it never states.
+
+</details>
+
+## Who can recruit it
+
+No faction has this on its core roster: it can be raised only in the provinces below.
+
+Any faction holding one of the provinces below can field it.
+
+<details>
+<summary>Exactly what a settlement must have, route by route (1)</summary>
+
+| Building | Also requires |
+|---|---|
+| Region Information Scroll | Garrison Building or Tier 1 Military Industrial Complex · Cypriot area of recruitment · Any Government \| Tier 2 Colony not built |
+
+</details>
+
+### Areas of recruitment
+
+| Zone | Provinces |
+|---|---:|
+| [Cypriot](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#cypriot) | 5 |
+
+## Description
+
+These light cavalrymen are equipped in the Tarantine fashion, with javelins and machaira swords, supplemented by round aspis shields for defence that often bear a fearsome gorgoneion head. Their mobile role on the battlefield is to harass the enemy wherever possible: to strike from range, withdraw, and exploit exposed flanks. The Cypriote Tarantine Cavalry wear a varied mix of headgear, most commonly Phrygian helmets or caps, but also konos and pilos helmet types. Some helmets bear side projections or feather fittings, adding both distinction and display. Their clothing also reflects Cyprus’ cultural crossroads. Many wear Greek tunics and Macedonian cloaks, while others display eastern garments and trousers in the Anatolian or Persian style. Armour is rare among these men, though a few riders are protected by linothorakes. This diversity gives the unit both flexibility and speed, but their light armour means that these men should avoid sustained melee or concentrated missile fire.
+
+### Historical background
+
+The appearance of Cypriote Tarantine-style cavalry is known primarily from terracotta votive figurines found in sanctuaries across Cyprus, especially at the temple of Apollo Hylates at Kourion in the south. These figures, dating from the late 4th to mid-3rd century BC, depict mounted warriors armed with javelins and small shields, clearly performing the skirmishing role commonly associated with Tarantine cavalry in the Hellenistic world. Several examples carry aspis shields decorated with gorgoneia and wear Phrygian helmets, confirming both their Greek equipment and eastern stylistic elements (Cesnola Collection, MET inv. 74.51.1784; 74.51.1659). Other figurines from Kourion and Idalion (near modern Dali in the district of Nicosia) show riders in the act of throwing javelins, reinforcing their identification as light missile cavalry (Young and Young (1955), pp. 104–106; MET inv. 74.51.1656).
+
+Cyprus in the Hellenistic period was a meeting point of Greek and Near Eastern traditions, and this is reflected in its cavalry’s appearance. While many riders wear Greek tunics and cloaks, others display eastern dress such as trousers and head-scarves comparable to Anatolian or Persian attire (Karageorghis et al., The Cesnola Collection of Cypriot Art: Terracottas (2016), no. 285, pp. 167–77, p. 262). Such variation likely mirrors the island’s mixed population and long Achaemenid heritage, as well as the continued exchange with neighbouring Anatolia and the Levant. The Phrygian helmet itself, common among the figurines, was widely used across the eastern Mediterranean, and became a hallmark of Hellenistic light troops.
+
+Cyprus was caught up in the unravelling of the Empire of Alexander the Great. Ptolemy took a special interest in the island, as it was crucial for naval dominance (Petrides, Introduction to the History of Cyprus (2013), pp. 22-24). It fell under definitive Ptolemaic control in 294 BC, and the island was largely Hellenised thereafter. Under Ptolemaic rule, Cyprus was a key naval and military base, and local cavalry would have served both the island’s defence and expeditionary forces. The adoption of the Tarantine style, light horsemen specialising in javelin skirmishing, fits the wider Hellenistic trend of employing agile cavalry for screening, scouting, ambushing, and harassing roles on the battlefield. This Cypriote variant, however, retains distinctive local features, notably the gorgoneion shields and eastern garments, marking them as products of Cyprus’ unique cultural and military environment.
+
+The first Roman intervention in Cyprus happened in 168 BC, when Popillius Laenas forced Antiochus IV to retreat his forces from Cyprus. In 58 BC Rome laid a more direct claim on the island, after Clodius Pulcher was kidnapped off its coast (Petrides (2013), p. 52). Stabo (XIV, 6) paints a vivid picture of how little things can have far-reaching consequences:
+
+“Publius Claudius Pulcher; for the latter, having fallen into the hands of the bands of pirates, the Cilicians then being at the height of their power, and, being asked for a ransom, sent a message to the king (Ptolemy of Cyprus was the king of Cyprus c. 80 BC – 58 BC. He was the younger brother of Ptolemy XII Auletes, king of Egypt) begging him to send and rescue him. The king indeed sent a ransom, but so utterly small that the pirates disdained to take it and sent it back again, but released him without ransom. Having safely escaped, he remembered the favour of both; and, when he became tribune of the people, he was so powerful that he had Marcus Cato sent to take Cyprus away from its possessor.”
+

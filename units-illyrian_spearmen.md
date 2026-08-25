@@ -1,0 +1,68 @@
+# Illyrian Epilektoi
+
+[← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+
+<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/illyrian_spearmen_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/illyrian_spearmen.png" alt="Illyrian Epilektoi unit card" width="164" align="right"></a>
+
+**Class:** heavy · **Category:** infantry
+
+## Stats
+
+| | | Rank in roster |
+|---|---:|---|
+| Attack | 15 | `████████··` 84% |
+| Charge bonus | 18 | `███████···` 72% |
+| Weapon | spear | |
+| Armour | 10 | `██████····` 55% |
+| Defence skill | 32 | `██████████` 96% |
+| Shield | 5 | `██████····` 57% |
+| Morale | 14 | `████████··` 80% |
+| Discipline | normal | |
+| Training | untrained | |
+| Recruitment cost | 2,304 dn | `██████····` 62% |
+| Upkeep per turn | 843 dn | `████████··` 83% |
+| Turns to recruit | 4 |  |
+
+
+**In battle:** Can hide in long grass · Can sap · Very good stamina
+
+<details>
+<summary>The full attribute list, as the unit file writes it (5)</summary>
+
+`sea_faring`, `hide_forest`, `hide_long_grass`, `can_sap`, `very_hardy`
+
+The names above are the game's own wording for these flags. A flag the mod's text never
+puts into words is left as the file writes it rather than given a meaning it never states.
+
+</details>
+
+## Who can recruit it
+
+A core roster unit for 4 factions, each able to raise it anywhere they hold the right building:
+
+[Ardiaei](/Tarnholm/ris-wiki/wiki/factions-ardiaei) · [Delmatae](/Tarnholm/ris-wiki/wiki/factions-delmatae) · [Illyrian Kingdom](/Tarnholm/ris-wiki/wiki/factions-illyrian_kingdom) · [Labeatae](/Tarnholm/ris-wiki/wiki/factions-labeatae)
+
+Any faction holding one of the provinces below can field it.
+
+<details>
+<summary>Exactly what a settlement must have, route by route (4)</summary>
+
+| Building | Also requires |
+|---|---|
+| Region Information Scroll | Tier 3 Military Industrial Complex · Reforms 2 · Southern illyrian area of recruitment · not Dardanian area of recruitment · Any Government \| Tier 2 Colony not built |
+| Direct Rule | Tier 3 Military Industrial Complex · Illyrian epilektoi reforms · Tier 2 Colony |
+| Homeland | Tier 2 Military Industrial Complex · Illyrian epilektoi reforms |
+| Region Information Scroll | Tier 2 Military Industrial Complex · Reforms 2 · Southern illyrian area of recruitment · not Dardanian area of recruitment · Dependency only \| Tier 1 Colony not built |
+
+</details>
+
+### Areas of recruitment
+
+| Zone | Provinces |
+|---|---:|
+| [Southern illyrian](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#southern-illyrian) | 29 |
+
+## Description
+
+Far and wide across the Greek and Roman worlds, the Illyrians are a byword for piracy, raids, and butchery. Their bloody legacy resounds across the ravaged coasts of Epirus, Italia, and Achaea; their skill as warriors acknowledged the world over. Yet, bravery and bloodlust are poor defense indeed against the lethal sting of an iron-tipped arrow or the stab of a Roman gladius. Therefore, Illyrian Heavy Infantry have made their entrance. Wearing bronze corselets, the distinctive Illyrian helm and bearing a large rectangular shield, these men are well-protected indeed. Yet their prowess at killing is in no way impeded by this armor; they remain free to use their lethal javelins and sharpened blades. Given half a chance, these men will rip apart all who stand in the way of their booty and loot.
+

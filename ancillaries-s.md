@@ -1,0 +1,2226 @@
+# Retinue — S
+
+[← all retinue](/Tarnholm/ris-wiki/wiki/ancillaries) · [all traits](/Tarnholm/ris-wiki/wiki/traits) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+
+**88** retinue members whose name begins with **S**.
+[A](/Tarnholm/ris-wiki/wiki/ancillaries-a) · [B](/Tarnholm/ris-wiki/wiki/ancillaries-b) · [C](/Tarnholm/ris-wiki/wiki/ancillaries-c) · [D](/Tarnholm/ris-wiki/wiki/ancillaries-d) · [E](/Tarnholm/ris-wiki/wiki/ancillaries-e) · [F](/Tarnholm/ris-wiki/wiki/ancillaries-f) · [G](/Tarnholm/ris-wiki/wiki/ancillaries-g) · [H](/Tarnholm/ris-wiki/wiki/ancillaries-h) · [I](/Tarnholm/ris-wiki/wiki/ancillaries-i) · [J](/Tarnholm/ris-wiki/wiki/ancillaries-j) · [K](/Tarnholm/ris-wiki/wiki/ancillaries-k) · [L](/Tarnholm/ris-wiki/wiki/ancillaries-l) · [M](/Tarnholm/ris-wiki/wiki/ancillaries-m) · [N](/Tarnholm/ris-wiki/wiki/ancillaries-n) · [O](/Tarnholm/ris-wiki/wiki/ancillaries-o) · [P](/Tarnholm/ris-wiki/wiki/ancillaries-p) · [Q](/Tarnholm/ris-wiki/wiki/ancillaries-q) · [R](/Tarnholm/ris-wiki/wiki/ancillaries-r) · **S** · [T](/Tarnholm/ris-wiki/wiki/ancillaries-t) · [U](/Tarnholm/ris-wiki/wiki/ancillaries-u) · [V](/Tarnholm/ris-wiki/wiki/ancillaries-v) · [W](/Tarnholm/ris-wiki/wiki/ancillaries-w) · [X](/Tarnholm/ris-wiki/wiki/ancillaries-x) · [Y](/Tarnholm/ris-wiki/wiki/ancillaries-y) · [Z](/Tarnholm/ris-wiki/wiki/ancillaries-z)
+
+### Sacred Band Captain
+
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/sacred_band.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Master of Horse](/Tarnholm/ris-wiki/wiki/ancillaries-m#master-of-horse), [Numidian Prince](/Tarnholm/ris-wiki/wiki/ancillaries-n#numidian-prince), [Lybo-Phoenician Officer](/Tarnholm/ris-wiki/wiki/ancillaries-l#lybo-phoenician-officer) · never for 18 of the cultures.
+
+**Effects:** +1 Influence, +1 Cavalry Command
+
+> Thanks to the rigorous training since he was a child, this man is now an expert in all aspects of training and leading cavalry.
+
+Acquisition is tied to the trait: [Green](/Tarnholm/ris-wiki/wiki/traits-g#green).
+
+<details>
+<summary>Cultures that never receive it (18)</summary>
+
+[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) · [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) · [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic) · [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) · [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) · [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) · [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) · [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) · [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian) · [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) · [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) · [Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian)
+
+</details>
+
+<details>
+<summary>How it is gained — 1 trigger, when a unit is trained in the governed city</summary>
+
+| When | Chance | Conditions |
+|---|---:|---|
+| when a unit is trained in the governed city | 1% | `TrainedUnitCategory cavalry and Attribute Command >= 3 and Trait GeneralExperience >= 3 and Attribute Influence > 4` |
+
+</details>
+
+---
+
+### Sacred Lover of Astarte
+
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/prostitute.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">
+
+**Effects:** +2 Fertility
+
+> This young woman is a servant in the local temple of Astarte. When the time to perform the rites of fertility in honour of her goddess comes, wrapped up in sweets fragrances, she uncontrollably dances to the sound of the cymbals and the kettledrums. When the dances end, she devotedly performs sacred sexual intercourse, offering part of the benefits to Astarte. There are many ways in which this man can take advantage of the arts of this sacred woman...
+
+Acquisition is tied to traits: [Reverent](/Tarnholm/ris-wiki/wiki/traits-r#reverent), [Wealthy](/Tarnholm/ris-wiki/wiki/traits-w#wealthy).
+
+<details>
+<summary>How it is gained — 1 trigger, ending a turn in a settlement</summary>
+
+| When | Chance | Conditions |
+|---|---:|---|
+| ending a turn in a settlement | 1% | `FactionType carthage and SettlementBuildingExists >= awesome_temple and Attribute Influence > 2 and Trait Wealthy >= 2 and Trait Pious >= 1 and RandomPercent < 10` |
+
+</details>
+
+---
+
+### Sacred Menhir Carver
+
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/muscular_man_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never for 13 of the cultures.
+
+**Effects:** +1 Influence, +10 Construction
+
+> This man shapes sacred menhirs that are used as eternal monuments to the gods.
+
+Acquisition is tied to the trait: [Devout](/Tarnholm/ris-wiki/wiki/traits-d#devout).
+
+<details>
+<summary>Cultures that never receive it (13)</summary>
+
+[Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) · [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) · [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) · [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) · [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) · [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian) · [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) · [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) · [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic) · [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) · [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman)
+
+</details>
+
+<details>
+<summary>How it is gained — 5 triggers, ending a turn in a settlement, at the end of the character's turn</summary>
+
+| When | Chance | Conditions |
+|---|---:|---|
+| ending a turn in a settlement | 2% | `Trait PublicFaith >= 1 and SettlementBuildingExists >= awesome_temple and IsGeneral` |
+| ending a turn in a settlement | 2% | `IsGeneral and RemainingMPPercentage = 100 and SettlementBuildingExists >= blacksmith and RandomPercent < 10 and ( CultureType barbarian or CultureType celtiberian or CultureType brittonic or CultureType germanic or Cultu…` |
+| at the end of the character's turn | 2% | `EndedInSettlement and RemainingMPPercentage = 100 and SettlementBuildingExists >= awesome_temple and SettlementBuildingExists >= blacksmith and RandomPercent < 10 and IsGeneral and ( CultureType barbarian or CultureType …` |
+| at the end of the character's turn | 2% | `EndedInSettlement and RemainingMPPercentage = 100 and SettlementBuildingExists >= large_temple and SettlementBuildingExists >= blacksmith and RandomPercent < 10 and IsGeneral` |
+| ending a turn in a settlement | 2% | `RemainingMPPercentage = 100 and SettlementBuildingExists <= pantheon and SettlementBuildingExists >= blacksmith and RandomPercent < 10 and IsGeneral` |
+
+</details>
+
+---
+
+### Sacred Snake
+
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/illyrian_snake.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">
+
+**Effects:** +1 Fertility
+
+> The serpent cult is widespread among Illyrians, especially in the south. The serpent is a symbol of potency and fertility, and the protector of the domestic hearth. This mystic animal is connected with the cult of the ancestors and with the magical-religious complex of the fertility of the earth and of the woman.
+
+Acquisition is tied to traits: [Reverent](/Tarnholm/ris-wiki/wiki/traits-r#reverent), [Favour of the Gods](/Tarnholm/ris-wiki/wiki/traits-f#favour-of-the-gods).
+
+<details>
+<summary>How it is gained — 2 triggers, ending a turn in a settlement</summary>
+
+| When | Chance | Conditions |
+|---|---:|---|
+| ending a turn in a settlement | 1% | `Trait Pious >= 3 and RemainingMPPercentage = 100 and HasResource aor_southern_illyrian and CultureType illyrian` |
+| ending a turn in a settlement | 1% | `Trait ReligiousMania >= 2 and RemainingMPPercentage = 100 and HasResource aor_southern_illyrian and CultureType illyrian` |
+
+</details>
+
+---
+
+### Sacred Woodpecker
+
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/woodpecker.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** — one in the world at a time · never alongside [Pet Woodpecker](/Tarnholm/ris-wiki/wiki/ancillaries-p#pet-woodpecker).
+
+**Effects:** -1 Unrest, +1 Influence
+
+> This crowned statue of a woodpecker, an animal sacred to Mars, serves as this man's standard and accompanies him everywhere he goes.
+
+Acquisition is tied to traits: NaturalCharisma, [Reverent](/Tarnholm/ris-wiki/wiki/traits-r#reverent).
+
+<details>
+<summary>How it is gained — 2 triggers, ending a turn in a settlement</summary>
+
+| When | Chance | Conditions |
+|---|---:|---|
+| ending a turn in a settlement | 2% | `Trait NaturalCharisma >= 3 and FactionType picentes` |
+| ending a turn in a settlement | 2% | `Trait Pious >= 1 and FactionType picentes` |
+
+</details>
+
+---
+
+### Sacrificer
+
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/priestcart.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">
+
+**Effects:** +1 Law
+
+> This man has been elected as zebach and now is in charge of making the sacred sacrifices in one of the main temples of his city. Either developing expiatory sacrifices or ritual holocausts of animals, this sacrificer is capable of correctly performing the necessary rituals to win the favour of the gods.
+
+Acquisition is tied to traits: [Reverent](/Tarnholm/ris-wiki/wiki/traits-r#reverent), [Wealthy](/Tarnholm/ris-wiki/wiki/traits-w#wealthy).
+
+<details>
+<summary>How it is gained — 1 trigger, ending a turn in a settlement</summary>
+
+| When | Chance | Conditions |
+|---|---:|---|
+| ending a turn in a settlement | 1% | `FactionType carthage and SettlementBuildingExists >= awesome_temple and Attribute Influence > 2 and Trait Wealthy >= 1 and Trait Pious >= 1 and RandomPercent < 10` |
+
+</details>
+
+---
+
+### Saffron Merchant
+
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/explorer.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">
+
+**Effects:** +10 Trading
+
+> This man is selling saffron, the fabric of the Gods. The stigma of the crocus or krokos flower produces a strong, yellow colour which can be added to clothes or food. Dionysios is known to wear a saffron garment, and so did the young Herakles and Jason. The poet says that a salesman can demand any price imaginable for saffron, for it is only produced in small numbers from plants in Persia, Babylonia and the famous Korykian cave in Cilicia, where the flowers grow on the banks of a river of the purest water which empties beneath the earth. Another, much smaller Korykian cave is located in Aitolia.
+
+Acquisition is tied to the trait: [Wealthy](/Tarnholm/ris-wiki/wiki/traits-w#wealthy).
+
+<details>
+<summary>How it is gained — 5 triggers, ending a turn in a settlement</summary>
+
+| When | Chance | Conditions |
+|---|---:|---|
+| ending a turn in a settlement | 2% | `Trait Wealthy >= 2 and FactionType seleucid and Attribute Influence > 4 and RemainingMPPercentage = 100 and RandomPercent < 10` |
+| ending a turn in a settlement | 2% | `Trait Wealthy >= 2 and FactionType parni and Attribute Influence > 4 and RemainingMPPercentage = 100 and RandomPercent < 10` |
+| ending a turn in a settlement | 2% | `Trait Wealthy >= 2 and FactionType cilicians and Attribute Influence > 4 and RemainingMPPercentage = 100 and RandomPercent < 10` |
+| ending a turn in a settlement | 2% | `Trait Wealthy >= 2 and FactionType aetolia and Attribute Influence > 4 and RemainingMPPercentage = 100 and RandomPercent < 10` |
+| ending a turn in a settlement | 2% | `Trait Wealthy >= 2 and FactionType knossos and Attribute Influence > 4 and RemainingMPPercentage = 100 and RandomPercent < 10` |
+
+</details>
+
+---
+
+### Sage from the East
+
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/mystic_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Magus](/Tarnholm/ris-wiki/wiki/ancillaries-m#magus), [Zurvanist Priest](/Tarnholm/ris-wiki/wiki/ancillaries-z#zurvanist-priest), [Magian Tutor](/Tarnholm/ris-wiki/wiki/ancillaries-m#magian-tutor) · never for 11 of the cultures.
+
+**Effects:** +1 Influence, +1 Command, +1 Management, +1 Farming
+
+> The Silk Road transmitted not only lucrative trade, but also knowledge, which sometimes came in human form.
+
+Acquisition is tied to the trait: [Welcoming To Foreigners](/Tarnholm/ris-wiki/wiki/traits-w#welcoming-to-foreigners).
+
+<details>
+<summary>Cultures that never receive it (11)</summary>
+
+[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) · [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) · [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) · [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman)
+
+</details>
+
+<details>
+<summary>How it is gained — 1 trigger, ending a turn in a settlement</summary>
+
+| When | Chance | Conditions |
+|---|---:|---|
+| ending a turn in a settlement | 1% | `IsGeneral and RemainingMPPercentage = 100 and SettlementBuildingExists >= awesome_temple and SettlementBuildingExists >= silk_2 and Trait Xenophilia >= 1` |
+
+</details>
+
+---
+
+### Sakae Companion
+
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/barbarian_beardy_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Master of Horse](/Tarnholm/ris-wiki/wiki/ancillaries-m#master-of-horse), [Numidian Prince](/Tarnholm/ris-wiki/wiki/ancillaries-n#numidian-prince), [Sacred Band Captain](/Tarnholm/ris-wiki/wiki/ancillaries-s#sacred-band-captain) · never for 5 of the cultures.
+
+**Effects:** +2 Cavalry Command, +1 Combat vs Gallic
+
+> This nomad knows the ways of the steppe and will act as your teacher in the ways of horsemanship and the nomadic style of war. His horsemanship makes even cavalry veterans look like beginners.
+
+<details>
+<summary>Cultures that never receive it (5)</summary>
+
+[Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) · [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) · [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman)
+
+</details>
+
+_No trigger in the file grants this — it comes from the campaign script or an event, and is listed here because the game still shows it when it arrives._
+
+---
+
+### Salt Trader
+
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/worker.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">
+
+**Effects:** +1 Health, +5 Trading
+
+> This man is a merchant who provides highly valued salt, which makes other marketable commodities like salted meat and salted fish possible.
+
+Acquisition is tied to the trait: [Apprentice Trader](/Tarnholm/ris-wiki/wiki/traits-a#apprentice-trader).
+
+<details>
+<summary>How it is gained — 3 triggers, ending a turn in a settlement</summary>
+
+| When | Chance | Conditions |
+|---|---:|---|
+| ending a turn in a settlement | 2% | `RemainingMPPercentage = 100 and SettlementBuildingExists >= great_forum and SettlementBuildingExists >= port and IsGeneral` |
+| ending a turn in a settlement | 2% | `RemainingMPPercentage = 100 and SettlementBuildingExists >= great_forum and SettlementBuildingExists >= salt_1 and IsGeneral` |
+| ending a turn in a settlement | 2% | `RemainingMPPercentage = 100 and SettlementBuildingExists >= great_forum and SettlementBuildingExists >= port and Trait GoodTrader >= 2` |
+
+</details>
+
+---
+
+### Satirist
+
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/older_man_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never for 16 of the cultures.
+
+**Effects:** +1 Influence
+
+> Mockery, as a rule, is best employed to humble one's rivals rather than make oneself look like a great man.
+
+Acquisition is tied to the trait: [Considerate Governor](/Tarnholm/ris-wiki/wiki/traits-c#considerate-governor).
+
+<details>
+<summary>Cultures that never receive it (16)</summary>
+
+[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) · [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian) · [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) · [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) · [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) · [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) · [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) · [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian) · [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian)
+
+</details>
+
+<details>
+<summary>How it is gained — 2 triggers, ending a turn in a settlement</summary>
+
+| When | Chance | Conditions |
+|---|---:|---|
+| ending a turn in a settlement | 3% | `Trait NonAuthoritarian >= 1 and RemainingMPPercentage = 100` |
+| ending a turn in a settlement | 2% | `RemainingMPPercentage = 100 and SettlementBuildingExists >= scriptorium_sp3 and Trait NonAuthoritarian >= 1` |
+
+</details>
+
+---
+
+### Satrap
+
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/office_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Satrap](/Tarnholm/ris-wiki/wiki/ancillaries-s#satrap-satrap2), [Satrap](/Tarnholm/ris-wiki/wiki/ancillaries-s#satrap-satrap3), [Satrap](/Tarnholm/ris-wiki/wiki/ancillaries-s#satrap-satrap4) · never for 11 of the cultures.
+
+**Effects:** +1 Command, +2 Law, +1 Influence
+
+> A satrap is the governor of a province. A satrap, appointed by the king, normally was a member of the royal family or nobility, and held office indefinitely. The satrap was the head of the administration of his province, and found himself surrounded by an all-but-royal court, he collected the taxes, controlled the local officials and the subject tribes and cities, and was also the supreme judge of his province.
+
+Acquisition is tied to the trait: [Rebellious](/Tarnholm/ris-wiki/wiki/traits-r#rebellious).
+
+<details>
+<summary>Cultures that never receive it (11)</summary>
+
+[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) · [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) · [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) · [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman)
+
+</details>
+
+<details>
+<summary>How it is gained — 4 triggers, at the end of the character's turn</summary>
+
+| When | Chance | Conditions |
+|---|---:|---|
+| at the end of the character's turn | 10% | `FactionType seleucid and IsGeneral and not IsFactionHeir and not IsFactionLeader and Attribute Influence > 5 and I_NumberOfSettlements seleucid > 20 and not FactionwideAncillaryExists Satrap1 and Trait LoyaltyLevel >= 6` |
+| at the end of the character's turn | 10% | `FactionType pontus and IsGeneral and not IsFactionHeir and not IsFactionLeader and Attribute Influence > 5 and I_NumberOfSettlements pontus > 20 and not FactionwideAncillaryExists Satrap1 and Trait LoyaltyLevel >= 6` |
+| at the end of the character's turn | 10% | `FactionType armenia and IsGeneral and not IsFactionHeir and not IsFactionLeader and Attribute Influence > 5 and I_NumberOfSettlements armenia > 20 and not FactionwideAncillaryExists Satrap1 and Trait LoyaltyLevel >= 6` |
+| at the end of the character's turn | 10% | `FactionType parni and not IsFactionHeir and not IsFactionLeader and Attribute Influence > 5 and I_NumberOfSettlements parni > 20 and not FactionwideAncillaryExists Satrap1 and Trait LoyaltyLevel >= 5` |
+
+</details>
+
+---
+
+### Satrap (Satrap2)
+
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/office_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Satrap](/Tarnholm/ris-wiki/wiki/ancillaries-s#satrap), [Satrap](/Tarnholm/ris-wiki/wiki/ancillaries-s#satrap-satrap3), [Satrap](/Tarnholm/ris-wiki/wiki/ancillaries-s#satrap-satrap4) · never for 11 of the cultures.
+
+**Effects:** +1 Command, +2 Law, +1 Influence
+
+> A satrap is the governor of a province. A satrap, appointed by the king, normally was a member of the royal family or nobility, and held office indefinitely. The satrap was the head of the administration of his province, and found himself surrounded by an all-but-royal court, he collected the taxes, controlled the local officials and the subject tribes and cities, and was also the supreme judge of his province.
+
+Acquisition is tied to the trait: [Rebellious](/Tarnholm/ris-wiki/wiki/traits-r#rebellious).
+
+<details>
+<summary>Cultures that never receive it (11)</summary>
+
+[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) · [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) · [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) · [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman)
+
+</details>
+
+<details>
+<summary>How it is gained — 4 triggers, at the end of the character's turn</summary>
+
+| When | Chance | Conditions |
+|---|---:|---|
+| at the end of the character's turn | 10% | `FactionType seleucid and IsGeneral and not IsFactionHeir and not IsFactionLeader and Attribute Influence > 5 and I_NumberOfSettlements seleucid > 35 and not FactionwideAncillaryExists Satrap2 and Trait LoyaltyLevel >= 6` |
+| at the end of the character's turn | 10% | `FactionType pontus and IsGeneral and not IsFactionHeir and not IsFactionLeader and Attribute Influence > 5 and I_NumberOfSettlements pontus > 35 and not FactionwideAncillaryExists Satrap2 and Trait LoyaltyLevel >= 6` |
+| at the end of the character's turn | 10% | `FactionType armenia and IsGeneral and not IsFactionHeir and not IsFactionLeader and Attribute Influence > 5 and I_NumberOfSettlements armenia > 35 and not FactionwideAncillaryExists Satrap2 and Trait LoyaltyLevel >= 6` |
+| at the end of the character's turn | 10% | `FactionType parni and IsGeneral and not IsFactionHeir and not IsFactionLeader and Attribute Influence > 5 and I_NumberOfSettlements parni > 35 and not FactionwideAncillaryExists Satrap2 and Trait LoyaltyLevel >= 5` |
+
+</details>
+
+---
+
+### Satrap (Satrap3)
+
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/office_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Satrap](/Tarnholm/ris-wiki/wiki/ancillaries-s#satrap-satrap2), [Satrap](/Tarnholm/ris-wiki/wiki/ancillaries-s#satrap), [Satrap](/Tarnholm/ris-wiki/wiki/ancillaries-s#satrap-satrap4) · never for 11 of the cultures.
+
+**Effects:** +1 Command, +2 Law, +1 Influence
+
+> A satrap is the governor of a province. A satrap, appointed by the king, normally was a member of the royal family or nobility, and held office indefinitely. The satrap was the head of the administration of his province, and found himself surrounded by an all-but-royal court, he collected the taxes, controlled the local officials and the subject tribes and cities, and was also the supreme judge of his province.
+
+Acquisition is tied to the trait: [Rebellious](/Tarnholm/ris-wiki/wiki/traits-r#rebellious).
+
+<details>
+<summary>Cultures that never receive it (11)</summary>
+
+[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) · [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) · [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) · [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman)
+
+</details>
+
+<details>
+<summary>How it is gained — 4 triggers, at the end of the character's turn</summary>
+
+| When | Chance | Conditions |
+|---|---:|---|
+| at the end of the character's turn | 10% | `FactionType seleucid and IsGeneral and not IsFactionHeir and not IsFactionLeader and Attribute Influence > 5 and I_NumberOfSettlements seleucid > 50 and not FactionwideAncillaryExists  Satrap3 and Trait LoyaltyLevel >= 6` |
+| at the end of the character's turn | 10% | `FactionType pontus and IsGeneral and not IsFactionHeir and not IsFactionLeader and Attribute Influence > 5 and I_NumberOfSettlements pontus > 50 and not FactionwideAncillaryExists  Satrap3 and Trait LoyaltyLevel >= 6` |
+| at the end of the character's turn | 10% | `FactionType armenia and IsGeneral and not IsFactionHeir and not IsFactionLeader and Attribute Influence > 5 and I_NumberOfSettlements armenia > 50 and not FactionwideAncillaryExists  Satrap3 and Trait LoyaltyLevel >= 6` |
+| at the end of the character's turn | 10% | `FactionType parni and IsGeneral and not IsFactionHeir and not IsFactionLeader and Attribute Influence > 5 and I_NumberOfSettlements parni > 50 and not FactionwideAncillaryExists  Satrap3 and Trait LoyaltyLevel >= 5` |
+
+</details>
+
+---
+
+### Satrap (Satrap4)
+
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/office_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Satrap](/Tarnholm/ris-wiki/wiki/ancillaries-s#satrap-satrap2), [Satrap](/Tarnholm/ris-wiki/wiki/ancillaries-s#satrap-satrap3), [Satrap](/Tarnholm/ris-wiki/wiki/ancillaries-s#satrap) · never for 11 of the cultures.
+
+**Effects:** +1 Command, +2 Law, +1 Influence
+
+> A satrap is the governor of a province. A satrap, appointed by the king, normally was a member of the royal family or nobility, and held office indefinitely. The satrap was the head of the administration of his province, and found himself surrounded by an all-but-royal court, he collected the taxes, controlled the local officials and the subject tribes and cities, and was also the supreme judge of his province.
+
+Acquisition is tied to the trait: [Rebellious](/Tarnholm/ris-wiki/wiki/traits-r#rebellious).
+
+<details>
+<summary>Cultures that never receive it (11)</summary>
+
+[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) · [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) · [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) · [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman)
+
+</details>
+
+<details>
+<summary>How it is gained — 4 triggers, at the end of the character's turn</summary>
+
+| When | Chance | Conditions |
+|---|---:|---|
+| at the end of the character's turn | 10% | `FactionType seleucid and IsGeneral and not IsFactionHeir and not IsFactionLeader and Attribute Influence > 5 and I_NumberOfSettlements seleucid > 65 and not FactionwideAncillaryExists Satrap4 and Trait LoyaltyLevel >= 6` |
+| at the end of the character's turn | 10% | `FactionType pontus and IsGeneral and not IsFactionHeir and not IsFactionLeader and Attribute Influence > 5 and I_NumberOfSettlements pontus > 65 and not FactionwideAncillaryExists Satrap4 and Trait LoyaltyLevel >= 6` |
+| at the end of the character's turn | 10% | `FactionType armenia and IsGeneral and not IsFactionHeir and not IsFactionLeader and Attribute Influence > 5 and I_NumberOfSettlements armenia > 65 and not FactionwideAncillaryExists Satrap4 and Trait LoyaltyLevel >= 6` |
+| at the end of the character's turn | 10% | `FactionType parni and IsGeneral and not IsFactionHeir and not IsFactionLeader and Attribute Influence > 5 and I_NumberOfSettlements parni > 65 and not FactionwideAncillaryExists Satrap4 and Trait LoyaltyLevel >= 5` |
+
+</details>
+
+---
+
+### Satrapes tes Aigyptou
+
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/office_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never for 17 of the cultures.
+
+**Effects:** +1 Law, +2 Influence, +1 Management
+
+> This man has been appointed as the Satrap of Egypt.\nThe Ptolemies trouble us no more! The lands of Egypt rival those of Babylonia in their riches and our Empire will benefit enormously from farming and trade. In Alexandria we have the biggest port in the eastern Mediterranean and the greatest learning centre in the world. But as we marvel at the plethora of riches of the Lower Egyptian nomes, let us not neglect those of the Upper Egypt! The native priesthood still holds immense influence in those distant regions, so we must be wary and maintain good relations with them if we are to rule this land.
+
+Acquisition is tied to the trait: [Archon of Alexandria](/Tarnholm/ris-wiki/wiki/traits-governorships#the-traits).
+
+<details>
+<summary>Cultures that never receive it (17)</summary>
+
+[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) · [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian) · [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) · [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) · [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) · [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) · [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian) · [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) · [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) · [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman)
+
+</details>
+
+<details>
+<summary>How it is gained — 1 trigger, ending a turn in a settlement</summary>
+
+| When | Chance | Conditions |
+|---|---:|---|
+| ending a turn in a settlement | 100% | `IsGeneral and not IsFactionLeader and FactionType seleucid and Trait Archon_Alexandria = 1 and SettlementName Alexandria and I_SettlementOwner Thebes-Megale_Diospolis = seleucid and I_SettlementOwner Memphis = seleucid a…` |
+
+</details>
+
+---
+
+### Satrapes tes Armenias
+
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/office_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never for 17 of the cultures.
+
+**Effects:** +1 Law, +1 Influence, +1 Trading
+
+> This man has been appointed as the Satrap of Armenia, after the Armenian lords were brought to their knees and acknowledged us as their overlord. The land has been divided into districts under our direct rule, so as not to trust ourselves on the unreliable native client rulers. One of our most loyal Friends has been given the governorship of the satrapy, with royal orders to maintain order, protect the trade routes and ensure the safety of our subjects.
+
+Acquisition is tied to the trait: [Archon of Karkathiokerta](/Tarnholm/ris-wiki/wiki/traits-governorships#the-traits).
+
+<details>
+<summary>Cultures that never receive it (17)</summary>
+
+[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) · [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian) · [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) · [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) · [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) · [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) · [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian) · [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) · [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) · [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman)
+
+</details>
+
+<details>
+<summary>How it is gained — 1 trigger, ending a turn in a settlement</summary>
+
+| When | Chance | Conditions |
+|---|---:|---|
+| ending a turn in a settlement | 100% | `IsGeneral and not IsFactionLeader and FactionType seleucid and Trait Archon_Karkathiokerta = 1 and SettlementName Karkathiokerta and I_SettlementOwner Armavir = seleucid and I_SettlementOwner Thospia = seleucid and I_Set…` |
+
+</details>
+
+---
+
+### Satrapes tes Babylonias
+
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/office_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never for 17 of the cultures.
+
+**Effects:** +2 Trading, +2 Influence
+
+> This man has been appointed as the Satrap of Babylonia, the seat of power after Alexander's conquest of the Persian Empire and during the Seleucids. \nIt is told that Chaldean astrologers prophesied to Antigonus that Seleucus would become master of Asia and would kill Antigonus, which came true in 301 BC, at the battle of Ipsus. Babylon was soon left in the shadow of Seleucia, and the story goes that Antiochus, the son of Seleucus, moved the whole population of Babylon to his father's namesake capital in 275 BC.
+
+Acquisition is tied to the trait: [Archon of Seleucia](/Tarnholm/ris-wiki/wiki/traits-governorships#the-traits).
+
+<details>
+<summary>Cultures that never receive it (17)</summary>
+
+[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) · [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian) · [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) · [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) · [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) · [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) · [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian) · [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) · [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) · [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman)
+
+</details>
+
+<details>
+<summary>How it is gained — 1 trigger, ending a turn in a settlement</summary>
+
+| When | Chance | Conditions |
+|---|---:|---|
+| ending a turn in a settlement | 100% | `IsGeneral and not IsFactionLeader and FactionType seleucid and Trait Archon_Seleucia = 1 and SettlementName Seleucia and I_SettlementOwner Doura-Europos = seleucid and I_SettlementOwner Uruk = seleucid and not Factionwid…` |
+
+</details>
+
+---
+
+### Satrapes tes Medias
+
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/office_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never for 17 of the cultures.
+
+**Effects:** +1 Law, +1 Influence
+
+> This man has been appointed as the Satrap of Media, which, after the death of Alexander, was Media divided into two parts: Media Magna (the land around Ecbatana and Rhagae) and Media Atropatene (Gazaca). Media was surrounded by Greek towns in pursuance of Alexander's plan to protect it from neighbouring barbarians, according to Polybius, and only Ekbatana retained its old character. Rhagai became the Greek town Europus; and with it Strabo names Laodicea, Apamea Heraclea and Achais. Most of them were founded by Seleucus I and his son Antiochus I, who settled a number of incoming Greek settlers in the newly established military colonies. Media, famous for its herds of prized Nisean horses, became an important manpower pool of katoikoi for the Seleucids, while also being of a strategic importance for its location on the eastern trade route to India.
+
+Acquisition is tied to the trait: [Archon of Ekbatana](/Tarnholm/ris-wiki/wiki/traits-governorships#the-traits).
+
+<details>
+<summary>Cultures that never receive it (17)</summary>
+
+[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) · [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian) · [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) · [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) · [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) · [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) · [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian) · [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) · [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) · [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman)
+
+</details>
+
+<details>
+<summary>How it is gained — 1 trigger, ending a turn in a settlement</summary>
+
+| When | Chance | Conditions |
+|---|---:|---|
+| ending a turn in a settlement | 100% | `IsGeneral and not IsFactionLeader and FactionType seleucid and Trait Archon_Ekbatana = 1 and SettlementName Ekbatana and I_SettlementOwner Europos-Rhagai = seleucid and not FactionwideAncillaryExists Satrapes_tes_Medias …` |
+
+</details>
+
+---
+
+### Satrapes tes Parthias
+
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/office_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never for 17 of the cultures.
+
+**Effects:** +1 Law, +1 Influence, +1 Combat vs Caucasian
+
+> This man has been appointed as the Satrap of Parthia, which lies on the main trading route between Mesopotamia and India, and is an important strategic region for us. Together with Parthia, the satrap governs its neigbouring region of Hyrkania as well.
+
+Acquisition is tied to the trait: [Archon of Hekatompylos](/Tarnholm/ris-wiki/wiki/traits-governorships#the-traits).
+
+<details>
+<summary>Cultures that never receive it (17)</summary>
+
+[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) · [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian) · [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) · [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) · [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) · [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) · [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian) · [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) · [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) · [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman)
+
+</details>
+
+<details>
+<summary>How it is gained — 1 trigger, ending a turn in a settlement</summary>
+
+| When | Chance | Conditions |
+|---|---:|---|
+| ending a turn in a settlement | 100% | `IsGeneral and not IsFactionLeader and FactionType seleucid and Trait Archon_Hekatompylos = 1 and SettlementName Hekatompylos and I_SettlementOwner Zadrakarta = seleucid and not FactionwideAncillaryExists Satrapes_tes_Par…` |
+
+</details>
+
+---
+
+### Satrapes tes Persidos
+
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/office_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never for 17 of the cultures.
+
+**Effects:** -2 Unrest, +1 Influence
+
+> This man has been appointed as the Satrap of Persia, the home of many Persian kings, and from where Cyrus began the conquest which resulted in formation of the Achaemenid Empire. The Persians ruled this area until the campaign of Alexander, and it was Seleucus next who established his rule over Persia (and all the eastern domains) around 305 BC. The Persian population still remains difficult to govern and it is the duty of our trusted satraps to maintain peace and order there. As we populate the coast with Greek settlers to increase our control over the region, the interior is left under the administration of loyal fratarakas, which ensures stability in this otherwise unsympathetic native environment.
+
+Acquisition is tied to the trait: [Archon of Persepolis](/Tarnholm/ris-wiki/wiki/traits-governorships#the-traits).
+
+<details>
+<summary>Cultures that never receive it (17)</summary>
+
+[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) · [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian) · [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) · [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) · [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) · [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) · [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian) · [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) · [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) · [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman)
+
+</details>
+
+<details>
+<summary>How it is gained — 1 trigger, ending a turn in a settlement</summary>
+
+| When | Chance | Conditions |
+|---|---:|---|
+| ending a turn in a settlement | 100% | `IsGeneral and not IsFactionLeader and FactionType seleucid and Trait Archon_Persepolis = 1 and SettlementName Persepolis and I_SettlementOwner Alexandreia-Karmania = seleucid and not FactionwideAncillaryExists Satrapes_t…` |
+
+</details>
+
+---
+
+### Satrapes tes Sousianes
+
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/office_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never for 17 of the cultures.
+
+**Effects:** +1 Law, +2 Trading, +1 Influence
+
+> This man has been appointed as the Satrap of Susiane.\nSusa was the capital of the Persian Empire along with Persepolis, Pasargadae and Ecbatana when Alexander conquered it. Her role somewhat diminished under the Seleucid rule, but the strategic location on the crossroads of trading routes between Babylonia and Media, Arabia and India meant her importance remained great, and we invest large resources and energy into maintaining and expanding trade to distant lands. One proof of her continued importance is in the fact that the city was renamed Seleukeia during the dominance of the dynasty. Under our rule, trade continues unabated and our treasuries are filled to the brim. The people are content, but be wary of looking at the local temples for plunder in times of need!
+
+Acquisition is tied to the trait: [Archon of Susa](/Tarnholm/ris-wiki/wiki/traits-governorships#the-traits).
+
+<details>
+<summary>Cultures that never receive it (17)</summary>
+
+[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) · [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian) · [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) · [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) · [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) · [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) · [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian) · [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) · [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) · [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman)
+
+</details>
+
+<details>
+<summary>How it is gained — 1 trigger, ending a turn in a settlement</summary>
+
+| When | Chance | Conditions |
+|---|---:|---|
+| ending a turn in a settlement | 100% | `IsGeneral and not IsFactionLeader and FactionType seleucid and Trait Archon_Susa = 1 and SettlementName Susa and I_SettlementOwner Alexandreia-Charax = seleucid and not FactionwideAncillaryExists Satrapes_tes_Sousianes a…` |
+
+</details>
+
+---
+
+### Satrapes tes Syrias
+
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/office_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never for 17 of the cultures.
+
+**Effects:** +1 Law, +2 Influence, +1 Management
+
+> This man has been appointed as the Satrap of Syria, where Seleucus established a number of cities (Seleucia, Antiocheia and Laodikeia to name a few) in order to invite Greek settlers into his Empire. The plan worked and in a few decades, Antioch became the capital of the Empire, numbering up to 400,000 people at one time, only matched by Rome, Alexandria, Seleucia and Carthage. This, along with Babylonia, is the key region of our Empire and to lose it would mean a huge blow to our economy and military resources.
+
+Acquisition is tied to the trait: [Archon of Antioch](/Tarnholm/ris-wiki/wiki/traits-governorships#the-traits).
+
+<details>
+<summary>Cultures that never receive it (17)</summary>
+
+[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) · [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian) · [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) · [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) · [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) · [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) · [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian) · [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) · [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) · [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman)
+
+</details>
+
+<details>
+<summary>How it is gained — 1 trigger, ending a turn in a settlement</summary>
+
+| When | Chance | Conditions |
+|---|---:|---|
+| ending a turn in a settlement | 100% | `IsGeneral and not IsFactionLeader and FactionType seleucid and Trait Archon_Antioch = 1 and SettlementName Antioch and not FactionwideAncillaryExists Satrapes_tes_Syrias and Attribute TrainingAnimalUnits < 1` |
+
+</details>
+
+---
+
+### Scholar Apprentice
+
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/sophist.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Astronomy Scholar](/Tarnholm/ris-wiki/wiki/ancillaries-a#astronomy-scholar), [Geography Scholar](/Tarnholm/ris-wiki/wiki/ancillaries-g#geography-scholar), [Foreign Affairs Scholar](/Tarnholm/ris-wiki/wiki/ancillaries-f#foreign-affairs-scholar) · never for 11 of the cultures.
+
+**Effects:** +1 Management
+
+> This apprentice is on a quest for knowledge, though he tends to ask more questions than he answers. His enthusiasm is boundless, even if his wisdom is still... developing.
+
+Acquisition is tied to traits: NaturalCharisma, NaturalIntelligence, [Cultured](/Tarnholm/ris-wiki/wiki/traits-c#cultured).
+
+<details>
+<summary>Cultures that never receive it (11)</summary>
+
+[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) · [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) · [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) · [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman)
+
+</details>
+
+<details>
+<summary>How it is gained — 2 triggers, ending a turn in a settlement</summary>
+
+| When | Chance | Conditions |
+|---|---:|---|
+| ending a turn in a settlement | 2% | `RemainingMPPercentage = 100 and SettlementBuildingExists >= academy and not FactionType antigonid and not FactionType greeks and not FactionType sparta and not FactionType pergamon and Attribute Management > 5 and Attrib…` |
+| ending a turn in a settlement | 1% | `RemainingMPPercentage = 100 and SettlementBuildingExists >= academy and Trait Scholarly >= 2 and not FactionType antigonid and not FactionType greeks and not FactionType sparta and not FactionType pergamon and Trait Natu…` |
+
+</details>
+
+---
+
+### Scout
+
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/scout.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Expert Scout](/Tarnholm/ris-wiki/wiki/ancillaries-e#expert-scout).
+
+**Effects:** +2 Ambush, +3 Line of Sight
+
+> Skilled in tracking, observation, and map reading, this man uses his knowledge to report accurate information about enemy positions, movements, and locate possible temporary resting sites for the army.
+
+Acquisition is tied to traits: [Promising Commander](/Tarnholm/ris-wiki/wiki/traits-p#promising-commander), [Scant Trust](/Tarnholm/ris-wiki/wiki/traits-s#scant-trust).
+
+<details>
+<summary>How it is gained — 4 triggers, after a battle, at the end of the character's turn</summary>
+
+| When | Chance | Conditions |
+|---|---:|---|
+| after a battle | 30% | `WonBattle and I_ConflictType SuccessfulAmbush and not WasAttacker and InBarbarianLands and Trait Paranoia >= 1 and IsGeneral` |
+| after a battle | 20% | `WonBattle and I_ConflictType SuccessfulAmbush and not WasAttacker and InBarbarianLands and Trait GoodCommander >= 1 and IsGeneral` |
+| at the end of the character's turn | 2% | `InEnemyLands and Trait GoodCommander >= 1` |
+| at the end of the character's turn | 2% | `EndedInSettlement and RemainingMPPercentage = 100 and SettlementBuildingExists >= mic_3 and RandomPercent < 10 and IsGeneral` |
+
+</details>
+
+---
+
+### Scribe
+
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/architect.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never for 7 of the cultures.
+
+**Effects:** +1 Management, +10 Trading
+
+> A sure grasp on administrative detail creates paperwork in abundance, as every record must be accounted for.
+
+<details>
+<summary>Cultures that never receive it (7)</summary>
+
+[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) · [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian)
+
+</details>
+
+<details>
+<summary>How it is gained — 4 triggers, ending a turn in a settlement</summary>
+
+| When | Chance | Conditions |
+|---|---:|---|
+| ending a turn in a settlement | 3% | `IsGeneral and RemainingMPPercentage = 100 and SettlementBuildingExists >= scriptorium and SettlementBuildingExists >= imperial_palace` |
+| ending a turn in a settlement | 2% | `IsGeneral and RemainingMPPercentage = 100 and SettlementBuildingExists >= academy and RandomPercent < 10` |
+| ending a turn in a settlement | 2% | `RemainingMPPercentage = 100 and SettlementBuildingExists >= scriptorium_sp1 and RandomPercent < 10 and IsGeneral` |
+| ending a turn in a settlement | 2% | `RemainingMPPercentage = 100 and SettlementBuildingExists >= academy and RandomPercent < 10 and Attribute Influence >= 4 and IsGeneral` |
+
+</details>
+
+---
+
+### Scribe Steward
+
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/doctor.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Freeman Clerk](/Tarnholm/ris-wiki/wiki/ancillaries-f#freeman-clerk).
+
+**Effects:** +1 Management, +10 Tax Collection
+
+> An able and loyal assistant in the day-to-day business of government.
+
+Acquisition is tied to the trait: [Administrator](/Tarnholm/ris-wiki/wiki/traits-a#administrator).
+
+<details>
+<summary>How it is gained — 2 triggers, ending a turn in a settlement</summary>
+
+| When | Chance | Conditions |
+|---|---:|---|
+| ending a turn in a settlement | 4% | `IsGeneral and RemainingMPPercentage = 100 and SettlementBuildingExists >= centralized_mint` |
+| ending a turn in a settlement | 3% | `Trait GoodAdministrator >= 1 and RemainingMPPercentage = 100 and SettlementBuildingExists >= academy` |
+
+</details>
+
+---
+
+### Sculptor
+
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/sophist_old.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Artist](/Tarnholm/ris-wiki/wiki/ancillaries-a#artist), [Architect](/Tarnholm/ris-wiki/wiki/ancillaries-a#architect), [Surveyor](/Tarnholm/ris-wiki/wiki/ancillaries-s#surveyor) · never for 7 of the cultures.
+
+**Effects:** +1 Influence, +10 Construction
+
+> Glory is pointless without a record of the one who achieved it.
+
+Acquisition is tied to traits: [Superior Builder](/Tarnholm/ris-wiki/wiki/traits-s#superior-builder), [Wealthy](/Tarnholm/ris-wiki/wiki/traits-w#wealthy).
+
+<details>
+<summary>Cultures that never receive it (7)</summary>
+
+[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) · [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian)
+
+</details>
+
+<details>
+<summary>How it is gained — 4 triggers, ending a turn in a settlement</summary>
+
+| When | Chance | Conditions |
+|---|---:|---|
+| ending a turn in a settlement | 3% | `IsGeneral and RemainingMPPercentage = 100 and SettlementBuildingExists >= proconsuls_palace and Trait GoodBuilder >= 2` |
+| ending a turn in a settlement | 1% | `IsGeneral and RemainingMPPercentage = 100 and SettlementBuildingExists >= proconsuls_palace and Trait Wealthy > 2` |
+| ending a turn in a settlement | 2% | `RemainingMPPercentage = 100 and SettlementBuildingExists = scriptorium_sp2 and Trait GoodBuilder >= 1 and IsGeneral` |
+| ending a turn in a settlement | 2% | `RemainingMPPercentage = 100 and SettlementBuildingExists >= academy and Trait GoodBuilder >= 1 and IsGeneral` |
+
+</details>
+
+---
+
+### Scythian Warlord
+
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/sword_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never for 19 of the cultures.
+
+**Effects:** +1 Command, +1 Troop Morale, +1 Cavalry Command
+
+> This man is seen as a mighty war leader by his people.
+
+<details>
+<summary>Cultures that never receive it (19)</summary>
+
+[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) · [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) · [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) · [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) · [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) · [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) · [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian) · [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) · [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) · [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic) · [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) · [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian)
+
+</details>
+
+<details>
+<summary>How it is gained — 1 trigger, after a battle</summary>
+
+| When | Chance | Conditions |
+|---|---:|---|
+| after a battle | 100% | `IsGeneral and WonBattle and BattleSuccess >= clear and I_ConflictType Normal and BattleOdds < 1.5 and PercentageEnemyKilled >= 45 and not IsFactionLeader and not IsFactionHeir and FactionType siraces and not FactionwideA…` |
+
+</details>
+
+---
+
+### Seamaster
+
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/grizzled_veteran_three.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Old Seadog](/Tarnholm/ris-wiki/wiki/ancillaries-o#old-seadog), [Naval Blockade Expert](/Tarnholm/ris-wiki/wiki/ancillaries-n#naval-blockade-expert).
+
+**Effects:** +1 Command
+
+> An expert in shiphandling and in reading the sky, the wind and the water.
+
+Acquisition is tied to the trait: [Junior Admiral](/Tarnholm/ris-wiki/wiki/traits-admirals#junior-admiral).
+
+<details>
+<summary>How it is gained — 2 triggers, at the end of the character's turn, new admiral created</summary>
+
+| When | Chance | Conditions |
+|---|---:|---|
+| at the end of the character's turn | 2% | `AgentType = admiral and Trait AdmiralExperience > 2 and EndedInEnemyZOC` |
+| new admiral created | 1% | `SettlementBuildingExists >= awesome_temple` |
+
+</details>
+
+---
+
+### Seasoned Keleustes
+
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/admiral_greek.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** — one in the world at a time · never alongside [Seasoned Keleustes](/Tarnholm/ris-wiki/wiki/ancillaries-s#seasoned-keleustes-keleustes2), [Seasoned Keleustes](/Tarnholm/ris-wiki/wiki/ancillaries-s#seasoned-keleustes-keleustes3) · never for 7 of the cultures.
+
+**Effects:** +1 Movement Points
+
+> Either due to this man good leadership skills, or due to simply being preferred by his Admiral, he has become a keleustes. He is now in charge of setting and maintaining the rowing speed.
+
+<details>
+<summary>Cultures that never receive it (7)</summary>
+
+[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) · [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian)
+
+</details>
+
+<details>
+<summary>How it is gained — 1 trigger, after a battle</summary>
+
+| When | Chance | Conditions |
+|---|---:|---|
+| after a battle | 3% | `AgentType = admiral and WonBattle and ( CultureType e_hellenistic or CultureType w_hellenistic or CultureType greek or CultureType anatolian )` |
+
+</details>
+
+---
+
+### Seasoned Keleustes (Keleustes2)
+
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/admiral_greek.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** — one in the world at a time · never alongside [Seasoned Keleustes](/Tarnholm/ris-wiki/wiki/ancillaries-s#seasoned-keleustes), [Seasoned Keleustes](/Tarnholm/ris-wiki/wiki/ancillaries-s#seasoned-keleustes-keleustes3) · never for 7 of the cultures.
+
+**Effects:** +1 Movement Points
+
+> Either due to this man good leadership skills, or due to simply being preferred by his Admiral, he has become a keleustes. He is now in charge of setting and maintaining the rowing speed.
+
+<details>
+<summary>Cultures that never receive it (7)</summary>
+
+[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) · [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian)
+
+</details>
+
+<details>
+<summary>How it is gained — 1 trigger, after a battle</summary>
+
+| When | Chance | Conditions |
+|---|---:|---|
+| after a battle | 3% | `AgentType = admiral and WonBattle and ( CultureType e_hellenistic or CultureType w_hellenistic or CultureType greek or CultureType anatolian )` |
+
+</details>
+
+---
+
+### Seasoned Keleustes (Keleustes3)
+
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/admiral_greek.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** — one in the world at a time · never alongside [Seasoned Keleustes](/Tarnholm/ris-wiki/wiki/ancillaries-s#seasoned-keleustes), [Seasoned Keleustes](/Tarnholm/ris-wiki/wiki/ancillaries-s#seasoned-keleustes-keleustes2) · never for 7 of the cultures.
+
+**Effects:** +1 Movement Points
+
+> Either due to this man good leadership skills, or due to simply being preferred by his Admiral, he has become a keleustes. He is now in charge of setting and maintaining the rowing speed.
+
+<details>
+<summary>Cultures that never receive it (7)</summary>
+
+[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) · [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian)
+
+</details>
+
+<details>
+<summary>How it is gained — 1 trigger, after a battle</summary>
+
+| When | Chance | Conditions |
+|---|---:|---|
+| after a battle | 3% | `AgentType = admiral and WonBattle and ( CultureType e_hellenistic or CultureType w_hellenistic or CultureType greek or CultureType anatolian )` |
+
+</details>
+
+---
+
+### Seleucid Noble
+
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/seleucid.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Makedonian Noble](/Tarnholm/ris-wiki/wiki/ancillaries-m#makedonian-noble), [Hellenic Noble](/Tarnholm/ris-wiki/wiki/ancillaries-h#hellenic-noble).
+
+**Effects:** +1 Influence, +1 Combat vs Greek, +1 Combat vs Caucasian
+
+> This man has wisely married off a woman from his family to a Seleucid noble. This alliance, bound by matrimonial ties and sealed with diplomatic handshakes, will fortify his influence and ensure good relations with a powerful segment of the Seleucid aristocracy.
+
+<details>
+<summary>How it is gained — 2 triggers, ending a turn in a settlement, after a battle</summary>
+
+| When | Chance | Conditions |
+|---|---:|---|
+| ending a turn in a settlement | 1% | `IsGeneral and ( SettlementName Antioch or SettlementName Seleucia ) and RemainingMPPercentage = 100 and Attribute Influence > 2 and RandomPercent < 10` |
+| after a battle | 10% | `WonBattle and IsGeneral and GeneralFoughtFaction seleucid and Attribute Influence > 2` |
+
+</details>
+
+---
+
+### Seleucus of Seleucia
+
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/easterner_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** — one in the world at a time · never alongside [Mathematician](/Tarnholm/ris-wiki/wiki/ancillaries-m#mathematician), [Astrologer](/Tarnholm/ris-wiki/wiki/ancillaries-a#astrologer) · never for 9 of the cultures.
+
+**Effects:** +2 Management, +2 Unrest
+
+> A Babylonian astronomer from the Seleucia region of Mesopotamia who supported the heliocentric theory of planetary motion of Aristarchus of Samos, which stated that the Earth rotated around its own axis which in turn revolved around the Sun. Seleucus was the first to prove the heliocentric system through reasoning…Hmm, reasonable but insociable anyway.
+
+Acquisition is tied to the trait: [Rational Beliefs](/Tarnholm/ris-wiki/wiki/traits-r#rational-beliefs).
+
+<details>
+<summary>Cultures that never receive it (9)</summary>
+
+[Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) · [Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) · [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman)
+
+</details>
+
+<details>
+<summary>How it is gained — 1 trigger, at the end of the character's turn</summary>
+
+| When | Chance | Conditions |
+|---|---:|---|
+| at the end of the character's turn | 40% | `EndedInSettlement and RemainingMPPercentage = 100 and SettlementBuildingExists >= academy and IsGeneral and I_TurnNumber >=  220 and I_TurnNumber <=  300 and Trait Pragmatic >= 1` |
+
+</details>
+
+---
+
+### Sempronius Gracchus
+
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/magistrate.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** — one in the world at a time · never for 19 of the cultures.
+
+**Effects:** no stat effects — flavour only
+
+> Tribune of the Plebs. This popular young firebrand has the makings of a demagogue. Many conservatives in the Senate feel this young man needs to be taught a lesson. Permanently.
+
+Acquisition is tied to the trait: [Agitator](/Tarnholm/ris-wiki/wiki/traits-a#agitator).
+
+<details>
+<summary>Cultures that never receive it (19)</summary>
+
+[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) · [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) · [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) · [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) · [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) · [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) · [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian) · [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) · [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) · [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic) · [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) · [Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian)
+
+</details>
+
+<details>
+<summary>How it is gained — 2 triggers, at the end of the character's turn</summary>
+
+| When | Chance | Conditions |
+|---|---:|---|
+| at the end of the character's turn | 40% | `EndedInSettlement and RemainingMPPercentage = 100 and SettlementBuildingExists >= scriptorium and IsGeneral and FactionwideAncillaryExists ti_sempronius_gracchus_the_elder and Trait Rabblerouser >= 1` |
+| at the end of the character's turn | 40% | `EndedInSettlement and RemainingMPPercentage = 100 and SettlementBuildingExists >= scriptorium and IsGeneral and FactionwideAncillaryExists ti_sempronius_gracchus_the_elder and Trait Rabblerouser >= 1` |
+
+</details>
+
+---
+
+### Senatorial Horse
+
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/horse_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Elder Senator](/Tarnholm/ris-wiki/wiki/ancillaries-e#elder-senator), [Eqvvs Pvblicvs](/Tarnholm/ris-wiki/wiki/ancillaries-e#eqvvs-pvblicvs) · never for 19 of the cultures.
+
+**Effects:** +1 Influence
+
+> And why can't my horse be a senator? You'll hurt his feelings denying him the chance to better himself!
+
+<details>
+<summary>Cultures that never receive it (19)</summary>
+
+[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) · [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) · [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) · [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) · [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) · [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) · [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian) · [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) · [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) · [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic) · [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) · [Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian)
+
+</details>
+
+_No trigger in the file grants this — it comes from the campaign script or an event, and is listed here because the game still shows it when it arrives._
+
+---
+
+### Senior Envoy
+
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/philosopher2.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Negotiator](/Tarnholm/ris-wiki/wiki/ancillaries-n#negotiator), [Civilized Emissary](/Tarnholm/ris-wiki/wiki/ancillaries-c#civilized-emissary) · never for 9 of the cultures.
+
+**Effects:** +1 Influence
+
+> After spending years learning his skills in foreign courts, he has finally retired as an expert diplomat. Now people listen when he speaks, or at least pretend to.
+
+Acquisition is tied to the trait: [Fluent Speaker](/Tarnholm/ris-wiki/wiki/traits-f#fluent-speaker).
+
+<details>
+<summary>Cultures that never receive it (9)</summary>
+
+[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) · [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) · [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman)
+
+</details>
+
+<details>
+<summary>How it is gained — 2 triggers, ending a turn in a settlement</summary>
+
+| When | Chance | Conditions |
+|---|---:|---|
+| ending a turn in a settlement | 2% | `RemainingMPPercentage = 100 and SettlementBuildingExists >= awesome_temple and Trait RhetoricSkill >= 1 and FactionType parni and IsGeneral` |
+| ending a turn in a settlement | 2% | `RemainingMPPercentage = 100 and SettlementBuildingExists >= awesome_temple and Trait RhetoricSkill >= 1 and IsFromFaction fgroup_eastern and IsGeneral` |
+
+</details>
+
+---
+
+### Senonian Exile
+
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/celticnoble.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** — one in the world at a time · never alongside [Senonian Exile](/Tarnholm/ris-wiki/wiki/ancillaries-s#senonian-exile-senonian-exile2).
+
+**Effects:** +1 Command
+
+> The Roman appropriation of Senonian land in the neighbouring region has displaced many of its Gallic inhabitants and some have sought shelter among Picentine friends. This man is one of those displaced gauls, ready to take arms on your behalf.
+
+Acquisition is tied to the trait: NaturalCharisma.
+
+<details>
+<summary>How it is gained — 2 triggers, ending a turn in a settlement</summary>
+
+| When | Chance | Conditions |
+|---|---:|---|
+| ending a turn in a settlement | 2% | `Trait NaturalCharisma >= 3 and FactionType picentes and Attribute Command >= 2` |
+| ending a turn in a settlement | 2% | `Trait NaturalCharisma >= 3 and FactionType picentes and Attribute Command >= 2` |
+
+</details>
+
+---
+
+### Senonian Exile (senonian exile2)
+
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/celticnoble.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** — one in the world at a time · never alongside [Senonian Exile](/Tarnholm/ris-wiki/wiki/ancillaries-s#senonian-exile).
+
+**Effects:** +1 Command
+
+> The Roman appropriation of Senonian land in the neighbouring region has displaced many of its Gallic inhabitants and some have sought shelter among Picentine friends. This man is one of those displaced gauls, ready to take arms on your behalf.
+
+Acquisition is tied to the trait: NaturalCharisma.
+
+<details>
+<summary>How it is gained — 2 triggers, ending a turn in a settlement</summary>
+
+| When | Chance | Conditions |
+|---|---:|---|
+| ending a turn in a settlement | 2% | `Trait NaturalCharisma >= 3 and FactionType picentes and Attribute Command >= 2` |
+| ending a turn in a settlement | 2% | `Trait NaturalCharisma >= 3 and FactionType picentes and Attribute Command >= 2` |
+
+</details>
+
+---
+
+### Sex Slave
+
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/young_woman_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Enslaved Noble](/Tarnholm/ris-wiki/wiki/ancillaries-e#enslaved-noble), [Grudge Holding Slave](/Tarnholm/ris-wiki/wiki/ancillaries-g#grudge-holding-slave), [Obligation Slave](/Tarnholm/ris-wiki/wiki/ancillaries-o#obligation-slave).
+
+**Effects:** +1 Influence, -2 Personal Security, -1 Fertility
+
+> Taking your foes' women as sex slaves humiliates and degrades the enemy.
+
+Acquisition is tied to the trait: [Casual Adulterer](/Tarnholm/ris-wiki/wiki/traits-c#casual-adulterer).
+
+<details>
+<summary>How it is gained — 2 triggers, after a battle, enslave population</summary>
+
+| When | Chance | Conditions |
+|---|---:|---|
+| after a battle | 2% | `WonBattle and PercentageEnemyKilled >= 80 and not GeneralFoughtFaction slave and Trait Girls >= 1 and IsGeneral` |
+| enslave population | 3% | `Trait Girls >= 1` |
+
+</details>
+
+---
+
+### Shaman
+
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/mystic_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Oracle](/Tarnholm/ris-wiki/wiki/ancillaries-o#oracle), [Vestal Virgin](/Tarnholm/ris-wiki/wiki/ancillaries-v#vestal-virgin), [Pythia](/Tarnholm/ris-wiki/wiki/ancillaries-p#pythia) · never for 5 of the cultures.
+
+**Effects:** +1 Troop Morale
+
+> "Listen! Spirit of the clear blue sky, please with your honour, and Spirit of mother earth, rejoice with your decision…"
+
+<details>
+<summary>Cultures that never receive it (5)</summary>
+
+[Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) · [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) · [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman)
+
+</details>
+
+_No trigger in the file grants this — it comes from the campaign script or an event, and is listed here because the game still shows it when it arrives._
+
+---
+
+### Shield-Maiden
+
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/young_woman_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Shieldbearer](/Tarnholm/ris-wiki/wiki/ancillaries-s#shieldbearer), [Swordbearer](/Tarnholm/ris-wiki/wiki/ancillaries-s#swordbearer), [Spear Carrier](/Tarnholm/ris-wiki/wiki/ancillaries-s#spear-carrier) · never for 13 of the cultures.
+
+**Effects:** +1 Influence, +1 Personal Security
+
+> This woman combatant is a match for any male warrior. Not only is she keen on guarding her warlord's family, but can also be used to show your prestige in the public.
+
+Acquisition is tied to the trait: [Lone Wolf](/Tarnholm/ris-wiki/wiki/traits-l#lone-wolf).
+
+<details>
+<summary>Cultures that never receive it (13)</summary>
+
+[Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) · [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) · [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) · [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) · [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) · [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) · [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian) · [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) · [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic) · [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) · [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman)
+
+</details>
+
+<details>
+<summary>How it is gained — 1 trigger, ending a turn in a settlement</summary>
+
+| When | Chance | Conditions |
+|---|---:|---|
+| ending a turn in a settlement | 2% | `Trait Followers >= 5 and RemainingMPPercentage = 100 and SettlementBuildingExists >= awesome_temple` |
+
+</details>
+
+---
+
+### Shieldbearer
+
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/italic_soldier_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Swordbearer](/Tarnholm/ris-wiki/wiki/ancillaries-s#swordbearer) · never for 1 of the cultures.
+
+**Effects:** +1 Hit Points
+
+> Every great general requires protection, and this man has made it his duty. His presence increases the general chances of getting out alive from the chaos of battle.
+
+<details>
+<summary>Cultures that never receive it (1)</summary>
+
+[Roman](/Tarnholm/ris-wiki/wiki/cultures-roman)
+
+</details>
+
+<details>
+<summary>How it is gained — 1 trigger, after a battle</summary>
+
+| When | Chance | Conditions |
+|---|---:|---|
+| after a battle | 4% | `GeneralHPLostRatioinBattle <= 80 and GeneralNumKillsInBattle > 5 and WonBattle and not Routs and IsGeneral` |
+
+</details>
+
+---
+
+### Shipwright
+
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/veteran_officer_one.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">
+
+**Effects:** +1 Command
+
+> This man has a talent for seeing the shape of a ship within the wood itself.
+
+<details>
+<summary>How it is gained — 2 triggers, new admiral created</summary>
+
+| When | Chance | Conditions |
+|---|---:|---|
+| new admiral created | 3% | `SettlementBuildingExists >= shipwright` |
+| new admiral created | 1% | `SettlementBuildingExists >= awesome_temple` |
+
+</details>
+
+---
+
+### Sicilian Exile
+
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/hooded_figure_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never for 7 of the cultures.
+
+**Effects:** +1 Subterfuge
+
+> Exiled from his homeland for reasons no one likes to discuss, this Sicilian has found a new calling. He has no ties, no loyalty, and no issues about finishing a job as long as it pays well.
+
+Acquisition is tied to the trait: [Cutthroat](/Tarnholm/ris-wiki/wiki/traits-agents#cutthroat).
+
+<details>
+<summary>Cultures that never receive it (7)</summary>
+
+[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) · [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian)
+
+</details>
+
+<details>
+<summary>How it is gained — 2 triggers, ending a turn in a settlement</summary>
+
+| When | Chance | Conditions |
+|---|---:|---|
+| ending a turn in a settlement | 1% | `SettlementBuildingExists >= market and RemainingMPPercentage = 100 and Trait GoodAssassin > 2 and HasResource greece and AgentType = assassin` |
+| ending a turn in a settlement | 1% | `SettlementBuildingExists >= market and RemainingMPPercentage = 100 and Trait GoodAssassin > 2 and HasResource aor_libyan and AgentType = assassin` |
+
+</details>
+
+---
+
+### Siege Engineer
+
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/beard_officer.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never for 6 of the cultures.
+
+**Effects:** +1 Siege Attack, +60 Siege Engineering
+
+> Sieges are a tricky business, and demand patience and a good eye for ground, and for the weaknesses of a defender's walls!
+
+Acquisition is tied to traits: [Gate Breaker](/Tarnholm/ris-wiki/wiki/traits-g#gate-breaker), NaturalCharisma.
+
+<details>
+<summary>Cultures that never receive it (6)</summary>
+
+[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian) · [Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian)
+
+</details>
+
+<details>
+<summary>How it is gained — 3 triggers, ending a turn in a settlement</summary>
+
+| When | Chance | Conditions |
+|---|---:|---|
+| ending a turn in a settlement | 2% | `Trait NaturalCharisma >= 3 and RemainingMPPercentage = 100 and Trait GoodSiegeAttacker >= 1 and SettlementBuildingExists >= governors_palace` |
+| ending a turn in a settlement | 2% | `RemainingMPPercentage = 100 and SettlementBuildingExists >= academy and RandomPercent < 10 and IsGeneral` |
+| ending a turn in a settlement | 2% | `RemainingMPPercentage = 100 and SettlementBuildingExists >= academy and Attribute Command >= 3 and ( SettlementName Syracuse or SettlementName Athens or SettlementName Corinth or SettlementName Alexandria or SettlementNa…` |
+
+</details>
+
+---
+
+### Silent Guide
+
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/hooded_figure_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Beggar](/Tarnholm/ris-wiki/wiki/ancillaries-b#beggar), [Discreet Herbalist](/Tarnholm/ris-wiki/wiki/ancillaries-d#discreet-herbalist), [Potter's Apprentice](/Tarnholm/ris-wiki/wiki/ancillaries-p#potter-s-apprentice).
+
+**Effects:** +1 Subterfuge
+
+> This guide seems to have a map of every alley and dark corner in his mind, being able to easily slip spies through the busiest city streets. Guards may know the roads, but this man knows the shadows.
+
+Acquisition is tied to the trait: [Sneaky](/Tarnholm/ris-wiki/wiki/traits-agents#sneaky).
+
+<details>
+<summary>How it is gained — 1 trigger, ending a turn in a settlement</summary>
+
+| When | Chance | Conditions |
+|---|---:|---|
+| ending a turn in a settlement | 1% | `SettlementBuildingExists >= market and RemainingMPPercentage = 100 and Trait GoodSpy > 2 and AgentType = spy` |
+
+</details>
+
+---
+
+### Silk Merchant
+
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/architect.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Spice Merchant](/Tarnholm/ris-wiki/wiki/ancillaries-s#spice-merchant).
+
+**Effects:** +10 Trading
+
+> Silks from the east are always profitable, and power always follows profit.
+
+Acquisition is tied to traits: [Mildly Extravagant](/Tarnholm/ris-wiki/wiki/traits-m#mildly-extravagant), NaturalCharisma.
+
+<details>
+<summary>How it is gained — 2 triggers, ending a turn in a settlement</summary>
+
+| When | Chance | Conditions |
+|---|---:|---|
+| ending a turn in a settlement | 1% | `Trait ExpensiveTastes >= 1 and RemainingMPPercentage = 100 and SettlementBuildingExists >= governors_palace and SettlementBuildingExists >= forum and SettlementBuildingExists >= silk_2` |
+| ending a turn in a settlement | 1% | `Trait NaturalCharisma >= 3 and RemainingMPPercentage = 100 and SettlementBuildingExists >= forum and SettlementBuildingExists >= silk_1` |
+
+</details>
+
+---
+
+### Silk Road Caravan Trader
+
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/explorer.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Silk Merchant](/Tarnholm/ris-wiki/wiki/ancillaries-s#silk-merchant), [Spice Merchant](/Tarnholm/ris-wiki/wiki/ancillaries-s#spice-merchant), [Han Merchant](/Tarnholm/ris-wiki/wiki/ancillaries-h#han-merchant) · never for 11 of the cultures.
+
+**Effects:** +1 Management, +1 Influence, +10 Trading
+
+> The Silk Road transmits not only lucrative trade, but also knowledge and understanding of the world, which Iskandur it seems didn't learn at all.
+
+Acquisition is tied to the trait: [Apprentice Trader](/Tarnholm/ris-wiki/wiki/traits-a#apprentice-trader).
+
+<details>
+<summary>Cultures that never receive it (11)</summary>
+
+[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) · [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) · [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) · [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman)
+
+</details>
+
+<details>
+<summary>How it is gained — 3 triggers, ending a turn in a settlement</summary>
+
+| When | Chance | Conditions |
+|---|---:|---|
+| ending a turn in a settlement | 2% | `RemainingMPPercentage = 100 and SettlementBuildingExists >= forum and SettlementBuildingExists >= silk_2 and Trait GoodTrader >= 2` |
+| ending a turn in a settlement | 2% | `RemainingMPPercentage = 100 and SettlementBuildingExists >= forum and SettlementBuildingExists >= silk_2 and Trait GoodTrader >= 2` |
+| ending a turn in a settlement | 2% | `RemainingMPPercentage = 100 and HasResource silk and Trait GoodTrader >= 2` |
+
+</details>
+
+---
+
+### Silver Jug
+
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/silver_jug.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** — one in the world at a time · never for 8 of the cultures.
+
+**Effects:** +1 Influence
+
+> As the governor of a rich city, this man has managed to obtain a beautiful silver jug that will surely be admired by his people!
+
+Acquisition is tied to the trait: [Wealthy](/Tarnholm/ris-wiki/wiki/traits-w#wealthy).
+
+<details>
+<summary>Cultures that never receive it (8)</summary>
+
+[Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) · [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) · [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) · [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) · [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian) · [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) · [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman)
+
+</details>
+
+<details>
+<summary>How it is gained — 1 trigger, ending a turn in a settlement</summary>
+
+| When | Chance | Conditions |
+|---|---:|---|
+| ending a turn in a settlement | 1% | `Trait Wealthy >= 1 and HasResource thracian and CultureType thracian and RemainingMPPercentage = 100 and Attribute Influence > 2` |
+
+</details>
+
+---
+
+### Silver Merchant
+
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/intrepid_explorer.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never for 18 of the cultures.
+
+**Effects:** +1 Influence, +10 Trading, -5 Bribe Resistance
+
+> This man provides precious metals from various parts of the known world for the needs of the Carthage and her economy. He deals in the only metal that truly matters: silver.
+
+Acquisition is tied to traits: [Educated in Carthage](/Tarnholm/ris-wiki/wiki/traits-e#educated-in-carthage), [Apprentice Trader](/Tarnholm/ris-wiki/wiki/traits-a#apprentice-trader), [Wealthy](/Tarnholm/ris-wiki/wiki/traits-w#wealthy).
+
+<details>
+<summary>Cultures that never receive it (18)</summary>
+
+[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) · [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) · [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic) · [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) · [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) · [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) · [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) · [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) · [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian) · [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) · [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) · [Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian)
+
+</details>
+
+<details>
+<summary>How it is gained — 3 triggers, ending a turn in a settlement, on coming of age</summary>
+
+| When | Chance | Conditions |
+|---|---:|---|
+| ending a turn in a settlement | 1% | `Trait Wealthy >= 2 and RemainingMPPercentage = 100 and SettlementBuildingExists >= great_forum and SettlementBuildingExists >= shipwright` |
+| ending a turn in a settlement | 1% | `Trait GoodTrader = 3 and RemainingMPPercentage = 100 and SettlementBuildingExists >= great_forum and SettlementBuildingExists >= shipwright and CultureType carthaginian` |
+| on coming of age | 10% | `Trait CarthageEducation = 1 and RandomPercent < 10` |
+
+</details>
+
+---
+
+### Sinner
+
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/hooded_figure_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Heretic](/Tarnholm/ris-wiki/wiki/ancillaries-h#heretic), [Idolater](/Tarnholm/ris-wiki/wiki/ancillaries-i#idolater), [Celibate](/Tarnholm/ris-wiki/wiki/ancillaries-c#celibate) · never for 14 of the cultures.
+
+**Effects:** +8 Training Agents, -5 Bribe Resistance, +6 Unrest, +10 Looting, -1 Naval Command
+
+> This wretched creature has turned from the righteousness path of Zoroaster's teaching to the pleasures of the flesh. He also seduces others to stray from the right path too.
+
+<details>
+<summary>Cultures that never receive it (14)</summary>
+
+[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) · [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) · [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) · [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) · [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) · [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic) · [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)
+
+</details>
+
+_No trigger in the file grants this — it comes from the campaign script or an event, and is listed here because the game still shows it when it arrives._
+
+---
+
+### Skilled Courtesan
+
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/young_woman_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">
+
+**Effects:** +1 Subterfuge
+
+> Some women are simply irresistible and by using their charm, they can achieve things that no man can.
+
+<details>
+<summary>How it is gained — 1 trigger, assassination mission</summary>
+
+| When | Chance | Conditions |
+|---|---:|---|
+| assassination mission | 4% | `MissionSucceeded and not IsGeneral and not AgentType = family and not AgentType = diplomat and not AgentType = admiral and not AgentType = merchant` |
+
+</details>
+
+---
+
+### Skilled Trierarchos
+
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/admiral_greek.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** — one in the world at a time · never alongside [Skilled Trierarchos](/Tarnholm/ris-wiki/wiki/ancillaries-s#skilled-trierarchos-trierarchos2), [Skilled Trierarchos](/Tarnholm/ris-wiki/wiki/ancillaries-s#skilled-trierarchos-trierarchos3) · never for 7 of the cultures.
+
+**Effects:** +1 Command, +3 Movement Points
+
+> Thanks to his skills in battle, this Admiral has recently promoted an officer as a commander of a trireme. This new skilled commander is required to pay for the outfitting and maintainance of the ship, and has to be a person of considerable means, since the expenses incurred could run as high as a talent in the course of a year. Sometimes the financial burden is too great for one man to handle, thus he must share the responsibility for his ship with another trierarch.
+
+<details>
+<summary>Cultures that never receive it (7)</summary>
+
+[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) · [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian)
+
+</details>
+
+<details>
+<summary>How it is gained — 1 trigger, after a battle</summary>
+
+| When | Chance | Conditions |
+|---|---:|---|
+| after a battle | 3% | `AgentType = admiral and WonBattle and ( CultureType e_hellenistic or CultureType w_hellenistic or CultureType greek or CultureType anatolian )` |
+
+</details>
+
+---
+
+### Skilled Trierarchos (Trierarchos2)
+
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/admiral_greek.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** — one in the world at a time · never alongside [Skilled Trierarchos](/Tarnholm/ris-wiki/wiki/ancillaries-s#skilled-trierarchos), [Skilled Trierarchos](/Tarnholm/ris-wiki/wiki/ancillaries-s#skilled-trierarchos-trierarchos3) · never for 7 of the cultures.
+
+**Effects:** +1 Command, +3 Movement Points
+
+> Thanks to his skills in battle, this Admiral has recently promoted an officer as a commander of a trireme. This new skilled commander is required to pay for the outfitting and maintainance of the ship, and has to be a person of considerable means, since the expenses incurred could run as high as a talent in the course of a year. Sometimes the financial burden is too great for one man to handle, thus he must share the responsibility for his ship with another trierarch.
+
+<details>
+<summary>Cultures that never receive it (7)</summary>
+
+[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) · [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian)
+
+</details>
+
+<details>
+<summary>How it is gained — 1 trigger, after a battle</summary>
+
+| When | Chance | Conditions |
+|---|---:|---|
+| after a battle | 3% | `AgentType = admiral and WonBattle and ( CultureType e_hellenistic or CultureType w_hellenistic or CultureType greek or CultureType anatolian )` |
+
+</details>
+
+---
+
+### Skilled Trierarchos (Trierarchos3)
+
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/admiral_greek.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** — one in the world at a time · never alongside [Skilled Trierarchos](/Tarnholm/ris-wiki/wiki/ancillaries-s#skilled-trierarchos), [Skilled Trierarchos](/Tarnholm/ris-wiki/wiki/ancillaries-s#skilled-trierarchos-trierarchos2) · never for 7 of the cultures.
+
+**Effects:** +1 Command, +3 Movement Points
+
+> Thanks to his skills in battle, this Admiral has recently promoted an officer as a commander of a trireme. This new skilled commander is required to pay for the outfitting and maintainance of the ship, and has to be a person of considerable means, since the expenses incurred could run as high as a talent in the course of a year. Sometimes the financial burden is too great for one man to handle, thus he must share the responsibility for his ship with another trierarch.
+
+<details>
+<summary>Cultures that never receive it (7)</summary>
+
+[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) · [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian)
+
+</details>
+
+<details>
+<summary>How it is gained — 1 trigger, after a battle</summary>
+
+| When | Chance | Conditions |
+|---|---:|---|
+| after a battle | 3% | `AgentType = admiral and WonBattle and ( CultureType e_hellenistic or CultureType w_hellenistic or CultureType greek or CultureType anatolian )` |
+
+</details>
+
+---
+
+### Slave Trader
+
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/veteran_officer_one.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">
+
+**Effects:** +10 Trading
+
+> Slaves are a vital trade, for who else will do the work that is needed?
+
+<details>
+<summary>How it is gained — 1 trigger, enslave population</summary>
+
+| When | Chance | Conditions |
+|---|---:|---|
+| enslave population | 5% | always |
+
+</details>
+
+---
+
+### Slubberdegullion
+
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/drunkard_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Drunken "Uncle"](/Tarnholm/ris-wiki/wiki/ancillaries-d#drunken-uncle), [Drinking Companion](/Tarnholm/ris-wiki/wiki/ancillaries-d#drinking-companion) · never for 13 of the cultures.
+
+**Effects:** -1 Influence, -1 Personal Security
+
+> Some people just can't hold their drink, but rarely know when to leave, possibly because they are too far gone to find a door!
+
+Acquisition is tied to the trait: [Social Drinker](/Tarnholm/ris-wiki/wiki/traits-s#social-drinker).
+
+<details>
+<summary>Cultures that never receive it (13)</summary>
+
+[Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) · [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) · [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) · [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) · [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) · [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian) · [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) · [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) · [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic) · [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) · [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman)
+
+</details>
+
+<details>
+<summary>How it is gained — 1 trigger, ending a turn in a settlement</summary>
+
+| When | Chance | Conditions |
+|---|---:|---|
+| ending a turn in a settlement | 1% | `Trait Drink > 1 and SettlementBuildingExists >= tavern` |
+
+</details>
+
+---
+
+### Soothsayer
+
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/hooded_figure_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">
+
+**Effects:** +1 Troop Morale
+
+> "Grant me a vision, Oh Gods…"
+
+Acquisition is tied to the trait: [Rational Concerns](/Tarnholm/ris-wiki/wiki/traits-r#rational-concerns).
+
+<details>
+<summary>How it is gained — 2 triggers, after a battle, at the end of the character's turn</summary>
+
+| When | Chance | Conditions |
+|---|---:|---|
+| after a battle | 1% | `not WonBattle and Trait Superstitious >= 1` |
+| at the end of the character's turn | 1% | `EndedInSettlement and RemainingMPPercentage = 100 and SettlementBuildingExists >= temple_unique_sp1 and Trait Superstitious >= 2 and IsGeneral` |
+
+</details>
+
+---
+
+### Sophist
+
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/sophist.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Wise Mentor](/Tarnholm/ris-wiki/wiki/ancillaries-w#wise-mentor), [Tutor](/Tarnholm/ris-wiki/wiki/ancillaries-t#tutor), [Wise Man](/Tarnholm/ris-wiki/wiki/ancillaries-w#wise-man) · never for 11 of the cultures.
+
+**Effects:** +1 Management, +1 Influence, -5 Tax Collection
+
+> This man will sell you wisdom, logic, and philosophical insight, at a price. Only fools give away knowledge for free.
+
+Acquisition is tied to the trait: [Ignorant](/Tarnholm/ris-wiki/wiki/traits-i#ignorant).
+
+<details>
+<summary>Cultures that never receive it (11)</summary>
+
+[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) · [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) · [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) · [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) · [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) · [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian)
+
+</details>
+
+<details>
+<summary>How it is gained — 1 trigger, ending a turn in a settlement</summary>
+
+| When | Chance | Conditions |
+|---|---:|---|
+| ending a turn in a settlement | 2% | `RemainingMPPercentage = 100 and Treasury > 10000 and SettlementBuildingExists >= academy and not Trait Ignorance >= 1 and IsGeneral` |
+
+</details>
+
+---
+
+### Sophocles - Tragedies
+
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/scroll.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">
+
+**Effects:** +1 Troop Morale, +1 Influence
+
+> Sophocles the most famous tragedies of Sophocles feature Oedipus and Antigone: they are generally known as the Theban plays, although each play was actually a part of a different tetralogy, the other members of which are now lost. Sophocles influenced the development of the drama, most importantly by adding a third actor.
+
+Acquisition is tied to the trait: [Curious about Humanities](/Tarnholm/ris-wiki/wiki/traits-c#curious-about-humanities).
+
+<details>
+<summary>How it is gained — 1 trigger, ending a turn in a settlement</summary>
+
+| When | Chance | Conditions |
+|---|---:|---|
+| ending a turn in a settlement | 1% | `Trait Interested_Humanities > 0 and RemainingMPPercentage = 100 and SettlementBuildingExists >= scriptorium and not FactionwideAncillaryExists Tragedies03` |
+
+</details>
+
+---
+
+### Sosibius
+
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/egyptian_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** — one in the world at a time · never alongside [Agathoclea and Agathocles](/Tarnholm/ris-wiki/wiki/ancillaries-a#agathoclea-and-agathocles), [Powerful Adviser](/Tarnholm/ris-wiki/wiki/ancillaries-p#powerful-adviser) · never for 17 of the cultures.
+
+**Effects:** +2 Management, -2 Influence, -4 Personal Security, +4 Unrest
+
+> The chief minister of Ptolemy Philopator (221–203 BC), king of Egypt and exercising the greatest influence over the young king, and virtually holding the chief direction of affairs. But he reveal to be a ready and dexterous instrument of autocracy…fate of the king he served seem to doom by this way.
+
+Acquisition is tied to the trait: [Filthy Minded](/Tarnholm/ris-wiki/wiki/traits-f#filthy-minded).
+
+<details>
+<summary>Cultures that never receive it (17)</summary>
+
+[Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) · [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic) · [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) · [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) · [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) · [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) · [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) · [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian) · [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) · [Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) · [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman)
+
+</details>
+
+<details>
+<summary>How it is gained — 1 trigger, at the end of the character's turn</summary>
+
+| When | Chance | Conditions |
+|---|---:|---|
+| at the end of the character's turn | 40% | `EndedInSettlement and RemainingMPPercentage = 100 and FactionType ptolemaic and Attribute Management < 3 and IsFactionLeader and I_TurnNumber >=  100 and I_TurnNumber <=  160 and Trait Lewd >= 2` |
+
+</details>
+
+---
+
+### Sostratus of Cnidus
+
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/sophist.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** — one in the world at a time · never alongside [Architect](/Tarnholm/ris-wiki/wiki/ancillaries-a#architect), [Mining Engineer](/Tarnholm/ris-wiki/wiki/ancillaries-m#mining-engineer).
+
+**Effects:** +10 Construction, -2 Squalor
+
+> A Greek architect and engineer. He designed the lighthouse of Alexandria, one of the Seven Wonders of the World, on the island of Pharos off Alexandria, Egypt..I can’t wait to see his next projects…
+
+Acquisition is tied to the trait: [Superior Builder](/Tarnholm/ris-wiki/wiki/traits-s#superior-builder).
+
+<details>
+<summary>How it is gained — 1 trigger, at the end of the character's turn</summary>
+
+| When | Chance | Conditions |
+|---|---:|---|
+| at the end of the character's turn | 40% | `EndedInSettlement and RemainingMPPercentage = 100 and SettlementBuildingExists >= academy and not CultureType barbarian and not CultureType celtiberian and not CultureType brittonic and not CultureType germanic and not C…` |
+
+</details>
+
+---
+
+### Sotades
+
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/scribe_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** — one in the world at a time · never alongside [Poet](/Tarnholm/ris-wiki/wiki/ancillaries-p#poet), [Bard](/Tarnholm/ris-wiki/wiki/ancillaries-b#bard) · never for 8 of the cultures.
+
+**Effects:** +1 Influence, +1 Troop Morale
+
+> A Thracian poet and the chief representative of the writers of obscene satirical poems, called Kinaidoi, composed in the Ionic dialect and in the "sotadic" metre named after him. Sotades was also the author of some of the first recorded palindromes, and many credit him with the invention of that particular genre of composition.
+
+Acquisition is tied to traits: [Fond of Ribald Rhymes](/Tarnholm/ris-wiki/wiki/traits-f#fond-of-ribald-rhymes), [Cultured](/Tarnholm/ris-wiki/wiki/traits-c#cultured).
+
+<details>
+<summary>Cultures that never receive it (8)</summary>
+
+[Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) · [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) · [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) · [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) · [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian) · [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) · [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman)
+
+</details>
+
+<details>
+<summary>How it is gained — 2 triggers, ending a turn in a settlement</summary>
+
+| When | Chance | Conditions |
+|---|---:|---|
+| ending a turn in a settlement | 40% | `IsGeneral and RemainingMPPercentage = 100 and ( CultureType thracian or CultureType dacian ) and SettlementBuildingExists = bardic_circle and I_TurnNumber >=  1 and I_TurnNumber <=  80 and Trait Scholarly >= 1` |
+| ending a turn in a settlement | 20% | `IsGeneral and RemainingMPPercentage = 100 and not IsFromFaction fgroup_eastern and not IsFromFaction fgroup_carthaginian and not CultureType roman and SettlementBuildingExists = scriptorium and I_TurnNumber >=  1 and I_T…` |
+
+</details>
+
+---
+
+### Sotion of Alexandria
+
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/intrepid_explorer.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** — one in the world at a time · never alongside [Biographer](/Tarnholm/ris-wiki/wiki/ancillaries-b#biographer), [Accountant](/Tarnholm/ris-wiki/wiki/ancillaries-a#accountant).
+
+**Effects:** +1 Management, +1 Influence
+
+> A Greek doxographer and biographer, his principal work, the “the Successions”, was the first history known to have organized philosophers into schools of successive influence…His skill in organizing would help your paperwork tidy.
+
+<details>
+<summary>How it is gained — 1 trigger, at the end of the character's turn</summary>
+
+| When | Chance | Conditions |
+|---|---:|---|
+| at the end of the character's turn | 40% | `EndedInSettlement and RemainingMPPercentage = 100 and SettlementBuildingExists >= ludus_magnus and not CultureType barbarian and not CultureType celtiberian and not CultureType brittonic and not CultureType germanic and …` |
+
+</details>
+
+---
+
+### Spear Carrier
+
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/bodyguard.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Shieldbearer](/Tarnholm/ris-wiki/wiki/ancillaries-s#shieldbearer), [Swordbearer](/Tarnholm/ris-wiki/wiki/ancillaries-s#swordbearer), [Shield-Maiden](/Tarnholm/ris-wiki/wiki/ancillaries-s#shield-maiden) · never for 1 of the cultures.
+
+**Effects:** +2 Bodyguard Valour
+
+> A general needs someone to carry and care for his equipment.
+
+<details>
+<summary>Cultures that never receive it (1)</summary>
+
+[Roman](/Tarnholm/ris-wiki/wiki/cultures-roman)
+
+</details>
+
+<details>
+<summary>How it is gained — 1 trigger, after a battle</summary>
+
+| When | Chance | Conditions |
+|---|---:|---|
+| after a battle | 10% | `GeneralHPLostRatioinBattle <= 80 and GeneralNumKillsInBattle > 7 and WonBattle and not Routs and IsGeneral` |
+
+</details>
+
+---
+
+### Spear of Achilles
+
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/office_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** — one in the world at a time · never for 13 of the cultures.
+
+**Effects:** +1 Command, +1 Influence, +1 Troop Morale, +2 Hit Points, +4 Unrest, +2 Naval Command
+
+> Made from an ash tree from Mount Pelion, it is said to have the power to heal deadly wounds. It hung on the wall of Temple of Athena on acropolis of Phaselis on the southern coast of Asia Minor for centuries and always temps leaders of the day to claimed the spear for his own, in the hopes that some of its greatness might aid their own struggles. Its removal, however, might provoke the wrath of the gods!
+
+Acquisition is tied to traits: [Unusual](/Tarnholm/ris-wiki/wiki/traits-u#unusual), [Troubled Mind](/Tarnholm/ris-wiki/wiki/traits-t#troubled-mind), [Favour of the Gods](/Tarnholm/ris-wiki/wiki/traits-f#favour-of-the-gods), [Irreverent](/Tarnholm/ris-wiki/wiki/traits-i#irreverent).
+
+<details>
+<summary>Cultures that never receive it (13)</summary>
+
+[Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) · [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) · [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) · [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) · [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian) · [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) · [Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian)
+
+</details>
+
+<details>
+<summary>How it is gained — 4 triggers, ending a turn in a settlement</summary>
+
+| When | Chance | Conditions |
+|---|---:|---|
+| ending a turn in a settlement | 5% | `IsGeneral and RemainingMPPercentage = 100 and SettlementName Halikarnassos and Trait Insane > 0` |
+| ending a turn in a settlement | 5% | `IsGeneral and RemainingMPPercentage = 100 and SettlementName Halikarnassos and Trait Deranged > 0` |
+| ending a turn in a settlement | 5% | `IsGeneral and RemainingMPPercentage = 100 and SettlementName Halikarnassos and Trait ReligiousMania > 0` |
+| ending a turn in a settlement | 5% | `IsGeneral and RemainingMPPercentage = 100 and SettlementName Halikarnassos and Trait Sacrilegious > 0` |
+
+</details>
+
+---
+
+### Spear of Wotan
+
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/sword_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never for 14 of the cultures.
+
+**Effects:** +2 Troop Morale, +1 Attack, +1 Infantry Command
+
+> The spear of a god is a powerful weapon in the hands of a true leader!
+
+<details>
+<summary>Cultures that never receive it (14)</summary>
+
+[Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) · [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic) · [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) · [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) · [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian) · [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) · [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) · [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) · [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) · [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) · [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian) · [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian)
+
+</details>
+
+<details>
+<summary>How it is gained — 1 trigger, at the end of the character's turn</summary>
+
+| When | Chance | Conditions |
+|---|---:|---|
+| at the end of the character's turn | 3% | `IsFactionLeader and IsGeneral and Attribute Command >= 4 and FactionType suebi and not InEnemyLands and not WorldwideAncillaryExists spear_of_wotan` |
+
+</details>
+
+---
+
+### Specialized Artisan
+
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/explorer.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Architect](/Tarnholm/ris-wiki/wiki/ancillaries-a#architect), [Artist](/Tarnholm/ris-wiki/wiki/ancillaries-a#artist), [Sculptor](/Tarnholm/ris-wiki/wiki/ancillaries-s#sculptor).
+
+**Effects:** +1 Influence, -3 Trading, -1 Squalor, -5 Construction
+
+> This man's influence is significant enough to enlist the services of a professional craftsman. This man is a specialised artisan who is in charge of one of the most prominent crafts, these being blacksmithing, goldsmithing and pottery.
+
+Acquisition is tied to the trait: [Lover of Beauty](/Tarnholm/ris-wiki/wiki/traits-l#lover-of-beauty).
+
+<details>
+<summary>How it is gained — 3 triggers, when a building completes in the governed city, ending a turn in a settlement</summary>
+
+| When | Chance | Conditions |
+|---|---:|---|
+| when a building completes in the governed city | 2% | `SettlementBuildingExists >= great_forum and Trait Aesthetic >= 1` |
+| when a building completes in the governed city | 5% | `SettlementBuildingExists >= great_forum and IsGeneral` |
+| ending a turn in a settlement | 2% | `SettlementBuildingExists >= jewelry_2 and IsGeneral` |
+
+</details>
+
+---
+
+### Sphaerus of Borysthenes
+
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/philosopher2.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** — one in the world at a time · never alongside [Philosopher](/Tarnholm/ris-wiki/wiki/ancillaries-p#philosopher), [Powerful Adviser](/Tarnholm/ris-wiki/wiki/ancillaries-p#powerful-adviser).
+
+**Effects:** +1 Management, +1 Law
+
+> A Stoic philosopher, he studied first under Zeno of Citium, and afterwards under Cleanthes. He taught in Sparta, where he acted as advisor to king of Sparta and later he moved to Alexandria where he lived in the court of Pharaoh . Sphaerus had a considerable reputation among the Stoics for the accuracy of his definitions.
+
+Acquisition is tied to the trait: [Restrained](/Tarnholm/ris-wiki/wiki/traits-r#restrained).
+
+<details>
+<summary>How it is gained — 2 triggers, at the end of the character's turn</summary>
+
+| When | Chance | Conditions |
+|---|---:|---|
+| at the end of the character's turn | 40% | `EndedInSettlement and RemainingMPPercentage = 100 and SettlementBuildingExists >= academy and not CultureType barbarian and not CultureType celtiberian and not CultureType brittonic and not CultureType germanic and not C…` |
+| at the end of the character's turn | 40% | `EndedInSettlement and RemainingMPPercentage = 100 and SettlementBuildingExists >= academy and not CultureType barbarian and not CultureType celtiberian and not CultureType brittonic and not CultureType germanic and not C…` |
+
+</details>
+
+---
+
+### Spice Merchant
+
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/architect.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Silk Merchant](/Tarnholm/ris-wiki/wiki/ancillaries-s#silk-merchant).
+
+**Effects:** +10 Trading
+
+> Trade in exotic spices requires long years of experience if it is to turn a profit.
+
+<details>
+<summary>How it is gained — 1 trigger, ending a turn in a settlement</summary>
+
+| When | Chance | Conditions |
+|---|---:|---|
+| ending a turn in a settlement | 1% | `IsGeneral and RemainingMPPercentage = 100 and SettlementBuildingExists >= governors_palace and SettlementBuildingExists >= forum and SettlementBuildingExists >= port` |
+
+</details>
+
+---
+
+### Spymaster
+
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/hooded_figure_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never for 7 of the cultures.
+
+**Effects:** +1 Influence, +2 Training Agents
+
+> This man is an expert at collating information and persuading others to spy for his superiors. His network of spies makes sure nothing ever happens without him knowing first.
+
+Acquisition is tied to the trait: [Espionage](/Tarnholm/ris-wiki/wiki/traits-e#espionage).
+
+<details>
+<summary>Cultures that never receive it (7)</summary>
+
+[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) · [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian)
+
+</details>
+
+<details>
+<summary>How it is gained — 2 triggers, when ordered on a spying mission, at the end of the character's turn</summary>
+
+| When | Chance | Conditions |
+|---|---:|---|
+| when ordered on a spying mission | 1% | `IsFactionLeader and Trait SpyMaster = 0 and IsGeneral` |
+| at the end of the character's turn | 1% | `EndedInSettlement and RemainingMPPercentage = 100 and SettlementBuildingExists >= temple_unique_sp1 and RandomPercent < 10 and IsGeneral` |
+
+</details>
+
+---
+
+### Steppe Archer
+
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/steppe_archer_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">
+
+**Effects:** +1 Command, +1 Cavalry Command
+
+> An expert in training and leading horse archers.
+
+<details>
+<summary>How it is gained — 1 trigger, ending a turn in a settlement</summary>
+
+| When | Chance | Conditions |
+|---|---:|---|
+| ending a turn in a settlement | 1% | `IsGeneral and RemainingMPPercentage = 100 and SettlementBuildingExists >= mic_2 and InUncivilisedLands and RandomPercent < 30` |
+
+</details>
+
+---
+
+### Strategist
+
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/beard_officer.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Tactician](/Tarnholm/ris-wiki/wiki/ancillaries-t#tactician), [Urban Planner](/Tarnholm/ris-wiki/wiki/ancillaries-u#urban-planner), [Geomancer](/Tarnholm/ris-wiki/wiki/ancillaries-g#geomancer) · never for 6 of the cultures.
+
+**Effects:** +2 Line of Sight, +1 Command
+
+> This man plans are always two steps ahead of everyone else. He’s the type to keep you up all night with discussions of strategies and ambushes, making sure no plan ever fails.
+
+Acquisition is tied to traits: [Educated in Carthage](/Tarnholm/ris-wiki/wiki/traits-e#educated-in-carthage), [Interested in Military Arts](/Tarnholm/ris-wiki/wiki/traits-i#interested-in-military-arts), [Natural Command Talent](/Tarnholm/ris-wiki/wiki/traits-n#natural-command-talent), [Understanding of Strategy](/Tarnholm/ris-wiki/wiki/traits-u#understanding-of-strategy).
+
+<details>
+<summary>Cultures that never receive it (6)</summary>
+
+[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian)
+
+</details>
+
+<details>
+<summary>How it is gained — 6 triggers, ending a turn in a settlement, at the end of the character's turn, on coming of age</summary>
+
+| When | Chance | Conditions |
+|---|---:|---|
+| ending a turn in a settlement | 1% | `RemainingMPPercentage = 100 and Trait StrategicSkill > 1 and not Trait NaturalMilitarySkill >= 1 and FactionType trinovantes` |
+| ending a turn in a settlement | 1% | `RemainingMPPercentage = 100 and Trait StrategicSkill > 1 and Trait NaturalMilitarySkill >= 1` |
+| ending a turn in a settlement | 1% | `RemainingMPPercentage = 100 and SettlementBuildingExists >= ludus_magnus and Trait StrategicSkill > 1 and Trait Interested_Military > 0` |
+| ending a turn in a settlement | 1% | `RemainingMPPercentage = 100 and SettlementBuildingExists >= ludus_magnus and Trait Interested_Military > 0` |
+| at the end of the character's turn | 1% | `EndedInSettlement and RemainingMPPercentage = 100 and SettlementBuildingExists >= awesome_temple and Trait StrategicSkill = 1 and not Trait NaturalMilitarySkill >= 1 and IsGeneral` |
+| on coming of age | 1% | `Trait CarthageEducation = 1 and RandomPercent < 10` |
+
+</details>
+
+---
+
+### Strategos tes Makedonias
+
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/office_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never for 17 of the cultures.
+
+**Effects:** +1 Law, +2 Influence
+
+> This man has been appointed as the governor of Makedon.\nWhile Makedon (along with Thrace) did de iure come into the possession of Seleucus after his victory over Lysimachus at Corupedion in 281, the great conqueror never actually returned to his homeland, being treacherously murdered by Ptolemy Keraunos near Lysimacheia. Makedon then came into the possession of the latter and was then ruled by the Antigonid kings. Now, after years of their rule, the Seleukidai are the rulers of all of Makedonia. Our homeland is finally back in worthy hands, now governed by one of our most loyal Friends!
+
+Acquisition is tied to the trait: [Archon of Pella](/Tarnholm/ris-wiki/wiki/traits-governorships#the-traits).
+
+<details>
+<summary>Cultures that never receive it (17)</summary>
+
+[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) · [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian) · [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) · [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) · [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) · [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) · [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian) · [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) · [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) · [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman)
+
+</details>
+
+<details>
+<summary>How it is gained — 1 trigger, ending a turn in a settlement</summary>
+
+| When | Chance | Conditions |
+|---|---:|---|
+| ending a turn in a settlement | 100% | `IsGeneral and not IsFactionLeader and FactionType seleucid and Trait Archon_Pella = 1 and SettlementName Pella and I_SettlementOwner Larissa = seleucid and I_SettlementOwner Amphipolis = seleucid and not FactionwideAncil…` |
+
+</details>
+
+---
+
+### Strato
+
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/older_man_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** — one in the world at a time · never for 6 of the cultures.
+
+**Effects:** +1 Management, +2 Movement Points
+
+> Tutor, physicist and philosopher. Knowledge is power and the tool by which men rule.
+
+<details>
+<summary>Cultures that never receive it (6)</summary>
+
+[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian)
+
+</details>
+
+<details>
+<summary>How it is gained — 2 triggers, ending a turn in a settlement, at the end of the character's turn</summary>
+
+| When | Chance | Conditions |
+|---|---:|---|
+| ending a turn in a settlement | 80% | `IsGeneral and RemainingMPPercentage = 100 and SettlementBuildingExists >= scriptorium and I_TurnNumber >=  0 and I_TurnNumber <=  80` |
+| at the end of the character's turn | 20% | `EndedInSettlement and RemainingMPPercentage = 100 and SettlementBuildingExists >= scriptorium and not CultureType barbarian and not CultureType celtiberian and not CultureType brittonic and not CultureType germanic and n…` |
+
+</details>
+
+---
+
+### Styrax Fragrance Producer
+
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/philosopher.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">
+
+**Effects:** +1 Influence
+
+> This man produces fragrance from the styrax tree, which can be found all over Pisidia, but especially on the plateau of Selge. Him and his employees breed a wood-eating worm in the trunk of the tree which pours out a liquid that quickly hardens into a gum like substance. A part of this remains pure, but those that mix with the raspings of the wood and the soil are made into a fragrance that is used in the sacred rituals of the Pisidians.
+
+Acquisition is tied to traits: [Lover of Beauty](/Tarnholm/ris-wiki/wiki/traits-l#lover-of-beauty), [Pisidian Culture](/Tarnholm/ris-wiki/wiki/traits-p#pisidian-culture), [Wealthy](/Tarnholm/ris-wiki/wiki/traits-w#wealthy).
+
+<details>
+<summary>How it is gained — 2 triggers, ending a turn in a settlement</summary>
+
+| When | Chance | Conditions |
+|---|---:|---|
+| ending a turn in a settlement | 2% | `FactionType selge and HasResource asia_minor and Trait Wealthy > 1 and Trait Aesthetic > 0 and RemainingMPPercentage = 100 and RandomPercent < 10` |
+| ending a turn in a settlement | 2% | `Trait Wealthy > 1 and HasResource asia_minor and Trait BeingPisidian > 0 and Trait Aesthetic > 0 and RemainingMPPercentage = 100 and RandomPercent < 10` |
+
+</details>
+
+---
+
+### Styrax Javelin Maker
+
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/explorer.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">
+
+**Effects:** +1 Training Units, +1 Attack
+
+> This man cuts deadly javelins from the wood of the styrax tree, which can be found all over Pisidia, but especially on the plateau of Selge. The javelins are similar to those of cornel wood, and the Selgians whom Polybios praises as warlike and brave make good use of them in war, as is attested by the fact that their home city has never been conquered by invaders.
+
+Acquisition is tied to traits: [Pisidian Culture](/Tarnholm/ris-wiki/wiki/traits-p#pisidian-culture), [Green](/Tarnholm/ris-wiki/wiki/traits-g#green).
+
+<details>
+<summary>How it is gained — 2 triggers, ending a turn in a settlement</summary>
+
+| When | Chance | Conditions |
+|---|---:|---|
+| ending a turn in a settlement | 2% | `FactionType selge and HasResource asia_minor and Attribute Influence > 3 and Trait GeneralExperience > 2 and RemainingMPPercentage = 100 and RandomPercent < 10` |
+| ending a turn in a settlement | 2% | `Trait BeingPisidian > 0 and HasResource asia_minor and Attribute Influence > 3 and Trait GeneralExperience > 2 and RemainingMPPercentage = 100 and RandomPercent < 10` |
+
+</details>
+
+---
+
+### Sudines
+
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/easterner_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** — one in the world at a time · never alongside [Mathematician](/Tarnholm/ris-wiki/wiki/ancillaries-m#mathematician), [Astrologer](/Tarnholm/ris-wiki/wiki/ancillaries-a#astrologer) · never for 9 of the cultures.
+
+**Effects:** +1 Management, +1 Influence, +2 Troop Morale
+
+> Babylonian sage. He is mentioned as one of the famous Chaldean mathematicians and astronomer-astrologers. He is said to have published tables to compute the motion of the Moon and may have been important in transmitting the astronomical knowledge of the Babylonians to the Greeks. He is also said to have been one of the first to assign astrological meaning to gemstones.
+
+Acquisition is tied to the trait: [Rational Concerns](/Tarnholm/ris-wiki/wiki/traits-r#rational-concerns).
+
+<details>
+<summary>Cultures that never receive it (9)</summary>
+
+[Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) · [Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) · [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman)
+
+</details>
+
+<details>
+<summary>How it is gained — 1 trigger, at the end of the character's turn</summary>
+
+| When | Chance | Conditions |
+|---|---:|---|
+| at the end of the character's turn | 40% | `EndedInSettlement and RemainingMPPercentage = 100 and SettlementBuildingExists >= academy and IsGeneral and I_TurnNumber >=  40 and I_TurnNumber <=  100 and Trait Superstitious >= 1` |
+
+</details>
+
+---
+
+### Sufet
+
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/office_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Sufet](/Tarnholm/ris-wiki/wiki/ancillaries-s#sufet-sufet2), [Leader of the Popular Assembly](/Tarnholm/ris-wiki/wiki/ancillaries-l#leader-of-the-popular-assembly) · never for 17 of the cultures.
+
+**Effects:** +4 Loyalty, +2 Management, +1 Influence, +1 Negotiation
+
+> This man holds one of the two highest political offices of the Carthaginian Republic, this position can be compared to a Roman consul. The two Sufets were elected annually from among the most wealthy and influential families and ruled collegially, they bore judicial and executive powers.
+
+<details>
+<summary>Cultures that never receive it (17)</summary>
+
+[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) · [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) · [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) · [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) · [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) · [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian) · [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) · [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) · [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) · [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic) · [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)
+
+</details>
+
+_No trigger in the file grants this — it comes from the campaign script or an event, and is listed here because the game still shows it when it arrives._
+
+---
+
+### Sufet (Sufet2)
+
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/office_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Sufet](/Tarnholm/ris-wiki/wiki/ancillaries-s#sufet), [Leader of the Popular Assembly](/Tarnholm/ris-wiki/wiki/ancillaries-l#leader-of-the-popular-assembly) · never for 17 of the cultures.
+
+**Effects:** +4 Loyalty, +2 Management, +1 Influence, +1 Negotiation
+
+> This man holds one of the two highest political offices of the Carthaginian Republic, this position can be compared to a Roman consul. The two Sufets were elected annually from among the most wealthy and influential families and ruled collegially, they bore judicial and executive powers.
+
+<details>
+<summary>Cultures that never receive it (17)</summary>
+
+[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) · [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) · [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) · [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) · [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) · [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian) · [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) · [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) · [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) · [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic) · [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)
+
+</details>
+
+_No trigger in the file grants this — it comes from the campaign script or an event, and is listed here because the game still shows it when it arrives._
+
+---
+
+### Surveyor
+
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/architect.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never for 7 of the cultures.
+
+**Effects:** +20 Construction, +1 Health
+
+> Not all heroes wield swords. Some wield measuring sticks. The accurate laying out of ground plans, roads and even whole towns saves money, time and effort.
+
+Acquisition is tied to traits: [Superior Builder](/Tarnholm/ris-wiki/wiki/traits-s#superior-builder), [Curious Cartographer](/Tarnholm/ris-wiki/wiki/traits-c#curious-cartographer).
+
+<details>
+<summary>Cultures that never receive it (7)</summary>
+
+[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) · [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian)
+
+</details>
+
+<details>
+<summary>How it is gained — 4 triggers, when a building completes in the governed city, ending a turn in a settlement</summary>
+
+| When | Chance | Conditions |
+|---|---:|---|
+| when a building completes in the governed city | 2% | `Trait GoodBuilder >= 2` |
+| when a building completes in the governed city | 2% | `Trait Interested_Geography >= 2 and SettlementBuildingExists >= forum` |
+| when a building completes in the governed city | 2% | `Trait Interested_Geography >= 1 and SettlementBuildingExists >= sewers` |
+| ending a turn in a settlement | 1% | `RemainingMPPercentage = 100 and SettlementBuildingExists >= scriptorium_sp3 and Trait GoodBuilder >= 1 and IsGeneral` |
+
+</details>
+
+---
+
+### Swordbearer
+
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/grizzled_veteran_one.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Shieldbearer](/Tarnholm/ris-wiki/wiki/ancillaries-s#shieldbearer) · never for 1 of the cultures.
+
+**Effects:** +1 Personal Security, +1 Bodyguard Valour
+
+> Every warrior needs a trusty companion to carry around the extra weight of battle, preferably one with good reflexes.
+
+<details>
+<summary>Cultures that never receive it (1)</summary>
+
+[Roman](/Tarnholm/ris-wiki/wiki/cultures-roman)
+
+</details>
+
+<details>
+<summary>How it is gained — 1 trigger, after a battle</summary>
+
+| When | Chance | Conditions |
+|---|---:|---|
+| after a battle | 3% | `GeneralNumKillsInBattle > 5 and WonBattle and not Routs and IsGeneral` |
+
+</details>
+
+---
+
+### Synhalus
+
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/doctor_old.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** — one in the world at a time · never for 17 of the cultures.
+
+**Effects:** +1 Hit Points, +15 Battle Surgery
+
+> An old healer who accompanied Hannibal Barca army and surpassed all other men in treating a wound with concoctions of herbs, or extracting a blade from the flesh by incantation, or sending snakes to sleep by stroking them; thus his name was famous throughout the Libyan cities and along the shores of Egyptian Syrtis.
+
+Acquisition is tied to the trait: NaturalIntelligence.
+
+<details>
+<summary>Cultures that never receive it (17)</summary>
+
+[Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) · [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic) · [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) · [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) · [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) · [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) · [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) · [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian) · [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) · [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) · [Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian)
+
+</details>
+
+<details>
+<summary>How it is gained — 1 trigger, ending a turn in a settlement</summary>
+
+| When | Chance | Conditions |
+|---|---:|---|
+| ending a turn in a settlement | 40% | `RemainingMPPercentage = 100 and SettlementBuildingExists >= academy and FactionType carthage and IsGeneral and I_TurnNumber >=  200 and I_TurnNumber <=  400 and Trait NaturalIntelligence >= 3` |
+
+</details>
+
+---
+
+### Syracusan Noble
+
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/syracusan.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">
+
+**Effects:** +1 Influence, +1 Combat vs Greek
+
+> This man has arranged for a woman from his family to wed a Syracusan noble. This alliance, which has been signed through marriage and other productive pacts, will improve his standing and secure a good relationship with a pro-Carthaginian faction within the Syracusan aristocracy.
+
+<details>
+<summary>How it is gained — 1 trigger, ending a turn in a settlement</summary>
+
+| When | Chance | Conditions |
+|---|---:|---|
+| ending a turn in a settlement | 1% | `FactionType carthage and SettlementName Syracuse and Attribute Influence > 2 and RandomPercent < 5 and IsGeneral` |
+
+</details>
+
+---
+
+### Syracusan Shipwright
+
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/sophist.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Naval Blockade Expert](/Tarnholm/ris-wiki/wiki/ancillaries-n#naval-blockade-expert), [Rhodian Cartographer](/Tarnholm/ris-wiki/wiki/ancillaries-r#rhodian-cartographer), [Phoenician Shipwright](/Tarnholm/ris-wiki/wiki/ancillaries-p#phoenician-shipwright).
+
+**Effects:** +1 Command
+
+> This man has a talent for seeing the shape of a ship within the wood itself. His ships are made to withstand battle, but their weight may give sailors something else to curse about on open waters.
+
+Acquisition is tied to the trait: [Junior Admiral](/Tarnholm/ris-wiki/wiki/traits-admirals#junior-admiral).
+
+<details>
+<summary>How it is gained — 2 triggers, at the end of the character's turn, new admiral created</summary>
+
+| When | Chance | Conditions |
+|---|---:|---|
+| at the end of the character's turn | 2% | `AgentType = admiral and Trait AdmiralExperience > 2 and FactionType syracuse and EndedInEnemyZOC` |
+| new admiral created | 2% | `SettlementBuildingExists >= shipwright and FactionType syracuse` |
+
+</details>
+
+---
+
+### Syrian Translator
+
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/architect.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Linguist](/Tarnholm/ris-wiki/wiki/ancillaries-l#linguist), [Translator](/Tarnholm/ris-wiki/wiki/ancillaries-t#translator).
+
+**Effects:** +1 Negotiation
+
+> These men are necessary throughout the eastern world today, and when a particularly skilled one is found he should be retained at all costs.
+
+<details>
+<summary>How it is gained — 1 trigger, ending a turn in a settlement</summary>
+
+| When | Chance | Conditions |
+|---|---:|---|
+| ending a turn in a settlement | 2% | `AgentType = diplomat and SettlementBuildingExists >= market and HasResource aor_syrian` |
+
+</details>

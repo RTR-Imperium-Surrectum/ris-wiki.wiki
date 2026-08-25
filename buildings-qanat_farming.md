@@ -1,0 +1,173 @@
+# Qanat Well (Crops) chain
+
+[← all buildings](/Tarnholm/ris-wiki/wiki/buildings) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+
+3 levels, each replacing the one before it — you upgrade in place rather than building alongside.
+
+**Qanat Well (Crops) → Qanat Network (Crops) → Subterranean Aquaducts (Crops)**
+
+Pictures are the game's own building art. Where a culture ships none of its own, the game falls back to another culture's, and that is what is shown here.
+
+
+## Levels at a glance
+
+| | Level | Cost | Build time | Minimum settlement | Upgrades to |
+|:-:|---|---:|---:|---|---|
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__qanat_well.png" alt="" width="28"> | Qanat Well (Crops) | 1,800 | 4 | town | Qanat Network (Crops) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__qanat_network.png" alt="" width="28"> | Qanat Network (Crops) | 3,200 | 5 | large town | Subterranean Aquaducts (Crops) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__expanded_qanats.png" alt="" width="28"> | Subterranean Aquaducts (Crops) | 5,400 | 7 | city | — |
+
+Costs in denarii, build time in turns.
+
+## Qanat Well (Crops)
+
+![Qanat Well (Crops)](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/art/roman__qanat_well.png)
+
+**A well and tunnel system that brings underground water to the surface.**
+
+A secret passed down from ancestors or whispered by distant strangers: the mountains overlooking our arid lands hold the key to a green paradise. Within them, ancient water swirls that can be tapped by digging a great well into the mountainside. By digging a downward channel through the mountainside, called a qanat or foggara, the water can be brought to the surface to make this land bloom as no one imagined. Though difficult to reach means costly to build and maintain.
+
+Note: Some levels may have both positive and negative growth modifiers due to modding limitations. All effects apply.
+
+Strategy
+
+Qanat irrigated farming is more limited and expensive than rainfed or irrigated farming, but excellent for arid regions with aquifers. Besides higher base price, you pay significant upkeep as a tax penalty. In compensation, it offers reliable way to upgrade settlements to large town or minor city. Most factions get only 2 tiers; factions known to use qanats extensively get a third tier. It gains farming bonus (+1 = +80 income & +0.5 growth) with grain resource. Sulphur has same effect on tier 3. Offers trade bonus for cash crops (fruits, cotton, flax, hemp, dates), increased at tier 3. At tier 3, slave trade hub enables a tax bonus.
+
+Availability
+
+Only available in regions with Aquifer irrigation type, occurring in arid and semi-arid areas.
+
+Limited to:
+
+Tier 3: mountain valley, desert, plateau, steppe
+
+Tier 2: mountains
+
+| | |
+|---|---|
+| Cost | 1,800 denarii |
+| Build time | 4 turns |
+| Minimum settlement | town |
+| Upgrades to | Qanat Network (Crops) |
+
+**What it does**
+
+- -3 taxable income _(player only)_
+
+<details>
+<summary>Show 4 effects that apply only in the circumstances shown</summary>
+
+- +2 farming level — only when `not resource grain`
+- +3 farming level — only when `resource grain`
+- +1 trade income — only when `resource fruits or resource cotton or resource flax or resource hemp or resource dates`
+- -3 taxable income — only when `not is_player and building_present_min_level qanat_farming qanat_well`
+
+</details>
+
+## Qanat Network (Crops)
+
+![Qanat Network (Crops)](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/art/roman__qanat_network.png)
+
+**An interconnected network of underground canals for large-scale irrigation.**
+
+Having a single well is like having a single thread tying one to life. If civilization is to bloom in this desert, a whole network of mountain wells and qanat channels will do far better. By utilizing multiple hidden aquifers and interconnecting irrigation systems, a larger area can be brought under cultivation and freshwater supply ensured year-round. The effort of extending and maintaining this network has become the primary duty of every tribesman.
+
+Note: Some levels may have both positive and negative growth modifiers due to modding limitations. All effects apply.
+
+Strategy
+
+Qanat irrigated farming is more limited and expensive than rainfed or irrigated farming, but excellent for arid regions with aquifers. Besides higher base price, you pay significant upkeep as a tax penalty. In compensation, it offers reliable way to upgrade settlements to large town or minor city. Most factions get only 2 tiers; factions known to use qanats extensively get a third tier. It gains farming bonus (+1 = +80 income & +0.5 growth) with grain resource. Sulphur has same effect on tier 3. Offers trade bonus for cash crops (fruits, cotton, flax, hemp, dates), increased at tier 3. At tier 3, slave trade hub enables a tax bonus.
+
+Availability
+
+Only available in regions with Aquifer irrigation type, occurring in arid and semi-arid areas.
+
+Limited to:
+
+Tier 3: mountain valley, desert, plateau, steppe
+
+Tier 2: mountains
+
+| | |
+|---|---|
+| Cost | 3,200 denarii |
+| Build time | 5 turns |
+| Minimum settlement | large town |
+| Upgrades to | Subterranean Aquaducts (Crops) |
+
+**What it does**
+
+- -1 population growth _(player only)_
+- -4 taxable income _(player only)_
+
+<details>
+<summary>Show 5 effects that apply only in the circumstances shown</summary>
+
+- +4 farming level — only when `not resource grain`
+- +5 farming level — only when `resource grain`
+- -1 population growth — only when `not is_player and building_present_min_level qanat_farming qanat_network`
+- +1 trade income — only when `resource fruits or resource cotton or resource flax or resource hemp or resource dates`
+- -4 taxable income — only when `not is_player and building_present_min_level qanat_farming qanat_network`
+
+</details>
+
+## Subterranean Aquaducts (Crops)
+
+![Subterranean Aquaducts (Crops)](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/art/roman__expanded_qanats.png)
+
+**The pinnacle of qanat engineering, creating large, fertile oases.**
+
+Just as the mountains have sheltered this precious water from the sun since the world began, we have made sure it stays sheltered until it reaches the very plant it will water. By extending underground qanat channels far beyond the mountain slopes, we ensure water does not evaporate so we can irrigate an even larger area. These extensions required innovative solutions to maintain constant downward trajectory and suitable water pressure. With these efforts, lands that could not produce an ear of grain before have turned into a garden.
+
+Note: Some levels may have both positive and negative growth modifiers due to modding limitations. All effects apply.
+
+Strategy
+
+Qanat irrigated farming is more limited and expensive than rainfed or irrigated farming, but excellent for arid regions with aquifers. Besides higher base price, you pay significant upkeep as a tax penalty. In compensation, it offers reliable way to upgrade settlements to large town or minor city. Most factions get only 2 tiers; factions known to use qanats extensively get a third tier. It gains farming bonus (+1 = +80 income & +0.5 growth) with grain resource. Sulphur has same effect on tier 3. Offers trade bonus for cash crops (fruits, cotton, flax, hemp, dates), increased at tier 3. At tier 3, slave trade hub enables a tax bonus.
+
+Availability
+
+Only available in regions with Aquifer irrigation type, occurring in arid and semi-arid areas.
+
+Limited to:
+
+Tier 3: mountain valley, desert, plateau, steppe
+
+Tier 2: mountains
+
+| | |
+|---|---|
+| Cost | 5,400 denarii |
+| Build time | 7 turns |
+| Minimum settlement | city |
+
+**What it does**
+
+- -2 population growth _(player only)_
+- -5 taxable income _(player only)_
+
+<details>
+<summary>Show 6 effects that apply only in the circumstances shown</summary>
+
+- +6 farming level — only when `not resource grain and not sulphur_building_supply`
+- +7 farming level — only when `resource grain or sulphur_building_supply`
+- -2 population growth — only when `not is_player and building_present_min_level qanat_farming expanded_qanats`
+- +2 trade income — only when `resource fruits or resource cotton or resource flax or resource hemp or resource dates`
+- -5 taxable income — only when `not is_player and building_present_min_level qanat_farming qanat_network`
+- +5 taxable income — only when `slave_trade_building_supply`
+
+</details>
+
+
+<details>
+<summary>What the shorthands in those conditions stand for (2)</summary>
+
+These are the mod's own, quoted from the game files unchanged.
+
+| Shorthand | Stands for |
+|---|---|
+| `slave_trade_building_supply` | `resource slave_trade or hidden_resource slave_supply_built factionwide` |
+| `sulphur_building_supply` | `resource sulphur or hidden_resource sulphur_supply_built factionwide` |
+
+</details>
+

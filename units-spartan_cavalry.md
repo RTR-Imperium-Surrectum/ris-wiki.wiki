@@ -1,0 +1,59 @@
+# Spartan Cavalry
+
+[← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+
+<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/spartan_cavalry_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/spartan_cavalry.png" alt="Spartan Cavalry unit card" width="164" align="right"></a>
+
+**Class:** light · **Category:** cavalry
+
+## Stats
+
+| | | Rank in roster |
+|---|---:|---|
+| Attack | 8 | `█·········` 11% |
+| Charge bonus | 24 | `████████··` 80% |
+| Weapon | spear | |
+| Armour | 3 | `██········` 22% |
+| Defence skill | 12 | `█·········` 10% |
+| Shield | 5 | `██████····` 57% |
+| Morale | 9 | `███·······` 28% |
+| Discipline | normal | |
+| Training | highly_trained | |
+| Recruitment cost | 1,489 dn | `██········` 15% |
+| Upkeep per turn | 599 dn | `████······` 41% |
+| Turns to recruit | 2 |  |
+
+
+**In battle:** Very good stamina
+
+<details>
+<summary>The full attribute list, as the unit file writes it (3)</summary>
+
+`sea_faring`, `hide_forest`, `very_hardy`
+
+The names above are the game's own wording for these flags. A flag the mod's text never
+puts into words is left as the file writes it rather than given a meaning it never states.
+
+</details>
+
+## Who can recruit it
+
+A core roster unit for one faction, which can raise it anywhere it holds the right building:
+
+[Sparta](/Tarnholm/ris-wiki/wiki/factions-sparta)
+
+<details>
+<summary>Exactly what a settlement must have, route by route (3)</summary>
+
+| Building | Also requires |
+|---|---|
+| Indirect Rule | Garrison Building or Tier 1 Military Industrial Complex · Tier 1 Colony |
+| Direct Rule | Garrison Building or Tier 1 Military Industrial Complex · Tier 1 Colony |
+| Homeland | Garrison Building or Tier 1 Military Industrial Complex |
+
+</details>
+
+## Description
+
+Spartan cavalry did exist, but these were not the Spartan elite themselves: while the horses were in possession of the Hippeis class, they had men from the lower classes fight on them. Such emergency cavalry forces could be activated at any time even into the 3rd century, but they never played a big role militarily. Armed with a long spear or lance and protected by a medium sized aspis shield, these men can serve to hunt enemy skirmishers or fleeing forces, but they are no match for the professional and experienced cavalry of the Hellenistic kingdoms.
+

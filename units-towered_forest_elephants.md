@@ -1,0 +1,63 @@
+# Towered Forest Elephants
+
+[← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+
+<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/towered_forest_elephants_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/towered_forest_elephants.png" alt="Towered Forest Elephants unit card" width="164" align="right"></a>
+
+**Class:** heavy · **Category:** cavalry
+
+## Stats
+
+| | | Rank in roster |
+|---|---:|---|
+| Attack | 6 | `█·········` 5% |
+| Charge bonus | 8 | `███·······` 31% |
+| Weapon | none | |
+| Armour | 10 | `██████····` 55% |
+| Defence skill | 13 | `█·········` 14% |
+| Shield | 0 | `█·········` 0% |
+| Morale | 12 | `██████····` 58% |
+| Discipline | normal | |
+| Training | untrained | |
+| Recruitment cost | 4,540 dn | `█████████·` 94% |
+| Upkeep per turn | 1,662 dn | `██████████` 99% |
+| Turns to recruit | 3 |  |
+
+
+**In battle:** Frighten nearby enemy infantry · Animals may run amok
+
+<details>
+<summary>The full attribute list, as the unit file writes it (4)</summary>
+
+`sea_faring`, `frighten_foot`, `frighten_mounted`, `can_run_amok`
+
+The names above are the game's own wording for these flags. A flag the mod's text never
+puts into words is left as the file writes it rather than given a meaning it never states.
+
+</details>
+
+## Who can recruit it
+
+A core roster unit for 10 factions, each able to raise it anywhere they hold the right building:
+
+[Carthage](/Tarnholm/ris-wiki/wiki/factions-carthage) · [Egyptians](/Tarnholm/ris-wiki/wiki/factions-egypt) · [Gades](/Tarnholm/ris-wiki/wiki/factions-gades) · [Garamantes](/Tarnholm/ris-wiki/wiki/factions-garamantes) · [Libyans](/Tarnholm/ris-wiki/wiki/factions-libyans) · [Masaesyli](/Tarnholm/ris-wiki/wiki/factions-masaesyli) · [Massylii](/Tarnholm/ris-wiki/wiki/factions-massylii) · [Mauri](/Tarnholm/ris-wiki/wiki/factions-mauri) · [Musulamii](/Tarnholm/ris-wiki/wiki/factions-musulamii) · [Nasamones](/Tarnholm/ris-wiki/wiki/factions-nasamones)
+
+Any faction holding one of the provinces below can field it.
+
+<details>
+<summary>Exactly what a settlement must have, route by route (5)</summary>
+
+| Building | Also requires |
+|---|---|
+| Region Information Scroll | Tier 2 Military Industrial Complex · Elephants · not Indian area of recruitment · not Greco bactrian area of recruitment · not Seleucid · not Babylonian area of recruitment · not Syrian area of recruitment · Any Government \| Tier 2 Colony not built |
+| Indirect Rule | Tier 2 Military Industrial Complex · Elephants · Tier 1 Colony |
+| Direct Rule | Tier 2 Military Industrial Complex · Elephants · Tier 1 Colony |
+| Homeland | Tier 2 Military Industrial Complex · Elephants |
+| Region Information Scroll | Tier 2 Military Industrial Complex · Elephants · not Indian area of recruitment · not Greco bactrian area of recruitment · not Seleucid · not Babylonian area of recruitment · not Syrian area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built |
+
+</details>
+
+## Description
+
+Elephants are a terrifying spectacle to opposing troops, well able to smash battle lines and toss men aside like dogs.
+

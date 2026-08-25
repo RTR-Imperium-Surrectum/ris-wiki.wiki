@@ -1,0 +1,2085 @@
+# Local Garrisons chain
+
+[← all buildings](/Tarnholm/ris-wiki/wiki/buildings) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+
+3 levels, each replacing the one before it — you upgrade in place rather than building alongside.
+
+**Local Garrisons → Waystations and Garrisons → Permanent Military Garrisons**
+
+Pictures are the game's own building art. Where a culture ships none of its own, the game falls back to another culture's, and that is what is shown here.
+
+
+## Levels at a glance
+
+| | Level | Cost | Build time | Minimum settlement | Upgrades to | Excludes |
+|:-:|---|---:|---:|---|---|---|
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__garrison.png" alt="" width="28"> | [Local Garrisons](#local-garrisons) | 3,200 | 2 | town | Waystations and Garrisons | Training Grounds |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__garrison_1.png" alt="" width="28"> | [Waystations and Garrisons](#waystations-and-garrisons) | 6,400 | 5 | large town | Permanent Military Garrisons | Training Grounds |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__garrison_2.png" alt="" width="28"> | [Permanent Military Garrisons](#permanent-military-garrisons) | 12,800 | 8 | city | — | Training Grounds |
+
+Costs in denarii, build time in turns.
+
+## Local Garrisons
+
+![Local Garrisons](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/art/roman__garrison.png)
+
+**Garrisons improve public order and ensure the safe movement of goods and legions across the province.**
+
+A land is not truly Roman until it is paved, taxed, and patrolled by Roman men.
+
+Conquest alone does not bring peace, only order enforced by Rome’s unbreakable will can secure lasting dominion. These garrisons are more than mere strongholds; they are Rome’s iron grip upon the land, ensuring that rebellious thoughts remain just that, thoughts. Here, disciplined legionaries and faithful auxiliaries stand ever ready to stop unrest, deter foreign incursions, and remind all who live within these lands that Rome is here to stay.
+
+Yet these bastions of civilization serve more than a martial purpose. Traders find respite within their walls, knowing that Rome’s roads are safer under the watchful gaze of her soldiers. Messengers carrying the Senate’s decrees or a general’s orders pass through unhindered, their words travelling as swiftly as a marching column. Where Rome builds, Rome rules, and these fortifications stand as a testament to her ever-expanding domain.
+
+A conquered land is never truly pacified until Rome’s will is firmly established. Fortified garrisons serve as a symbol of the Republic’s dominion, housing the soldiers necessary to enforce law and suppress unrest. These outposts are manned by legionaries and auxiliaries alike, ensuring swift response to rebellion or foreign incursion. These fortifications also serve a secondary purpose, providing a haven for traders and messengers, ensuring the safe passage of goods and information across the province. As Rome’s road network expands, these garrisons become essential to maintaining the Republic’s growing influence.
+
+_Wording varies by culture: 7 versions of this description exist in the game files._
+
+| | |
+|---|---|
+| Cost | 3,200 denarii |
+| Build time | 2 turns |
+| Minimum settlement | town |
+| Upgrades to | Waystations and Garrisons |
+
+**What it does**
+
+- taxable income -12 to -8, scaling with settlement size _(player only)_
+- extra recruitment points +4 _(AI only — does not apply to you)_
+
+<details>
+<summary>Show 15 effects that apply only in the circumstances shown</summary>
+
+- +2 public order (law) — only when `is_player and not hidden_resource hills and not hidden_resource mountain_valley and not hidden_resource mountains`
+- +3 public order (law) — only when `is_player and hidden_resource hills or hidden_resource mountain_valley or hidden_resource mountains`
+- +10 public order (law) — only when `not is_player and not building_present_min_level garrison garrison`
+- +10 public order (happiness) — only when `not is_player and not building_present_min_level garrison garrison`
+- +10 population growth — only when `not is_player and not building_present_min_level garrison garrison`
+- -5 taxable income — only when `size1 and building_present_min_level garrison garrison and not is_player`
+- -5 taxable income — only when `size2 and building_present_min_level garrison garrison and not is_player`
+- -6 taxable income — only when `size3 and building_present_min_level garrison garrison and not is_player`
+- -6 taxable income — only when `size4 and building_present_min_level garrison garrison and not is_player`
+- -7 taxable income — only when `size5 and building_present_min_level garrison garrison and not is_player`
+- -7 taxable income — only when `size6 and building_present_min_level garrison garrison and not is_player`
+- -8 taxable income — only when `size7 and building_present_min_level garrison garrison and not is_player`
+- -8 taxable income — only when `size8 and building_present_min_level garrison garrison and not is_player`
+- -9 taxable income — only when `size9 and building_present_min_level garrison garrison and not is_player`
+- -9 taxable income — only when `size10 and building_present_min_level garrison garrison and not is_player`
+
+</details>
+
+**Recruitment** — unlocks 623 units. Which of them you can actually raise depends on your faction, your government and the region, exactly as the game files state it.
+
+<details>
+<summary>Show the 623 units</summary>
+
+- Achaian Epilektoi
+- Achaian Epilektoi Phalangites
+- Achaian Hoplites
+- Achaian Peltasts
+- Achaian Peltophoroi
+- Achaian Slingers
+- Achaian Thorakitai
+- Achaian Thureophoroi (Late)
+- Achaian Xystophoroi
+- Achaian Xystophoroi (Reformed)
+- Aeduan Cavalry
+- Aestian Clubmen
+- African Infantry
+- Agema of the Peltasts
+- Agrianian Archers
+- Agrianian Infantry
+- Aitolian Aspidophoroi
+- Aitolian Cavalry
+- Aitolian Epilektoi
+- Aitolian Hoplites
+- Aitolian Peltasts
+- Aitolian Prodromoi
+- Aitolian Slingers
+- Aitolian Thorakitai
+- Aitolian Thureophoroi
+- Akarnanian Hoplites
+- Akarnanian Slingers
+- Akontistai
+- Alanic Horse Archers
+- Albanian Cataphracts
+- Allobrogian Infantry
+- Ambacti
+- Ambrakiote Phalangites
+- Ankonitan Archers
+- Ankonitan Hoplites
+- Arab Archers
+- Arab Camel Archers
+- Arab Camel Warriors
+- Arab Elite Archers
+- Arab Infantry
+- Arab Levy Spearmen
+- Arab Skirmishers
+- Arab Slingers
+- Arab Spearmen
+- Arab Warriors
+- Arabian Archers
+- Arcadian Peltasts
+- Argive Epilektoi
+- Armenian Cataphract Archers
+- Armenian Cavalry
+- Armenian Heavy Cataphracts
+- Armenian Heavy Spearmen
+- Armenian Hoplites
+- Armenian Horse Archers
+- Armenian Noble Archers
+- Armenian Thureophoroi
+- Arvernian Elite Skirmisher
+- Arvernian Heavy Spearmen
+- Asascenian Cavalry
+- Asian Archers
+- Asian Light Spearmen
+- Asian Skirmishers
+- Asian Slingers
+- Aspidophoroi
+- Athamanian Peltasts
+- Athenian Epibatai
+- Athenian Epilektoi
+- Athenian Hoplites
+- Athenian Peripoloi
+- Athenian Xystophoroi
+- Autariatai Nobles
+- Autariatai Swordsmen
+- Babylonian Horse Archers
+- Bactrian Cataphracts
+- Bactrian Chalkaspides
+- Bactrian Epigonoi Hypaspists
+- Bactrian Epigonoi Phalangites
+- Bactrian Hetairoi
+- Bactrian Hoplites
+- Bactrian Thorakitai
+- Bactrian Thureophoroi
+- Bactrian Xystophoroi
+- Bastarnian Infantry
+- Bastarnian Swordsmen
+- Belgic Champions
+- Belgic Infantry
+- Bessian Swordsmen
+- Bithynian Cavalry
+- Bithynian Epibatai
+- Bithynian Hippakontistai
+- Bithynian Hoplites
+- Bithynian Noble Cavalry
+- Bithynian Promachoi
+- Bithynian Rhomphaiophoroi
+- Bithynian Royal Peltasts
+- Bithynian Thureophoroi
+- Bithynian Thureophoroi Cavalry
+- Boii Elite Skirmishers
+- Boiotian Agema of the Peltophoroi
+- Boiotian Epilektoi
+- Boiotian Hoplites
+- Boiotian Neaniskoi
+- Boiotian Peltophoroi
+- Boiotian Thureophoroi
+- Bosporan Archers
+- Bosporan Cataphracts
+- Bosporan Heavy Spearmen
+- Bosporan Heavy Swordsmen
+- Bosporan Hoplites
+- Bosporan Machairophoroi
+- Bosporan Thureophoroi
+- Brittonic Ambacti
+- Brittonic Chariots
+- Brittonic Heavy Spearmen
+- Brittonic Light Cavalry
+- Brittonic Skirmishers
+- Brittonic Slingers
+- Brittonic Spearmen
+- Brittonic Swordsmen
+- Byzantine Epibatai
+- Caetrati Cavalry
+- Caetrati Infantry
+- Caledonian Swordsmen
+- Campanian Javelinmen
+- Cantabrian Cavalry
+- Cappadocian Archers
+- Cappadocian Cataphracts
+- Cappadocian Cavalry
+- Cappadocian Chariots
+- Cappadocian Heavy Skirmisher Cavalry
+- Cappadocian Javelinmen
+- Cappadocian Levy Spearmen
+- Cappadocian Light Cavalry
+- Cappadocian Light Infantry
+- Cappadocian Noble Cavalry
+- Cappadocian Royal Infantry Guard
+- Cappadocian Skirmisher Cavalry
+- Cappadocian Slingers
+- Cappadocian Temple Servants
+- Cappadocian Thureophoroi
+- Carthaginian Lonchophoroi
+- Carthaginian Thureophoroi
+- Caucasian Hillmen
+- Caucasian Slingers
+- Celtic Archers
+- Celtic Cavalry
+- Celtic Heavy Spearmen
+- Celtic Heavy Swordsmen
+- Celtic Light Cavalry
+- Celtic Naked Warriors
+- Celtic Noble Cavalry
+- Celtic Skirmishers
+- Celtic Slingers
+- Celtic Spearmen
+- Celtic Swordsmen
+- Chalkaspides
+- Chaonian Agema
+- Chattian Freemen
+- Chaucian Fardimen
+- Chersonesian Hoplites
+- Chian Horophylakes
+- Cilician Archers
+- Cilician Brigands
+- Cilician Cavalry
+- Cilician Pirates
+- Cilician Renowned Pirates
+- Cilician Spearmen
+- Cilician Thureophoroi
+- Cimbrian Naked Spearmen
+- Cohors Thracum Sagittariorum
+- Cretan Archers
+- Cretan Hoplites
+- Cretan Slingers
+- Cypriote Tarentine Cavalry
+- Dacian Horse Archers
+- Dacian Skirmisher Cavalry
+- Daesitiates Cavalry
+- Daesitiates Footmen
+- Dahaean Horse Archers
+- Dahaean Noble Cavalry
+- Dalmatian Footmen
+- Dalmatian Thureophoroi
+- Dardanian Light Cavalry
+- Dardanian Noble Spearmen
+- Dardanian Pikemen
+- Dardanian Spearmen
+- Deuteroi
+- Dii Swordsmen
+- Dravidian Warriors
+- Egyptian Longspearmen
+- Egyptian Skirmishers
+- Egyptian Slingers
+- Elian Ephebes
+- Elian Hoplites
+- Emporionite Hoplites
+- Ephebes
+- Epirote Pezhetairoi
+- Epirote Phalangites
+- Etennian Hoplites
+- Etruscan Javelinmen
+- Etruscan Slingers
+- Etruscan Spearmen
+- Euzonoi
+- First Cohort
+- Flying Warband (Angons and Spears)
+- Foreign Thureophoroi
+- Freedmen Phalangites
+- Freemen
+- Freemen Cavalry
+- Freemen Hundred
+- Freemen Vanguard
+- Funditores
+- Galatian Ambacti
+- Galatian Archers
+- Galatian Chariots
+- Galatian Infantry
+- Galatian Naked Warriors
+- Galatian Noble Cavalry
+- Galatian Skirmishers
+- Galatian Slingers
+- Galatian Swordsmen
+- Galatian Warband
+- Galato-Pontic Epibatai
+- Galato-Thracian Warband
+- Gautic Freemen
+- Getic Archers
+- Getic Elite Falxmen
+- Getic Falxmen
+- Getic Heavy Infantry
+- Getic Light Infantry
+- Getic Noble Cavalry
+- Getic Peltasts
+- Getic Slingers
+- Gortynian Agelai
+- Gortynian Archers
+- Gortynian Aspidophoroi
+- Gortynian Hippeis
+- Gortynian Hippeis (Late)
+- Gortynian Hoplites
+- Gortynian Thureophoroi
+- Greek Archers
+- Greek Hoplites
+- Greek Peltasts
+- Greek Slingers
+- Greek Thorakitai
+- Harian Night Fighters
+- Hastati (Early)
+- Hastati (Polybian)
+- Helot Archers
+- Helot Javelinmen
+- Helot Slingers
+- Herakleiote Epibatai
+- Herakleiote Hoplites
+- Herakleiote Horophylakes
+- Hetairoi
+- Histri Axe Cavalry
+- Histri Swordsmen
+- Hyrkanian Foot Archers
+- Hyrkanian Horsemen
+- Iapodian Elite Spearmen
+- Iapodian Swordsmen
+- Iberian Elite Infantry
+- Iberian Heavy Infantry
+- Iberian Heavy Spearmen
+- Iberian Noble Cavalry
+- Iberian Skirmishers
+- Iberian Slingers
+- Iberian Spearmen
+- Iberian Tribesmen
+- Illyrian Axe Cavalry
+- Illyrian Epilektoi
+- Illyrian Noble Cavalry
+- Illyrian Noble Spearmen
+- Illyrian Thureophoroi Cavalry
+- Indian Archers
+- Indian Cavalry
+- Indian Elite Guard
+- Indian Heavy Infantry
+- Indian Javelinmen
+- Indian Lancers
+- Indian Levy Spearmen
+- Indian Light Cavalry
+- Indian Longbowmen
+- Indian Peltasts
+- Indian Spearmen
+- Indian Swordsmen
+- Indian War Elephants
+- Indo-Greek Hoplites
+- Insubrian Infantry
+- Ionian Epibatai
+- Isaurian Marauders
+- Issaian Epibatai
+- Issaian Heavy Infantry
+- Issaian Hoplites
+- Istrian Archers
+- Italiote Epibatai
+- Italiote Hoplites
+- Judaean Spearmen
+- Kabylian Lancers
+- Karian Heavy Infantry
+- Karian Light Infantry
+- Kasai Cataphracts
+- Kestros Slingers
+- Kian Archers
+- Kietaian Hillmen
+- Knossian Agelai
+- Knossian Archers
+- Knossian Aspidophoroi
+- Knossian Hippeis
+- Knossian Hippeis (Late)
+- Knossian Hoplites
+- Kushite Axemen
+- Kushite Guard Infantry
+- Kushite Heavy Cavalry
+- Kushite Infantry
+- Kushite Javelinmen
+- Kushite Light Cavalry
+- Kushite Spearmen
+- Kydonian Archers
+- Kyrenaian Agema
+- Kyrenaian Ephebic Archers
+- Kyrenaian Hoplites
+- Kyrenaian Hypaspists
+- Kyrenaian Kleruchoi Phalangites
+- Kyrenaian Triakatioi
+- Kyzikan Aspidophoroi
+- Kyzikan Epibatai
+- Kyzikan Hoplites
+- Labeataean Light Infantry
+- Labeataean Thureophoroi
+- Late Praetorian Cohort
+- Latin Equites
+- Latin Hastati
+- Latin Principes
+- Legionary Cohort
+- Leukaspides
+- Leves
+- Liburnian Marines
+- Liburnian Pirates
+- Liburnian Thureophoroi
+- Libyan Chariots
+- Libyan Light Infantry
+- Libyan Phalangites
+- Libyan Skirmishers
+- Libyan Slingers
+- Libyo-Phoenician Cavalry
+- Libyo-Phoenician Infantry
+- Lycian Archers
+- Lycian Drepanophoroi
+- Lycian Hoplites
+- Lycian Marines
+- Lydian Akontistai
+- Lydian Hippakontistai
+- Lyttian Agelai
+- Lyttian Archers
+- Lyttian Hetairoi
+- Macedonian Hoplites
+- Machairophoroi Cavalry
+- Machimoi Archers
+- Machimoi Cavalry
+- Machimoi Epilektoi Phalangites
+- Machimoi Phalangites
+- Machimoi Swordsmen
+- Maeotian Archers
+- Maeotian Mounted Archers
+- Mariandynian Javelinmen
+- Masdyenian Infantry
+- Maskat Pirates
+- Massagetae Cataphracts
+- Massaliote Archers
+- Massaliote Epibatai
+- Massaliote Hoplites
+- Massaliote Thorakitai
+- Median Cataphracts
+- Median Horse Archers
+- Median Light Cavalry
+- Median Spearmen
+- Median Spearmen-Archers
+- Megalopolitan Chalkaspides
+- Mercenary Balearic Slingers
+- Mercenary Galatians
+- Mercenary Indian War Elephants
+- Mercenary Paphlagonian Skirmisher Cavalry
+- Mercenary Thracian Sica Cavalry
+- Mercenary Towered Forest Elephants
+- Mercenary Trallian Infantry
+- Mesembrian Hoplites
+- Messapian Javelinmen
+- Messapian Light Cavalry
+- Messapian Light Spearmen
+- Messapian Skirmisher Cavalry
+- Messenian Hoplites
+- Milesian Hoplites
+- Milesian Horophylakes
+- Mixhellenic Archers
+- Molossian Agema
+- Mounted Warband (Angons and Swords)
+- Mounted Warband (Frameae)
+- Mysian Archers
+- Mysian Cavalry
+- Mysian Javelinmen
+- Mysian Thureophoroi
+- Nabataean Cavalry
+- Nabataean Horse Archers
+- Nabataean Infantry
+- Nabataean Lancers
+- Nabataean Light Cavalry
+- Nabataean Spearmen
+- Nabataean Thorakitai
+- Neocretan Archers
+- Neocretan Archers (Miletos)
+- Neocretan Ephebes
+- Neodamodeis Phalangites
+- Northern Illyrian Axemen
+- Northern Illyrian Cavalry
+- Northern Illyrian Levy
+- Northern Illyrian Skirmishers
+- Northern Illyrian Spearmen
+- Nubian Cavalry
+- Nubian Spearmen
+- Numidian Archers
+- Numidian Cavalry
+- Numidian Infantry
+- Numidian Javelinmen
+- Numidian Light Infantry
+- Numidian Royal Cavalry
+- Numidian Slingers
+- Odrysian Hippakontistai
+- Odrysian Royal Warriors
+- Olbiopolite Archers
+- Olbiopolite Hoplites
+- Oscan Javelinmen
+- Oscan Light Cavalry
+- Oscan Spearmen
+- Outsider Skirmish Rabble
+- Outsider Slinger Rabble
+- Paionian Cavalry
+- Pamphylian Heavy Javelinmen
+- Pamphylian Hoplites
+- Pamphylian Slingers
+- Pannonian Cavalry
+- Paphlagonian Javelinmen
+- Paphlagonian Levy Spearmen
+- Paphlagonian Light Cavalry
+- Paphlagonian Light Infantry
+- Paphlagonian Skirmisher Cavalry
+- Paphlagonian Slingers
+- Parni Cataphracts
+- Parni Horse Archers
+- Parni Nobles
+- Penestae Axemen
+- Pergamene Agema Phalangites
+- Pergamene Hoplites
+- Pergamene Katoikoi Phalangites
+- Pergamene Thorakitai
+- Pergamene Xystophoroi
+- Perioikoi Hoplites
+- Perioikoi Phalangites
+- Perrhaibian Cavalry
+- Persian Noble Cavalry
+- Persian Sparabara
+- Persian Spearmen-Archers
+- Persian Takabara
+- Phrygian Cavalry
+- Phrygian Javelinmen
+- Phrygian Slingers
+- Phrygian Spearmen
+- Picentine Light Cavalry
+- Picentine Light Spearmen
+- Picentine Skirmishers
+- Pisidian Javelinmen
+- Pisidian Thureophoroi
+- Pontic Aspidophoroi
+- Pontic Chalkaspides
+- Pontic Guards
+- Pontic Hetairoi
+- Pontic Imitation Legionaries
+- Pontic Scythed Chariots
+- Pontic Thorakitai
+- Prienian Ephebes
+- Prienian Epilektoi
+- Prienian Hippotrophoi
+- Prienian Hoplites
+- Principes (Polybian)
+- Prodromoi
+- Ptolemaic Agema Cavalry
+- Ptolemaic Basilikon Agema
+- Ptolemaic Klerouchoi Agema
+- Ptolemaic Klerouchoi Phalangites
+- Ptolemaic Machairophoroi
+- Ptolemaic Peltophoroi
+- Ptolemaic Thorakitai
+- Ptolemaic Xystophoroi
+- Rhodian Epibatai
+- Rhodian Hoplites
+- Rhodian Neoteroi
+- Rhodian Slingers
+- Roman Praetorian Cavalry
+- Rorarii
+- Royal Peltasts (Assault Infantry)
+- Royal Peltasts (Spearmen)
+- Sabaean Cavalry
+- Sabaean Infantry
+- Sabaean Lancers
+- Sabaean Light Cavalry
+- Sabaean Noble Infantry
+- Sabaean Spearmen
+- Sabellian Cavalry
+- Sabellian Hunters
+- Sabellian Slingers
+- Sabellian Spearmen
+- Sacred Band of Astarte
+- Sacred Band of Baal
+- Saka Cataphracts
+- Saka Horse Archers
+- Saka Noble Cavalry
+- Salluvian Swordsmen
+- Sardinian Archers
+- Sarmatian Cataphracts
+- Sarmatian Chosen Archers
+- Sarmatian Horse Archers
+- Sarmatian Noble Cavalry
+- Scordisci Skirmishers
+- Scordisci Swordsmen
+- Scordiscian Noble Cavalry
+- Scutarii Cavalry
+- Scutarii Spearmen
+- Scythian Archers
+- Scythian Cataphracts
+- Scythian Horse Archers
+- Scythian Noble Cavalry
+- Scythian Royal Infantry
+- Scytho-Bosporan Archers
+- Scytho-Bosporan Horse Archers
+- Scytho-Bosporan Infantry
+- Seleucid Argyraspides
+- Seleucid Argyraspides (Reform Swordsmen)
+- Seleucid Cataphracts
+- Seleucid Chalkaspides
+- Seleucid Chrysaspides
+- Seleucid Hetairoi
+- Seleucid Hypaspists
+- Seleucid Indian War Elephants (Heavy)
+- Seleucid Scythed Chariots
+- Seleucid Thorakitai
+- Seleucid Xystophoroi
+- Selgian Slingers
+- Sicel Peltophoroi
+- Sicel Thureophoroi
+- Sindian Archers
+- Sindian Infantry
+- Sindian Mounted Archers
+- Sinopian Archers
+- Sinopian Epibatai
+- Sinopian Epilektoi
+- Siracenian Cavalry
+- Slave Javelinmen
+- Slave Slingers
+- Slavic Infantry
+- Smyrnaian Ephebes
+- Socii Cohort
+- Sogdian Heavy Horse Archers
+- Southern Illyrian Axemen
+- Southern Illyrian Cavalry
+- Southern Illyrian Levy
+- Southern Illyrian Skirmishers
+- Southern Illyrian Spearmen
+- Southern Oscan Spearmen
+- Spartan Cavalry
+- Spartan Euzonoi
+- Spartan Homoioi
+- Spartan Krypteia
+- Spartan Skiritai
+- Spear Warband
+- Steppe Archers
+- Steppe Axemen
+- Steppe Cavalry
+- Suebian Freemen Cavalry
+- Sugambrian Wolf Warriors
+- Sword Warband
+- Syracusan Aspidophoroi
+- Syracusan Cavalry
+- Syracusan Hoplites
+- Syracusan Neaniskoi
+- Syracusan Thorakitai
+- Syrian Archers
+- Tarantine Cavalry
+- Taurian Archers
+- Taurian Pirates
+- Taurian Skirmishers
+- Therapeia Infantry
+- Thessalian Cavalry
+- Thessalian Peltasts
+- Thracian Archers
+- Thracian Hillmen
+- Thracian Hippakontistai
+- Thracian Infantry Guard
+- Thracian Light Lancers
+- Thracian Longspearmen
+- Thracian Noble Cavalry
+- Thracian Peltasts
+- Thracian Peltasts (Reform)
+- Thracian Rhomphaiophoroi
+- Thracian Shieldbearers
+- Thracian Sica Cavalry
+- Thracian Slingers
+- Thureophoroi
+- Thureophoroi Cavalry
+- Thynoi Clubmen
+- Tomian Epilektoi
+- Towered Forest Elephants
+- Tylisian Heavy Spearmen
+- Umbrian Heavy Spearmen
+- Umbrian Light Cavalry
+- Umbrian Light Spearmen
+- Umbrian Skirmishers
+- Umbrian Swordsmen
+- Velites
+- Volcaean Axemen
+- Warband (Angons and Swords)
+- Warband (Frameae)
+- Xystophoroi
+- Yuezhi Cataphracts
+
+</details>
+
+> **Excludes:** building this rules out Training Grounds. Choose deliberately — this is not reversible by demolition in every case.
+
+## Waystations and Garrisons
+
+![Waystations and Garrisons](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/art/roman__garrison_1.png)
+
+**Fortified waystations improve security, suppress unrest, and ensure safe passage for merchants and messengers.**
+
+A province at peace is a province well-garrisoned.
+
+Rome's expansion is not merely a matter of conquest, but of control. A newly taken land is little more than a restless beast, growling beneath the yoke of civilization. To pacify such territories, the Republic does not rely on mere decrees, it builds. These fortified waystations serve as Rome’s ever-watchful eyes, ensuring that neither brigands nor rebellious thoughts take root in lands claimed by the eagle’s wings.
+
+Within these walls, battle-hardened legionaries stand ready to stamp out unrest before it takes hold, their discipline an uncompromising testament to Roman order. But these fortifications do more than bristle with spears, they facilitate the steady march of progress. Here, weary merchants find security, messengers change mounts, and supplies are stockpiled for armies that must always be prepared to march. Under Rome’s careful watch, roads become arteries of trade, and a well-guarded province becomes a thriving one.
+
+_Wording varies by culture: 6 versions of this description exist in the game files._
+
+| | |
+|---|---|
+| Cost | 6,400 denarii |
+| Build time | 5 turns |
+| Minimum settlement | large town |
+| Upgrades to | Permanent Military Garrisons |
+
+**What it does**
+
+- taxable income -22 to -18, scaling with settlement size _(player only)_
+- extra recruitment points +4 _(AI only — does not apply to you)_
+
+<details>
+<summary>Show 16 effects that apply only in the circumstances shown</summary>
+
+- +4 public order (law) — only when `is_player and not hidden_resource hills and not hidden_resource mountain_valley and not hidden_resource mountains`
+- +5 public order (law) — only when `is_player and hidden_resource hills or hidden_resource mountain_valley`
+- +6 public order (law) — only when `is_player and hidden_resource mountains`
+- +10 public order (law) — only when `not is_player and not building_present_min_level garrison garrison+1`
+- +10 public order (happiness) — only when `not is_player and not building_present_min_level garrison garrison+1`
+- +10 population growth — only when `not is_player and not building_present_min_level garrison garrison+1`
+- -12 taxable income — only when `size1 and building_present_min_level garrison garrison+1 and not is_player`
+- -12 taxable income — only when `size2 and building_present_min_level garrison garrison+1 and not is_player`
+- -13 taxable income — only when `size3 and building_present_min_level garrison garrison+1 and not is_player`
+- -13 taxable income — only when `size4 and building_present_min_level garrison garrison+1 and not is_player`
+- -14 taxable income — only when `size5 and building_present_min_level garrison garrison+1 and not is_player`
+- -14 taxable income — only when `size6 and building_present_min_level garrison garrison+1 and not is_player`
+- -15 taxable income — only when `size7 and building_present_min_level garrison garrison+1 and not is_player`
+- -15 taxable income — only when `size8 and building_present_min_level garrison garrison+1 and not is_player`
+- -16 taxable income — only when `size9 and building_present_min_level garrison garrison+1 and not is_player`
+- -16 taxable income — only when `size10 and building_present_min_level garrison garrison+1 and not is_player`
+
+</details>
+
+**Recruitment** — unlocks 623 units. Which of them you can actually raise depends on your faction, your government and the region, exactly as the game files state it.
+
+<details>
+<summary>Show the 623 units</summary>
+
+- Achaian Epilektoi
+- Achaian Epilektoi Phalangites
+- Achaian Hoplites
+- Achaian Peltasts
+- Achaian Peltophoroi
+- Achaian Slingers
+- Achaian Thorakitai
+- Achaian Thureophoroi (Late)
+- Achaian Xystophoroi
+- Achaian Xystophoroi (Reformed)
+- Aeduan Cavalry
+- Aestian Clubmen
+- African Infantry
+- Agema of the Peltasts
+- Agrianian Archers
+- Agrianian Infantry
+- Aitolian Aspidophoroi
+- Aitolian Cavalry
+- Aitolian Epilektoi
+- Aitolian Hoplites
+- Aitolian Peltasts
+- Aitolian Prodromoi
+- Aitolian Slingers
+- Aitolian Thorakitai
+- Aitolian Thureophoroi
+- Akarnanian Hoplites
+- Akarnanian Slingers
+- Akontistai
+- Alanic Horse Archers
+- Albanian Cataphracts
+- Allobrogian Infantry
+- Ambacti
+- Ambrakiote Phalangites
+- Ankonitan Archers
+- Ankonitan Hoplites
+- Arab Archers
+- Arab Camel Archers
+- Arab Camel Warriors
+- Arab Elite Archers
+- Arab Infantry
+- Arab Levy Spearmen
+- Arab Skirmishers
+- Arab Slingers
+- Arab Spearmen
+- Arab Warriors
+- Arabian Archers
+- Arcadian Peltasts
+- Argive Epilektoi
+- Armenian Cataphract Archers
+- Armenian Cavalry
+- Armenian Heavy Cataphracts
+- Armenian Heavy Spearmen
+- Armenian Hoplites
+- Armenian Horse Archers
+- Armenian Noble Archers
+- Armenian Thureophoroi
+- Arvernian Elite Skirmisher
+- Arvernian Heavy Spearmen
+- Asascenian Cavalry
+- Asian Archers
+- Asian Light Spearmen
+- Asian Skirmishers
+- Asian Slingers
+- Aspidophoroi
+- Athamanian Peltasts
+- Athenian Epibatai
+- Athenian Epilektoi
+- Athenian Hoplites
+- Athenian Peripoloi
+- Athenian Xystophoroi
+- Autariatai Nobles
+- Autariatai Swordsmen
+- Babylonian Horse Archers
+- Bactrian Cataphracts
+- Bactrian Chalkaspides
+- Bactrian Epigonoi Hypaspists
+- Bactrian Epigonoi Phalangites
+- Bactrian Hetairoi
+- Bactrian Hoplites
+- Bactrian Thorakitai
+- Bactrian Thureophoroi
+- Bactrian Xystophoroi
+- Bastarnian Infantry
+- Bastarnian Swordsmen
+- Belgic Champions
+- Belgic Infantry
+- Bessian Swordsmen
+- Bithynian Cavalry
+- Bithynian Epibatai
+- Bithynian Hippakontistai
+- Bithynian Hoplites
+- Bithynian Noble Cavalry
+- Bithynian Promachoi
+- Bithynian Rhomphaiophoroi
+- Bithynian Royal Peltasts
+- Bithynian Thureophoroi
+- Bithynian Thureophoroi Cavalry
+- Boii Elite Skirmishers
+- Boiotian Agema of the Peltophoroi
+- Boiotian Epilektoi
+- Boiotian Hoplites
+- Boiotian Neaniskoi
+- Boiotian Peltophoroi
+- Boiotian Thureophoroi
+- Bosporan Archers
+- Bosporan Cataphracts
+- Bosporan Heavy Spearmen
+- Bosporan Heavy Swordsmen
+- Bosporan Hoplites
+- Bosporan Machairophoroi
+- Bosporan Thureophoroi
+- Brittonic Ambacti
+- Brittonic Chariots
+- Brittonic Heavy Spearmen
+- Brittonic Light Cavalry
+- Brittonic Skirmishers
+- Brittonic Slingers
+- Brittonic Spearmen
+- Brittonic Swordsmen
+- Byzantine Epibatai
+- Caetrati Cavalry
+- Caetrati Infantry
+- Caledonian Swordsmen
+- Campanian Javelinmen
+- Cantabrian Cavalry
+- Cappadocian Archers
+- Cappadocian Cataphracts
+- Cappadocian Cavalry
+- Cappadocian Chariots
+- Cappadocian Heavy Skirmisher Cavalry
+- Cappadocian Javelinmen
+- Cappadocian Levy Spearmen
+- Cappadocian Light Cavalry
+- Cappadocian Light Infantry
+- Cappadocian Noble Cavalry
+- Cappadocian Royal Infantry Guard
+- Cappadocian Skirmisher Cavalry
+- Cappadocian Slingers
+- Cappadocian Temple Servants
+- Cappadocian Thureophoroi
+- Carthaginian Lonchophoroi
+- Carthaginian Thureophoroi
+- Caucasian Hillmen
+- Caucasian Slingers
+- Celtic Archers
+- Celtic Cavalry
+- Celtic Heavy Spearmen
+- Celtic Heavy Swordsmen
+- Celtic Light Cavalry
+- Celtic Naked Warriors
+- Celtic Noble Cavalry
+- Celtic Skirmishers
+- Celtic Slingers
+- Celtic Spearmen
+- Celtic Swordsmen
+- Chalkaspides
+- Chaonian Agema
+- Chattian Freemen
+- Chaucian Fardimen
+- Chersonesian Hoplites
+- Chian Horophylakes
+- Cilician Archers
+- Cilician Brigands
+- Cilician Cavalry
+- Cilician Pirates
+- Cilician Renowned Pirates
+- Cilician Spearmen
+- Cilician Thureophoroi
+- Cimbrian Naked Spearmen
+- Cohors Thracum Sagittariorum
+- Cretan Archers
+- Cretan Hoplites
+- Cretan Slingers
+- Cypriote Tarentine Cavalry
+- Dacian Horse Archers
+- Dacian Skirmisher Cavalry
+- Daesitiates Cavalry
+- Daesitiates Footmen
+- Dahaean Horse Archers
+- Dahaean Noble Cavalry
+- Dalmatian Footmen
+- Dalmatian Thureophoroi
+- Dardanian Light Cavalry
+- Dardanian Noble Spearmen
+- Dardanian Pikemen
+- Dardanian Spearmen
+- Deuteroi
+- Dii Swordsmen
+- Dravidian Warriors
+- Egyptian Longspearmen
+- Egyptian Skirmishers
+- Egyptian Slingers
+- Elian Ephebes
+- Elian Hoplites
+- Emporionite Hoplites
+- Ephebes
+- Epirote Pezhetairoi
+- Epirote Phalangites
+- Etennian Hoplites
+- Etruscan Javelinmen
+- Etruscan Slingers
+- Etruscan Spearmen
+- Euzonoi
+- First Cohort
+- Flying Warband (Angons and Spears)
+- Foreign Thureophoroi
+- Freedmen Phalangites
+- Freemen
+- Freemen Cavalry
+- Freemen Hundred
+- Freemen Vanguard
+- Funditores
+- Galatian Ambacti
+- Galatian Archers
+- Galatian Chariots
+- Galatian Infantry
+- Galatian Naked Warriors
+- Galatian Noble Cavalry
+- Galatian Skirmishers
+- Galatian Slingers
+- Galatian Swordsmen
+- Galatian Warband
+- Galato-Pontic Epibatai
+- Galato-Thracian Warband
+- Gautic Freemen
+- Getic Archers
+- Getic Elite Falxmen
+- Getic Falxmen
+- Getic Heavy Infantry
+- Getic Light Infantry
+- Getic Noble Cavalry
+- Getic Peltasts
+- Getic Slingers
+- Gortynian Agelai
+- Gortynian Archers
+- Gortynian Aspidophoroi
+- Gortynian Hippeis
+- Gortynian Hippeis (Late)
+- Gortynian Hoplites
+- Gortynian Thureophoroi
+- Greek Archers
+- Greek Hoplites
+- Greek Peltasts
+- Greek Slingers
+- Greek Thorakitai
+- Harian Night Fighters
+- Hastati (Early)
+- Hastati (Polybian)
+- Helot Archers
+- Helot Javelinmen
+- Helot Slingers
+- Herakleiote Epibatai
+- Herakleiote Hoplites
+- Herakleiote Horophylakes
+- Hetairoi
+- Histri Axe Cavalry
+- Histri Swordsmen
+- Hyrkanian Foot Archers
+- Hyrkanian Horsemen
+- Iapodian Elite Spearmen
+- Iapodian Swordsmen
+- Iberian Elite Infantry
+- Iberian Heavy Infantry
+- Iberian Heavy Spearmen
+- Iberian Noble Cavalry
+- Iberian Skirmishers
+- Iberian Slingers
+- Iberian Spearmen
+- Iberian Tribesmen
+- Illyrian Axe Cavalry
+- Illyrian Epilektoi
+- Illyrian Noble Cavalry
+- Illyrian Noble Spearmen
+- Illyrian Thureophoroi Cavalry
+- Indian Archers
+- Indian Cavalry
+- Indian Elite Guard
+- Indian Heavy Infantry
+- Indian Javelinmen
+- Indian Lancers
+- Indian Levy Spearmen
+- Indian Light Cavalry
+- Indian Longbowmen
+- Indian Peltasts
+- Indian Spearmen
+- Indian Swordsmen
+- Indian War Elephants
+- Indo-Greek Hoplites
+- Insubrian Infantry
+- Ionian Epibatai
+- Isaurian Marauders
+- Issaian Epibatai
+- Issaian Heavy Infantry
+- Issaian Hoplites
+- Istrian Archers
+- Italiote Epibatai
+- Italiote Hoplites
+- Judaean Spearmen
+- Kabylian Lancers
+- Karian Heavy Infantry
+- Karian Light Infantry
+- Kasai Cataphracts
+- Kestros Slingers
+- Kian Archers
+- Kietaian Hillmen
+- Knossian Agelai
+- Knossian Archers
+- Knossian Aspidophoroi
+- Knossian Hippeis
+- Knossian Hippeis (Late)
+- Knossian Hoplites
+- Kushite Axemen
+- Kushite Guard Infantry
+- Kushite Heavy Cavalry
+- Kushite Infantry
+- Kushite Javelinmen
+- Kushite Light Cavalry
+- Kushite Spearmen
+- Kydonian Archers
+- Kyrenaian Agema
+- Kyrenaian Ephebic Archers
+- Kyrenaian Hoplites
+- Kyrenaian Hypaspists
+- Kyrenaian Kleruchoi Phalangites
+- Kyrenaian Triakatioi
+- Kyzikan Aspidophoroi
+- Kyzikan Epibatai
+- Kyzikan Hoplites
+- Labeataean Light Infantry
+- Labeataean Thureophoroi
+- Late Praetorian Cohort
+- Latin Equites
+- Latin Hastati
+- Latin Principes
+- Legionary Cohort
+- Leukaspides
+- Leves
+- Liburnian Marines
+- Liburnian Pirates
+- Liburnian Thureophoroi
+- Libyan Chariots
+- Libyan Light Infantry
+- Libyan Phalangites
+- Libyan Skirmishers
+- Libyan Slingers
+- Libyo-Phoenician Cavalry
+- Libyo-Phoenician Infantry
+- Lycian Archers
+- Lycian Drepanophoroi
+- Lycian Hoplites
+- Lycian Marines
+- Lydian Akontistai
+- Lydian Hippakontistai
+- Lyttian Agelai
+- Lyttian Archers
+- Lyttian Hetairoi
+- Macedonian Hoplites
+- Machairophoroi Cavalry
+- Machimoi Archers
+- Machimoi Cavalry
+- Machimoi Epilektoi Phalangites
+- Machimoi Phalangites
+- Machimoi Swordsmen
+- Maeotian Archers
+- Maeotian Mounted Archers
+- Mariandynian Javelinmen
+- Masdyenian Infantry
+- Maskat Pirates
+- Massagetae Cataphracts
+- Massaliote Archers
+- Massaliote Epibatai
+- Massaliote Hoplites
+- Massaliote Thorakitai
+- Median Cataphracts
+- Median Horse Archers
+- Median Light Cavalry
+- Median Spearmen
+- Median Spearmen-Archers
+- Megalopolitan Chalkaspides
+- Mercenary Balearic Slingers
+- Mercenary Galatians
+- Mercenary Indian War Elephants
+- Mercenary Paphlagonian Skirmisher Cavalry
+- Mercenary Thracian Sica Cavalry
+- Mercenary Towered Forest Elephants
+- Mercenary Trallian Infantry
+- Mesembrian Hoplites
+- Messapian Javelinmen
+- Messapian Light Cavalry
+- Messapian Light Spearmen
+- Messapian Skirmisher Cavalry
+- Messenian Hoplites
+- Milesian Hoplites
+- Milesian Horophylakes
+- Mixhellenic Archers
+- Molossian Agema
+- Mounted Warband (Angons and Swords)
+- Mounted Warband (Frameae)
+- Mysian Archers
+- Mysian Cavalry
+- Mysian Javelinmen
+- Mysian Thureophoroi
+- Nabataean Cavalry
+- Nabataean Horse Archers
+- Nabataean Infantry
+- Nabataean Lancers
+- Nabataean Light Cavalry
+- Nabataean Spearmen
+- Nabataean Thorakitai
+- Neocretan Archers
+- Neocretan Archers (Miletos)
+- Neocretan Ephebes
+- Neodamodeis Phalangites
+- Northern Illyrian Axemen
+- Northern Illyrian Cavalry
+- Northern Illyrian Levy
+- Northern Illyrian Skirmishers
+- Northern Illyrian Spearmen
+- Nubian Cavalry
+- Nubian Spearmen
+- Numidian Archers
+- Numidian Cavalry
+- Numidian Infantry
+- Numidian Javelinmen
+- Numidian Light Infantry
+- Numidian Royal Cavalry
+- Numidian Slingers
+- Odrysian Hippakontistai
+- Odrysian Royal Warriors
+- Olbiopolite Archers
+- Olbiopolite Hoplites
+- Oscan Javelinmen
+- Oscan Light Cavalry
+- Oscan Spearmen
+- Outsider Skirmish Rabble
+- Outsider Slinger Rabble
+- Paionian Cavalry
+- Pamphylian Heavy Javelinmen
+- Pamphylian Hoplites
+- Pamphylian Slingers
+- Pannonian Cavalry
+- Paphlagonian Javelinmen
+- Paphlagonian Levy Spearmen
+- Paphlagonian Light Cavalry
+- Paphlagonian Light Infantry
+- Paphlagonian Skirmisher Cavalry
+- Paphlagonian Slingers
+- Parni Cataphracts
+- Parni Horse Archers
+- Parni Nobles
+- Penestae Axemen
+- Pergamene Agema Phalangites
+- Pergamene Hoplites
+- Pergamene Katoikoi Phalangites
+- Pergamene Thorakitai
+- Pergamene Xystophoroi
+- Perioikoi Hoplites
+- Perioikoi Phalangites
+- Perrhaibian Cavalry
+- Persian Noble Cavalry
+- Persian Sparabara
+- Persian Spearmen-Archers
+- Persian Takabara
+- Phrygian Cavalry
+- Phrygian Javelinmen
+- Phrygian Slingers
+- Phrygian Spearmen
+- Picentine Light Cavalry
+- Picentine Light Spearmen
+- Picentine Skirmishers
+- Pisidian Javelinmen
+- Pisidian Thureophoroi
+- Pontic Aspidophoroi
+- Pontic Chalkaspides
+- Pontic Guards
+- Pontic Hetairoi
+- Pontic Imitation Legionaries
+- Pontic Scythed Chariots
+- Pontic Thorakitai
+- Prienian Ephebes
+- Prienian Epilektoi
+- Prienian Hippotrophoi
+- Prienian Hoplites
+- Principes (Polybian)
+- Prodromoi
+- Ptolemaic Agema Cavalry
+- Ptolemaic Basilikon Agema
+- Ptolemaic Klerouchoi Agema
+- Ptolemaic Klerouchoi Phalangites
+- Ptolemaic Machairophoroi
+- Ptolemaic Peltophoroi
+- Ptolemaic Thorakitai
+- Ptolemaic Xystophoroi
+- Rhodian Epibatai
+- Rhodian Hoplites
+- Rhodian Neoteroi
+- Rhodian Slingers
+- Roman Praetorian Cavalry
+- Rorarii
+- Royal Peltasts (Assault Infantry)
+- Royal Peltasts (Spearmen)
+- Sabaean Cavalry
+- Sabaean Infantry
+- Sabaean Lancers
+- Sabaean Light Cavalry
+- Sabaean Noble Infantry
+- Sabaean Spearmen
+- Sabellian Cavalry
+- Sabellian Hunters
+- Sabellian Slingers
+- Sabellian Spearmen
+- Sacred Band of Astarte
+- Sacred Band of Baal
+- Saka Cataphracts
+- Saka Horse Archers
+- Saka Noble Cavalry
+- Salluvian Swordsmen
+- Sardinian Archers
+- Sarmatian Cataphracts
+- Sarmatian Chosen Archers
+- Sarmatian Horse Archers
+- Sarmatian Noble Cavalry
+- Scordisci Skirmishers
+- Scordisci Swordsmen
+- Scordiscian Noble Cavalry
+- Scutarii Cavalry
+- Scutarii Spearmen
+- Scythian Archers
+- Scythian Cataphracts
+- Scythian Horse Archers
+- Scythian Noble Cavalry
+- Scythian Royal Infantry
+- Scytho-Bosporan Archers
+- Scytho-Bosporan Horse Archers
+- Scytho-Bosporan Infantry
+- Seleucid Argyraspides
+- Seleucid Argyraspides (Reform Swordsmen)
+- Seleucid Cataphracts
+- Seleucid Chalkaspides
+- Seleucid Chrysaspides
+- Seleucid Hetairoi
+- Seleucid Hypaspists
+- Seleucid Indian War Elephants (Heavy)
+- Seleucid Scythed Chariots
+- Seleucid Thorakitai
+- Seleucid Xystophoroi
+- Selgian Slingers
+- Sicel Peltophoroi
+- Sicel Thureophoroi
+- Sindian Archers
+- Sindian Infantry
+- Sindian Mounted Archers
+- Sinopian Archers
+- Sinopian Epibatai
+- Sinopian Epilektoi
+- Siracenian Cavalry
+- Slave Javelinmen
+- Slave Slingers
+- Slavic Infantry
+- Smyrnaian Ephebes
+- Socii Cohort
+- Sogdian Heavy Horse Archers
+- Southern Illyrian Axemen
+- Southern Illyrian Cavalry
+- Southern Illyrian Levy
+- Southern Illyrian Skirmishers
+- Southern Illyrian Spearmen
+- Southern Oscan Spearmen
+- Spartan Cavalry
+- Spartan Euzonoi
+- Spartan Homoioi
+- Spartan Krypteia
+- Spartan Skiritai
+- Spear Warband
+- Steppe Archers
+- Steppe Axemen
+- Steppe Cavalry
+- Suebian Freemen Cavalry
+- Sugambrian Wolf Warriors
+- Sword Warband
+- Syracusan Aspidophoroi
+- Syracusan Cavalry
+- Syracusan Hoplites
+- Syracusan Neaniskoi
+- Syracusan Thorakitai
+- Syrian Archers
+- Tarantine Cavalry
+- Taurian Archers
+- Taurian Pirates
+- Taurian Skirmishers
+- Therapeia Infantry
+- Thessalian Cavalry
+- Thessalian Peltasts
+- Thracian Archers
+- Thracian Hillmen
+- Thracian Hippakontistai
+- Thracian Infantry Guard
+- Thracian Light Lancers
+- Thracian Longspearmen
+- Thracian Noble Cavalry
+- Thracian Peltasts
+- Thracian Peltasts (Reform)
+- Thracian Rhomphaiophoroi
+- Thracian Shieldbearers
+- Thracian Sica Cavalry
+- Thracian Slingers
+- Thureophoroi
+- Thureophoroi Cavalry
+- Thynoi Clubmen
+- Tomian Epilektoi
+- Towered Forest Elephants
+- Tylisian Heavy Spearmen
+- Umbrian Heavy Spearmen
+- Umbrian Light Cavalry
+- Umbrian Light Spearmen
+- Umbrian Skirmishers
+- Umbrian Swordsmen
+- Velites
+- Volcaean Axemen
+- Warband (Angons and Swords)
+- Warband (Frameae)
+- Xystophoroi
+- Yuezhi Cataphracts
+
+</details>
+
+> **Excludes:** building this rules out Training Grounds. Choose deliberately — this is not reversible by demolition in every case.
+
+## Permanent Military Garrisons
+
+![Permanent Military Garrisons](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/art/roman__garrison_2.png)
+
+**A permanent Roman garrison stands ready to enforce order, suppress rebellion, and guard the province.**
+
+A well-fortified camp is a legion’s second home and a rebel’s worst nightmare.
+
+With Rome’s relentless expansion, temporary marching camps have given way to grander, more permanent fortifications. These Castra (military camp or fort) serve as the backbone of provincial security, imposing the rule of law upon conquered lands with all the subtlety of a catapult to the face. More than mere barracks, they are miniature cities, complete with granaries, forges, and temples to keep both Mars and Jupiter suitably appeased. Housing a full complement of legionaries, cavalry detachments, and engineers, these garrisons project the might of Rome across the land. Here, legionaries train ceaselessly within the walls, their disciplined drills a constant reminder to the locals that Rome is here to stay. Cavalry patrols ensure that neither brigands nor rebellious thoughts grow too bold, while engineers strengthen roads and fortifications, turning the province into an unbreakable cog in the great Roman machine. While the conquered might dream of throwing off their shackles, they had best dream softly, for the sentries hear everything, and Rome does not take kindly to insubordination.
+
+More than simple defenses, these camps impose order upon the local populace. Watchful sentries patrol roads and countryside, ever vigilant for signs of rebellion or unrest. To the conquered, these fortresses are an unwelcome sign of subjugation, but to Rome, they are the foundation of stability and prosperity.
+
+_Wording varies by culture: 5 versions of this description exist in the game files._
+
+| | |
+|---|---|
+| Cost | 12,800 denarii |
+| Build time | 8 turns |
+| Minimum settlement | city |
+
+**What it does**
+
+- taxable income -32 to -28, scaling with settlement size _(player only)_
+- extra recruitment points +4 _(AI only — does not apply to you)_
+
+<details>
+<summary>Show 16 effects that apply only in the circumstances shown</summary>
+
+- +6 public order (law) — only when `is_player and not hidden_resource hills and not hidden_resource mountain_valley and not hidden_resource mountains`
+- +7 public order (law) — only when `is_player and hidden_resource hills or hidden_resource mountain_valley`
+- +8 public order (law) — only when `is_player and hidden_resource mountains`
+- +10 public order (law) — only when `not is_player and not building_present_min_level garrison garrison+2`
+- +10 public order (happiness) — only when `not is_player and not building_present_min_level garrison garrison+2`
+- +10 population growth — only when `not is_player and not building_present_min_level garrison garrison+2`
+- -22 taxable income — only when `size1 and building_present_min_level garrison garrison+2 and not is_player`
+- -22 taxable income — only when `size2 and building_present_min_level garrison garrison+2 and not is_player`
+- -23 taxable income — only when `size3 and building_present_min_level garrison garrison+2 and not is_player`
+- -23 taxable income — only when `size4 and building_present_min_level garrison garrison+2 and not is_player`
+- -24 taxable income — only when `size5 and building_present_min_level garrison garrison+2 and not is_player`
+- -24 taxable income — only when `size6 and building_present_min_level garrison garrison+2 and not is_player`
+- -25 taxable income — only when `size7 and building_present_min_level garrison garrison+2 and not is_player`
+- -25 taxable income — only when `size8 and building_present_min_level garrison garrison+2 and not is_player`
+- -26 taxable income — only when `size9 and building_present_min_level garrison garrison+2 and not is_player`
+- -26 taxable income — only when `size10 and building_present_min_level garrison garrison+2 and not is_player`
+
+</details>
+
+**Recruitment** — unlocks 623 units. Which of them you can actually raise depends on your faction, your government and the region, exactly as the game files state it.
+
+<details>
+<summary>Show the 623 units</summary>
+
+- Achaian Epilektoi (1 experience)
+- Achaian Epilektoi Phalangites (1 experience)
+- Achaian Hoplites (1 experience)
+- Achaian Peltasts (1 experience)
+- Achaian Peltophoroi (1 experience)
+- Achaian Slingers (1 experience)
+- Achaian Thorakitai (1 experience)
+- Achaian Thureophoroi (Late) (1 experience)
+- Achaian Xystophoroi (1 experience)
+- Achaian Xystophoroi (Reformed) (1 experience)
+- Aeduan Cavalry (1 experience)
+- Aestian Clubmen (1 experience)
+- African Infantry (1 experience)
+- Agema of the Peltasts (1 experience)
+- Agrianian Archers (1 experience)
+- Agrianian Infantry (1 experience)
+- Aitolian Aspidophoroi (1 experience)
+- Aitolian Cavalry (1 experience)
+- Aitolian Epilektoi (1 experience)
+- Aitolian Hoplites (1 experience)
+- Aitolian Peltasts (1 experience)
+- Aitolian Prodromoi (1 experience)
+- Aitolian Slingers (1 experience)
+- Aitolian Thorakitai (1 experience)
+- Aitolian Thureophoroi (1 experience)
+- Akarnanian Hoplites (1 experience)
+- Akarnanian Slingers (1 experience)
+- Akontistai (1 experience)
+- Alanic Horse Archers (1 experience)
+- Albanian Cataphracts (1 experience)
+- Allobrogian Infantry (1 experience)
+- Ambacti (1 experience)
+- Ambrakiote Phalangites (1 experience)
+- Ankonitan Archers (1 experience)
+- Ankonitan Hoplites (1 experience)
+- Arab Archers (1 experience)
+- Arab Camel Archers (1 experience)
+- Arab Camel Warriors (1 experience)
+- Arab Elite Archers (1 experience)
+- Arab Infantry (1 experience)
+- Arab Levy Spearmen (1 experience)
+- Arab Skirmishers (1 experience)
+- Arab Slingers (1 experience)
+- Arab Spearmen (1 experience)
+- Arab Warriors (1 experience)
+- Arabian Archers (1 experience)
+- Arcadian Peltasts (1 experience)
+- Argive Epilektoi (1 experience)
+- Armenian Cataphract Archers (1 experience)
+- Armenian Cavalry (1 experience)
+- Armenian Heavy Cataphracts (1 experience)
+- Armenian Heavy Spearmen (1 experience)
+- Armenian Hoplites (1 experience)
+- Armenian Horse Archers (1 experience)
+- Armenian Noble Archers (1 experience)
+- Armenian Thureophoroi (1 experience)
+- Arvernian Elite Skirmisher (1 experience)
+- Arvernian Heavy Spearmen (1 experience)
+- Asascenian Cavalry (1 experience)
+- Asian Archers (1 experience)
+- Asian Light Spearmen (1 experience)
+- Asian Skirmishers (1 experience)
+- Asian Slingers (1 experience)
+- Aspidophoroi (1 experience)
+- Athamanian Peltasts (1 experience)
+- Athenian Epibatai (1 experience)
+- Athenian Epilektoi (1 experience)
+- Athenian Hoplites (1 experience)
+- Athenian Peripoloi (1 experience)
+- Athenian Xystophoroi (1 experience)
+- Autariatai Nobles (1 experience)
+- Autariatai Swordsmen (1 experience)
+- Babylonian Horse Archers (1 experience)
+- Bactrian Cataphracts (1 experience)
+- Bactrian Chalkaspides (1 experience)
+- Bactrian Epigonoi Hypaspists (1 experience)
+- Bactrian Epigonoi Phalangites (1 experience)
+- Bactrian Hetairoi (1 experience)
+- Bactrian Hoplites (1 experience)
+- Bactrian Thorakitai (1 experience)
+- Bactrian Thureophoroi (1 experience)
+- Bactrian Xystophoroi (1 experience)
+- Bastarnian Infantry (1 experience)
+- Bastarnian Swordsmen (1 experience)
+- Belgic Champions (1 experience)
+- Belgic Infantry (1 experience)
+- Bessian Swordsmen (1 experience)
+- Bithynian Cavalry (1 experience)
+- Bithynian Epibatai (1 experience)
+- Bithynian Hippakontistai (1 experience)
+- Bithynian Hoplites (1 experience)
+- Bithynian Noble Cavalry (1 experience)
+- Bithynian Promachoi (1 experience)
+- Bithynian Rhomphaiophoroi (1 experience)
+- Bithynian Royal Peltasts (1 experience)
+- Bithynian Thureophoroi (1 experience)
+- Bithynian Thureophoroi Cavalry (1 experience)
+- Boii Elite Skirmishers (1 experience)
+- Boiotian Agema of the Peltophoroi (1 experience)
+- Boiotian Epilektoi (1 experience)
+- Boiotian Hoplites (1 experience)
+- Boiotian Neaniskoi (1 experience)
+- Boiotian Peltophoroi (1 experience)
+- Boiotian Thureophoroi (1 experience)
+- Bosporan Archers (1 experience)
+- Bosporan Cataphracts (1 experience)
+- Bosporan Heavy Spearmen (1 experience)
+- Bosporan Heavy Swordsmen (1 experience)
+- Bosporan Hoplites (1 experience)
+- Bosporan Machairophoroi (1 experience)
+- Bosporan Thureophoroi (1 experience)
+- Brittonic Ambacti (1 experience)
+- Brittonic Chariots (1 experience)
+- Brittonic Heavy Spearmen (1 experience)
+- Brittonic Light Cavalry (1 experience)
+- Brittonic Skirmishers (1 experience)
+- Brittonic Slingers (1 experience)
+- Brittonic Spearmen (1 experience)
+- Brittonic Swordsmen (1 experience)
+- Byzantine Epibatai (1 experience)
+- Caetrati Cavalry (1 experience)
+- Caetrati Infantry (1 experience)
+- Caledonian Swordsmen (1 experience)
+- Campanian Javelinmen (1 experience)
+- Cantabrian Cavalry (1 experience)
+- Cappadocian Archers (1 experience)
+- Cappadocian Cataphracts (1 experience)
+- Cappadocian Cavalry (1 experience)
+- Cappadocian Chariots (1 experience)
+- Cappadocian Heavy Skirmisher Cavalry (1 experience)
+- Cappadocian Javelinmen (1 experience)
+- Cappadocian Levy Spearmen (1 experience)
+- Cappadocian Light Cavalry (1 experience)
+- Cappadocian Light Infantry (1 experience)
+- Cappadocian Noble Cavalry (1 experience)
+- Cappadocian Royal Infantry Guard (1 experience)
+- Cappadocian Skirmisher Cavalry (1 experience)
+- Cappadocian Slingers (1 experience)
+- Cappadocian Temple Servants (1 experience)
+- Cappadocian Thureophoroi (1 experience)
+- Carthaginian Lonchophoroi (1 experience)
+- Carthaginian Thureophoroi (1 experience)
+- Caucasian Hillmen (1 experience)
+- Caucasian Slingers (1 experience)
+- Celtic Archers (1 experience)
+- Celtic Cavalry (1 experience)
+- Celtic Heavy Spearmen (1 experience)
+- Celtic Heavy Swordsmen (1 experience)
+- Celtic Light Cavalry (1 experience)
+- Celtic Naked Warriors (1 experience)
+- Celtic Noble Cavalry (1 experience)
+- Celtic Skirmishers (1 experience)
+- Celtic Slingers (1 experience)
+- Celtic Spearmen (1 experience)
+- Celtic Swordsmen (1 experience)
+- Chalkaspides (1 experience)
+- Chaonian Agema (1 experience)
+- Chattian Freemen (1 experience)
+- Chaucian Fardimen (1 experience)
+- Chersonesian Hoplites (1 experience)
+- Chian Horophylakes (1 experience)
+- Cilician Archers (1 experience)
+- Cilician Brigands (1 experience)
+- Cilician Cavalry (1 experience)
+- Cilician Pirates (1 experience)
+- Cilician Renowned Pirates (1 experience)
+- Cilician Spearmen (1 experience)
+- Cilician Thureophoroi (1 experience)
+- Cimbrian Naked Spearmen (1 experience)
+- Cohors Thracum Sagittariorum (1 experience)
+- Cretan Archers (1 experience)
+- Cretan Hoplites (1 experience)
+- Cretan Slingers (1 experience)
+- Cypriote Tarentine Cavalry (1 experience)
+- Dacian Horse Archers (1 experience)
+- Dacian Skirmisher Cavalry (1 experience)
+- Daesitiates Cavalry (1 experience)
+- Daesitiates Footmen (1 experience)
+- Dahaean Horse Archers (1 experience)
+- Dahaean Noble Cavalry (1 experience)
+- Dalmatian Footmen (1 experience)
+- Dalmatian Thureophoroi (1 experience)
+- Dardanian Light Cavalry (1 experience)
+- Dardanian Noble Spearmen (1 experience)
+- Dardanian Pikemen (1 experience)
+- Dardanian Spearmen (1 experience)
+- Deuteroi (1 experience)
+- Dii Swordsmen (1 experience)
+- Dravidian Warriors (1 experience)
+- Egyptian Longspearmen (1 experience)
+- Egyptian Skirmishers (1 experience)
+- Egyptian Slingers (1 experience)
+- Elian Ephebes (1 experience)
+- Elian Hoplites (1 experience)
+- Emporionite Hoplites (1 experience)
+- Ephebes (1 experience)
+- Epirote Pezhetairoi (1 experience)
+- Epirote Phalangites (1 experience)
+- Etennian Hoplites (1 experience)
+- Etruscan Javelinmen (1 experience)
+- Etruscan Slingers (1 experience)
+- Etruscan Spearmen (1 experience)
+- Euzonoi (1 experience)
+- First Cohort (1 experience)
+- Flying Warband (Angons and Spears) (1 experience)
+- Foreign Thureophoroi (1 experience)
+- Freedmen Phalangites (1 experience)
+- Freemen (1 experience)
+- Freemen Cavalry (1 experience)
+- Freemen Hundred (1 experience)
+- Freemen Vanguard (1 experience)
+- Funditores (1 experience)
+- Galatian Ambacti (1 experience)
+- Galatian Archers (1 experience)
+- Galatian Chariots (1 experience)
+- Galatian Infantry (1 experience)
+- Galatian Naked Warriors (1 experience)
+- Galatian Noble Cavalry (1 experience)
+- Galatian Skirmishers (1 experience)
+- Galatian Slingers (1 experience)
+- Galatian Swordsmen (1 experience)
+- Galatian Warband (1 experience)
+- Galato-Pontic Epibatai (1 experience)
+- Galato-Thracian Warband (1 experience)
+- Gautic Freemen (1 experience)
+- Getic Archers (1 experience)
+- Getic Elite Falxmen (1 experience)
+- Getic Falxmen (1 experience)
+- Getic Heavy Infantry (1 experience)
+- Getic Light Infantry (1 experience)
+- Getic Noble Cavalry (1 experience)
+- Getic Peltasts (1 experience)
+- Getic Slingers (1 experience)
+- Gortynian Agelai (1 experience)
+- Gortynian Archers (1 experience)
+- Gortynian Aspidophoroi (1 experience)
+- Gortynian Hippeis (1 experience)
+- Gortynian Hippeis (Late) (1 experience)
+- Gortynian Hoplites (1 experience)
+- Gortynian Thureophoroi (1 experience)
+- Greek Archers (1 experience)
+- Greek Hoplites (1 experience)
+- Greek Peltasts (1 experience)
+- Greek Slingers (1 experience)
+- Greek Thorakitai (1 experience)
+- Harian Night Fighters (1 experience)
+- Hastati (Early) (1 experience)
+- Hastati (Polybian) (1 experience)
+- Helot Archers (1 experience)
+- Helot Javelinmen (1 experience)
+- Helot Slingers (1 experience)
+- Herakleiote Epibatai (1 experience)
+- Herakleiote Hoplites (1 experience)
+- Herakleiote Horophylakes (1 experience)
+- Hetairoi (1 experience)
+- Histri Axe Cavalry (1 experience)
+- Histri Swordsmen (1 experience)
+- Hyrkanian Foot Archers (1 experience)
+- Hyrkanian Horsemen (1 experience)
+- Iapodian Elite Spearmen (1 experience)
+- Iapodian Swordsmen (1 experience)
+- Iberian Elite Infantry (1 experience)
+- Iberian Heavy Infantry (1 experience)
+- Iberian Heavy Spearmen (1 experience)
+- Iberian Noble Cavalry (1 experience)
+- Iberian Skirmishers (1 experience)
+- Iberian Slingers (1 experience)
+- Iberian Spearmen (1 experience)
+- Iberian Tribesmen (1 experience)
+- Illyrian Axe Cavalry (1 experience)
+- Illyrian Epilektoi (1 experience)
+- Illyrian Noble Cavalry (1 experience)
+- Illyrian Noble Spearmen (1 experience)
+- Illyrian Thureophoroi Cavalry (1 experience)
+- Indian Archers (1 experience)
+- Indian Cavalry (1 experience)
+- Indian Elite Guard (1 experience)
+- Indian Heavy Infantry (1 experience)
+- Indian Javelinmen (1 experience)
+- Indian Lancers (1 experience)
+- Indian Levy Spearmen (1 experience)
+- Indian Light Cavalry (1 experience)
+- Indian Longbowmen (1 experience)
+- Indian Peltasts (1 experience)
+- Indian Spearmen (1 experience)
+- Indian Swordsmen (1 experience)
+- Indian War Elephants (1 experience)
+- Indo-Greek Hoplites (1 experience)
+- Insubrian Infantry (1 experience)
+- Ionian Epibatai (1 experience)
+- Isaurian Marauders (1 experience)
+- Issaian Epibatai (1 experience)
+- Issaian Heavy Infantry (1 experience)
+- Issaian Hoplites (1 experience)
+- Istrian Archers (1 experience)
+- Italiote Epibatai (1 experience)
+- Italiote Hoplites (1 experience)
+- Judaean Spearmen (1 experience)
+- Kabylian Lancers (1 experience)
+- Karian Heavy Infantry (1 experience)
+- Karian Light Infantry (1 experience)
+- Kasai Cataphracts (1 experience)
+- Kestros Slingers (1 experience)
+- Kian Archers (1 experience)
+- Kietaian Hillmen (1 experience)
+- Knossian Agelai (1 experience)
+- Knossian Archers (1 experience)
+- Knossian Aspidophoroi (1 experience)
+- Knossian Hippeis (1 experience)
+- Knossian Hippeis (Late) (1 experience)
+- Knossian Hoplites (1 experience)
+- Kushite Axemen (1 experience)
+- Kushite Guard Infantry (1 experience)
+- Kushite Heavy Cavalry (1 experience)
+- Kushite Infantry (1 experience)
+- Kushite Javelinmen (1 experience)
+- Kushite Light Cavalry (1 experience)
+- Kushite Spearmen (1 experience)
+- Kydonian Archers (1 experience)
+- Kyrenaian Agema (1 experience)
+- Kyrenaian Ephebic Archers (1 experience)
+- Kyrenaian Hoplites (1 experience)
+- Kyrenaian Hypaspists (1 experience)
+- Kyrenaian Kleruchoi Phalangites (1 experience)
+- Kyrenaian Triakatioi (1 experience)
+- Kyzikan Aspidophoroi (1 experience)
+- Kyzikan Epibatai (1 experience)
+- Kyzikan Hoplites (1 experience)
+- Labeataean Light Infantry (1 experience)
+- Labeataean Thureophoroi (1 experience)
+- Late Praetorian Cohort (1 experience)
+- Latin Equites
+- Latin Hastati
+- Latin Principes
+- Legionary Cohort (1 experience)
+- Leukaspides (1 experience)
+- Leves (1 experience)
+- Liburnian Marines (1 experience)
+- Liburnian Pirates (1 experience)
+- Liburnian Thureophoroi (1 experience)
+- Libyan Chariots (1 experience)
+- Libyan Light Infantry (1 experience)
+- Libyan Phalangites (1 experience)
+- Libyan Skirmishers (1 experience)
+- Libyan Slingers (1 experience)
+- Libyo-Phoenician Cavalry (1 experience)
+- Libyo-Phoenician Infantry (1 experience)
+- Lycian Archers (1 experience)
+- Lycian Drepanophoroi (1 experience)
+- Lycian Hoplites (1 experience)
+- Lycian Marines (1 experience)
+- Lydian Akontistai (1 experience)
+- Lydian Hippakontistai (1 experience)
+- Lyttian Agelai (1 experience)
+- Lyttian Archers (1 experience)
+- Lyttian Hetairoi (1 experience)
+- Macedonian Hoplites (1 experience)
+- Machairophoroi Cavalry (1 experience)
+- Machimoi Archers (1 experience)
+- Machimoi Cavalry (1 experience)
+- Machimoi Epilektoi Phalangites (1 experience)
+- Machimoi Phalangites (1 experience)
+- Machimoi Swordsmen (1 experience)
+- Maeotian Archers (1 experience)
+- Maeotian Mounted Archers (1 experience)
+- Mariandynian Javelinmen (1 experience)
+- Masdyenian Infantry (1 experience)
+- Maskat Pirates (1 experience)
+- Massagetae Cataphracts (1 experience)
+- Massaliote Archers (1 experience)
+- Massaliote Epibatai (1 experience)
+- Massaliote Hoplites (1 experience)
+- Massaliote Thorakitai (1 experience)
+- Median Cataphracts (1 experience)
+- Median Horse Archers (1 experience)
+- Median Light Cavalry (1 experience)
+- Median Spearmen (1 experience)
+- Median Spearmen-Archers (1 experience)
+- Megalopolitan Chalkaspides (1 experience)
+- Mercenary Balearic Slingers (1 experience)
+- Mercenary Galatians (1 experience)
+- Mercenary Indian War Elephants (1 experience)
+- Mercenary Paphlagonian Skirmisher Cavalry (1 experience)
+- Mercenary Thracian Sica Cavalry
+- Mercenary Towered Forest Elephants (1 experience)
+- Mercenary Trallian Infantry (1 experience)
+- Mesembrian Hoplites (1 experience)
+- Messapian Javelinmen (1 experience)
+- Messapian Light Cavalry (1 experience)
+- Messapian Light Spearmen (1 experience)
+- Messapian Skirmisher Cavalry (1 experience)
+- Messenian Hoplites (1 experience)
+- Milesian Hoplites (1 experience)
+- Milesian Horophylakes (1 experience)
+- Mixhellenic Archers (1 experience)
+- Molossian Agema (1 experience)
+- Mounted Warband (Angons and Swords) (1 experience)
+- Mounted Warband (Frameae) (1 experience)
+- Mysian Archers (1 experience)
+- Mysian Cavalry (1 experience)
+- Mysian Javelinmen (1 experience)
+- Mysian Thureophoroi (1 experience)
+- Nabataean Cavalry (1 experience)
+- Nabataean Horse Archers (1 experience)
+- Nabataean Infantry (1 experience)
+- Nabataean Lancers (1 experience)
+- Nabataean Light Cavalry (1 experience)
+- Nabataean Spearmen (1 experience)
+- Nabataean Thorakitai (1 experience)
+- Neocretan Archers (1 experience)
+- Neocretan Archers (Miletos) (1 experience)
+- Neocretan Ephebes (1 experience)
+- Neodamodeis Phalangites (1 experience)
+- Northern Illyrian Axemen (1 experience)
+- Northern Illyrian Cavalry (1 experience)
+- Northern Illyrian Levy (1 experience)
+- Northern Illyrian Skirmishers (1 experience)
+- Northern Illyrian Spearmen (1 experience)
+- Nubian Cavalry (1 experience)
+- Nubian Spearmen (1 experience)
+- Numidian Archers (1 experience)
+- Numidian Cavalry (1 experience)
+- Numidian Infantry (1 experience)
+- Numidian Javelinmen (1 experience)
+- Numidian Light Infantry (1 experience)
+- Numidian Royal Cavalry (1 experience)
+- Numidian Slingers (1 experience)
+- Odrysian Hippakontistai (1 experience)
+- Odrysian Royal Warriors (1 experience)
+- Olbiopolite Archers (1 experience)
+- Olbiopolite Hoplites (1 experience)
+- Oscan Javelinmen (1 experience)
+- Oscan Light Cavalry (1 experience)
+- Oscan Spearmen (1 experience)
+- Outsider Skirmish Rabble (1 experience)
+- Outsider Slinger Rabble (1 experience)
+- Paionian Cavalry (1 experience)
+- Pamphylian Heavy Javelinmen (1 experience)
+- Pamphylian Hoplites (1 experience)
+- Pamphylian Slingers (1 experience)
+- Pannonian Cavalry (1 experience)
+- Paphlagonian Javelinmen (1 experience)
+- Paphlagonian Levy Spearmen (1 experience)
+- Paphlagonian Light Cavalry (1 experience)
+- Paphlagonian Light Infantry (1 experience)
+- Paphlagonian Skirmisher Cavalry (1 experience)
+- Paphlagonian Slingers (1 experience)
+- Parni Cataphracts (1 experience)
+- Parni Horse Archers (1 experience)
+- Parni Nobles (1 experience)
+- Penestae Axemen (1 experience)
+- Pergamene Agema Phalangites (1 experience)
+- Pergamene Hoplites (1 experience)
+- Pergamene Katoikoi Phalangites (1 experience)
+- Pergamene Thorakitai (1 experience)
+- Pergamene Xystophoroi (1 experience)
+- Perioikoi Hoplites (1 experience)
+- Perioikoi Phalangites (1 experience)
+- Perrhaibian Cavalry (1 experience)
+- Persian Noble Cavalry (1 experience)
+- Persian Sparabara (1 experience)
+- Persian Spearmen-Archers (1 experience)
+- Persian Takabara (1 experience)
+- Phrygian Cavalry (1 experience)
+- Phrygian Javelinmen (1 experience)
+- Phrygian Slingers (1 experience)
+- Phrygian Spearmen (1 experience)
+- Picentine Light Cavalry (1 experience)
+- Picentine Light Spearmen (1 experience)
+- Picentine Skirmishers (1 experience)
+- Pisidian Javelinmen (1 experience)
+- Pisidian Thureophoroi (1 experience)
+- Pontic Aspidophoroi (1 experience)
+- Pontic Chalkaspides (1 experience)
+- Pontic Guards (1 experience)
+- Pontic Hetairoi (1 experience)
+- Pontic Imitation Legionaries (1 experience)
+- Pontic Scythed Chariots (1 experience)
+- Pontic Thorakitai (1 experience)
+- Prienian Ephebes (1 experience)
+- Prienian Epilektoi (1 experience)
+- Prienian Hippotrophoi (1 experience)
+- Prienian Hoplites (1 experience)
+- Principes (Polybian) (1 experience)
+- Prodromoi (1 experience)
+- Ptolemaic Agema Cavalry (1 experience)
+- Ptolemaic Basilikon Agema (1 experience)
+- Ptolemaic Klerouchoi Agema (1 experience)
+- Ptolemaic Klerouchoi Phalangites (1 experience)
+- Ptolemaic Machairophoroi (1 experience)
+- Ptolemaic Peltophoroi (1 experience)
+- Ptolemaic Thorakitai (1 experience)
+- Ptolemaic Xystophoroi (1 experience)
+- Rhodian Epibatai (1 experience)
+- Rhodian Hoplites (1 experience)
+- Rhodian Neoteroi (1 experience)
+- Rhodian Slingers (1 experience)
+- Roman Praetorian Cavalry (1 experience)
+- Rorarii (1 experience)
+- Royal Peltasts (Assault Infantry) (1 experience)
+- Royal Peltasts (Spearmen) (1 experience)
+- Sabaean Cavalry (1 experience)
+- Sabaean Infantry (1 experience)
+- Sabaean Lancers (1 experience)
+- Sabaean Light Cavalry (1 experience)
+- Sabaean Noble Infantry (1 experience)
+- Sabaean Spearmen (1 experience)
+- Sabellian Cavalry (1 experience)
+- Sabellian Hunters (1 experience)
+- Sabellian Slingers (1 experience)
+- Sabellian Spearmen (1 experience)
+- Sacred Band of Astarte (1 experience)
+- Sacred Band of Baal (1 experience)
+- Saka Cataphracts (1 experience)
+- Saka Horse Archers (1 experience)
+- Saka Noble Cavalry (1 experience)
+- Salluvian Swordsmen (1 experience)
+- Sardinian Archers (1 experience)
+- Sarmatian Cataphracts (1 experience)
+- Sarmatian Chosen Archers (1 experience)
+- Sarmatian Horse Archers (1 experience)
+- Sarmatian Noble Cavalry (1 experience)
+- Scordisci Skirmishers (1 experience)
+- Scordisci Swordsmen (1 experience)
+- Scordiscian Noble Cavalry (1 experience)
+- Scutarii Cavalry (1 experience)
+- Scutarii Spearmen (1 experience)
+- Scythian Archers (1 experience)
+- Scythian Cataphracts (1 experience)
+- Scythian Horse Archers (1 experience)
+- Scythian Noble Cavalry (1 experience)
+- Scythian Royal Infantry (1 experience)
+- Scytho-Bosporan Archers (1 experience)
+- Scytho-Bosporan Horse Archers (1 experience)
+- Scytho-Bosporan Infantry (1 experience)
+- Seleucid Argyraspides (1 experience)
+- Seleucid Argyraspides (Reform Swordsmen) (1 experience)
+- Seleucid Cataphracts (1 experience)
+- Seleucid Chalkaspides (1 experience)
+- Seleucid Chrysaspides (1 experience)
+- Seleucid Hetairoi (1 experience)
+- Seleucid Hypaspists (1 experience)
+- Seleucid Indian War Elephants (Heavy) (1 experience)
+- Seleucid Scythed Chariots (1 experience)
+- Seleucid Thorakitai (1 experience)
+- Seleucid Xystophoroi (1 experience)
+- Selgian Slingers (1 experience)
+- Sicel Peltophoroi (1 experience)
+- Sicel Thureophoroi (1 experience)
+- Sindian Archers (1 experience)
+- Sindian Infantry (1 experience)
+- Sindian Mounted Archers (1 experience)
+- Sinopian Archers (1 experience)
+- Sinopian Epibatai (1 experience)
+- Sinopian Epilektoi (1 experience)
+- Siracenian Cavalry (1 experience)
+- Slave Javelinmen (1 experience)
+- Slave Slingers (1 experience)
+- Slavic Infantry (1 experience)
+- Smyrnaian Ephebes (1 experience)
+- Socii Cohort (1 experience)
+- Sogdian Heavy Horse Archers (1 experience)
+- Southern Illyrian Axemen (1 experience)
+- Southern Illyrian Cavalry (1 experience)
+- Southern Illyrian Levy (1 experience)
+- Southern Illyrian Skirmishers (1 experience)
+- Southern Illyrian Spearmen (1 experience)
+- Southern Oscan Spearmen (1 experience)
+- Spartan Cavalry (1 experience)
+- Spartan Euzonoi (1 experience)
+- Spartan Homoioi (1 experience)
+- Spartan Krypteia (1 experience)
+- Spartan Skiritai (1 experience)
+- Spear Warband (1 experience)
+- Steppe Archers (1 experience)
+- Steppe Axemen (1 experience)
+- Steppe Cavalry (1 experience)
+- Suebian Freemen Cavalry (1 experience)
+- Sugambrian Wolf Warriors (1 experience)
+- Sword Warband (1 experience)
+- Syracusan Aspidophoroi (1 experience)
+- Syracusan Cavalry (1 experience)
+- Syracusan Hoplites (1 experience)
+- Syracusan Neaniskoi (1 experience)
+- Syracusan Thorakitai (1 experience)
+- Syrian Archers (1 experience)
+- Tarantine Cavalry (1 experience)
+- Taurian Archers (1 experience)
+- Taurian Pirates (1 experience)
+- Taurian Skirmishers (1 experience)
+- Therapeia Infantry (1 experience)
+- Thessalian Cavalry (1 experience)
+- Thessalian Peltasts (1 experience)
+- Thracian Archers (1 experience)
+- Thracian Hillmen (1 experience)
+- Thracian Hippakontistai (1 experience)
+- Thracian Infantry Guard (1 experience)
+- Thracian Light Lancers (1 experience)
+- Thracian Longspearmen (1 experience)
+- Thracian Noble Cavalry (1 experience)
+- Thracian Peltasts (1 experience)
+- Thracian Peltasts (Reform) (1 experience)
+- Thracian Rhomphaiophoroi (1 experience)
+- Thracian Shieldbearers (1 experience)
+- Thracian Sica Cavalry (1 experience)
+- Thracian Slingers (1 experience)
+- Thureophoroi (1 experience)
+- Thureophoroi Cavalry (1 experience)
+- Thynoi Clubmen (1 experience)
+- Tomian Epilektoi (1 experience)
+- Towered Forest Elephants (1 experience)
+- Tylisian Heavy Spearmen (1 experience)
+- Umbrian Heavy Spearmen (1 experience)
+- Umbrian Light Cavalry (1 experience)
+- Umbrian Light Spearmen (1 experience)
+- Umbrian Skirmishers (1 experience)
+- Umbrian Swordsmen (1 experience)
+- Velites (1 experience)
+- Volcaean Axemen (1 experience)
+- Warband (Angons and Swords) (1 experience)
+- Warband (Frameae) (1 experience)
+- Xystophoroi (1 experience)
+- Yuezhi Cataphracts (1 experience)
+
+</details>
+
+> **Excludes:** building this rules out Training Grounds. Choose deliberately — this is not reversible by demolition in every case.
+
+
+<details>
+<summary>What the shorthands in those conditions stand for (10)</summary>
+
+These are the mod's own, quoted from the game files unchanged.
+
+| Shorthand | Stands for |
+|---|---|
+| `size1` | `major_event "empire_size1"` |
+| `size10` | `major_event "empire_size10"` |
+| `size2` | `major_event "empire_size2"` |
+| `size3` | `major_event "empire_size3"` |
+| `size4` | `major_event "empire_size4"` |
+| `size5` | `major_event "empire_size5"` |
+| `size6` | `major_event "empire_size6"` |
+| `size7` | `major_event "empire_size7"` |
+| `size8` | `major_event "empire_size8"` |
+| `size9` | `major_event "empire_size9"` |
+
+</details>
+

@@ -1,0 +1,87 @@
+# Mercenary Trallian Infantry
+
+[← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+
+<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_trallian_infantry_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_trallian_infantry.png" alt="Mercenary Trallian Infantry unit card" width="164" align="right"></a>
+
+> **Mercenary.** Hired from a regional pool, not recruited from a building. The mod already names it as one.
+
+**Class:** light · **Category:** infantry
+
+## Stats
+
+| | | Rank in roster |
+|---|---:|---|
+| Attack | 18 | `██████████` 97% |
+| Charge bonus | 38 | `██████████` 98% |
+| Weapon | sword | |
+| Armour | 12 | `███████···` 71% |
+| Defence skill | 17 | `████······` 37% |
+| Shield | 2 | `███·······` 26% |
+| Morale | 15 | `█████████·` 91% |
+| Discipline | normal | |
+| Training | untrained | |
+| Recruitment cost | 3,158 dn | `█████████·` 88% |
+| Upkeep per turn | 770 dn | `████████··` 75% |
+| Turns to recruit | 3 |  |
+
+
+**In battle:** Can hide in long grass · Can sap · Frighten nearby enemy infantry · Warcry improves attack · Very good stamina
+
+<details>
+<summary>The full attribute list, as the unit file writes it (8)</summary>
+
+`sea_faring`, `hide_forest`, `hide_long_grass`, `can_sap`, `frighten_foot`, `warcry`, `mercenary_unit`, `very_hardy`
+
+The names above are the game's own wording for these flags. A flag the mod's text never
+puts into words is left as the file writes it rather than given a meaning it never states.
+
+</details>
+
+## Where to hire it
+
+Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
+offered by **4 pools** covering **28 regions**, at **5,813–6,470 dn** to hire and **3–4 experience**.
+
+At least one of those pools sells to **any faction** that has an army in range — no faction restriction.
+
+Some pools additionally restrict it to [Pergamon](/Tarnholm/ris-wiki/wiki/factions-pergamon) · [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) · [Ptolemaic Rebels](/Tarnholm/ris-wiki/wiki/factions-non-playable) _(not playable)_.
+
+<details>
+<summary>The 28 regions where this unit appears in a mercenary pool</summary>
+
+[Akte](/Tarnholm/ris-wiki/wiki/regions-Akte) · [Amphaxitis](/Tarnholm/ris-wiki/wiki/regions-Amphaxitis) · [Bessike](/Tarnholm/ris-wiki/wiki/regions-Bessike) · [Bisaltia-Krestonia](/Tarnholm/ris-wiki/wiki/regions-Bisaltia-Krestonia) · [Bottiaia](/Tarnholm/ris-wiki/wiki/regions-Bottiaia) · [Brenaia](/Tarnholm/ris-wiki/wiki/regions-Brenaia) · [Briantike-Korpilike](/Tarnholm/ris-wiki/wiki/regions-Briantike-Korpilike) · [Chalkidike](/Tarnholm/ris-wiki/wiki/regions-Chalkidike) · [Datos](/Tarnholm/ris-wiki/wiki/regions-Datos) · [Denthelentike](/Tarnholm/ris-wiki/wiki/regions-Denthelentike) · [Diotike](/Tarnholm/ris-wiki/wiki/regions-Diotike) · [Edonis](/Tarnholm/ris-wiki/wiki/regions-Edonis) · [Emathia](/Tarnholm/ris-wiki/wiki/regions-Emathia) · [Eumolpia](/Tarnholm/ris-wiki/wiki/regions-Eumolpia) · [Gynaikopolites Nomos](/Tarnholm/ris-wiki/wiki/regions-Gynaikopolites_Nomos) · [Hebros](/Tarnholm/ris-wiki/wiki/regions-Hebros) · [Hellenike Bistonia](/Tarnholm/ris-wiki/wiki/regions-Hellenike_Bistonia) · [Kaikia](/Tarnholm/ris-wiki/wiki/regions-Kaikia) · [Koilaletia](/Tarnholm/ris-wiki/wiki/regions-Koilaletia) · [Lynkestis-Eordaia](/Tarnholm/ris-wiki/wiki/regions-Lynkestis-Eordaia) · [Maidia](/Tarnholm/ris-wiki/wiki/regions-Maidia) · [Mygdonia](/Tarnholm/ris-wiki/wiki/regions-Mygdonia) · [Notia Bottiaia](/Tarnholm/ris-wiki/wiki/regions-Notia_Bottiaia) · [Orestis-Elimeia](/Tarnholm/ris-wiki/wiki/regions-Orestis-Elimeia) · [Paionia](/Tarnholm/ris-wiki/wiki/regions-Paionia) · [Sapaia-Bistonia](/Tarnholm/ris-wiki/wiki/regions-Sapaia-Bistonia) · [Sintike-Odomantike](/Tarnholm/ris-wiki/wiki/regions-Sintike-Odomantike) · [Sithonia](/Tarnholm/ris-wiki/wiki/regions-Sithonia)
+
+</details>
+
+> The **Recruitment cost** in the stats table above is the EDU figure the engine uses for
+> building-recruited units. What you actually pay for this unit is the pool price above.
+
+## Who can recruit it
+
+A core roster unit for one faction, which can raise it anywhere it holds the right building:
+
+[Antigonid Kingdom](/Tarnholm/ris-wiki/wiki/factions-antigonid)
+
+<details>
+<summary>Exactly what a settlement must have, route by route (2)</summary>
+
+| Building | Also requires |
+|---|---|
+| Direct Rule | Tier 3 Military Industrial Complex · Antigonid reforms 1 · Tier 2 Colony |
+| Homeland | Tier 2 Military Industrial Complex · Antigonid reforms 1 |
+
+</details>
+
+## Description
+
+The Trallians are the new royal guard of the Macedonian kings. They were recruited from a Thracian tribe renowned for its fierceness in battle, and given the best equipment available in Pella. Their metal cuirasses and Linothorakes are as extravagantly coloured as their Thureos shields and crested helmets, a testament to the heaps of gold the Antigonid kings have invested in this unit. They fight with the national weapon of Thrace, the two handed Rhomphaia, a powerful sword that can cut through bones of men and horses alike. When used by a prudent commander, these Trallians can tear any enemy army to shreds.
+
+### Historical background
+
+Before the Second Roman-Macedonian War (200-197 BC) Philip V, King of Macedon, recruited large numbers of mercenaries to strengthen his army. Among them were many Thracians, who often fought in exchange for Macedonian gold. A favourite group of the king were the 400 men recruited from the tribe of the Trallians, who fought as heavy infantry. They were permanently employed and trained for the upcoming war, where they would serve as the king’s personal battle guard. Given the best equipment available, they combined the state of the armour of the Antigonid kingdom with the ferocity of the Thracian tribes. At the battle of Kynoskephalai in 197 BC, they fought by side by side with Philip, eventually escorting him from the battlefield (Polyb. XVIII, 26, 8). They were retained after the war and might be identified with the Thracian force that committed the massacre at Maroneia in 185 BC (Polyb. XXII, 13, 6).
+
+The Trallians were probably a Thracian people (Hesych. s.v. Τραλλεῖς) that dwelled around the cities Begis and Buloros, though Stephanos of Byzantion claims they were of Illyrian origin (Steph. Byz. s.v. Βῆγις; Βόλουρος; Τραλλία). They are first mentioned as mercenaries in the army of Alexander the Great (Diod. XVII, 65, 1) and thus may have been tied to the Kingdom of Macedon in a similar way as the Agrianes. Polybios and Livy mention them several times as an elite unit of the Antigonid army (Polyb. XVIII, 26, 8; Liv. XXVII, 32, 4; XXXI, 35, 1; XXXVIII, 21, 2) between 208 BC and 185 BC. The mercenaries thus seem to have become a permanent part of the army. The ancient sources do not tell us anything about their equipment, but since they were elevated to the position of a royal guard, it is very likely they would have been heavily armoured. Yet, Griffith once (Mercenaries of the Hellenistic world, 1933) argued that the Thracians settled in Macedon, Egypt and Mesopotamia by Hellenistic kings retained their national weapon, the Rhomphaia, and the same is assumed in our mod.
+
+Trallians are also mentioned in an inscription from an Attalid garrison at Ilion dated to 260 BC (I. Ilion 64), which is why Pergamon gets access to this unit as well. The Trallians in their service may either have been previously employed by the Antigonids, or were armed by the Attalids themselves, who commanded only a small army, but vast financial resources. Finally, the Kingdom of Bithynia, Pergamon’s rival in North-western Asia Minor, likely also made use of the Trallians. Being of Thracian stock themselves, the Bithynians had good connections to European Thrace, and often called upon their tribal brethren to bolster their ranks (Griffith, Mercenaries (1933), p. 185; Matthews, Greek Onomastics (2007), p. 129).
+

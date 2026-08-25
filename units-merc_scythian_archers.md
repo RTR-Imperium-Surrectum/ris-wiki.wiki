@@ -1,0 +1,62 @@
+# Mercenary Scythian Archers
+
+[← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+
+<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_scythian_archers_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_scythian_archers.png" alt="Mercenary Scythian Archers unit card" width="164" align="right"></a>
+
+> **Mercenary.** Hired from a regional pool, not recruited from a building. The mod already names it as one.
+
+**Class:** missile · **Category:** infantry · **Men per unit:** 40
+
+## Stats
+
+| | | Rank in roster |
+|---|---:|---|
+| Attack | 11 | `████······` 44% |
+| Charge bonus | 3 | `██········` 16% |
+| Weapon | none | |
+| Armour | 3 | `██········` 22% |
+| Defence skill | 12 | `█·········` 10% |
+| Shield | 0 | `█·········` 0% |
+| Morale | 8 | `██········` 19% |
+| Discipline | normal | |
+| Training | untrained | |
+| Men per unit | 40 | `████······` 36% |
+| Recruitment cost | 2,714 dn | `████████··` 78% |
+| Upkeep per turn | 662 dn | `██████····` 57% |
+| Turns to recruit | 3 |  |
+
+
+**In battle:** Can swim · Can hide in long grass · Very good stamina
+
+<details>
+<summary>The full attribute list, as the unit file writes it (6)</summary>
+
+`sea_faring`, `can_swim`, `hide_forest`, `hide_long_grass`, `mercenary_unit`, `very_hardy`
+
+The names above are the game's own wording for these flags. A flag the mod's text never
+puts into words is left as the file writes it rather than given a meaning it never states.
+
+</details>
+
+## Where to hire it
+
+Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
+offered by **1 pool** covering **12 regions**, at **4,765 dn** to hire and **2 experience**.
+
+At least one of those pools sells to **any faction** that has an army in range — no faction restriction.
+
+<details>
+<summary>The 12 regions where this unit appears in a mercenary pool</summary>
+
+[Agathyrsia](/Tarnholm/ris-wiki/wiki/regions-Agathyrsia) · [Androphagia](/Tarnholm/ris-wiki/wiki/regions-Androphagia) · [Basilike Skythia](/Tarnholm/ris-wiki/wiki/regions-Basilike_Skythia) · [Borysthenes](/Tarnholm/ris-wiki/wiki/regions-Borysthenes) · [Boudinia-Gelonia](/Tarnholm/ris-wiki/wiki/regions-Boudinia-Gelonia) · [Gerrhoia](/Tarnholm/ris-wiki/wiki/regions-Gerrhoia) · [Hesperos Georgike Skythia](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Georgike_Skythia) · [Hylaia](/Tarnholm/ris-wiki/wiki/regions-Hylaia) · [Kallippidia-Alazonia](/Tarnholm/ris-wiki/wiki/regions-Kallippidia-Alazonia) · [Megale Chersonesos](/Tarnholm/ris-wiki/wiki/regions-Megale_Chersonesos) · [Nomadike Skythia](/Tarnholm/ris-wiki/wiki/regions-Nomadike_Skythia) · [Notia Basilike Skythia](/Tarnholm/ris-wiki/wiki/regions-Notia_Basilike_Skythia)
+
+</details>
+
+> The **Recruitment cost** in the stats table above is the EDU figure the engine uses for
+> building-recruited units. What you actually pay for this unit is the pool price above.
+
+## Description
+
+It is said that every Scythian is a bowman, and these native Scythian Archers are proof of this. They are rough men, undisciplined, not well-trained as warriors, but excellent hunters and ambushers. Though they cannot fight well in close combat, they are good bowmen and, if used properly, will be a valuable addition to our hosts.
+

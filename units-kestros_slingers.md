@@ -1,0 +1,67 @@
+# Kestros Slingers
+
+[← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+
+<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/kestros_slingers_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/kestros_slingers.png" alt="Kestros Slingers unit card" width="164" align="right"></a>
+
+**Class:** missile · **Category:** infantry
+
+## Stats
+
+| | | Rank in roster |
+|---|---:|---|
+| Attack | 12 | `█████·····` 54% |
+| Charge bonus | 2 | `█·········` 8% |
+| Weapon | spear | |
+| Armour | 1 | `█·········` 0% |
+| Defence skill | 13 | `█·········` 14% |
+| Shield | 0 | `█·········` 0% |
+| Morale | 8 | `██········` 19% |
+| Discipline | normal | |
+| Training | trained | |
+| Recruitment cost | 1,536 dn | `██········` 19% |
+| Upkeep per turn | 562 dn | `███·······` 31% |
+| Turns to recruit | 3 |  |
+
+
+**In battle:** Can swim · Very good stamina
+
+<details>
+<summary>The full attribute list, as the unit file writes it (4)</summary>
+
+`sea_faring`, `can_swim`, `hide_forest`, `very_hardy`
+
+The names above are the game's own wording for these flags. A flag the mod's text never
+puts into words is left as the file writes it rather than given a meaning it never states.
+
+</details>
+
+## Who can recruit it
+
+A core roster unit for one faction, which can raise it anywhere it holds the right building:
+
+[Antigonid Kingdom](/Tarnholm/ris-wiki/wiki/factions-antigonid)
+
+<details>
+<summary>Exactly what a settlement must have, route by route (3)</summary>
+
+| Building | Also requires |
+|---|---|
+| Indirect Rule | Tier 2 Military Industrial Complex · Antigonid reforms 2 · Tier 1 Colony |
+| Direct Rule | Tier 2 Military Industrial Complex · Antigonid reforms 2 · Tier 1 Colony |
+| Homeland | Tier 2 Military Industrial Complex · Antigonid reforms 2 |
+
+</details>
+
+## Description
+
+These slingers operate a new kind of Macedonian weapon called the Kestros. Deadly dart-like arrows are discharged via a sling, not only inflicting heavy casualties but also striking fear into unarmoured enemy troops. The kestros slingers themselves are lightly equipped in the style of common Hellenic psiloi, wearing a simple tunic or chiton as well as bronze helmets or Petasos hats. As these men are lightly armed, they should stay away from close combat and are most effective when shooting their projectiles into the enemies’ flanks or backs.
+
+### Historical background
+
+The ‘kestrosphendone’ was a Macedonian invention while fighting Rome in the Third Macedonian War (171-168 BC). They are mentioned by Polybios (XXVII.11.1-7) and described by Livy (XLII.65.9-10) as follows: "It consisted of a pointed iron head two palms long, fastened to a shaft made of pinewood, nine inches long and as thick as a man's finger. [10] Round the shaft three feathers were fastened as in the case of arrows, and the sling was held by two thongs, one shorter than the other. When the missile was poised in the centre of the sling, the slinger whirled it round with great force and it flew out like a leaden bullet.”
+
+Livy describes the Romans suffering heavy casualties in a battle near Phalanna against king Perseus (213/12-165BC) from the fire of these kestrosphendones. The darts were shot down at the legionaries from above, while they attempted to climb the hill in order to reach the Macedonian troops. The casualties must have been considerable, as Perseus asked them to surrender. However, the Romans were eventually saved by the arrival of their allied Numidian cavalry (Liv. XLII.65.12).
+
+Kestrosphendones appear on the copper coins of the Thessalian League around this time (Warren, Thessalian League (1961), pp. 5-8; pl. 1.11-14). The coins might have been struck at Demetrias in 171 BC as part of a propaganda issue (Pritchett, The Greek State at War (1991), p. 38). The word κεστρος (kestros) is also used to describe the "sword-like spikes" (Dion. Hal. XX.1.6) that were mounted on 300 anti-elephant wagons that were unsuccessfully employed by the Romans against Pyrrhos’ elephants at the battle of Asculum in 279 BC. Furthermore, there are several Athenian ephebic inscriptions of the Roman period mentioning the kestrophylax (IG II2, 3733 and 3734), who perhaps replaced the katapaltaphetes (artillery instructor) at the end of the 1st century BC (Pelekidis, Histoire de l’éphébie attique (1962), p. 269). The catapult may have disappeared from Athens in the 2nd century BC, and ephebes could have received training in operating engines or slings discharging "a bolt called a kestros" instead (Pritchett, The Greek State at War (1991), p. 39).
+

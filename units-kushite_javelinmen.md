@@ -1,0 +1,67 @@
+# Kushite Javelinmen
+
+[← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+
+<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/kushite_javelinmen_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/kushite_javelinmen.png" alt="Kushite Javelinmen unit card" width="164" align="right"></a>
+
+**Class:** missile · **Category:** infantry · **Men per unit:** 40
+
+## Stats
+
+| | | Rank in roster |
+|---|---:|---|
+| Attack | 9 | `█·········` 14% |
+| Charge bonus | 1 | `█·········` 1% |
+| Weapon | spear | |
+| Armour | 1 | `█·········` 0% |
+| Defence skill | 11 | `█·········` 5% |
+| Shield | 0 | `█·········` 0% |
+| Morale | 4 | `█·········` 0% |
+| Discipline | low | |
+| Training | untrained | |
+| Men per unit | 40 | `████······` 36% |
+| Recruitment cost | 915 dn | `█·········` 2% |
+| Upkeep per turn | 335 dn | `█·········` 9% |
+| Turns to recruit | 2 |  |
+
+
+**In battle:** Can swim · Very good stamina
+
+<details>
+<summary>The full attribute list, as the unit file writes it (4)</summary>
+
+`sea_faring`, `can_swim`, `hide_forest`, `very_hardy`
+
+The names above are the game's own wording for these flags. A flag the mod's text never
+puts into words is left as the file writes it rather than given a meaning it never states.
+
+</details>
+
+## Who can recruit it
+
+A core roster unit for 3 factions, each able to raise it anywhere they hold the right building:
+
+[Axum](/Tarnholm/ris-wiki/wiki/factions-axum) · [Kush](/Tarnholm/ris-wiki/wiki/factions-kush) · [Timbuktu](/Tarnholm/ris-wiki/wiki/factions-timbuktu)
+
+Any faction holding one of the provinces below can field it.
+
+<details>
+<summary>Exactly what a settlement must have, route by route (4)</summary>
+
+| Building | Also requires |
+|---|---|
+| Region Information Scroll | Garrison Building or Tier 1 Military Industrial Complex · Ethiopian area of recruitment · Any Government \| Tier 2 Colony not built |
+| Indirect Rule | Garrison Building or Tier 1 Military Industrial Complex · Tier 1 Colony |
+| Direct Rule | Garrison Building or Tier 1 Military Industrial Complex · Tier 1 Colony |
+| Homeland | Garrison Building or Tier 1 Military Industrial Complex |
+
+</details>
+
+### Areas of recruitment
+
+| Zone | Provinces |
+|---|---:|
+| [Ethiopian](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#ethiopian) | 34 |
+
+> This unit has no written description in the mod yet.
+

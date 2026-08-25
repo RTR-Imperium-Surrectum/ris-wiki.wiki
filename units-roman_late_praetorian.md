@@ -1,0 +1,59 @@
+# Late Praetorian Cohort
+
+[← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+
+<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/roman_late_praetorian_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/roman_late_praetorian.png" alt="Late Praetorian Cohort unit card" width="164" align="right"></a>
+
+**Class:** heavy · **Category:** infantry · **Men per unit:** 40
+
+## Stats
+
+| | | Rank in roster |
+|---|---:|---|
+| Attack | 17 | `█████████·` 90% |
+| Charge bonus | 12 | `████······` 43% |
+| Weapon | spear | |
+| Armour | 17 | `█████████·` 92% |
+| Defence skill | 26 | `████████··` 78% |
+| Shield | 7 | `█████████·` 92% |
+| Morale | 13 | `███████···` 71% |
+| Discipline | normal | |
+| Training | highly_trained | |
+| Men per unit | 40 | `████······` 36% |
+| Recruitment cost | 1,816 dn | `████······` 39% |
+| Upkeep per turn | 665 dn | `██████····` 58% |
+| Turns to recruit | 4 |  |
+
+
+**In battle:** Can sap · Very good stamina
+
+<details>
+<summary>The full attribute list, as the unit file writes it (5)</summary>
+
+`sea_faring`, `hide_forest`, `can_sap`, `no_custom`, `very_hardy`
+
+The names above are the game's own wording for these flags. A flag the mod's text never
+puts into words is left as the file writes it rather than given a meaning it never states.
+
+</details>
+
+## Who can recruit it
+
+A core roster unit for 4 factions, each able to raise it anywhere they hold the right building:
+
+[Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii) · [The House of Aemilii](/Tarnholm/ris-wiki/wiki/factions-non-playable) _(not playable)_ · [The House of Cornelii](/Tarnholm/ris-wiki/wiki/factions-non-playable) _(not playable)_ · [The Roman Senate](/Tarnholm/ris-wiki/wiki/factions-non-playable) _(not playable)_
+
+<details>
+<summary>Exactly what a settlement must have, route by route (2)</summary>
+
+| Building | Also requires |
+|---|---|
+| Direct Rule | Tier 3 Military Industrial Complex · Marian reforms · Tier 2 Colony |
+| Homeland | Tier 2 Military Industrial Complex · Marian reforms |
+
+</details>
+
+## Description
+
+This unit represents the Praetorians from the mid-1st century AD onwards. These soldiers would have been Claudius' and Nero's bodyguards, and would have been involved in the tumultuous Year of the Four Emperors. Subsequently, soldiers such as these would have been the bodyguards of the Flavian and Antonine Emperors. As the dynasties changed, so too did the recruiting among the Praetorians - there is now a higher number of non-Italians in the ranks. Veteran legionaries from Gaul, Spain, and Macedonia now fight among their Italian brethren. Gone by now is the lorica hamata, replaced by the distinctive lorica segmentata, of the Corbridge A type. The bronze Montefortino helmet has been replaced with an iron Imperial Italic Type D helmet with bronze decorations. The gladius is of the Pompeii-type, which has no tapering edges. Note that now only one belt is worn, to which the pugio is attached - the scabbard of the gladius now attached to a baldric slung over the left shoulder so that the gladius hangs on the right side of the body, as was conventional in the Roman Army. Evidence of various kinds of scutum (both ovoid and rectangular cylindrical) is available for the period, and the Praetorians would also have their two pila just as normal legionaries would.
+

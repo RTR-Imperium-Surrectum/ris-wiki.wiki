@@ -1,0 +1,70 @@
+# Hyrkanian Foot Archers
+
+[← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+
+<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/hyrkanian_foot_archers_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/hyrkanian_foot_archers.png" alt="Hyrkanian Foot Archers unit card" width="164" align="right"></a>
+
+**Class:** missile · **Category:** infantry · **Men per unit:** 40
+
+## Stats
+
+| | | Rank in roster |
+|---|---:|---|
+| Attack | 10 | `███·······` 27% |
+| Charge bonus | 3 | `██········` 16% |
+| Weapon | none | |
+| Armour | 3 | `██········` 22% |
+| Defence skill | 11 | `█·········` 5% |
+| Shield | 0 | `█·········` 0% |
+| Morale | 8 | `██········` 19% |
+| Discipline | normal | |
+| Training | untrained | |
+| Men per unit | 40 | `████······` 36% |
+| Recruitment cost | 1,689 dn | `███·······` 32% |
+| Upkeep per turn | 618 dn | `█████·····` 47% |
+| Turns to recruit | 3 |  |
+
+
+**In battle:** Can swim · Can hide in long grass · Very good stamina
+
+<details>
+<summary>The full attribute list, as the unit file writes it (5)</summary>
+
+`sea_faring`, `can_swim`, `hide_forest`, `hide_long_grass`, `very_hardy`
+
+The names above are the game's own wording for these flags. A flag the mod's text never
+puts into words is left as the file writes it rather than given a meaning it never states.
+
+</details>
+
+## Who can recruit it
+
+A core roster unit for one faction, which can raise it anywhere it holds the right building:
+
+[Parni](/Tarnholm/ris-wiki/wiki/factions-parni)
+
+Any faction holding one of the provinces below can field it.
+
+<details>
+<summary>Exactly what a settlement must have, route by route (5)</summary>
+
+| Building | Also requires |
+|---|---|
+| Region Information Scroll | Tier 2 Military Industrial Complex · Hyrkanian area of recruitment · Any Government \| Tier 2 Colony not built |
+| Indirect Rule | Tier 2 Military Industrial Complex · Tier 1 Colony |
+| Direct Rule | Tier 2 Military Industrial Complex · Tier 1 Colony |
+| Homeland | Tier 2 Military Industrial Complex |
+| Region Information Scroll | Tier 2 Military Industrial Complex · Hyrkanian area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built |
+
+</details>
+
+### Areas of recruitment
+
+| Zone | Provinces |
+|---|---:|
+| [Hyrkanian](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#hyrkanian) | 3 |
+
+## Description
+
+This lightly armed archer is speedy but weak in close combat--take care to deal with them before their arrows inflict too much damage!
+

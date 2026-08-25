@@ -1,0 +1,58 @@
+# Umbrian General
+
+[← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+
+<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/umbrian_general_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/umbrian_general.png" alt="Umbrian General unit card" width="164" align="right"></a>
+
+**Class:** heavy · **Category:** cavalry
+
+## Stats
+
+| | | Rank in roster |
+|---|---:|---|
+| Attack | 12 | `█████·····` 54% |
+| Charge bonus | 29 | `█████████·` 88% |
+| Weapon | spear | |
+| Armour | 12 | `███████···` 71% |
+| Defence skill | 20 | `█████·····` 49% |
+| Shield | 4 | `█████·····` 48% |
+| Morale | 15 | `█████████·` 91% |
+| Discipline | normal | |
+| Training | highly_trained | |
+| Recruitment cost | 4,683 dn | `██████████` 96% |
+| Upkeep per turn | 71 dn | `█·········` 3% |
+| Turns to recruit | 4 |  |
+
+
+**In battle:** A unit suitable for a general · Very good stamina · Powerful charge
+
+<details>
+<summary>The full attribute list, as the unit file writes it (5)</summary>
+
+`sea_faring`, `hide_forest`, `general_unit`, `very_hardy`, `power_charge`
+
+The names above are the game's own wording for these flags. A flag the mod's text never
+puts into words is left as the file writes it rather than given a meaning it never states.
+
+</details>
+
+## Who can recruit it
+
+A core roster unit for one faction, which can raise it anywhere it holds the right building:
+
+[Sarsinates](/Tarnholm/ris-wiki/wiki/factions-sarsinates)
+
+<details>
+<summary>Exactly what a settlement must have, route by route (2)</summary>
+
+| Building | Also requires |
+|---|---|
+| Direct Rule | Tier 3 Military Industrial Complex · Tier 2 Colony |
+| Homeland | Tier 2 Military Industrial Complex |
+
+</details>
+
+## Description
+
+Needs description
+

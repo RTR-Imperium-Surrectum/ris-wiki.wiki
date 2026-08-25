@@ -1,0 +1,61 @@
+# Mercenary Etruscan Light Swordsmen
+
+[← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+
+<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_etruscan_light_swordsmen_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_etruscan_light_swordsmen.png" alt="Mercenary Etruscan Light Swordsmen unit card" width="164" align="right"></a>
+
+> **Mercenary.** Hired from a regional pool, not recruited from a building. The mod calls it "Etruscan Light Swordsmen"; this wiki prefixes "Mercenary" so the roster reads unambiguously.
+
+**Class:** light · **Category:** infantry
+
+## Stats
+
+| | | Rank in roster |
+|---|---:|---|
+| Attack | 10 | `███·······` 27% |
+| Charge bonus | 11 | `████······` 39% |
+| Weapon | sword | |
+| Armour | 3 | `██········` 22% |
+| Defence skill | 22 | `██████····` 60% |
+| Shield | 4 | `█████·····` 48% |
+| Morale | 11 | `████······` 40% |
+| Discipline | impetuous | |
+| Training | highly_trained | |
+| Recruitment cost | 2,172 dn | `██████····` 56% |
+| Upkeep per turn | 530 dn | `██········` 22% |
+| Turns to recruit | 2 |  |
+
+
+**In battle:** Can sap · Good stamina
+
+<details>
+<summary>The full attribute list, as the unit file writes it (5)</summary>
+
+`sea_faring`, `hide_forest`, `can_sap`, `mercenary_unit`, `hardy`
+
+The names above are the game's own wording for these flags. A flag the mod's text never
+puts into words is left as the file writes it rather than given a meaning it never states.
+
+</details>
+
+## Where to hire it
+
+Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
+offered by **1 pool** covering **11 regions**, at **3,029 dn** to hire and **0 experience**.
+
+At least one of those pools sells to **any faction** that has an army in range — no faction restriction.
+
+<details>
+<summary>The 11 regions where this unit appears in a mercenary pool</summary>
+
+[Ager Gallicus](/Tarnholm/ris-wiki/wiki/regions-Ager_Gallicus) · [Camertia-Nahartia](/Tarnholm/ris-wiki/wiki/regions-Camertia-Nahartia) · [Etruria](/Tarnholm/ris-wiki/wiki/regions-Etruria) · [Etruria Meridionalis](/Tarnholm/ris-wiki/wiki/regions-Etruria_Meridionalis) · [Etruria Occidentalis](/Tarnholm/ris-wiki/wiki/regions-Etruria_Occidentalis) · [Etruria Orientalis](/Tarnholm/ris-wiki/wiki/regions-Etruria_Orientalis) · [Etruria Septentrionalis](/Tarnholm/ris-wiki/wiki/regions-Etruria_Septentrionalis) · [Faliscia](/Tarnholm/ris-wiki/wiki/regions-Faliscia) · [Sassinia](/Tarnholm/ris-wiki/wiki/regions-Sassinia) · [Umbria](/Tarnholm/ris-wiki/wiki/regions-Umbria) · [Velzna](/Tarnholm/ris-wiki/wiki/regions-Velzna)
+
+</details>
+
+> The **Recruitment cost** in the stats table above is the EDU figure the engine uses for
+> building-recruited units. What you actually pay for this unit is the pool price above.
+
+## Description
+
+Needs description
+

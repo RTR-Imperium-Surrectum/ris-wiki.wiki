@@ -1,0 +1,62 @@
+# Kyrenaian Agema
+
+[← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+
+<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/kyrenaian_agema_phalangites_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/kyrenaian_agema_phalangites.png" alt="Kyrenaian Agema unit card" width="164" align="right"></a>
+
+**Class:** spearmen · **Category:** infantry
+
+## Stats
+
+| | | Rank in roster |
+|---|---:|---|
+| Attack | 21 | `██████████` 99% |
+| Charge bonus | 3 | `██········` 16% |
+| Weapon | spear | |
+| Armour | 12 | `███████···` 71% |
+| Defence skill | 15 | `██········` 24% |
+| Shield | 3 | `████······` 37% |
+| Morale | 12 | `██████····` 58% |
+| Discipline | normal | |
+| Training | highly_trained | |
+| Recruitment cost | 2,178 dn | `██████····` 56% |
+| Upkeep per turn | 797 dn | `████████··` 78% |
+| Turns to recruit | 4 |  |
+
+
+**In battle:** Can sap · Good stamina
+
+<details>
+<summary>The full attribute list, as the unit file writes it (5)</summary>
+
+`sea_faring`, `hide_forest`, `can_sap`, `frighten_mounted`, `hardy`
+
+The names above are the game's own wording for these flags. A flag the mod's text never
+puts into words is left as the file writes it rather than given a meaning it never states.
+
+</details>
+
+## Who can recruit it
+
+A core roster unit for one faction, which can raise it anywhere it holds the right building:
+
+[Cyrene](/Tarnholm/ris-wiki/wiki/factions-cyrene)
+
+<details>
+<summary>Exactly what a settlement must have, route by route (2)</summary>
+
+| Building | Also requires |
+|---|---|
+| Direct Rule | Tier 3 Military Industrial Complex · Cyrene reforms 2 · Tier 2 Colony |
+| Homeland | Tier 2 Military Industrial Complex · Cyrene reforms 2 |
+
+</details>
+
+## Description
+
+These men are our veteran phalangites, the Kyrenaian Agema. Armed in the Macedonian fashion, most of them wear a flexible linen cuirass, the linothorax, while some have even been equipped with bronze muscle cuirasses; bronze pelte shields; as well as plain bronze or colourfully painted konos helmets. The Agema confront their enemies with a bristling wall of pikes, but also carry a sword for man-to-man combat. The Kyrenaian Agema are an elite force, and should be utilized to secure the most vulnerable spots of your phalanx.
+
+### Historical background
+
+Not much is known about the army of Kyrene under Magas, but since the city was an important and fertile Greek city under Ptolemaic control, it will have largely consisted of Ptolemaic forces with some units typical of Greek city-states. When Ptolemy gave Kyrene a new constitution somewhere between 321 and 305 BC, he allowed the Kyrenaians to raise their own military force, which could also be mobilized for a conflict beyond its borders (Johnstono, ‘Army of Ptolemaic Egypt’ (2020), pp. 49-50). Indeed, Polybios mentions that during the Battle of Raphia in 217 BC, 3,000 Libyans fought as pikemen on the side of the Ptolemies under the command of Ammonios of Barke (Polybius V.65.8). Since these Libyans were positioned in the place of honour, between the Macedonian phalanx and the Ptolemaic Agema, it is likely that Kyrene was capable of fielding a substantial force of well-equipped and experienced veteran phalangites. As many Ptolemaic phalangites hailed from Kyrene, this unit is largely identical to the Ptolemaic Agema Phalangites, even though it displays locally popular symbols such as silphium or a horned Zeus on its shields.
+

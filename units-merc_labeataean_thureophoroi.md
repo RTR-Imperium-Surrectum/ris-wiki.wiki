@@ -1,0 +1,49 @@
+# Mercenary Labeataean Thureophoroi
+
+[← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+
+<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_labeataean_thureophoroi_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_labeataean_thureophoroi.png" alt="Mercenary Labeataean Thureophoroi unit card" width="164" align="right"></a>
+
+> **Mercenary.** Hired from a regional pool, not recruited from a building. The mod calls it "Labeataean Thureophoroi"; this wiki prefixes "Mercenary" so the roster reads unambiguously.
+
+**Class:** spearmen · **Category:** infantry
+
+## Stats
+
+| | | Rank in roster |
+|---|---:|---|
+| Attack | 14 | `███████···` 73% |
+| Charge bonus | 11 | `████······` 39% |
+| Weapon | spear | |
+| Armour | 3 | `██········` 22% |
+| Defence skill | 33 | `██████████` 97% |
+| Shield | 5 | `██████····` 57% |
+| Morale | 12 | `██████····` 58% |
+| Discipline | normal | |
+| Training | untrained | |
+| Recruitment cost | 2,758 dn | `████████··` 80% |
+| Upkeep per turn | 673 dn | `██████····` 62% |
+| Turns to recruit | 3 |  |
+
+
+**In battle:** Can hide in long grass · Can sap · Very good stamina
+
+<details>
+<summary>The full attribute list, as the unit file writes it (6)</summary>
+
+`sea_faring`, `hide_forest`, `hide_long_grass`, `can_sap`, `mercenary_unit`, `very_hardy`
+
+The names above are the game's own wording for these flags. A flag the mod's text never
+puts into words is left as the file writes it rather than given a meaning it never states.
+
+</details>
+
+## Where to hire it
+
+This unit is defined as a mercenary but **no mercenary pool anywhere on the map offers
+it**, so there is nowhere on the campaign map to hire it as the mod ships today.
+
+## Description
+
+Needs description
+

@@ -1,0 +1,69 @@
+# Median Horse Archers
+
+[← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+
+<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/mardian_horse_archers_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/mardian_horse_archers.png" alt="Median Horse Archers unit card" width="164" align="right"></a>
+
+**Class:** missile · **Category:** cavalry · **Men per unit:** 32
+
+## Stats
+
+| | | Rank in roster |
+|---|---:|---|
+| Attack | 9 | `█·········` 14% |
+| Charge bonus | 15 | `██████····` 64% |
+| Weapon | none | |
+| Armour | 1 | `█·········` 0% |
+| Defence skill | 13 | `█·········` 14% |
+| Shield | 0 | `█·········` 0% |
+| Morale | 9 | `███·······` 28% |
+| Discipline | normal | |
+| Training | trained | |
+| Men per unit | 32 | `██········` 18% |
+| Recruitment cost | 1,659 dn | `███·······` 29% |
+| Upkeep per turn | 668 dn | `██████····` 60% |
+| Turns to recruit | 2 |  |
+
+
+**In battle:** Can form Cantabrian circle · Good stamina
+
+<details>
+<summary>The full attribute list, as the unit file writes it (4)</summary>
+
+`sea_faring`, `hide_forest`, `cantabrian_circle`, `hardy`
+
+The names above are the game's own wording for these flags. A flag the mod's text never
+puts into words is left as the file writes it rather than given a meaning it never states.
+
+</details>
+
+## Who can recruit it
+
+A core roster unit for 8 factions, each able to raise it anywhere they hold the right building:
+
+[Arados](/Tarnholm/ris-wiki/wiki/factions-arados) · [Atropatene](/Tarnholm/ris-wiki/wiki/factions-atropatene) · [Characene](/Tarnholm/ris-wiki/wiki/factions-characene) · [Hasmonean Kingdom](/Tarnholm/ris-wiki/wiki/factions-hasmonean) · [Osrhoene](/Tarnholm/ris-wiki/wiki/factions-osrhoene) · [Persis](/Tarnholm/ris-wiki/wiki/factions-persis) · [Sidon](/Tarnholm/ris-wiki/wiki/factions-sidon) · [Tyre](/Tarnholm/ris-wiki/wiki/factions-tyre)
+
+Any faction holding one of the provinces below can field it.
+
+<details>
+<summary>Exactly what a settlement must have, route by route (4)</summary>
+
+| Building | Also requires |
+|---|---|
+| Region Information Scroll | Garrison Building or Tier 1 Military Industrial Complex · Median area of recruitment · Any Government \| Tier 2 Colony not built |
+| Indirect Rule | Garrison Building or Tier 1 Military Industrial Complex · Tier 1 Colony |
+| Direct Rule | Garrison Building or Tier 1 Military Industrial Complex · Tier 1 Colony |
+| Homeland | Garrison Building or Tier 1 Military Industrial Complex |
+
+</details>
+
+### Areas of recruitment
+
+| Zone | Provinces |
+|---|---:|
+| [Median](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#median) | 5 |
+
+## Description
+
+The Horse archer had a very wide and varied reign. The first to terrorise all of the middle east, were the Scythians, who, at the invitation of the Assyrians wrought havoc on all they met. This, in turn aided many of the Assyrian neighbours to join forces and destroy them utterly. Then the Neo-Babylonian empire rose along with the Median one to the North. Persians (dwelling in present day S. Iran to N. Iran) took power and they, in turn, under Cyrus annihilated the Neo-Babylonian empire, allowing the Israelites to return to their native land and rebuild the Temple. A big part of Median power were the Horse Archers. Even as Persians won supremacy over the Medes, by 216 BCE Medians were coalescing into a Atropatene-Median state. Not as good as their Northern neighbours whom they called "Dahae" or "robbers" as they were civilised and sedentary, not nomad, but they could pack a punch, dressed in their gear. They are depicted in the Achaimenid stele of 6th cent. BCE at King's court where a guardsman is depicted in Median dress. This indicates that Medians, along with the Persians, were both the "Royal troopers" or part of the "Royal Agema" or "King's army" in the Macedonian terminology.
+

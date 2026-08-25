@@ -1,0 +1,75 @@
+# Thracian Sica Cavalry
+
+[← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+
+<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/thracian_sica_cavalry_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/thracian_sica_cavalry.png" alt="Thracian Sica Cavalry unit card" width="164" align="right"></a>
+
+**Class:** light · **Category:** cavalry
+
+## Stats
+
+| | | Rank in roster |
+|---|---:|---|
+| Attack | 14 | `███████···` 73% |
+| Charge bonus | 22 | `████████··` 77% |
+| Weapon | spear | |
+| Armour | 7 | `████······` 42% |
+| Defence skill | 16 | `███·······` 29% |
+| Shield | 4 | `█████·····` 48% |
+| Morale | 11 | `████······` 40% |
+| Discipline | normal | |
+| Training | untrained | |
+| Recruitment cost | 1,787 dn | `████······` 37% |
+| Upkeep per turn | 719 dn | `███████···` 69% |
+| Turns to recruit | 3 |  |
+
+
+**In battle:** Good stamina
+
+<details>
+<summary>The full attribute list, as the unit file writes it (3)</summary>
+
+`sea_faring`, `hide_forest`, `hardy`
+
+The names above are the game's own wording for these flags. A flag the mod's text never
+puts into words is left as the file writes it rather than given a meaning it never states.
+
+</details>
+
+## Who can recruit it
+
+A core roster unit for 7 factions, each able to raise it anywhere they hold the right building:
+
+[Asti](/Tarnholm/ris-wiki/wiki/factions-asti) · [Bessi](/Tarnholm/ris-wiki/wiki/factions-bessi) · [Cabyle](/Tarnholm/ris-wiki/wiki/factions-cabyle) · [Dentheletae](/Tarnholm/ris-wiki/wiki/factions-dentheletae) · [Maedi](/Tarnholm/ris-wiki/wiki/factions-maedi) · [Odrysian Kingdom](/Tarnholm/ris-wiki/wiki/factions-odrysians) · [Triballi](/Tarnholm/ris-wiki/wiki/factions-triballi)
+
+Any faction holding one of the provinces below can field it.
+
+<details>
+<summary>Exactly what a settlement must have, route by route (5)</summary>
+
+| Building | Also requires |
+|---|---|
+| Region Information Scroll | Tier 2 Military Industrial Complex · Reforms 2 · Thracian area of recruitment · Any Government \| Tier 2 Colony not built · Requires horses resource, if not available locally you can build Fine Horse Exports to supply it |
+| Indirect Rule | Tier 2 Military Industrial Complex · Thracian sica cavalry reforms · Tier 1 Colony · Requires horses resource, if not available locally you can build Fine Horse Exports to supply it |
+| Direct Rule | Tier 2 Military Industrial Complex · Thracian sica cavalry reforms · Tier 1 Colony · Requires horses resource, if not available locally you can build Fine Horse Exports to supply it |
+| Homeland | Tier 2 Military Industrial Complex · Thracian sica cavalry reforms |
+| Region Information Scroll | Tier 2 Military Industrial Complex · Thracian area of recruitment · Reforms 2 · Dependency or Indirect Rule \| Tier 1 Colony not built |
+
+</details>
+
+### Areas of recruitment
+
+| Zone | Provinces |
+|---|---:|
+| [Thracian](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#thracian) | 28 |
+
+## Description
+
+The Thracian Sica Cavalry is a reform unit for Thracian factions. They are protected by Chalcidian and Attic helmets, thureos shields, and greaves. Wearing Thracian patterned tunics, their offensive equipment consists of javelins and the iconic sicas: sharp curved swords that can easily cut off the limbs of any person on the receiving end! These men are a very effective melee unit that can stay in prolonged combat much longer than either lancers or hippakontistai.
+
+### Historical background
+
+The Thracian sica was a curved sword, slightly shorter than the romphaia. The word was probably the Roman name for curved swords and knives in general, as they also called the swords of Thracian gladiators and Celtic knives sicas (Webber, The Gods of Battle (2011), ch. The Sica – Sword or Romphaia?). Similar to the romphaia or the falx, the curve of the sica allowed it to easily cut through limbs. Valerius Maximus (III. 2. 12) says a Thracian rider in the service of the Pergamene usurper Aristonikos cut off the head of the consul Crassus with a sica in 130 BC, and according to 2 Macc. XII, 32-35, in the battle of Marissa in 163 BC, a Thracian horseman in Seleucid service cut off the arm of a Jewish rebel, probably with his sica. It was less unwieldy than a romphaia and thus allowed for better usage on horseback.
+
+The adoption of the thureos (oblong shield) must have happened before the Celtic invasion of Greece in 279 BC, as it appears in earlier sources (Webber (2011) ch. New Shields). A Thracian cavalryman on a tombstone from Abdera is armed with a thureos (Sekunda, Seleucid Army (1993), fig. 22) and Thracian cavalry continued carrying oval shields well into the time of their Roman service (tombstone of Rufus Sita, RIB 121). For clothing, the Thracian sica cavalrymen wear white tunics with black underlayers, and are additionally equipped with greaves (Plut. Aemilius 18, 5), and javelins. Their Chalcidian and Thraco-Attic helmets were widespread in Thrace at the time, as can be seen on the tomb painting of the royal necropolis in Kazanlak and in Thracian findings (Chalcidian helmet in the grave of Seuthes III: Marazov, Philomele's Tongue (2011), p. 174).
+

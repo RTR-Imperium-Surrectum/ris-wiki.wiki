@@ -1,0 +1,66 @@
+# Seleucid Hetairoi
+
+[← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+
+<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/seleucid_hetairoi_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/seleucid_hetairoi.png" alt="Seleucid Hetairoi unit card" width="164" align="right"></a>
+
+**Class:** heavy · **Category:** cavalry
+
+## Stats
+
+| | | Rank in roster |
+|---|---:|---|
+| Attack | 13 | `██████····` 64% |
+| Charge bonus | 32 | `█████████·` 94% |
+| Weapon | spear | |
+| Armour | 16 | `█████████·` 89% |
+| Defence skill | 21 | `█████·····` 54% |
+| Shield | 0 | `█·········` 0% |
+| Morale | 15 | `█████████·` 91% |
+| Discipline | normal | |
+| Training | highly_trained | |
+| Recruitment cost | 2,931 dn | `████████··` 83% |
+| Upkeep per turn | 1,180 dn | `██████████` 96% |
+| Turns to recruit | 4 |  |
+
+
+<details>
+<summary>The full attribute list, as the unit file writes it (3)</summary>
+
+`sea_faring`, `hide_forest`, `extremely_hardy`
+
+The names above are the game's own wording for these flags. A flag the mod's text never
+puts into words is left as the file writes it rather than given a meaning it never states.
+
+</details>
+
+## Who can recruit it
+
+A core roster unit for 3 factions, each able to raise it anywhere they hold the right building:
+
+[Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) · [Seleucid Rebels `seleucid_rebels`](/Tarnholm/ris-wiki/wiki/factions-non-playable) _(not playable)_ · [Seleucid Rebels `seleucid_rebels2`](/Tarnholm/ris-wiki/wiki/factions-non-playable) _(not playable)_
+
+<details>
+<summary>Exactly what a settlement must have, route by route (2)</summary>
+
+| Building | Also requires |
+|---|---|
+| Direct Rule | Tier 3 Military Industrial Complex · Tier 2 Colony · Requires horses resource, if not available locally you can build Fine Horse Exports to supply it |
+| Homeland | Tier 2 Military Industrial Complex |
+
+</details>
+
+## Description
+
+These men are the famed hetairoi, renowned across our empire and beyond, heirs to the legacy of Alexander’s Companions! Well-mounted on strong horses, and lavishly equipped with a metal cuirass, greaves, as well as (plummeted) Boiotian, Askalon, or Phrygiboiotian helmets, they face their enemy with the typical one-handed cavalry lance (xyston). The hetairoi’s tenacity upon the field and their powerful, devastating charge will cause even the most determined enemy to collapse, and if well-timed will turn a dire situation on the battlefield to your advantage. Even if caught in melee with other horsemen or infantry, these hetairoi have the stamina and fierceness to hold their ground. Only making them run too much in battle will allow fatigue to settle in their ranks, eventually causing their numbers to dwindle.
+
+### Historical background
+
+The advent of heavy cavalry was a reasonably recent development in western warfare in 270 BC. The use of heavy cavalry that delivered a shock charge with lance and edged weapons, rather than fighting as mounted skirmishers, was first perfected by King Philip II of Macedon and his son Alexander the Great. Alexander’s heavy cavalry were trained to fight at close quarters with lance and sword, and were organised into squadrons (‘ilai’) which varied in size from 180 to 225 men (Fields (2023), p. 36). After the death of Alexander the Great in 323 BC the deployment of bodies of heavy cavalry on the battlefield became a standard feature of Hellenistic warfare among the Successors as well as other Greeks.
+
+The Seleucid army depended on Greco-Macedonian settlers as source of manpower for its elite regiments. This was certainly true for the Hetairoi, one of the empire’s two standing cavalry guard regiments of 1,000 men each, the other being the Agema (Du Plessis, Seleucid Army (2022) 3.3.1). The recruits for the Hetairoi primarily originated from military colonies in Syria, Lydia and Phrygia, as mentioned by Livy (XXXVII.40.10) in his description of the Battle of Magnesia (190/189 BC BC). Both corpses of Hetairoi and Agema could accompany the Seleucid king into battle, or be brigaded together into a single unit, which was made possible by their similar equipment (Head, Armies (1982), p. 23).
+
+Hellenistic heavy cavalry were specialised in shock combat, and charged in a wedge formation with their lance. The triangular wedge formation was originally devised by the Scythians and taken up by the Thracians before being adopted by the Macedonians and Thessalians (Du Plessis (2022), pp. 87-88). A single rider formed the leading point, each successive wave containing more men. If a full squadron formed a single wedge, it would have some sixteen ranks. The wedge formation conferred two advantages; first, the narrow frontage meant that wheeling to charge direction could be done relatively quickly, as the formation just followed the leader ‘as in the flight of cranes’ (Asclepiodotus, Tactics, 7.3); secondly, the wedge made it easy to cut through enemy formations. Alexander the Great used his heavy cavalry to break the enemy battle line by charging into gaps in the wedge formation.
+
+When a squadron in line charged an enemy unit, only some of the horsemen in the front rank were likely to find a convenient gap in the enemy’s line through which they could ride. Men in the target unit moving aside in one part of the line would cause denser crowding in others, so, unless the enemy broke and scattered straight away, many riders would have to come to a halt. By contrast, when a wedge charged the lead rider needed only to find a gap for himself to ride at and the rest of the squadron would pile into it behind him. The passage of the lead horse, assisted by its rider’s weapons, widened the breach for the two or three horses immediately behind; they did the same for the next rank, and so on and so forth (Sidnell, Warhorse (2007), pp. 79-80). The limitations of heavy cavalry during the Hellenistic period should be remembered. Such cavalry required flat, open terrain to be effective. In melee, cavalry were vulnerable to being unhorsed. The type of close mounted combat that the written sources depict is entirely consistent with the riding skills that result from sitting a horse without saddle and stirrups as well as the collected style of riding recommended by Xenophon and commonly depicted in the figured evidence. All else being equal, the bareback rider will be more skilled than one using a saddle. He will have a deeper seat with a lower centre of gravity; he will of necessity develop a better sense of balance, since no security will be offered by the shape of the saddle or lateral support from stirrups; and he will have better control by virtue of the close contact between his legs and the sides of the horse (Xen. Horse. 7).
+

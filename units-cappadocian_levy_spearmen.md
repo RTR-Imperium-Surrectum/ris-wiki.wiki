@@ -1,0 +1,69 @@
+# Cappadocian Levy Spearmen
+
+[← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+
+<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/cappadocian_levy_spearmen_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/cappadocian_levy_spearmen.png" alt="Cappadocian Levy Spearmen unit card" width="164" align="right"></a>
+
+**Class:** spearmen · **Category:** infantry
+
+## Stats
+
+| | | Rank in roster |
+|---|---:|---|
+| Attack | 5 | `█·········` 0% |
+| Charge bonus | 3 | `██········` 16% |
+| Weapon | spear | |
+| Armour | 2 | `█·········` 13% |
+| Defence skill | 22 | `██████····` 60% |
+| Shield | 2 | `███·······` 26% |
+| Morale | 7 | `█·········` 12% |
+| Discipline | impetuous | |
+| Training | untrained | |
+| Recruitment cost | 1,482 dn | `██········` 15% |
+| Upkeep per turn | 542 dn | `██········` 24% |
+| Turns to recruit | 2 |  |
+
+
+**In battle:** Very good stamina
+
+<details>
+<summary>The full attribute list, as the unit file writes it (3)</summary>
+
+`sea_faring`, `hide_forest`, `very_hardy`
+
+The names above are the game's own wording for these flags. A flag the mod's text never
+puts into words is left as the file writes it rather than given a meaning it never states.
+
+</details>
+
+## Who can recruit it
+
+A core roster unit for one faction, which can raise it anywhere it holds the right building:
+
+[Cappadocia](/Tarnholm/ris-wiki/wiki/factions-cappadocia)
+
+Any faction holding one of the provinces below can field it.
+
+<details>
+<summary>Exactly what a settlement must have, route by route (7)</summary>
+
+| Building | Also requires |
+|---|---|
+| Region Information Scroll | Garrison Building or Tier 1 Military Industrial Complex · Cappadocian area of recruitment · Any Government \| Tier 2 Colony not built |
+| Indirect Rule | Garrison Building or Tier 1 Military Industrial Complex · Tier 1 Colony |
+| Indirect Rule | Garrison Building or Tier 1 Military Industrial Complex · not Greek area of recruitment · Tier 1 Colony |
+| Direct Rule | Garrison Building or Tier 1 Military Industrial Complex · Tier 1 Colony |
+| Direct Rule | Garrison Building or Tier 1 Military Industrial Complex · not Greek area of recruitment · Tier 1 Colony |
+| Homeland | Garrison Building or Tier 1 Military Industrial Complex |
+| Homeland | Garrison Building or Tier 1 Military Industrial Complex · not Greek area of recruitment |
+
+</details>
+
+### Areas of recruitment
+
+| Zone | Provinces |
+|---|---:|
+| [Cappadocian](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#cappadocian) | 19 |
+
+> This unit has no written description in the mod yet.
+

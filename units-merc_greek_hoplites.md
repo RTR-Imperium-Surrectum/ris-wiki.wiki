@@ -1,0 +1,71 @@
+# Mercenary Hoplites
+
+[← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+
+<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_greek_hoplites_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_greek_hoplites.png" alt="Mercenary Hoplites unit card" width="164" align="right"></a>
+
+> **Mercenary.** Hired from a regional pool, not recruited from a building. The mod already names it as one.
+
+**Class:** spearmen · **Category:** infantry
+
+## Stats
+
+| | | Rank in roster |
+|---|---:|---|
+| Attack | 9 | `█·········` 14% |
+| Charge bonus | 13 | `█████·····` 53% |
+| Weapon | spear | |
+| Armour | 10 | `██████····` 55% |
+| Defence skill | 26 | `████████··` 78% |
+| Shield | 5 | `██████····` 57% |
+| Morale | 10 | `███·······` 30% |
+| Discipline | low | |
+| Training | highly_trained | |
+| Recruitment cost | 2,410 dn | `███████···` 67% |
+| Upkeep per turn | 588 dn | `████······` 38% |
+| Turns to recruit | 2 |  |
+
+
+**In battle:** Can sap · Very good stamina
+
+<details>
+<summary>The full attribute list, as the unit file writes it (5)</summary>
+
+`sea_faring`, `hide_forest`, `can_sap`, `mercenary_unit`, `very_hardy`
+
+The names above are the game's own wording for these flags. A flag the mod's text never
+puts into words is left as the file writes it rather than given a meaning it never states.
+
+</details>
+
+## Where to hire it
+
+Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
+offered by **11 pools** covering **215 regions**, at **3,090–3,461 dn** to hire and **0–1 experience**.
+
+At least one of those pools sells to **any faction** that has an army in range — no faction restriction.
+
+Some pools additionally restrict it to [Asti](/Tarnholm/ris-wiki/wiki/factions-asti) · [Cabyle](/Tarnholm/ris-wiki/wiki/factions-cabyle) · [Odrysian Kingdom](/Tarnholm/ris-wiki/wiki/factions-odrysians) · [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) · [Seleucid Rebels `seleucid_rebels`](/Tarnholm/ris-wiki/wiki/factions-non-playable) _(not playable)_ · [Seleucid Rebels `seleucid_rebels2`](/Tarnholm/ris-wiki/wiki/factions-non-playable) _(not playable)_ · [Sparta](/Tarnholm/ris-wiki/wiki/factions-sparta).
+
+<details>
+<summary>The 215 regions where this unit appears in a mercenary pool</summary>
+
+[Abilene](/Tarnholm/ris-wiki/wiki/regions-Abilene) · [Achaia](/Tarnholm/ris-wiki/wiki/regions-Achaia) · [Achaia Phthiotis](/Tarnholm/ris-wiki/wiki/regions-Achaia_Phthiotis) · [Acheloos](/Tarnholm/ris-wiki/wiki/regions-Acheloos) · [Adramyttenos Kolpos](/Tarnholm/ris-wiki/wiki/regions-Adramyttenos_Kolpos) · [Aigyssia](/Tarnholm/ris-wiki/wiki/regions-Aigyssia) · [Aipeia](/Tarnholm/ris-wiki/wiki/regions-Aipeia) · [Aitolia](/Tarnholm/ris-wiki/wiki/regions-Aitolia) · [Akarnania](/Tarnholm/ris-wiki/wiki/regions-Akarnania) · [Akragas](/Tarnholm/ris-wiki/wiki/regions-Akragas) · [Akrokeraunia](/Tarnholm/ris-wiki/wiki/regions-Akrokeraunia) · [Akte](/Tarnholm/ris-wiki/wiki/regions-Akte) · [Amathousia](/Tarnholm/ris-wiki/wiki/regions-Amathousia) · [Ambrakikos Kolpos](/Tarnholm/ris-wiki/wiki/regions-Ambrakikos_Kolpos) · [Amphaxitis](/Tarnholm/ris-wiki/wiki/regions-Amphaxitis) · [Amphilochia](/Tarnholm/ris-wiki/wiki/regions-Amphilochia) · [Anatolike Achaia](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Achaia) · [Anatolike Chalybonitis](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Chalybonitis) · [Anatolike Kyklades](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Kyklades) · [Anatolike Sikelia](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Sikelia) · [Ano Chaonia](/Tarnholm/ris-wiki/wiki/regions-Ano_Chaonia) · [Ano Troias](/Tarnholm/ris-wiki/wiki/regions-Ano_Troias) · [Antheia](/Tarnholm/ris-wiki/wiki/regions-Antheia) · [Apteraia](/Tarnholm/ris-wiki/wiki/regions-Apteraia) · [Ardiaia](/Tarnholm/ris-wiki/wiki/regions-Ardiaia) · [Argolis](/Tarnholm/ris-wiki/wiki/regions-Argolis) · [Arik](/Tarnholm/ris-wiki/wiki/regions-Arik) · [Arinna](/Tarnholm/ris-wiki/wiki/regions-Arinna) · [Arkadia](/Tarnholm/ris-wiki/wiki/regions-Arkadia) · [Arktonnesos](/Tarnholm/ris-wiki/wiki/regions-Arktonnesos) · [Athamania](/Tarnholm/ris-wiki/wiki/regions-Athamania) · [Atintania](/Tarnholm/ris-wiki/wiki/regions-Atintania) · [Attike](/Tarnholm/ris-wiki/wiki/regions-Attike) · [Auranitis](/Tarnholm/ris-wiki/wiki/regions-Auranitis) · [Bambyke](/Tarnholm/ris-wiki/wiki/regions-Bambyke) · [Basilike Dassaretia](/Tarnholm/ris-wiki/wiki/regions-Basilike_Dassaretia) · [Bisaltia-Krestonia](/Tarnholm/ris-wiki/wiki/regions-Bisaltia-Krestonia) · [Bithynia](/Tarnholm/ris-wiki/wiki/regions-Bithynia) · [Boiotia](/Tarnholm/ris-wiki/wiki/regions-Boiotia) · [Boreia Labeataia](/Tarnholm/ris-wiki/wiki/regions-Boreios_Labeataia)
+
+_…and 175 more._
+
+</details>
+
+> The **Recruitment cost** in the stats table above is the EDU figure the engine uses for
+> building-recruited units. What you actually pay for this unit is the pool price above.
+
+## Description
+
+Greek Hoplites had been a standard feature of warfare since the 7th Century BC, and their weapons remained essentially unchanged. Their principal weapon was the thrusting spear (dory), eight to nine feet long, with an ash or cornel wood shaft, iron head, and an iron or bronze butt-spike. The centre of the shaft was bound with cord for a secure grip. The spear was usually used in an overarm thrust, but it could also be thrust underarm or even thrown. The secondary weapon of the hoplite was the sword, which was about 60 cm long. The "Argive" shield (called Aspis) was large: 80 cm - 1 meter in diameter, convex, made of wood covered with a thin bronze sheet, and was carried with two handles, a bronze porpax in the centre through which the forearm passes, and a cord at the rim. Hoplites commonly wore greaves, clipped around the legs by their own elasticity, and bronze helmets with cheekpieces and horsehair crests. Over the chiton, the Hellenistic Period hoplite had a non-metallic corselet, the Linothorax. The heavier and more expensive iron cuirass had disappeared since the 5th Century BC, as hoplites sought to be swifter on the battlefield (Dahm, Leuctra 2021, 42). The Linothorakes were wrapped around the body and split below the waist into strips called pteryges (feathers) for ease of movement. As hoplites were required to equip themselves, this cheaper armour had grown popular: a Linothorax could easily be made out of old clothes and thus cost only a fraction of a metal cuirass. The trend was likely pioneered by Alexander’s Hypaspists, who fought in Hoplite equipment with Linothorakes (Heckel, Conquests 2012, 26).
+
+### Historical background
+
+While the Hoplite was not only a soldier, but also a citizen with pride and influence, many Greek Hoplites also found fame and wealth abroad, serving as mercenaries. This was especially true for the inhabitants of less densely populated areas or those with a greater population, yet few city states. Finally, mercenary Hoplites could simply hail from war-torn regions dominated by political instability. Hoplite mercenaries are first recorded during the opening stages of the Peloponnesian War: Thucydides reports that Corinth sent 1,600 men, apparently recruited mainly from Achaia and Arcadia, to aid Potidaia on the Chalkidike against the Athenians in 432 BC (Thuk. I, 60, 1-3).
+
+In 404 BC, the Achaemenid usurper Kyros the Younger (423-401 BC) recruited the famous "Ten Thousand" in his unsuccessful bid to win the Persian throne (Diod. XIV, 9, 1-34, 3). Thereafter, large numbers of Greek hoplites were employed by various Great Kings as well as Sikeliote tyrants, especially Dionysios I of Syracuse (r. 405-367 BC) (Diod. XIV, 7, 5-8; 41, 4-96, 4). The Carthaginians, in turn, also became large-scale employers of Greek mercenaries; it is likely that Carthage first began minting coins on Sicily in c. 410 BC so as to pay its Greek mercenaries (Markowitz, Coinage of Carthage, Coinweek 2014). In addition, the wars in mainland Greece itself increasingly required mercenaries. Both Alexander the Great and his adversary, Dareios III (r. 336-330 BC), relied on Greek mercenary Hoplites, as did the warring Diadochi that inherited Alexander's dominions after his death in 323 BC. Trundle (Mercenaries 2004) provides countless examples for all three cases. The employment of Greek mercenaries was driven by an ever-growing demand overseas and paid Hoplite soldiers continued to appear throughout the Hellenistic period.
+

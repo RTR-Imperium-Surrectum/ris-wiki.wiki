@@ -1,0 +1,69 @@
+# Achaian Thorakitai
+
+[← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+
+<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/achaian_thorakitai_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/achaian_thorakitai.png" alt="Achaian Thorakitai unit card" width="164" align="right"></a>
+
+**Class:** heavy · **Category:** infantry
+
+## Stats
+
+| | | Rank in roster |
+|---|---:|---|
+| Attack | 14 | `███████···` 73% |
+| Charge bonus | 12 | `████······` 43% |
+| Weapon | spear | |
+| Armour | 12 | `███████···` 71% |
+| Defence skill | 26 | `████████··` 78% |
+| Shield | 5 | `██████····` 57% |
+| Morale | 12 | `██████····` 58% |
+| Discipline | normal | |
+| Training | highly_trained | |
+| Recruitment cost | 1,970 dn | `█████·····` 48% |
+| Upkeep per turn | 721 dn | `███████···` 69% |
+| Turns to recruit | 3 |  |
+
+
+**In battle:** Can sap · Very good stamina
+
+<details>
+<summary>The full attribute list, as the unit file writes it (4)</summary>
+
+`sea_faring`, `hide_forest`, `can_sap`, `very_hardy`
+
+The names above are the game's own wording for these flags. A flag the mod's text never
+puts into words is left as the file writes it rather than given a meaning it never states.
+
+</details>
+
+## Who can recruit it
+
+A core roster unit for one faction, which can raise it anywhere it holds the right building:
+
+[Achaean League](/Tarnholm/ris-wiki/wiki/factions-achaea)
+
+Any faction holding one of the provinces below can field it.
+
+<details>
+<summary>Exactly what a settlement must have, route by route (5)</summary>
+
+| Building | Also requires |
+|---|---|
+| Region Information Scroll | Tier 2 Military Industrial Complex · Reforms · Achaian area of recruitment · Any Government \| Tier 2 Colony not built |
+| Indirect Rule | Tier 2 Military Industrial Complex · Achaea reforms 1 · Tier 1 Colony |
+| Direct Rule | Tier 2 Military Industrial Complex · Achaea reforms 1 · Tier 1 Colony |
+| Homeland | Tier 2 Military Industrial Complex · Achaea reforms 1 |
+| Region Information Scroll | Tier 2 Military Industrial Complex · Reforms · Achaian area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built |
+
+</details>
+
+### Areas of recruitment
+
+| Zone | Provinces |
+|---|---:|
+| [Achaian](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#achaian) | 3 |
+
+## Description
+
+The Achaian Thorakitai are a flexible, heavier version of the Thureophoroi, made up of foreign mercenaries. Carrying a Thureos shield and javelins like the Thureophoroi, as well as swords for melee, this unit represents a powerful main line infantry force. The Thorakitai are protected by a combination of chainmail and reinforced linothorax armour.
+

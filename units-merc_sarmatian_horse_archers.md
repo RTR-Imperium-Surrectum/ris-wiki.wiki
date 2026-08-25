@@ -1,0 +1,64 @@
+# Mercenary Sarmatian Horse Archers
+
+[← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+
+<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_sarmatian_horse_archers_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_sarmatian_horse_archers.png" alt="Mercenary Sarmatian Horse Archers unit card" width="164" align="right"></a>
+
+> **Mercenary.** Hired from a regional pool, not recruited from a building. The mod already names it as one.
+
+**Class:** missile · **Category:** cavalry · **Men per unit:** 32
+
+## Stats
+
+| | | Rank in roster |
+|---|---:|---|
+| Attack | 10 | `███·······` 27% |
+| Charge bonus | 15 | `██████····` 64% |
+| Weapon | none | |
+| Armour | 3 | `██········` 22% |
+| Defence skill | 13 | `█·········` 14% |
+| Shield | 0 | `█·········` 0% |
+| Morale | 9 | `███·······` 28% |
+| Discipline | impetuous | |
+| Training | trained | |
+| Men per unit | 32 | `██········` 18% |
+| Recruitment cost | 2,620 dn | `████████··` 75% |
+| Upkeep per turn | 703 dn | `███████···` 66% |
+| Turns to recruit | 2 |  |
+
+
+**In battle:** Can form Cantabrian circle · Very good stamina
+
+<details>
+<summary>The full attribute list, as the unit file writes it (5)</summary>
+
+`sea_faring`, `hide_forest`, `cantabrian_circle`, `mercenary_unit`, `very_hardy`
+
+The names above are the game's own wording for these flags. A flag the mod's text never
+puts into words is left as the file writes it rather than given a meaning it never states.
+
+</details>
+
+## Where to hire it
+
+Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
+offered by **2 pools** covering **15 regions**, at **4,372–4,885 dn** to hire and **1–2 experience**.
+
+At least one of those pools sells to **any faction** that has an army in range — no faction restriction.
+
+Some pools additionally restrict it to [Bosporans](/Tarnholm/ris-wiki/wiki/factions-bosporan).
+
+<details>
+<summary>The 15 regions where this unit appears in a mercenary pool</summary>
+
+[Anatolike Skythia](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Skythia) · [Ano Aorsia](/Tarnholm/ris-wiki/wiki/regions-Ano_Aorsia) · [Aorsia](/Tarnholm/ris-wiki/wiki/regions-Aorsia) · [Basilike Sauromataia](/Tarnholm/ris-wiki/wiki/regions-Basilike_Sauromataia) · [Iaxamataia](/Tarnholm/ris-wiki/wiki/regions-Iaxamataia) · [Iazygia](/Tarnholm/ris-wiki/wiki/regions-Iazygia) · [Isondaia-Olondaia](/Tarnholm/ris-wiki/wiki/regions-Isondaia-Olondaia) · [Kimmerikos Bosporos](/Tarnholm/ris-wiki/wiki/regions-Kimmerikos_Bosporos) · [Oudia-Orgasia](/Tarnholm/ris-wiki/wiki/regions-Oudia-Orgasia) · [Pandaia](/Tarnholm/ris-wiki/wiki/regions-Pandaia) · [Perierbidia](/Tarnholm/ris-wiki/wiki/regions-Perierbidia) · [Rhoxolania](/Tarnholm/ris-wiki/wiki/regions-Rhoxolania) · [Sauromataia](/Tarnholm/ris-wiki/wiki/regions-Sauromataia) · [Sirakene](/Tarnholm/ris-wiki/wiki/regions-Sirakene) · [Thyssagetaia-Iyrkaia](/Tarnholm/ris-wiki/wiki/regions-Thyssagetaia-Iyrkaia)
+
+</details>
+
+> The **Recruitment cost** in the stats table above is the EDU figure the engine uses for
+> building-recruited units. What you actually pay for this unit is the pool price above.
+
+## Description
+
+Sarmatians are superb horse archers, well able to inflict losses as they harass enemies.
+

@@ -1,0 +1,69 @@
+# Rhodian Epibatai
+
+[← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+
+<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/rhodian_epibates_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/rhodian_epibates.png" alt="Rhodian Epibatai unit card" width="164" align="right"></a>
+
+**Class:** light · **Category:** infantry
+
+## Stats
+
+| | | Rank in roster |
+|---|---:|---|
+| Attack | 11 | `████······` 44% |
+| Charge bonus | 11 | `████······` 39% |
+| Weapon | spear | |
+| Armour | 9 | `█████·····` 50% |
+| Defence skill | 23 | `███████···` 67% |
+| Shield | 5 | `██████····` 57% |
+| Morale | 12 | `██████····` 58% |
+| Discipline | normal | |
+| Training | highly_trained | |
+| Recruitment cost | 1,874 dn | `████······` 43% |
+| Upkeep per turn | 686 dn | `██████····` 63% |
+| Turns to recruit | 3 |  |
+
+
+**In battle:** Can sap · Very good stamina
+
+<details>
+<summary>The full attribute list, as the unit file writes it (4)</summary>
+
+`sea_faring`, `hide_forest`, `can_sap`, `very_hardy`
+
+The names above are the game's own wording for these flags. A flag the mod's text never
+puts into words is left as the file writes it rather than given a meaning it never states.
+
+</details>
+
+## Who can recruit it
+
+A core roster unit for one faction, which can raise it anywhere it holds the right building:
+
+[Rhodes](/Tarnholm/ris-wiki/wiki/factions-rhodes)
+
+Any faction holding one of the provinces below can field it.
+
+<details>
+<summary>Exactly what a settlement must have, route by route (5)</summary>
+
+| Building | Also requires |
+|---|---|
+| Region Information Scroll | Trade Port · Rhodian area of recruitment · Any Government \| Tier 2 Colony not built |
+| Indirect Rule | Trade Port · Tier 1 Colony |
+| Direct Rule | Trade Port · Tier 1 Colony |
+| Homeland | Trade Port |
+| Region Information Scroll | Trade Port · Rhodian area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built |
+
+</details>
+
+### Areas of recruitment
+
+| Zone | Provinces |
+|---|---:|
+| [Rhodian](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#rhodian) | 2 |
+
+## Description
+
+Rhodes was one of the major and most successful naval powers of the Hellenistic period. Despite the small size of the island and its population, the Rhodians became an influential player in 'world' politics from the end of the 4th century on. The reasons were manifold, but the base of its power lay in the synoicism of is three poleis Ialysos, Kamiros and Lindos into a single city-state, also named Rhodos (Ῥόδος) in 408/407 BC ((Diod. XIII, 75, 1), probably as a measure to strengthen the island's defenses against a possible Athenian invasion. The layout of the city followed the grid plan devised by Hippodamos of Miletos, which would later be used for hundreds of cities in North America. A large artificial harbour strengthened the impression of a wealthy and powerful polis (Strab. XIV, 2, 5).
+

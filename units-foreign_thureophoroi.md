@@ -1,0 +1,69 @@
+# Foreign Thureophoroi
+
+[← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+
+<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/foreign_thureophoroi_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/foreign_thureophoroi.png" alt="Foreign Thureophoroi unit card" width="164" align="right"></a>
+
+**Class:** spearmen · **Category:** infantry
+
+## Stats
+
+| | | Rank in roster |
+|---|---:|---|
+| Attack | 10 | `███·······` 27% |
+| Charge bonus | 7 | `███·······` 29% |
+| Weapon | spear | |
+| Armour | 3 | `██········` 22% |
+| Defence skill | 29 | `█████████·` 91% |
+| Shield | 5 | `██████····` 57% |
+| Morale | 11 | `████······` 40% |
+| Discipline | normal | |
+| Training | trained | |
+| Recruitment cost | 1,658 dn | `███·······` 29% |
+| Upkeep per turn | 607 dn | `████······` 44% |
+| Turns to recruit | 2 |  |
+
+
+**In battle:** Can sap · Very good stamina
+
+<details>
+<summary>The full attribute list, as the unit file writes it (4)</summary>
+
+`sea_faring`, `hide_forest`, `can_sap`, `very_hardy`
+
+The names above are the game's own wording for these flags. A flag the mod's text never
+puts into words is left as the file writes it rather than given a meaning it never states.
+
+</details>
+
+## Who can recruit it
+
+A core roster unit for one faction, which can raise it anywhere it holds the right building:
+
+[Achaean League](/Tarnholm/ris-wiki/wiki/factions-achaea)
+
+<details>
+<summary>Exactly what a settlement must have, route by route (3)</summary>
+
+| Building | Also requires |
+|---|---|
+| Indirect Rule | Garrison Building or Tier 1 Military Industrial Complex · not Achaea reforms 2 · Tier 1 Colony |
+| Direct Rule | Garrison Building or Tier 1 Military Industrial Complex · not Achaea reforms 2 · Tier 1 Colony |
+| Homeland | Garrison Building or Tier 1 Military Industrial Complex · not Achaea reforms 2 |
+
+</details>
+
+## Description
+
+These light Thureophoroi are better protected than the average unit of skirmishers. Armed with a Thureos shield, a thrusting spear, and javelins; as well as wearing military boots and Linothorakes (though not everyone could afford them), these skirmishers can also hold their own in melee. As the main troops of the Achaian federal army in the middle of the 3rd century BC, they fulfil an important role on the battlefield, but need to be backed up by the Hoplites of the League’s Poleis to withstand stronger enemy attacks. On their shields, a goat stands above the letters Alpha and Chi. While the letters are simply an abbreviation of Achaia, the goat may be an allusion to a myth according to which Zeus was fed by the goat Amaltheia as a baby (Hes. Theog. 484), since Zeus Homarios was the chief deity of the Achaian League.
+
+### Historical background
+
+Before the Hellenistic period, the Achaian League had never been a major player in Greek politics. It was dissolved at the end of the 4th century BC and only refounded in 281/280 BC, when the western Achaian poleis Tritaia, Dyme, Pharai and Patrai (which took the leading position) set up a new confederation Polyb. II, 41). In the 270s, they managed to either convince or force the pro-Macedonian tyrants of Aigion, Bura, Karyneia, Lention, Aigeira and Pellene to abdicate. In supporting Pyrrhos of Epeiros and subsequently joining Athens, Sparta and the Ptolemaic Empire in the Chremonidean War (267-261 BC) against Antigonid Macedon, they soon became a bigger player on the international stage than they had ever been before.
+
+This new situation resulted in an increased need for soldiers. Probably in the 270s BC, the Achaian League was among the first Greek states to adopt the Thureos shield. Inspired by the Gauls who had invaded Hellas in 280/279 BC and aware of similar shields used by some of the Thracian and Illyrian tribes who had supplied mercenaries to Hellenic armies for generations, many Greek realised that the large Thureos shield provided good protection and could be used both in melee and while skirmishing. Pausanias (VIII, 50, 1) remarks that the Achaian Thureoi also resembled the Persian γέρρον shields, oval wicker shields covered with hide, and thus they may even have been used by single soldiers at least at a much earlier date than the 270s BC.
+
+Though the koinon of the Achaians was already expanding at this stage, this happened mainly through diplomacy and political bargaining. Therefore the main use of the federal troops was in border defence and small scale operations. Even during the (267-261 BC), when the Achaians supported Athens and Sparta in their attempt to break Antigonid control over Greece, we hear nothing of Achaian troops in the field battles, and the defeat of the Ptolemaic-backed alliance seems to have had no major effects on the Achaian League, in difference to Athens and Sparta. While it is certainly possible and even likely that they sent some troops to support the armies of their allies in the field battles and sieges against the Macedonians, the federal army was probably not big enough at this point to make a huge difference. Its existing Hoplites may still have been attached to their individual city states rather than the Achaian army at this point. In fact, the Thureophoroi were almost exclusively mercenaries, a standing force at the disposal of the League’s strategoi, as is attested by the later decree of 217 BC (Polyb. V, 91, 6). While Polybios speaks of 8,000 men at this point, the need for the decree means that their number must have been considerably smaller from the 270s to 217 BC. Such a small force could hardly be used for large scale operations in the field.
+
+This would explain why the Achaians used smaller Thureoi than other Greek states, which only covered part of the body (Plut. Philopoimen 9, 1). While Thureophoroi could be used both instead of Hoplites as line infantry and instead of Peltasts as skirmishers, the Achaian Thureophoroi seem to have been deployed mainly in the latter role (Sekunda, Military Forces 2007, p. 341). The smaller and lighter shields afforded them greater speed and mobility, but were an obvious disadvantage in melee.
+

@@ -1,0 +1,79 @@
+# Cappadocian Thureophoroi
+
+[← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+
+<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/cappadocian_thureophoroi_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/cappadocian_thureophoroi.png" alt="Cappadocian Thureophoroi unit card" width="164" align="right"></a>
+
+**Class:** light · **Category:** infantry
+
+## Stats
+
+| | | Rank in roster |
+|---|---:|---|
+| Attack | 14 | `███████···` 73% |
+| Charge bonus | 11 | `████······` 39% |
+| Weapon | spear | |
+| Armour | 8 | `█████·····` 47% |
+| Defence skill | 20 | `█████·····` 49% |
+| Shield | 5 | `██████····` 57% |
+| Morale | 12 | `██████····` 58% |
+| Discipline | normal | |
+| Training | highly_trained | |
+| Recruitment cost | 1,807 dn | `████······` 38% |
+| Upkeep per turn | 661 dn | `██████····` 57% |
+| Turns to recruit | 3 |  |
+
+
+**In battle:** Can sap · Very good stamina
+
+<details>
+<summary>The full attribute list, as the unit file writes it (4)</summary>
+
+`sea_faring`, `hide_forest`, `can_sap`, `very_hardy`
+
+The names above are the game's own wording for these flags. A flag the mod's text never
+puts into words is left as the file writes it rather than given a meaning it never states.
+
+</details>
+
+## Who can recruit it
+
+A core roster unit for one faction, which can raise it anywhere it holds the right building:
+
+[Cappadocia](/Tarnholm/ris-wiki/wiki/factions-cappadocia)
+
+Any faction holding one of the provinces below can field it.
+
+<details>
+<summary>Exactly what a settlement must have, route by route (5)</summary>
+
+| Building | Also requires |
+|---|---|
+| Region Information Scroll | Tier 2 Military Industrial Complex · Reforms · Cappadocian area of recruitment · Any Government \| Tier 2 Colony not built |
+| Indirect Rule | Tier 2 Military Industrial Complex · Cappadocia reforms 1 · Tier 1 Colony |
+| Direct Rule | Tier 2 Military Industrial Complex · Cappadocia reforms 1 · Tier 1 Colony |
+| Homeland | Tier 2 Military Industrial Complex · Cappadocia reforms 1 |
+| Region Information Scroll | Tier 2 Military Industrial Complex · Reforms · Cappadocian area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built |
+
+</details>
+
+### Areas of recruitment
+
+| Zone | Provinces |
+|---|---:|
+| [Cappadocian](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#cappadocian) | 19 |
+
+## Description
+
+With their strong shields and sharp swords, the Cappadocian Thureophoroi are here to stay. While not being the most experienced soldiers, they are equipped in the Galatian style, using a mix of Celtic and Phrygian helmets, as well as fashionable trousers that make every Greek in the area look away. Most of these men even wear a linothorax to keep them alive a bit longer! Should war come to Cappadocia, they can be used as flexible infantry, good for skirmishes and ambushes, capable of using the region's rugged terrain to their advantage. If needed, they can also form a tighter formation and serve in the main battle line. Their principal weapon is the javelin, and these men head into battle carrying a bundle of these, but they also expect to draw their swords for the reminder of the fight. These Cappadocian Thureophoroi carry the oval thureos, modelled after the standard Celtic shield, which they encountered during the Galatian invasion of Greece and Asia Minor in 280-275 BC.
+
+### Historical background
+
+At the centre of the scholarly debate on Thureophoroi has always been the question if they evolved from Peltasts or Hoplites. While authors like Gabriele Esposito (Armies (2019), repeated mentions), Duncan Head (Armies (1982), p. 113), or Simon Elliot (Greeks at War (2021), p. 21) interpret them as light skirmishers who used their pace and agility to their advantage, others like Richard Taylor (Hoplite Phalanx (2021), p. 472) Edward Anson (Land Warfare (2021), p. 51), or Myke Cole (The Bronze Lie (2021), p. 351) assume that they replaced the traditional Hoplite and offered more flexibility as the main heavy infantry of Greek armies. The question cannot ultimately be resolved, but Serrati (World at War (2017), p. 186) is right in pointing at their double function: since Thureophoroi were able to fight both as mobile spearmen who defended the flanks of the phalanx and as skirmishers who could support quick attacks, they were an extremely valuable asset on the battlefield.
+
+Though capable of fighting in hand-to-hand combat, based on what little we know about their performance in battle, the Cappadocians seemed unable to stand up for long against a pike-phalanx. This was proven right when the Macedonian general Perdiccas (322 BC)  defeated, in a single campaigning season, the Achaemenid satrap of Cappadocia Ariarathes I and his large army (30,000 infantry, 15,000 cavalry) in two decisive pitched battles, capturing more than 5,000 soldiers and killing 4,000 others, allowing his supporter Eumenes to claim Ariarathes’ satrapy (Anson, Alexander's Heirs: The Age of the Successors [2014]). Perdiccas then took Ariarathes captive, tortured and killed him, and apparently impaled most of his family. Heckel (Alexander's Marshals: A Study of the Makedonian Aristocracy and the Politics of Military Leadership (2016), p. 173) notes the cruel nature of this treatment. Perdiccas likely wanted no more trouble in Cappadocia, but evidently Ariarathes I's family line survived. The gods did their poetic justice, and Perdiccas was later murdered by his officers. Thus, Cappadocia eventually fell into the dynastic orbit of the Seleucids, although the Ariarathid dynasty continues to rule and Persian religious practices persist in the region.
+
+This unit is based on Liv. XXXVII, 40, 9, account of the Battle of Magnesia in 190 BC. The Roman historian Livy has the following to say about their forces: "ab laevo cornu phalangitis adiuncti erant Gallograeci pedites mille et quingenti et similiter his armati duo milia Cappadocum (…)” – "Next to the left flank of the phalanx, stood one thousand five hundred Gallograecian footmen, and two thousand Cappadocians, wearing the same kind of armour".
+
+These Cappadocians were sent by the king Ariarathes IV (220-c.162), the son of the Cappadocian king Ariarathes III and his Macedonian wife Stratonice. He was a child at his accession and reigned for about 57 years. He married his cousin Antiochis, the daughter of Antiochus III the Great, king of Syria, and Laodice III, and, in consequence of this alliance, assisted Antiochus in his war against the Romans. After the defeat of Antiochus by the Romans in 190 BC, Ariarathes sued for peace in 188 BC, which he obtained on favourable terms, as his daughter, Stratonice, was betrothed to Eumenes II, king of Pergamum, whom she later married, around this time, and became an ally of the Romans. Ariarathes IV , half-Macedonian by blood, put the title "king" on his coins, and attached to his name the cognomen Philopator. He also introduced the device of Athena holding Nike, which became the standard reverse type of the Ariarathid coinage. His son Ariarathes V (c.162-130), with the cognomen Eusebes, was an ardent philhellene, and no longer wears the tiara on any of his coins. In his youth, he studied in Athens, where he became friends with the future Attalus III, the last king of Pergamum. He in his turn married a Seleucid princess, his cousin Nysa, daughter of Antiochus III; and he refounded Mazaka and Tyana as Greek poleis (Boyce and Grenet, A History of Zoroastrianism: Zoroastrianism Under Macedonian and Roman Rule (1991), pp. 267-268).
+

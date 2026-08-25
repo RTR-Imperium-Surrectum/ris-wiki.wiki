@@ -1,0 +1,65 @@
+# Ambacti
+
+[← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+
+<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/arvernian_ambacti_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/arvernian_ambacti.png" alt="Ambacti unit card" width="164" align="right"></a>
+
+**Class:** heavy · **Category:** infantry · **Men per unit:** 40
+
+## Stats
+
+| | | Rank in roster |
+|---|---:|---|
+| Attack | 15 | `████████··` 84% |
+| Charge bonus | 24 | `████████··` 80% |
+| Weapon | spear | |
+| Armour | 14 | `████████··` 81% |
+| Defence skill | 27 | `█████████·` 85% |
+| Shield | 5 | `██████····` 57% |
+| Morale | 14 | `████████··` 80% |
+| Discipline | normal | |
+| Training | untrained | |
+| Men per unit | 40 | `████······` 36% |
+| Recruitment cost | 2,426 dn | `███████···` 68% |
+| Upkeep per turn | 888 dn | `█████████·` 85% |
+| Turns to recruit | 4 |  |
+
+
+**In battle:** Can sap · Very good stamina
+
+<details>
+<summary>The full attribute list, as the unit file writes it (4)</summary>
+
+`sea_faring`, `hide_forest`, `can_sap`, `very_hardy`
+
+The names above are the game's own wording for these flags. A flag the mod's text never
+puts into words is left as the file writes it rather than given a meaning it never states.
+
+</details>
+
+## Who can recruit it
+
+A core roster unit for 39 factions, each able to raise it anywhere they hold the right building:
+
+[Aedui](/Tarnholm/ris-wiki/wiki/factions-aedui) · [Allobroges](/Tarnholm/ris-wiki/wiki/factions-allobroges) · [Ambrones](/Tarnholm/ris-wiki/wiki/factions-ambrones) · [Anartes](/Tarnholm/ris-wiki/wiki/factions-anartes) · [Apuani](/Tarnholm/ris-wiki/wiki/factions-apuani) · [Arverni](/Tarnholm/ris-wiki/wiki/factions-arverni) · [Aulerci](/Tarnholm/ris-wiki/wiki/factions-aulerci) · [Bituriges](/Tarnholm/ris-wiki/wiki/factions-bituriges) · [Boii](/Tarnholm/ris-wiki/wiki/factions-boii) · [Breuni](/Tarnholm/ris-wiki/wiki/factions-breuni) · [Cadurci](/Tarnholm/ris-wiki/wiki/factions-cadurci) · [Cenomani](/Tarnholm/ris-wiki/wiki/factions-cenomani) · [Cisalpine Boii](/Tarnholm/ris-wiki/wiki/factions-cisalpine_boii) · [Corsi](/Tarnholm/ris-wiki/wiki/factions-corsi) · [Eburones](/Tarnholm/ris-wiki/wiki/factions-eburones) · [Eravisci](/Tarnholm/ris-wiki/wiki/factions-eravisci) · [Frisii](/Tarnholm/ris-wiki/wiki/factions-frisii) · [Helvetii](/Tarnholm/ris-wiki/wiki/factions-helvetii) · [Ingauni](/Tarnholm/ris-wiki/wiki/factions-ingauni) · [Insubres](/Tarnholm/ris-wiki/wiki/factions-insubres) · [Nervii](/Tarnholm/ris-wiki/wiki/factions-nervii) · [Norici](/Tarnholm/ris-wiki/wiki/factions-norici) · [Osismii](/Tarnholm/ris-wiki/wiki/factions-osismii) · [Salassi](/Tarnholm/ris-wiki/wiki/factions-salassi) · [Salluvii](/Tarnholm/ris-wiki/wiki/factions-salluvii) · [Senones](/Tarnholm/ris-wiki/wiki/factions-senones) · [Sequani](/Tarnholm/ris-wiki/wiki/factions-sequani) · [Sotiates](/Tarnholm/ris-wiki/wiki/factions-sotiates) · [Taurisci](/Tarnholm/ris-wiki/wiki/factions-taurisci) · [Tencteri](/Tarnholm/ris-wiki/wiki/factions-tencteri) · [Teurisci](/Tarnholm/ris-wiki/wiki/factions-teurisci) · [Treveri](/Tarnholm/ris-wiki/wiki/factions-treveri) · [Ubii](/Tarnholm/ris-wiki/wiki/factions-ubii) · [Usipetes](/Tarnholm/ris-wiki/wiki/factions-usipetes) · [Veneti](/Tarnholm/ris-wiki/wiki/factions-veneti) · [Veneti (Gauls)](/Tarnholm/ris-wiki/wiki/factions-veneti_gallia) · [Vindelici](/Tarnholm/ris-wiki/wiki/factions-vindelici) · [Volcae](/Tarnholm/ris-wiki/wiki/factions-volcae) · [Volcae (Gaul)](/Tarnholm/ris-wiki/wiki/factions-volcae_gallia)
+
+<details>
+<summary>Exactly what a settlement must have, route by route (2)</summary>
+
+| Building | Also requires |
+|---|---|
+| Direct Rule | Tier 3 Military Industrial Complex · Tier 2 Colony |
+| Homeland | Tier 2 Military Industrial Complex |
+
+</details>
+
+## Description
+
+To be the first warrior to grasp his weapon, choose an opponent to kill, and force his weapon in the face of the enemy is a trait of the bravest combatants in the Arverni tribal circles. Celtic heavy swordsmen are some of the better fighting individuals in their tribes, and are armed with the Gallic swords, armour, and shields available that they won in battle or attained through spoils of war over defeated enemies. When the two sides approach, these warriors are often at the point of first contact, and along with other heavy infantry and the champions of their tribe, form a powerful team of shock troops, starting it all off with a headlong charge, sword first, straight into the heart of the enemy lines. These soldiers are well armed and armoured, and are provided with the shield used throughout Gaul, but they are slowed down by all their protection and would need to allow faster allies to catch lighter troops that tend to target these slower warriors.
+
+While superbly skilled and extremely tough, they are not always inclined to fight as a tight cohesive military unit, so they need to be watched closely in battle. Being at the forefront of nearly all Gallic battle formations, personal glory, the lust for riches and fame, and the need to kill is something these warriors live for. They are, however, armed to the teeth with equipment made by the impeccable Arverni craftsmen and metalworkers. Consisting of freemen and those that are somewhat wealthy, many have a long and meaningful education under druid teachings to understand the ways of their Gods, and not be fooled by the temptation of greedy outsiders who foolishly think them simple barbarians. They are not to be taken lightly by an enemy, or he'll find his head in his lap!
+
+Along with the Gauls of times past, heavy swordsmen were a part of the major expeditions and invasions that came out of Gaul and onto the scene of the classical world. In 391 B.C. at Clusium forces of Lingones and Senones crushed the Romans which was followed by another victory at Allia in 390 B.C. They also fought bravely with their kinsmen, the Gaesatae, at Telamon in 225 B.C. Thousands fought as mercenaries under Hannibal of Carthage at Trebbia in 218 B.C. and in 217 B.C. at Lake Trasimene. They marched with by the thousands into Greece in 279 B.C. These warriors would find employment as freemen up until the time around the fall of Alesia and Uxellodunum. After that, they would fill Roman ranks as auxiliaries and cavalry.
+
+Perhaps the single most impressive battle that these swordsmen would have taken part in was the victory in 105 B.C. at Arausio. They fought alongside courageous Germanic warriors against the Romans sent to stop them. This combined Celtic-Germanic force under the commander Boiorix, who, from his name was likely a Celt, dealt Rome a stunning defeat, causing around 80,000 casualties. Only ten soldiers and two generals were said to have made good their escape. This death toll is on par with the victory of Hannibal over Rome at Cannae in 216 B.C. Boiorix was even said to have executed an arrogant Roman commander by having him burned alive in a wicker cage. The Romans, however, would have their revenge at the Battle of Vercellae.
+

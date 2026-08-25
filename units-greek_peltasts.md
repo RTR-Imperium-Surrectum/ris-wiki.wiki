@@ -1,0 +1,74 @@
+# Greek Peltasts
+
+[← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+
+<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/greek_peltasts_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/greek_peltasts.png" alt="Greek Peltasts unit card" width="164" align="right"></a>
+
+**Class:** missile · **Category:** infantry
+
+## Stats
+
+| | | Rank in roster |
+|---|---:|---|
+| Attack | 10 | `███·······` 27% |
+| Charge bonus | 2 | `█·········` 8% |
+| Weapon | spear | |
+| Armour | 3 | `██········` 22% |
+| Defence skill | 17 | `████······` 37% |
+| Shield | 3 | `████······` 37% |
+| Morale | 6 | `█·········` 6% |
+| Discipline | low | |
+| Training | untrained | |
+| Recruitment cost | 1,157 dn | `█·········` 6% |
+| Upkeep per turn | 423 dn | `█·········` 14% |
+| Turns to recruit | 2 |  |
+
+
+**In battle:** Can swim · Very good stamina
+
+<details>
+<summary>The full attribute list, as the unit file writes it (4)</summary>
+
+`sea_faring`, `can_swim`, `hide_forest`, `very_hardy`
+
+The names above are the game's own wording for these flags. A flag the mod's text never
+puts into words is left as the file writes it rather than given a meaning it never states.
+
+</details>
+
+## Who can recruit it
+
+A core roster unit for 32 factions, each able to raise it anywhere they hold the right building:
+
+[Acarnanian League](/Tarnholm/ris-wiki/wiki/factions-acarnania) · [Argos](/Tarnholm/ris-wiki/wiki/factions-argos) · [Athens](/Tarnholm/ris-wiki/wiki/factions-athens) · [Bactria](/Tarnholm/ris-wiki/wiki/factions-bactria) · [Bithynia](/Tarnholm/ris-wiki/wiki/factions-bithynia) · [Boeotians](/Tarnholm/ris-wiki/wiki/factions-boeotia) · [Byzantium](/Tarnholm/ris-wiki/wiki/factions-byzantium) · [Chersonesus](/Tarnholm/ris-wiki/wiki/factions-chersonesus) · [Chios](/Tarnholm/ris-wiki/wiki/factions-chios) · [Chrysaorian League](/Tarnholm/ris-wiki/wiki/factions-chrysaoria) · [Cius](/Tarnholm/ris-wiki/wiki/factions-cius) · [Cyrene](/Tarnholm/ris-wiki/wiki/factions-cyrene) · [Cyzicus](/Tarnholm/ris-wiki/wiki/factions-cyzicus) · [Elis](/Tarnholm/ris-wiki/wiki/factions-elis) · [Gortyn](/Tarnholm/ris-wiki/wiki/factions-gortyn) · [Issa](/Tarnholm/ris-wiki/wiki/factions-issa) · [Knossos](/Tarnholm/ris-wiki/wiki/factions-knossos) · [Kydonia](/Tarnholm/ris-wiki/wiki/factions-kydonia) · [Lycian League](/Tarnholm/ris-wiki/wiki/factions-lycia) · [Lyttos](/Tarnholm/ris-wiki/wiki/factions-lyttos) · [Messene](/Tarnholm/ris-wiki/wiki/factions-messene) · [Olbia](/Tarnholm/ris-wiki/wiki/factions-olbia) · [Pergamon](/Tarnholm/ris-wiki/wiki/factions-pergamon) · [Pontic Pentapolis](/Tarnholm/ris-wiki/wiki/factions-pentapolis) · [Priene](/Tarnholm/ris-wiki/wiki/factions-priene) · [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) · [Ptolemaic Rebels](/Tarnholm/ris-wiki/wiki/factions-non-playable) _(not playable)_ · [Rhodes](/Tarnholm/ris-wiki/wiki/factions-rhodes) · [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) · [Seleucid Rebels `seleucid_rebels`](/Tarnholm/ris-wiki/wiki/factions-non-playable) _(not playable)_ · [Seleucid Rebels `seleucid_rebels2`](/Tarnholm/ris-wiki/wiki/factions-non-playable) _(not playable)_ · [Trapezus](/Tarnholm/ris-wiki/wiki/factions-trapezus)
+
+Any faction holding one of the provinces below can field it.
+
+<details>
+<summary>Exactly what a settlement must have, route by route (10)</summary>
+
+| Building | Also requires |
+|---|---|
+| Region Information Scroll | Garrison Building or Tier 1 Military Industrial Complex · Greek area of recruitment · not Herakleiote area of recruitment · not Sicel area of recruitment · not Milesian area of recruitment · not Aitolian area of recruitment · not Achaian area of recruitment · not Athamanian area of recruitment · not Euzonoi area of recruitment · not Pisidian area of recruitment · not Pamphylian area of recruitment · not Mysian area of recruitment · not Phrygian area of recruitment · not Lydian area of recruitment · not Mariandynian area of recruitment · not Arcadian area of recruitment · not Thessalian area of recruitment · not Chian area of recruitment · Any Government \| Tier 2 Colony not built |
+| Indirect Rule | Garrison Building or Tier 1 Military Industrial Complex · Tier 1 Colony |
+| Indirect Rule | Garrison Building or Tier 1 Military Industrial Complex · not Phrygian area of recruitment · Tier 1 Colony |
+| Indirect Rule | Garrison Building or Tier 1 Military Industrial Complex · Greek area of recruitment · Tier 1 Colony |
+| Direct Rule | Garrison Building or Tier 1 Military Industrial Complex · Tier 1 Colony |
+| Direct Rule | Garrison Building or Tier 1 Military Industrial Complex · not Phrygian area of recruitment · Tier 1 Colony |
+| Direct Rule | Garrison Building or Tier 1 Military Industrial Complex · Greek area of recruitment · Tier 1 Colony |
+| Homeland | Garrison Building or Tier 1 Military Industrial Complex |
+| Homeland | Garrison Building or Tier 1 Military Industrial Complex · not Phrygian area of recruitment |
+| Homeland | Garrison Building or Tier 1 Military Industrial Complex · Greek area of recruitment |
+
+</details>
+
+### Areas of recruitment
+
+| Zone | Provinces |
+|---|---:|
+| [Greek](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#greek) | 263 |
+
+## Description
+
+The Greek Peltasts are an all-round skirmisher unit. Most of them are unarmoured, except for a rare Linothorax; their main form of protection being Konos or Pilos helmets, while a few wear Chalcidian helmets or simple Petasos hats. Peltasts were named after their typical round or crescent-shaped light (wicker) shield: the "pelte". Their principal weapon is the javelin. They are armed with a bundle of these, which are thrown with great force and accuracy, aided by a javelin thong. The thong was fixed onto the javelin with a temporary hitch knot, and formed a loop which was hooked around the index finger; it fell off the javelin when it was thrown, and was retained in the hand. The peltasts are also equipped with spears, as secondary weapons, for use in close combat. Historically, some would carry swords instead, but RTW:R's limitations do not allow this.
+

@@ -1,0 +1,66 @@
+# Paionian General
+
+[← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+
+<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/paionian_general_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/paionian_general.png" alt="Paionian General unit card" width="164" align="right"></a>
+
+**Class:** light · **Category:** cavalry
+
+## Stats
+
+| | | Rank in roster |
+|---|---:|---|
+| Attack | 13 | `██████····` 64% |
+| Charge bonus | 27 | `█████████·` 85% |
+| Weapon | spear | |
+| Armour | 9 | `█████·····` 50% |
+| Defence skill | 21 | `█████·····` 54% |
+| Shield | 0 | `█·········` 0% |
+| Morale | 15 | `█████████·` 91% |
+| Discipline | normal | |
+| Training | trained | |
+| Recruitment cost | 4,188 dn | `█████████·` 93% |
+| Upkeep per turn | 63 dn | `█·········` 1% |
+| Turns to recruit | 4 |  |
+
+
+**In battle:** A unit suitable for a general · Very good stamina · Powerful charge
+
+<details>
+<summary>The full attribute list, as the unit file writes it (5)</summary>
+
+`sea_faring`, `hide_forest`, `general_unit`, `very_hardy`, `power_charge`
+
+The names above are the game's own wording for these flags. A flag the mod's text never
+puts into words is left as the file writes it rather than given a meaning it never states.
+
+</details>
+
+## Who can recruit it
+
+A core roster unit for one faction, which can raise it anywhere it holds the right building:
+
+[Paeonia](/Tarnholm/ris-wiki/wiki/factions-paeonia)
+
+<details>
+<summary>Exactly what a settlement must have, route by route (2)</summary>
+
+| Building | Also requires |
+|---|---|
+| Direct Rule | Tier 3 Military Industrial Complex · Tier 2 Colony |
+| Homeland | Tier 2 Military Industrial Complex |
+
+</details>
+
+## Description
+
+Paionian horsemen are tough shock cavalry, armed with long lances (the xyston) as well as swords and protected by metal reinforced Linothorakes, crested Attic helmets, and head armour for their horses. Hailing from the mountainous lands of Paionia in the Haimos (Balkan) mountains, these Thraco-Illyrian people are used to fighting in harsh conditions. They are, therefore, a great asset for any army, Paionian, Thracian or Macedonian.
+
+### Historical background
+
+The Paionians lived in the valley of the river Axios (Vardar) and the surrounding mountains, in the lands to the northwest of Macedon (Thuc. 2.98.2; Strab. 7.5.1C313). Homer mentions them as allies of the Trojans and calls them "lords of chariots" (Hom. Il. 16.289) and "bearing long spears" (Il. 21.155) – the latter may already refer to lancer cavalry. Around 500 BC, those Paionians dwelling around Lake Prasias were deported by the Persian general Megabazos and brought to Phrygia (Hdt. 5.16-17), though some of them may have returned. The other Paionians survived the Persian invasion in the Haimos (Balkan) mountains, and in the 5th century founded a kingdom that threatened Macedon. It was not before Philip II that the Macedonians could turn things around: Alexander’s father won a series of stunning victories over the Paionians and forced them into submission (Diod. 16.1.5; 2.6; 3.4; 4.2). The 1st century BC historian Diodoros of Agyrion tells us that 900 Thracians, Prodromoi and Paionians were part of Alexander's army that crossed into Asia (Diod. XVII, 17, 4). Ariston, the leader of the Paionian contingent, was famed for his bravery and mastery of the xyston, and his force became an elite unit within Alexander’s army (Curt. 4.9.24-25; Hammond, Cavalry (1998), p. 411).
+
+In the struggles that followed Alexander’s death, the Paionians seem to have regained their independence. The travel writer Pausanias (2nd century AD) mentions a Paionian king Leon and his son Dropion, who can be dated to the 3rd century BC (Paus. 10.13.1) – in RIS, they appear as starting characters in Paionia. In the second half of the century, the Paionians were under increasing pressure from the neighbouring Dardanians, who presented a formidable threat to the Macedonian kingdom. In 231 BC, they overran Paionia – two years later, the kingdom was extinguished (Chaniotis, War in the Hellenistic World (2005), p. 6 for the dates). When Philip V of Macedon (238-179 BC) conquered the Paionian capital Bylazora around a decade later, he incorporated it into Macedon (Polyb. 5.97.1-2). The history of an autonomous Paionia was over for good.
+
+A Paionian king called Patraos (340-315 BC), possibly the brother of Alexander’s cavalry commander Ariston (Heckel, Who’s Who (2006), p. 246), appears on coins (SNG ANS 1032 var.; SNG ANS 1040 var.; Peykov E2200). They depict a horseman in a vertically striped short-sleeved tunic who is seated on a large fur or sheepskin saddle cloth and kills a Macedonian Peltast. The rider wears a crested Attic helmet, a xyston, a sword on a baldric and a cuirass, possibly a Linothorax reinforced with metal. Since the coin portrays the king, we have decided to include some riders without armour – not everyone could afford such costly equipment. However, all of their horses wear head armour, which can also be made out on the coins. Finally, some riders have long sleeves as some of those depicted on the Alexandrovo tomb paintings from Thrace – in winter, Paionia would be covered in snow. This is also the reason why they are wearing cloaks.
+

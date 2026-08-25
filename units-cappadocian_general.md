@@ -1,0 +1,58 @@
+# Cappadocian General
+
+[← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+
+<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/cappadocian_general_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/cappadocian_general.png" alt="Cappadocian General unit card" width="164" align="right"></a>
+
+**Class:** heavy · **Category:** cavalry
+
+## Stats
+
+| | | Rank in roster |
+|---|---:|---|
+| Attack | 13 | `██████····` 64% |
+| Charge bonus | 33 | `██████████` 95% |
+| Weapon | spear | |
+| Armour | 11 | `███████···` 65% |
+| Defence skill | 21 | `█████·····` 54% |
+| Shield | 0 | `█·········` 0% |
+| Morale | 15 | `█████████·` 91% |
+| Discipline | normal | |
+| Training | highly_trained | |
+| Recruitment cost | 4,440 dn | `█████████·` 94% |
+| Upkeep per turn | 67 dn | `█·········` 1% |
+| Turns to recruit | 4 |  |
+
+
+**In battle:** A unit suitable for a general · Very good stamina · Powerful charge
+
+<details>
+<summary>The full attribute list, as the unit file writes it (5)</summary>
+
+`sea_faring`, `hide_forest`, `general_unit`, `very_hardy`, `power_charge`
+
+The names above are the game's own wording for these flags. A flag the mod's text never
+puts into words is left as the file writes it rather than given a meaning it never states.
+
+</details>
+
+## Who can recruit it
+
+A core roster unit for 2 factions, each able to raise it anywhere they hold the right building:
+
+[Cappadocia](/Tarnholm/ris-wiki/wiki/factions-cappadocia) · [Pontus](/Tarnholm/ris-wiki/wiki/factions-pontus)
+
+<details>
+<summary>Exactly what a settlement must have, route by route (4)</summary>
+
+| Building | Also requires |
+|---|---|
+| Direct Rule | Tier 3 Military Industrial Complex · not Cappadocia reforms 3 · Tier 2 Colony |
+| Direct Rule | Tier 3 Military Industrial Complex · not Pontus reforms 2 · Tier 2 Colony |
+| Homeland | Tier 2 Military Industrial Complex · not Cappadocia reforms 3 |
+| Homeland | Tier 2 Military Industrial Complex · not Pontus reforms 2 |
+
+</details>
+
+> This unit has no written description in the mod yet.
+

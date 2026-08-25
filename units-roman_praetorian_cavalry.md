@@ -1,0 +1,59 @@
+# Roman Praetorian Cavalry
+
+[← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+
+<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/roman_praetorian_cavalry_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/roman_praetorian_cavalry.png" alt="Roman Praetorian Cavalry unit card" width="164" align="right"></a>
+
+**Class:** heavy · **Category:** cavalry · **Men per unit:** 30
+
+## Stats
+
+| | | Rank in roster |
+|---|---:|---|
+| Attack | 12 | `█████·····` 54% |
+| Charge bonus | 33 | `██████████` 95% |
+| Weapon | spear | |
+| Armour | 18 | `██████████` 96% |
+| Defence skill | 20 | `█████·····` 49% |
+| Shield | 5 | `██████····` 57% |
+| Morale | 14 | `████████··` 80% |
+| Discipline | normal | |
+| Training | highly_trained | |
+| Men per unit | 30 | `█·········` 8% |
+| Recruitment cost | 3,626 dn | `█████████·` 91% |
+| Upkeep per turn | 1,460 dn | `██████████` 99% |
+| Turns to recruit | 4 |  |
+
+
+**In battle:** Very good stamina
+
+<details>
+<summary>The full attribute list, as the unit file writes it (4)</summary>
+
+`sea_faring`, `hide_forest`, `no_custom`, `very_hardy`
+
+The names above are the game's own wording for these flags. A flag the mod's text never
+puts into words is left as the file writes it rather than given a meaning it never states.
+
+</details>
+
+## Who can recruit it
+
+A core roster unit for 4 factions, each able to raise it anywhere they hold the right building:
+
+[Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii) · [The House of Aemilii](/Tarnholm/ris-wiki/wiki/factions-non-playable) _(not playable)_ · [The House of Cornelii](/Tarnholm/ris-wiki/wiki/factions-non-playable) _(not playable)_ · [The Roman Senate](/Tarnholm/ris-wiki/wiki/factions-non-playable) _(not playable)_
+
+<details>
+<summary>Exactly what a settlement must have, route by route (2)</summary>
+
+| Building | Also requires |
+|---|---|
+| Direct Rule | Tier 3 Military Industrial Complex · Marian reforms · Tier 2 Colony · Requires horses resource, if not available locally you can build Fine Horse Exports to supply it |
+| Homeland | Tier 2 Military Industrial Complex · Marian reforms |
+
+</details>
+
+## Description
+
+The Praetorian cavalry are depicted here as they appeared from the reign of Tiberius onwards. Tiberius was considered the second founder of the Praetorian Guard; thus, many Praetorian shields were decorated, like this unit's, with the Scorpio - the star-sign under which Tiberius was born. The hexagonal shield appears to have been common among elite cavalry units, though initially it seems that it was used by Cavalry Alae of Germanic origin after their native fashion. The helmet is of the Koblenz-Bubenheim type and is suitably decorated with bronze. The armour is bronze scale-mail (lorica squamata), and the scales are alternately polished and tinned, so that they alternate in colour. This flashiness was seen as appropriate for the elite Praetorian cavalry. Like most Roman cavalrymen of the period, the Praetorian cavalry were armed with spathae - longer versions of the gladius designed for use from horseback. The soldier also carries a long ash spear with an iron head and butt, used when charging. It is likely that Trajan's Equites Singulares Augusti (described below) were also similarly equipped. It is also likely that everywhere the Praetorian Guard were involved in fighting, be it in Germania under Germanicus Caesar, in Dacia under Trajan, in the East against the Parthians, or in Marcus Aurelius' Marcomannic Wars, the cavalry were there too.
+

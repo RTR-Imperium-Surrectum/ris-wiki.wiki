@@ -1,0 +1,59 @@
+# Brittonic Ambacti
+
+[← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+
+<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/brittonic_ambacti_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/brittonic_ambacti.png" alt="Brittonic Ambacti unit card" width="164" align="right"></a>
+
+**Class:** light · **Category:** infantry · **Men per unit:** 40
+
+## Stats
+
+| | | Rank in roster |
+|---|---:|---|
+| Attack | 15 | `████████··` 84% |
+| Charge bonus | 22 | `████████··` 77% |
+| Weapon | spear | |
+| Armour | 6 | `████······` 38% |
+| Defence skill | 27 | `█████████·` 85% |
+| Shield | 5 | `██████····` 57% |
+| Morale | 14 | `████████··` 80% |
+| Discipline | normal | |
+| Training | untrained | |
+| Men per unit | 40 | `████······` 36% |
+| Recruitment cost | 2,192 dn | `██████····` 57% |
+| Upkeep per turn | 802 dn | `████████··` 79% |
+| Turns to recruit | 4 |  |
+
+
+**In battle:** Can hide in long grass · Can sap · Very good stamina
+
+<details>
+<summary>The full attribute list, as the unit file writes it (5)</summary>
+
+`sea_faring`, `hide_forest`, `hide_long_grass`, `can_sap`, `very_hardy`
+
+The names above are the game's own wording for these flags. A flag the mod's text never
+puts into words is left as the file writes it rather than given a meaning it never states.
+
+</details>
+
+## Who can recruit it
+
+A core roster unit for 10 factions, each able to raise it anywhere they hold the right building:
+
+[Brigantes](/Tarnholm/ris-wiki/wiki/factions-brigantes) · [Caledonii](/Tarnholm/ris-wiki/wiki/factions-caledonii) · [Cantiaci](/Tarnholm/ris-wiki/wiki/factions-cantiaci) · [Catuvellauni](/Tarnholm/ris-wiki/wiki/factions-catuvellauni) · [Dumnonii](/Tarnholm/ris-wiki/wiki/factions-dumnonii) · [Durotriges](/Tarnholm/ris-wiki/wiki/factions-durotriges) · [Iverni](/Tarnholm/ris-wiki/wiki/factions-iverni) · [Ordovices](/Tarnholm/ris-wiki/wiki/factions-ordovices) · [Silures](/Tarnholm/ris-wiki/wiki/factions-silures) · [Trinovantes](/Tarnholm/ris-wiki/wiki/factions-trinovantes)
+
+<details>
+<summary>Exactly what a settlement must have, route by route (2)</summary>
+
+| Building | Also requires |
+|---|---|
+| Direct Rule | Tier 3 Military Industrial Complex · Tier 2 Colony |
+| Homeland | Tier 2 Military Industrial Complex |
+
+</details>
+
+## Description
+
+This unit needs a description.
+

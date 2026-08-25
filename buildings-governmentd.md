@@ -1,0 +1,785 @@
+# Homeland
+
+[← all buildings](/Tarnholm/ris-wiki/wiki/buildings) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+
+A single-level building: there is nothing to upgrade it into.
+
+Pictures are the game's own building art. Where a culture ships none of its own, the game falls back to another culture's, and that is what is shown here.
+
+## Homeland
+
+![Homeland](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/art/roman__gov4.png)
+
+**Homeland**
+
+Available only in designated homeland regions for each faction: Full factional recruitment, no AOR avaiability. It increases spread of the factional culture in 80%.
+
+_Wording varies by culture: 2 versions of this description exist in the game files._
+
+| | |
+|---|---|
+| Cost | 500 denarii |
+| Build time | 1 turn |
+| Minimum settlement | town |
+
+**What it does**
+
+- extra construction points 1
+- recruits gain 1 morale
+
+<details>
+<summary>Show 1 effect that apply only in the circumstances shown</summary>
+
+- +1 population growth — only when `not not_slave_supply_built`
+
+</details>
+
+**Religious belief** — spreads 42 beliefs, by how much depending on what the region already believes.
+
+<details>
+<summary>Show the 42 beliefs</summary>
+
+- Aeolian +16
+- Arab +16
+- Arcadian +16
+- Armenian +16
+- Assyrian +16
+- Baltic +16
+- Bithynian +16
+- Bosporan +16
+- Cappadocian +16
+- Carian +16
+- Caucasian +16
+- Celtic +16
+- Cilician +16
+- Dardanian +16
+- delmato_pannonian (no name in the text files) +16
+- Dorian +16
+- Egyptian +16
+- Epirote +16
+- Ethiopian +16
+- Germanic +16
+- Greco-Bactrian +16
+- Iberian +16
+- Illyrian +16
+- Indian +16
+- Ionian +16
+- Iranian +16
+- Italic +16
+- Judaean +16
+- Liburnian +16
+- Libyan +16
+- Lycian +16
+- Macedonian +16
+- Mesopotamian +16
+- Northwest Greek +16
+- Paeonian +16
+- Paphlagonian +16
+- Phoenician +16
+- Pisidian +16
+- Scythian +16
+- Thracian +16
+- Triballian +16
+- Venetic +16
+
+</details>
+
+**Recruitment** — unlocks 679 units. Which of them you can actually raise depends on your faction, your government and the region, exactly as the game files state it.
+
+<details>
+<summary>Show the 679 units</summary>
+
+- Achaian Epilektoi
+- Achaian Epilektoi Phalangites
+- Achaian General's Bodyguard
+- Achaian General's Bodyguard (Reformed)
+- Achaian Hoplites
+- Achaian Peltasts
+- Achaian Peltophoroi
+- Achaian Slingers
+- Achaian Thorakitai
+- Achaian Thureophoroi (Late)
+- Achaian Xystophoroi
+- Achaian Xystophoroi (Reformed)
+- Aeduan Cavalry
+- African Infantry
+- Agema of the Peltasts
+- Agrianian Archers
+- Agrianian Infantry
+- Aitolian Aspidophoroi
+- Aitolian Cavalry
+- Aitolian Epilektoi
+- Aitolian General's Bodyguard
+- Aitolian Hoplites
+- Aitolian Peltasts
+- Aitolian Prodromoi
+- Aitolian Slingers
+- Aitolian Thorakitai
+- Aitolian Thureophoroi
+- Akarnanian Hoplites
+- Akarnanian Slingers
+- Akontistai
+- Albanian Cataphracts
+- Allobrogian Infantry
+- Ambacti
+- Ambrakiote Phalangites
+- Antigonid General's Bodyguard
+- Arab Archers
+- Arab Camel Archers
+- Arab Camel Warriors
+- Arab Elite Archers
+- Arab General's Bodyguard
+- Arab Infantry
+- Arab Levy Spearmen
+- Arab Skirmishers
+- Arab Slingers
+- Arab Spearmen
+- Arab Warriors
+- Arcadian Peltasts
+- Argive Epilektoi
+- Armenian Cataphract Archers
+- Armenian Cavalry
+- Armenian Heavy Cataphracts
+- Armenian Heavy Spearmen
+- Armenian Hoplites
+- Armenian Horse Archers
+- Armenian Noble Archers
+- Armenian Royal Bodyguards
+- Armenian Thureophoroi
+- Armoured Sarmatian General
+- Arvernian Elite Skirmisher
+- Arvernian Heavy Spearmen
+- Asian Archers
+- Asian Light Spearmen
+- Asian Royal Bodyguards
+- Asian Skirmishers
+- Asian Slingers
+- Aspidophoroi
+- Athamanian Peltasts
+- Athenian Epibatai
+- Athenian Epilektoi
+- Athenian General
+- Athenian Hoplites
+- Athenian Peripoloi
+- Athenian Xystophoroi
+- Bactrian Cataphracts
+- Bactrian Chalkaspides
+- Bactrian Epigonoi Hypaspists
+- Bactrian Epigonoi Phalangites
+- Bactrian General's Bodyguard
+- Bactrian General's Bodyguard (Late)
+- Bactrian Hetairoi
+- Bactrian Hoplites
+- Bactrian Thorakitai
+- Bactrian Thureophoroi
+- Bactrian Xystophoroi
+- Bastarnian Infantry
+- Bastarnian Swordsmen
+- Belgic Champions
+- Belgic Infantry
+- Bessian Swordsmen
+- Bithynian Cavalry
+- Bithynian Epibatai
+- Bithynian General's Bodyguard
+- Bithynian Hippakontistai
+- Bithynian Hoplites
+- Bithynian Noble Cavalry
+- Bithynian Promachoi
+- Bithynian Rhomphaiophoroi
+- Bithynian Royal Peltasts
+- Bithynian Thureophoroi
+- Bithynian Thureophoroi Cavalry
+- Bodyguard (Angons and Swords)
+- Bodyguard (Frameae and Swords)
+- Boii Elite Skirmishers
+- Boiotian Agema of the Peltophoroi
+- Boiotian Epilektoi
+- Boiotian Hoplites
+- Boiotian Neaniskoi
+- Boiotian Peltophoroi
+- Boiotian Thureophoroi
+- Bosporan Archers
+- Bosporan Cataphracts
+- Bosporan Epilektoi Cavalry
+- Bosporan Heavy Spearmen
+- Bosporan Heavy Swordsmen
+- Bosporan Hoplites
+- Bosporan Machairophoroi
+- Bosporan Thureophoroi
+- Brittonic Ambacti
+- Brittonic Chariots
+- Brittonic General's Bodyguard
+- Brittonic Heavy Chariots
+- Brittonic Heavy Spearmen
+- Brittonic Light Cavalry
+- Brittonic Skirmishers
+- Brittonic Slingers
+- Brittonic Spearmen
+- Brittonic Swordsmen
+- Byzantine Epibatai
+- Caetrati Cavalry
+- Caetrati Infantry
+- Caledonian Swordsmen
+- Campanian Cavalry
+- Campanian General's Bodyguard
+- Campanian Heavy Cavalry
+- Campanian Hoplites
+- Campanian Javelinmen
+- Campanian Thureophoroi
+- Cantabrian Cavalry
+- Cappadocian Archers
+- Cappadocian Cataphracts
+- Cappadocian Cavalry
+- Cappadocian Chariots
+- Cappadocian General
+- Cappadocian General (Late)
+- Cappadocian Heavy Skirmisher Cavalry
+- Cappadocian Javelinmen
+- Cappadocian Levy Spearmen
+- Cappadocian Light Cavalry
+- Cappadocian Light Infantry
+- Cappadocian Noble Cavalry
+- Cappadocian Royal Infantry Guard
+- Cappadocian Skirmisher Cavalry
+- Cappadocian Slingers
+- Cappadocian Temple Servants
+- Cappadocian Thureophoroi
+- Carthaginian General's Bodyguard
+- Carthaginian Lonchophoroi
+- Carthaginian Thureophoroi
+- Caucasian Hillmen
+- Celtic Archers
+- Celtic Cavalry
+- Celtic Dismounted General
+- Celtic General's Bodyguard
+- Celtic Heavy Spearmen
+- Celtic Heavy Swordsmen
+- Celtic Light Cavalry
+- Celtic Naked Warriors
+- Celtic Noble Cavalry
+- Celtic Skirmishers
+- Celtic Slingers
+- Celtic Spearmen
+- Celtic Swordsmen
+- Chalkaspides
+- Chaonian Agema
+- Chattian Freemen
+- Chaucian Fardimen
+- Chersonesian Hoplites
+- Chian Horophylakes
+- Cilician Archers
+- Cilician Brigands
+- Cilician Cavalry
+- Cilician General's Bodyguard
+- Cilician Pirates
+- Cilician Renowned Pirates
+- Cilician Spearmen
+- Cilician Thureophoroi
+- Cimbrian Naked Spearmen
+- Cohors Thracum Sagittariorum
+- Cretan Hoplites
+- Cretan Slingers
+- Dacian Horse Archers
+- Dacian Skirmisher Cavalry
+- Daesitiates Cavalry
+- Daesitiates Footmen
+- Dalmatian Footmen
+- Dalmatian Thureophoroi
+- Dardanian Light Cavalry
+- Dardanian Noble Spearmen
+- Dardanian Pikemen
+- Dardanian Spearmen
+- Deuteroi
+- Dii Swordsmen
+- Dismounted Bodyguard (Swords and Angons)
+- Egyptian General's Bodyguard
+- Egyptian Longspearmen
+- Egyptian Skirmishers
+- Egyptian Slingers
+- Elian Ephebes
+- Elian Hoplites
+- Emporionite Hoplites
+- Ephebes
+- Epirote General's Bodyguard
+- Epirote Pezhetairoi
+- Epirote Phalangites
+- Equites (Early)
+- Equites (Polybian)
+- Etruscan Elite Swordsmen
+- Etruscan General's Bodyguard
+- Etruscan Heavy Cavalry
+- Etruscan Hoplites
+- Etruscan Javelinmen
+- Etruscan Lancer Cavalry
+- Etruscan Light Swordsmen
+- Etruscan Slingers
+- Etruscan Spearmen
+- Etruscan Thureophoroi
+- Euzonoi
+- First Cohort
+- Flying Warband (Angons and Spears)
+- Foreign Thureophoroi
+- Freedmen Phalangites
+- Freemen
+- Freemen Cavalry
+- Freemen Hundred
+- Freemen Vanguard
+- Funditores
+- Galatian Ambacti
+- Galatian Archers
+- Galatian Chariots
+- Galatian General's Bodyguard
+- Galatian Infantry
+- Galatian Naked Warriors
+- Galatian Noble Cavalry
+- Galatian Skirmishers
+- Galatian Slingers
+- Galatian Swordsmen
+- Galatian Warband
+- Galato-Pontic Epibatai
+- Galato-Thracian Warband
+- Gautic Freemen
+- Getic Archers
+- Getic Elite Falxmen
+- Getic Falxmen
+- Getic Heavy Infantry
+- Getic Light Infantry
+- Getic Noble Cavalry
+- Getic Peltasts
+- Getic Royal Bodyguards
+- Getic Slingers
+- Gortynian Agelai
+- Gortynian Archers
+- Gortynian Aspidophoroi
+- Gortynian General's Bodyguard
+- Gortynian General's Bodyguard (Late)
+- Gortynian Hippeis
+- Gortynian Hippeis (Late)
+- Gortynian Hoplites
+- Gortynian Thureophoroi
+- Greek Archers
+- Greek General's Bodyguard
+- Greek Hoplites
+- Greek Peltasts
+- Greek Slingers
+- Greek Thorakitai
+- Harian Night Fighters
+- Hastati (Early)
+- Hastati (Polybian)
+- Helot Archers
+- Helot Javelinmen
+- Helot Slingers
+- Herakleiote Epibatai
+- Herakleiote Hoplites
+- Herakleiote Horophylakes
+- Hetairoi
+- Histri Axe Cavalry
+- Histri Swordsmen
+- Hyrkanian Foot Archers
+- Hyrkanian Horsemen
+- Iapodian Elite Spearmen
+- Iapodian Swordsmen
+- Iberian Elite Infantry
+- Iberian General's Bodyguard
+- Iberian Heavy Infantry
+- Iberian Heavy Spearmen
+- Iberian Noble Cavalry
+- Iberian Skirmishers
+- Iberian Slingers
+- Iberian Spearmen
+- Iberian Tribesmen
+- Illyrian Axe Cavalry
+- Illyrian Epilektoi
+- Illyrian Noble Cavalry
+- Illyrian Noble Spearmen
+- Illyrian Thureophoroi Cavalry
+- Indian Archers
+- Indian Cavalry
+- Indian Elite Guard
+- Indian General's Bodyguard
+- Indian Heavy Infantry
+- Indian Javelinmen
+- Indian Lancers
+- Indian Levy Spearmen
+- Indian Light Cavalry
+- Indian Longbowmen
+- Indian Peltasts
+- Indian Spearmen
+- Indian Swordsmen
+- Insubrian Infantry
+- Ionian Epibatai
+- Issaian Epibatai
+- Issaian Heavy Infantry
+- Issaian Hoplites
+- Istrian Archers
+- Italiote Epibatai
+- Italiote Hoplites
+- Kabylian Lancers
+- Karian Heavy Infantry
+- Karian Light Infantry
+- Kasai Cataphracts
+- Kestros Slingers
+- Kian Archers
+- Kietaian Hillmen
+- Knossian Agelai
+- Knossian Archers
+- Knossian Aspidophoroi
+- Knossian General's Bodyguard
+- Knossian General's Bodyguard (Late)
+- Knossian Hippeis
+- Knossian Hippeis (Late)
+- Knossian Hoplites
+- Kushite Axemen
+- Kushite General's Bodyguard
+- Kushite Guard Infantry
+- Kushite Heavy Cavalry
+- Kushite Infantry
+- Kushite Javelinmen
+- Kushite Light Cavalry
+- Kushite Spearmen
+- Kydonian Archers
+- Kyrenaian Agema
+- Kyrenaian Ephebic Archers
+- Kyrenaian General's Bodyguard
+- Kyrenaian Hoplites
+- Kyrenaian Hypaspists
+- Kyrenaian Kleruchoi Phalangites
+- Kyrenaian Triakatioi
+- Kyzikan Aspidophoroi
+- Kyzikan Epibatai
+- Kyzikan Hoplites
+- Labeataean Light Infantry
+- Labeataean Thureophoroi
+- Late Praetorian Cohort
+- Legatus Legionis
+- Legionary Cohort
+- Leukaspides
+- Leves
+- Liburnian Marines
+- Liburnian Pirates
+- Liburnian Thureophoroi
+- Libyan Chariots
+- Libyan Light Infantry
+- Libyan Phalangites
+- Libyan Skirmishers
+- Libyan Slingers
+- Libyo-Phoenician Cavalry
+- Libyo-Phoenician Infantry
+- Lucanian Light Swordsmen
+- Lycian Archers
+- Lycian Drepanophoroi
+- Lycian Hoplites
+- Lycian Marines
+- Lyttian Agelai
+- Lyttian Archers
+- Lyttian General's Bodyguard
+- Lyttian Hetairoi
+- Macedonian Hoplites
+- Machairophoroi Cavalry
+- Machimoi Archers
+- Machimoi Cavalry
+- Machimoi Epilektoi Phalangites
+- Machimoi Phalangites
+- Machimoi Swordsmen
+- Maeotian Archers
+- Maeotian Mounted Archers
+- Mariandynian Javelinmen
+- Masdyenian Infantry
+- Massaliote Archers
+- Massaliote Epibatai
+- Massaliote General's Bodyguard
+- Massaliote Hoplites
+- Massaliote Thorakitai
+- Massylian Royal Bodyguards
+- Median Cataphracts
+- Median Horse Archers
+- Median Light Cavalry
+- Median Spearmen
+- Median Spearmen-Archers
+- Megalopolitan Chalkaspides
+- Mercenary Galatians
+- Mercenary Indian War Elephants
+- Mercenary Paphlagonian Skirmisher Cavalry
+- Mercenary Thracian Sica Cavalry
+- Mercenary Towered Forest Elephants
+- Mercenary Trallian Infantry
+- Mesembrian Hoplites
+- Messapian General's Bodyguard
+- Messapian Heavy Cavalry
+- Messapian Hoplite
+- Messapian Javelinmen
+- Messapian Lancer Cavalry
+- Messapian Light Cavalry
+- Messapian Light Spearmen
+- Messapian Skirmisher Cavalry
+- Messapian Thureophoroi
+- Messenian Hoplites
+- Milesian Hoplites
+- Milesian Horophylakes
+- Mixhellenic Archers
+- Molossian Agema
+- Mounted Warband (Angons and Swords)
+- Mounted Warband (Frameae)
+- Mysian Archers
+- Mysian Cavalry
+- Mysian Javelinmen
+- Mysian Thureophoroi
+- Nabataean Cavalry
+- Nabataean General's Bodyguard
+- Nabataean Horse Archers
+- Nabataean Infantry
+- Nabataean Lancers
+- Nabataean Light Cavalry
+- Nabataean Spearmen
+- Nabataean Thorakitai
+- Neocretan Archers
+- Neocretan Archers (Miletos)
+- Neocretan Ephebes
+- Neodamodeis Phalangites
+- Northern Illyrian Axemen
+- Northern Illyrian Cavalry
+- Northern Illyrian General's Bodyguard
+- Northern Illyrian Levy
+- Northern Illyrian Skirmishers
+- Northern Illyrian Spearmen
+- Numidian Archers
+- Numidian Cavalry
+- Numidian Infantry
+- Numidian Javelinmen
+- Numidian Light Infantry
+- Numidian Royal Cavalry
+- Numidian Slingers
+- Odrysian Hippakontistai
+- Odrysian Royal Warriors
+- Olbiopolite Archers
+- Olbiopolite Hoplites
+- Oscan Axemen
+- Oscan Cavalry
+- Oscan General's Bodyguard
+- Oscan Heavy Skirmishers
+- Oscan Hoplites
+- Oscan Javelinmen
+- Oscan Light Cavalry
+- Oscan Spearmen
+- Oscan Thureophoroi
+- Outsider Skirmish Rabble
+- Outsider Slinger Rabble
+- Paionian Cavalry
+- Paionian General
+- Pamphylian Heavy Javelinmen
+- Paphlagonian General's Bodyguard
+- Paphlagonian Javelinmen
+- Paphlagonian Levy Spearmen
+- Paphlagonian Light Cavalry
+- Paphlagonian Light Infantry
+- Paphlagonian Skirmisher Cavalry
+- Paphlagonian Slingers
+- Parni Cataphracts
+- Parni General's Bodyguard
+- Parni Horse Archers
+- Parni Nobles
+- Pergamene Agema Phalangites
+- Pergamene General's Bodyguard
+- Pergamene Hoplites
+- Pergamene Katoikoi Phalangites
+- Pergamene Thorakitai
+- Pergamene Xystophoroi
+- Perioikoi Hoplites
+- Perioikoi Phalangites
+- Perrhaibian Cavalry
+- Persian Noble Cavalry
+- Persian Sparabara
+- Persian Spearmen-Archers
+- Persian Takabara
+- Phrygian Cavalry
+- Phrygian Javelinmen
+- Phrygian Slingers
+- Phrygian Spearmen
+- Picentine General's Bodyguard
+- Picentine Heavy Cavalry
+- Picentine Heavy Spearmen
+- Picentine Light Cavalry
+- Picentine Light Spearmen
+- Picentine Skirmishers
+- Picentine Swordsmen
+- Pisidian Javelinmen
+- Pisidian Thureophoroi
+- Pontic Aspidophoroi
+- Pontic Chalkaspides
+- Pontic General's Bodyguard
+- Pontic Guards
+- Pontic Hetairoi
+- Pontic Imitation Legionaries
+- Pontic Scythed Chariots
+- Pontic Thorakitai
+- Prienian Ephebes
+- Prienian Epilektoi
+- Prienian General's Bodyguard
+- Prienian Hippotrophoi
+- Prienian Hoplites
+- Principes (Early)
+- Principes (Polybian)
+- Prodromoi
+- Ptolemaic Agema Cavalry
+- Ptolemaic Basilikon Agema
+- Ptolemaic General's Bodyguard
+- Ptolemaic General's Bodyguard (Late)
+- Ptolemaic Klerouchoi Agema
+- Ptolemaic Klerouchoi Phalangites
+- Ptolemaic Machairophoroi
+- Ptolemaic Peltophoroi
+- Ptolemaic Thorakitai
+- Ptolemaic Xystophoroi
+- Rhodian Epibatai
+- Rhodian Hoplites
+- Rhodian Neoteroi
+- Rhodian Slingers
+- Roman General's Bodyguard
+- Roman Praetorian Cavalry
+- Rorarii
+- Royal Peltasts (Assault Infantry)
+- Royal Peltasts (Spearmen)
+- Sabaean Cavalry
+- Sabaean General's Bodyguard
+- Sabaean Infantry
+- Sabaean Lancers
+- Sabaean Light Cavalry
+- Sabaean Noble Infantry
+- Sabaean Spearmen
+- Sacred Band of Astarte
+- Sacred Band of Baal
+- Saka Cataphracts
+- Saka General
+- Saka Horse Archers
+- Saka Noble Cavalry
+- Salluvian Swordsmen
+- Samnite Axemen
+- Samnite Hoplites
+- Samnite Thureophoroi
+- Sardinian Archers
+- Sarmatian Cataphracts
+- Sarmatian Chosen Archers
+- Sarmatian Horse Archers
+- Sarmatian Noble Cavalry
+- Scordisci Skirmishers
+- Scordisci Swordsmen
+- Scordiscian Noble Cavalry
+- Scutarii Cavalry
+- Scutarii Spearmen
+- Scytho-Bosporan Archers
+- Scytho-Bosporan Horse Archers
+- Scytho-Bosporan Infantry
+- Seleucid Argyraspides
+- Seleucid Argyraspides (Reform Swordsmen)
+- Seleucid Cataphracts
+- Seleucid Chalkaspides
+- Seleucid Chrysaspides
+- Seleucid General's Bodyguard (Early)
+- Seleucid General's Bodyguard (Late)
+- Seleucid Hetairoi
+- Seleucid Hypaspists
+- Seleucid Indian War Elephants (Heavy)
+- Seleucid Scythed Chariots
+- Seleucid Thorakitai
+- Seleucid Xystophoroi
+- Selgian Slingers
+- Sicel Peltophoroi
+- Sicel Thureophoroi
+- Sindian Archers
+- Sindian Infantry
+- Sindian Mounted Archers
+- Sinopian Archers
+- Sinopian Epibatai
+- Sinopian Epilektoi
+- Siracenian Cavalry
+- Slave Javelinmen
+- Slave Slingers
+- Slavic Infantry
+- Socii Cavalry Extraordinarii
+- Socii Cohort
+- Socii Extraordinarii
+- Southern Illyrian Axemen
+- Southern Illyrian Cavalry
+- Southern Illyrian General's Bodyguard
+- Southern Illyrian Levy
+- Southern Illyrian Skirmishers
+- Southern Illyrian Spearmen
+- Southern Oscan Spearmen
+- Spartan Cavalry
+- Spartan Cavalry Bodyguard
+- Spartan Euzonoi
+- Spartan General's Bodyguard
+- Spartan Homoioi
+- Spartan Krypteia
+- Spartan Skiritai
+- Spear Warband
+- Steppe Archers
+- Steppe Axemen
+- Steppe Cavalry
+- Suebian Bodyguard (Frameae and Swords)
+- Suebian Freemen Cavalry
+- Sugambrian Wolf Warriors
+- Sword Warband
+- Syracusan Aspidophoroi
+- Syracusan Cavalry
+- Syracusan General's Bodyguard
+- Syracusan Hoplites
+- Syracusan Neaniskoi
+- Syracusan Thorakitai
+- Tarantine Cavalry
+- Taurian Archers
+- Taurian Pirates
+- Taurian Skirmishers
+- Therapeia Infantry
+- Thessalian Cavalry
+- Thessalian General
+- Thessalian Peltasts
+- Thracian Archers
+- Thracian Hillmen
+- Thracian Hippakontistai
+- Thracian Infantry Guard
+- Thracian Light Lancers
+- Thracian Longspearmen
+- Thracian Noble Cavalry
+- Thracian Peltasts
+- Thracian Peltasts (Reform)
+- Thracian Rhomphaiophoroi
+- Thracian Royal Bodyguards
+- Thracian Shieldbearers
+- Thracian Sica Cavalry
+- Thracian Slingers
+- Thureophoroi
+- Thureophoroi Cavalry
+- Tomian Epilektoi
+- Towered Forest Elephants
+- Triarii (Early)
+- Triarii (Polybian)
+- Tylisian Heavy Spearmen
+- Umbrian General
+- Umbrian Heavy Cavalry
+- Umbrian Heavy Spearmen
+- Umbrian Hoplites
+- Umbrian Light Cavalry
+- Umbrian Light Spearmen
+- Umbrian Skirmishers
+- Umbrian Swordsmen
+- Velites
+- Volcaean Axemen
+- Warband (Angons and Swords)
+- Warband (Frameae)
+- Xystophoroi
+
+</details>
+
+
+<details>
+<summary>What the shorthands in those conditions stand for (1)</summary>
+
+These are the mod's own, quoted from the game files unchanged.
+
+| Shorthand | Stands for |
+|---|---|
+| `not_slave_supply_built` | `not hidden_resource slave_supply_built factionwide` |
+
+</details>
+

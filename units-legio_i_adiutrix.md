@@ -1,0 +1,47 @@
+# I Adiutrix Pia Fidelis Bis Constans
+
+[← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+
+<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/legio_i_adiutrix_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/legio_i_adiutrix.png" alt="I Adiutrix Pia Fidelis Bis Constans unit card" width="164" align="right"></a>
+
+**Class:** heavy · **Category:** infantry · **Men per unit:** 40
+
+## Stats
+
+| | | Rank in roster |
+|---|---:|---|
+| Attack | 17 | `█████████·` 90% |
+| Charge bonus | 12 | `████······` 43% |
+| Weapon | spear | |
+| Armour | 18 | `██████████` 96% |
+| Defence skill | 26 | `████████··` 78% |
+| Shield | 7 | `█████████·` 92% |
+| Morale | 13 | `███████···` 71% |
+| Discipline | normal | |
+| Training | highly_trained | |
+| Men per unit | 40 | `████······` 36% |
+| Recruitment cost | 1,850 dn | `████······` 42% |
+| Upkeep per turn | 677 dn | `██████····` 62% |
+| Turns to recruit | 16 |  |
+
+
+**In battle:** Can sap · Very good stamina
+
+<details>
+<summary>The full attribute list, as the unit file writes it (5)</summary>
+
+`sea_faring`, `hide_forest`, `can_sap`, `no_custom`, `very_hardy`
+
+The names above are the game's own wording for these flags. A flag the mod's text never
+puts into words is left as the file writes it rather than given a meaning it never states.
+
+</details>
+
+## Who can recruit it
+
+_No recruitment route for this unit was found in the building files._
+
+## Description
+
+Legio I Adiutrix ("assistant"), was a Roman legion formed in 68, possibly by Galba under orders of Nero. The last record mentioning the Adiutrix is in 444, when it was stationed at Brigetio, in the Roman province of Pannonia. The emblem of the legion was a capricorn, used along with the winged horse Pegasus.
+

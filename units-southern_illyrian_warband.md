@@ -1,0 +1,78 @@
+# Southern Illyrian Levy
+
+[← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+
+<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/southern_illyrian_warband_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/southern_illyrian_warband.png" alt="Southern Illyrian Levy unit card" width="164" align="right"></a>
+
+**Class:** spearmen · **Category:** infantry
+
+## Stats
+
+| | | Rank in roster |
+|---|---:|---|
+| Attack | 6 | `█·········` 5% |
+| Charge bonus | 3 | `██········` 16% |
+| Weapon | spear | |
+| Armour | 2 | `█·········` 13% |
+| Defence skill | 25 | `███████···` 74% |
+| Shield | 3 | `████······` 37% |
+| Morale | 7 | `█·········` 12% |
+| Discipline | low | |
+| Training | untrained | |
+| Recruitment cost | 1,549 dn | `██········` 19% |
+| Upkeep per turn | 567 dn | `███·······` 32% |
+| Turns to recruit | 2 |  |
+
+
+**In battle:** Can hide in long grass · Can sap · Very good stamina
+
+<details>
+<summary>The full attribute list, as the unit file writes it (5)</summary>
+
+`sea_faring`, `hide_forest`, `hide_long_grass`, `can_sap`, `very_hardy`
+
+The names above are the game's own wording for these flags. A flag the mod's text never
+puts into words is left as the file writes it rather than given a meaning it never states.
+
+</details>
+
+## Who can recruit it
+
+A core roster unit for 5 factions, each able to raise it anywhere they hold the right building:
+
+[Ardiaei](/Tarnholm/ris-wiki/wiki/factions-ardiaei) · [Delmatae](/Tarnholm/ris-wiki/wiki/factions-delmatae) · [Illyrian Kingdom](/Tarnholm/ris-wiki/wiki/factions-illyrian_kingdom) · [Labeatae](/Tarnholm/ris-wiki/wiki/factions-labeatae) · [Liburni](/Tarnholm/ris-wiki/wiki/factions-liburni)
+
+Any faction holding one of the provinces below can field it.
+
+<details>
+<summary>Exactly what a settlement must have, route by route (4)</summary>
+
+| Building | Also requires |
+|---|---|
+| Region Information Scroll | Garrison Building or Tier 1 Military Industrial Complex · Southern illyrian area of recruitment · Any Government \| Tier 2 Colony not built |
+| Indirect Rule | Garrison Building or Tier 1 Military Industrial Complex · Tier 1 Colony |
+| Direct Rule | Garrison Building or Tier 1 Military Industrial Complex · Tier 1 Colony |
+| Homeland | Garrison Building or Tier 1 Military Industrial Complex |
+
+</details>
+
+### Areas of recruitment
+
+| Zone | Provinces |
+|---|---:|
+| [Southern illyrian](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#southern-illyrian) | 29 |
+
+## Description
+
+Southern Illyrian Levy are basic troops, primarily armed with spears and javelins. They often protect their heads with Illyrian helms or even simple hats, while wearing tunics and a round wooden shield for defence. These men represent versatile light infantry that can skirmish as well as engage enemy cavalry or disorganised infantry, but should generally stick to broken ground and raiding due to its light equipment.
+
+### Historical background
+
+The Southern Illyrians are partially characterised by their deeper and more common interactions with Greek and Hellenic culture in all forms. This influence was highly varied amongst the many peoples that composed the “Illyrians”. For example, the Daorsi drew comment for being able to mint their own money, the Delmatae for demanding tribute in grain and livestock from their neighbours, the Dardanians showed signs of what Greeks would consider education by playing music and founding cities – yet vigorously rejected many other keystones of Greek culture. The Southern Illyrians were people defined by contrasts. Some lived in areas in which one could grow the grape and olive, yet in other more interior regions one had to make do with other, lesser crops like barley or millet. This might have been the reason why it appears hard for Strabo to define exactly to what extent the Southern Illyrians were barbarian or civilised (Sasel Kos, Peoples on the Northern Fringes of the Greek World (2008), pp. 623-6).
+
+Southern Illyrians experienced contact with the Greek world from early on, starting in the Archaic era, with some regions seeing influence take form in princely tombs around 700 BC, although these fell out of style by around 350 BC. Material influences were varied but included burial styles, and even religious cults like that of Diomedes, which spread throughout the eastern Adriatic. The discovery of the Nakovana cave revealed a combination of indigenous rituals involving a large phallic stalagmite, combined with offerings of Greek pottery, which in turn showed records of individuals with Greek names, who had participated throughout the 4th to the 1st centuries BC (Dzino, Contesting Identities of Pre-Roman Illyricum (2012), pp. 74-5). The Southern Illyrians may have accepted some elements of Greek culture but resisted others, with the Delmatae apparently refusing to drink wine, despite having access to it (Dzino (2012), p. 77).  Archaeological findings of Hellenistic material goods are decreasingly common from the fourth to second centuries BC, with most found in areas bordering Macedonia such as Dardania, and almost none found further north. This also possibly indicates a loss of Athenian influence or commercial power, or a redirection of Greek interest to Southern Italy and the Adriatic in this period (Wilkes, The Illyrians (1996), p. 107). The use of Greek goods could also indicate much about regional relationships, with their adoption perhaps showing an alignment with nearby Greek colonists or a desire to climb the local hierarchy, whereas rejection could show opposition to migrating Greeks (Dzino (2012), p. 78). The Southern Illyrians were a disparate set of peoples with varying languages, customs, and rites even within one ethnic group, but in many cases still maintained a conscious sense of shared identity (Barnett, Rethinking Identity, Ethnicity, and ‘Hellenization’ (2017), p. 69).
+
+By the timeframe of RIS, several Southern Illyrian groups were considered strong regional powers. The Ardiaei were renowned seafarers and a menace of the Adriatic coast, raiding even Rome and the western coast of Greece, sometimes reaching waters as far as the Aegean Sea. Theopompus (FGrH 115 F40) acclaimed them to have possessed more than 300,000 serfs at the height of their power. That said, this power was subsequently reduced heavily by the Autariatae and Macedonians, and then later the Romans from 229 BC. Furthermore, the Dardanians threw their weight around constantly, often within Illyria itself, as they vied for influence with the Ardiaei among the Illyrian tribes, and outwardly to the detriment of the Macedonians – so much so that Philip V had to utterly devastate their invasion route to stop them from foraging and supplying on the way to attack him (Hammond, The Kingdoms in Illyria circa 400 - 167 BC (1966), p. 249).
+
+These Southern Illyrian Levy have a light assortment of equipment, mostly of Illyrian origin, as these men were not elites, so were unable to afford imported Greek or Celtic goods. They represent tribal or even more localised clan warriors who serve their community or alliance, and reflect the rather complex nature of social structures found in Southern Illyria (Mihajlovic, Tracing ethnicity backwards the case of the “Central Balkan Tribes” (2014) p. 99). They wield equipment most commonly associated with Illyrians: the Sibyna spear, javelins, as well as small, round shields made with hide or leather with a bronze boss (Wilkes (1996), p. 239). Some of them, exceptionally, wear the Illyrian helmet, to allow for this unit to represent slightly wealthier tribal levies too – not to mention the expectation that these men should be able to fight on the frontline on occasion if need arises!
+
