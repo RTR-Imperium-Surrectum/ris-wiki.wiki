@@ -12,9 +12,10 @@
 |---|---:|---|
 | Attack | 17 | `█████████·` 90% |
 | Charge bonus | 31 | `█████████·` 92% |
-| Armour | 1 | `█·········` 0% |
-| Defence skill | 20 | `█████·····` 48% |
-| Shield | 0 | `█·········` 0% |
+| Defence | 21 | `██········` 21% |
+| &nbsp;&nbsp;· armour | 1 | `█·········` 0% |
+| &nbsp;&nbsp;· defence skill | 20 | `█████·····` 48% |
+| &nbsp;&nbsp;· shield | 0 | `█·········` 0% |
 | Morale | 15 | `█████████·` 91% |
 | Discipline | normal | |
 | Training | untrained | |
@@ -37,6 +38,7 @@
 
 | | Primary | Secondary |
 |---|---|---|
+| Total | 21 | — |
 | Armour | 1 | — |
 | Defence skill | 20 | — |
 | Shield | 0 | — |
@@ -54,6 +56,7 @@
 | Fire delay | 0 |
 | Food consumed (low / high) | 60 / 300 |
 | Formation: close / loose | 1 x 1.2 / 2 x 2.4 · 5 ranks · square |
+| Men per unit | — as the unit file states — the game multiplies this by your unit size |
 
 
 **In battle:** Can sap · Frighten nearby enemy infantry · Warcry improves attack · Very good stamina

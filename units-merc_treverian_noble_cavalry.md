@@ -14,9 +14,10 @@
 |---|---:|---|
 | Attack | 11 | `█████·····` 45% |
 | Charge bonus | 22 | `████████··` 77% |
-| Armour | 6 | `████······` 39% |
-| Defence skill | 20 | `█████·····` 48% |
-| Shield | 5 | `██████····` 58% |
+| Defence | 31 | `█████·····` 47% |
+| &nbsp;&nbsp;· armour | 6 | `████······` 39% |
+| &nbsp;&nbsp;· defence skill | 20 | `█████·····` 48% |
+| &nbsp;&nbsp;· shield | 5 | `██████····` 58% |
 | Morale | 11 | `████······` 40% |
 | Discipline | normal | |
 | Training | untrained | |
@@ -42,6 +43,7 @@
 
 | | Primary | Secondary |
 |---|---|---|
+| Total | 31 | — |
 | Armour | 6 | — |
 | Defence skill | 20 | — |
 | Shield | 5 | — |
@@ -59,6 +61,7 @@
 | Fire delay | 0 |
 | Food consumed (low / high) | 60 / 300 |
 | Formation: close / loose | 2 x 4.8 / 3 x 7.2 · 5 ranks · square |
+| Men per unit | — as the unit file states — the game multiplies this by your unit size |
 
 
 **In battle:** Very good stamina

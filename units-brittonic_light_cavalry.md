@@ -12,9 +12,10 @@
 |---|---:|---|
 | Attack | 9 | `█·········` 14% |
 | Charge bonus | 19 | `███████···` 73% |
-| Armour | 2 | `█·········` 13% |
-| Defence skill | 17 | `████······` 35% |
-| Shield | 3 | `████······` 37% |
+| Defence | 22 | `██········` 24% |
+| &nbsp;&nbsp;· armour | 2 | `█·········` 13% |
+| &nbsp;&nbsp;· defence skill | 17 | `████······` 35% |
+| &nbsp;&nbsp;· shield | 3 | `████······` 37% |
 | Morale | 10 | `███·······` 30% |
 | Discipline | impetuous | |
 | Training | untrained | |
@@ -40,6 +41,7 @@
 
 | | Primary | Secondary |
 |---|---|---|
+| Total | 22 | — |
 | Armour | 2 | — |
 | Defence skill | 17 | — |
 | Shield | 3 | — |
@@ -57,6 +59,7 @@
 | Fire delay | 0 |
 | Food consumed (low / high) | 60 / 300 |
 | Formation: close / loose | 2.2 x 5.2 / 3.96 x 7.28 · 5 ranks · square |
+| Men per unit | — as the unit file states — the game multiplies this by your unit size |
 
 
 **In battle:** Can form Cantabrian circle · Good stamina

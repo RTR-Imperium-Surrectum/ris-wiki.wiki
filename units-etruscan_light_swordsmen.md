@@ -12,15 +12,16 @@
 |---|---:|---|
 | Men per unit | 40 | `███·······` 27% |
 | Attack | 10 | `███·······` 28% |
-| Charge bonus | 11 | `████······` 39% |
-| Armour | 3 | `██········` 22% |
-| Defence skill | 22 | `██████····` 59% |
-| Shield | 4 | `█████·····` 49% |
+| Charge bonus | 10 | `████······` 36% |
+| Defence | 29 | `████······` 41% |
+| &nbsp;&nbsp;· armour | 3 | `██········` 22% |
+| &nbsp;&nbsp;· defence skill | 22 | `██████····` 59% |
+| &nbsp;&nbsp;· shield | 4 | `█████·····` 49% |
 | Morale | 11 | `████······` 40% |
 | Discipline | impetuous | |
 | Training | highly_trained | |
-| Recruitment cost | 1,448 dn | `██········` 15% |
-| Upkeep per turn | 530 dn | `██········` 24% |
+| Recruitment cost | 1,446 dn | `██········` 15% |
+| Upkeep per turn | 529 dn | `██········` 23% |
 | Turns to recruit | 2 |  |
 
 ### Weapons
@@ -28,7 +29,7 @@
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 10 | — |
-| Charge bonus | 11 | — |
+| Charge bonus | 10 | — |
 | Type | melee · blade | — |
 | Damage | piercing | — |
 | Attributes | — | — |
@@ -38,6 +39,7 @@
 
 | | Primary | Secondary |
 |---|---|---|
+| Total | 29 | — |
 | Armour | 3 | — |
 | Defence skill | 22 | — |
 | Shield | 4 | — |
@@ -55,6 +57,7 @@
 | Food consumed (low / high) | 60 / 300 |
 | Mass per man | 0.92 |
 | Formation: close / loose | 1 x 1.2 / 2 x 2.4 · 5 ranks · square |
+| Men per unit | 40 as the unit file states — the game multiplies this by your unit size |
 
 
 **In battle:** Can sap · Good stamina

@@ -11,10 +11,11 @@
 | | | Rank in roster |
 |---|---:|---|
 | Attack | 10 | `███·······` 28% |
-| Charge bonus | 4 | `██········` 21% |
-| Armour | 1 | `█·········` 0% |
-| Defence skill | 16 | `███·······` 28% |
-| Shield | 3 | `████······` 37% |
+| Charge bonus | 4 | `██········` 22% |
+| Defence | 20 | `██········` 19% |
+| &nbsp;&nbsp;· armour | 1 | `█·········` 0% |
+| &nbsp;&nbsp;· defence skill | 16 | `███·······` 28% |
+| &nbsp;&nbsp;· shield | 3 | `████······` 37% |
 | Morale | 6 | `█·········` 6% |
 | Discipline | low | |
 | Training | untrained | |
@@ -40,6 +41,7 @@
 
 | | Primary | Secondary |
 |---|---|---|
+| Total | 20 | — |
 | Armour | 1 | — |
 | Defence skill | 16 | — |
 | Shield | 3 | — |
@@ -56,6 +58,7 @@
 | Fire delay | 0 |
 | Food consumed (low / high) | 60 / 300 |
 | Formation: close / loose | 1.2 x 2.8 / 2.16 x 5.04 · 5 ranks · square |
+| Men per unit | — as the unit file states — the game multiplies this by your unit size |
 
 
 **In battle:** Can hide in long grass · Very good stamina

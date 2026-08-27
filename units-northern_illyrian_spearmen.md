@@ -12,14 +12,15 @@
 |---|---:|---|
 | Men per unit | 40 | `███·······` 27% |
 | Attack | 10 | `███·······` 28% |
-| Charge bonus | 13 | `█████·····` 53% |
-| Armour | 2 | `█·········` 13% |
-| Defence skill | 32 | `██████████` 96% |
-| Shield | 4 | `█████·····` 49% |
+| Charge bonus | 12 | `████······` 43% |
+| Defence | 38 | `███████···` 68% |
+| &nbsp;&nbsp;· armour | 2 | `█·········` 13% |
+| &nbsp;&nbsp;· defence skill | 32 | `██████████` 96% |
+| &nbsp;&nbsp;· shield | 4 | `█████·····` 49% |
 | Morale | 11 | `████······` 40% |
 | Discipline | normal | |
 | Training | untrained | |
-| Recruitment cost | 1,634 dn | `███·······` 29% |
+| Recruitment cost | 1,633 dn | `███·······` 29% |
 | Upkeep per turn | 598 dn | `████······` 43% |
 | Turns to recruit | 2 |  |
 
@@ -28,7 +29,7 @@
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 10 | — |
-| Charge bonus | 13 | — |
+| Charge bonus | 12 | — |
 | Type | melee · blade | — |
 | Damage | piercing | — |
 | Attributes | light_spear · spear_bonus_8 | — |
@@ -38,6 +39,7 @@
 
 | | Primary | Secondary |
 |---|---|---|
+| Total | 38 | — |
 | Armour | 2 | — |
 | Defence skill | 32 | — |
 | Shield | 4 | — |
@@ -55,6 +57,7 @@
 | Food consumed (low / high) | 60 / 300 |
 | Mass per man | 0.9 |
 | Formation: close / loose | 1 x 1.2 / 2 x 2.4 · 5 ranks · square |
+| Men per unit | 40 as the unit file states — the game multiplies this by your unit size |
 
 
 **In battle:** Can hide in long grass · Can sap · Very good stamina

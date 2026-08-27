@@ -15,13 +15,14 @@
 | Men per unit | 30 | `█·········` 8% |
 | Attack | 9 | `█·········` 14% |
 | Charge bonus | 21 | `████████··` 76% |
-| Armour | 1 | `█·········` 0% |
-| Defence skill | 11 | `█·········` 7% |
-| Shield | 5 | `██████····` 58% |
+| Defence | 17 | `█·········` 13% |
+| &nbsp;&nbsp;· armour | 1 | `█·········` 0% |
+| &nbsp;&nbsp;· defence skill | 11 | `█·········` 7% |
+| &nbsp;&nbsp;· shield | 5 | `██████····` 58% |
 | Morale | 10 | `███·······` 30% |
 | Discipline | normal | |
 | Training | untrained | |
-| Recruitment cost | 2,331 dn | `██████····` 63% |
+| Recruitment cost | 2,331 dn | `██████····` 64% |
 | Upkeep per turn | 626 dn | `█████·····` 51% |
 | Turns to recruit | 2 |  |
 
@@ -43,6 +44,7 @@
 
 | | Primary | Secondary |
 |---|---|---|
+| Total | 17 | — |
 | Armour | 1 | — |
 | Defence skill | 11 | — |
 | Shield | 5 | — |
@@ -61,6 +63,7 @@
 | Food consumed (low / high) | 60 / 300 |
 | Mass per man | 2.94 |
 | Formation: close / loose | 2 x 4.8 / 3.6 x 6.72 · 5 ranks · square |
+| Men per unit | 30 as the unit file states — the game multiplies this by your unit size |
 
 
 **In battle:** Can form Cantabrian circle · Very good stamina

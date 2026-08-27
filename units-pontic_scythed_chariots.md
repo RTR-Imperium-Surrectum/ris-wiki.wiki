@@ -13,9 +13,10 @@
 | Men per unit | 18 | `█·········` 6% |
 | Attack | 13 | `██████····` 64% |
 | Charge bonus | 14 | `██████····` 60% |
-| Armour | 16 | `█████████·` 89% |
-| Defence skill | 18 | `████······` 38% |
-| Shield | 0 | `█·········` 0% |
+| Defence | 34 | `██████····` 56% |
+| &nbsp;&nbsp;· armour | 16 | `█████████·` 89% |
+| &nbsp;&nbsp;· defence skill | 18 | `████······` 38% |
+| &nbsp;&nbsp;· shield | 0 | `█·········` 0% |
 | Morale | 14 | `████████··` 79% |
 | Discipline | normal | |
 | Training | highly_trained | |
@@ -43,6 +44,7 @@
 
 | | Primary | Secondary |
 |---|---|---|
+| Total | 34 | — |
 | Armour | 16 | 14 |
 | Defence skill | 18 | 8 |
 | Shield | 0 | — |
@@ -62,6 +64,7 @@
 | Food consumed (low / high) | 60 / 300 |
 | Mass per man | 22.52 |
 | Formation: close / loose | 10 x 12 / 15 x 18 · 2 ranks · square |
+| Men per unit | 18 as the unit file states — the game multiplies this by your unit size |
 
 
 **In battle:** Frighten nearby enemy infantry

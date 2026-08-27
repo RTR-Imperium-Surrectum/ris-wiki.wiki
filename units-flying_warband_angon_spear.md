@@ -11,15 +11,16 @@
 | | | Rank in roster |
 |---|---:|---|
 | Attack | 16 | `█████████·` 89% |
-| Charge bonus | 15 | `██████····` 64% |
-| Armour | 8 | `█████·····` 47% |
-| Defence skill | 31 | `██████████` 95% |
-| Shield | 5 | `██████····` 58% |
+| Charge bonus | 14 | `██████····` 60% |
+| Defence | 44 | `████████··` 84% |
+| &nbsp;&nbsp;· armour | 8 | `█████·····` 47% |
+| &nbsp;&nbsp;· defence skill | 31 | `██████████` 95% |
+| &nbsp;&nbsp;· shield | 5 | `██████····` 58% |
 | Morale | 14 | `████████··` 79% |
 | Discipline | normal | |
 | Training | trained | |
-| Recruitment cost | 2,199 dn | `██████····` 58% |
-| Upkeep per turn | 805 dn | `████████··` 79% |
+| Recruitment cost | 2,197 dn | `██████····` 58% |
+| Upkeep per turn | 804 dn | `████████··` 79% |
 | Turns to recruit | 3 |  |
 
 ### Weapons
@@ -27,7 +28,7 @@
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 16 | 14 |
-| Charge bonus | 15 | 21 |
+| Charge bonus | 14 | 20 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | piercing |
 | Projectile | pilum_imperial | — |
@@ -40,6 +41,7 @@
 
 | | Primary | Secondary |
 |---|---|---|
+| Total | 44 | — |
 | Armour | 8 | — |
 | Defence skill | 31 | — |
 | Shield | 5 | — |
@@ -57,6 +59,7 @@
 | Fire delay | 0 |
 | Food consumed (low / high) | 60 / 300 |
 | Formation: close / loose | 1.2 x 1.4 / 2.4 x 2.8 · 7 ranks · square |
+| Men per unit | — as the unit file states — the game multiplies this by your unit size |
 
 
 **In battle:** Can sap
