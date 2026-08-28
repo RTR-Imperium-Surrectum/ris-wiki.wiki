@@ -10,11 +10,11 @@ The settlement of the region of **[Derbikia](/Tarnholm/ris-wiki/wiki/regions-Der
 
 | | Building chain | Level |
 |:-:|---|---|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__governors_house.png" alt="" width="32"> | [core building](/Tarnholm/ris-wiki/wiki/buildings-core_building) | [**Governor's House**](/Tarnholm/ris-wiki/wiki/buildings-core_building) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/e_hellenistic__gov1.png" alt="" width="32"> | [governmentA](/Tarnholm/ris-wiki/wiki/buildings-governmenta) | [**Dependency**](/Tarnholm/ris-wiki/wiki/buildings-governmenta) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/e_hellenistic__region_base.png" alt="" width="32"> | [hinterland region](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [**Region Information Scroll**](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__nomadic_herding.png" alt="" width="32"> | [nomadic pastoralism](/Tarnholm/ris-wiki/wiki/buildings-nomadic_pastoralism) | [**Nomad Communal Herding (Husbandry)**](/Tarnholm/ris-wiki/wiki/buildings-nomadic_pastoralism) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__camels_1.png" alt="" width="32"> | [camels trade](/Tarnholm/ris-wiki/wiki/buildings-camels_trade) | [**Camel Herd (Rural)**](/Tarnholm/ris-wiki/wiki/buildings-camels_trade) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__governors_house.png" alt="" width="32"> | [Government (governor)](/Tarnholm/ris-wiki/wiki/buildings-core_building) | [**Governor's House**](/Tarnholm/ris-wiki/wiki/buildings-core_building) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/e_hellenistic__gov1.png" alt="" width="32"> | [Government (dependency)](/Tarnholm/ris-wiki/wiki/buildings-governmenta) | [**Dependency**](/Tarnholm/ris-wiki/wiki/buildings-governmenta) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/e_hellenistic__region_base.png" alt="" width="32"> | [Region Information](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [**Region Information Scroll**](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__nomadic_herding.png" alt="" width="32"> | [Nomadic Pastoralism (husbandry)](/Tarnholm/ris-wiki/wiki/buildings-nomadic_pastoralism) | [**Nomad Communal Herding (Husbandry)**](/Tarnholm/ris-wiki/wiki/buildings-nomadic_pastoralism) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__camels_1.png" alt="" width="32"> | [Camel Herd](/Tarnholm/ris-wiki/wiki/buildings-camels_trade) | [**Camel Herd (Rural)**](/Tarnholm/ris-wiki/wiki/buildings-camels_trade) |
 
 ## What can be recruited here
 

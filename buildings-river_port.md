@@ -1,4 +1,4 @@
-# River Ports chain
+# River Ports
 
 [← all buildings](/Tarnholm/ris-wiki/wiki/buildings) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 

@@ -10,15 +10,15 @@ The settlement of the region of **[Lechienia](/Tarnholm/ris-wiki/wiki/regions-Le
 
 | | Building chain | Level |
 |:-:|---|---|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/eastern__governors_villa.png" alt="" width="32"> | [core building](/Tarnholm/ris-wiki/wiki/buildings-core_building) | [**Governor's Villa**](/Tarnholm/ris-wiki/wiki/buildings-core_building) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/eastern__wooden_pallisade.png" alt="" width="32"> | [defenses](/Tarnholm/ris-wiki/wiki/buildings-defenses) | [**Wooden Palisade**](/Tarnholm/ris-wiki/wiki/buildings-defenses) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__gov4.png" alt="" width="32"> | [governmentD](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | [**Homeland**](/Tarnholm/ris-wiki/wiki/buildings-governmentd) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/arab__region_base.png" alt="" width="32"> | [hinterland region](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [**Region Information Scroll**](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/eastern__trader.png" alt="" width="32"> | [market](/Tarnholm/ris-wiki/wiki/buildings-market) | [**Local Barter**](/Tarnholm/ris-wiki/wiki/buildings-market) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/eastern__mic_2.png" alt="" width="32"> | [military industrial complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) | [**Basic Armoury**](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__qanat_well.png" alt="" width="32"> | [qanat farming](/Tarnholm/ris-wiki/wiki/buildings-qanat_farming) | [**Qanat Well (Crops)**](/Tarnholm/ris-wiki/wiki/buildings-qanat_farming) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/eastern__shrine.png" alt="" width="32"> | [temples standard](/Tarnholm/ris-wiki/wiki/buildings-temples_standard) | [**Shrine**](/Tarnholm/ris-wiki/wiki/buildings-temples_standard) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__camels_1.png" alt="" width="32"> | [camels trade](/Tarnholm/ris-wiki/wiki/buildings-camels_trade) | [**Camel Herd (Rural)**](/Tarnholm/ris-wiki/wiki/buildings-camels_trade) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/eastern__governors_villa.png" alt="" width="32"> | [Government (governor)](/Tarnholm/ris-wiki/wiki/buildings-core_building) | [**Governor's Villa**](/Tarnholm/ris-wiki/wiki/buildings-core_building) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/eastern__wooden_pallisade.png" alt="" width="32"> | [Walls](/Tarnholm/ris-wiki/wiki/buildings-defenses) | [**Wooden Palisade**](/Tarnholm/ris-wiki/wiki/buildings-defenses) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__gov4.png" alt="" width="32"> | [Government (homeland)](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | [**Homeland**](/Tarnholm/ris-wiki/wiki/buildings-governmentd) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/arab__region_base.png" alt="" width="32"> | [Region Information](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [**Region Information Scroll**](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/eastern__trader.png" alt="" width="32"> | [Traders](/Tarnholm/ris-wiki/wiki/buildings-market) | [**Local Barter**](/Tarnholm/ris-wiki/wiki/buildings-market) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/eastern__mic_2.png" alt="" width="32"> | [Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) | [**Basic Armoury**](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__qanat_well.png" alt="" width="32"> | [Qanat Irrigated Farming (crops)](/Tarnholm/ris-wiki/wiki/buildings-qanat_farming) | [**Qanat Well (Crops)**](/Tarnholm/ris-wiki/wiki/buildings-qanat_farming) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/eastern__shrine.png" alt="" width="32"> | [Temples](/Tarnholm/ris-wiki/wiki/buildings-temples_standard) | [**Shrine**](/Tarnholm/ris-wiki/wiki/buildings-temples_standard) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__camels_1.png" alt="" width="32"> | [Camel Herd](/Tarnholm/ris-wiki/wiki/buildings-camels_trade) | [**Camel Herd (Rural)**](/Tarnholm/ris-wiki/wiki/buildings-camels_trade) |
 
 ## What can be recruited here
 

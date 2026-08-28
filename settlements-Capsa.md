@@ -10,13 +10,13 @@ The settlement of the region of **[Maxya-Ausea](/Tarnholm/ris-wiki/wiki/regions-
 
 | | Building chain | Level |
 |:-:|---|---|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/eastern__governors_villa.png" alt="" width="32"> | [core building](/Tarnholm/ris-wiki/wiki/buildings-core_building) | [**Governor's Villa**](/Tarnholm/ris-wiki/wiki/buildings-core_building) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/eastern__wooden_pallisade.png" alt="" width="32"> | [defenses](/Tarnholm/ris-wiki/wiki/buildings-defenses) | [**Wooden Palisade**](/Tarnholm/ris-wiki/wiki/buildings-defenses) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/libyan__region_base.png" alt="" width="32"> | [hinterland region](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [**Region Information Scroll**](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/eastern__roads.png" alt="" width="32"> | [hinterland roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads) | [**Roads**](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__irrigation_ditches.png" alt="" width="32"> | [irrigated farming](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming) | [**Irrigation Ditches (Crops)**](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/eastern__trader.png" alt="" width="32"> | [market](/Tarnholm/ris-wiki/wiki/buildings-market) | [**Local Barter**](/Tarnholm/ris-wiki/wiki/buildings-market) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/eastern__farms_1.png" alt="" width="32"> | [dates cultivation](/Tarnholm/ris-wiki/wiki/buildings-dates_cultivation) | [**Date Palm Plantation (Rural)**](/Tarnholm/ris-wiki/wiki/buildings-dates_cultivation) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/eastern__governors_villa.png" alt="" width="32"> | [Government (governor)](/Tarnholm/ris-wiki/wiki/buildings-core_building) | [**Governor's Villa**](/Tarnholm/ris-wiki/wiki/buildings-core_building) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/eastern__wooden_pallisade.png" alt="" width="32"> | [Walls](/Tarnholm/ris-wiki/wiki/buildings-defenses) | [**Wooden Palisade**](/Tarnholm/ris-wiki/wiki/buildings-defenses) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/libyan__region_base.png" alt="" width="32"> | [Region Information](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [**Region Information Scroll**](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/eastern__roads.png" alt="" width="32"> | [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads) | [**Roads**](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__irrigation_ditches.png" alt="" width="32"> | [Irrigated Farming (crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming) | [**Irrigation Ditches (Crops)**](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/eastern__trader.png" alt="" width="32"> | [Traders](/Tarnholm/ris-wiki/wiki/buildings-market) | [**Local Barter**](/Tarnholm/ris-wiki/wiki/buildings-market) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/eastern__farms_1.png" alt="" width="32"> | [Dates Cultivation](/Tarnholm/ris-wiki/wiki/buildings-dates_cultivation) | [**Date Palm Plantation (Rural)**](/Tarnholm/ris-wiki/wiki/buildings-dates_cultivation) |
 
 ## What can be recruited here
 

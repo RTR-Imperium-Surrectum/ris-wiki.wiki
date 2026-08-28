@@ -1,4 +1,4 @@
-# Wooden Arena (Leisure) chain
+# Arena's
 
 [← all buildings](/Tarnholm/ris-wiki/wiki/buildings) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 

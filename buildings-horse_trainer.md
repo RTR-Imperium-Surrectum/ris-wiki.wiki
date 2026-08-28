@@ -1,4 +1,4 @@
-# Horse Trainer (Rural) chain
+# Horse Trainer
 
 [← all buildings](/Tarnholm/ris-wiki/wiki/buildings) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 

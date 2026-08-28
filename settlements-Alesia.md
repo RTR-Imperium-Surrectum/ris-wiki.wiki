@@ -10,10 +10,10 @@ The settlement of the region of **[Mandubia-Blannovia](/Tarnholm/ris-wiki/wiki/r
 
 | | Building chain | Level |
 |:-:|---|---|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/barbarian__governors_house.png" alt="" width="32"> | [core building](/Tarnholm/ris-wiki/wiki/buildings-core_building) | [**Governor's House**](/Tarnholm/ris-wiki/wiki/buildings-core_building) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/barbarian__gov2.png" alt="" width="32"> | [governmentB](/Tarnholm/ris-wiki/wiki/buildings-governmentb) | [**Indirect Rule**](/Tarnholm/ris-wiki/wiki/buildings-governmentb) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/barbarian__region_base.png" alt="" width="32"> | [hinterland region](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [**Region Information Scroll**](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__loggers.png" alt="" width="32"> | [timber industry](/Tarnholm/ris-wiki/wiki/buildings-timber_industry) | [**Lumber Camp (Rural)**](/Tarnholm/ris-wiki/wiki/buildings-timber_industry) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/barbarian__governors_house.png" alt="" width="32"> | [Government (governor)](/Tarnholm/ris-wiki/wiki/buildings-core_building) | [**Governor's House**](/Tarnholm/ris-wiki/wiki/buildings-core_building) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/barbarian__gov2.png" alt="" width="32"> | [Government (indirect rule)](/Tarnholm/ris-wiki/wiki/buildings-governmentb) | [**Indirect Rule**](/Tarnholm/ris-wiki/wiki/buildings-governmentb) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/barbarian__region_base.png" alt="" width="32"> | [Region Information](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [**Region Information Scroll**](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__loggers.png" alt="" width="32"> | [Lumber Industry](/Tarnholm/ris-wiki/wiki/buildings-timber_industry) | [**Lumber Camp (Rural)**](/Tarnholm/ris-wiki/wiki/buildings-timber_industry) |
 
 ## What can be recruited here
 

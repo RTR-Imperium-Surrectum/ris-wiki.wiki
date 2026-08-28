@@ -10,14 +10,14 @@ The settlement of the region of **[Tunesia](/Tarnholm/ris-wiki/wiki/regions-Tune
 
 | | Building chain | Level |
 |:-:|---|---|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/carthaginian__colony_1.png" alt="" width="32"> | [colony](/Tarnholm/ris-wiki/wiki/buildings-colony) | [**Small Colony**](/Tarnholm/ris-wiki/wiki/buildings-colony) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/eastern__governors_house.png" alt="" width="32"> | [core building](/Tarnholm/ris-wiki/wiki/buildings-core_building) | [**Governor's House**](/Tarnholm/ris-wiki/wiki/buildings-core_building) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/carthaginian__gov3.png" alt="" width="32"> | [governmentC](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | [**Direct Rule**](/Tarnholm/ris-wiki/wiki/buildings-governmentc) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/carthaginian__region_base.png" alt="" width="32"> | [hinterland region](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [**Region Information Scroll**](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__irrigation_ditches.png" alt="" width="32"> | [irrigated farming](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming) | [**Irrigation Ditches (Crops)**](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/eastern__trader.png" alt="" width="32"> | [market](/Tarnholm/ris-wiki/wiki/buildings-market) | [**Local Barter**](/Tarnholm/ris-wiki/wiki/buildings-market) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__agroforestry_1.png" alt="" width="32"> | [agroforestry](/Tarnholm/ris-wiki/wiki/buildings-agroforestry) | [**Orchards (Rural)**](/Tarnholm/ris-wiki/wiki/buildings-agroforestry) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/carthaginian__mic_1.png" alt="" width="32"> | [military industrial complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) | [**Training Grounds**](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/carthaginian__colony_1.png" alt="" width="32"> | [Colonies](/Tarnholm/ris-wiki/wiki/buildings-colony) | [**Small Colony**](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/eastern__governors_house.png" alt="" width="32"> | [Government (governor)](/Tarnholm/ris-wiki/wiki/buildings-core_building) | [**Governor's House**](/Tarnholm/ris-wiki/wiki/buildings-core_building) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/carthaginian__gov3.png" alt="" width="32"> | [Government (direct rule)](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | [**Direct Rule**](/Tarnholm/ris-wiki/wiki/buildings-governmentc) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/carthaginian__region_base.png" alt="" width="32"> | [Region Information](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [**Region Information Scroll**](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__irrigation_ditches.png" alt="" width="32"> | [Irrigated Farming (crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming) | [**Irrigation Ditches (Crops)**](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/eastern__trader.png" alt="" width="32"> | [Traders](/Tarnholm/ris-wiki/wiki/buildings-market) | [**Local Barter**](/Tarnholm/ris-wiki/wiki/buildings-market) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__agroforestry_1.png" alt="" width="32"> | [Agroforestry](/Tarnholm/ris-wiki/wiki/buildings-agroforestry) | [**Orchards (Rural)**](/Tarnholm/ris-wiki/wiki/buildings-agroforestry) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/carthaginian__mic_1.png" alt="" width="32"> | [Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) | [**Training Grounds**](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) |
 
 ## What can be recruited here
 

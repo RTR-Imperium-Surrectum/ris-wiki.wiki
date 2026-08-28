@@ -10,14 +10,14 @@ The settlement of the region of **[Bithynia](/Tarnholm/ris-wiki/wiki/regions-Bit
 
 | | Building chain | Level |
 |:-:|---|---|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__governors_house.png" alt="" width="32"> | [core building](/Tarnholm/ris-wiki/wiki/buildings-core_building) | [**Governor's House**](/Tarnholm/ris-wiki/wiki/buildings-core_building) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/greek__gov4.png" alt="" width="32"> | [governmentD](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | [**Homeland**](/Tarnholm/ris-wiki/wiki/buildings-governmentd) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/thracian__region_base.png" alt="" width="32"> | [hinterland region](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [**Region Information Scroll**](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/greek__hospital_1.png" alt="" width="32"> | [hospitals](/Tarnholm/ris-wiki/wiki/buildings-hospitals) | [**Local Healer (Healing)**](/Tarnholm/ris-wiki/wiki/buildings-hospitals) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__irrigation_ditches.png" alt="" width="32"> | [irrigated farming](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming) | [**Irrigation Ditches (Crops)**](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/greek__trader.png" alt="" width="32"> | [market](/Tarnholm/ris-wiki/wiki/buildings-market) | [**Local Barter**](/Tarnholm/ris-wiki/wiki/buildings-market) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__port.png" alt="" width="32"> | [port buildings](/Tarnholm/ris-wiki/wiki/buildings-port_buildings) | [**Trade Port**](/Tarnholm/ris-wiki/wiki/buildings-port_buildings) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__loggers.png" alt="" width="32"> | [timber industry](/Tarnholm/ris-wiki/wiki/buildings-timber_industry) | [**Lumber Camp (Rural)**](/Tarnholm/ris-wiki/wiki/buildings-timber_industry) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__governors_house.png" alt="" width="32"> | [Government (governor)](/Tarnholm/ris-wiki/wiki/buildings-core_building) | [**Governor's House**](/Tarnholm/ris-wiki/wiki/buildings-core_building) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/greek__gov4.png" alt="" width="32"> | [Government (homeland)](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | [**Homeland**](/Tarnholm/ris-wiki/wiki/buildings-governmentd) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/thracian__region_base.png" alt="" width="32"> | [Region Information](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [**Region Information Scroll**](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/greek__hospital_1.png" alt="" width="32"> | [Healing](/Tarnholm/ris-wiki/wiki/buildings-hospitals) | [**Local Healer (Healing)**](/Tarnholm/ris-wiki/wiki/buildings-hospitals) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__irrigation_ditches.png" alt="" width="32"> | [Irrigated Farming (crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming) | [**Irrigation Ditches (Crops)**](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/greek__trader.png" alt="" width="32"> | [Traders](/Tarnholm/ris-wiki/wiki/buildings-market) | [**Local Barter**](/Tarnholm/ris-wiki/wiki/buildings-market) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__port.png" alt="" width="32"> | [Ports](/Tarnholm/ris-wiki/wiki/buildings-port_buildings) | [**Trade Port**](/Tarnholm/ris-wiki/wiki/buildings-port_buildings) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__loggers.png" alt="" width="32"> | [Lumber Industry](/Tarnholm/ris-wiki/wiki/buildings-timber_industry) | [**Lumber Camp (Rural)**](/Tarnholm/ris-wiki/wiki/buildings-timber_industry) |
 
 ## What can be recruited here
 

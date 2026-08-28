@@ -1,4 +1,4 @@
-# Land Clearance (Crops) chain
+# Rainfed Farming (crops)
 
 [← all buildings](/Tarnholm/ris-wiki/wiki/buildings) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 

@@ -10,14 +10,14 @@ The settlement of the region of **[Olbiana-Sardinia](/Tarnholm/ris-wiki/wiki/reg
 
 | | Building chain | Level |
 |:-:|---|---|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/carthaginian__colony_1.png" alt="" width="32"> | [colony](/Tarnholm/ris-wiki/wiki/buildings-colony) | [**Small Colony**](/Tarnholm/ris-wiki/wiki/buildings-colony) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/eastern__governors_house.png" alt="" width="32"> | [core building](/Tarnholm/ris-wiki/wiki/buildings-core_building) | [**Governor's House**](/Tarnholm/ris-wiki/wiki/buildings-core_building) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/carthaginian__gov2.png" alt="" width="32"> | [governmentB](/Tarnholm/ris-wiki/wiki/buildings-governmentb) | [**Indirect Rule**](/Tarnholm/ris-wiki/wiki/buildings-governmentb) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/carthaginian__region_base.png" alt="" width="32"> | [hinterland region](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [**Region Information Scroll**](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/eastern__trader.png" alt="" width="32"> | [market](/Tarnholm/ris-wiki/wiki/buildings-market) | [**Local Barter**](/Tarnholm/ris-wiki/wiki/buildings-market) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/carthaginian__port.png" alt="" width="32"> | [port buildings](/Tarnholm/ris-wiki/wiki/buildings-port_buildings) | [**Trade Port**](/Tarnholm/ris-wiki/wiki/buildings-port_buildings) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__wine_1.png" alt="" width="32"> | [wine industry](/Tarnholm/ris-wiki/wiki/buildings-wine_industry) | [**Grape Orchards (Rural)**](/Tarnholm/ris-wiki/wiki/buildings-wine_industry) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/carthaginian__garrison.png" alt="" width="32"> | [garrison](/Tarnholm/ris-wiki/wiki/buildings-garrison) | [**Local Garrisons**](/Tarnholm/ris-wiki/wiki/buildings-garrison) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/carthaginian__colony_1.png" alt="" width="32"> | [Colonies](/Tarnholm/ris-wiki/wiki/buildings-colony) | [**Small Colony**](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/eastern__governors_house.png" alt="" width="32"> | [Government (governor)](/Tarnholm/ris-wiki/wiki/buildings-core_building) | [**Governor's House**](/Tarnholm/ris-wiki/wiki/buildings-core_building) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/carthaginian__gov2.png" alt="" width="32"> | [Government (indirect rule)](/Tarnholm/ris-wiki/wiki/buildings-governmentb) | [**Indirect Rule**](/Tarnholm/ris-wiki/wiki/buildings-governmentb) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/carthaginian__region_base.png" alt="" width="32"> | [Region Information](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [**Region Information Scroll**](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/eastern__trader.png" alt="" width="32"> | [Traders](/Tarnholm/ris-wiki/wiki/buildings-market) | [**Local Barter**](/Tarnholm/ris-wiki/wiki/buildings-market) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/carthaginian__port.png" alt="" width="32"> | [Ports](/Tarnholm/ris-wiki/wiki/buildings-port_buildings) | [**Trade Port**](/Tarnholm/ris-wiki/wiki/buildings-port_buildings) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__wine_1.png" alt="" width="32"> | [Wine Production](/Tarnholm/ris-wiki/wiki/buildings-wine_industry) | [**Grape Orchards (Rural)**](/Tarnholm/ris-wiki/wiki/buildings-wine_industry) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/carthaginian__garrison.png" alt="" width="32"> | [Garrison](/Tarnholm/ris-wiki/wiki/buildings-garrison) | [**Local Garrisons**](/Tarnholm/ris-wiki/wiki/buildings-garrison) |
 
 ## What can be recruited here
 

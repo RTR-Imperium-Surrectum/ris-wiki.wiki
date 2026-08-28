@@ -10,11 +10,11 @@ The settlement of the region of **[Cenomania Meridionalis](/Tarnholm/ris-wiki/wi
 
 | | Building chain | Level |
 |:-:|---|---|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/barbarian__governors_house.png" alt="" width="32"> | [core building](/Tarnholm/ris-wiki/wiki/buildings-core_building) | [**Governor's House**](/Tarnholm/ris-wiki/wiki/buildings-core_building) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/barbarian__gov4.png" alt="" width="32"> | [governmentD](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | [**Homeland**](/Tarnholm/ris-wiki/wiki/buildings-governmentd) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/barbarian__region_base.png" alt="" width="32"> | [hinterland region](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [**Region Information Scroll**](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/barbarian__farms.png" alt="" width="32"> | [wetland pastoralism](/Tarnholm/ris-wiki/wiki/buildings-wetland_pastoralism) | [**Reedland Pasturing (Adaptive husbandry)**](/Tarnholm/ris-wiki/wiki/buildings-wetland_pastoralism) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__hemp_1.png" alt="" width="32"> | [hemp cultivation](/Tarnholm/ris-wiki/wiki/buildings-hemp_cultivation) | [**Hemp Farm (Rural)**](/Tarnholm/ris-wiki/wiki/buildings-hemp_cultivation) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/barbarian__governors_house.png" alt="" width="32"> | [Government (governor)](/Tarnholm/ris-wiki/wiki/buildings-core_building) | [**Governor's House**](/Tarnholm/ris-wiki/wiki/buildings-core_building) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/barbarian__gov4.png" alt="" width="32"> | [Government (homeland)](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | [**Homeland**](/Tarnholm/ris-wiki/wiki/buildings-governmentd) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/barbarian__region_base.png" alt="" width="32"> | [Region Information](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [**Region Information Scroll**](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/barbarian__farms.png" alt="" width="32"> | [Wetland Pastoralism (adaptive husbandry)](/Tarnholm/ris-wiki/wiki/buildings-wetland_pastoralism) | [**Reedland Pasturing (Adaptive husbandry)**](/Tarnholm/ris-wiki/wiki/buildings-wetland_pastoralism) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__hemp_1.png" alt="" width="32"> | [Hemp Production](/Tarnholm/ris-wiki/wiki/buildings-hemp_cultivation) | [**Hemp Farm (Rural)**](/Tarnholm/ris-wiki/wiki/buildings-hemp_cultivation) |
 
 ## What can be recruited here
 

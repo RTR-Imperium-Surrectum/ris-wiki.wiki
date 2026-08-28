@@ -10,11 +10,11 @@ The settlement of the region of **[Korbeous](/Tarnholm/ris-wiki/wiki/regions-Kor
 
 | | Building chain | Level |
 |:-:|---|---|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__governors_house.png" alt="" width="32"> | [core building](/Tarnholm/ris-wiki/wiki/buildings-core_building) | [**Governor's House**](/Tarnholm/ris-wiki/wiki/buildings-core_building) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/e_hellenistic__gov2.png" alt="" width="32"> | [governmentB](/Tarnholm/ris-wiki/wiki/buildings-governmentb) | [**Indirect Rule**](/Tarnholm/ris-wiki/wiki/buildings-governmentb) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__slope_herding.png" alt="" width="32"> | [highland pastoralism](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism) | [**Slope Pasturing (Husbandry)**](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/e_hellenistic__region_base.png" alt="" width="32"> | [hinterland region](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [**Region Information Scroll**](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/greek__garrison.png" alt="" width="32"> | [garrison](/Tarnholm/ris-wiki/wiki/buildings-garrison) | [**Local Garrisons**](/Tarnholm/ris-wiki/wiki/buildings-garrison) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__governors_house.png" alt="" width="32"> | [Government (governor)](/Tarnholm/ris-wiki/wiki/buildings-core_building) | [**Governor's House**](/Tarnholm/ris-wiki/wiki/buildings-core_building) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/e_hellenistic__gov2.png" alt="" width="32"> | [Government (indirect rule)](/Tarnholm/ris-wiki/wiki/buildings-governmentb) | [**Indirect Rule**](/Tarnholm/ris-wiki/wiki/buildings-governmentb) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__slope_herding.png" alt="" width="32"> | [Highland Pastoralism (husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism) | [**Slope Pasturing (Husbandry)**](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/e_hellenistic__region_base.png" alt="" width="32"> | [Region Information](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [**Region Information Scroll**](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/greek__garrison.png" alt="" width="32"> | [Garrison](/Tarnholm/ris-wiki/wiki/buildings-garrison) | [**Local Garrisons**](/Tarnholm/ris-wiki/wiki/buildings-garrison) |
 
 ## What can be recruited here
 

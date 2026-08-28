@@ -1,4 +1,4 @@
-# Jewellery Crafter (Industry) chain
+# Jeweller Industry
 
 [← all buildings](/Tarnholm/ris-wiki/wiki/buildings) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 

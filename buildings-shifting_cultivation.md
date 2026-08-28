@@ -1,4 +1,4 @@
-# Slash and Burn (Crops) chain
+# Forest Clearance Farming (crops)
 
 [← all buildings](/Tarnholm/ris-wiki/wiki/buildings) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 

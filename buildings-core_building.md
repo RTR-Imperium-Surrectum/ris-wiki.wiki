@@ -1,4 +1,4 @@
-# Governor's House chain
+# Government (governor)
 
 [← all buildings](/Tarnholm/ris-wiki/wiki/buildings) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 

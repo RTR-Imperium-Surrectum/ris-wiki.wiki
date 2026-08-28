@@ -1,4 +1,4 @@
-# Small Papyrus Plantation (Rural) chain
+# Papyrus Exploitation
 
 [← all buildings](/Tarnholm/ris-wiki/wiki/buildings) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 

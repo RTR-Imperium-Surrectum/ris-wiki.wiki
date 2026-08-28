@@ -44,7 +44,7 @@ One level declares `settlement_min village`, so it is the building a settlement 
 
 | | Level | Chain |
 |:-:|---|---|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__governors_house.png" alt="" width="32"> | [**Governor's House**](/Tarnholm/ris-wiki/wiki/buildings-core_building) | [core building](/Tarnholm/ris-wiki/wiki/buildings-core_building) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__governors_house.png" alt="" width="32"> | [**Governor's House**](/Tarnholm/ris-wiki/wiki/buildings-core_building) | [Government (governor)](/Tarnholm/ris-wiki/wiki/buildings-core_building) |
 
 ### Units first raisable here — 0
 

@@ -319,11 +319,12 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 </details>
 
 <details>
-<summary>How it is gained — 1 trigger, on coming of age</summary>
+<summary>How it is gained — 2 triggers, on coming of age</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
 | on coming of age | +1 | 100% | `FactionType carthage and FatherTrait Barca = 1` |
+| on coming of age | +1 | 100% | `FactionType carthage and FatherTrait HamilcarBarcaBiography = 1` |
 
 </details>
 

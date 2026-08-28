@@ -1,4 +1,4 @@
-# Mast Pasturing (Adaptive husbandry) chain
+# Forest Pastoralism (adaptive husbandry)
 
 [← all buildings](/Tarnholm/ris-wiki/wiki/buildings) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 

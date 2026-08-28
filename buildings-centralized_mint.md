@@ -1,4 +1,4 @@
-# State Mint (Civic) chain
+# Centralized Mint
 
 [← all buildings](/Tarnholm/ris-wiki/wiki/buildings) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 

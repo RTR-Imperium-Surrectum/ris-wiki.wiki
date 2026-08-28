@@ -1,4 +1,4 @@
-# Silk Trader (Urban) chain
+# Silk Trade
 
 [← all buildings](/Tarnholm/ris-wiki/wiki/buildings) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 

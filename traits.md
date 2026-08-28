@@ -18,8 +18,8 @@ measured rather than assumed:
 | has a display name in export_vnvs.txt | 3,974 |
 | is not marked Hidden | 3,846 |
 | has at least one Effect line | 2,888 |
-| is reachable by a trigger | 3,356 |
-| not Hidden AND reachable by a trigger | 3,237 |
+| is reachable by a trigger | 3,357 |
+| not Hidden AND reachable by a trigger | 3,238 |
 
 Every level of every trait has a display name in the text files — the file is generated from
 a spreadsheet, machinery included — so the name test selects nothing. Requiring an Effect
@@ -35,8 +35,8 @@ The 128 hidden traits, so the exclusion is inspectable: `Immortal`, `FasterChara
 
 - **A trait is a ladder of levels.** Points accumulate through triggers — battles fought,
   turns idle, buildings raised — and each level shows once its points reach that level's
-  threshold. The 3,846 visible traits carry 5,390 levels between them, fed by 14,297 triggers and
-  25,631 award rules.
+  threshold. The 3,846 visible traits carry 5,390 levels between them, fed by 14,299 triggers and
+  25,633 award rules.
 - **Traits pull against each other.** 2,340 of the visible traits name anti-traits: points in
   one drain the other, so a character drifts toward drink or sobriety, courage or cowardice,
   never both.

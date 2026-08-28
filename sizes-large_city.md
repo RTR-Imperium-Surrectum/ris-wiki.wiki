@@ -47,52 +47,52 @@ But descr_sm_settlements.txt, which is where a culture gets its strategy-map mod
 
 | | Level | Chain |
 |:-:|---|---|
-|  | [**Academy (Civic)**](/Tarnholm/ris-wiki/wiki/buildings-academic) | [academic](/Tarnholm/ris-wiki/wiki/buildings-academic) |
-|  | [**Amber Exports (Urban)**](/Tarnholm/ris-wiki/wiki/buildings-amber_trader) | [amber trader](/Tarnholm/ris-wiki/wiki/buildings-amber_trader) |
-|  | [**Amphitheatre (Leisure)**](/Tarnholm/ris-wiki/wiki/buildings-amphitheatres) | [amphitheatres](/Tarnholm/ris-wiki/wiki/buildings-amphitheatres) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/carthaginian__aqueduct.png" alt="" width="32"> | [**Aqueduct (Sanitation)**](/Tarnholm/ris-wiki/wiki/buildings-health) | [health](/Tarnholm/ris-wiki/wiki/buildings-health) |
-|  | [**Awesome Temple**](/Tarnholm/ris-wiki/wiki/buildings-temples_standard) | [temples standard](/Tarnholm/ris-wiki/wiki/buildings-temples_standard) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__bakery.png" alt="" width="32"> | [**Baking Guild (Urban)**](/Tarnholm/ris-wiki/wiki/buildings-grain_industry) | [grain industry](/Tarnholm/ris-wiki/wiki/buildings-grain_industry) |
-|  | [**Barracks and Foundry Complex**](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) | [military industrial complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) |
-|  | [**Court of Law (Civic)**](/Tarnholm/ris-wiki/wiki/buildings-justice_court) | [justice court](/Tarnholm/ris-wiki/wiki/buildings-justice_court) |
-|  | [**Crop Rotation (Crops)**](/Tarnholm/ris-wiki/wiki/buildings-rainfed_farming) | [rainfed farming](/Tarnholm/ris-wiki/wiki/buildings-rainfed_farming) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__dockyard.png" alt="" width="32"> | [**Dockyard**](/Tarnholm/ris-wiki/wiki/buildings-port_buildings) | [port buildings](/Tarnholm/ris-wiki/wiki/buildings-port_buildings) |
-|  | [**Dye Exports (Urban)**](/Tarnholm/ris-wiki/wiki/buildings-dyes_production) | [dyes production](/Tarnholm/ris-wiki/wiki/buildings-dyes_production) |
-|  | [**Farms+3**](/Tarnholm/ris-wiki/wiki/buildings-farms) | [farms](/Tarnholm/ris-wiki/wiki/buildings-farms) |
-|  | [**Fine Pottery Factory (Urban)**](/Tarnholm/ris-wiki/wiki/buildings-pottery_production) | [pottery production](/Tarnholm/ris-wiki/wiki/buildings-pottery_production) |
-|  | [**Foundry (Industry)**](/Tarnholm/ris-wiki/wiki/buildings-smith) | [smith](/Tarnholm/ris-wiki/wiki/buildings-smith) |
-|  | [**Garum Factory (Urban)**](/Tarnholm/ris-wiki/wiki/buildings-salted_fish) | [salted fish](/Tarnholm/ris-wiki/wiki/buildings-salted_fish) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__glass_production_3.png" alt="" width="32"> | [**Glassware Workshop (Urban)**](/Tarnholm/ris-wiki/wiki/buildings-glass_production) | [glass production](/Tarnholm/ris-wiki/wiki/buildings-glass_production) |
-|  | [**Grain Export Port (Food trade)**](/Tarnholm/ris-wiki/wiki/buildings-food_storage) | [food storage](/Tarnholm/ris-wiki/wiki/buildings-food_storage) |
-|  | [**Great Droveways (Husbandry)**](/Tarnholm/ris-wiki/wiki/buildings-sedentary_animal_husbandry) | [sedentary animal husbandry](/Tarnholm/ris-wiki/wiki/buildings-sedentary_animal_husbandry) |
-|  | [**Great Transhumance Roads (Husbandry)**](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism) | [highland pastoralism](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__highways.png" alt="" width="32"> | [**Highways**](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads) | [hinterland roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads) |
-|  | [**Hippodrome (Leisure)**](/Tarnholm/ris-wiki/wiki/buildings-racing_stadium) | [racing stadium](/Tarnholm/ris-wiki/wiki/buildings-racing_stadium) |
-|  | [**Honey and Wax Exports (Rural)**](/Tarnholm/ris-wiki/wiki/buildings-honey_industry) | [honey industry](/Tarnholm/ris-wiki/wiki/buildings-honey_industry) |
-|  | [**Huge Grain Import Network (Food trade)**](/Tarnholm/ris-wiki/wiki/buildings-grain_imports) | [grain imports](/Tarnholm/ris-wiki/wiki/buildings-grain_imports) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/eastern__imperial_palace.png" alt="" width="32"> | [**Imperial Palace**](/Tarnholm/ris-wiki/wiki/buildings-core_building) | [core building](/Tarnholm/ris-wiki/wiki/buildings-core_building) |
-|  | [**Imperial Treasury**](/Tarnholm/ris-wiki/wiki/buildings-capital_treasury) | [capital treasury](/Tarnholm/ris-wiki/wiki/buildings-capital_treasury) |
-|  | [**Incense Caravan (Urban)**](/Tarnholm/ris-wiki/wiki/buildings-incense_trader) | [incense trader](/Tarnholm/ris-wiki/wiki/buildings-incense_trader) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__irrigation_aquaducts.png" alt="" width="32"> | [**Irrigation Aqueducts (Crops)**](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming) | [irrigated farming](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming) |
-|  | [**Jewellers Quarter (Industry)**](/Tarnholm/ris-wiki/wiki/buildings-jewelry) | [jewelry](/Tarnholm/ris-wiki/wiki/buildings-jewelry) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/eastern__great_forum.png" alt="" width="32"> | [**Large Forum**](/Tarnholm/ris-wiki/wiki/buildings-market) | [market](/Tarnholm/ris-wiki/wiki/buildings-market) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/greek__large_stone_wall.png" alt="" width="32"> | [**Large Stone Wall**](/Tarnholm/ris-wiki/wiki/buildings-defenses) | [defenses](/Tarnholm/ris-wiki/wiki/buildings-defenses) |
-|  | [**Lowland Deforestation (Crops)**](/Tarnholm/ris-wiki/wiki/buildings-shifting_cultivation) | [shifting cultivation](/Tarnholm/ris-wiki/wiki/buildings-shifting_cultivation) |
-|  | [**Luxury Clothiers Quarter(Urban)**](/Tarnholm/ris-wiki/wiki/buildings-textiles_production) | [textiles production](/Tarnholm/ris-wiki/wiki/buildings-textiles_production) |
-|  | [**Medicine and Perfume Export (Urban)**](/Tarnholm/ris-wiki/wiki/buildings-perfumes_industry) | [perfumes industry](/Tarnholm/ris-wiki/wiki/buildings-perfumes_industry) |
-|  | [**Metalworking District (Industry)**](/Tarnholm/ris-wiki/wiki/buildings-artisans) | [artisans](/Tarnholm/ris-wiki/wiki/buildings-artisans) |
-|  | [**Olive Oil Exports (Rural)**](/Tarnholm/ris-wiki/wiki/buildings-olive_cultivation) | [olive cultivation](/Tarnholm/ris-wiki/wiki/buildings-olive_cultivation) |
-|  | [**Papyrus Supply (Rural)**](/Tarnholm/ris-wiki/wiki/buildings-papyrus_maker) | [papyrus maker](/Tarnholm/ris-wiki/wiki/buildings-papyrus_maker) |
-|  | [**Parchment Maker (Urban)**](/Tarnholm/ris-wiki/wiki/buildings-hides_industry) | [hides industry](/Tarnholm/ris-wiki/wiki/buildings-hides_industry) |
-|  | [**Purple Dye Factory (Industry)**](/Tarnholm/ris-wiki/wiki/buildings-purple_dye_production) | [purple dye production](/Tarnholm/ris-wiki/wiki/buildings-purple_dye_production) |
-|  | [**River Diversion Dyke (Crops)**](/Tarnholm/ris-wiki/wiki/buildings-marsh_reclamation) | [marsh reclamation](/Tarnholm/ris-wiki/wiki/buildings-marsh_reclamation) |
-|  | [**Secret Police HQ**](/Tarnholm/ris-wiki/wiki/buildings-despotic_law) | [despotic law](/Tarnholm/ris-wiki/wiki/buildings-despotic_law) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__silk_3.png" alt="" width="32"> | [**Silk Market (Urban)**](/Tarnholm/ris-wiki/wiki/buildings-silk_trader) | [silk trader](/Tarnholm/ris-wiki/wiki/buildings-silk_trader) |
-|  | [**Slave Trading Hub (Urban)**](/Tarnholm/ris-wiki/wiki/buildings-slave_market) | [slave market](/Tarnholm/ris-wiki/wiki/buildings-slave_market) |
-|  | [**Spices Exports (Urban)**](/Tarnholm/ris-wiki/wiki/buildings-spices_trading) | [spices trading](/Tarnholm/ris-wiki/wiki/buildings-spices_trading) |
-|  | [**Sulphur Fumigant Exports (Industry)**](/Tarnholm/ris-wiki/wiki/buildings-sulphur_industry) | [sulphur industry](/Tarnholm/ris-wiki/wiki/buildings-sulphur_industry) |
-|  | [**Theatre (Leisure)**](/Tarnholm/ris-wiki/wiki/buildings-theatres) | [theatres](/Tarnholm/ris-wiki/wiki/buildings-theatres) |
-|  | [**Wine Exports (Rural)**](/Tarnholm/ris-wiki/wiki/buildings-wine_industry) | [wine industry](/Tarnholm/ris-wiki/wiki/buildings-wine_industry) |
+|  | [**Academy (Civic)**](/Tarnholm/ris-wiki/wiki/buildings-academic) | [Academies](/Tarnholm/ris-wiki/wiki/buildings-academic) |
+|  | [**Amber Exports (Urban)**](/Tarnholm/ris-wiki/wiki/buildings-amber_trader) | [Amber Trader](/Tarnholm/ris-wiki/wiki/buildings-amber_trader) |
+|  | [**Amphitheatre (Leisure)**](/Tarnholm/ris-wiki/wiki/buildings-amphitheatres) | [Arena's](/Tarnholm/ris-wiki/wiki/buildings-amphitheatres) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/carthaginian__aqueduct.png" alt="" width="32"> | [**Aqueduct (Sanitation)**](/Tarnholm/ris-wiki/wiki/buildings-health) | [Sanitation](/Tarnholm/ris-wiki/wiki/buildings-health) |
+|  | [**Awesome Temple**](/Tarnholm/ris-wiki/wiki/buildings-temples_standard) | [Temples](/Tarnholm/ris-wiki/wiki/buildings-temples_standard) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__bakery.png" alt="" width="32"> | [**Baking Guild (Urban)**](/Tarnholm/ris-wiki/wiki/buildings-grain_industry) | [Grain Industry](/Tarnholm/ris-wiki/wiki/buildings-grain_industry) |
+|  | [**Barracks and Foundry Complex**](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) | [Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) |
+|  | [**Court of Law (Civic)**](/Tarnholm/ris-wiki/wiki/buildings-justice_court) | [Justice System](/Tarnholm/ris-wiki/wiki/buildings-justice_court) |
+|  | [**Crop Rotation (Crops)**](/Tarnholm/ris-wiki/wiki/buildings-rainfed_farming) | [Rainfed Farming (crops)](/Tarnholm/ris-wiki/wiki/buildings-rainfed_farming) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__dockyard.png" alt="" width="32"> | [**Dockyard**](/Tarnholm/ris-wiki/wiki/buildings-port_buildings) | [Ports](/Tarnholm/ris-wiki/wiki/buildings-port_buildings) |
+|  | [**Dye Exports (Urban)**](/Tarnholm/ris-wiki/wiki/buildings-dyes_production) | [Dye Industry](/Tarnholm/ris-wiki/wiki/buildings-dyes_production) |
+|  | [**Farms+3**](/Tarnholm/ris-wiki/wiki/buildings-farms) | [Farms](/Tarnholm/ris-wiki/wiki/buildings-farms) |
+|  | [**Fine Pottery Factory (Urban)**](/Tarnholm/ris-wiki/wiki/buildings-pottery_production) | [Pottery Production](/Tarnholm/ris-wiki/wiki/buildings-pottery_production) |
+|  | [**Foundry (Industry)**](/Tarnholm/ris-wiki/wiki/buildings-smith) | [Weaponsmiths](/Tarnholm/ris-wiki/wiki/buildings-smith) |
+|  | [**Garum Factory (Urban)**](/Tarnholm/ris-wiki/wiki/buildings-salted_fish) | [Fish Salting Industry](/Tarnholm/ris-wiki/wiki/buildings-salted_fish) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__glass_production_3.png" alt="" width="32"> | [**Glassware Workshop (Urban)**](/Tarnholm/ris-wiki/wiki/buildings-glass_production) | [Glass Industry](/Tarnholm/ris-wiki/wiki/buildings-glass_production) |
+|  | [**Grain Export Port (Food trade)**](/Tarnholm/ris-wiki/wiki/buildings-food_storage) | [Granary](/Tarnholm/ris-wiki/wiki/buildings-food_storage) |
+|  | [**Great Droveways (Husbandry)**](/Tarnholm/ris-wiki/wiki/buildings-sedentary_animal_husbandry) | [Open Field Pasturing (husbandry)](/Tarnholm/ris-wiki/wiki/buildings-sedentary_animal_husbandry) |
+|  | [**Great Transhumance Roads (Husbandry)**](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism) | [Highland Pastoralism (husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__highways.png" alt="" width="32"> | [**Highways**](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads) | [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads) |
+|  | [**Hippodrome (Leisure)**](/Tarnholm/ris-wiki/wiki/buildings-racing_stadium) | [Racing & Athletics](/Tarnholm/ris-wiki/wiki/buildings-racing_stadium) |
+|  | [**Honey and Wax Exports (Rural)**](/Tarnholm/ris-wiki/wiki/buildings-honey_industry) | [Beekeepers](/Tarnholm/ris-wiki/wiki/buildings-honey_industry) |
+|  | [**Huge Grain Import Network (Food trade)**](/Tarnholm/ris-wiki/wiki/buildings-grain_imports) | [Grain Imports](/Tarnholm/ris-wiki/wiki/buildings-grain_imports) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/eastern__imperial_palace.png" alt="" width="32"> | [**Imperial Palace**](/Tarnholm/ris-wiki/wiki/buildings-core_building) | [Government (governor)](/Tarnholm/ris-wiki/wiki/buildings-core_building) |
+|  | [**Imperial Treasury**](/Tarnholm/ris-wiki/wiki/buildings-capital_treasury) | [Capital Treasury](/Tarnholm/ris-wiki/wiki/buildings-capital_treasury) |
+|  | [**Incense Caravan (Urban)**](/Tarnholm/ris-wiki/wiki/buildings-incense_trader) | [Incense Trader](/Tarnholm/ris-wiki/wiki/buildings-incense_trader) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__irrigation_aquaducts.png" alt="" width="32"> | [**Irrigation Aqueducts (Crops)**](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming) | [Irrigated Farming (crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming) |
+|  | [**Jewellers Quarter (Industry)**](/Tarnholm/ris-wiki/wiki/buildings-jewelry) | [Jeweller Industry](/Tarnholm/ris-wiki/wiki/buildings-jewelry) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/eastern__great_forum.png" alt="" width="32"> | [**Large Forum**](/Tarnholm/ris-wiki/wiki/buildings-market) | [Traders](/Tarnholm/ris-wiki/wiki/buildings-market) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/greek__large_stone_wall.png" alt="" width="32"> | [**Large Stone Wall**](/Tarnholm/ris-wiki/wiki/buildings-defenses) | [Walls](/Tarnholm/ris-wiki/wiki/buildings-defenses) |
+|  | [**Lowland Deforestation (Crops)**](/Tarnholm/ris-wiki/wiki/buildings-shifting_cultivation) | [Forest Clearance Farming (crops)](/Tarnholm/ris-wiki/wiki/buildings-shifting_cultivation) |
+|  | [**Luxury Clothiers Quarter(Urban)**](/Tarnholm/ris-wiki/wiki/buildings-textiles_production) | [Textile Production](/Tarnholm/ris-wiki/wiki/buildings-textiles_production) |
+|  | [**Medicine and Perfume Export (Urban)**](/Tarnholm/ris-wiki/wiki/buildings-perfumes_industry) | [Medicinal Herbs & Perfumes](/Tarnholm/ris-wiki/wiki/buildings-perfumes_industry) |
+|  | [**Metalworking District (Industry)**](/Tarnholm/ris-wiki/wiki/buildings-artisans) | [Metalworkers](/Tarnholm/ris-wiki/wiki/buildings-artisans) |
+|  | [**Olive Oil Exports (Rural)**](/Tarnholm/ris-wiki/wiki/buildings-olive_cultivation) | [Olive Oil Production](/Tarnholm/ris-wiki/wiki/buildings-olive_cultivation) |
+|  | [**Papyrus Supply (Rural)**](/Tarnholm/ris-wiki/wiki/buildings-papyrus_maker) | [Papyrus Exploitation](/Tarnholm/ris-wiki/wiki/buildings-papyrus_maker) |
+|  | [**Parchment Maker (Urban)**](/Tarnholm/ris-wiki/wiki/buildings-hides_industry) | [Hides Industry](/Tarnholm/ris-wiki/wiki/buildings-hides_industry) |
+|  | [**Purple Dye Factory (Industry)**](/Tarnholm/ris-wiki/wiki/buildings-purple_dye_production) | [Purple Dye Industry](/Tarnholm/ris-wiki/wiki/buildings-purple_dye_production) |
+|  | [**River Diversion Dyke (Crops)**](/Tarnholm/ris-wiki/wiki/buildings-marsh_reclamation) | [Marshland Reclamation Farming (crops)](/Tarnholm/ris-wiki/wiki/buildings-marsh_reclamation) |
+|  | [**Secret Police HQ**](/Tarnholm/ris-wiki/wiki/buildings-despotic_law) | [Execution Square](/Tarnholm/ris-wiki/wiki/buildings-despotic_law) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__silk_3.png" alt="" width="32"> | [**Silk Market (Urban)**](/Tarnholm/ris-wiki/wiki/buildings-silk_trader) | [Silk Trade](/Tarnholm/ris-wiki/wiki/buildings-silk_trader) |
+|  | [**Slave Trading Hub (Urban)**](/Tarnholm/ris-wiki/wiki/buildings-slave_market) | [Slave Market](/Tarnholm/ris-wiki/wiki/buildings-slave_market) |
+|  | [**Spices Exports (Urban)**](/Tarnholm/ris-wiki/wiki/buildings-spices_trading) | [Spices Trader](/Tarnholm/ris-wiki/wiki/buildings-spices_trading) |
+|  | [**Sulphur Fumigant Exports (Industry)**](/Tarnholm/ris-wiki/wiki/buildings-sulphur_industry) | [Sulphur Industry](/Tarnholm/ris-wiki/wiki/buildings-sulphur_industry) |
+|  | [**Theatre (Leisure)**](/Tarnholm/ris-wiki/wiki/buildings-theatres) | [Theatre & Music](/Tarnholm/ris-wiki/wiki/buildings-theatres) |
+|  | [**Wine Exports (Rural)**](/Tarnholm/ris-wiki/wiki/buildings-wine_industry) | [Wine Production](/Tarnholm/ris-wiki/wiki/buildings-wine_industry) |
 
 </details>
 

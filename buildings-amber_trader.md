@@ -1,4 +1,4 @@
-# Amber Collectors (Urban) chain
+# Amber Trader
 
 [← all buildings](/Tarnholm/ris-wiki/wiki/buildings) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 

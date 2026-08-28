@@ -1,4 +1,4 @@
-# Acropolis of Athens chain
+# Unique Buildings
 
 [← all buildings](/Tarnholm/ris-wiki/wiki/buildings) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 

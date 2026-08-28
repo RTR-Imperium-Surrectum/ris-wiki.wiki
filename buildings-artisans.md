@@ -1,4 +1,4 @@
-# Toolmakers' Workshop (Industry) chain
+# Metalworkers
 
 [← all buildings](/Tarnholm/ris-wiki/wiki/buildings) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 

@@ -1,4 +1,4 @@
-# Stone Quarry (Industry) chain
+# Stone Quarry
 
 [← all buildings](/Tarnholm/ris-wiki/wiki/buildings) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 

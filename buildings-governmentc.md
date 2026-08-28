@@ -1,4 +1,4 @@
-# Direct Rule
+# Government (direct rule)
 
 [← all buildings](/Tarnholm/ris-wiki/wiki/buildings) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 

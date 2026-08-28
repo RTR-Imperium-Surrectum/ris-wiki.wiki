@@ -1,4 +1,4 @@
-# Slave Trader (Urban) chain
+# Slave Market
 
 [← all buildings](/Tarnholm/ris-wiki/wiki/buildings) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 

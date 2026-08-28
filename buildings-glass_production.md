@@ -1,4 +1,4 @@
-# Small Glass Reworking Shop (Urban) chain
+# Glass Industry
 
 [← all buildings](/Tarnholm/ris-wiki/wiki/buildings) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 

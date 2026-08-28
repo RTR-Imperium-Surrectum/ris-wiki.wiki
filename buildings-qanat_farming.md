@@ -1,4 +1,4 @@
-# Qanat Well (Crops) chain
+# Qanat Irrigated Farming (crops)
 
 [← all buildings](/Tarnholm/ris-wiki/wiki/buildings) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 

@@ -1,4 +1,4 @@
-# Nomad Communal Herding (Husbandry) chain
+# Nomadic Pastoralism (husbandry)
 
 [← all buildings](/Tarnholm/ris-wiki/wiki/buildings) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 

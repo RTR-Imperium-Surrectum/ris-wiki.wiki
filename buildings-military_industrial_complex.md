@@ -1,4 +1,4 @@
-# Training Grounds chain
+# Military Industrial Complex
 
 [← all buildings](/Tarnholm/ris-wiki/wiki/buildings) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 

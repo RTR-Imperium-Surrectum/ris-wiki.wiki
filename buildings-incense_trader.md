@@ -1,4 +1,4 @@
-# Incense Resin Collectors (Urban) chain
+# Incense Trader
 
 [← all buildings](/Tarnholm/ris-wiki/wiki/buildings) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 

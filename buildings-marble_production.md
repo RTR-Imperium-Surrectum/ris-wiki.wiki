@@ -1,4 +1,4 @@
-# Marble Pit (Industry) chain
+# Marble Extraction
 
 [← all buildings](/Tarnholm/ris-wiki/wiki/buildings) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 

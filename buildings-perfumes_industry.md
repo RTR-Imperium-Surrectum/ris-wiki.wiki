@@ -1,4 +1,4 @@
-# Herb gatherer (Urban) chain
+# Medicinal Herbs & Perfumes
 
 [← all buildings](/Tarnholm/ris-wiki/wiki/buildings) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
