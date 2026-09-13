@@ -30,10 +30,10 @@ The mod calls this good `slave_trade` internally; that is the word the condition
 
 ## Where it is found
 
-**99** markers on the map, 134 in total quantity, across **99** regions.
+**100** markers on the map, 135 in total quantity, across **100** regions.
 
 <details>
-<summary>Who holds those regions at the campaign start (46 factions)</summary>
+<summary>Who holds those regions at the campaign start (47 factions)</summary>
 
 | Faction | Regions |
 |---|---:|
@@ -46,6 +46,7 @@ The mod calls this good `slave_trade` internally; that is the word the condition
 | [Massalia](/Tarnholm/ris-wiki/wiki/factions-massalia) | 2 |
 | [Allobroges](/Tarnholm/ris-wiki/wiki/factions-allobroges) | 1 |
 | [Ambrones](/Tarnholm/ris-wiki/wiki/factions-ambrones) | 1 |
+| [Ardiaei](/Tarnholm/ris-wiki/wiki/factions-ardiaei) | 1 |
 | [Atropatene](/Tarnholm/ris-wiki/wiki/factions-atropatene) | 1 |
 | [Belgae](/Tarnholm/ris-wiki/wiki/factions-belgae) | 1 |
 | [Bithynia](/Tarnholm/ris-wiki/wiki/factions-bithynia) | 1 |
@@ -87,7 +88,7 @@ The mod calls this good `slave_trade` internally; that is the word the condition
 </details>
 
 <details>
-<summary>Every region that has it (99)</summary>
+<summary>Every region that has it (100)</summary>
 
 | Region | Amount | Held at the campaign start by |
 |---|---:|---|
@@ -123,6 +124,7 @@ The mod calls this good `slave_trade` internally; that is the word the condition
 | [Ambiana](/Tarnholm/ris-wiki/wiki/regions-Ambiana) | 1 | [Belgae](/Tarnholm/ris-wiki/wiki/factions-belgae) |
 | [Ambronia](/Tarnholm/ris-wiki/wiki/regions-Ambronia) | 1 | [Ambrones](/Tarnholm/ris-wiki/wiki/factions-ambrones) |
 | [Anatolike Isauria](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Isauria) | 1 | Rebels |
+| [Ardiaia](/Tarnholm/ris-wiki/wiki/regions-Ardiaia) | 1 | [Ardiaei](/Tarnholm/ris-wiki/wiki/factions-ardiaei) |
 | [Borysthenes](/Tarnholm/ris-wiki/wiki/regions-Borysthenes) | 1 | Rebels |
 | [Boudinia-Gelonia](/Tarnholm/ris-wiki/wiki/regions-Boudinia-Gelonia) | 1 | Rebels |
 | [Calabria](/Tarnholm/ris-wiki/wiki/regions-Calabria) | 1 | [Messapians](/Tarnholm/ris-wiki/wiki/factions-messapians) |

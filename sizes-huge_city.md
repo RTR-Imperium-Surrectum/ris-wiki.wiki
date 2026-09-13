@@ -107,9 +107,9 @@ file mention a settlement size at all._
 | Settlement | Held by | Population | Buildings |
 |---|---|---:|---:|
 | [Alexandria](/Tarnholm/ris-wiki/wiki/settlements-Alexandria) ★ | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) | 20,000 | 16 |
-| [Antioch](/Tarnholm/ris-wiki/wiki/settlements-Antioch) ★ | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 15,000 | 14 |
+| [Antioch](/Tarnholm/ris-wiki/wiki/settlements-Antioch) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 15,000 | 13 |
 | [Carthage](/Tarnholm/ris-wiki/wiki/settlements-Carthage) ★ | [Carthage](/Tarnholm/ris-wiki/wiki/factions-carthage) | 17,000 | 16 |
-| [Seleucia](/Tarnholm/ris-wiki/wiki/settlements-Seleucia) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 16,000 | 15 |
+| [Seleucia](/Tarnholm/ris-wiki/wiki/settlements-Seleucia) ★ | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 16,000 | 16 |
 
 </details>
 

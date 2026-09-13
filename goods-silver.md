@@ -33,10 +33,10 @@ The mod calls this good `silver` internally; that is the word the conditions on 
 
 ## Where it is found
 
-**89** markers on the map, 131 in total quantity, across **89** regions.
+**90** markers on the map, 132 in total quantity, across **90** regions.
 
 <details>
-<summary>Who holds those regions at the campaign start (36 factions)</summary>
+<summary>Who holds those regions at the campaign start (37 factions)</summary>
 
 | Faction | Regions |
 |---|---:|
@@ -76,11 +76,12 @@ The mod calls this good `silver` internally; that is the word the conditions on 
 | [Sophene](/Tarnholm/ris-wiki/wiki/factions-sophene) | 1 |
 | [Sugambri](/Tarnholm/ris-wiki/wiki/factions-sugambri) | 1 |
 | [Tencteri](/Tarnholm/ris-wiki/wiki/factions-tencteri) | 1 |
+| [Tylis](/Tarnholm/ris-wiki/wiki/factions-tylis) | 1 |
 
 </details>
 
 <details>
-<summary>Every region that has it (89)</summary>
+<summary>Every region that has it (90)</summary>
 
 | Region | Amount | Held at the campaign start by |
 |---|---:|---|
@@ -170,6 +171,7 @@ The mod calls this good `silver` internally; that is the word the conditions on 
 | [Tibarenia](/Tarnholm/ris-wiki/wiki/regions-Tibarenia) | 1 | Rebels |
 | [Turdetania Septentrionalis](/Tarnholm/ris-wiki/wiki/regions-Turdetania_Septentrionalis) | 1 | Rebels |
 | [Turdulia Orientalis](/Tarnholm/ris-wiki/wiki/regions-Turdulia_Orientalis) | 1 | Rebels |
+| [Tyle](/Tarnholm/ris-wiki/wiki/regions-Tyle) | 1 | [Tylis](/Tarnholm/ris-wiki/wiki/factions-tylis) |
 | [Variscia](/Tarnholm/ris-wiki/wiki/regions-Variscia) | 1 | Rebels |
 | [Vasconia Maritima](/Tarnholm/ris-wiki/wiki/regions-Vasconia_Maritima) | 1 | Rebels |
 | [Zoelaea](/Tarnholm/ris-wiki/wiki/regions-Zoelaea) | 1 | Rebels |

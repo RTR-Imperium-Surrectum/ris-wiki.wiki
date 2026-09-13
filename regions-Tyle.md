@@ -5,7 +5,7 @@
 **Its settlement is [Tylis](/Tarnholm/ris-wiki/wiki/settlements-Tylis)**, held at the campaign start by [Tylis](/Tarnholm/ris-wiki/wiki/factions-tylis) ([Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)) — **their capital**. That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
-**People:** [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) 80%, [Thracian](/Tarnholm/ris-wiki/wiki/religions-thracian) 20% · **Trade goods:** Livestock ×2, Timber ×2, Honey
+**People:** [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) 80%, [Thracian](/Tarnholm/ris-wiki/wiki/religions-thracian) 20% · **Trade goods:** Livestock ×2, Timber ×2, Silver, Stone
 
 ## Trade goods
 
@@ -13,7 +13,8 @@ its size, its population, what is built there and what it can raise. This one is
 |:-:|---|---:|
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/livestock.png" alt="" width="24"> | [**Livestock**](/Tarnholm/ris-wiki/wiki/goods-livestock) | 2 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/timber.png" alt="" width="24"> | [**Timber**](/Tarnholm/ris-wiki/wiki/goods-timber) | 2 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/honey.png" alt="" width="24"> | [**Honey**](/Tarnholm/ris-wiki/wiki/goods-honey) | 1 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/silver.png" alt="" width="24"> | [**Silver**](/Tarnholm/ris-wiki/wiki/goods-silver) | 1 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/stone.png" alt="" width="24"> | [**Stone**](/Tarnholm/ris-wiki/wiki/goods-stone) | 1 |
 
 See the [trade goods reference](/Tarnholm/ris-wiki/wiki/trade-goods) for what each is worth and what it unlocks.
 

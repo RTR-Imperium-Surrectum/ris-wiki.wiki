@@ -2,6 +2,8 @@
 
 [← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/alabandian_aspidophoroi_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/alabandian_aspidophoroi.png" alt="Alabandian Aspidophoroi unit card" width="164" align="right"></a>
+
 **Class:** heavy · **Category:** cavalry · **Men per unit:** 30
 
 ## Stats
@@ -95,12 +97,9 @@ Any faction holding one of the provinces below can field it.
 
 ### Areas of recruitment
 
-<details>
-<summary><strong>Alabandian</strong> — 1 province</summary>
-
-[Marsyas](/Tarnholm/ris-wiki/wiki/regions-Marsyas)
-
-</details>
+| Zone | Provinces |
+|---|---:|
+| [Alabandian](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#alabandian) | 1 |
 
 ## Description
 

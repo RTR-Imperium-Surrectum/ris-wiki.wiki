@@ -2,6 +2,8 @@
 
 [← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_karian_thureophoroi_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_karian_thureophoroi.png" alt="Mercenary Karian Thureophoroi unit card" width="164" align="right"></a>
+
 > **Mercenary.** Hired from a regional pool, not recruited from a building. The mod already names it as one.
 
 **Class:** light · **Category:** infantry · **Men per unit:** 40

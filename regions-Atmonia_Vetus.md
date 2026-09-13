@@ -5,15 +5,15 @@
 **Its settlement is [Atmonium](/Tarnholm/ris-wiki/wiki/settlements-Atmonium)**, held at the campaign start by [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
-**People:** [Germanic](/Tarnholm/ris-wiki/wiki/religions-germanic) 100% · **Trade goods:** Amber ×3, Fish ×2, Honey ×2
+**People:** [Germanic](/Tarnholm/ris-wiki/wiki/religions-germanic) 100% · **Trade goods:** Amber ×3, Honey ×3, Fish ×2
 
 ## Trade goods
 
 | | Trade good | Amount |
 |:-:|---|---:|
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/amber.png" alt="" width="24"> | [**Amber**](/Tarnholm/ris-wiki/wiki/goods-amber) | 3 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/honey.png" alt="" width="24"> | [**Honey**](/Tarnholm/ris-wiki/wiki/goods-honey) | 3 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/fish.png" alt="" width="24"> | [**Fish**](/Tarnholm/ris-wiki/wiki/goods-fish) | 2 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/honey.png" alt="" width="24"> | [**Honey**](/Tarnholm/ris-wiki/wiki/goods-honey) | 2 |
 
 See the [trade goods reference](/Tarnholm/ris-wiki/wiki/trade-goods) for what each is worth and what it unlocks.
 

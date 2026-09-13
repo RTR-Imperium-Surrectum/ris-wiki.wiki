@@ -29,7 +29,7 @@ The mod calls this good `olive_oil` internally; that is the word the conditions 
 
 ## Where it is found
 
-**125** markers on the map, 228 in total quantity, across **125** regions.
+**125** markers on the map, 230 in total quantity, across **125** regions.
 
 <details>
 <summary>Who holds those regions at the campaign start (42 factions)</summary>
@@ -94,6 +94,7 @@ The mod calls this good `olive_oil` internally; that is the word the conditions 
 | [Attike](/Tarnholm/ris-wiki/wiki/regions-Attike) | 3 | [Athens](/Tarnholm/ris-wiki/wiki/factions-athens) |
 | [Eurymedoneia](/Tarnholm/ris-wiki/wiki/regions-Eurymedoneia) | 3 | [Selge](/Tarnholm/ris-wiki/wiki/factions-selge) |
 | [Gortynia](/Tarnholm/ris-wiki/wiki/regions-Gortynia) | 3 | [Gortyn](/Tarnholm/ris-wiki/wiki/factions-gortyn) |
+| [Histria](/Tarnholm/ris-wiki/wiki/regions-Histria) | 3 | [Histri](/Tarnholm/ris-wiki/wiki/factions-histri) |
 | [Ionia](/Tarnholm/ris-wiki/wiki/regions-Ionia) | 3 | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) |
 | [Ioudaia](/Tarnholm/ris-wiki/wiki/regions-Ioudaia) | 3 | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) |
 | [Karia](/Tarnholm/ris-wiki/wiki/regions-Karia) | 3 | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) |
@@ -183,7 +184,6 @@ The mod calls this good `olive_oil` internally; that is the word the conditions 
 | [Genuatia-Tigullia](/Tarnholm/ris-wiki/wiki/regions-Genuatia-Tigullia) | 1 | Rebels |
 | [Hellenike Bistonia](/Tarnholm/ris-wiki/wiki/regions-Hellenike_Bistonia) | 1 | Rebels |
 | [Hesperos Aigyptos](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Aigyptos) | 1 | [Cyrene](/Tarnholm/ris-wiki/wiki/factions-cyrene) |
-| [Histria](/Tarnholm/ris-wiki/wiki/regions-Histria) | 1 | [Histri](/Tarnholm/ris-wiki/wiki/factions-histri) |
 | [Ilercavonia Septentrionalis](/Tarnholm/ris-wiki/wiki/regions-Ilercavonia_Septentrionalis) | 1 | Rebels |
 | [Kaukonia](/Tarnholm/ris-wiki/wiki/regions-Kaukonia) | 1 | [Heraclea Pontica](/Tarnholm/ris-wiki/wiki/factions-heraclea_pontica) |
 | [Kerkyra](/Tarnholm/ris-wiki/wiki/regions-Kerkyra) | 1 | [Epirus](/Tarnholm/ris-wiki/wiki/factions-epirus) |

@@ -5,14 +5,14 @@
 **Its settlement is [Nesactium](/Tarnholm/ris-wiki/wiki/settlements-Nesactium)**, held at the campaign start by [Histri](/Tarnholm/ris-wiki/wiki/factions-histri) ([Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian)) — **their capital**. That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
-**People:** [Venetic](/Tarnholm/ris-wiki/wiki/religions-venetic) 100% · **Trade goods:** Fish ×3, Olives, Pottery
+**People:** [Venetic](/Tarnholm/ris-wiki/wiki/religions-venetic) 100% · **Trade goods:** Fish ×3, Olives ×3, Pottery
 
 ## Trade goods
 
 | | Trade good | Amount |
 |:-:|---|---:|
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/fish.png" alt="" width="24"> | [**Fish**](/Tarnholm/ris-wiki/wiki/goods-fish) | 3 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/olive_oil.png" alt="" width="24"> | [**Olives**](/Tarnholm/ris-wiki/wiki/goods-olive_oil) | 1 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/olive_oil.png" alt="" width="24"> | [**Olives**](/Tarnholm/ris-wiki/wiki/goods-olive_oil) | 3 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/pottery.png" alt="" width="24"> | [**Pottery**](/Tarnholm/ris-wiki/wiki/goods-pottery) | 1 |
 
 See the [trade goods reference](/Tarnholm/ris-wiki/wiki/trade-goods) for what each is worth and what it unlocks.

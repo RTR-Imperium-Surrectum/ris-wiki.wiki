@@ -29,7 +29,7 @@ The mod calls this good `wine` internally; that is the word the conditions on th
 
 ## Where it is found
 
-**173** markers on the map, 313 in total quantity, across **173** regions.
+**173** markers on the map, 314 in total quantity, across **173** regions.
 
 <details>
 <summary>Who holds those regions at the campaign start (67 factions)</summary>
@@ -131,6 +131,7 @@ The mod calls this good `wine` internally; that is the word the conditions on th
 | [Leuke Akte](/Tarnholm/ris-wiki/wiki/regions-Leuke_Akte) | 3 | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) |
 | [Mamertina](/Tarnholm/ris-wiki/wiki/regions-Mamertina) | 3 | [Mamertines](/Tarnholm/ris-wiki/wiki/factions-mamertines) |
 | [Margiane](/Tarnholm/ris-wiki/wiki/regions-Margiane) | 3 | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) |
+| [Melitene](/Tarnholm/ris-wiki/wiki/regions-Melitene) | 3 | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) |
 | [Nea Ionia](/Tarnholm/ris-wiki/wiki/regions-Nea_Ionia) | 3 | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) |
 | [Parthenope](/Tarnholm/ris-wiki/wiki/regions-Parthenope) | 3 | [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii) |
 | [Pityoussa](/Tarnholm/ris-wiki/wiki/regions-Pityoussa) | 3 | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) |
@@ -193,7 +194,6 @@ The mod calls this good `wine` internally; that is the word the conditions on th
 | [Maiandros](/Tarnholm/ris-wiki/wiki/regions-Maiandros) | 2 | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) |
 | [Massyas Pedion](/Tarnholm/ris-wiki/wiki/regions-Massyas_Pedion) | 2 | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) |
 | [Megale Armenia](/Tarnholm/ris-wiki/wiki/regions-Megale_Armenia) | 2 | [Armenia](/Tarnholm/ris-wiki/wiki/factions-armenia) |
-| [Melitene](/Tarnholm/ris-wiki/wiki/regions-Melitene) | 2 | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) |
 | [Messenia](/Tarnholm/ris-wiki/wiki/regions-Messenia) | 2 | [Messene](/Tarnholm/ris-wiki/wiki/factions-messene) |
 | [Mikra Chersonesos](/Tarnholm/ris-wiki/wiki/regions-Mikra_Chersonesos) | 2 | [Chersonesus](/Tarnholm/ris-wiki/wiki/factions-chersonesus) |
 | [Ninawa](/Tarnholm/ris-wiki/wiki/regions-Ninawa) | 2 | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) |

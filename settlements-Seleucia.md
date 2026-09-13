@@ -2,14 +2,15 @@
 
 [← all settlements](/Tarnholm/ris-wiki/wiki/settlements) · [all regions](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-The settlement of the region of **[Mesopotamia](/Tarnholm/ris-wiki/wiki/regions-Mesopotamia)**, held at the campaign start by [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)).
+The settlement of the region of **[Mesopotamia](/Tarnholm/ris-wiki/wiki/regions-Mesopotamia)**, held at the campaign start by [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)) — **their capital**.
 
-**Size:** [Huge city](/Tarnholm/ris-wiki/wiki/sizes-huge_city) · **Population:** 16,000 · **Buildings:** 15
+**Size:** [Huge city](/Tarnholm/ris-wiki/wiki/sizes-huge_city) · **Population:** 16,000 · **Buildings:** 16
 
 ## What is already built
 
 | | Building chain | Level |
 |:-:|---|---|
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/greek__great_treasury.png" alt="" width="32"> | [Capital Treasury](/Tarnholm/ris-wiki/wiki/buildings-capital_treasury) | [**Great Treasury**](/Tarnholm/ris-wiki/wiki/buildings-capital_treasury) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__ludus_magnus.png" alt="" width="32"> | [Centralized Mint](/Tarnholm/ris-wiki/wiki/buildings-centralized_mint) | [**State Mint (Civic)**](/Tarnholm/ris-wiki/wiki/buildings-centralized_mint) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__imperial_palace.png" alt="" width="32"> | [Government (governor)](/Tarnholm/ris-wiki/wiki/buildings-core_building) | [**Imperial Palace**](/Tarnholm/ris-wiki/wiki/buildings-core_building) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/e_hellenistic__stone_wall.png" alt="" width="32"> | [Walls](/Tarnholm/ris-wiki/wiki/buildings-defenses) | [**Stone Wall**](/Tarnholm/ris-wiki/wiki/buildings-defenses) |

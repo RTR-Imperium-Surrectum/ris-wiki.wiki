@@ -30,10 +30,10 @@ The mod calls this good `honey` internally; that is the word the conditions on t
 
 ## Where it is found
 
-**117** markers on the map, 192 in total quantity, across **117** regions.
+**116** markers on the map, 192 in total quantity, across **116** regions.
 
 <details>
-<summary>Who holds those regions at the campaign start (46 factions)</summary>
+<summary>Who holds those regions at the campaign start (45 factions)</summary>
 
 | Faction | Regions |
 |---|---:|
@@ -81,13 +81,12 @@ The mod calls this good `honey` internally; that is the word the conditions on t
 | [Samnites](/Tarnholm/ris-wiki/wiki/factions-samnites) | 1 |
 | [Syracuse](/Tarnholm/ris-wiki/wiki/factions-syracuse) | 1 |
 | [Taurisci](/Tarnholm/ris-wiki/wiki/factions-taurisci) | 1 |
-| [Tylis](/Tarnholm/ris-wiki/wiki/factions-tylis) | 1 |
 | [Usipetes](/Tarnholm/ris-wiki/wiki/factions-usipetes) | 1 |
 
 </details>
 
 <details>
-<summary>Every region that has it (117)</summary>
+<summary>Every region that has it (116)</summary>
 
 | Region | Amount | Held at the campaign start by |
 |---|---:|---|
@@ -96,6 +95,7 @@ The mod calls this good `honey` internally; that is the word the conditions on t
 | [Xouthia](/Tarnholm/ris-wiki/wiki/regions-Xouthia) | 4 | [Syracuse](/Tarnholm/ris-wiki/wiki/factions-syracuse) |
 | [Ano Aithiopia](/Tarnholm/ris-wiki/wiki/regions-Ano_Aithiopia) | 3 | Rebels |
 | [Athribites-Leontopolites Nomoi](/Tarnholm/ris-wiki/wiki/regions-Athribites-Leontopolites_Nomoi) | 3 | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) |
+| [Atmonia Vetus](/Tarnholm/ris-wiki/wiki/regions-Atmonia_Vetus) | 3 | Rebels |
 | [Calabria](/Tarnholm/ris-wiki/wiki/regions-Calabria) | 3 | [Messapians](/Tarnholm/ris-wiki/wiki/factions-messapians) |
 | [Edetania](/Tarnholm/ris-wiki/wiki/regions-Edetania) | 3 | [Edeta](/Tarnholm/ris-wiki/wiki/factions-edeta) |
 | [Ida](/Tarnholm/ris-wiki/wiki/regions-Ida) | 3 | [Gortyn](/Tarnholm/ris-wiki/wiki/factions-gortyn) |
@@ -109,7 +109,6 @@ The mod calls this good `honey` internally; that is the word the conditions on t
 | [Arrhapachitis](/Tarnholm/ris-wiki/wiki/regions-Arrhapachitis) | 2 | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) |
 | [Arsa](/Tarnholm/ris-wiki/wiki/regions-Arsa) | 2 | Rebels |
 | [Asaia](/Tarnholm/ris-wiki/wiki/regions-Asaia) | 2 | Rebels |
-| [Atmonia Vetus](/Tarnholm/ris-wiki/wiki/regions-Atmonia_Vetus) | 2 | Rebels |
 | [Biessia](/Tarnholm/ris-wiki/wiki/regions-Biessia) | 2 | Rebels |
 | [Boreia Lychnitis](/Tarnholm/ris-wiki/wiki/regions-Boreia_Lychnitis) | 2 | Rebels |
 | [Boudinia-Gelonia](/Tarnholm/ris-wiki/wiki/regions-Boudinia-Gelonia) | 2 | Rebels |
@@ -205,7 +204,6 @@ The mod calls this good `honey` internally; that is the word the conditions on t
 | [Tauriscia Occidentalis](/Tarnholm/ris-wiki/wiki/regions-Tauriscia_Occidentalis) | 1 | [Taurisci](/Tarnholm/ris-wiki/wiki/factions-taurisci) |
 | [Tektosagia](/Tarnholm/ris-wiki/wiki/regions-Tektosagia) | 1 | [Galatians](/Tarnholm/ris-wiki/wiki/factions-galatians) |
 | [Tragouria](/Tarnholm/ris-wiki/wiki/regions-Tragouria) | 1 | [Issa](/Tarnholm/ris-wiki/wiki/factions-issa) |
-| [Tyle](/Tarnholm/ris-wiki/wiki/regions-Tyle) | 1 | [Tylis](/Tarnholm/ris-wiki/wiki/factions-tylis) |
 | [Usipetia Vetus](/Tarnholm/ris-wiki/wiki/regions-Usipetia_Vetus) | 1 | [Usipetes](/Tarnholm/ris-wiki/wiki/factions-usipetes) |
 | [Zabadaia](/Tarnholm/ris-wiki/wiki/regions-Zabadaia) | 1 | Rebels |
 

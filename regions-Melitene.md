@@ -5,15 +5,15 @@
 **Its settlement is [Melita](/Tarnholm/ris-wiki/wiki/settlements-Melita)**, held at the campaign start by [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
-**People:** [Cappadocian](/Tarnholm/ris-wiki/wiki/religions-cappadocian) 95%, [Armenian](/Tarnholm/ris-wiki/wiki/religions-armenian) 5% · **Trade goods:** Fruits ×3, Olives ×2, Grapes ×2
+**People:** [Cappadocian](/Tarnholm/ris-wiki/wiki/religions-cappadocian) 95%, [Armenian](/Tarnholm/ris-wiki/wiki/religions-armenian) 5% · **Trade goods:** Fruits ×3, Grapes ×3, Olives ×2
 
 ## Trade goods
 
 | | Trade good | Amount |
 |:-:|---|---:|
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/fruits.png" alt="" width="24"> | [**Fruits**](/Tarnholm/ris-wiki/wiki/goods-fruits) | 3 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/wine.png" alt="" width="24"> | [**Grapes**](/Tarnholm/ris-wiki/wiki/goods-wine) | 3 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/olive_oil.png" alt="" width="24"> | [**Olives**](/Tarnholm/ris-wiki/wiki/goods-olive_oil) | 2 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/wine.png" alt="" width="24"> | [**Grapes**](/Tarnholm/ris-wiki/wiki/goods-wine) | 2 |
 
 See the [trade goods reference](/Tarnholm/ris-wiki/wiki/trade-goods) for what each is worth and what it unlocks.
 

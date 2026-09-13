@@ -126,7 +126,7 @@ settlement is the town, on its own page.
 | [Arachosia](/Tarnholm/ris-wiki/wiki/regions-Arachosia) | [Alexandreia-Arachosia](/Tarnholm/ris-wiki/wiki/settlements-Alexandreia-Arachosia) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 6 | 9 |
 | [Arbelitis](/Tarnholm/ris-wiki/wiki/regions-Arbelitis) | [Arbela](/Tarnholm/ris-wiki/wiki/settlements-Arbela) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 5 | 13 |
 | [Arbia](/Tarnholm/ris-wiki/wiki/regions-Arbia) | [Alexandrou Limen](/Tarnholm/ris-wiki/wiki/settlements-Alexandrou_Limen) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 3 | 5 |
-| [Ardiaia](/Tarnholm/ris-wiki/wiki/regions-Ardiaia) | [Rhizon](/Tarnholm/ris-wiki/wiki/settlements-Rhizon) | [Ardiaei](/Tarnholm/ris-wiki/wiki/factions-ardiaei) | 3 | 12 |
+| [Ardiaia](/Tarnholm/ris-wiki/wiki/regions-Ardiaia) | [Rhizon](/Tarnholm/ris-wiki/wiki/settlements-Rhizon) | [Ardiaei](/Tarnholm/ris-wiki/wiki/factions-ardiaei) | 4 | 12 |
 | [Arecomicia](/Tarnholm/ris-wiki/wiki/regions-Arecomicia) | [Nemausus](/Tarnholm/ris-wiki/wiki/settlements-Nemausus) | [Volcae (Gaul)](/Tarnholm/ris-wiki/wiki/factions-volcae_gallia) | 4 | 13 |
 | [Arevacia](/Tarnholm/ris-wiki/wiki/regions-Arevacia) | [Numantia](/Tarnholm/ris-wiki/wiki/settlements-Numantia) | [Arevaci](/Tarnholm/ris-wiki/wiki/factions-arevaci) | 5 | 12 |
 | [Arevacia Centralis](/Tarnholm/ris-wiki/wiki/regions-Arevacia_Centralis) | [Termes](/Tarnholm/ris-wiki/wiki/settlements-Termes) | [Arevaci](/Tarnholm/ris-wiki/wiki/factions-arevaci) | 4 | 5 |
@@ -823,7 +823,7 @@ settlement is the town, on its own page.
 | [Mesambria](/Tarnholm/ris-wiki/wiki/regions-Mesambria) | [Mesembria](/Tarnholm/ris-wiki/wiki/settlements-Mesembria) | [Pontic Pentapolis](/Tarnholm/ris-wiki/wiki/factions-pentapolis) | 4 | 14 |
 | [Mese Ariane](/Tarnholm/ris-wiki/wiki/regions-Mese_Ariane) | [Achaia Polis](/Tarnholm/ris-wiki/wiki/settlements-Achaia_Polis) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 2 | 4 |
 | [Mese Kilikia](/Tarnholm/ris-wiki/wiki/regions-Mese_Kilikia) | [Soloi-Kilikia](/Tarnholm/ris-wiki/wiki/settlements-Soloi-Kilikia) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 4 | 13 |
-| [Mesopotamia](/Tarnholm/ris-wiki/wiki/regions-Mesopotamia) | [Seleucia](/Tarnholm/ris-wiki/wiki/settlements-Seleucia) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 7 | 15 |
+| [Mesopotamia](/Tarnholm/ris-wiki/wiki/regions-Mesopotamia) | [Seleucia](/Tarnholm/ris-wiki/wiki/settlements-Seleucia) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 7 | 16 |
 | [Messenia](/Tarnholm/ris-wiki/wiki/regions-Messenia) | [Messene](/Tarnholm/ris-wiki/wiki/settlements-Messene) | [Messene](/Tarnholm/ris-wiki/wiki/factions-messene) | 3 | 13 |
 | [Metapontion](/Tarnholm/ris-wiki/wiki/regions-Metapontion) | [Metapontum](/Tarnholm/ris-wiki/wiki/settlements-Metapontum) | [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii) | 2 | 13 |
 | [Methymnia](/Tarnholm/ris-wiki/wiki/regions-Methymnia) | [Methymna](/Tarnholm/ris-wiki/wiki/settlements-Methymna) | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) | 2 | 10 |
@@ -1154,7 +1154,7 @@ settlement is the town, on its own page.
 | [Sydrakaia](/Tarnholm/ris-wiki/wiki/regions-Sydrakaia) | [Amakatis](/Tarnholm/ris-wiki/wiki/settlements-Amakatis) | [Indians](/Tarnholm/ris-wiki/wiki/factions-indians) | 2 | 5 |
 | [Synnadia](/Tarnholm/ris-wiki/wiki/regions-Synnadia) | [Synnada](/Tarnholm/ris-wiki/wiki/settlements-Synnada) | [Lysiad Kingdom](/Tarnholm/ris-wiki/wiki/factions-lysiad) | 3 | 11 |
 | [Syrastrene](/Tarnholm/ris-wiki/wiki/regions-Syrastrene) | [Bardaxema](/Tarnholm/ris-wiki/wiki/settlements-Bardaxema) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 5 | 6 |
-| [Syria](/Tarnholm/ris-wiki/wiki/regions-Syria) | [Antioch](/Tarnholm/ris-wiki/wiki/settlements-Antioch) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 6 | 14 |
+| [Syria](/Tarnholm/ris-wiki/wiki/regions-Syria) | [Antioch](/Tarnholm/ris-wiki/wiki/settlements-Antioch) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 6 | 13 |
 | [Syromedia](/Tarnholm/ris-wiki/wiki/regions-Syromedia) | [Laodikeia-Media](/Tarnholm/ris-wiki/wiki/settlements-Laodikeia-Media) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 5 | 7 |
 | [Syrtis](/Tarnholm/ris-wiki/wiki/regions-Syrtis) | [Euphranta](/Tarnholm/ris-wiki/wiki/settlements-Euphranta) | [Carthage](/Tarnholm/ris-wiki/wiki/factions-carthage) | 1 | 5 |
 | [Syspiritis](/Tarnholm/ris-wiki/wiki/regions-Syspiritis) | [Kaballa](/Tarnholm/ris-wiki/wiki/settlements-Kaballa) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 3 | 2 |
@@ -1253,7 +1253,7 @@ settlement is the town, on its own page.
 | [Turmodigia](/Tarnholm/ris-wiki/wiki/regions-Turmodigia) | [Segisamo](/Tarnholm/ris-wiki/wiki/settlements-Segisamo) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 3 | 6 |
 | [Turonia](/Tarnholm/ris-wiki/wiki/regions-Turonia) | [Ambiacum](/Tarnholm/ris-wiki/wiki/settlements-Ambiacum) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 4 | 3 |
 | [Tyanitis](/Tarnholm/ris-wiki/wiki/regions-Tyanitis) | [Tyana](/Tarnholm/ris-wiki/wiki/settlements-Tyana) | [Cappadocia](/Tarnholm/ris-wiki/wiki/factions-cappadocia) | 6 | 11 |
-| [Tyle](/Tarnholm/ris-wiki/wiki/regions-Tyle) | [Tylis](/Tarnholm/ris-wiki/wiki/settlements-Tylis) | [Tylis](/Tarnholm/ris-wiki/wiki/factions-tylis) | 3 | 9 |
+| [Tyle](/Tarnholm/ris-wiki/wiki/regions-Tyle) | [Tylis](/Tarnholm/ris-wiki/wiki/settlements-Tylis) | [Tylis](/Tarnholm/ris-wiki/wiki/factions-tylis) | 4 | 9 |
 | [Tylos](/Tarnholm/ris-wiki/wiki/regions-Tylos) | [Tylos](/Tarnholm/ris-wiki/wiki/settlements-Tylos) | [Characene](/Tarnholm/ris-wiki/wiki/factions-characene) | 3 | 10 |
 | [Tymphaia](/Tarnholm/ris-wiki/wiki/regions-Tymphaia) | [Aiginion](/Tarnholm/ris-wiki/wiki/settlements-Aiginion) | [Antigonid Kingdom](/Tarnholm/ris-wiki/wiki/factions-antigonid) | 1 | 5 |
 | [Tyndaritis](/Tarnholm/ris-wiki/wiki/regions-Tyndaritis) | [Tyndaris](/Tarnholm/ris-wiki/wiki/settlements-Tyndaris) | [Syracuse](/Tarnholm/ris-wiki/wiki/factions-syracuse) | 5 | 10 |

@@ -29,10 +29,10 @@ The mod calls this good `stone` internally; that is the word the conditions on t
 
 ## Where it is found
 
-**117** markers on the map, 216 in total quantity, across **117** regions.
+**118** markers on the map, 217 in total quantity, across **118** regions.
 
 <details>
-<summary>Who holds those regions at the campaign start (44 factions)</summary>
+<summary>Who holds those regions at the campaign start (45 factions)</summary>
 
 | Faction | Regions |
 |---|---:|
@@ -78,13 +78,14 @@ The mod calls this good `stone` internally; that is the word the conditions on t
 | [Saba](/Tarnholm/ris-wiki/wiki/factions-saba) | 1 |
 | [Salluvii](/Tarnholm/ris-wiki/wiki/factions-salluvii) | 1 |
 | [Samnites](/Tarnholm/ris-wiki/wiki/factions-samnites) | 1 |
+| [Tylis](/Tarnholm/ris-wiki/wiki/factions-tylis) | 1 |
 | [Vettones](/Tarnholm/ris-wiki/wiki/factions-vettones) | 1 |
 | [Volcae (Gaul)](/Tarnholm/ris-wiki/wiki/factions-volcae_gallia) | 1 |
 
 </details>
 
 <details>
-<summary>Every region that has it (117)</summary>
+<summary>Every region that has it (118)</summary>
 
 | Region | Amount | Held at the campaign start by |
 |---|---:|---|
@@ -202,6 +203,7 @@ The mod calls this good `stone` internally; that is the word the conditions on t
 | [Thraikie Propontis](/Tarnholm/ris-wiki/wiki/regions-Thraikie_Propontis) | 1 | [Byzantium](/Tarnholm/ris-wiki/wiki/factions-byzantium) |
 | [Tobgaxag](/Tarnholm/ris-wiki/wiki/regions-Tobgaxag) | 1 | [Massylii](/Tarnholm/ris-wiki/wiki/factions-massylii) |
 | [Tracheiotis](/Tarnholm/ris-wiki/wiki/regions-Tracheiotis) | 1 | Rebels |
+| [Tyle](/Tarnholm/ris-wiki/wiki/regions-Tyle) | 1 | [Tylis](/Tarnholm/ris-wiki/wiki/factions-tylis) |
 | [Vettonia Montana](/Tarnholm/ris-wiki/wiki/regions-Vettonia_Montana) | 1 | [Vettones](/Tarnholm/ris-wiki/wiki/factions-vettones) |
 | [Vettonia Septentrionalis](/Tarnholm/ris-wiki/wiki/regions-Vettonia_Septentrionalis) | 1 | Rebels |
 | [Zumia](/Tarnholm/ris-wiki/wiki/regions-Zumia) | 1 | Rebels |

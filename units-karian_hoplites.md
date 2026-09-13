@@ -2,6 +2,8 @@
 
 [← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/karian_hoplites_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/karian_hoplites.png" alt="Karian Hoplites unit card" width="164" align="right"></a>
+
 **Class:** spearmen · **Category:** infantry · **Men per unit:** 40
 
 ## Stats

@@ -2,6 +2,8 @@
 
 [← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/karian_thureophoroi_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/karian_thureophoroi.png" alt="Karian Thureophoroi unit card" width="164" align="right"></a>
+
 **Class:** light · **Category:** infantry · **Men per unit:** 40
 
 ## Stats
