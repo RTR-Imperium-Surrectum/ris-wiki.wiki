@@ -25,22 +25,23 @@ The settlement of the region of **[Latium](/Tarnholm/ris-wiki/wiki/regions-Latiu
 
 ## What can be recruited here
 
-| | Unit | Raised at | Cost | Upkeep |
-|:-:|---|---|---:|---:|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/latin_hastati.png" alt="" width="41" height="56"> | [**Latin Hastati**](/Tarnholm/ris-wiki/wiki/units-latin_hastati) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 1,347 | 493 |
+_Nothing can be raised here at the campaign start._
 
-**11 more units once the building is up** — greyed out, with what each needs.
+**2 more units are raised here once something changes** — greyed out below, grouped by what each is waiting on.
+
+**Waiting on the Polybian Reform** — 2 units
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|
-| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/roman_equites_early.png" alt="" width="41" height="56"> | [**Equites (Early)**](/Tarnholm/ris-wiki/wiki/units-roman_equites_early) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 2,020 | 813 |
+|  | [**Latin Cohort**](/Tarnholm/ris-wiki/wiki/units-latin_cohort) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 1,744 | 638 |
+| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/latin_hastati.png" alt="" width="41" height="56"> | [**Latin Hastati**](/Tarnholm/ris-wiki/wiki/units-latin_hastati) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 1,347 | 493 |
+
+**5 more units once the building is up** — greyed out, with what each needs.
+
+| | Unit | Once you have | Cost | Upkeep |
+|:-:|---|---|---:|---:|
 | <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/roman_funditores.png" alt="" width="41" height="56"> | [**Funditores**](/Tarnholm/ris-wiki/wiki/units-roman_funditores) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 713 | 261 |
-| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/roman_hastati_early.png" alt="" width="41" height="56"> | [**Hastati (Early)**](/Tarnholm/ris-wiki/wiki/units-roman_hastati_early) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,169 | 428 |
-| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/roman_leves.png" alt="" width="41" height="56"> | [**Leves**](/Tarnholm/ris-wiki/wiki/units-roman_leves) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 634 | 232 |
-| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/roman_principes_early.png" alt="" width="41" height="56"> | [**Principes (Early)**](/Tarnholm/ris-wiki/wiki/units-roman_principes_early) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,358 | 497 |
 | <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/roman_general.png" alt="" width="41" height="56"> | [**Roman General's Bodyguard**](/Tarnholm/ris-wiki/wiki/units-roman_general) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 5,393 | 81 |
-| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/roman_rorarii.png" alt="" width="41" height="56"> | [**Rorarii**](/Tarnholm/ris-wiki/wiki/units-roman_rorarii) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 804 | 294 |
-| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/roman_triarii_early.png" alt="" width="41" height="56"> | [**Triarii (Early)**](/Tarnholm/ris-wiki/wiki/units-roman_triarii_early) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,761 | 645 |
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|

@@ -20,7 +20,7 @@ The settlement of the region of **[Anaouon](/Tarnholm/ris-wiki/wiki/regions-Anao
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__collective_draw_rights.png" alt="" width="32"> | [Nomadic Pastoralism (husbandry)](/Tarnholm/ris-wiki/wiki/buildings-nomadic_pastoralism) | [**Water Covenants (Husbandry)**](/Tarnholm/ris-wiki/wiki/buildings-nomadic_pastoralism) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__temple.png" alt="" width="32"> | [Temples](/Tarnholm/ris-wiki/wiki/buildings-temples_standard) | [**Temple**](/Tarnholm/ris-wiki/wiki/buildings-temples_standard) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__hides_1.png" alt="" width="32"> | [Hides Industry](/Tarnholm/ris-wiki/wiki/buildings-hides_industry) | [**Tannery (Urban)**](/Tarnholm/ris-wiki/wiki/buildings-hides_industry) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__garrison_1.png" alt="" width="32"> | [Garrison](/Tarnholm/ris-wiki/wiki/buildings-garrison) | [**Waystations and Garrisons**](/Tarnholm/ris-wiki/wiki/buildings-garrison) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/greek__garrison.png" alt="" width="32"> | [Garrison](/Tarnholm/ris-wiki/wiki/buildings-garrison) | [**Local Garrisons**](/Tarnholm/ris-wiki/wiki/buildings-garrison) |
 
 ## What can be recruited here
 

@@ -234,7 +234,7 @@ Tier 1: mountains
 
 **Endless farmlands now stretch across the landscape enriching the elite and the country**
 
-Over time the farms in this region have come together to form great estates. This process has not always been pretty, many nobles have engaged in subterfuge, threats, and bribery to expand their holdings. The fields are sown with both grain and cash crops and worked by cheap slaves, the natural byproduct of our conquests. The result is a highly productive, and highly taxable, agricultural sector. Nearly every year brings a bountiful harvest to support our large urban population.
+Over time the farms in this region have come together to form extensive Latifundia. This process has not always been pretty, many nobles have engaged in subterfuge, threats, and bribery to expand their holdings. The fields are sown with both grain and cash crops and worked by cheap slaves, the natural byproduct of our conquests. The result is a highly productive, and highly taxable, agricultural sector. Nearly every year brings a bountiful harvest to support our large urban population.
 
 Note: Some levels may have both positive and negative growth modifiers due to modding limitations. All effects apply, so +3 growth and -0.5 growth means +2.5 total growth.
 
@@ -257,6 +257,8 @@ Tier 3: small islands/rocky coast
 Tier 2: steppe, karst terrain
 
 Tier 1: mountains
+
+_Wording varies by culture: 2 versions of this description exist in the game files._
 
 | | |
 |---|---|

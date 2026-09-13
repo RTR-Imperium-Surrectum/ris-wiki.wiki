@@ -75,7 +75,7 @@ But descr_sm_settlements.txt, which is where a culture gets its strategy-map mod
 
 ### Units first raisable here — 0
 
-_No unit first becomes raisable at this size. All 29,752 recruit lines in the mod were resolved to the 744 distinct units they name, and each unit's minimum size taken from the smallest level that can raise it. 744 of them are raisable at this size, every one of them from lower down the ladder._
+_No unit first becomes raisable at this size. All 29,797 recruit lines in the mod were resolved to the 749 distinct units they name, and each unit's minimum size taken from the smallest level that can raise it. 749 of them are raisable at this size, every one of them from lower down the ladder._
 
 ### What it blocks — none
 
@@ -107,9 +107,9 @@ file mention a settlement size at all._
 | Settlement | Held by | Population | Buildings |
 |---|---|---:|---:|
 | [Alexandria](/Tarnholm/ris-wiki/wiki/settlements-Alexandria) ★ | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) | 20,000 | 16 |
-| [Antioch](/Tarnholm/ris-wiki/wiki/settlements-Antioch) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 17,000 | 13 |
+| [Antioch](/Tarnholm/ris-wiki/wiki/settlements-Antioch) ★ | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 15,000 | 14 |
 | [Carthage](/Tarnholm/ris-wiki/wiki/settlements-Carthage) ★ | [Carthage](/Tarnholm/ris-wiki/wiki/factions-carthage) | 17,000 | 16 |
-| [Seleucia](/Tarnholm/ris-wiki/wiki/settlements-Seleucia) ★ | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 16,000 | 16 |
+| [Seleucia](/Tarnholm/ris-wiki/wiki/settlements-Seleucia) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 16,000 | 15 |
 
 </details>
 

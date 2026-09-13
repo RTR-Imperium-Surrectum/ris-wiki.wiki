@@ -4,7 +4,7 @@
 
 The settlement of the region of **[Klazomenia](/Tarnholm/ris-wiki/wiki/regions-Klazomenia)**, held at the campaign start by [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)).
 
-**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 3,500 · **Buildings:** 11
+**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 3,500 · **Buildings:** 10
 
 ## What is already built
 
@@ -20,25 +20,14 @@ The settlement of the region of **[Klazomenia](/Tarnholm/ris-wiki/wiki/regions-K
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__contour_furrows.png" alt="" width="32"> | [Rainfed Farming (crops)](/Tarnholm/ris-wiki/wiki/buildings-rainfed_farming) | [**Contour Furrows (Crops)**](/Tarnholm/ris-wiki/wiki/buildings-rainfed_farming) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__temple.png" alt="" width="32"> | [Temples](/Tarnholm/ris-wiki/wiki/buildings-temples_standard) | [**Temple**](/Tarnholm/ris-wiki/wiki/buildings-temples_standard) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__olive_2.png" alt="" width="32"> | [Olive Oil Production](/Tarnholm/ris-wiki/wiki/buildings-olive_cultivation) | [**Olive Press (Rural)**](/Tarnholm/ris-wiki/wiki/buildings-olive_cultivation) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__garrison_1.png" alt="" width="32"> | [Garrison](/Tarnholm/ris-wiki/wiki/buildings-garrison) | [**Waystations and Garrisons**](/Tarnholm/ris-wiki/wiki/buildings-garrison) |
 
 ## What can be recruited here
 
 | | Unit | Raised at | Cost | Upkeep |
 |:-:|---|---|---:|---:|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/psiloi.png" alt="" width="41" height="56"> | [**Akontistai**](/Tarnholm/ris-wiki/wiki/units-psiloi) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 803 | 294 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/greek_archers.png" alt="" width="41" height="56"> | [**Greek Archers**](/Tarnholm/ris-wiki/wiki/units-greek_archers) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 1,081 | 396 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/greek_hoplites.png" alt="" width="41" height="56"> | [**Greek Hoplites**](/Tarnholm/ris-wiki/wiki/units-greek_hoplites) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 1,607 | 588 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/greek_peltasts.png" alt="" width="41" height="56"> | [**Greek Peltasts**](/Tarnholm/ris-wiki/wiki/units-greek_peltasts) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 1,047 | 383 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/ionian_epibatai.png" alt="" width="41" height="56"> | [**Ionian Epibatai**](/Tarnholm/ris-wiki/wiki/units-ionian_epibatai) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 1,952 | 714 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/prodromoi.png" alt="" width="41" height="56"> | [**Prodromoi**](/Tarnholm/ris-wiki/wiki/units-prodromoi) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 1,338 | 539 |
 
-**5 more units once the building is up** — greyed out, with what each needs.
-
-| | Unit | Once you have | Cost | Upkeep |
-|:-:|---|---|---:|---:|
-| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/greek_slingers.png" alt="" width="41" height="56"> | [**Greek Slingers**](/Tarnholm/ris-wiki/wiki/units-greek_slingers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 916 | 335 |
-| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/thureophoroi.png" alt="" width="41" height="56"> | [**Thureophoroi**](/Tarnholm/ris-wiki/wiki/units-thureophoroi) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,716 | 628 |
+**3 more units once the building is up** — greyed out, with what each needs.
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|

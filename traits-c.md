@@ -2,7 +2,7 @@
 
 [← all traits](/Tarnholm/ris-wiki/wiki/traits) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-**161** traits whose display name begins with **C**.
+**164** traits whose display name begins with **C**.
 [A](/Tarnholm/ris-wiki/wiki/traits-a) · [B](/Tarnholm/ris-wiki/wiki/traits-b) · **C** · [D](/Tarnholm/ris-wiki/wiki/traits-d) · [E](/Tarnholm/ris-wiki/wiki/traits-e) · [F](/Tarnholm/ris-wiki/wiki/traits-f) · [G](/Tarnholm/ris-wiki/wiki/traits-g) · [H](/Tarnholm/ris-wiki/wiki/traits-h) · [I](/Tarnholm/ris-wiki/wiki/traits-i) · [J](/Tarnholm/ris-wiki/wiki/traits-j) · [K](/Tarnholm/ris-wiki/wiki/traits-k) · [L](/Tarnholm/ris-wiki/wiki/traits-l) · [M](/Tarnholm/ris-wiki/wiki/traits-m) · [N](/Tarnholm/ris-wiki/wiki/traits-n) · [O](/Tarnholm/ris-wiki/wiki/traits-o) · [P](/Tarnholm/ris-wiki/wiki/traits-p) · [Q](/Tarnholm/ris-wiki/wiki/traits-q) · [R](/Tarnholm/ris-wiki/wiki/traits-r) · [S](/Tarnholm/ris-wiki/wiki/traits-s) · [T](/Tarnholm/ris-wiki/wiki/traits-t) · [U](/Tarnholm/ris-wiki/wiki/traits-u) · [V](/Tarnholm/ris-wiki/wiki/traits-v) · [W](/Tarnholm/ris-wiki/wiki/traits-w) · [Y](/Tarnholm/ris-wiki/wiki/traits-y) · [Z](/Tarnholm/ris-wiki/wiki/traits-z)
 
 ### Caesar
@@ -197,8 +197,29 @@ Appears on family members — generals, governors, leaders.
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| after a battle | +1 | 40% | `IsGeneral and WonBattle and BattleSuccess = crushing and I_ConflictType Normal and PercentageOfArmyKilled > 15 and BattleOdds < 2 and Trait Captured_Elephants < 1 and GeneralFoughtFaction carthage and ( CultureType carth…` |
+| after a battle | +1 | 15% | `IsGeneral and WonBattle and CharacterIsLocal and I_ConflictType Normal and PercentageOfArmyKilled > 10 and BattleOdds < 2 and Trait Captured_Elephants < 1 and GeneralFoughtFaction carthage and ( CultureType carthaginian …` |
 | character selected | loses1 | 100% | `Trait Captured_Elephants > 0` |
+
+</details>
+
+---
+
+### Capuan Nobles Ransomed
+
+Appears on family members — generals, governors, leaders.
+
+**Effects:** no stat effects
+
+> Following our conquest of Capua, some prominent Campanian citizens and nobles were taken into custody. Unwilling to allow them to stay in chains, their kin sent emissaries with chests full of silver to purchase their freedom.
+
+<details>
+<summary>How it is gained — 3 triggers, enslave population, on capturing a settlement, character selected (1 remove points)</summary>
+
+| When | Points | Chance | Conditions |
+|---|---|---:|---|
+| enslave population | +1 | 25% | `TargetFactionType capua and Trait Capuan_Hostages < 1` |
+| on capturing a settlement | +1 | 100% | `SettlementName Capua and TargetFactionType capua and Trait Capuan_Hostages < 1` |
+| character selected | loses1 | 100% | `Trait Capuan_Hostages = 1` |
 
 </details>
 
@@ -286,7 +307,7 @@ Appears on every character, agents included · **3** levels · pulls against [Wa
 
 Appears on family members — generals, governors, leaders.
 
-**Effects:** -1 Troop Morale, -25 Looting
+**Effects:** -2 Troop Morale, -25 Looting
 
 > This general allowed his vast baggage train of plunder to lag miles behind the main army without a proper rearguard. Light enemy cavalry or local insurgent tribes ambushed the column, easily slaughtered the soldiers guarding it and drove away the wagons filled with the spoils gathered from the last battle.
 
@@ -393,6 +414,30 @@ Appears on every character, agents included · pulls against [Carthaginian Arist
 
 ---
 
+### Carthaginian Nobles Released
+
+Appears on family members — generals, governors, leaders.
+
+**Effects:** no stat effects
+
+> Upon taking a Carthaginian city, prominent sons and daughters of Carthaginian Elders were captured. True to their nature, the Punic elders moved quickly to negotiate terms, raising a large ransom in silver to purchase the freedom of their kin.
+
+<details>
+<summary>How it is gained — 6 triggers, enslave population, on capturing a settlement, character selected (1 remove points)</summary>
+
+| When | Points | Chance | Conditions |
+|---|---|---:|---|
+| enslave population | +1 | 15% | `TargetFactionType carthage and Trait Carthaginian_Hostages < 1` |
+| on capturing a settlement | +1 | 100% | `SettlementName Carthage and TargetFactionType carthage and Trait Carthaginian_Hostages < 1` |
+| on capturing a settlement | +1 | 40% | `SettlementName Hadrumetum and TargetFactionType carthage and Trait Carthaginian_Hostages < 1` |
+| on capturing a settlement | +1 | 40% | `SettlementName Caralis and TargetFactionType carthage and Trait Carthaginian_Hostages < 1` |
+| on capturing a settlement | +1 | 100% | `SettlementName Lilybaion and TargetFactionType carthage and Trait Carthaginian_Hostages < 1` |
+| character selected | loses1 | 100% | `Trait Carthaginian_Hostages = 1` |
+
+</details>
+
+---
+
 ### Casual Adulterer
 
 Appears on family members — generals, governors, leaders · **5** levels · pulls against [Firm Personal Morality](/Tarnholm/ris-wiki/wiki/traits-f#firm-personal-morality), [Trustworthy](/Tarnholm/ris-wiki/wiki/traits-t#trustworthy) · cannot fall back below level 6.
@@ -428,18 +473,18 @@ Retinue whose arrival is tied to this trait: [Agallis of Corcyra](/Tarnholm/ris-
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| ending a turn in a settlement | +1 | 1% | `RemainingMPPercentage = 100 and SettlementBuildingExists >= stone_amphitheatre` |
-| ending a turn in a settlement | +1 | 1% | `RemainingMPPercentage = 100 and SettlementBuildingExists >= odeon` |
-| ending a turn in a settlement | +1 | 1% | `RemainingMPPercentage = 100 and SettlementBuildingExists >= tavern` |
-| ending a turn in a settlement | +1 | 1% | `RemainingMPPercentage = 100 and Trait Prim < 1 and Trait Duty < 2 and Trait Upright < 2 and RandomPercent < 10` |
+| ending a turn in a settlement | +1 | 1% | `RemainingMPPercentage > 90 and SettlementBuildingExists >= stone_amphitheatre` |
+| ending a turn in a settlement | +1 | 1% | `RemainingMPPercentage > 90 and SettlementBuildingExists >= odeon` |
+| ending a turn in a settlement | +1 | 1% | `RemainingMPPercentage > 90 and SettlementBuildingExists >= tavern` |
+| ending a turn in a settlement | +1 | 1% | `RemainingMPPercentage > 90 and Trait Prim < 1 and Trait Duty < 2 and Trait Upright < 2 and RandomPercent < 10` |
 | on coming of age | +3 | 10% | `FatherTrait Girls >= 1` |
 | on coming of age | +3 | 2% | always |
-| ending a turn in a settlement | +1 | 1% | `RemainingMPPercentage = 100 and SettlementBuildingExists >= awesome_temple and Trait Selflessness < 5 and Trait Humble < 1 and RandomPercent < 10` |
-| ending a turn in a settlement | +1 | 1% | `RemainingMPPercentage = 100 and SettlementBuildingExists >= awesome_temple and Trait Selflessness < 5 and Trait Humble < 1 and RandomPercent < 10` |
-| ending a turn in a settlement | +1 | 1% | `RemainingMPPercentage = 100 and SettlementBuildingExists >= city_plumbing and Trait Selflessness < 5 and Trait Humble < 1 and RandomPercent < 10` |
-| ending a turn in a settlement | +1 | 1% | `RemainingMPPercentage = 100 and SettlementBuildingExists >= lyceum and Trait Selflessness < 5 and Trait Humble < 1 and RandomPercent < 10` |
-| ending a turn in a settlement | +1 | 1% | `RemainingMPPercentage = 100 and SettlementBuildingExists >= silk_2 and Trait Selflessness < 5 and Trait Humble < 1 and RandomPercent < 10` |
-| ending a turn in a settlement | +1 | 1% | `RemainingMPPercentage = 100 and SettlementBuildingExists >= silk_2 and Trait Selflessness < 5 and Trait Humble < 1 and RandomPercent < 10` |
+| ending a turn in a settlement | +1 | 1% | `RemainingMPPercentage > 90 and SettlementBuildingExists >= awesome_temple and Trait Selflessness < 5 and Trait Humble < 1 and RandomPercent < 10` |
+| ending a turn in a settlement | +1 | 1% | `RemainingMPPercentage > 90 and SettlementBuildingExists >= awesome_temple and Trait Selflessness < 5 and Trait Humble < 1 and RandomPercent < 10` |
+| ending a turn in a settlement | +1 | 1% | `RemainingMPPercentage > 90 and SettlementBuildingExists >= city_plumbing and Trait Selflessness < 5 and Trait Humble < 1 and RandomPercent < 10` |
+| ending a turn in a settlement | +1 | 1% | `RemainingMPPercentage > 90 and SettlementBuildingExists >= lyceum and Trait Selflessness < 5 and Trait Humble < 1 and RandomPercent < 10` |
+| ending a turn in a settlement | +1 | 1% | `RemainingMPPercentage > 90 and SettlementBuildingExists >= silk_2 and Trait Selflessness < 5 and Trait Humble < 1 and RandomPercent < 10` |
+| ending a turn in a settlement | +1 | 1% | `RemainingMPPercentage > 90 and SettlementBuildingExists >= silk_2 and Trait Selflessness < 5 and Trait Humble < 1 and RandomPercent < 10` |
 | brother adopted | +1 | 2% | always |
 | senate exposure | +6 | 20% | always |
 | on marriage | +1 | 2% | always |
@@ -808,7 +853,7 @@ Appears on family members — generals, governors, leaders · never on 21 of the
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| when a building completes in the governed city | +1 | 60% | `SettlementBuildingFinished = great_amphitheatre and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 ) and Trait Popularis > 2` |
+| when a building completes in the governed city | +1 | 60% | `SettlementBuildingFinished = great_amphitheatre and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 ) and Trait Popularis > 2 and MajorEventActive "gracchi_reform"` |
 
 </details>
 
@@ -1566,7 +1611,7 @@ Retinue whose arrival is tied to this trait: [Tactician](/Tarnholm/ris-wiki/wiki
 | on coming of age | +3 | 5% | `CultureType greek and Trait Ignorance < 1 and Trait Scholarly < 1 and Trait Unschooled < 1 and Trait NaturalIntelligence > 3` |
 | on coming of age | +3 | 10% | `Trait Scholarly > 0 and Trait Ignorance < 1 and FatherTrait Scholarly > 1 and Trait Unschooled < 1 and Trait NaturalIntelligence > 3` |
 | when offered for adoption | +3 | 5% | `CultureType greek and Trait Ignorance < 1 and Trait Scholarly < 1 and Trait Unschooled < 1 and Trait NaturalIntelligence > 3` |
-| ending a turn in a settlement | +1 | 1% | `RemainingMPPercentage = 100 and SettlementBuildingExists = governors_house and RandomPercent < 10 and Trait NaturalIntelligence < 4 and Trait NaturalCharisma < 5 and Trait PoliticsSkill < 2 and Trait Intelligent < 2 and …` |
+| ending a turn in a settlement | +1 | 1% | `RemainingMPPercentage > 90 and SettlementBuildingExists = governors_house and RandomPercent < 10 and Trait NaturalIntelligence < 4 and Trait NaturalCharisma < 5 and Trait PoliticsSkill < 2 and Trait Intelligent < 2 and T…` |
 | at the end of the character's turn | +1 | 1% | `IsGeneral and ( Trait Uninterested_Languages < 2 or Trait Uninterested_Humanities < 2 or Trait Uninterested_Sciences < 2 or Trait Uninterested_Military < 2 ) and Trait Ignorance > 0 and RandomPercent < 10 and Trait Natur…` |
 | ending a turn in a settlement | +1 | 1% | `IsGeneral and Trait Uninterested_Military = 1 and RandomPercent < 10` |
 | ending a turn in a settlement | +1 | 1% | `Trait Interested_Sciences > 1 and Attribute Command < 3 and Trait NaturalMilitarySkill < 1 and Trait GeneralExperience < 4 and Trait Scholarly > 1 and RandomPercent < 10` |
@@ -1871,6 +1916,25 @@ Appears on family members — generals, governors, leaders.
 
 ---
 
+### Conqueror of Amaseia!
+
+Appears on family members — generals, governors, leaders.
+
+**Effects:** +1 Influence
+
+> General, you have conquered Amaseia, a fortified city situated high on the cliffs above the river and the capital of the Pontic kingdom,
+
+<details>
+<summary>How it is gained — 1 trigger, on capturing a settlement</summary>
+
+| When | Points | Chance | Conditions |
+|---|---|---:|---|
+| on capturing a settlement | +1 | 100% | `SettlementName Amaseia and Trait Amaseia_Captured < 1` |
+
+</details>
+
+---
+
 ### Conqueror of Ambrakia!
 
 Appears on family members — generals, governors, leaders.
@@ -1896,7 +1960,7 @@ Appears on family members — generals, governors, leaders.
 
 **Effects:** +1 Influence
 
-> This man has conquered the city of Ankon, a strong Greek settlement in the region! This grants us control over its eastern coast, making the sea safer for our fleet to travel.
+> This man has conquered the city of Ankon, a strong Picenian settlement colonised by Dionysios I of Syracuse in the early 4th century and named ankon ("elbow") because of the shape of its bay.
 
 <details>
 <summary>How it is gained — 1 trigger, on capturing a settlement</summary>
@@ -2821,7 +2885,7 @@ Appears on family members — generals, governors, leaders.
 
 **Effects:** +1 Influence
 
-> This man has conquered the strong city of Mediolanum, the capital of the powerful Celtic tribe of the Insubres! Having taken this city under our control, we shall use it as a hub in the road network of northern Italy and enjoy its aboundance in wine.
+> This man has conquered the strong city of Mediolanum, the capital of the powerful Celtic tribe of the Insubres! Having taken this city under our control, the fertile land in the Padus valley is now in our hands. We shall use it as a hub in the road network of northern Italy and enjoy its aboundance in wine.
 
 <details>
 <summary>How it is gained — 1 trigger, on capturing a settlement</summary>
@@ -4067,9 +4131,9 @@ Retinue whose arrival is tied to this trait: [Treasurer](/Tarnholm/ris-wiki/wiki
 |---|---|---:|---|
 | when offered for adoption | +1 | 3% | always |
 | when offered for marriage | +1 | 5% | always |
-| ending a turn in a settlement | +1 | 2% | `RemainingMPPercentage = 100 and SettlementBuildingExists >= awesome_temple and Trait Selflessness < 5 and Trait Humble < 1 and RandomPercent < 10` |
-| ending a turn in a settlement | +1 | 2% | `RemainingMPPercentage = 100 and SettlementBuildingExists >= silk_2 and Trait Selflessness < 5 and Trait Humble < 1 and RandomPercent < 10` |
-| ending a turn in a settlement | +1 | 2% | `RemainingMPPercentage = 100 and SettlementBuildingExists >= silk_2 and Trait Selflessness < 5 and Trait Humble < 1 and RandomPercent < 10` |
+| ending a turn in a settlement | +1 | 2% | `RemainingMPPercentage > 90 and SettlementBuildingExists >= awesome_temple and Trait Selflessness < 5 and Trait Humble < 1 and RandomPercent < 10` |
+| ending a turn in a settlement | +1 | 2% | `RemainingMPPercentage > 90 and SettlementBuildingExists >= silk_2 and Trait Selflessness < 5 and Trait Humble < 1 and RandomPercent < 10` |
+| ending a turn in a settlement | +1 | 2% | `RemainingMPPercentage > 90 and SettlementBuildingExists >= silk_2 and Trait Selflessness < 5 and Trait Humble < 1 and RandomPercent < 10` |
 | ending a turn in a settlement | +1 | 1% | `Trait LoyaltyLevel < 6 and DistanceCapital > 160 and not IsFactionLeader and not IsFactionHeir and Trait Humble < 1 and Trait Bored > 1 and CharacterIsLocal and RandomPercent < 30` |
 | enslave population | +1 | 5% | always |
 | exterminate population | +1 | 10% | always |

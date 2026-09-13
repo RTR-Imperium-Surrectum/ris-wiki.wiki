@@ -4,7 +4,7 @@
 
 The settlement of the region of **[Oxos](/Tarnholm/ris-wiki/wiki/regions-Oxos)**, held at the campaign start by [Bactria](/Tarnholm/ris-wiki/wiki/factions-bactria) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)).
 
-**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 2,100 · **Buildings:** 9
+**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 2,100 · **Buildings:** 8
 
 ## What is already built
 
@@ -17,19 +17,11 @@ The settlement of the region of **[Oxos](/Tarnholm/ris-wiki/wiki/regions-Oxos)**
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/e_hellenistic__region_base.png" alt="" width="32"> | [Region Information](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [**Region Information Scroll**](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/e_hellenistic__roads.png" alt="" width="32"> | [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads) | [**Roads**](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__basin_irrigation.png" alt="" width="32"> | [Irrigated Farming (crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming) | [**Basin Irrigation (Crops)**](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/e_hellenistic__mic_1.png" alt="" width="32"> | [Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) | [**Training Grounds**](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__shrine.png" alt="" width="32"> | [Temples](/Tarnholm/ris-wiki/wiki/buildings-temples_standard) | [**Shrine**](/Tarnholm/ris-wiki/wiki/buildings-temples_standard) |
 
 ## What can be recruited here
 
-| | Unit | Raised at | Cost | Upkeep |
-|:-:|---|---|---:|---:|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/psiloi.png" alt="" width="41" height="56"> | [**Akontistai**](/Tarnholm/ris-wiki/wiki/units-psiloi) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 803 | 294 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/baktrian_thureophoroi.png" alt="" width="41" height="56"> | [**Bactrian Thureophoroi**](/Tarnholm/ris-wiki/wiki/units-baktrian_thureophoroi) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,694 | 620 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/greek_archers.png" alt="" width="41" height="56"> | [**Greek Archers**](/Tarnholm/ris-wiki/wiki/units-greek_archers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,081 | 396 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/greek_peltasts.png" alt="" width="41" height="56"> | [**Greek Peltasts**](/Tarnholm/ris-wiki/wiki/units-greek_peltasts) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,047 | 383 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/greek_slingers.png" alt="" width="41" height="56"> | [**Greek Slingers**](/Tarnholm/ris-wiki/wiki/units-greek_slingers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 916 | 335 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/prodromoi.png" alt="" width="41" height="56"> | [**Prodromoi**](/Tarnholm/ris-wiki/wiki/units-prodromoi) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,338 | 539 |
+_Nothing can be raised here at the campaign start._
 
 **3 more units once the building is up** — greyed out, with what each needs.
 

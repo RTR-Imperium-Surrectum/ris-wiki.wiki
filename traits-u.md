@@ -2,7 +2,7 @@
 
 [← all traits](/Tarnholm/ris-wiki/wiki/traits) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-**26** traits whose display name begins with **U**.
+**27** traits whose display name begins with **U**.
 [A](/Tarnholm/ris-wiki/wiki/traits-a) · [B](/Tarnholm/ris-wiki/wiki/traits-b) · [C](/Tarnholm/ris-wiki/wiki/traits-c) · [D](/Tarnholm/ris-wiki/wiki/traits-d) · [E](/Tarnholm/ris-wiki/wiki/traits-e) · [F](/Tarnholm/ris-wiki/wiki/traits-f) · [G](/Tarnholm/ris-wiki/wiki/traits-g) · [H](/Tarnholm/ris-wiki/wiki/traits-h) · [I](/Tarnholm/ris-wiki/wiki/traits-i) · [J](/Tarnholm/ris-wiki/wiki/traits-j) · [K](/Tarnholm/ris-wiki/wiki/traits-k) · [L](/Tarnholm/ris-wiki/wiki/traits-l) · [M](/Tarnholm/ris-wiki/wiki/traits-m) · [N](/Tarnholm/ris-wiki/wiki/traits-n) · [O](/Tarnholm/ris-wiki/wiki/traits-o) · [P](/Tarnholm/ris-wiki/wiki/traits-p) · [Q](/Tarnholm/ris-wiki/wiki/traits-q) · [R](/Tarnholm/ris-wiki/wiki/traits-r) · [S](/Tarnholm/ris-wiki/wiki/traits-s) · [T](/Tarnholm/ris-wiki/wiki/traits-t) · **U** · [V](/Tarnholm/ris-wiki/wiki/traits-v) · [W](/Tarnholm/ris-wiki/wiki/traits-w) · [Y](/Tarnholm/ris-wiki/wiki/traits-y) · [Z](/Tarnholm/ris-wiki/wiki/traits-z)
 
 ### Ugly, Ignorant Wife
@@ -513,7 +513,7 @@ Appears on family members — generals, governors, leaders · pulls against [Eff
 
 **Effects:** -100 Movement Points
 
-> The skies darken, and the augurs deliver their verdict: the omens are terrible. The flight of birds, the rustling of leaves, everything points to one clear message: proceed no further! Bound by tradition and unwilling to tempt divine wrath, the general orders a halt and demands sacrifices. The officers mutter about delays, but none dare question divine wisdom.
+> The skies darken, and the augurs deliver their verdict: the omens are terrible. The flight of birds, the rustling of leaves, everything points to one clear message: proceed no further! Concerned about tradition and unwilling to tempt divine wrath, the general orders a stop and demands sacrifices. The officers mutter something about delays, but none dare question divine wisdom.
 
 <details>
 <summary>Cultures that never receive it (5)</summary>
@@ -532,6 +532,18 @@ Appears on family members — generals, governors, leaders · pulls against [Eff
 | at the end of the character's turn | +1 | 1% | `Trait PublicFaith > 1 and Trait Sacred_Omens < 1 and Trait Fake_Omens < 1 and CultureType roman and RandomPercent < 40 and not IsBesieging and InEnemyLands and CharacterIsLocal` |
 
 </details>
+
+---
+
+### Unforgiving
+
+Appears on family members — generals, governors, leaders.
+
+**Effects:** +1 Law, -1 Influence, +1 Combat vs Free Peoples
+
+> This general shows no leniency to captives or defeated foes. To him, enemy soldiers who yield have surrendered their right to live. Leniency only invites future insurrection, and captives should be put to the sword without hesitation.
+
+_No trigger in the file grants this trait. It comes from the campaign script, from birth, or from inheritance — the trait file itself does not say which._
 
 ---
 

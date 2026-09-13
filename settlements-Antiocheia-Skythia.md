@@ -29,7 +29,6 @@ The settlement of the region of **[Iaxartes](/Tarnholm/ris-wiki/wiki/regions-Iax
 | | Unit | Raised at | Cost | Upkeep |
 |:-:|---|---|---:|---:|
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/psiloi.png" alt="" width="41" height="56"> | [**Akontistai**](/Tarnholm/ris-wiki/wiki/units-psiloi) | [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | 803 | 294 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/baktrian_thureophoroi.png" alt="" width="41" height="56"> | [**Bactrian Thureophoroi**](/Tarnholm/ris-wiki/wiki/units-baktrian_thureophoroi) | [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | 1,694 | 620 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/greek_archers.png" alt="" width="41" height="56"> | [**Greek Archers**](/Tarnholm/ris-wiki/wiki/units-greek_archers) | [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | 1,081 | 396 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/greek_peltasts.png" alt="" width="41" height="56"> | [**Greek Peltasts**](/Tarnholm/ris-wiki/wiki/units-greek_peltasts) | [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | 1,047 | 383 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/greek_slingers.png" alt="" width="41" height="56"> | [**Greek Slingers**](/Tarnholm/ris-wiki/wiki/units-greek_slingers) | [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | 916 | 335 |

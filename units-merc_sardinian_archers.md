@@ -17,7 +17,7 @@
 | Defence | 34 | `██████····` 56% |
 | &nbsp;&nbsp;· armour | 5 | `████······` 36% |
 | &nbsp;&nbsp;· defence skill | 26 | `████████··` 78% |
-| &nbsp;&nbsp;· shield | 3 | `████······` 37% |
+| &nbsp;&nbsp;· shield | 3 | `████······` 38% |
 | Morale | 9 | `███·······` 27% |
 | Discipline | normal | |
 | Training | highly_trained | |

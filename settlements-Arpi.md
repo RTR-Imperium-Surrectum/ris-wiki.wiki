@@ -33,21 +33,16 @@ The settlement of the region of **[Daunia](/Tarnholm/ris-wiki/wiki/regions-Dauni
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/messapian_light_spearmen.png" alt="" width="41" height="56"> | [**Messapian Light Spearmen**](/Tarnholm/ris-wiki/wiki/units-messapian_light_spearmen) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 1,389 | 508 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/messapian_skirmisher_cavalry.png" alt="" width="41" height="56"> | [**Messapian Skirmisher Cavalry**](/Tarnholm/ris-wiki/wiki/units-messapian_skirmisher_cavalry) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 1,473 | 593 |
 
-**9 more units once the building is up** — greyed out, with what each needs.
-
-| | Unit | Once you have | Cost | Upkeep |
-|:-:|---|---|---:|---:|
-| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/roman_equites_early.png" alt="" width="41" height="56"> | [**Equites (Early)**](/Tarnholm/ris-wiki/wiki/units-roman_equites_early) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 2,020 | 813 |
-| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/roman_funditores.png" alt="" width="41" height="56"> | [**Funditores**](/Tarnholm/ris-wiki/wiki/units-roman_funditores) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 713 | 261 |
-| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/roman_hastati_early.png" alt="" width="41" height="56"> | [**Hastati (Early)**](/Tarnholm/ris-wiki/wiki/units-roman_hastati_early) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,169 | 428 |
-| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/roman_leves.png" alt="" width="41" height="56"> | [**Leves**](/Tarnholm/ris-wiki/wiki/units-roman_leves) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 634 | 232 |
-| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/roman_principes_early.png" alt="" width="41" height="56"> | [**Principes (Early)**](/Tarnholm/ris-wiki/wiki/units-roman_principes_early) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,358 | 497 |
-| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/roman_rorarii.png" alt="" width="41" height="56"> | [**Rorarii**](/Tarnholm/ris-wiki/wiki/units-roman_rorarii) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 804 | 294 |
+**4 more units once the building is up** — greyed out, with what each needs.
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|
 | <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/ballistas.png" alt="" width="41" height="56"> | [**Ballistas**](/Tarnholm/ris-wiki/wiki/units-ballistas) | [Armourer (Industry)](/Tarnholm/ris-wiki/wiki/buildings-smith), [Foundry (Industry)](/Tarnholm/ris-wiki/wiki/buildings-smith) | 1,753 | 642 |
 | <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/lithoboloi.png" alt="" width="41" height="56"> | [**Lithoboloi**](/Tarnholm/ris-wiki/wiki/units-lithoboloi) | [Armourer (Industry)](/Tarnholm/ris-wiki/wiki/buildings-smith), [Foundry (Industry)](/Tarnholm/ris-wiki/wiki/buildings-smith) | 2,533 | 927 |
+
+| | Unit | Once you have | Cost | Upkeep |
+|:-:|---|---|---:|---:|
+| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/roman_funditores.png" alt="" width="41" height="56"> | [**Funditores**](/Tarnholm/ris-wiki/wiki/units-roman_funditores) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 713 | 261 |
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|

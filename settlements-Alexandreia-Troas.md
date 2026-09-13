@@ -23,7 +23,7 @@ The settlement of the region of **[Troias](/Tarnholm/ris-wiki/wiki/regions-Troia
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__temple.png" alt="" width="32"> | [Temples](/Tarnholm/ris-wiki/wiki/buildings-temples_standard) | [**Temple**](/Tarnholm/ris-wiki/wiki/buildings-temples_standard) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__stone_2.png" alt="" width="32"> | [Stone Quarry](/Tarnholm/ris-wiki/wiki/buildings-stone_quarry) | [**Stone Cutter (Industry)**](/Tarnholm/ris-wiki/wiki/buildings-stone_quarry) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__agroforestry_2.png" alt="" width="32"> | [Agroforestry](/Tarnholm/ris-wiki/wiki/buildings-agroforestry) | [**Fruit Dryer (Rural)**](/Tarnholm/ris-wiki/wiki/buildings-agroforestry) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__garrison_1.png" alt="" width="32"> | [Garrison](/Tarnholm/ris-wiki/wiki/buildings-garrison) | [**Waystations and Garrisons**](/Tarnholm/ris-wiki/wiki/buildings-garrison) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/greek__garrison.png" alt="" width="32"> | [Garrison](/Tarnholm/ris-wiki/wiki/buildings-garrison) | [**Local Garrisons**](/Tarnholm/ris-wiki/wiki/buildings-garrison) |
 
 ## What can be recruited here
 

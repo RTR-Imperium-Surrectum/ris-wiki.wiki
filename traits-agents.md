@@ -1199,7 +1199,7 @@ Appears on assassins.
 
 **Effects:** +1 Line of Sight
 
-> Raised near the docks of Carthage, this man has connections to some less-than-reputable sailors. Pirates and smugglers are his allies when it comes to sneaky business at sea, and they’re always ready to raid an enemy ship or slip through a blockade unnoticed, in exchange for a cut of the loot.
+> Raised near the docks of Carthage, pirates and smugglers are his allies when it comes to sneaky business at sea, and they’re always ready to raid an enemy ship or slip through a blockade unnoticed, in exchange for a cut of the loot.
 
 <details>
 <summary>How it is gained — 1 trigger, agent created</summary>

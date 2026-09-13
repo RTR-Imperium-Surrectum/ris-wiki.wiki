@@ -41,7 +41,7 @@ Retinue whose arrival is tied to this trait: [Famous Charioteer](/Tarnholm/ris-w
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| ending a turn in a settlement | +1 | 1% | `RemainingMPPercentage = 100 and Trait RacesFanRomanVice < 3 and Trait NaturalEnergy > 2 and Trait Reclusive < 2 and Trait Aloof < 1 and CultureType roman and SettlementBuildingExists >= small_stadium` |
+| ending a turn in a settlement | +1 | 1% | `RemainingMPPercentage > 90 and Trait RacesFanRomanVice < 3 and Trait NaturalEnergy > 2 and Trait Reclusive < 2 and Trait Aloof < 1 and CultureType roman and SettlementBuildingExists >= small_stadium` |
 | on coming of age | +1 | 20% | `FatherTrait RacesFanRomanVice >= 1` |
 | when a building completes in the governed city | +1 | 100% | `CultureType roman and SettlementBuildingFinished >= stadium` |
 | on holding races | +1 | 5% | `Trait RacesFanRomanVice < 3 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
@@ -105,7 +105,7 @@ Retinue whose arrival is tied to this trait: [Man-Hunter](/Tarnholm/ris-wiki/wik
 | on coming of age | +1 | 5% | `Trait NaturalEnergy < 3` |
 | brother adopted | +1 | 1% | always |
 | at the end of the character's turn | +1 | 1% | `Trait Slothful >= 1 and Trait NaturalEnergy < 4` |
-| at the end of the character's turn | +1 | 1% | `Trait NaturalEnergy < 4 and RandomPercent < 5 and RemainingMPPercentage = 100` |
+| at the end of the character's turn | +1 | 1% | `Trait NaturalEnergy < 4 and RandomPercent < 5 and RemainingMPPercentage > 90` |
 | at the end of the character's turn | +1 | 1% | `Trait TurnsAlive > 5 and RandomPercent < 20` |
 
 </details>
@@ -145,7 +145,7 @@ Retinue whose arrival is tied to this trait: [Andronicus of Cyrrhus](/Tarnholm/r
 | when offered for adoption | +1 | 2% | always |
 | lesser general offered for adoption | +1 | 2% | always |
 | on coming of age | +1 | 20% | `FatherTrait Pragmatic >= 1` |
-| ending a turn in a settlement | +1 | 2% | `RemainingMPPercentage = 100 and SettlementBuildingExists = governors_house and RandomPercent < 10 and Trait NaturalIntelligence < 4 and ( Trait Wealthy < 3 or Trait Wealthy_Barbarian < 3 )` |
+| ending a turn in a settlement | +1 | 2% | `RemainingMPPercentage > 90 and SettlementBuildingExists = governors_house and RandomPercent < 10 and Trait NaturalIntelligence < 4 and ( Trait Wealthy < 3 or Trait Wealthy_Barbarian < 3 )` |
 | at the end of the character's turn | +1 | 2% | `not EndedInSettlement and RemainingMPPercentage > 80 and InBarbarianLands and RandomPercent < 10 and Trait NaturalIntelligence > 3` |
 | at the end of the character's turn | +1 | 1% | `Trait Unschooled >= 1 and Trait Unschooled < 3` |
 
@@ -626,7 +626,7 @@ Appears on family members — generals, governors, leaders · **4** levels · pu
 | when offered for adoption | +1 | 5% | `Trait STRating < 1 and Trait Temperament = 1 and Trait Selflessness = 2` |
 | when offered for adoption | +1 | 5% | `Trait STRating < 1 and Trait Temperament = 2 and Trait Selflessness = 1` |
 | ending a turn in a settlement | +1 | 1% | `Trait LoyaltyLevel < 6 and DistanceCapital > 160 and not IsFactionLeader and not IsFactionHeir and Trait Bored > 1 and CharacterIsLocal and Trait Humble < 1 and RandomPercent < 10` |
-| at the end of the character's turn | +1 | 1% | `Trait NaturalCharisma < 4 and Trait Reclusive > 0 and not InEnemyLands and RemainingMPPercentage = 100` |
+| at the end of the character's turn | +1 | 1% | `Trait NaturalCharisma < 4 and Trait Reclusive > 0 and not InEnemyLands and RemainingMPPercentage > 90` |
 | at the end of the character's turn | +1 | 1% | `Trait Survivor >= 1 and Trait Survivor < 3 and Trait Temperament < 4 and Trait Selflessness > 2 and RandomPercent < 40` |
 | at the end of the character's turn | +2 | 100% | `Trait CelticFeast = 1 and Trait TurnsAlive > 4 and not IsFactionLeader and I_TurnNumber >=  6` |
 | at the end of the character's turn | +1 | 25% | `Trait CelticFeast = 1 and Trait TurnsAlive > 4 and not IsFactionLeader and I_TurnNumber >=  6` |
@@ -1014,7 +1014,7 @@ Retinue whose arrival is tied to this trait: [Antipater of Tarsus](/Tarnholm/ris
 | on coming of age | +1 | 10% | `FatherTrait Epicurean >= 1` |
 | on coming of age | +1 | 20% | `FatherTrait Stoic >= 1` |
 | on coming of age | +1 | 2% | always |
-| ending a turn in a settlement | +1 | 1% | `RemainingMPPercentage = 100 and SettlementBuildingExists = governors_house and RandomPercent < 10 and Trait NaturalIntelligence < 4 and ( Trait Wealthy < 3 or Trait Wealthy_Barbarian < 3 )` |
+| ending a turn in a settlement | +1 | 1% | `RemainingMPPercentage > 90 and SettlementBuildingExists = governors_house and RandomPercent < 10 and Trait NaturalIntelligence < 4 and ( Trait Wealthy < 3 or Trait Wealthy_Barbarian < 3 )` |
 | at the end of the character's turn | +1 | 1% | `not EndedInSettlement and RemainingMPPercentage > 80 and InBarbarianLands and RandomPercent < 10 and Trait NaturalIntelligence > 3` |
 | ending a turn in a settlement | +1 | 1% | `Trait NaturalIntelligence > 2 and RandomPercent < 40 and SettlementBuildingExists >= scriptorium and Trait Ignorance < 1 and Trait Insane <= 1 and not RemasteredEducation and Trait TurnsAlive < 5` |
 | ending a turn in a settlement | +1 | 1% | `Trait NaturalIntelligence > 2 and RandomPercent < 40 and SettlementBuildingExists >= scriptorium and Trait Ignorance < 1 and Trait Insane <= 1 and RemasteredEducation and Trait TurnsAlive < 5` |
@@ -1140,7 +1140,7 @@ Retinue whose arrival is tied to this trait: [Apocalyptic Preacher](/Tarnholm/ri
 | when offered for marriage | +1 | 5% | `Trait NaturalIntelligence < 3 and Trait NaturalCharisma < 3 and Trait NaturalEnergy < 3` |
 | when offered for adoption | +1 | 3% | `Trait NaturalIntelligence < 3 and Trait NaturalCharisma < 3 and Trait NaturalEnergy < 3` |
 | lesser general offered for adoption | +1 | 20% | `Trait NaturalIntelligence < 3 and Trait NaturalCharisma < 3 and Trait NaturalEnergy < 3` |
-| ending a turn in a settlement | +1 | 2% | `RemainingMPPercentage = 100 and SettlementBuildingExists >= awesome_temple and RandomPercent < 40` |
+| ending a turn in a settlement | +1 | 2% | `RemainingMPPercentage > 90 and SettlementBuildingExists >= awesome_temple and RandomPercent < 40` |
 | on coming of age | +1 | 2% | always |
 | on coming of age | +1 | 3% | `Trait NaturalIntelligence < 4` |
 | on coming of age | +1 | 4% | `CultureType egyptian` |
@@ -1530,27 +1530,20 @@ Retinue whose arrival is tied to this trait: [Iunius Pennus](/Tarnholm/ris-wiki/
 
 ### Roman Sympathizer
 
-Appears on family members — generals, governors, leaders · at most **2** characters may hold it · never on 18 of the cultures.
+Appears on family members — generals, governors, leaders · pulls against [Despises Roman Ways](/Tarnholm/ris-wiki/wiki/traits-fears-and-hatreds#the-traits) · at most **5** characters may hold it.
 
 **Effects:** -2 Combat vs Rome, -2 Combat vs Roman Rebels, -2 Combat vs Roman Rebels, -1 Influence
 
 > This man sees the future belongs to Rome, not with the twelve cities of the Etruscan League. He believes that in order to survive, the Etruscans should submit and willingly mix with the Romans, though not many share his views...
 
 <details>
-<summary>Cultures that never receive it (18)</summary>
-
-[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) · [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian) · [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) · [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) · [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) · [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) · [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian) · [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) · [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic) · [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) · [Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian) · [Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian)
-
-</details>
-
-<details>
 <summary>How it is gained — 3 triggers, ending a turn in a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| ending a turn in a settlement | +1 | 2% | `Trait Coward > 0 and Trait Roman_Sympathizer = 0 and Trait Wealthy > 0 and Trait HatesRoman < 1 and Trait LoyaltyLevel < 5 and FactionType volsinii and I_SettlementOwner Arretium = romans_julii` |
-| ending a turn in a settlement | +1 | 2% | `Trait FearsRoman > 0 and Trait Roman_Sympathizer = 0 and Trait Wealthy > 0 and Trait LoyaltyLevel < 5 and FactionType volsinii and I_SettlementOwner Arretium = romans_julii` |
-| ending a turn in a settlement | +1 | 2% | `Trait Roman_Sympathizer = 0 and Trait LoyaltyLevel < 5 and FactionType volsinii and I_SettlementOwner Arretium = romans_julii` |
+| ending a turn in a settlement | +1 | 2% | `Trait Coward > 0 and Trait Roman_Sympathizer = 0 and Trait Wealthy > 0 and Trait HatesRoman < 1 and Trait LoyaltyLevel < 5 and FactionType volsinii and I_SettlementOwner Arretium = romans_julii and not DiplomaticStanceFr…` |
+| ending a turn in a settlement | +1 | 2% | `Trait FearsRoman > 0 and Trait Roman_Sympathizer = 0 and Trait Wealthy > 0 and Trait LoyaltyLevel < 5 and FactionType volsinii and I_SettlementOwner Arretium = romans_julii and not DiplomaticStanceFromCharacter romans_ju…` |
+| ending a turn in a settlement | +1 | 2% | `Trait Roman_Sympathizer = 0 and Trait LoyaltyLevel < 5 and FactionType volsinii and I_SettlementOwner Arretium = romans_julii and not DiplomaticStanceFromCharacter romans_julii = AtWar` |
 
 </details>
 
@@ -1558,7 +1551,7 @@ Appears on family members — generals, governors, leaders · at most **2** char
 
 ### Roman Sympathizer (Roman Sympathizer Oscan)
 
-Appears on family members — generals, governors, leaders · at most **3** characters may hold it · never on 18 of the cultures.
+Appears on family members — generals, governors, leaders · pulls against [Despises Roman Ways](/Tarnholm/ris-wiki/wiki/traits-fears-and-hatreds#the-traits) · at most **5** characters may hold it · never on 18 of the cultures.
 
 **Effects:** -2 Combat vs Rome, -2 Combat vs Roman Rebels, -2 Combat vs Roman Rebels, -1 Influence
 
@@ -1576,9 +1569,9 @@ Appears on family members — generals, governors, leaders · at most **3** char
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| ending a turn in a settlement | +1 | 2% | `Trait Coward > 0 and Trait Roman_Sympathizer_Oscan = 0 and Trait Wealthy > 0 and Trait HatesRoman < 1 and Trait LoyaltyLevel < 5 and FactionType samnites and I_SettlementOwner Arretium = romans_julii` |
-| ending a turn in a settlement | +1 | 2% | `Trait Coward > 0 and Trait Roman_Sympathizer_Oscan = 0 and Trait Wealthy > 0 and Trait HatesRoman < 1 and Trait LoyaltyLevel < 5 and FactionType lucanians and I_SettlementOwner Arretium = romans_julii` |
-| ending a turn in a settlement | +1 | 2% | `Trait Coward > 0 and Trait Roman_Sympathizer_Oscan = 0 and Trait Wealthy > 0 and Trait HatesRoman < 1 and Trait LoyaltyLevel < 5 and FactionType bruttians and I_SettlementOwner Arretium = romans_julii` |
+| ending a turn in a settlement | +1 | 2% | `Trait Coward > 0 and Trait Roman_Sympathizer_Oscan = 0 and Trait Wealthy > 0 and Trait HatesRoman < 1 and Trait LoyaltyLevel < 5 and FactionType samnites and I_SettlementOwner Arretium = romans_julii and not DiplomaticSt…` |
+| ending a turn in a settlement | +1 | 2% | `Trait Coward > 0 and Trait Roman_Sympathizer_Oscan = 0 and Trait Wealthy > 0 and Trait HatesRoman < 1 and Trait LoyaltyLevel < 5 and FactionType lucanians and I_SettlementOwner Arretium = romans_julii and not DiplomaticS…` |
+| ending a turn in a settlement | +1 | 2% | `Trait Coward > 0 and Trait Roman_Sympathizer_Oscan = 0 and Trait Wealthy > 0 and Trait HatesRoman < 1 and Trait LoyaltyLevel < 5 and FactionType bruttians and I_SettlementOwner Arretium = romans_julii and not DiplomaticS…` |
 | ending a turn in a settlement | +1 | 2% | `Trait Coward > 0 and Trait Roman_Sympathizer_Oscan = 0 and Trait Wealthy > 0 and Trait HatesRoman < 1 and Trait Capuan_Ambition < 1 and Trait LoyaltyLevel < 5 and FactionType capua and I_SettlementOwner Arretium = romans…` |
 
 </details>

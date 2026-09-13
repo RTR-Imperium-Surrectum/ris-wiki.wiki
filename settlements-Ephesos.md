@@ -25,7 +25,7 @@ The settlement of the region of **[Ionia](/Tarnholm/ris-wiki/wiki/regions-Ionia)
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__marble_2.png" alt="" width="32"> | [Marble Extraction](/Tarnholm/ris-wiki/wiki/buildings-marble_production) | [**Marble Quarry (Industry)**](/Tarnholm/ris-wiki/wiki/buildings-marble_production) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__slave_market.png" alt="" width="32"> | [Slave Market](/Tarnholm/ris-wiki/wiki/buildings-slave_market) | [**Slave Auction (Urban)**](/Tarnholm/ris-wiki/wiki/buildings-slave_market) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__olive_3.png" alt="" width="32"> | [Olive Oil Production](/Tarnholm/ris-wiki/wiki/buildings-olive_cultivation) | [**Olive Oil Mill (Rural)**](/Tarnholm/ris-wiki/wiki/buildings-olive_cultivation) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__garrison_1.png" alt="" width="32"> | [Garrison](/Tarnholm/ris-wiki/wiki/buildings-garrison) | [**Waystations and Garrisons**](/Tarnholm/ris-wiki/wiki/buildings-garrison) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/greek__garrison.png" alt="" width="32"> | [Garrison](/Tarnholm/ris-wiki/wiki/buildings-garrison) | [**Local Garrisons**](/Tarnholm/ris-wiki/wiki/buildings-garrison) |
 
 ## What can be recruited here
 

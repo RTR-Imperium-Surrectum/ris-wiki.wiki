@@ -47,6 +47,7 @@ All 8 of the ladders in descr_sm_settlements.txt include it.
 
 | | Level | Chain |
 |:-:|---|---|
+|  | [**Abandon Settlement**](/Tarnholm/ris-wiki/wiki/buildings-liberation) | [Government (liberation)](/Tarnholm/ris-wiki/wiki/buildings-liberation) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__honey_1.png" alt="" width="32"> | [**Beekepers (Rural)**](/Tarnholm/ris-wiki/wiki/buildings-honey_industry) | [Beekeepers](/Tarnholm/ris-wiki/wiki/buildings-honey_industry) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__camels_1.png" alt="" width="32"> | [**Camel Herd (Rural)**](/Tarnholm/ris-wiki/wiki/buildings-camels_trade) | [Camel Herd](/Tarnholm/ris-wiki/wiki/buildings-camels_trade) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__cisterns.png" alt="" width="32"> | [**Cisterns (Sanitation)**](/Tarnholm/ris-wiki/wiki/buildings-health) | [Sanitation](/Tarnholm/ris-wiki/wiki/buildings-health) |
@@ -65,7 +66,6 @@ All 8 of the ladders in descr_sm_settlements.txt include it.
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/greek__gov2.png" alt="" width="32"> | [**Indirect Rule**](/Tarnholm/ris-wiki/wiki/buildings-governmentb) | [Government (indirect rule)](/Tarnholm/ris-wiki/wiki/buildings-governmentb) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__irrigation_ditches.png" alt="" width="32"> | [**Irrigation Ditches (Crops)**](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming) | [Irrigated Farming (crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming) |
 |  | [**Land Clearance (Crops)**](/Tarnholm/ris-wiki/wiki/buildings-rainfed_farming) | [Rainfed Farming (crops)](/Tarnholm/ris-wiki/wiki/buildings-rainfed_farming) |
-|  | [**Liberation**](/Tarnholm/ris-wiki/wiki/buildings-liberation) | [Government (liberation)](/Tarnholm/ris-wiki/wiki/buildings-liberation) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__trader.png" alt="" width="32"> | [**Local Barter**](/Tarnholm/ris-wiki/wiki/buildings-market) | [Traders](/Tarnholm/ris-wiki/wiki/buildings-market) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__garrison.png" alt="" width="32"> | [**Local Garrisons**](/Tarnholm/ris-wiki/wiki/buildings-garrison) | [Garrison](/Tarnholm/ris-wiki/wiki/buildings-garrison) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__hospital_1.png" alt="" width="32"> | [**Local Healer (Healing)**](/Tarnholm/ris-wiki/wiki/buildings-hospitals) | [Healing](/Tarnholm/ris-wiki/wiki/buildings-hospitals) |
@@ -97,14 +97,14 @@ All 8 of the ladders in descr_sm_settlements.txt include it.
 
 </details>
 
-### Units first raisable here — 740
+### Units first raisable here — 745
 
-**740** units cannot be raised in a smaller settlement — the smallest building level that lists them needs this size. Cumulatively **740** of the 744 distinct units the recruitment file names are raisable at this size.
+**745** units cannot be raised in a smaller settlement — the smallest building level that lists them needs this size. Cumulatively **745** of the 749 distinct units the recruitment file names are raisable at this size.
 
-The roster cards are left off this table on purpose: at 740 rows they would be 740 images on one page. Each unit's own page has its card.
+The roster cards are left off this table on purpose: at 745 rows they would be 745 images on one page. Each unit's own page has its card.
 
 <details>
-<summary>The 740 units</summary>
+<summary>The 745 units</summary>
 
 | Unit | Raised at |
 |---|---|
@@ -139,6 +139,7 @@ The roster cards are left off this table on purpose: at 740 rows they would be 7
 | [**Akarnanian Hoplites**](/Tarnholm/ris-wiki/wiki/units-akarnanian_hoplites) | [**Region Information Scroll**](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [**Indirect Rule**](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [**Direct Rule**](/Tarnholm/ris-wiki/wiki/buildings-governmentc), [**Homeland**](/Tarnholm/ris-wiki/wiki/buildings-governmentd), [**Training Grounds**](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [**Local Garrisons**](/Tarnholm/ris-wiki/wiki/buildings-garrison) |
 | [**Akarnanian Slingers**](/Tarnholm/ris-wiki/wiki/units-akarnanian_slingers) | [**Region Information Scroll**](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [**Indirect Rule**](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [**Direct Rule**](/Tarnholm/ris-wiki/wiki/buildings-governmentc), [**Homeland**](/Tarnholm/ris-wiki/wiki/buildings-governmentd), [**Training Grounds**](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [**Local Garrisons**](/Tarnholm/ris-wiki/wiki/buildings-garrison) |
 | [**Akontistai**](/Tarnholm/ris-wiki/wiki/units-psiloi) | [**Region Information Scroll**](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [**Indirect Rule**](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [**Direct Rule**](/Tarnholm/ris-wiki/wiki/buildings-governmentc), [**Homeland**](/Tarnholm/ris-wiki/wiki/buildings-governmentd), [**Training Grounds**](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [**Local Garrisons**](/Tarnholm/ris-wiki/wiki/buildings-garrison) |
+| [**Alabandian Aspidophoroi**](/Tarnholm/ris-wiki/wiki/units-alabandian_aspidophoroi) | [**Region Information Scroll**](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [**Direct Rule**](/Tarnholm/ris-wiki/wiki/buildings-governmentc), [**Homeland**](/Tarnholm/ris-wiki/wiki/buildings-governmentd), [**Training Grounds**](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [**Local Garrisons**](/Tarnholm/ris-wiki/wiki/buildings-garrison) |
 | [**Alanic Horse Archers**](/Tarnholm/ris-wiki/wiki/units-alanic_horse_archers) | [**Region Information Scroll**](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [**Training Grounds**](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [**Local Garrisons**](/Tarnholm/ris-wiki/wiki/buildings-garrison) |
 | [**Albanian Cataphracts**](/Tarnholm/ris-wiki/wiki/units-iberian_cataphracts) | [**Region Information Scroll**](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [**Direct Rule**](/Tarnholm/ris-wiki/wiki/buildings-governmentc), [**Homeland**](/Tarnholm/ris-wiki/wiki/buildings-governmentd), [**Training Grounds**](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [**Local Garrisons**](/Tarnholm/ris-wiki/wiki/buildings-garrison) |
 | [**Allobrogian Infantry**](/Tarnholm/ris-wiki/wiki/units-helvetian_infantry) | [**Region Information Scroll**](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [**Direct Rule**](/Tarnholm/ris-wiki/wiki/buildings-governmentc), [**Homeland**](/Tarnholm/ris-wiki/wiki/buildings-governmentd), [**Training Grounds**](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [**Local Garrisons**](/Tarnholm/ris-wiki/wiki/buildings-garrison) |
@@ -459,7 +460,10 @@ The roster cards are left off this table on purpose: at 740 rows they would be 7
 | [**Judaean Spearmen**](/Tarnholm/ris-wiki/wiki/units-judaean_spearmen) | [**Region Information Scroll**](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [**Training Grounds**](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [**Local Garrisons**](/Tarnholm/ris-wiki/wiki/buildings-garrison) |
 | [**Kabylian Lancers**](/Tarnholm/ris-wiki/wiki/units-kabylian_lancers) | [**Region Information Scroll**](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [**Indirect Rule**](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [**Direct Rule**](/Tarnholm/ris-wiki/wiki/buildings-governmentc), [**Homeland**](/Tarnholm/ris-wiki/wiki/buildings-governmentd), [**Training Grounds**](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [**Local Garrisons**](/Tarnholm/ris-wiki/wiki/buildings-garrison) |
 | [**Karian Heavy Infantry**](/Tarnholm/ris-wiki/wiki/units-karian_heavy_infantry) | [**Region Information Scroll**](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [**Direct Rule**](/Tarnholm/ris-wiki/wiki/buildings-governmentc), [**Homeland**](/Tarnholm/ris-wiki/wiki/buildings-governmentd), [**Training Grounds**](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [**Local Garrisons**](/Tarnholm/ris-wiki/wiki/buildings-garrison) |
+| [**Karian Hoplites**](/Tarnholm/ris-wiki/wiki/units-karian_hoplites) | [**Region Information Scroll**](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [**Direct Rule**](/Tarnholm/ris-wiki/wiki/buildings-governmentc), [**Homeland**](/Tarnholm/ris-wiki/wiki/buildings-governmentd), [**Training Grounds**](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [**Local Garrisons**](/Tarnholm/ris-wiki/wiki/buildings-garrison) |
+| [**Karian Leukaspides Swordsmen**](/Tarnholm/ris-wiki/wiki/units-karian_leukaspides_swordsmen) | [**Direct Rule**](/Tarnholm/ris-wiki/wiki/buildings-governmentc), [**Homeland**](/Tarnholm/ris-wiki/wiki/buildings-governmentd) |
 | [**Karian Light Infantry**](/Tarnholm/ris-wiki/wiki/units-karian_light_infantry) | [**Region Information Scroll**](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [**Indirect Rule**](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [**Direct Rule**](/Tarnholm/ris-wiki/wiki/buildings-governmentc), [**Homeland**](/Tarnholm/ris-wiki/wiki/buildings-governmentd), [**Training Grounds**](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [**Local Garrisons**](/Tarnholm/ris-wiki/wiki/buildings-garrison) |
+| [**Karian Thureophoroi**](/Tarnholm/ris-wiki/wiki/units-karian_thureophoroi) | [**Region Information Scroll**](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [**Direct Rule**](/Tarnholm/ris-wiki/wiki/buildings-governmentc), [**Homeland**](/Tarnholm/ris-wiki/wiki/buildings-governmentd), [**Training Grounds**](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [**Local Garrisons**](/Tarnholm/ris-wiki/wiki/buildings-garrison) |
 | [**Kasai Cataphracts**](/Tarnholm/ris-wiki/wiki/units-kasai_cataphracts) | [**Direct Rule**](/Tarnholm/ris-wiki/wiki/buildings-governmentc), [**Homeland**](/Tarnholm/ris-wiki/wiki/buildings-governmentd), [**Training Grounds**](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [**Local Garrisons**](/Tarnholm/ris-wiki/wiki/buildings-garrison) |
 | [**Kestros Slingers**](/Tarnholm/ris-wiki/wiki/units-kestros_slingers) | [**Indirect Rule**](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [**Direct Rule**](/Tarnholm/ris-wiki/wiki/buildings-governmentc), [**Homeland**](/Tarnholm/ris-wiki/wiki/buildings-governmentd), [**Training Grounds**](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [**Local Garrisons**](/Tarnholm/ris-wiki/wiki/buildings-garrison) |
 | [**Kian Archers**](/Tarnholm/ris-wiki/wiki/units-kian_archers) | [**Region Information Scroll**](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [**Indirect Rule**](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [**Direct Rule**](/Tarnholm/ris-wiki/wiki/buildings-governmentc), [**Homeland**](/Tarnholm/ris-wiki/wiki/buildings-governmentd), [**Training Grounds**](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [**Local Garrisons**](/Tarnholm/ris-wiki/wiki/buildings-garrison) |
@@ -504,6 +508,7 @@ The roster cards are left off this table on purpose: at 740 rows they would be 7
 | [**Legionary Cohort**](/Tarnholm/ris-wiki/wiki/units-legionary_cohort) | [**Indirect Rule**](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [**Direct Rule**](/Tarnholm/ris-wiki/wiki/buildings-governmentc), [**Homeland**](/Tarnholm/ris-wiki/wiki/buildings-governmentd), [**Training Grounds**](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [**Local Garrisons**](/Tarnholm/ris-wiki/wiki/buildings-garrison) |
 | [**Leukaspides**](/Tarnholm/ris-wiki/wiki/units-leukaspides) | [**Indirect Rule**](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [**Direct Rule**](/Tarnholm/ris-wiki/wiki/buildings-governmentc), [**Homeland**](/Tarnholm/ris-wiki/wiki/buildings-governmentd), [**Training Grounds**](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [**Local Garrisons**](/Tarnholm/ris-wiki/wiki/buildings-garrison) |
 | [**Leves**](/Tarnholm/ris-wiki/wiki/units-roman_leves) | [**Region Information Scroll**](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [**Indirect Rule**](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [**Direct Rule**](/Tarnholm/ris-wiki/wiki/buildings-governmentc), [**Homeland**](/Tarnholm/ris-wiki/wiki/buildings-governmentd), [**Training Grounds**](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [**Local Garrisons**](/Tarnholm/ris-wiki/wiki/buildings-garrison) |
+| [**Leves Armaturae**](/Tarnholm/ris-wiki/wiki/units-roman_leves_armaturae) | [**Indirect Rule**](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [**Direct Rule**](/Tarnholm/ris-wiki/wiki/buildings-governmentc), [**Homeland**](/Tarnholm/ris-wiki/wiki/buildings-governmentd), [**Training Grounds**](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [**Local Garrisons**](/Tarnholm/ris-wiki/wiki/buildings-garrison) |
 | [**Liburnian Marines**](/Tarnholm/ris-wiki/wiki/units-liburnian_marines) | [**Region Information Scroll**](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [**Indirect Rule**](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [**Direct Rule**](/Tarnholm/ris-wiki/wiki/buildings-governmentc), [**Homeland**](/Tarnholm/ris-wiki/wiki/buildings-governmentd), [**Training Grounds**](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [**Local Garrisons**](/Tarnholm/ris-wiki/wiki/buildings-garrison) |
 | [**Liburnian Pirates**](/Tarnholm/ris-wiki/wiki/units-liburnian_pirates) | [**Region Information Scroll**](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [**Indirect Rule**](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [**Direct Rule**](/Tarnholm/ris-wiki/wiki/buildings-governmentc), [**Homeland**](/Tarnholm/ris-wiki/wiki/buildings-governmentd), [**Training Grounds**](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [**Local Garrisons**](/Tarnholm/ris-wiki/wiki/buildings-garrison) |
 | [**Liburnian Thureophoroi**](/Tarnholm/ris-wiki/wiki/units-liburnian_thureophoroi) | [**Region Information Scroll**](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [**Direct Rule**](/Tarnholm/ris-wiki/wiki/buildings-governmentc), [**Homeland**](/Tarnholm/ris-wiki/wiki/buildings-governmentd), [**Training Grounds**](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [**Local Garrisons**](/Tarnholm/ris-wiki/wiki/buildings-garrison) |
@@ -862,14 +867,14 @@ file mention a settlement size at all._
 
 ## At the campaign start
 
-**717** of the 1,306 settlements the campaign file places begin at this size — 54.9% of them. 2 of those are a faction's capital.
+**717** of the 1,306 settlements the campaign file places begin at this size — 54.9% of them. 4 of those are a faction's capital.
 
 <details>
-<summary>Who holds them (122 factions)</summary>
+<summary>Who holds them (124 factions)</summary>
 
 | Faction | Culture | Settlements |
 |---|---|---:|
-| [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | libyan | 399 |
+| [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | libyan | 397 |
 | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | e_hellenistic | 41 |
 | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) | e_hellenistic | 25 |
 | [Carthage](/Tarnholm/ris-wiki/wiki/factions-carthage) | carthaginian | 22 |
@@ -976,12 +981,14 @@ file mention a settlement size at all._
 | [Paeonia](/Tarnholm/ris-wiki/wiki/factions-paeonia) | thracian | 1 |
 | [Pontic Pentapolis](/Tarnholm/ris-wiki/wiki/factions-pentapolis) | greek | 1 |
 | [Rhodes](/Tarnholm/ris-wiki/wiki/factions-rhodes) | greek | 1 |
+| [Rome](/Tarnholm/ris-wiki/wiki/factions-non-playable) | roman | 1 |
+| [Rome](/Tarnholm/ris-wiki/wiki/factions-non-playable) | roman | 1 |
 | [Saka](/Tarnholm/ris-wiki/wiki/factions-saka) | scythian | 1 |
 | [Salassi](/Tarnholm/ris-wiki/wiki/factions-salassi) | barbarian | 1 |
 | [Salluvii](/Tarnholm/ris-wiki/wiki/factions-salluvii) | barbarian | 1 |
 | [Samnites](/Tarnholm/ris-wiki/wiki/factions-samnites) | roman | 1 |
 | [Sardinians](/Tarnholm/ris-wiki/wiki/factions-sardinians) | iberian | 1 |
-| [Seleucid Rebels](/Tarnholm/ris-wiki/wiki/factions-non-playable) | e_hellenistic | 1 |
+| [Seleucid Dynasts](/Tarnholm/ris-wiki/wiki/factions-non-playable) | e_hellenistic | 1 |
 | [Sequani](/Tarnholm/ris-wiki/wiki/factions-sequani) | barbarian | 1 |
 | [Silures](/Tarnholm/ris-wiki/wiki/factions-silures) | brittonic | 1 |
 | [Siraces](/Tarnholm/ris-wiki/wiki/factions-siraces) | scythian | 1 |
@@ -1050,7 +1057,7 @@ file mention a settlement size at all._
 | [Androphagon Kome](/Tarnholm/ris-wiki/wiki/settlements-Androphagon_Kome) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,300 | 3 |
 | [Anglium](/Tarnholm/ris-wiki/wiki/settlements-Anglium) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,300 | 4 |
 | [Anisa](/Tarnholm/ris-wiki/wiki/settlements-Anisa) | [Cappadocia](/Tarnholm/ris-wiki/wiki/factions-cappadocia) | 2,200 | 6 |
-| [Ankyra](/Tarnholm/ris-wiki/wiki/settlements-Ankyra) | [Galatians](/Tarnholm/ris-wiki/wiki/factions-galatians) | 3,000 | 6 |
+| [Ankyra](/Tarnholm/ris-wiki/wiki/settlements-Ankyra) | [Galatians](/Tarnholm/ris-wiki/wiki/factions-galatians) | 3,000 | 7 |
 | [Antachara](/Tarnholm/ris-wiki/wiki/settlements-Antachara) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,900 | 3 |
 | [Anthemousias-Batnai](/Tarnholm/ris-wiki/wiki/settlements-Anthemousias-Batnai) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 1,800 | 6 |
 | [Antigoneia-Chaonia](/Tarnholm/ris-wiki/wiki/settlements-Antigoneia-Chaonia) | [Epirus](/Tarnholm/ris-wiki/wiki/factions-epirus) | 1,600 | 5 |
@@ -1063,7 +1070,7 @@ file mention a settlement size at all._
 | [Apauarktike](/Tarnholm/ris-wiki/wiki/settlements-Apauarktike) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 1,500 | 5 |
 | [Aphrodisias](/Tarnholm/ris-wiki/wiki/settlements-Aphrodisias) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 1,900 | 5 |
 | [Apokopa](/Tarnholm/ris-wiki/wiki/settlements-Apokopa) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,600 | 5 |
-| [Apros](/Tarnholm/ris-wiki/wiki/settlements-Apros) | [Seleucid Rebels](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 2,000 | 5 |
+| [Apros](/Tarnholm/ris-wiki/wiki/settlements-Apros) | [Seleucid Dynasts](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 2,000 | 5 |
 | [Ara Bona](/Tarnholm/ris-wiki/wiki/settlements-Ara_Bona) | [Taurisci](/Tarnholm/ris-wiki/wiki/factions-taurisci) | 2,200 | 3 |
 | [Araba](/Tarnholm/ris-wiki/wiki/settlements-Araba) | [Kush](/Tarnholm/ris-wiki/wiki/factions-kush) | 2,000 | 5 |
 | [Arabias Emporion](/Tarnholm/ris-wiki/wiki/settlements-Arabias_Emporion) | [Himyar](/Tarnholm/ris-wiki/wiki/factions-himyar) | 1,900 | 5 |
@@ -1267,7 +1274,7 @@ file mention a settlement size at all._
 | [Eburodunum](/Tarnholm/ris-wiki/wiki/settlements-Eburodunum) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,600 | 2 |
 | [Eburodunum-Veragria](/Tarnholm/ris-wiki/wiki/settlements-Eburodunum-Veragria) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,800 | 4 |
 | [Eburum](/Tarnholm/ris-wiki/wiki/settlements-Eburum) | [Volcae](/Tarnholm/ris-wiki/wiki/factions-volcae) | 1,800 | 3 |
-| [Ekkobriga](/Tarnholm/ris-wiki/wiki/settlements-Ekkobriga) | [Galatians](/Tarnholm/ris-wiki/wiki/factions-galatians) | 2,500 | 4 |
+| [Ekkobriga](/Tarnholm/ris-wiki/wiki/settlements-Ekkobriga) | [Galatians](/Tarnholm/ris-wiki/wiki/factions-galatians) | 2,500 | 5 |
 | [Elimberrum](/Tarnholm/ris-wiki/wiki/settlements-Elimberrum) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,800 | 3 |
 | [Entella](/Tarnholm/ris-wiki/wiki/settlements-Entella) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,800 | 3 |
 | [Epetion-Salona](/Tarnholm/ris-wiki/wiki/settlements-Epetion-Salona) | [Issa](/Tarnholm/ris-wiki/wiki/factions-issa) | 2,000 | 7 |
@@ -1304,7 +1311,6 @@ file mention a settlement size at all._
 | [Gorniai](/Tarnholm/ris-wiki/wiki/settlements-Gorniai) | [Armenia](/Tarnholm/ris-wiki/wiki/factions-armenia) | 1,600 | 4 |
 | [Gravionarium](/Tarnholm/ris-wiki/wiki/settlements-Gravionarium) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,600 | 2 |
 | [Gytheion](/Tarnholm/ris-wiki/wiki/settlements-Gytheion) | [Sparta](/Tarnholm/ris-wiki/wiki/factions-sparta) | 2,900 | 5 |
-| [Han Settlement](/Tarnholm/ris-wiki/wiki/settlements-Han_Settlement) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 400 | 2 |
 | [Harium](/Tarnholm/ris-wiki/wiki/settlements-Harium) | [Lugii](/Tarnholm/ris-wiki/wiki/factions-lugii) | 2,600 | 4 |
 | [Harudium](/Tarnholm/ris-wiki/wiki/settlements-Harudium) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,600 | 5 |
 | [Hebron](/Tarnholm/ris-wiki/wiki/settlements-Hebron) | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) | 2,000 | 6 |
@@ -1359,7 +1365,7 @@ file mention a settlement size at all._
 | [Kerasous](/Tarnholm/ris-wiki/wiki/settlements-Kerasous) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 2,400 | 5 |
 | [Kerketon Kome](/Tarnholm/ris-wiki/wiki/settlements-Kerketon_Kome) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,200 | 4 |
 | [Kerkinitis](/Tarnholm/ris-wiki/wiki/settlements-Kerkinitis) | [Chersonesus](/Tarnholm/ris-wiki/wiki/factions-chersonesus) | 2,000 | 8 |
-| [Kichyros](/Tarnholm/ris-wiki/wiki/settlements-Kichyros) | [Epirus](/Tarnholm/ris-wiki/wiki/factions-epirus) | 2,400 | 6 |
+| [Kichyros](/Tarnholm/ris-wiki/wiki/settlements-Kichyros) | [Epirus](/Tarnholm/ris-wiki/wiki/factions-epirus) | 2,400 | 7 |
 | [Kieros](/Tarnholm/ris-wiki/wiki/settlements-Kieros) | [Heraclea Pontica](/Tarnholm/ris-wiki/wiki/factions-heraclea_pontica) | 2,000 | 3 |
 | [Kili](/Tarnholm/ris-wiki/wiki/settlements-Kili) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 2,000 | 4 |
 | [Kimiata](/Tarnholm/ris-wiki/wiki/settlements-Kimiata) | [Pontus](/Tarnholm/ris-wiki/wiki/factions-pontus) | 1,800 | 5 |
@@ -1384,7 +1390,7 @@ file mention a settlement size at all._
 | [Lacobriga](/Tarnholm/ris-wiki/wiki/settlements-Lacobriga) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,900 | 4 |
 | [Lampas](/Tarnholm/ris-wiki/wiki/settlements-Lampas) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,900 | 5 |
 | [Lansbricae](/Tarnholm/ris-wiki/wiki/settlements-Lansbricae) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,800 | 4 |
-| [Laodikeia-Katakekaumene](/Tarnholm/ris-wiki/wiki/settlements-Laodikeia-Katakekaumene) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 1,600 | 6 |
+| [Laodikeia-Katakekaumene](/Tarnholm/ris-wiki/wiki/settlements-Laodikeia-Katakekaumene) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 1,600 | 5 |
 | [Laodikeia-Media](/Tarnholm/ris-wiki/wiki/settlements-Laodikeia-Media) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 2,000 | 7 |
 | [Laranda](/Tarnholm/ris-wiki/wiki/settlements-Laranda) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,500 | 3 |
 | [Larinum](/Tarnholm/ris-wiki/wiki/settlements-Larinum) | [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii) | 1,700 | 3 |
@@ -1561,7 +1567,8 @@ file mention a settlement size at all._
 | [Rhode](/Tarnholm/ris-wiki/wiki/settlements-Rhode) | [Emporion](/Tarnholm/ris-wiki/wiki/factions-emporion) | 3,000 | 5 |
 | [Riusiava](/Tarnholm/ris-wiki/wiki/settlements-Riusiava) | [Helvetii](/Tarnholm/ris-wiki/wiki/factions-helvetii) | 1,800 | 4 |
 | [Rodumna](/Tarnholm/ris-wiki/wiki/settlements-Rodumna) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,800 | 5 |
-| [Roman Rebels 2 Settlement](/Tarnholm/ris-wiki/wiki/settlements-Roman_Rebels_2_Settlement) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 400 | 2 |
+| [Roman Rebels 1 Settlement](/Tarnholm/ris-wiki/wiki/settlements-Roman_Rebels_1_Settlement) ★ | [Rome](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 400 | 2 |
+| [Roman Rebels 2 Settlement](/Tarnholm/ris-wiki/wiki/settlements-Roman_Rebels_2_Settlement) ★ | [Rome](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 400 | 2 |
 | [Rugium](/Tarnholm/ris-wiki/wiki/settlements-Rugium) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,100 | 4 |
 | [Rusadir](/Tarnholm/ris-wiki/wiki/settlements-Rusadir) | [Carthage](/Tarnholm/ris-wiki/wiki/factions-carthage) | 1,600 | 6 |
 | [Rusicade](/Tarnholm/ris-wiki/wiki/settlements-Rusicade) | [Carthage](/Tarnholm/ris-wiki/wiki/factions-carthage) | 1,800 | 6 |

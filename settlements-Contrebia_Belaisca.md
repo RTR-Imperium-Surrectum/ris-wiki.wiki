@@ -24,7 +24,7 @@ The settlement of the region of **[Bellia Orientalis](/Tarnholm/ris-wiki/wiki/re
 
 | | Unit | Raised at | Cost | Upkeep |
 |:-:|---|---|---:|---:|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/caetrati_cavalry.png" alt="" width="41" height="56"> | [**Caetrati Cavalry**](/Tarnholm/ris-wiki/wiki/units-caetrati_cavalry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,694 | 682 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/caetrati_cavalry.png" alt="" width="41" height="56"> | [**Caetrati Cavalry**](/Tarnholm/ris-wiki/wiki/units-caetrati_cavalry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,696 | 683 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/caetrati_swordsmen.png" alt="" width="41" height="56"> | [**Caetrati Infantry**](/Tarnholm/ris-wiki/wiki/units-caetrati_swordsmen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,552 | 568 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/iberian_slingers.png" alt="" width="41" height="56"> | [**Iberian Slingers**](/Tarnholm/ris-wiki/wiki/units-iberian_slingers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,291 | 473 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/lusitanian_spearmen.png" alt="" width="41" height="56"> | [**Iberian Spearmen**](/Tarnholm/ris-wiki/wiki/units-lusitanian_spearmen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,479 | 541 |

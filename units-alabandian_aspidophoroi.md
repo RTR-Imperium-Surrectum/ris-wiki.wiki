@@ -8,7 +8,7 @@
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 30 | `█·········` 8% |
+| Men per unit | 30 | `█·········` 7% |
 | Attack | 10 | `███·······` 28% |
 | Charge bonus | 22 | `████████··` 77% |
 | Defence | 31 | `█████·····` 47% |
@@ -76,7 +76,31 @@ puts into words is left as the file writes it rather than given a meaning it nev
 
 ## Who can recruit it
 
-_No recruitment route for this unit was found in the building files._
+A core roster unit for one faction, which can raise it anywhere it holds the right building:
+
+[Chrysaorian League](/Tarnholm/ris-wiki/wiki/factions-chrysaoria)
+
+Any faction holding one of the provinces below can field it.
+
+<details>
+<summary>Exactly what a settlement must have, route by route (3)</summary>
+
+| Building | Also requires |
+|---|---|
+| Direct Rule | Tier 2 Military Industrial Complex · Tier 2 Colony · Aspidophoroi two reforms |
+| Homeland | Garrison Building or Tier 1 Military Industrial Complex · Aspidophoroi two reforms |
+| Region Information Scroll | Tier 2 Military Industrial Complex · Alabandian area of recruitment · Aspidophoroi two reforms · Any Government · not Direct Rule · not Tier 1 Colony |
+
+</details>
+
+### Areas of recruitment
+
+<details>
+<summary><strong>Alabandian</strong> — 1 province</summary>
+
+[Marsyas](/Tarnholm/ris-wiki/wiki/regions-Marsyas)
+
+</details>
 
 ## Description
 

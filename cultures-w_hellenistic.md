@@ -121,7 +121,7 @@ _No building level in the mod excludes this culture. All 272 level blocks were c
 
 ## What it lets you raise
 
-**4** unit types name this culture in a recruitment gate, out of the 744 distinct units the mod's 29,752 `recruit` lines name. These are the ones open to a Western Hellenistic faction *because* it is Western Hellenistic — a faction's own roster and the regional units it can raise where it holds the right province are on its own page.
+**4** unit types name this culture in a recruitment gate, out of the 749 distinct units the mod's 29,797 `recruit` lines name. These are the ones open to a Western Hellenistic faction *because* it is Western Hellenistic — a faction's own roster and the regional units it can raise where it holds the right province are on its own page.
 
 | | Unit | Raised at |
 |:-:|---|---|
@@ -134,15 +134,18 @@ Carrying this culture also **withholds 1** unit type a broader gate would otherw
 
 ## Numbers keyed on it
 
-**75** numeric effects are granted specifically because a settlement's owner is Western Hellenistic.
+**78** numeric effects are granted specifically because a settlement's owner is Western Hellenistic.
 
 <details>
-<summary>The 75 effects</summary>
+<summary>The 78 effects</summary>
 
 | Effect | Where |
 |---|---|
 | can recruit diplomat | [**Academy (Civic)**](/Tarnholm/ris-wiki/wiki/buildings-academic) |
 | diplomat limit 1 to +4 | [**Academy (Civic)**](/Tarnholm/ris-wiki/wiki/buildings-academic) |
+| taxable income +10 to +15 | [**Baking Guild (Urban)**](/Tarnholm/ris-wiki/wiki/buildings-grain_industry) |
+| population growth +2 | [**Brewing Quarter (Urban)**](/Tarnholm/ris-wiki/wiki/buildings-grain_industry) |
+| taxable income +6 to +10 | [**Brewing Quarter (Urban)**](/Tarnholm/ris-wiki/wiki/buildings-grain_industry) |
 | public order (happiness) +2 | [**Court of Law (Civic)**](/Tarnholm/ris-wiki/wiki/buildings-justice_court) |
 | public order (law) +3 to +5 | [**Court of Law (Civic)**](/Tarnholm/ris-wiki/wiki/buildings-justice_court) |
 | Aeolian belief +1 | [**Court of Law (Civic)**](/Tarnholm/ris-wiki/wiki/buildings-justice_court) |
@@ -219,10 +222,17 @@ Carrying this culture also **withholds 1** unit type a broader gate would otherw
 
 </details>
 
-**5** further effects are granted only where the owner is *not* Western Hellenistic.
+**12** further effects are granted only where the owner is *not* Western Hellenistic.
 
 | Effect | Where |
 |---|---|
+| public order (happiness) +2 | [**Baking Guild (Urban)**](/Tarnholm/ris-wiki/wiki/buildings-grain_industry) |
+| taxable income +10 | [**Baking Guild (Urban)**](/Tarnholm/ris-wiki/wiki/buildings-grain_industry) |
+| trade income +1 | [**Baking Guild (Urban)**](/Tarnholm/ris-wiki/wiki/buildings-grain_industry) |
+| public order (happiness) +2 | [**Brewing Quarter (Urban)**](/Tarnholm/ris-wiki/wiki/buildings-grain_industry) |
+| population growth +1 | [**Brewing Quarter (Urban)**](/Tarnholm/ris-wiki/wiki/buildings-grain_industry) |
+| taxable income +6 | [**Brewing Quarter (Urban)**](/Tarnholm/ris-wiki/wiki/buildings-grain_industry) |
+| trade income +1 | [**Brewing Quarter (Urban)**](/Tarnholm/ris-wiki/wiki/buildings-grain_industry) |
 | public order (law) +2 to +3 | [**Court of Law (Civic)**](/Tarnholm/ris-wiki/wiki/buildings-justice_court) |
 | public order (happiness) +4 | [**Great Theatre (Leisure)**](/Tarnholm/ris-wiki/wiki/buildings-theatres) |
 | public order (law) +1 to +2 | [**Magnificent Court of Law (Civic)**](/Tarnholm/ris-wiki/wiki/buildings-justice_court) |

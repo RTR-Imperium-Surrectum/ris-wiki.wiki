@@ -684,9 +684,9 @@ Acquisition is tied to the trait: [Watchful](/Tarnholm/ris-wiki/wiki/traits-w#wa
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/explorer.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Slubberdegullion](/Tarnholm/ris-wiki/wiki/ancillaries-s#slubberdegullion), [Wine Trader](/Tarnholm/ris-wiki/wiki/ancillaries-w#wine-trader).
 
-**Effects:** +1 Command, -1 Management, +1 Troop Morale
+**Effects:** -1 Management, +1 Troop Morale
 
-> With this man around, soldiers march with a little more spring in their step, perhaps because they’re all slightly drunk. Turns out the promise of ale does wonders for morale, but not so much for managing a city.
+> With this man around, soldiers march a bit happier, perhaps because they’re all slightly drunk. Turns out the promise of ale does wonders for morale, but not so much for managing a city.
 
 Acquisition is tied to the trait: [Social Drinker](/Tarnholm/ris-wiki/wiki/traits-s#social-drinker).
 
@@ -695,9 +695,9 @@ Acquisition is tied to the trait: [Social Drinker](/Tarnholm/ris-wiki/wiki/trait
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 4% | `RemainingMPPercentage > 90 and SettlementBuildingExists >= irrigation_ditches and SettlementBuildingExists <= wine_1 and Trait Drink >= 1` |
-| ending a turn in a settlement | 4% | `RemainingMPPercentage > 90 and SettlementBuildingExists >= amphora_maker and Trait Drink >= 1` |
-| ending a turn in a settlement | 4% | `RemainingMPPercentage > 90 and SettlementBuildingExists >= wine_1 and Trait Drink >= 1` |
+| ending a turn in a settlement | 4% | `RemainingMPPercentage > 90 and SettlementBuildingExists >= irrigation_ditches and SettlementBuildingExists <= wine_1 and Trait Drink >= 1 and ( CultureType barbarian or CultureType celtiberian or CultureType brittonic or…` |
+| ending a turn in a settlement | 4% | `RemainingMPPercentage > 90 and SettlementBuildingExists >= amphora_maker and Trait Drink >= 1 and ( CultureType barbarian or CultureType celtiberian or CultureType brittonic or CultureType germanic or CultureType dacian …` |
+| ending a turn in a settlement | 4% | `RemainingMPPercentage > 90 and SettlementBuildingExists >= wine_1 and Trait Drink >= 1 and ( CultureType barbarian or CultureType celtiberian or CultureType brittonic or CultureType germanic or CultureType dacian or Cult…` |
 | ending a turn in a settlement | 2% | `IsGeneral and RemainingMPPercentage > 90 and SettlementBuildingExists >= brewery and RandomPercent < 10` |
 
 </details>

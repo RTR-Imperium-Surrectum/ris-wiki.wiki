@@ -4,7 +4,7 @@
 
 The settlement of the region of **[Notia Euonymitaia](/Tarnholm/ris-wiki/wiki/regions-Notia_Euonymitaia)**, held at the campaign start by [Kush](/Tarnholm/ris-wiki/wiki/factions-kush) ([Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian)).
 
-**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 2,000 · **Buildings:** 10
+**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 2,000 · **Buildings:** 9
 
 ## What is already built
 
@@ -18,17 +18,11 @@ The settlement of the region of **[Notia Euonymitaia](/Tarnholm/ris-wiki/wiki/re
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/ethiopian__region_base.png" alt="" width="32"> | [Region Information](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [**Region Information Scroll**](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/egyptian__roads.png" alt="" width="32"> | [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads) | [**Roads**](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__irrigation_ditches.png" alt="" width="32"> | [Irrigated Farming (crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming) | [**Irrigation Ditches (Crops)**](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/egyptian__mic_1.png" alt="" width="32"> | [Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) | [**Training Grounds**](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/egyptian__shrine.png" alt="" width="32"> | [Temples](/Tarnholm/ris-wiki/wiki/buildings-temples_standard) | [**Shrine**](/Tarnholm/ris-wiki/wiki/buildings-temples_standard) |
 
 ## What can be recruited here
 
-| | Unit | Raised at | Cost | Upkeep |
-|:-:|---|---|---:|---:|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/kushite_axemen.png" alt="" width="41" height="56"> | [**Kushite Axemen**](/Tarnholm/ris-wiki/wiki/units-kushite_axemen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,578 | 578 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/kushite_javelinmen.png" alt="" width="41" height="56"> | [**Kushite Javelinmen**](/Tarnholm/ris-wiki/wiki/units-kushite_javelinmen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 815 | 298 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/kushite_light_cavalry.png" alt="" width="41" height="56"> | [**Kushite Light Cavalry**](/Tarnholm/ris-wiki/wiki/units-kushite_light_cavalry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,339 | 539 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/kushite_spearmen.png" alt="" width="41" height="56"> | [**Kushite Spearmen**](/Tarnholm/ris-wiki/wiki/units-kushite_spearmen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,484 | 543 |
+_Nothing can be raised here at the campaign start._
 
 **3 more units once the building is up** — greyed out, with what each needs.
 

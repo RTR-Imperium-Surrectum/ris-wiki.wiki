@@ -96,7 +96,7 @@ All 8 of the ladders in descr_sm_settlements.txt include it.
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__papyrus_3.png" alt="" width="32"> | [**Papyrus Press (Rural)**](/Tarnholm/ris-wiki/wiki/buildings-papyrus_maker) | [Papyrus Exploitation](/Tarnholm/ris-wiki/wiki/buildings-papyrus_maker) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__paved_roads.png" alt="" width="32"> | [**Paved Roads**](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads) | [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/e_hellenistic__market.png" alt="" width="32"> | [**Perfume Maker (Urban)**](/Tarnholm/ris-wiki/wiki/buildings-perfumes_industry) | [Medicinal Herbs & Perfumes](/Tarnholm/ris-wiki/wiki/buildings-perfumes_industry) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__garrison_2.png" alt="" width="32"> | [**Permanent Military Garrisons**](/Tarnholm/ris-wiki/wiki/buildings-garrison) | [Garrison](/Tarnholm/ris-wiki/wiki/buildings-garrison) |
+|  | [**Permanent Military Garrisons**](/Tarnholm/ris-wiki/wiki/buildings-garrison) | [Garrison](/Tarnholm/ris-wiki/wiki/buildings-garrison) |
 |  | [**Pitch Exports (Industry)**](/Tarnholm/ris-wiki/wiki/buildings-pitch_gathering) | [Pitch Industry](/Tarnholm/ris-wiki/wiki/buildings-pitch_gathering) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/greek__scriptorium_sp3.png" alt="" width="32"> | [**Plato's Academy**](/Tarnholm/ris-wiki/wiki/buildings-academic) | [Academies](/Tarnholm/ris-wiki/wiki/buildings-academic) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__proconsuls_palace.png" alt="" width="32"> | [**Pro-Consul's Palace**](/Tarnholm/ris-wiki/wiki/buildings-core_building) | [Government (governor)](/Tarnholm/ris-wiki/wiki/buildings-core_building) |
@@ -127,7 +127,7 @@ All 8 of the ladders in descr_sm_settlements.txt include it.
 
 ### Units first raisable here — 3
 
-**3** units cannot be raised in a smaller settlement — the smallest building level that lists them needs this size. Cumulatively **743** of the 744 distinct units the recruitment file names are raisable at this size.
+**3** units cannot be raised in a smaller settlement — the smallest building level that lists them needs this size. Cumulatively **748** of the 749 distinct units the recruitment file names are raisable at this size.
 
 | | Unit | Raised at |
 |:-:|---|---|
@@ -207,7 +207,7 @@ file mention a settlement size at all._
 | [Alexandreia-Troas](/Tarnholm/ris-wiki/wiki/settlements-Alexandreia-Troas) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 4,600 | 14 |
 | [Amphipolis](/Tarnholm/ris-wiki/wiki/settlements-Amphipolis) | [Antigonid Kingdom](/Tarnholm/ris-wiki/wiki/factions-antigonid) | 6,000 | 14 |
 | [Antiocheia-Mygdonia](/Tarnholm/ris-wiki/wiki/settlements-Antiocheia-Mygdonia) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 3,500 | 12 |
-| [Antiocheia-Persis](/Tarnholm/ris-wiki/wiki/settlements-Antiocheia-Persis) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 2,600 | 14 |
+| [Antiocheia-Persis](/Tarnholm/ris-wiki/wiki/settlements-Antiocheia-Persis) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 3,600 | 14 |
 | [Apollonia-Epeiros](/Tarnholm/ris-wiki/wiki/settlements-Apollonia-Epeiros) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 5,100 | 9 |
 | [Arados-Marathos](/Tarnholm/ris-wiki/wiki/settlements-Arados-Marathos) ★ | [Arados](/Tarnholm/ris-wiki/wiki/factions-arados) | 3,600 | 12 |
 | [Argos](/Tarnholm/ris-wiki/wiki/settlements-Argos) ★ | [Argos](/Tarnholm/ris-wiki/wiki/factions-argos) | 4,400 | 14 |
@@ -276,7 +276,7 @@ file mention a settlement size at all._
 | [Sinope](/Tarnholm/ris-wiki/wiki/settlements-Sinope) ★ | [Sinope](/Tarnholm/ris-wiki/wiki/factions-sinope) | 6,800 | 12 |
 | [Sirynx-Tambrax](/Tarnholm/ris-wiki/wiki/settlements-Sirynx-Tambrax) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 4,100 | 14 |
 | [Sittake](/Tarnholm/ris-wiki/wiki/settlements-Sittake) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 1,800 | 11 |
-| [Smyrna](/Tarnholm/ris-wiki/wiki/settlements-Smyrna) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 3,600 | 13 |
+| [Smyrna](/Tarnholm/ris-wiki/wiki/settlements-Smyrna) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 3,900 | 13 |
 | [Soloi](/Tarnholm/ris-wiki/wiki/settlements-Soloi) | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) | 2,800 | 13 |
 | [Tarentum](/Tarnholm/ris-wiki/wiki/settlements-Tarentum) ★ | [Taras](/Tarnholm/ris-wiki/wiki/factions-taras) | 6,400 | 15 |
 | [Tarsos](/Tarnholm/ris-wiki/wiki/settlements-Tarsos) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 5,000 | 15 |

@@ -92,7 +92,7 @@ settlement is the town, on its own page.
 | [Anatolike Phrygia](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Phrygia) | [Toriaion](/Tarnholm/ris-wiki/wiki/settlements-Toriaion) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 2 | 5 |
 | [Anatolike Sikelia](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Sikelia) | [Tauromenion](/Tarnholm/ris-wiki/wiki/settlements-Tauromenion) | [Syracuse](/Tarnholm/ris-wiki/wiki/factions-syracuse) | 3 | 12 |
 | [Anatolike Skythia](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Skythia) | [Anatolon Skython Taphai](/Tarnholm/ris-wiki/wiki/settlements-Anatolon_Skython_Taphai) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 2 | 2 |
-| [Anatolike Sogdiane](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Sogdiane) | [Nautaka](/Tarnholm/ris-wiki/wiki/settlements-Nautaka) | [Bactria](/Tarnholm/ris-wiki/wiki/factions-bactria) | 4 | 10 |
+| [Anatolike Sogdiane](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Sogdiane) | [Nautaka](/Tarnholm/ris-wiki/wiki/settlements-Nautaka) | [Bactria](/Tarnholm/ris-wiki/wiki/factions-bactria) | 4 | 9 |
 | [Anatolike Tolistobogia](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Tolistobogia) | [Bloukion](/Tarnholm/ris-wiki/wiki/settlements-Bloukion) | [Galatians](/Tarnholm/ris-wiki/wiki/factions-galatians) | 2 | 7 |
 | [Anatolike Tracheiotis](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Tracheiotis) | [Seleukeia-Kalykadnos](/Tarnholm/ris-wiki/wiki/settlements-Seleukeia-Kalykadnos) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 4 | 13 |
 | [Andizetia-Azalia](/Tarnholm/ris-wiki/wiki/regions-Andizetia-Azalia) | [Sopianae](/Tarnholm/ris-wiki/wiki/settlements-Sopianae) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 3 | 2 |
@@ -105,11 +105,11 @@ settlement is the town, on its own page.
 | [Ano Aithiopia](/Tarnholm/ris-wiki/wiki/regions-Ano_Aithiopia) | [Koloe](/Tarnholm/ris-wiki/wiki/settlements-Koloe) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 4 | 5 |
 | [Ano Aorsia](/Tarnholm/ris-wiki/wiki/regions-Ano_Aorsia) | [Aorson Taphai](/Tarnholm/ris-wiki/wiki/settlements-Aorson_Taphai) | [Aorsi](/Tarnholm/ris-wiki/wiki/factions-aorsi) | 4 | 11 |
 | [Ano Araxes](/Tarnholm/ris-wiki/wiki/regions-Ano_Araxes) | [Olane](/Tarnholm/ris-wiki/wiki/settlements-Olane) | [Armenia](/Tarnholm/ris-wiki/wiki/factions-armenia) | 3 | 4 |
-| [Ano Baktriane](/Tarnholm/ris-wiki/wiki/regions-Ano_Baktriane) | [Aornos-Baktria](/Tarnholm/ris-wiki/wiki/settlements-Aornos-Baktria) | [Bactria](/Tarnholm/ris-wiki/wiki/factions-bactria) | 4 | 11 |
+| [Ano Baktriane](/Tarnholm/ris-wiki/wiki/regions-Ano_Baktriane) | [Aornos-Baktria](/Tarnholm/ris-wiki/wiki/settlements-Aornos-Baktria) | [Bactria](/Tarnholm/ris-wiki/wiki/factions-bactria) | 4 | 10 |
 | [Ano Chaonia](/Tarnholm/ris-wiki/wiki/regions-Ano_Chaonia) | [Antigoneia-Chaonia](/Tarnholm/ris-wiki/wiki/settlements-Antigoneia-Chaonia) | [Epirus](/Tarnholm/ris-wiki/wiki/factions-epirus) | 2 | 5 |
 | [Ano Euphrates](/Tarnholm/ris-wiki/wiki/regions-Ano_Euphrates) | [Artageira](/Tarnholm/ris-wiki/wiki/settlements-Artageira) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 3 | 3 |
 | [Ano Persia](/Tarnholm/ris-wiki/wiki/regions-Ano_Persia) | [Gabai](/Tarnholm/ris-wiki/wiki/settlements-Gabai) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 5 | 7 |
-| [Ano Troias](/Tarnholm/ris-wiki/wiki/regions-Ano_Troias) | [Skepsis](/Tarnholm/ris-wiki/wiki/settlements-Skepsis) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 3 | 10 |
+| [Ano Troias](/Tarnholm/ris-wiki/wiki/regions-Ano_Troias) | [Skepsis](/Tarnholm/ris-wiki/wiki/settlements-Skepsis) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 3 | 9 |
 | [Ansamenia](/Tarnholm/ris-wiki/wiki/regions-Ansamenia) | [Ansamenium](/Tarnholm/ris-wiki/wiki/settlements-Ansamenium) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 4 | 7 |
 | [Antheia](/Tarnholm/ris-wiki/wiki/regions-Antheia) | [Apollonia-Pontos](/Tarnholm/ris-wiki/wiki/settlements-Apollonia-Pontos) | [Pontic Pentapolis](/Tarnholm/ris-wiki/wiki/factions-pentapolis) | 2 | 10 |
 | [Anthemousia](/Tarnholm/ris-wiki/wiki/regions-Anthemousia) | [Anthemousias-Batnai](/Tarnholm/ris-wiki/wiki/settlements-Anthemousias-Batnai) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 3 | 6 |
@@ -261,10 +261,10 @@ settlement is the town, on its own page.
 | [Bracheion](/Tarnholm/ris-wiki/wiki/regions-Bracheion) | [Meninx](/Tarnholm/ris-wiki/wiki/settlements-Meninx) | [Carthage](/Tarnholm/ris-wiki/wiki/factions-carthage) | 2 | 10 |
 | [Brannovicia](/Tarnholm/ris-wiki/wiki/regions-Brannovicia) | [Scoliva](/Tarnholm/ris-wiki/wiki/settlements-Scoliva) | [Aulerci](/Tarnholm/ris-wiki/wiki/factions-aulerci) | 1 | 4 |
 | [Brasiai](/Tarnholm/ris-wiki/wiki/regions-Brasiai) | [Prasiai](/Tarnholm/ris-wiki/wiki/settlements-Prasiai) | [Argos](/Tarnholm/ris-wiki/wiki/factions-argos) | 1 | 5 |
-| [Brenaia](/Tarnholm/ris-wiki/wiki/regions-Brenaia) | [Ouskoudama](/Tarnholm/ris-wiki/wiki/settlements-Ouskoudama) | [Seleucid Rebels](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 4 | 12 |
+| [Brenaia](/Tarnholm/ris-wiki/wiki/regions-Brenaia) | [Ouskoudama](/Tarnholm/ris-wiki/wiki/settlements-Ouskoudama) | [Seleucid Dynasts](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 4 | 12 |
 | [Breucia](/Tarnholm/ris-wiki/wiki/regions-Breucia) | [Cibalae](/Tarnholm/ris-wiki/wiki/settlements-Cibalae) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 3 | 4 |
 | [Breunia](/Tarnholm/ris-wiki/wiki/regions-Breunia) | [Veldidena](/Tarnholm/ris-wiki/wiki/settlements-Veldidena) | [Breuni](/Tarnholm/ris-wiki/wiki/factions-breuni) | 3 | 9 |
-| [Briantike-Korpilike](/Tarnholm/ris-wiki/wiki/regions-Briantike-Korpilike) | [Maroneia](/Tarnholm/ris-wiki/wiki/settlements-Maroneia) | [Seleucid Rebels](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 5 | 12 |
+| [Briantike-Korpilike](/Tarnholm/ris-wiki/wiki/regions-Briantike-Korpilike) | [Maroneia](/Tarnholm/ris-wiki/wiki/settlements-Maroneia) | [Seleucid Dynasts](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 5 | 12 |
 | [Brigantia](/Tarnholm/ris-wiki/wiki/regions-Brigantia) | [Brigantium](/Tarnholm/ris-wiki/wiki/settlements-Brigantium) | [Brigantes](/Tarnholm/ris-wiki/wiki/factions-brigantes) | 5 | 12 |
 | [Brigantia Centralis](/Tarnholm/ris-wiki/wiki/regions-Brigantia_Centralis) | [Oppidum Brigantum](/Tarnholm/ris-wiki/wiki/settlements-Oppidum_Brigantum) | [Brigantes](/Tarnholm/ris-wiki/wiki/factions-brigantes) | 5 | 6 |
 | [Brigantia Orientalis](/Tarnholm/ris-wiki/wiki/regions-Brigantia_Orientalis) | [Castrum Brigantum](/Tarnholm/ris-wiki/wiki/settlements-Castrum_Brigantum) | [Brigantes](/Tarnholm/ris-wiki/wiki/factions-brigantes) | 2 | 5 |
@@ -420,7 +420,7 @@ settlement is the town, on its own page.
 | [Durotrigia Centralis](/Tarnholm/ris-wiki/wiki/regions-Durotrigia_Centralis) | [Sorviodunum](/Tarnholm/ris-wiki/wiki/settlements-Sorviodunum) | [Durotriges](/Tarnholm/ris-wiki/wiki/factions-durotriges) | 2 | 3 |
 | [Durotrigia Occidentalis](/Tarnholm/ris-wiki/wiki/regions-Durotrigia_Occidentalis) | [Durotrigium](/Tarnholm/ris-wiki/wiki/settlements-Durotrigium) | [Durotriges](/Tarnholm/ris-wiki/wiki/factions-durotriges) | 3 | 5 |
 | [Durotrigia Orientalis](/Tarnholm/ris-wiki/wiki/regions-Durotrigia_Orientalis) | [Oppidum Durotrigum](/Tarnholm/ris-wiki/wiki/settlements-Oppidum_Durotrigum) | [Durotriges](/Tarnholm/ris-wiki/wiki/factions-durotriges) | 3 | 6 |
-| [Dytike Apolloniatis](/Tarnholm/ris-wiki/wiki/regions-Dytike_Apolloniatis) | [Thelme](/Tarnholm/ris-wiki/wiki/settlements-Thelme) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 2 | 11 |
+| [Dytike Apolloniatis](/Tarnholm/ris-wiki/wiki/regions-Dytike_Apolloniatis) | [Thelme](/Tarnholm/ris-wiki/wiki/settlements-Thelme) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 2 | 10 |
 | [Dytike Kyklades](/Tarnholm/ris-wiki/wiki/regions-Dytike_Kyklades) | [Delos](/Tarnholm/ris-wiki/wiki/settlements-Delos) | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) | 7 | 6 |
 | [Dytike Sikania](/Tarnholm/ris-wiki/wiki/regions-Dytike_Sikania) | [Entella](/Tarnholm/ris-wiki/wiki/settlements-Entella) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 2 | 3 |
 | [Eburonia](/Tarnholm/ris-wiki/wiki/regions-Eburonia) | [Eburonium](/Tarnholm/ris-wiki/wiki/settlements-Eburonium) | [Eburones](/Tarnholm/ris-wiki/wiki/factions-eburones) | 2 | 10 |
@@ -514,12 +514,12 @@ settlement is the town, on its own page.
 | [Haemodae](/Tarnholm/ris-wiki/wiki/regions-Haemodae) | [Castrum Haemodaeorum](/Tarnholm/ris-wiki/wiki/settlements-Castrum_Haemodaeorum) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1 | 4 |
 | [Halikarnassia](/Tarnholm/ris-wiki/wiki/regions-Halikarnassia) | [Halikarnassos](/Tarnholm/ris-wiki/wiki/settlements-Halikarnassos) | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) | 4 | 14 |
 | [Halmyris](/Tarnholm/ris-wiki/wiki/regions-Halmyris) | [Istrie](/Tarnholm/ris-wiki/wiki/settlements-Istrie) | [Histria](/Tarnholm/ris-wiki/wiki/factions-histria) | 3 | 11 |
-| [Han Region](/Tarnholm/ris-wiki/wiki/regions-Han_Region) | [Han Settlement](/Tarnholm/ris-wiki/wiki/settlements-Han_Settlement) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 0 | 2 |
+| [Han Region](/Tarnholm/ris-wiki/wiki/regions-Han_Region) | [Han Settlement](/Tarnholm/ris-wiki/wiki/settlements-Han_Settlement) | _independent_ | 0 | 0 |
 | [Haria](/Tarnholm/ris-wiki/wiki/regions-Haria) | [Harium](/Tarnholm/ris-wiki/wiki/settlements-Harium) | [Lugii](/Tarnholm/ris-wiki/wiki/factions-lugii) | 2 | 4 |
 | [Haribut](/Tarnholm/ris-wiki/wiki/regions-Haribut) | [Karipeta](/Tarnholm/ris-wiki/wiki/settlements-Karipeta) | [Qataban](/Tarnholm/ris-wiki/wiki/factions-qataban) | 3 | 4 |
 | [Harudia](/Tarnholm/ris-wiki/wiki/regions-Harudia) | [Harudium](/Tarnholm/ris-wiki/wiki/settlements-Harudium) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 2 | 5 |
 | [Hasta](/Tarnholm/ris-wiki/wiki/regions-Hasta) | [Asta](/Tarnholm/ris-wiki/wiki/settlements-Asta) | [Asta](/Tarnholm/ris-wiki/wiki/factions-asta) | 4 | 15 |
-| [Hebros](/Tarnholm/ris-wiki/wiki/regions-Hebros) | [Kypsela](/Tarnholm/ris-wiki/wiki/settlements-Kypsela) | [Seleucid Rebels](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 2 | 11 |
+| [Hebros](/Tarnholm/ris-wiki/wiki/regions-Hebros) | [Kypsela](/Tarnholm/ris-wiki/wiki/settlements-Kypsela) | [Seleucid Dynasts](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 2 | 11 |
 | [Hebudes](/Tarnholm/ris-wiki/wiki/regions-Hebudes) | [Castrum Hebudum](/Tarnholm/ris-wiki/wiki/settlements-Castrum_Hebudum) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1 | 4 |
 | [Helisia](/Tarnholm/ris-wiki/wiki/regions-Helisia) | [Helisium](/Tarnholm/ris-wiki/wiki/settlements-Helisium) | [Lugii](/Tarnholm/ris-wiki/wiki/factions-lugii) | 3 | 4 |
 | [Hellas](/Tarnholm/ris-wiki/wiki/regions-Hellas) | [Dodona](/Tarnholm/ris-wiki/wiki/settlements-Dodona) | [Epirus](/Tarnholm/ris-wiki/wiki/factions-epirus) | 2 | 5 |
@@ -611,7 +611,7 @@ settlement is the town, on its own page.
 | [Isondaia-Olondaia](/Tarnholm/ris-wiki/wiki/regions-Isondaia-Olondaia) | [Isondon Taphai](/Tarnholm/ris-wiki/wiki/settlements-Isondon_Taphai) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 3 | 2 |
 | [Issa](/Tarnholm/ris-wiki/wiki/regions-Issa) | [Issa](/Tarnholm/ris-wiki/wiki/settlements-Issa) | [Issa](/Tarnholm/ris-wiki/wiki/factions-issa) | 2 | 11 |
 | [Issedonia](/Tarnholm/ris-wiki/wiki/regions-Issedonia) | [Issedonon Taphai](/Tarnholm/ris-wiki/wiki/settlements-Issedonon_Taphai) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 3 | 8 |
-| [Issikos Kolpos](/Tarnholm/ris-wiki/wiki/regions-Issikos_Kolpos) | [Issos](/Tarnholm/ris-wiki/wiki/settlements-Issos) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 4 | 12 |
+| [Issikos Kolpos](/Tarnholm/ris-wiki/wiki/regions-Issikos_Kolpos) | [Issos](/Tarnholm/ris-wiki/wiki/settlements-Issos) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 4 | 11 |
 | [Itania](/Tarnholm/ris-wiki/wiki/regions-Itania) | [Itanos](/Tarnholm/ris-wiki/wiki/settlements-Itanos) | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) | 2 | 10 |
 | [Ituna Aestuarium](/Tarnholm/ris-wiki/wiki/regions-Ituna_Aestuarium) | [Castrum Itunae](/Tarnholm/ris-wiki/wiki/settlements-Castrum_Itunae) | [Brigantes](/Tarnholm/ris-wiki/wiki/factions-brigantes) | 4 | 6 |
 | [Ivernia Centralis](/Tarnholm/ris-wiki/wiki/regions-Ivernia_Centralis) | [Laberus](/Tarnholm/ris-wiki/wiki/settlements-Laberus) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 3 | 6 |
@@ -623,7 +623,7 @@ settlement is the town, on its own page.
 | [Kabylia](/Tarnholm/ris-wiki/wiki/regions-Kabylia) | [Kabyle](/Tarnholm/ris-wiki/wiki/settlements-Kabyle) | [Cabyle](/Tarnholm/ris-wiki/wiki/factions-cabyle) | 3 | 10 |
 | [Kadousia](/Tarnholm/ris-wiki/wiki/regions-Kadousia) | [Kyropolis-Kadousia](/Tarnholm/ris-wiki/wiki/settlements-Kyropolis-Kadousia) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 5 | 8 |
 | [Kaikia](/Tarnholm/ris-wiki/wiki/regions-Kaikia) | [Pergamon](/Tarnholm/ris-wiki/wiki/settlements-Pergamon) | [Pergamon](/Tarnholm/ris-wiki/wiki/factions-pergamon) | 6 | 15 |
-| [Kainia](/Tarnholm/ris-wiki/wiki/regions-Kainia) | [Apros](/Tarnholm/ris-wiki/wiki/settlements-Apros) | [Seleucid Rebels](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 2 | 5 |
+| [Kainia](/Tarnholm/ris-wiki/wiki/regions-Kainia) | [Apros](/Tarnholm/ris-wiki/wiki/settlements-Apros) | [Seleucid Dynasts](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 2 | 5 |
 | [Kalbia](/Tarnholm/ris-wiki/wiki/regions-Kalbia) | [Kaunos](/Tarnholm/ris-wiki/wiki/settlements-Kaunos) | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) | 5 | 13 |
 | [Kallatia](/Tarnholm/ris-wiki/wiki/regions-Kallatia) | [Kallatis](/Tarnholm/ris-wiki/wiki/settlements-Kallatis) | [Pontic Pentapolis](/Tarnholm/ris-wiki/wiki/factions-pentapolis) | 3 | 12 |
 | [Kallippidia-Alazonia](/Tarnholm/ris-wiki/wiki/regions-Kallippidia-Alazonia) | [Niosson](/Tarnholm/ris-wiki/wiki/settlements-Niosson) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 4 | 6 |
@@ -648,7 +648,7 @@ settlement is the town, on its own page.
 | [Kaspiane-Ouitia](/Tarnholm/ris-wiki/wiki/regions-Kaspiane-Ouitia) | [Arsarata](/Tarnholm/ris-wiki/wiki/settlements-Arsarata) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 3 | 5 |
 | [Kassanitis](/Tarnholm/ris-wiki/wiki/regions-Kassanitis) | [Badeo](/Tarnholm/ris-wiki/wiki/settlements-Badeo) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 3 | 4 |
 | [Katabathmos](/Tarnholm/ris-wiki/wiki/regions-Katabathmos) | [Tetrapyrgia](/Tarnholm/ris-wiki/wiki/settlements-Tetrapyrgia) | [Cyrene](/Tarnholm/ris-wiki/wiki/factions-cyrene) | 1 | 6 |
-| [Katakekaumene Lykaonia](/Tarnholm/ris-wiki/wiki/regions-Katakekaumene_Lykaonia) | [Laodikeia-Katakekaumene](/Tarnholm/ris-wiki/wiki/settlements-Laodikeia-Katakekaumene) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 3 | 6 |
+| [Katakekaumene Lykaonia](/Tarnholm/ris-wiki/wiki/regions-Katakekaumene_Lykaonia) | [Laodikeia-Katakekaumene](/Tarnholm/ris-wiki/wiki/settlements-Laodikeia-Katakekaumene) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 3 | 5 |
 | [Katania](/Tarnholm/ris-wiki/wiki/regions-Katania) | [Katane](/Tarnholm/ris-wiki/wiki/settlements-Katane) | [Syracuse](/Tarnholm/ris-wiki/wiki/factions-syracuse) | 1 | 12 |
 | [Kataonia](/Tarnholm/ris-wiki/wiki/regions-Kataonia) | [Komana-Kappadokia](/Tarnholm/ris-wiki/wiki/settlements-Komana-Kappadokia) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 4 | 9 |
 | [Kathaia](/Tarnholm/ris-wiki/wiki/regions-Kathaia) | [Sangala](/Tarnholm/ris-wiki/wiki/settlements-Sangala) | [Maurya Empire](/Tarnholm/ris-wiki/wiki/factions-mauryan) | 4 | 7 |
@@ -671,7 +671,7 @@ settlement is the town, on its own page.
 | [Kimmerikos Bosporos](/Tarnholm/ris-wiki/wiki/regions-Kimmerikos_Bosporos) | [Pantikapaion](/Tarnholm/ris-wiki/wiki/settlements-Pantikapaion) | [Bosporans](/Tarnholm/ris-wiki/wiki/factions-bosporan) | 5 | 14 |
 | [Kirthan](/Tarnholm/ris-wiki/wiki/regions-Kirthan) | [Cirta](/Tarnholm/ris-wiki/wiki/settlements-Cirta) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 4 | 8 |
 | [Kitiy](/Tarnholm/ris-wiki/wiki/regions-Kitiy) | [Kition](/Tarnholm/ris-wiki/wiki/settlements-Kition) | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) | 3 | 12 |
-| [Klazomenia](/Tarnholm/ris-wiki/wiki/regions-Klazomenia) | [Klazomenai](/Tarnholm/ris-wiki/wiki/settlements-Klazomenai) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 2 | 11 |
+| [Klazomenia](/Tarnholm/ris-wiki/wiki/regions-Klazomenia) | [Klazomenai](/Tarnholm/ris-wiki/wiki/settlements-Klazomenai) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 2 | 10 |
 | [Koilaletia](/Tarnholm/ris-wiki/wiki/regions-Koilaletia) | [Koilaleton Teichos](/Tarnholm/ris-wiki/wiki/settlements-Koilaleton_Teichos) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 4 | 4 |
 | [Kolchis](/Tarnholm/ris-wiki/wiki/regions-Kolchis) | [Koutatision](/Tarnholm/ris-wiki/wiki/settlements-Koutatision) | [Colchians](/Tarnholm/ris-wiki/wiki/factions-colchians) | 5 | 12 |
 | [Komisene](/Tarnholm/ris-wiki/wiki/regions-Komisene) | [Tagai](/Tarnholm/ris-wiki/wiki/settlements-Tagai) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 3 | 9 |
@@ -693,7 +693,7 @@ settlement is the town, on its own page.
 | [Kyreschata](/Tarnholm/ris-wiki/wiki/regions-Kyreschata) | [Kyropolis](/Tarnholm/ris-wiki/wiki/settlements-Kyropolis) | [Bactria](/Tarnholm/ris-wiki/wiki/factions-bactria) | 3 | 8 |
 | [Kyrmianaia-Nipsaia](/Tarnholm/ris-wiki/wiki/regions-Kyrmianaia-Nipsaia) | [Debelton](/Tarnholm/ris-wiki/wiki/settlements-Debelton) | [Tylis](/Tarnholm/ris-wiki/wiki/factions-tylis) | 2 | 10 |
 | [Kyrnos](/Tarnholm/ris-wiki/wiki/regions-Kyrnos) | [Aleria](/Tarnholm/ris-wiki/wiki/settlements-Aleria) | [Carthage](/Tarnholm/ris-wiki/wiki/factions-carthage) | 2 | 7 |
-| [Kyrrhestike](/Tarnholm/ris-wiki/wiki/regions-Kyrrhestike) | [Kyrrhos](/Tarnholm/ris-wiki/wiki/settlements-Kyrrhos) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 5 | 13 |
+| [Kyrrhestike](/Tarnholm/ris-wiki/wiki/regions-Kyrrhestike) | [Kyrrhos](/Tarnholm/ris-wiki/wiki/settlements-Kyrrhos) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 5 | 12 |
 | [Kythera](/Tarnholm/ris-wiki/wiki/regions-Kythera) | [Kythera](/Tarnholm/ris-wiki/wiki/settlements-Kythera) | [Sparta](/Tarnholm/ris-wiki/wiki/factions-sparta) | 1 | 5 |
 | [Labeataia](/Tarnholm/ris-wiki/wiki/regions-Labeataia) | [Skodra](/Tarnholm/ris-wiki/wiki/settlements-Skodra) | [Labeatae](/Tarnholm/ris-wiki/wiki/factions-labeatae) | 3 | 11 |
 | [Lacetania](/Tarnholm/ris-wiki/wiki/regions-Lacetania) | [Iesso](/Tarnholm/ris-wiki/wiki/settlements-Iesso) | [Lacetani](/Tarnholm/ris-wiki/wiki/factions-lacetani) | 2 | 11 |
@@ -764,7 +764,7 @@ settlement is the town, on its own page.
 | [Maleth](/Tarnholm/ris-wiki/wiki/regions-Maleth) | [Melite](/Tarnholm/ris-wiki/wiki/settlements-Melite) | [Carthage](/Tarnholm/ris-wiki/wiki/factions-carthage) | 2 | 4 |
 | [Malis-Ainis](/Tarnholm/ris-wiki/wiki/regions-Malis-Ainis) | [Lamia](/Tarnholm/ris-wiki/wiki/settlements-Lamia) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 2 | 8 |
 | [Mallia](/Tarnholm/ris-wiki/wiki/regions-Mallia) | [Malliopolis](/Tarnholm/ris-wiki/wiki/settlements-Malliopolis) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 5 | 5 |
-| [Mallotis](/Tarnholm/ris-wiki/wiki/regions-Mallotis) | [Mallos](/Tarnholm/ris-wiki/wiki/settlements-Mallos) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 4 | 12 |
+| [Mallotis](/Tarnholm/ris-wiki/wiki/regions-Mallotis) | [Mallos](/Tarnholm/ris-wiki/wiki/settlements-Mallos) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 4 | 11 |
 | [Mamertina](/Tarnholm/ris-wiki/wiki/regions-Mamertina) | [Messana](/Tarnholm/ris-wiki/wiki/settlements-Messana) | [Mamertines](/Tarnholm/ris-wiki/wiki/factions-mamertines) | 2 | 11 |
 | [Manahiytim](/Tarnholm/ris-wiki/wiki/regions-Manahiytim) | [Menambis](/Tarnholm/ris-wiki/wiki/settlements-Menambis) | [Saba](/Tarnholm/ris-wiki/wiki/factions-saba) | 4 | 6 |
 | [Mandubia-Blannovia](/Tarnholm/ris-wiki/wiki/regions-Mandubia-Blannovia) | [Alesia](/Tarnholm/ris-wiki/wiki/settlements-Alesia) | [Aedui](/Tarnholm/ris-wiki/wiki/factions-aedui) | 2 | 4 |
@@ -775,7 +775,7 @@ settlement is the town, on its own page.
 | [Maqoma Zaxyir](/Tarnholm/ris-wiki/wiki/regions-Maqoma_Zaxyir) | [Macomades Minores](/Tarnholm/ris-wiki/wiki/settlements-Macomades_Minores) | [Carthage](/Tarnholm/ris-wiki/wiki/factions-carthage) | 2 | 6 |
 | [Marcomannia Vetus](/Tarnholm/ris-wiki/wiki/regions-Marcomannia_Vetus) | [Galaegia](/Tarnholm/ris-wiki/wiki/settlements-Galaegia) | [Marcomanni](/Tarnholm/ris-wiki/wiki/factions-marcomanni) | 3 | 11 |
 | [Marda](/Tarnholm/ris-wiki/wiki/regions-Marda) | [Mariama](/Tarnholm/ris-wiki/wiki/settlements-Mariama) | [Qataban](/Tarnholm/ris-wiki/wiki/factions-qataban) | 3 | 5 |
-| [Mardyenia](/Tarnholm/ris-wiki/wiki/regions-Mardyenia) | [Oxeiana](/Tarnholm/ris-wiki/wiki/settlements-Oxeiana) | [Bactria](/Tarnholm/ris-wiki/wiki/factions-bactria) | 4 | 12 |
+| [Mardyenia](/Tarnholm/ris-wiki/wiki/regions-Mardyenia) | [Oxeiana](/Tarnholm/ris-wiki/wiki/settlements-Oxeiana) | [Bactria](/Tarnholm/ris-wiki/wiki/factions-bactria) | 4 | 11 |
 | [Margiane](/Tarnholm/ris-wiki/wiki/regions-Margiane) | [Antiocheia-Margiane](/Tarnholm/ris-wiki/wiki/settlements-Antiocheia-Margiane) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 6 | 14 |
 | [Maricia-Laevia](/Tarnholm/ris-wiki/wiki/regions-Maricia-Laevia) | [Clastidium](/Tarnholm/ris-wiki/wiki/settlements-Clastidium) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 3 | 4 |
 | [Marmarike](/Tarnholm/ris-wiki/wiki/regions-Marmarike) | [Marmarike Oasis](/Tarnholm/ris-wiki/wiki/settlements-Marmarike_Oasis) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 2 | 2 |
@@ -823,7 +823,7 @@ settlement is the town, on its own page.
 | [Mesambria](/Tarnholm/ris-wiki/wiki/regions-Mesambria) | [Mesembria](/Tarnholm/ris-wiki/wiki/settlements-Mesembria) | [Pontic Pentapolis](/Tarnholm/ris-wiki/wiki/factions-pentapolis) | 4 | 14 |
 | [Mese Ariane](/Tarnholm/ris-wiki/wiki/regions-Mese_Ariane) | [Achaia Polis](/Tarnholm/ris-wiki/wiki/settlements-Achaia_Polis) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 2 | 4 |
 | [Mese Kilikia](/Tarnholm/ris-wiki/wiki/regions-Mese_Kilikia) | [Soloi-Kilikia](/Tarnholm/ris-wiki/wiki/settlements-Soloi-Kilikia) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 4 | 13 |
-| [Mesopotamia](/Tarnholm/ris-wiki/wiki/regions-Mesopotamia) | [Seleucia](/Tarnholm/ris-wiki/wiki/settlements-Seleucia) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 7 | 16 |
+| [Mesopotamia](/Tarnholm/ris-wiki/wiki/regions-Mesopotamia) | [Seleucia](/Tarnholm/ris-wiki/wiki/settlements-Seleucia) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 7 | 15 |
 | [Messenia](/Tarnholm/ris-wiki/wiki/regions-Messenia) | [Messene](/Tarnholm/ris-wiki/wiki/settlements-Messene) | [Messene](/Tarnholm/ris-wiki/wiki/factions-messene) | 3 | 13 |
 | [Metapontion](/Tarnholm/ris-wiki/wiki/regions-Metapontion) | [Metapontum](/Tarnholm/ris-wiki/wiki/settlements-Metapontum) | [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii) | 2 | 13 |
 | [Methymnia](/Tarnholm/ris-wiki/wiki/regions-Methymnia) | [Methymna](/Tarnholm/ris-wiki/wiki/settlements-Methymna) | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) | 2 | 10 |
@@ -863,7 +863,7 @@ settlement is the town, on its own page.
 | [Nashaq](/Tarnholm/ris-wiki/wiki/regions-Nashaq) | [Naskos](/Tarnholm/ris-wiki/wiki/settlements-Naskos) | [Minaeans](/Tarnholm/ris-wiki/wiki/factions-minaeans) | 3 | 9 |
 | [Naskia](/Tarnholm/ris-wiki/wiki/regions-Naskia) | [Naskopolis](/Tarnholm/ris-wiki/wiki/settlements-Naskopolis) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 2 | 2 |
 | [Nea Ionia](/Tarnholm/ris-wiki/wiki/regions-Nea_Ionia) | [Smyrna](/Tarnholm/ris-wiki/wiki/settlements-Smyrna) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 5 | 13 |
-| [Nea Tektosagia](/Tarnholm/ris-wiki/wiki/regions-Nea_Tektosagia) | [Ankyra](/Tarnholm/ris-wiki/wiki/settlements-Ankyra) | [Galatians](/Tarnholm/ris-wiki/wiki/factions-galatians) | 4 | 6 |
+| [Nea Tektosagia](/Tarnholm/ris-wiki/wiki/regions-Nea_Tektosagia) | [Ankyra](/Tarnholm/ris-wiki/wiki/settlements-Ankyra) | [Galatians](/Tarnholm/ris-wiki/wiki/factions-galatians) | 4 | 7 |
 | [Nemetia Vetus](/Tarnholm/ris-wiki/wiki/regions-Nemetia_Vetus) | [Locoritum](/Tarnholm/ris-wiki/wiki/settlements-Locoritum) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 2 | 2 |
 | [Nervia](/Tarnholm/ris-wiki/wiki/regions-Nervia) | [Nervium](/Tarnholm/ris-wiki/wiki/settlements-Nervium) | [Nervii](/Tarnholm/ris-wiki/wiki/factions-nervii) | 3 | 10 |
 | [Neuria](/Tarnholm/ris-wiki/wiki/regions-Neuria) | [Neuron Taphai](/Tarnholm/ris-wiki/wiki/settlements-Neuron_Taphai) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 2 | 2 |
@@ -873,7 +873,7 @@ settlement is the town, on its own page.
 | [Nigiria Orientalis](/Tarnholm/ris-wiki/wiki/regions-Nigiria_Orientalis) | [Vellegia](/Tarnholm/ris-wiki/wiki/settlements-Vellegia) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 3 | 5 |
 | [Nigiria Septentrionalis](/Tarnholm/ris-wiki/wiki/regions-Nigiria_Septentrionalis) | [Nigira Metropolis](/Tarnholm/ris-wiki/wiki/settlements-Nigira_Metropolis) | [Timbuktu](/Tarnholm/ris-wiki/wiki/factions-timbuktu) | 5 | 9 |
 | [Nikephoreia](/Tarnholm/ris-wiki/wiki/regions-Nikephoreia) | [Nikephorion](/Tarnholm/ris-wiki/wiki/settlements-Nikephorion) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 3 | 7 |
-| [Ninawa](/Tarnholm/ris-wiki/wiki/regions-Ninawa) | [Ninos](/Tarnholm/ris-wiki/wiki/settlements-Ninos) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 3 | 12 |
+| [Ninawa](/Tarnholm/ris-wiki/wiki/regions-Ninawa) | [Ninos](/Tarnholm/ris-wiki/wiki/settlements-Ninos) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 3 | 11 |
 | [Nippour](/Tarnholm/ris-wiki/wiki/regions-Nippour) | [Nippur](/Tarnholm/ris-wiki/wiki/settlements-Nippur) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 5 | 13 |
 | [Nisaia](/Tarnholm/ris-wiki/wiki/regions-Nisaia) | [Nisa](/Tarnholm/ris-wiki/wiki/settlements-Nisa) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 4 | 7 |
 | [Nitiobrogia](/Tarnholm/ris-wiki/wiki/regions-Nitiobrogia) | [Nitiobrogum](/Tarnholm/ris-wiki/wiki/settlements-Nitiobrogum) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 2 | 2 |
@@ -886,7 +886,7 @@ settlement is the town, on its own page.
 | [Notia Bottiaia](/Tarnholm/ris-wiki/wiki/regions-Notia_Bottiaia) | [Beroia](/Tarnholm/ris-wiki/wiki/settlements-Beroia) | [Antigonid Kingdom](/Tarnholm/ris-wiki/wiki/factions-antigonid) | 3 | 13 |
 | [Notia Charakene](/Tarnholm/ris-wiki/wiki/regions-Notia_Charakene) | [Teredon](/Tarnholm/ris-wiki/wiki/settlements-Teredon) | [Characene](/Tarnholm/ris-wiki/wiki/factions-characene) | 3 | 10 |
 | [Notia Elisaria](/Tarnholm/ris-wiki/wiki/regions-Notia_Elisaria) | [Mouza](/Tarnholm/ris-wiki/wiki/settlements-Mouza) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 6 | 5 |
-| [Notia Euonymitaia](/Tarnholm/ris-wiki/wiki/regions-Notia_Euonymitaia) | [Makoua](/Tarnholm/ris-wiki/wiki/settlements-Makoua) | [Kush](/Tarnholm/ris-wiki/wiki/factions-kush) | 2 | 10 |
+| [Notia Euonymitaia](/Tarnholm/ris-wiki/wiki/regions-Notia_Euonymitaia) | [Makoua](/Tarnholm/ris-wiki/wiki/settlements-Makoua) | [Kush](/Tarnholm/ris-wiki/wiki/factions-kush) | 2 | 9 |
 | [Notia Gordyene](/Tarnholm/ris-wiki/wiki/regions-Notia_Gordyene) | [Pinaka](/Tarnholm/ris-wiki/wiki/settlements-Pinaka) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 3 | 11 |
 | [Notia Karmania](/Tarnholm/ris-wiki/wiki/regions-Notia_Karmania) | [Zetis](/Tarnholm/ris-wiki/wiki/settlements-Zetis) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 7 | 14 |
 | [Notia Kolchis](/Tarnholm/ris-wiki/wiki/regions-Notia_Kolchis) | [Sourion](/Tarnholm/ris-wiki/wiki/settlements-Sourion) | [Colchians](/Tarnholm/ris-wiki/wiki/factions-colchians) | 4 | 6 |
@@ -940,7 +940,7 @@ settlement is the town, on its own page.
 | [Oudia-Orgasia](/Tarnholm/ris-wiki/wiki/regions-Oudia-Orgasia) | [Oudon Taphai](/Tarnholm/ris-wiki/wiki/settlements-Oudon_Taphai) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 3 | 4 |
 | [Ouxia-Paraitakene](/Tarnholm/ris-wiki/wiki/regions-Ouxia-Paraitakene) | [Ouxion Phrourion](/Tarnholm/ris-wiki/wiki/settlements-Ouxion_Phrourion) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 4 | 5 |
 | [Oxeiane](/Tarnholm/ris-wiki/wiki/regions-Oxeiane) | [Alexandreia-Oxeiane](/Tarnholm/ris-wiki/wiki/settlements-Alexandreia-Oxeiane) | [Bactria](/Tarnholm/ris-wiki/wiki/factions-bactria) | 3 | 5 |
-| [Oxos](/Tarnholm/ris-wiki/wiki/regions-Oxos) | [Marouka](/Tarnholm/ris-wiki/wiki/settlements-Marouka) | [Bactria](/Tarnholm/ris-wiki/wiki/factions-bactria) | 4 | 9 |
+| [Oxos](/Tarnholm/ris-wiki/wiki/regions-Oxos) | [Marouka](/Tarnholm/ris-wiki/wiki/settlements-Marouka) | [Bactria](/Tarnholm/ris-wiki/wiki/factions-bactria) | 4 | 8 |
 | [Oxybia](/Tarnholm/ris-wiki/wiki/regions-Oxybia) | [Aegitna](/Tarnholm/ris-wiki/wiki/settlements-Aegitna) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 2 | 4 |
 | [Oxyrhynchites-Herakleopolites Nomoi](/Tarnholm/ris-wiki/wiki/regions-Oxyrhynchites-Herakleopolites_Nomoi) | [Oxyrhynchos](/Tarnholm/ris-wiki/wiki/settlements-Oxyrhynchos) | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) | 5 | 15 |
 | [Ozolia Lokris](/Tarnholm/ris-wiki/wiki/regions-Ozolia_Lokris) | [Naupaktos](/Tarnholm/ris-wiki/wiki/settlements-Naupaktos) | [Aetolian League](/Tarnholm/ris-wiki/wiki/factions-aetolia) | 2 | 11 |
@@ -1047,8 +1047,8 @@ settlement is the town, on its own page.
 | [Rhoxolania](/Tarnholm/ris-wiki/wiki/regions-Rhoxolania) | [Hygreis](/Tarnholm/ris-wiki/wiki/settlements-Hygreis) | [Rhoxolani](/Tarnholm/ris-wiki/wiki/factions-rhoxolani) | 4 | 12 |
 | [Rithymna](/Tarnholm/ris-wiki/wiki/regions-Rithymna) | [Arsinoe](/Tarnholm/ris-wiki/wiki/settlements-Arsinoe) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 2 | 4 |
 | [Roma](/Tarnholm/ris-wiki/wiki/regions-Roma) | [Rome](/Tarnholm/ris-wiki/wiki/settlements-Rome) | [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii) | 6 | 16 |
-| [Roman Rebels 1 Region](/Tarnholm/ris-wiki/wiki/regions-Roman_Rebels_1_Region) | [Roman Rebels 1 Settlement](/Tarnholm/ris-wiki/wiki/settlements-Roman_Rebels_1_Settlement) | _independent_ | 0 | 0 |
-| [Roman Rebels 2 Region](/Tarnholm/ris-wiki/wiki/regions-Roman_Rebels_2_Region) | [Roman Rebels 2 Settlement](/Tarnholm/ris-wiki/wiki/settlements-Roman_Rebels_2_Settlement) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 0 | 2 |
+| [Roman Rebels 1 Region](/Tarnholm/ris-wiki/wiki/regions-Roman_Rebels_1_Region) | [Roman Rebels 1 Settlement](/Tarnholm/ris-wiki/wiki/settlements-Roman_Rebels_1_Settlement) | [Rome](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 0 | 2 |
+| [Roman Rebels 2 Region](/Tarnholm/ris-wiki/wiki/regions-Roman_Rebels_2_Region) | [Roman Rebels 2 Settlement](/Tarnholm/ris-wiki/wiki/settlements-Roman_Rebels_2_Settlement) | [Rome](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 0 | 2 |
 | [Rucinatia](/Tarnholm/ris-wiki/wiki/regions-Rucinatia) | [Rucinatium](/Tarnholm/ris-wiki/wiki/settlements-Rucinatium) | [Vindelici](/Tarnholm/ris-wiki/wiki/factions-vindelici) | 2 | 12 |
 | [Rugia](/Tarnholm/ris-wiki/wiki/regions-Rugia) | [Rugium](/Tarnholm/ris-wiki/wiki/settlements-Rugium) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 2 | 4 |
 | [Rush Adir](/Tarnholm/ris-wiki/wiki/regions-Rush_Adir) | [Rusadir](/Tarnholm/ris-wiki/wiki/settlements-Rusadir) | [Carthage](/Tarnholm/ris-wiki/wiki/factions-carthage) | 4 | 6 |
@@ -1154,7 +1154,7 @@ settlement is the town, on its own page.
 | [Sydrakaia](/Tarnholm/ris-wiki/wiki/regions-Sydrakaia) | [Amakatis](/Tarnholm/ris-wiki/wiki/settlements-Amakatis) | [Indians](/Tarnholm/ris-wiki/wiki/factions-indians) | 2 | 5 |
 | [Synnadia](/Tarnholm/ris-wiki/wiki/regions-Synnadia) | [Synnada](/Tarnholm/ris-wiki/wiki/settlements-Synnada) | [Lysiad Kingdom](/Tarnholm/ris-wiki/wiki/factions-lysiad) | 3 | 11 |
 | [Syrastrene](/Tarnholm/ris-wiki/wiki/regions-Syrastrene) | [Bardaxema](/Tarnholm/ris-wiki/wiki/settlements-Bardaxema) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 5 | 6 |
-| [Syria](/Tarnholm/ris-wiki/wiki/regions-Syria) | [Antioch](/Tarnholm/ris-wiki/wiki/settlements-Antioch) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 6 | 13 |
+| [Syria](/Tarnholm/ris-wiki/wiki/regions-Syria) | [Antioch](/Tarnholm/ris-wiki/wiki/settlements-Antioch) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 6 | 14 |
 | [Syromedia](/Tarnholm/ris-wiki/wiki/regions-Syromedia) | [Laodikeia-Media](/Tarnholm/ris-wiki/wiki/settlements-Laodikeia-Media) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 5 | 7 |
 | [Syrtis](/Tarnholm/ris-wiki/wiki/regions-Syrtis) | [Euphranta](/Tarnholm/ris-wiki/wiki/settlements-Euphranta) | [Carthage](/Tarnholm/ris-wiki/wiki/factions-carthage) | 1 | 5 |
 | [Syspiritis](/Tarnholm/ris-wiki/wiki/regions-Syspiritis) | [Kaballa](/Tarnholm/ris-wiki/wiki/settlements-Kaballa) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 3 | 2 |
@@ -1195,7 +1195,7 @@ settlement is the town, on its own page.
 | [The Road to Palibothra](/Tarnholm/ris-wiki/wiki/regions-The_Road_to_Palibothra) | [The Road to Palibothra](/Tarnholm/ris-wiki/wiki/settlements-The_Road_to_Palibothra) | [Maurya Empire](/Tarnholm/ris-wiki/wiki/factions-mauryan) | 4 | 13 |
 | [Thebai](/Tarnholm/ris-wiki/wiki/regions-Thebai) | [Thebes](/Tarnholm/ris-wiki/wiki/settlements-Thebes) | [Boeotians](/Tarnholm/ris-wiki/wiki/factions-boeotia) | 3 | 3 |
 | [Themiskyra Pedion](/Tarnholm/ris-wiki/wiki/regions-Themiskyra_Pedion) | [Themiskyra](/Tarnholm/ris-wiki/wiki/settlements-Themiskyra) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 3 | 5 |
-| [Thesprotia](/Tarnholm/ris-wiki/wiki/regions-Thesprotia) | [Kichyros](/Tarnholm/ris-wiki/wiki/settlements-Kichyros) | [Epirus](/Tarnholm/ris-wiki/wiki/factions-epirus) | 3 | 6 |
+| [Thesprotia](/Tarnholm/ris-wiki/wiki/regions-Thesprotia) | [Kichyros](/Tarnholm/ris-wiki/wiki/settlements-Kichyros) | [Epirus](/Tarnholm/ris-wiki/wiki/factions-epirus) | 3 | 7 |
 | [Thessalia](/Tarnholm/ris-wiki/wiki/regions-Thessalia) | [Larissa](/Tarnholm/ris-wiki/wiki/settlements-Larissa) | [Antigonid Kingdom](/Tarnholm/ris-wiki/wiki/factions-antigonid) | 4 | 15 |
 | [Thessaliotis](/Tarnholm/ris-wiki/wiki/regions-Thessaliotis) | [Pharsalos](/Tarnholm/ris-wiki/wiki/settlements-Pharsalos) | [Antigonid Kingdom](/Tarnholm/ris-wiki/wiki/factions-antigonid) | 3 | 11 |
 | [Thinites-Diospolites Mikros Nomoi](/Tarnholm/ris-wiki/wiki/regions-Thinites-Diospolites_Mikros_Nomoi) | [Ptolemais-Hermeiou](/Tarnholm/ris-wiki/wiki/settlements-Ptolemais-Hermeiou) | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) | 5 | 13 |
@@ -1233,7 +1233,7 @@ settlement is the town, on its own page.
 | [Trogodytike](/Tarnholm/ris-wiki/wiki/regions-Trogodytike) | [Sabbata](/Tarnholm/ris-wiki/wiki/settlements-Sabbata) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 4 | 5 |
 | [Troias](/Tarnholm/ris-wiki/wiki/regions-Troias) | [Alexandreia-Troas](/Tarnholm/ris-wiki/wiki/settlements-Alexandreia-Troas) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 5 | 14 |
 | [Troizen](/Tarnholm/ris-wiki/wiki/regions-Troizen) | [Trozan](/Tarnholm/ris-wiki/wiki/settlements-Trozan) | [Antigonid Kingdom](/Tarnholm/ris-wiki/wiki/factions-antigonid) | 3 | 5 |
-| [Trokmia](/Tarnholm/ris-wiki/wiki/regions-Trokmia) | [Ekkobriga](/Tarnholm/ris-wiki/wiki/settlements-Ekkobriga) | [Galatians](/Tarnholm/ris-wiki/wiki/factions-galatians) | 3 | 4 |
+| [Trokmia](/Tarnholm/ris-wiki/wiki/regions-Trokmia) | [Ekkobriga](/Tarnholm/ris-wiki/wiki/settlements-Ekkobriga) | [Galatians](/Tarnholm/ris-wiki/wiki/factions-galatians) | 3 | 5 |
 | [Tsatsene](/Tarnholm/ris-wiki/wiki/regions-Tsatsene) | [Tsats](/Tarnholm/ris-wiki/wiki/settlements-Tsats) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 3 | 3 |
 | [Tsendzot](/Tarnholm/ris-wiki/wiki/regions-Tsendzot) | [Kadota](/Tarnholm/ris-wiki/wiki/settlements-Kadota) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 2 | 2 |
 | [Tsenmure](/Tarnholm/ris-wiki/wiki/regions-Tsenmure) | [Limyra](/Tarnholm/ris-wiki/wiki/settlements-Limyra) | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) | 3 | 13 |

@@ -10,7 +10,7 @@
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/antigonid.png" alt="Antigonid Kingdom" width="120" height="120" style="vertical-align:middle">
 
-**[Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/macedonian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Macedonian](/Tarnholm/ris-wiki/wiki/religions-macedonian) · **34** settlements · capital **Pella** · **98,800** people · **35** characters · **24** faction units · **435** regional
+**[Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/macedonian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Macedonian](/Tarnholm/ris-wiki/wiki/religions-macedonian) · **34** settlements · capital **Pella** · **98,800** people · **35** characters · **24** faction units · **438** regional
 
 </div>
 
@@ -193,7 +193,7 @@ Antigonid Kingdom begins with **34 settlements** and **98,800** people.
 
 ## Units you can recruit
 
-459 unit types are available to Antigonid Kingdom: 24 faction units and 435 regional. The requirement column is what the mod states for the easiest route to that unit.
+462 unit types are available to Antigonid Kingdom: 24 faction units and 438 regional. The requirement column is what the mod states for the easiest route to that unit.
 
 ### Faction units
 
@@ -201,7 +201,7 @@ Antigonid Kingdom begins with **34 settlements** and **98,800** people.
 |---|---|
 | [Agema of the Peltasts](/Tarnholm/ris-wiki/wiki/units-agema_of_the_peltasts) | Tier 2 Military Industrial Complex |
 | [Antigonid General's Bodyguard](/Tarnholm/ris-wiki/wiki/units-antigonid_general) | Tier 2 Military Industrial Complex |
-| [Ballistas](/Tarnholm/ris-wiki/wiki/units-ballistas) | Government Building · not [Small School (Civic)](/Tarnholm/ris-wiki/wiki/buildings-academic) |
+| [Ballistas](/Tarnholm/ris-wiki/wiki/units-ballistas) | Government Building · not [Academies](/Tarnholm/ris-wiki/wiki/buildings-academic) |
 | [Chalkaspides](/Tarnholm/ris-wiki/wiki/units-chalkaspides) | Tier 2 Military Industrial Complex |
 | [Ephebes](/Tarnholm/ris-wiki/wiki/units-ephebes) | Garrison Building or Tier 1 Military Industrial Complex |
 | [Euzonoi](/Tarnholm/ris-wiki/wiki/units-euzonoi) | Garrison Building or Tier 1 Military Industrial Complex |
@@ -209,9 +209,9 @@ Antigonid Kingdom begins with **34 settlements** and **98,800** people.
 | [Greek Slingers](/Tarnholm/ris-wiki/wiki/units-greek_slingers) | Garrison Building or Tier 1 Military Industrial Complex |
 | [Hetairoi](/Tarnholm/ris-wiki/wiki/units-hetairoi) | Tier 2 Military Industrial Complex |
 | [Kestros Slingers](/Tarnholm/ris-wiki/wiki/units-kestros_slingers) | Tier 2 Military Industrial Complex · Antigonid reforms 2 |
-| [Large Lithoboloi](/Tarnholm/ris-wiki/wiki/units-large_lithoboloi) | Government Building · not [Small School (Civic)](/Tarnholm/ris-wiki/wiki/buildings-academic) |
+| [Large Lithoboloi](/Tarnholm/ris-wiki/wiki/units-large_lithoboloi) | Government Building · not [Academies](/Tarnholm/ris-wiki/wiki/buildings-academic) |
 | [Leukaspides](/Tarnholm/ris-wiki/wiki/units-leukaspides) | Garrison Building or Tier 1 Military Industrial Complex |
-| [Lithoboloi](/Tarnholm/ris-wiki/wiki/units-lithoboloi) | Government Building · not [Small School (Civic)](/Tarnholm/ris-wiki/wiki/buildings-academic) |
+| [Lithoboloi](/Tarnholm/ris-wiki/wiki/units-lithoboloi) | Government Building · not [Academies](/Tarnholm/ris-wiki/wiki/buildings-academic) |
 | [Aspidophoroi](/Tarnholm/ris-wiki/wiki/units-aspidophoroi) | Tier 2 Military Industrial Complex · Antigonid reforms 1 |
 | [Macedonian Hoplites](/Tarnholm/ris-wiki/wiki/units-macedonian_hoplites) | Garrison Building or Tier 1 Military Industrial Complex |
 | [Mercenary Thracian Sica Cavalry](/Tarnholm/ris-wiki/wiki/units-merc_thracian_sica_cavalry) | Garrison Building or Tier 1 Military Industrial Complex · Thracian sica cavalry reforms · Requires horses resource, if not available locally you can build Fine Horse Exports to supply it |
@@ -227,7 +227,7 @@ Antigonid Kingdom begins with **34 settlements** and **98,800** people.
 ### Regional units (AOR)
 
 <details>
-<summary><strong>Show all 435 regional units</strong></summary>
+<summary><strong>Show all 438 regional units</strong></summary>
 
 | Unit | Requires |
 |---|---|
@@ -248,6 +248,7 @@ Antigonid Kingdom begins with **34 settlements** and **98,800** people.
 | [Aitolian Thureophoroi](/Tarnholm/ris-wiki/wiki/units-aitolian_thureophoroi) | Garrison Building or Tier 1 Military Industrial Complex · Aitolian area of recruitment · Any Government \| Tier 2 Colony not built |
 | [Akarnanian Hoplites](/Tarnholm/ris-wiki/wiki/units-akarnanian_hoplites) | Garrison Building or Tier 1 Military Industrial Complex · Akarnanian area of recruitment · Any Government \| Tier 2 Colony not built |
 | [Akarnanian Slingers](/Tarnholm/ris-wiki/wiki/units-akarnanian_slingers) | Garrison Building or Tier 1 Military Industrial Complex · Akarnanian area of recruitment · Any Government \| Tier 2 Colony not built |
+| [Alabandian Aspidophoroi](/Tarnholm/ris-wiki/wiki/units-alabandian_aspidophoroi) | Tier 2 Military Industrial Complex · Alabandian area of recruitment · Aspidophoroi two reforms · Any Government · not Direct Rule · not Tier 1 Colony |
 | [Alanic Horse Archers](/Tarnholm/ris-wiki/wiki/units-alanic_horse_archers) | Tier 2 Military Industrial Complex · Alanic area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built |
 | [Ambrakiote Phalangites](/Tarnholm/ris-wiki/wiki/units-ambrakiote_phalangites) | Tier 2 Military Industrial Complex · Reforms · Ambrakiote area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built |
 | [Ankonitan Archers](/Tarnholm/ris-wiki/wiki/units-ankonitan_archers) | Tier 2 Military Industrial Complex · Ankonitan area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built |
@@ -285,7 +286,7 @@ Antigonid Kingdom begins with **34 settlements** and **98,800** people.
 | [Autariatai Swordsmen](/Tarnholm/ris-wiki/wiki/units-autariatai_swordsmen) | Garrison Building or Tier 1 Military Industrial Complex · Autariataian area of recruitment · Any Government \| Tier 2 Colony not built |
 | [Babylonian Horse Archers](/Tarnholm/ris-wiki/wiki/units-babylonian_horse_archers) | Tier 2 Military Industrial Complex · Babylonian area of recruitment · Dependency only \| Tier 1 Colony not built |
 | [Bactrian Hoplites](/Tarnholm/ris-wiki/wiki/units-baktrian_hoplites) | Tier 2 Military Industrial Complex · Greco bactrian area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built |
-| [Bactrian Thureophoroi](/Tarnholm/ris-wiki/wiki/units-baktrian_thureophoroi) | Garrison Building or Tier 1 Military Industrial Complex · Greco bactrian area of recruitment · Any Government \| Tier 2 Colony not built |
+| [Bactrian Thureophoroi](/Tarnholm/ris-wiki/wiki/units-baktrian_thureophoroi) | Garrison Building or Tier 1 Military Industrial Complex · Greco bactrian area of recruitment · Any Government \| Tier 2 Colony not built · Bactria reforms |
 | [Mercenary Balearic Slingers](/Tarnholm/ris-wiki/wiki/units-balearic_slingers) | Tier 2 Military Industrial Complex · Balearic area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built |
 | [Bastarnian Infantry](/Tarnholm/ris-wiki/wiki/units-bastarnian_infantry) | Garrison Building or Tier 1 Military Industrial Complex · Bastarnian area of recruitment · Any Government \| Tier 2 Colony not built |
 | [Bastarnian Swordsmen](/Tarnholm/ris-wiki/wiki/units-bastarnian_swordsmen) | Tier 2 Military Industrial Complex · Bastarnian area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built |
@@ -452,7 +453,9 @@ Antigonid Kingdom begins with **34 settlements** and **98,800** people.
 | [Judaean Spearmen](/Tarnholm/ris-wiki/wiki/units-judaean_spearmen) | Garrison Building or Tier 1 Military Industrial Complex · Judaean area of recruitment · Any Government \| Tier 2 Colony not built |
 | [Kabylian Lancers](/Tarnholm/ris-wiki/wiki/units-kabylian_lancers) | Tier 2 Military Industrial Complex · Kabylean area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built |
 | [Karian Heavy Infantry](/Tarnholm/ris-wiki/wiki/units-karian_heavy_infantry) | Tier 2 Military Industrial Complex · Karian area of recruitment · Dependency only \| Tier 1 Colony not built |
+| [Karian Hoplites](/Tarnholm/ris-wiki/wiki/units-karian_hoplites) | Garrison Building or Tier 1 Military Industrial Complex · Karian area of recruitment · not Kaunian area of recruitment · Any Government · not Tier 2 Colony |
 | [Karian Light Infantry](/Tarnholm/ris-wiki/wiki/units-karian_light_infantry) | Garrison Building or Tier 1 Military Industrial Complex · Karian area of recruitment · Any Government \| Tier 2 Colony not built |
+| [Karian Thureophoroi](/Tarnholm/ris-wiki/wiki/units-karian_thureophoroi) | Tier 2 Military Industrial Complex · Karian area of recruitment · Any Government · not Direct Rule · not Tier 1 Colony |
 | [Kian Archers](/Tarnholm/ris-wiki/wiki/units-kian_archers) | Tier 2 Military Industrial Complex · Kian area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built |
 | [Kietaian Hillmen](/Tarnholm/ris-wiki/wiki/units-kietaian_hillmen) | Garrison Building or Tier 1 Military Industrial Complex · Cilician area of recruitment · Any Government \| Tier 2 Colony not built |
 | [Knossian Agelai](/Tarnholm/ris-wiki/wiki/units-knossian_erastai) | Garrison Building or Tier 1 Military Industrial Complex · Knossian area of recruitment · Any Government \| Tier 2 Colony not built |

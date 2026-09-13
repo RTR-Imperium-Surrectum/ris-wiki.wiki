@@ -10,19 +10,19 @@
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 27% |
+| Men per unit | 40 | `███·······` 28% |
 | Attack | 14 | `███████···` 73% |
 | Charge bonus | 13 | `█████·····` 53% |
 | Defence | 42 | `████████··` 80% |
 | &nbsp;&nbsp;· armour | 15 | `████████··` 84% |
-| &nbsp;&nbsp;· defence skill | 20 | `█████·····` 48% |
+| &nbsp;&nbsp;· defence skill | 20 | `█████·····` 49% |
 | &nbsp;&nbsp;· shield | 7 | `█████████·` 92% |
 | Morale | 13 | `███████···` 71% |
 | Discipline | normal | |
 | Training | highly_trained | |
 | Recruitment cost | 1,665 dn | `███·······` 31% |
 | Upkeep per turn | 609 dn | `█████·····` 47% |
-| Turns to recruit | 16 |  |
+| Turns to recruit | 3 |  |
 
 ### Weapons
 
@@ -82,13 +82,15 @@ A core roster unit for 4 factions, each able to raise it anywhere they hold the 
 [Roman Rebels `roman_rebels_1`](/Tarnholm/ris-wiki/wiki/factions-non-playable) _(not playable)_ · [Roman Rebels `roman_rebels_2`](/Tarnholm/ris-wiki/wiki/factions-non-playable) _(not playable)_ · [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii) · [The Roman Senate](/Tarnholm/ris-wiki/wiki/factions-non-playable) _(not playable)_
 
 <details>
-<summary>Exactly what a settlement must have, route by route (3)</summary>
+<summary>Exactly what a settlement must have, route by route (5)</summary>
 
 | Building | Also requires |
 |---|---|
 | Indirect Rule | Garrison Building or Tier 1 Military Industrial Complex · Marian reforms · Tier 1 Colony |
 | Direct Rule | Garrison Building or Tier 1 Military Industrial Complex · Marian reforms · Tier 1 Colony |
+| Direct Rule | Tier 2 Military Industrial Complex · Tier 1 Colony · Late republican reforms · not Marian reforms |
 | Homeland | Garrison Building or Tier 1 Military Industrial Complex · Marian reforms |
+| Homeland | Garrison Building or Tier 1 Military Industrial Complex · Late republican reforms · not Marian reforms |
 
 </details>
 

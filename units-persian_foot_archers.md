@@ -20,7 +20,7 @@
 | Discipline | low | |
 | Training | untrained | |
 | Recruitment cost | 1,151 dn | `█·········` 7% |
-| Upkeep per turn | 421 dn | `██········` 15% |
+| Upkeep per turn | 421 dn | `██········` 16% |
 | Turns to recruit | 2 |  |
 
 ### Weapons

@@ -29,17 +29,32 @@ The settlement of the region of **[Etruria Meridionalis](/Tarnholm/ris-wiki/wiki
 
 | | Unit | Raised at | Cost | Upkeep |
 |:-:|---|---|---:|---:|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/roman_equites_early.png" alt="" width="41" height="56"> | [**Equites (Early)**](/Tarnholm/ris-wiki/wiki/units-roman_equites_early) | [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | 2,020 | 813 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/roman_funditores.png" alt="" width="41" height="56"> | [**Funditores**](/Tarnholm/ris-wiki/wiki/units-roman_funditores) | [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | 713 | 261 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/roman_leves.png" alt="" width="41" height="56"> | [**Leves**](/Tarnholm/ris-wiki/wiki/units-roman_leves) | [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | 634 | 232 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/roman_rorarii.png" alt="" width="41" height="56"> | [**Rorarii**](/Tarnholm/ris-wiki/wiki/units-roman_rorarii) | [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | 804 | 294 |
 
-**5 more units once the building is up** — greyed out, with what each needs.
+**6 more units are raised here once something changes** — greyed out below, grouped by what each is waiting on.
+
+**Waiting on the Polybian Reform** — 3 units
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|
-| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/roman_hastati_early.png" alt="" width="41" height="56"> | [**Hastati (Early)**](/Tarnholm/ris-wiki/wiki/units-roman_hastati_early) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,169 | 428 |
-| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/roman_principes_early.png" alt="" width="41" height="56"> | [**Principes (Early)**](/Tarnholm/ris-wiki/wiki/units-roman_principes_early) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,358 | 497 |
+| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/roman_equites_early.png" alt="" width="41" height="56"> | [**Equites (Early)**](/Tarnholm/ris-wiki/wiki/units-roman_equites_early) | [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | 2,020 | 813 |
+| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/roman_leves.png" alt="" width="41" height="56"> | [**Leves**](/Tarnholm/ris-wiki/wiki/units-roman_leves) | [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | 634 | 232 |
+| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/roman_rorarii.png" alt="" width="41" height="56"> | [**Rorarii**](/Tarnholm/ris-wiki/wiki/units-roman_rorarii) | [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | 804 | 294 |
+
+**Waiting on the Polybian Reform, the The Late Republican Reforms** — 2 units
+
+| | Unit | Once you have | Cost | Upkeep |
+|:-:|---|---|---:|---:|
+| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/roman_polybian_socii_cohort.png" alt="" width="41" height="56"> | [**Socii Cohort**](/Tarnholm/ris-wiki/wiki/units-roman_polybian_socii_cohort) | [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | 1,441 | 527 |
+| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/roman_velite_remastered.png" alt="" width="41" height="56"> | [**Velites**](/Tarnholm/ris-wiki/wiki/units-roman_velite_remastered) | [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | 935 | 342 |
+
+**Waiting on the The Late Republican Reforms** — 1 unit
+
+| | Unit | Once you have | Cost | Upkeep |
+|:-:|---|---|---:|---:|
+|  | [**Leves Armaturae**](/Tarnholm/ris-wiki/wiki/units-roman_leves_armaturae) | [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | 882 | 323 |
+
+**3 more units once the building is up** — greyed out, with what each needs.
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|

@@ -217,7 +217,7 @@ Retinue whose arrival is tied to this trait: [Babylonian Historian](/Tarnholm/ri
 | lesser general offered for adoption | +3 | 15% | `Trait NaturalIntelligence < 3 and Trait NaturalCharisma < 3 and Trait NaturalEnergy > 2` |
 | on coming of age | +3 | 8% | `Trait NaturalIntelligence < 3` |
 | on coming of age | +3 | 5% | `CultureType carthaginian and Trait Ignorance > 0 and Trait Scholarly < 1 and Trait Unschooled < 1 and Trait CarthageEducation < 1 and Trait NaturalIntelligence < 3` |
-| ending a turn in a settlement | +1 | 1% | `RemainingMPPercentage = 100 and SettlementBuildingExists = governors_house and RandomPercent < 10 and Trait NaturalIntelligence < 4 and ( Trait Wealthy < 3 or Trait Wealthy_Barbarian < 3 )` |
+| ending a turn in a settlement | +1 | 1% | `RemainingMPPercentage > 90 and SettlementBuildingExists = governors_house and RandomPercent < 10 and Trait NaturalIntelligence < 4 and ( Trait Wealthy < 3 or Trait Wealthy_Barbarian < 3 )` |
 | at the end of the character's turn | +1 | 1% | `Trait Ignorance >= 1` |
 | on coming of age | +1 | 15% | `FatherTrait IgnorantWife > 0 and Trait NaturalIntelligence < 3` |
 
@@ -530,9 +530,9 @@ Retinue whose arrival is tied to this trait: [Agathoclea and Agathocles](/Tarnho
 |---|---|---:|---|
 | when offered for adoption | +2 | 1% | always |
 | when offered for marriage | +2 | 1% | always |
-| ending a turn in a settlement | +1 | 1% | `RemainingMPPercentage = 100 and SettlementBuildingExists >= stone_amphitheatre` |
-| ending a turn in a settlement | +1 | 1% | `RemainingMPPercentage = 100 and SettlementBuildingExists >= odeon` |
-| ending a turn in a settlement | +1 | 1% | `RemainingMPPercentage = 100 and SettlementBuildingExists >= tavern` |
+| ending a turn in a settlement | +1 | 1% | `RemainingMPPercentage > 90 and SettlementBuildingExists >= stone_amphitheatre` |
+| ending a turn in a settlement | +1 | 1% | `RemainingMPPercentage > 90 and SettlementBuildingExists >= odeon` |
+| ending a turn in a settlement | +1 | 1% | `RemainingMPPercentage > 90 and SettlementBuildingExists >= tavern` |
 | on coming of age | +2 | 20% | `FatherTrait Perverted >= 2` |
 | senate exposure | +7 | 20% | always |
 | at the end of the character's turn | +1 | 1% | `Trait Perverted < 6 and Trait Prim < 1 and Trait Upright < 1 and Trait Selflessness < 5 and RandomPercent < 10` |
@@ -587,7 +587,7 @@ Retinue whose arrival is tied to this trait: [Honest Man](/Tarnholm/ris-wiki/wik
 | when offered for adoption | +1 | 20% | `Trait STRating < 1 and Trait Selflessness = 5 and Trait Temperament = 5` |
 | lesser general offered for adoption | +1 | 15% | `Trait STRating < 1 and Trait Selflessness = 5 and Trait Temperament = 5` |
 | at the start of the character's turn | +1 | 25% | `Trait STRating < 1 and Trait Selflessness = 5 and Trait Temperament = 5 and AgentType = family` |
-| ending a turn in a settlement | +1 | 2% | `RemainingMPPercentage = 100 and SettlementBuildingExists >= magistrate_court and Trait Selflessness > 4 and Trait Temperament > 3` |
+| ending a turn in a settlement | +1 | 2% | `RemainingMPPercentage > 90 and SettlementBuildingExists >= magistrate_court and Trait Selflessness > 4 and Trait Temperament > 3` |
 | on coming of age | +1 | 10% | `FatherTrait Upright >= 1` |
 | on coming of age | +1 | 10% | always |
 | refuse bribe | +1 | 10% | always |
@@ -834,7 +834,7 @@ Appears on family members — generals, governors, leaders · **3** levels · pu
 
 Appears on family members — generals, governors, leaders.
 
-**Effects:** -1 Troop Morale, -15 Looting
+**Effects:** -2 Troop Morale, -15 Looting
 
 > This man complete lack of administrative control resulted in him being incapable of regulating the distribution of spoils, allowing it to degenerate into a chaotic mess, where everyone took what they could. Riches were stolen by camp followers, some were destroyed in accidental fires, or sold for little money to unscrupulous merchants.
 
@@ -1020,7 +1020,7 @@ Appears on family members — generals, governors, leaders · **4** levels · pu
 | battle general routed | +1 | 1% | `IsGeneral and CharacterIsLocal` |
 | battle general routed | +1 | 1% | `IsGeneral and not CharacterIsLocal` |
 | pre battle withdrawal | +1 | 3% | `WasAttacker` |
-| at the end of the character's turn | +1 | 1% | `Trait NaturalEnergy < 4 and RandomPercent < 5 and RemainingMPPercentage = 100` |
+| at the end of the character's turn | +1 | 1% | `Trait NaturalEnergy < 4 and RandomPercent < 5 and RemainingMPPercentage > 90` |
 | at the end of the character's turn | +1 | 1% | `Trait NaturalEnergy < 4 and Trait NaturalIntelligence < 4 and RandomPercent < 10 and CharacterIsLocal` |
 
 </details>
@@ -1055,7 +1055,7 @@ Appears on family members — generals, governors, leaders · **3** levels · pu
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
 | on coming of age | +2 | 3% | `Trait NaturalIntelligence < 4` |
-| ending a turn in a settlement | +1 | 1% | `RemainingMPPercentage = 100 and SettlementBuildingExists = governors_house and RandomPercent < 10 and Trait NaturalIntelligence < 4 and ( Trait Wealthy < 3 or Trait Wealthy_Barbarian < 3 )` |
+| ending a turn in a settlement | +1 | 1% | `RemainingMPPercentage > 90 and SettlementBuildingExists = governors_house and RandomPercent < 10 and Trait NaturalIntelligence < 4 and ( Trait Wealthy < 3 or Trait Wealthy_Barbarian < 3 )` |
 | ending a turn in a settlement | +1 | 1% | `Trait Interested_Military > 1 and Trait NaturalIntelligence < 4 and Trait Unschooled > 0 and Trait Uninterested_Sciences < 2` |
 | settlement turn end | +1 | 1% | `GovernorInResidence and BuildingQueueIdleDespiteCash and RandomPercent < 20 and Trait GoodBuilder < 2` |
 | at the end of the character's turn | +1 | 1% | `Trait Ignorance >= 1` |
@@ -1109,7 +1109,7 @@ Appears on family members — generals, governors, leaders · **4** levels · pu
 | on coming of age | +1 | 10% | `CultureType carthaginian` |
 | battle general routed | +1 | 1% | `IsGeneral and CharacterIsLocal` |
 | battle general routed | +1 | 1% | `IsGeneral and not CharacterIsLocal` |
-| at the end of the character's turn | +1 | 1% | `Trait NaturalEnergy < 4 and RandomPercent < 5 and RemainingMPPercentage = 100` |
+| at the end of the character's turn | +1 | 1% | `Trait NaturalEnergy < 4 and RandomPercent < 5 and RemainingMPPercentage > 90` |
 | at the end of the character's turn | +1 | 1% | `Trait NaturalEnergy < 4 and Trait NaturalIntelligence < 4 and RandomPercent < 10 and CharacterIsLocal` |
 
 </details>
@@ -1219,10 +1219,10 @@ Appears on family members — generals, governors, leaders · **4** levels · pu
 | on coming of age | +5 | 15% | `Trait Scholarly < 1 and Trait MilitarySon_Good > 0 and Trait NaturalIntelligence < 5` |
 | on coming of age | +5 | 10% | `Trait Scholarly < 1 and Trait MilitarySon_Bad > 0 and Trait NaturalIntelligence < 4` |
 | when offered for adoption | +5 | 2% | `CultureType greek and Trait Ignorance < 1 and Trait Scholarly < 1 and Trait Unschooled < 1 and Trait NaturalIntelligence < 4` |
-| ending a turn in a settlement | +1 | 1% | `RemainingMPPercentage = 100 and SettlementBuildingExists = governors_house and RandomPercent < 10 and Trait NaturalIntelligence < 4 and Trait NaturalCharisma < 5 and Trait PoliticsSkill < 2 and Trait Intelligent < 2 and …` |
-| ending a turn in a settlement | +1 | 1% | `RemainingMPPercentage = 100 and RandomPercent < 10 and Trait NaturalIntelligence < 5 and Trait NaturalCharisma < 4 and Trait PoliticsSkill < 2 and Trait NoPoliticsSkill < 4 and Trait Unschooled > 0` |
-| ending a turn in a settlement | +1 | 1% | `RemainingMPPercentage = 100 and Trait NaturalIntelligence < 5 and Trait NaturalCharisma < 4 and Trait Selflessness > 3 and Trait NoPoliticsSkill < 4 and Attribute Management < 6 and CharacterIsLocal` |
-| ending a turn in a settlement | +1 | 1% | `RemainingMPPercentage = 100 and Trait NaturalIntelligence < 5 and Trait BoringSpeaker > 2 and Trait NoPoliticsSkill < 4 and CharacterIsLocal` |
+| ending a turn in a settlement | +1 | 1% | `RemainingMPPercentage > 90 and SettlementBuildingExists = governors_house and RandomPercent < 10 and Trait NaturalIntelligence < 4 and Trait NaturalCharisma < 5 and Trait PoliticsSkill < 2 and Trait Intelligent < 2 and T…` |
+| ending a turn in a settlement | +1 | 1% | `RemainingMPPercentage > 90 and RandomPercent < 10 and Trait NaturalIntelligence < 5 and Trait NaturalCharisma < 4 and Trait PoliticsSkill < 2 and Trait NoPoliticsSkill < 4 and Trait Unschooled > 0` |
+| ending a turn in a settlement | +1 | 1% | `RemainingMPPercentage > 90 and Trait NaturalIntelligence < 5 and Trait NaturalCharisma < 4 and Trait Selflessness > 3 and Trait NoPoliticsSkill < 4 and Attribute Management < 6 and CharacterIsLocal` |
+| ending a turn in a settlement | +1 | 1% | `RemainingMPPercentage > 90 and Trait NaturalIntelligence < 5 and Trait BoringSpeaker > 2 and Trait NoPoliticsSkill < 4 and CharacterIsLocal` |
 | at the end of the character's turn | +1 | 5% | `IsGeneral and Trait NaturalCharisma < 4 and Trait NaturalIntelligence < 4 and Trait Wealthy < 2 and Trait Upright > 1 and Trait Duty < 1 and Trait NoPoliticsSkill < 4` |
 | at the end of the character's turn | +1 | 5% | `IsGeneral and Trait NaturalCharisma < 4 and Trait NaturalIntelligence < 4 and Trait Scholarly > 2 and Trait Duty < 1 and Trait NoPoliticsSkill < 4` |
 | at the end of the character's turn | +1 | 5% | `IsGeneral and Trait NaturalCharisma < 4 and Trait NaturalIntelligence < 4 and Trait Humble > 0 and Trait Duty < 1 and Trait NoPoliticsSkill < 4` |
@@ -1353,7 +1353,7 @@ Appears on family members — generals, governors, leaders · **3** levels · pu
 | on coming of age | +1 | 20% | `Trait NaturalIntelligence < 4` |
 | on coming of age | +1 | 10% | always |
 | on coming of age | +1 | 30% | `Trait NaturalIntelligence < 3` |
-| ending a turn in a settlement | +1 | 1% | `RemainingMPPercentage = 100 and RandomPercent < 10 and Trait NaturalIntelligence < 5 and Trait NaturalCharisma < 4 and Trait PoliticsSkill < 2 and Trait NoPoliticsSkill < 4 and Trait Unschooled > 0` |
+| ending a turn in a settlement | +1 | 1% | `RemainingMPPercentage > 90 and RandomPercent < 10 and Trait NaturalIntelligence < 5 and Trait NaturalCharisma < 4 and Trait PoliticsSkill < 2 and Trait NoPoliticsSkill < 4 and Trait Unschooled > 0` |
 | at the end of the character's turn | +1 | 5% | `Trait Uninterested_Military > 1 and Attribute Command < 5` |
 | at the end of the character's turn | +1 | 5% | `Trait Unschooled >= 1 and Trait Unschooled < 3` |
 | at the end of the character's turn | +1 | 5% | `Trait NaturalEnergy < 4 and Trait NaturalIntelligence < 4 and RandomPercent < 10 and CharacterIsLocal` |
@@ -1371,7 +1371,7 @@ Appears on every character, agents included · pulls against No_Informer.
 > Operating in his home town puts this man at a substantial advantage against enemy agents trying to cause unrest within the local community.
 
 <details>
-<summary>How it is gained — 71 triggers, ending a turn in a settlement</summary>
+<summary>How it is gained — 72 triggers, ending a turn in a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1423,6 +1423,7 @@ Appears on every character, agents included · pulls against No_Informer.
 | ending a turn in a settlement | +1 | 100% | `Trait Arretium_Agent = 1 and Trait Informer < 1 and not AgentType = diplomat and SettlementName Arretium` |
 | ending a turn in a settlement | +1 | 100% | `Trait Volsinii_Agent = 1 and Trait Informer < 1 and not AgentType = diplomat and SettlementName Volsinii` |
 | ending a turn in a settlement | +1 | 100% | `Trait Asculum_Agent = 1 and Trait Informer < 1 and not AgentType = diplomat and SettlementName Asculum` |
+| ending a turn in a settlement | +1 | 100% | `Trait Ankon_Agent = 1 and Trait Informer < 1 and not AgentType = diplomat and SettlementName Ankon` |
 | ending a turn in a settlement | +1 | 100% | `Trait Brundisium_Agent = 1 and Trait Informer < 1 and not AgentType = diplomat and SettlementName Brundisium` |
 | ending a turn in a settlement | +1 | 100% | `Trait Apua_Agent = 1 and Trait Informer < 1 and not AgentType = diplomat and SettlementName Apua` |
 | ending a turn in a settlement | +1 | 100% | `Trait Susa_Agent = 1 and Trait Informer < 1 and not AgentType = diplomat and SettlementName Susa` |
@@ -1434,8 +1435,7 @@ Appears on every character, agents included · pulls against No_Informer.
 | ending a turn in a settlement | +1 | 100% | `Trait Tylis_Agent = 1 and Trait Informer < 1 and not AgentType = diplomat and SettlementName Tylis` |
 | ending a turn in a settlement | +1 | 100% | `Trait Sardis_Agent = 1 and Trait Informer < 1 and not AgentType = diplomat and SettlementName Sardis` |
 | ending a turn in a settlement | +1 | 100% | `Trait Tyre_Agent = 1 and Trait Informer < 1 and not AgentType = diplomat and SettlementName Tyre` |
-| ending a turn in a settlement | +1 | 100% | `Trait Ephesos_Agent = 1 and Trait Informer < 1 and not AgentType = diplomat and SettlementName Ephesos` |
-| _…and 11 more_ | | | |
+| _…and 12 more_ | | | |
 
 </details>
 
@@ -1514,7 +1514,7 @@ Retinue whose arrival is tied to this trait: [Enslaved Noble](/Tarnholm/ris-wiki
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| ending a turn in a settlement | +1 | 2% | `RemainingMPPercentage = 100 and SettlementBuildingExists >= magistrate_court and Trait Selflessness < 3 and Trait Temperament < 3` |
+| ending a turn in a settlement | +1 | 2% | `RemainingMPPercentage > 90 and SettlementBuildingExists >= magistrate_court and Trait Selflessness < 3 and Trait Temperament < 3` |
 | on coming of age | +1 | 50% | `FatherTrait KindRuler >= 1` |
 | on coming of age | +1 | 5% | `Trait Temperament < 2` |
 | on coming of age | +1 | 2% | `Trait Temperament < 4` |

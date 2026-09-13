@@ -15,14 +15,14 @@ spawn scripts and what it gives them at the campaign start.
 | Faction | Internal token | Culture | Default belief | Holds at start | Named in recruitment |
 |---|---|---|---|---|---|
 | **Dummies** | `dummies` | [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/ionian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Ionian](/Tarnholm/ris-wiki/wiki/religions-ionian) | 1 region | — |
-| **Free Peoples** | `slave` | [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/ionian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Ionian](/Tarnholm/ris-wiki/wiki/religions-ionian) | 502 regions | — |
+| **Free Peoples** | `slave` | [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/ionian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Ionian](/Tarnholm/ris-wiki/wiki/religions-ionian) | 500 regions | — |
 | **Hellenistic Rebels** | `hellenistic_rebels` | [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic) | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/macedonian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Macedonian](/Tarnholm/ris-wiki/wiki/religions-macedonian) | none | — |
 | **Ptolemaic Rebels** | `ptolemaic_rebels` | [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/macedonian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Macedonian](/Tarnholm/ris-wiki/wiki/religions-macedonian) | none | 34 unit types |
-| **Roman Rebels** | `roman_rebels_1` | [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/italic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Italic](/Tarnholm/ris-wiki/wiki/religions-italic) | none | 22 unit types |
-| **Roman Rebels** | `roman_rebels_2` | [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/italic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Italic](/Tarnholm/ris-wiki/wiki/religions-italic) | none | 25 unit types |
+| **Roman Rebels** | `roman_rebels_1` | [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/italic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Italic](/Tarnholm/ris-wiki/wiki/religions-italic) | 1 region | 23 unit types |
+| **Roman Rebels** | `roman_rebels_2` | [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/italic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Italic](/Tarnholm/ris-wiki/wiki/religions-italic) | 1 region | 28 unit types |
 | **Seleucid Rebels** | `seleucid_rebels` | [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/macedonian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Macedonian](/Tarnholm/ris-wiki/wiki/religions-macedonian) | 4 regions | 27 unit types |
 | **Seleucid Rebels** | `seleucid_rebels2` | [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/macedonian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Macedonian](/Tarnholm/ris-wiki/wiki/religions-macedonian) | none | 27 unit types |
-| **The Roman Senate** | `roman_senate` | [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/italic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Italic](/Tarnholm/ris-wiki/wiki/religions-italic) | none | 22 unit types |
+| **The Roman Senate** | `roman_senate` | [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/italic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Italic](/Tarnholm/ris-wiki/wiki/religions-italic) | none | 23 unit types |
 
 ## What each one is
 
@@ -53,16 +53,16 @@ _No spawn script in `spawn_scripts/` names it._
 
 _The mod ships no campaign description for this faction._
 
-Placed on the map by the campaign script, not chosen: `slaves.txt` in `spawn_scripts/` names it.
+Placed on the map by the campaign script, not chosen: `civil_war_revolt.txt`, `slaves.txt` in `spawn_scripts/` names it.
 
-**Holds 502 regions at the campaign start.**
+**Holds 500 regions at the campaign start.**
 
 <details>
 <summary>Which regions</summary>
 
 [Moscaflacopolis](/Tarnholm/ris-wiki/wiki/settlements-Moscaflacopolis), in [Desertum](/Tarnholm/ris-wiki/wiki/regions-Desertum) · [Rhegium](/Tarnholm/ris-wiki/wiki/settlements-Rhegium), in [Rhegion](/Tarnholm/ris-wiki/wiki/regions-Rhegion) · [Enna](/Tarnholm/ris-wiki/wiki/settlements-Enna), in [Sikelia](/Tarnholm/ris-wiki/wiki/regions-Sikelia) · [Myttistratum](/Tarnholm/ris-wiki/wiki/settlements-Myttistratum), in [Sikania](/Tarnholm/ris-wiki/wiki/regions-Sikania) · [Entella](/Tarnholm/ris-wiki/wiki/settlements-Entella), in [Dytike Sikania](/Tarnholm/ris-wiki/wiki/regions-Dytike_Sikania) · [Pluvium](/Tarnholm/ris-wiki/wiki/settlements-Pluvium), in [Corsicosardinia](/Tarnholm/ris-wiki/wiki/regions-Corsicosardinia) · [Castrum Suburporium](/Tarnholm/ris-wiki/wiki/settlements-Castrum_Suburporium), in [Suburporia](/Tarnholm/ris-wiki/wiki/regions-Suburporia) · [Gira](/Tarnholm/ris-wiki/wiki/settlements-Gira), in [Giria](/Tarnholm/ris-wiki/wiki/regions-Giria) · [Cidamus](/Tarnholm/ris-wiki/wiki/settlements-Cidamus), in [Phazania](/Tarnholm/ris-wiki/wiki/regions-Phazania) · [Tabudium](/Tarnholm/ris-wiki/wiki/settlements-Tabudium), in [Musulamia](/Tarnholm/ris-wiki/wiki/regions-Musulamia) · [Capsa](/Tarnholm/ris-wiki/wiki/settlements-Capsa), in [Maxya-Ausea](/Tarnholm/ris-wiki/wiki/regions-Maxya-Ausea) · [Turris Tamalleni](/Tarnholm/ris-wiki/wiki/settlements-Turris_Tamalleni), in [Machlya](/Tarnholm/ris-wiki/wiki/regions-Machlya) · [Thalubath](/Tarnholm/ris-wiki/wiki/settlements-Thalubath), in [Melanogaetulia](/Tarnholm/ris-wiki/wiki/regions-Melanogaetulia) · [Molochath](/Tarnholm/ris-wiki/wiki/settlements-Molochath), in [Mauretania Orientalis](/Tarnholm/ris-wiki/wiki/regions-Mauretania_Orientalis) · [Lixus](/Tarnholm/ris-wiki/wiki/settlements-Lixus), in [Liksho](/Tarnholm/ris-wiki/wiki/regions-Liksho) · [Sala](/Tarnholm/ris-wiki/wiki/settlements-Sala), in [Shaxalat](/Tarnholm/ris-wiki/wiki/regions-Shaxalat) · [Rutubis](/Tarnholm/ris-wiki/wiki/settlements-Rutubis), in [Mauretania Meridionalis](/Tarnholm/ris-wiki/wiki/regions-Mauretania_Meridionalis) · [Castrum Autololum](/Tarnholm/ris-wiki/wiki/settlements-Castrum_Autololum), in [Autololia](/Tarnholm/ris-wiki/wiki/regions-Autololia) · [Castrum Pharusiorum](/Tarnholm/ris-wiki/wiki/settlements-Castrum_Pharusiorum), in [Pharusia](/Tarnholm/ris-wiki/wiki/regions-Pharusia) · [Castrum Perorsorum](/Tarnholm/ris-wiki/wiki/settlements-Castrum_Perorsorum), in [Perorsia-Dararitaea](/Tarnholm/ris-wiki/wiki/regions-Perorsia-Dararitaea) · [Castrum Dararum](/Tarnholm/ris-wiki/wiki/settlements-Castrum_Dararum), in [Daraea](/Tarnholm/ris-wiki/wiki/regions-Daraea) · [Castrum Baniurarum](/Tarnholm/ris-wiki/wiki/settlements-Castrum_Baniurarum), in [Baniuraea](/Tarnholm/ris-wiki/wiki/regions-Baniuraea) · [Cirta](/Tarnholm/ris-wiki/wiki/settlements-Cirta), in [Kirthan](/Tarnholm/ris-wiki/wiki/regions-Kirthan) · [Castrum Nicivorum](/Tarnholm/ris-wiki/wiki/settlements-Castrum_Nicivorum), in [Nicivia-Suburburia](/Tarnholm/ris-wiki/wiki/regions-Nicivia-Suburburia) · [Sicca](/Tarnholm/ris-wiki/wiki/settlements-Sicca), in [Massylia Septentrionalis](/Tarnholm/ris-wiki/wiki/regions-Massylia_Septentrionalis) · [Hekatompylos-Numidia](/Tarnholm/ris-wiki/wiki/settlements-Hekatompylos-Numidia), in [Massylia Occidentalis](/Tarnholm/ris-wiki/wiki/regions-Massylia_Occidentalis) · [Mactaris](/Tarnholm/ris-wiki/wiki/settlements-Mactaris), in [Maktarxim](/Tarnholm/ris-wiki/wiki/regions-Maktarxim) · [Althiburos](/Tarnholm/ris-wiki/wiki/settlements-Althiburos), in [Altiburosh](/Tarnholm/ris-wiki/wiki/regions-Altiburosh) · [Tipasa](/Tarnholm/ris-wiki/wiki/settlements-Tipasa), in [Thipaxatan](/Tarnholm/ris-wiki/wiki/regions-Thipaxatan) · [Suthul](/Tarnholm/ris-wiki/wiki/settlements-Suthul), in [Ubusia](/Tarnholm/ris-wiki/wiki/regions-Ubusia) · [Castrum Macaeorum](/Tarnholm/ris-wiki/wiki/settlements-Castrum_Macaeorum), in [Macaea](/Tarnholm/ris-wiki/wiki/regions-Macaea) · [Tamuda](/Tarnholm/ris-wiki/wiki/settlements-Tamuda), in [Mauretania Septentrionalis](/Tarnholm/ris-wiki/wiki/regions-Mauretania_Septentrionalis) · [Thala](/Tarnholm/ris-wiki/wiki/settlements-Thala), in [Massylia Meridionalis](/Tarnholm/ris-wiki/wiki/regions-Massylia_Meridionalis) · [Castrum Atarantorum](/Tarnholm/ris-wiki/wiki/settlements-Castrum_Atarantorum), in [Atarantia-Gindania](/Tarnholm/ris-wiki/wiki/regions-Atarantia-Gindania) · [Zygantis](/Tarnholm/ris-wiki/wiki/settlements-Zygantis), in [Zygantia-Zauecia](/Tarnholm/ris-wiki/wiki/regions-Zygantia-Zauecia) · [Cuphe](/Tarnholm/ris-wiki/wiki/settlements-Cuphe), in [Nigiria Occidentalis](/Tarnholm/ris-wiki/wiki/regions-Nigiria_Occidentalis) · [Thamondacana](/Tarnholm/ris-wiki/wiki/settlements-Thamondacana), in [Nigiria Meridionalis](/Tarnholm/ris-wiki/wiki/regions-Nigiria_Meridionalis) · [Vellegia](/Tarnholm/ris-wiki/wiki/settlements-Vellegia), in [Nigiria Orientalis](/Tarnholm/ris-wiki/wiki/regions-Nigiria_Orientalis) · [Mastia](/Tarnholm/ris-wiki/wiki/settlements-Mastia), in [Mastienia](/Tarnholm/ris-wiki/wiki/regions-Mastienia) · [Bolskan](/Tarnholm/ris-wiki/wiki/settlements-Bolskan), in [Suessetania](/Tarnholm/ris-wiki/wiki/regions-Suessetania) · [Olisipo](/Tarnholm/ris-wiki/wiki/settlements-Olisipo), in [Tagia](/Tarnholm/ris-wiki/wiki/regions-Tagia) · [Moron](/Tarnholm/ris-wiki/wiki/settlements-Moron), in [Lusitania Occidentalis](/Tarnholm/ris-wiki/wiki/regions-Lusitania_Occidentalis) · [Ilipa](/Tarnholm/ris-wiki/wiki/settlements-Ilipa), in [Turdetania Occidentalis](/Tarnholm/ris-wiki/wiki/regions-Turdetania_Occidentalis) · [Conistorgis](/Tarnholm/ris-wiki/wiki/settlements-Conistorgis), in [Conia](/Tarnholm/ris-wiki/wiki/regions-Conia) · [Hermandica](/Tarnholm/ris-wiki/wiki/settlements-Hermandica), in [Helmantike](/Tarnholm/ris-wiki/wiki/regions-Helmantike) · [Segisamo](/Tarnholm/ris-wiki/wiki/settlements-Segisamo), in [Turmodigia](/Tarnholm/ris-wiki/wiki/regions-Turmodigia) · [Erisana](/Tarnholm/ris-wiki/wiki/settlements-Erisana), in [Turdulia](/Tarnholm/ris-wiki/wiki/regions-Turdulia) · [Kelin](/Tarnholm/ris-wiki/wiki/settlements-Kelin), in [Edetania Occidentalis](/Tarnholm/ris-wiki/wiki/regions-Edetania_Occidentalis) · [Kili](/Tarnholm/ris-wiki/wiki/settlements-Kili), in [Edetania Meridionalis](/Tarnholm/ris-wiki/wiki/regions-Edetania_Meridionalis) · [Ergavica](/Tarnholm/ris-wiki/wiki/settlements-Ergavica), in [Ergavicia](/Tarnholm/ris-wiki/wiki/regions-Ergavicia) · [Conimbriga](/Tarnholm/ris-wiki/wiki/settlements-Conimbriga), in [Turdulorum Oppida](/Tarnholm/ris-wiki/wiki/regions-Turdulorum_Oppida) · [Hibera](/Tarnholm/ris-wiki/wiki/settlements-Hibera), in [Ilercavonia](/Tarnholm/ris-wiki/wiki/regions-Ilercavonia) · [Turba](/Tarnholm/ris-wiki/wiki/settlements-Turba), in [Turboletia](/Tarnholm/ris-wiki/wiki/regions-Turboletia) · [Libisosa](/Tarnholm/ris-wiki/wiki/settlements-Libisosa), in [Oretania Orientalis](/Tarnholm/ris-wiki/wiki/regions-Oretania_Orientalis) · [Saetabis](/Tarnholm/ris-wiki/wiki/settlements-Saetabis), in [Contestania](/Tarnholm/ris-wiki/wiki/regions-Contestania) · [Bocchoris](/Tarnholm/ris-wiki/wiki/settlements-Bocchoris), in [Baliares Maiores](/Tarnholm/ris-wiki/wiki/regions-Baliares_Maiores) · [Corduba](/Tarnholm/ris-wiki/wiki/settlements-Corduba), in [Turdetania Septentrionalis](/Tarnholm/ris-wiki/wiki/regions-Turdetania_Septentrionalis) · [Myrtilis](/Tarnholm/ris-wiki/wiki/settlements-Myrtilis), in [Celticia Meridionalis](/Tarnholm/ris-wiki/wiki/regions-Celticia_Meridionalis) · [Cauca](/Tarnholm/ris-wiki/wiki/settlements-Cauca), in [Vaccaea Meridionalis](/Tarnholm/ris-wiki/wiki/regions-Vaccaea_Meridionalis) · [Salduie](/Tarnholm/ris-wiki/wiki/settlements-Salduie), in [Sedetania](/Tarnholm/ris-wiki/wiki/regions-Sedetania)
 
-_…and 442 more._
+_…and 440 more._
 
 </details>
 
@@ -104,11 +104,18 @@ The mod's own text for this faction, verbatim:
 >
 > Membership of the patrician class is what sets the Brutii apart from the other Roman factions. They are counted among the old families of Rome, those related by blood, marriage or adoption to the founders. These are people who have always been important within the social hierarchy, people who would expect to have authority as a matter of course. This is why they now have control of southern Italy. The Brutii would not have expectations of power, however, if they had not been able to deliver the political and military skills that Rome requires. But now, perhaps, with Rome surrounded by enemies within and without, there is a chance to secure ultimate power, to become the new Imperators of a Roman Republic that extends throughout the known world…
 
-_No spawn script in `spawn_scripts/` names it._
+Placed on the map by the campaign script, not chosen: `civil_war_2_blue.txt`, `civil_war_2_julii.txt`, `civil_war_2_senate.txt` in `spawn_scripts/` names it.
 
-**Holds no territory at the campaign start.**
+**Holds 1 region at the campaign start.**
 
-`roman_rebels_1` is named in the recruitment gate of **22 unit types**, which is why its name turns up on unit pages.
+<details>
+<summary>Which regions</summary>
+
+[Roman Rebels 1 Settlement](/Tarnholm/ris-wiki/wiki/settlements-Roman_Rebels_1_Settlement), in [Roman Rebels 1 Region](/Tarnholm/ris-wiki/wiki/regions-Roman_Rebels_1_Region)
+
+</details>
+
+`roman_rebels_1` is named in the recruitment gate of **23 unit types**, which is why its name turns up on unit pages.
 
 ### Roman Rebels (`roman_rebels_2`)
 
@@ -124,9 +131,16 @@ The mod's own text for this faction, verbatim:
 
 _No spawn script in `spawn_scripts/` names it._
 
-**Holds no territory at the campaign start.**
+**Holds 1 region at the campaign start.**
 
-`roman_rebels_2` is named in the recruitment gate of **25 unit types**, which is why its name turns up on unit pages.
+<details>
+<summary>Which regions</summary>
+
+[Roman Rebels 2 Settlement](/Tarnholm/ris-wiki/wiki/settlements-Roman_Rebels_2_Settlement), in [Roman Rebels 2 Region](/Tarnholm/ris-wiki/wiki/regions-Roman_Rebels_2_Region)
+
+</details>
+
+`roman_rebels_2` is named in the recruitment gate of **28 unit types**, which is why its name turns up on unit pages.
 
 ### Seleucid Rebels (`seleucid_rebels`)
 
@@ -175,7 +189,7 @@ _No spawn script in `spawn_scripts/` names it._
 
 **Holds no territory at the campaign start.**
 
-`roman_senate` is named in the recruitment gate of **22 unit types**, which is why its name turns up on unit pages.
+`roman_senate` is named in the recruitment gate of **23 unit types**, which is why its name turns up on unit pages.
 
 ## What still is not established
 

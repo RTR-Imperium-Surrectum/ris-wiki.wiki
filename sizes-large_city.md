@@ -87,7 +87,7 @@ But descr_sm_settlements.txt, which is where a culture gets its strategy-map mod
 |  | [**Purple Dye Factory (Industry)**](/Tarnholm/ris-wiki/wiki/buildings-purple_dye_production) | [Purple Dye Industry](/Tarnholm/ris-wiki/wiki/buildings-purple_dye_production) |
 |  | [**River Diversion Dyke (Crops)**](/Tarnholm/ris-wiki/wiki/buildings-marsh_reclamation) | [Marshland Reclamation Farming (crops)](/Tarnholm/ris-wiki/wiki/buildings-marsh_reclamation) |
 |  | [**Secret Police HQ**](/Tarnholm/ris-wiki/wiki/buildings-despotic_law) | [Execution Square](/Tarnholm/ris-wiki/wiki/buildings-despotic_law) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__silk_3.png" alt="" width="32"> | [**Silk Market (Urban)**](/Tarnholm/ris-wiki/wiki/buildings-silk_trader) | [Silk Trade](/Tarnholm/ris-wiki/wiki/buildings-silk_trader) |
+|  | [**Silk Market (Urban)**](/Tarnholm/ris-wiki/wiki/buildings-silk_trader) | [Silk Trade](/Tarnholm/ris-wiki/wiki/buildings-silk_trader) |
 |  | [**Slave Trading Hub (Urban)**](/Tarnholm/ris-wiki/wiki/buildings-slave_market) | [Slave Market](/Tarnholm/ris-wiki/wiki/buildings-slave_market) |
 |  | [**Spices Exports (Urban)**](/Tarnholm/ris-wiki/wiki/buildings-spices_trading) | [Spices Trader](/Tarnholm/ris-wiki/wiki/buildings-spices_trading) |
 |  | [**Sulphur Fumigant Exports (Industry)**](/Tarnholm/ris-wiki/wiki/buildings-sulphur_industry) | [Sulphur Industry](/Tarnholm/ris-wiki/wiki/buildings-sulphur_industry) |
@@ -98,7 +98,7 @@ But descr_sm_settlements.txt, which is where a culture gets its strategy-map mod
 
 ### Units first raisable here — 1
 
-**1** unit cannot be raised in a smaller settlement — the smallest building level that lists it needs this size. Cumulatively **744** of the 744 distinct units the recruitment file names are raisable at this size.
+**1** unit cannot be raised in a smaller settlement — the smallest building level that lists it needs this size. Cumulatively **749** of the 749 distinct units the recruitment file names are raisable at this size.
 
 | | Unit | Raised at |
 |:-:|---|---|
@@ -142,7 +142,7 @@ file mention a settlement size at all._
 | [Antiocheia-Margiane](/Tarnholm/ris-wiki/wiki/settlements-Antiocheia-Margiane) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 6,500 | 14 |
 | [Apameia-Syria](/Tarnholm/ris-wiki/wiki/settlements-Apameia-Syria) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 5,600 | 13 |
 | [Athens](/Tarnholm/ris-wiki/wiki/settlements-Athens) ★ | [Athens](/Tarnholm/ris-wiki/wiki/factions-athens) | 9,500 | 16 |
-| [Babylon](/Tarnholm/ris-wiki/wiki/settlements-Babylon) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 7,000 | 15 |
+| [Babylon](/Tarnholm/ris-wiki/wiki/settlements-Babylon) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 6,400 | 15 |
 | [Ephesos](/Tarnholm/ris-wiki/wiki/settlements-Ephesos) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 10,000 | 16 |
 | [Kyrene](/Tarnholm/ris-wiki/wiki/settlements-Kyrene) ★ | [Cyrene](/Tarnholm/ris-wiki/wiki/factions-cyrene) | 7,400 | 16 |
 | [Marakanda](/Tarnholm/ris-wiki/wiki/settlements-Marakanda) | [Bactria](/Tarnholm/ris-wiki/wiki/factions-bactria) | 7,300 | 15 |

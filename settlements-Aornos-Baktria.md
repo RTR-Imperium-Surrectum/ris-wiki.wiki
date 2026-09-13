@@ -4,7 +4,7 @@
 
 The settlement of the region of **[Ano Baktriane](/Tarnholm/ris-wiki/wiki/regions-Ano_Baktriane)**, held at the campaign start by [Bactria](/Tarnholm/ris-wiki/wiki/factions-bactria) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)).
 
-**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 1,600 · **Buildings:** 11
+**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 1,600 · **Buildings:** 10
 
 ## What is already built
 
@@ -13,7 +13,6 @@ The settlement of the region of **[Ano Baktriane](/Tarnholm/ris-wiki/wiki/region
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/e_hellenistic__colony_2.png" alt="" width="32"> | [Colonies](/Tarnholm/ris-wiki/wiki/buildings-colony) | [**Large Colony**](/Tarnholm/ris-wiki/wiki/buildings-colony) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__governors_villa.png" alt="" width="32"> | [Government (governor)](/Tarnholm/ris-wiki/wiki/buildings-core_building) | [**Governor's Villa**](/Tarnholm/ris-wiki/wiki/buildings-core_building) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/e_hellenistic__wooden_pallisade.png" alt="" width="32"> | [Walls](/Tarnholm/ris-wiki/wiki/buildings-defenses) | [**Wooden Palisade**](/Tarnholm/ris-wiki/wiki/buildings-defenses) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/greek__garrison.png" alt="" width="32"> | [Garrison](/Tarnholm/ris-wiki/wiki/buildings-garrison) | [**Local Garrisons**](/Tarnholm/ris-wiki/wiki/buildings-garrison) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/e_hellenistic__gov3.png" alt="" width="32"> | [Government (direct rule)](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | [**Direct Rule**](/Tarnholm/ris-wiki/wiki/buildings-governmentc) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__highland_pasturing.png" alt="" width="32"> | [Highland Pastoralism (husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism) | [**Highland Pasturing (Husbandry)**](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/e_hellenistic__region_base.png" alt="" width="32"> | [Region Information](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [**Region Information Scroll**](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) |
@@ -24,14 +23,7 @@ The settlement of the region of **[Ano Baktriane](/Tarnholm/ris-wiki/wiki/region
 
 ## What can be recruited here
 
-| | Unit | Raised at | Cost | Upkeep |
-|:-:|---|---|---:|---:|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/psiloi.png" alt="" width="41" height="56"> | [**Akontistai**](/Tarnholm/ris-wiki/wiki/units-psiloi) | [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | 803 | 294 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/baktrian_thureophoroi.png" alt="" width="41" height="56"> | [**Bactrian Thureophoroi**](/Tarnholm/ris-wiki/wiki/units-baktrian_thureophoroi) | [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | 1,694 | 620 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/greek_archers.png" alt="" width="41" height="56"> | [**Greek Archers**](/Tarnholm/ris-wiki/wiki/units-greek_archers) | [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | 1,081 | 396 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/greek_peltasts.png" alt="" width="41" height="56"> | [**Greek Peltasts**](/Tarnholm/ris-wiki/wiki/units-greek_peltasts) | [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | 1,047 | 383 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/greek_slingers.png" alt="" width="41" height="56"> | [**Greek Slingers**](/Tarnholm/ris-wiki/wiki/units-greek_slingers) | [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | 916 | 335 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/prodromoi.png" alt="" width="41" height="56"> | [**Prodromoi**](/Tarnholm/ris-wiki/wiki/units-prodromoi) | [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | 1,338 | 539 |
+_Nothing can be raised here at the campaign start._
 
 **3 more units once the building is up** — greyed out, with what each needs.
 

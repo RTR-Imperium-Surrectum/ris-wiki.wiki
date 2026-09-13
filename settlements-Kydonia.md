@@ -34,7 +34,7 @@ The settlement of the region of **[Kydoniatis](/Tarnholm/ris-wiki/wiki/regions-K
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/kydonian_archers.png" alt="" width="41" height="56"> | [**Kydonian Archers**](/Tarnholm/ris-wiki/wiki/units-kydonian_archers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,796 | 657 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/prodromoi.png" alt="" width="41" height="56"> | [**Prodromoi**](/Tarnholm/ris-wiki/wiki/units-prodromoi) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,338 | 539 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/thureophoroi.png" alt="" width="41" height="56"> | [**Thureophoroi**](/Tarnholm/ris-wiki/wiki/units-thureophoroi) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,716 | 628 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/xystophoroi.png" alt="" width="41" height="56"> | [**Xystophoroi**](/Tarnholm/ris-wiki/wiki/units-xystophoroi) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 2,065 | 831 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/xystophoroi.png" alt="" width="41" height="56"> | [**Xystophoroi**](/Tarnholm/ris-wiki/wiki/units-xystophoroi) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 2,076 | 836 |
 
 **3 more units once the building is up** — greyed out, with what each needs.
 

@@ -219,7 +219,7 @@ _No trigger in the file grants this — it comes from the campaign script or an 
 
 ### Hasdrubal of the Service Corps
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/libyphoenician.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** — one in the world at a time · never alongside [Quartermaster](/Tarnholm/ris-wiki/wiki/ancillaries-q#quartermaster), [Carpenter](/Tarnholm/ris-wiki/wiki/ancillaries-c#carpenter) · never for 17 of the cultures.
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/libyphoenician.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** — one in the world at a time · never alongside [Quartermaster](/Tarnholm/ris-wiki/wiki/ancillaries-q#quartermaster) · never for 17 of the cultures.
 
 **Effects:** +5 Movement Points, +50 Siege Engineering, +1 Troop Morale, +1 Command
 
@@ -1312,7 +1312,7 @@ Acquisition is tied to traits: [Green](/Tarnholm/ris-wiki/wiki/traits-g#green), 
 
 **Effects:** +5 Trading, +1 Cavalry Command
 
-> In peace or war, horses are a hot commodity. This man has more experience dealing with hooves than people, but the cavalry appreciates his skills far more than they do his jokes.
+> In peace or war, horse trading is always vital. This man has more experience dealing with hooves than people, but the cavalry appreciates his skills far more than they do his jokes.
 
 Acquisition is tied to traits: [Skilled Cavalry Commander](/Tarnholm/ris-wiki/wiki/traits-s#skilled-cavalry-commander), [Apprentice Trader](/Tarnholm/ris-wiki/wiki/traits-a#apprentice-trader).
 

@@ -25,7 +25,7 @@ The settlement of the region of **[Sousiane](/Tarnholm/ris-wiki/wiki/regions-Sou
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/e_hellenistic__market.png" alt="" width="32"> | [Pitch Industry](/Tarnholm/ris-wiki/wiki/buildings-pitch_gathering) | [**Pitch Rendering Kilns (Industry)**](/Tarnholm/ris-wiki/wiki/buildings-pitch_gathering) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__brewery.png" alt="" width="32"> | [Grain Industry](/Tarnholm/ris-wiki/wiki/buildings-grain_industry) | [**Brewing Quarter (Urban)**](/Tarnholm/ris-wiki/wiki/buildings-grain_industry) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/e_hellenistic__farms_3.png" alt="" width="32"> | [Dates Cultivation](/Tarnholm/ris-wiki/wiki/buildings-dates_cultivation) | [**Date & Palm Wine Market (Rural)**](/Tarnholm/ris-wiki/wiki/buildings-dates_cultivation) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__garrison_2.png" alt="" width="32"> | [Garrison](/Tarnholm/ris-wiki/wiki/buildings-garrison) | [**Permanent Military Garrisons**](/Tarnholm/ris-wiki/wiki/buildings-garrison) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__garrison_1.png" alt="" width="32"> | [Garrison](/Tarnholm/ris-wiki/wiki/buildings-garrison) | [**Waystations and Garrisons**](/Tarnholm/ris-wiki/wiki/buildings-garrison) |
 
 ## What can be recruited here
 

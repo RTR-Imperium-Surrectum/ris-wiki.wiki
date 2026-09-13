@@ -13,8 +13,8 @@
 | | | Rank in roster |
 |---|---:|---|
 | Attack | 4 | `█·········` 0% |
-| Charge bonus | 11 | `████······` 39% |
-| Defence | 20 | `██········` 19% |
+| Charge bonus | 11 | `████······` 40% |
+| Defence | 20 | `██········` 20% |
 | &nbsp;&nbsp;· armour | 1 | `█·········` 0% |
 | &nbsp;&nbsp;· defence skill | 15 | `██········` 24% |
 | &nbsp;&nbsp;· shield | 4 | `█████·····` 49% |

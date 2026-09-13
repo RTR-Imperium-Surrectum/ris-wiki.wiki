@@ -2,7 +2,7 @@
 
 [← all traits](/Tarnholm/ris-wiki/wiki/traits) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-**81** traits whose display name begins with **L**.
+**83** traits whose display name begins with **L**.
 [A](/Tarnholm/ris-wiki/wiki/traits-a) · [B](/Tarnholm/ris-wiki/wiki/traits-b) · [C](/Tarnholm/ris-wiki/wiki/traits-c) · [D](/Tarnholm/ris-wiki/wiki/traits-d) · [E](/Tarnholm/ris-wiki/wiki/traits-e) · [F](/Tarnholm/ris-wiki/wiki/traits-f) · [G](/Tarnholm/ris-wiki/wiki/traits-g) · [H](/Tarnholm/ris-wiki/wiki/traits-h) · [I](/Tarnholm/ris-wiki/wiki/traits-i) · [J](/Tarnholm/ris-wiki/wiki/traits-j) · [K](/Tarnholm/ris-wiki/wiki/traits-k) · **L** · [M](/Tarnholm/ris-wiki/wiki/traits-m) · [N](/Tarnholm/ris-wiki/wiki/traits-n) · [O](/Tarnholm/ris-wiki/wiki/traits-o) · [P](/Tarnholm/ris-wiki/wiki/traits-p) · [Q](/Tarnholm/ris-wiki/wiki/traits-q) · [R](/Tarnholm/ris-wiki/wiki/traits-r) · [S](/Tarnholm/ris-wiki/wiki/traits-s) · [T](/Tarnholm/ris-wiki/wiki/traits-t) · [U](/Tarnholm/ris-wiki/wiki/traits-u) · [V](/Tarnholm/ris-wiki/wiki/traits-v) · [W](/Tarnholm/ris-wiki/wiki/traits-w) · [Y](/Tarnholm/ris-wiki/wiki/traits-y) · [Z](/Tarnholm/ris-wiki/wiki/traits-z)
 
 ### Labeatai
@@ -21,6 +21,26 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 </details>
 
 _No trigger in the file grants this trait. It comes from the campaign script, from birth, or from inheritance — the trait file itself does not say which._
+
+---
+
+### Laconian Princes Ransomed
+
+Appears on family members — generals, governors, leaders.
+
+**Effects:** no stat effects
+
+> The conquest of a Spartan city allowed us to take members of the Agiad and Eurypontid lines into our custody. Unwilling to allow their own kin to stay in chains, the Spartans sent to us emmisaries with a large silver ransom to purchase their freedom.
+
+<details>
+<summary>How it is gained — 2 triggers, enslave population, character selected (1 remove points)</summary>
+
+| When | Points | Chance | Conditions |
+|---|---|---:|---|
+| enslave population | +1 | 15% | `TargetFactionType sparta and Trait Spartan_Hostages < 1` |
+| character selected | loses1 | 100% | `Trait Spartan_Hostages = 1` |
+
+</details>
 
 ---
 
@@ -1276,6 +1296,76 @@ Appears on family members — generals, governors, leaders · pulls against [Imp
 
 ---
 
+### Legions Loyal to the Republic
+
+Appears on family members — generals, governors, leaders · **8** levels.
+
+| Level | At points | Effects |
+|---|---:|---|
+| **Legions Loyal to the Republic** | 1 | -2 Movement Points, -2 Combat vs Rome, -2 Combat vs Roman Rebels, -2 Combat vs Roman Rebels, -2 Combat vs The Roman Senate |
+| **Single Cohort Allegiance** | 4 | -1 Combat vs Rome, -1 Combat vs Roman Rebels, -1 Combat vs Roman Rebels, -1 Combat vs The Roman Senate |
+| **One Loyal Legion** | 8 | +1 Movement Points |
+| **Two Loyal Legions** | 12 | +1 Combat vs Rome, +1 Combat vs Roman Rebels, +1 Combat vs Roman Rebels, +1 Combat vs The Roman Senate, +2 Movement Points, +1 Personal Security |
+| **Three Loyal Legions** | 17 | +1 Combat vs Rome, +1 Combat vs Roman Rebels, +1 Combat vs Roman Rebels, +1 Combat vs The Roman Senate, +3 Movement Points, +2 Personal Security, +1 Local Popularity |
+| **Four Loyal Legions** | 23 | +2 Combat vs Rome, +2 Combat vs Roman Rebels, +2 Combat vs Roman Rebels, +2 Combat vs The Roman Senate, +4 Movement Points, +3 Personal Security, +1 Local Popularity, +1 Influence |
+| **Five Loyal Legions** | 30 | +2 Combat vs Rome, +2 Combat vs Roman Rebels, +2 Combat vs Roman Rebels, +2 Combat vs The Roman Senate, +5 Movement Points, +4 Personal Security, +2 Local Popularity, +2 Influence |
+| **Full Support of the Legions** | 38 | +3 Combat vs Rome, +3 Combat vs Roman Rebels, +3 Combat vs Roman Rebels, +3 Combat vs The Roman Senate, +6 Movement Points, +5 Personal Security, +3 Local Popularity, +3 Influence |
+
+<details>
+<summary>What the game says at each level</summary>
+
+**Legions Loyal to the Republic** — The soldiers under this general belong to the Republic, not to him. If he orders his men to march on Rome or march against a fellow Roman, not a single soldier will follow him, they will bind him in chains instead.
+
+**Single Cohort Allegiance** — Only a few cohorts hold any personal attachment to this general. Crossing the Rubicon with such weak devotion would mean immediate desertion by the rest of his army.
+
+**One Loyal Legion** — This commander has earned the personal devotion of a legion. While these soldiers may cross the Rubicon at his command, the rest of his forces remain hesitant to commit treason against the Republic.
+
+**Two Loyal Legions** — These two legions now view this general as their primary benefactor. They are ready to act as his sword if needed and even seize Rome should the Senate attempt to strip his command.
+
+**Three Loyal Legions** — Three legions now answer directly to this general over the Senate. Thanks to years of bonding during military campaigns and shared spoils, they stand ready at his command, waiting only for his order to march on Rome.
+
+**Four Loyal Legions** — Four legions are personally devoted to this commander rather than the corrupt senators of Rome. If asked, his legions would reject all recall orders and gladly march on Rome to put their leader in charge.
+
+**Five Loyal Legions** — Entire veteran armies are fanatically devoted to this general above all laws of the Republic. If he ever decides to cross the Rubicon and march on Rome, every legion under his banner will follow him to triumph or death.
+
+**Full Support of the Legions** — Legions across multiple provinces prefer to serve him instead of the Republic. To his soldiers, the Senate is an obsolete relic and their general is the sole ruler of Rome.
+
+
+</details>
+
+<details>
+<summary>How it is gained — 23 triggers, on coming of age, lesser general offered for adoption, when offered for adoption, when offered for marriage</summary>
+
+| When | Points | Chance | Conditions |
+|---|---|---:|---|
+| on coming of age | +1 | 100% | `MajorEventActive "late_republican_reforms" and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
+| on coming of age | +4 | 80% | `MajorEventActive "late_republican_reforms" and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
+| on coming of age | +4 | 50% | `MajorEventActive "late_republican_reforms" and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
+| lesser general offered for adoption | +1 | 100% | `MajorEventActive "late_republican_reforms" and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
+| lesser general offered for adoption | +4 | 80% | `MajorEventActive "late_republican_reforms" and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
+| lesser general offered for adoption | +4 | 50% | `MajorEventActive "late_republican_reforms" and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
+| when offered for adoption | +1 | 100% | `MajorEventActive "late_republican_reforms" and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
+| when offered for adoption | +4 | 80% | `MajorEventActive "late_republican_reforms" and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
+| when offered for adoption | +4 | 50% | `MajorEventActive "late_republican_reforms" and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
+| when offered for marriage | +1 | 100% | `MajorEventActive "late_republican_reforms" and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
+| when offered for marriage | +4 | 80% | `MajorEventActive "late_republican_reforms" and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
+| when offered for marriage | +4 | 50% | `MajorEventActive "late_republican_reforms" and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
+| at the end of the character's turn | +1 | 100% | `MajorEventActive "late_republican_reforms" and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 ) and Trait LegionLoyalty < 1` |
+| at the end of the character's turn | +4 | 80% | `MajorEventActive "late_republican_reforms" and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 ) and Trait LegionLoyalty < 1` |
+| at the end of the character's turn | +4 | 50% | `MajorEventActive "late_republican_reforms" and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 ) and Trait LegionLoyalty < 1` |
+| after a battle | +1 | 100% | `MajorEventActive "late_republican_reforms" and WonBattle and BattleOdds <= 1.2 and IsGeneral and Trait LegionLoyalty < 8 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
+| after a battle | +1 | 50% | `MajorEventActive "late_republican_reforms" and WonBattle and Trait LegionLoyalty < 8 and IsGeneral and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
+| after a battle | +1 | 100% | `MajorEventActive "late_republican_reforms" and not WonBattle and IsGeneral and Trait LegionLoyalty > 1 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
+| enslave population | +1 | 100% | `MajorEventActive "late_republican_reforms" and Trait LegionLoyalty < 8 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
+| exterminate population | +1 | 100% | `MajorEventActive "late_republican_reforms" and Trait LegionLoyalty < 8 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
+| at the end of the character's turn | +1 | 20% | `MajorEventActive "late_republican_reforms" and IsGeneral and InEnemyLands and Trait GoodGeneral >= 1 and Trait LegionLoyalty < 8 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 …` |
+| at the end of the character's turn | +1 | 100% | `MajorEventActive "late_republican_reforms" and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 ) and Trait LegionLoyalty < 8 and ( Trait SpoilsPatriot > 0 or Trait SpoilsChampion > …` |
+| at the end of the character's turn | +1 | 100% | `MajorEventActive "late_republican_reforms" and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 ) and Trait LegionLoyalty < 8 and ( Trait SpoilsPatriot > 0 or Trait SpoilsChampion > …` |
+
+</details>
+
+---
+
 ### Lenient Judge
 
 Appears on family members — generals, governors, leaders · **3** levels · pulls against [Punisher Judge](/Tarnholm/ris-wiki/wiki/traits-p#punisher-judge), [Judgemental](/Tarnholm/ris-wiki/wiki/traits-j#judgemental), [Insensitive Ruler](/Tarnholm/ris-wiki/wiki/traits-i#insensitive-ruler) · cannot fall back below level 3.
@@ -1818,21 +1908,21 @@ Retinue whose arrival is tied to this trait: [Evil Mother-in-Law](/Tarnholm/ris-
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| ending a turn in a settlement | +1 | 1% | `RemainingMPPercentage = 100 and SettlementBuildingExists >= stone_amphitheatre` |
-| ending a turn in a settlement | +1 | 1% | `RemainingMPPercentage = 100 and SettlementBuildingExists >= odeon` |
-| ending a turn in a settlement | +1 | 1% | `RemainingMPPercentage = 100 and SettlementBuildingExists >= tavern` |
-| ending a turn in a settlement | +1 | 5% | `RemainingMPPercentage = 100 and SettlementBuildingExists >= tavern` |
-| ending a turn in a settlement | +1 | 1% | `RemainingMPPercentage = 100 and Trait Prim < 1 and Trait Duty < 2 and Trait Upright < 2 and RandomPercent < 10` |
-| ending a turn in a settlement | +1 | 1% | `RemainingMPPercentage = 100 and Trait RacesFanRomanVice < 3 and Trait NaturalEnergy > 2 and Trait Reclusive < 2 and Trait Aloof < 1 and CultureType roman and SettlementBuildingExists >= small_stadium` |
-| ending a turn in a settlement | +1 | 1% | `RemainingMPPercentage = 100 and Trait DramasHaterGreekVice < 3 and Trait NaturalEnergy > 3 and SettlementBuildingExists >= odeon and ( CultureType greek or CultureType w_hellenistic or CultureType e_hellenistic )` |
+| ending a turn in a settlement | +1 | 1% | `RemainingMPPercentage > 90 and SettlementBuildingExists >= stone_amphitheatre` |
+| ending a turn in a settlement | +1 | 1% | `RemainingMPPercentage > 90 and SettlementBuildingExists >= odeon` |
+| ending a turn in a settlement | +1 | 1% | `RemainingMPPercentage > 90 and SettlementBuildingExists >= tavern` |
+| ending a turn in a settlement | +1 | 5% | `RemainingMPPercentage > 90 and SettlementBuildingExists >= tavern` |
+| ending a turn in a settlement | +1 | 1% | `RemainingMPPercentage > 90 and Trait Prim < 1 and Trait Duty < 2 and Trait Upright < 2 and RandomPercent < 10` |
+| ending a turn in a settlement | +1 | 1% | `RemainingMPPercentage > 90 and Trait RacesFanRomanVice < 3 and Trait NaturalEnergy > 2 and Trait Reclusive < 2 and Trait Aloof < 1 and CultureType roman and SettlementBuildingExists >= small_stadium` |
+| ending a turn in a settlement | +1 | 1% | `RemainingMPPercentage > 90 and Trait DramasHaterGreekVice < 3 and Trait NaturalEnergy > 3 and SettlementBuildingExists >= odeon and ( CultureType greek or CultureType w_hellenistic or CultureType e_hellenistic )` |
 | on coming of age | +2 | 25% | `FatherTrait GamesFanRomanVice >= 1` |
 | on coming of age | +2 | 25% | `FatherTrait RacesFanRomanVice >= 1` |
 | on coming of age | +1 | 2% | `Trait NaturalIntelligence > 3` |
-| ending a turn in a settlement | +1 | 1% | `RemainingMPPercentage = 100 and SettlementBuildingExists >= awesome_temple and Trait Selflessness < 5 and Trait Humble < 1 and RandomPercent < 10` |
-| ending a turn in a settlement | +1 | 1% | `RemainingMPPercentage = 100 and SettlementBuildingExists >= city_plumbing and Trait Selflessness < 5 and Trait Humble < 1 and RandomPercent < 10` |
-| ending a turn in a settlement | +1 | 1% | `RemainingMPPercentage = 100 and SettlementBuildingExists >= lyceum and Trait Selflessness < 5 and Trait Humble < 1 and RandomPercent < 10` |
-| ending a turn in a settlement | +1 | 1% | `RemainingMPPercentage = 100 and SettlementBuildingExists >= silk_2 and Trait Selflessness < 5 and Trait Humble < 1 and RandomPercent < 10` |
-| ending a turn in a settlement | +1 | 1% | `RemainingMPPercentage = 100 and SettlementBuildingExists >= silk_2 and Trait Selflessness < 5 and Trait Humble < 1 and RandomPercent < 10` |
+| ending a turn in a settlement | +1 | 1% | `RemainingMPPercentage > 90 and SettlementBuildingExists >= awesome_temple and Trait Selflessness < 5 and Trait Humble < 1 and RandomPercent < 10` |
+| ending a turn in a settlement | +1 | 1% | `RemainingMPPercentage > 90 and SettlementBuildingExists >= city_plumbing and Trait Selflessness < 5 and Trait Humble < 1 and RandomPercent < 10` |
+| ending a turn in a settlement | +1 | 1% | `RemainingMPPercentage > 90 and SettlementBuildingExists >= lyceum and Trait Selflessness < 5 and Trait Humble < 1 and RandomPercent < 10` |
+| ending a turn in a settlement | +1 | 1% | `RemainingMPPercentage > 90 and SettlementBuildingExists >= silk_2 and Trait Selflessness < 5 and Trait Humble < 1 and RandomPercent < 10` |
+| ending a turn in a settlement | +1 | 1% | `RemainingMPPercentage > 90 and SettlementBuildingExists >= silk_2 and Trait Selflessness < 5 and Trait Humble < 1 and RandomPercent < 10` |
 | brother adopted | +1 | 2% | always |
 | on surviving an assassination attempt | +1 | 10% | always |
 | ending a turn in a settlement | +1 | 1% | `Trait LoyaltyLevel < 6 and DistanceCapital > 160 and not IsFactionLeader and not IsFactionHeir and Trait Bored > 1 and CharacterIsLocal and Trait Humble < 1 and RandomPercent < 10` |
@@ -2508,12 +2598,12 @@ Retinue whose arrival is tied to this trait: [Alexandros of Antioch](/Tarnholm/r
 | on coming of age | +1 | 20% | `FatherTrait Wealthy_Barbarian >= 1` |
 | on coming of age | +1 | 15% | `FatherTrait Aesthetic >= 1` |
 | on coming of age | +1 | 2% | always |
-| ending a turn in a settlement | +1 | 1% | `RemainingMPPercentage = 100 and SettlementBuildingExists >= awesome_temple and Trait Selflessness < 5 and Trait Humble < 1 and RandomPercent < 10` |
-| ending a turn in a settlement | +1 | 3% | `RemainingMPPercentage = 100 and SettlementBuildingExists >= awesome_temple and Trait Selflessness < 5 and Trait Humble < 1 and RandomPercent < 10` |
-| ending a turn in a settlement | +1 | 3% | `RemainingMPPercentage = 100 and SettlementBuildingExists >= city_plumbing and Trait Selflessness < 5 and Trait Humble < 1 and RandomPercent < 10` |
-| ending a turn in a settlement | +1 | 3% | `RemainingMPPercentage = 100 and SettlementBuildingExists >= lyceum and Trait Selflessness < 5 and Trait Humble < 1 and RandomPercent < 10` |
-| ending a turn in a settlement | +1 | 3% | `RemainingMPPercentage = 100 and SettlementBuildingExists >= silk_2 and Trait Selflessness < 5 and Trait Humble < 1 and RandomPercent < 10` |
-| ending a turn in a settlement | +1 | 3% | `RemainingMPPercentage = 100 and SettlementBuildingExists >= silk_2 and Trait Selflessness < 5 and Trait Humble < 1 and RandomPercent < 10` |
+| ending a turn in a settlement | +1 | 1% | `RemainingMPPercentage > 90 and SettlementBuildingExists >= awesome_temple and Trait Selflessness < 5 and Trait Humble < 1 and RandomPercent < 10` |
+| ending a turn in a settlement | +1 | 3% | `RemainingMPPercentage > 90 and SettlementBuildingExists >= awesome_temple and Trait Selflessness < 5 and Trait Humble < 1 and RandomPercent < 10` |
+| ending a turn in a settlement | +1 | 3% | `RemainingMPPercentage > 90 and SettlementBuildingExists >= city_plumbing and Trait Selflessness < 5 and Trait Humble < 1 and RandomPercent < 10` |
+| ending a turn in a settlement | +1 | 3% | `RemainingMPPercentage > 90 and SettlementBuildingExists >= lyceum and Trait Selflessness < 5 and Trait Humble < 1 and RandomPercent < 10` |
+| ending a turn in a settlement | +1 | 3% | `RemainingMPPercentage > 90 and SettlementBuildingExists >= silk_2 and Trait Selflessness < 5 and Trait Humble < 1 and RandomPercent < 10` |
+| ending a turn in a settlement | +1 | 3% | `RemainingMPPercentage > 90 and SettlementBuildingExists >= silk_2 and Trait Selflessness < 5 and Trait Humble < 1 and RandomPercent < 10` |
 | at the end of the character's turn | +1 | 1% | `Trait Aesthetic >= 1` |
 | ending a turn in a settlement | +1 | 1% | `Treasury > 105000 and Trait Austere < 1 and Trait Upright < 2 and Trait Just < 2 and Trait Selflessness < 5 and Attribute Management < 6 and RandomPercent < 10` |
 | ending a turn in a settlement | +1 | 1% | `Treasury > 150000 and Trait Austere < 2 and Trait Upright < 2 and Trait Just < 2 and Trait Selflessness < 5 and Attribute Management < 6 and RandomPercent < 10` |

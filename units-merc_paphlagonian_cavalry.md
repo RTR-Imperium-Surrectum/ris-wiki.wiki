@@ -12,12 +12,12 @@
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 30 | `█·········` 8% |
+| Men per unit | 30 | `█·········` 7% |
 | Attack | 12 | `██████····` 55% |
 | Charge bonus | 22 | `████████··` 77% |
 | Defence | 22 | `██········` 24% |
 | &nbsp;&nbsp;· armour | 2 | `█·········` 13% |
-| &nbsp;&nbsp;· defence skill | 18 | `████······` 38% |
+| &nbsp;&nbsp;· defence skill | 18 | `████······` 39% |
 | &nbsp;&nbsp;· shield | 2 | `███·······` 26% |
 | Morale | 11 | `████······` 40% |
 | Discipline | normal | |

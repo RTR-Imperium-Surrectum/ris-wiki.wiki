@@ -68,10 +68,10 @@ _Wording varies by culture: 8 versions of this description exist in the game fil
 
 </details>
 
-**Recruitment** — unlocks 623 units. Which of them you can actually raise depends on your faction, your government and the region, exactly as the game files state it.
+**Recruitment** — unlocks 627 units. Which of them you can actually raise depends on your faction, your government and the region, exactly as the game files state it.
 
 <details>
-<summary>Show the 623 units</summary>
+<summary>Show the 627 units</summary>
 
 - Achaian Epilektoi
 - Achaian Epilektoi Phalangites
@@ -101,6 +101,7 @@ _Wording varies by culture: 8 versions of this description exist in the game fil
 - Akarnanian Hoplites
 - Akarnanian Slingers
 - Akontistai
+- Alabandian Aspidophoroi
 - Alanic Horse Archers
 - Albanian Cataphracts
 - Allobrogian Infantry
@@ -373,7 +374,9 @@ _Wording varies by culture: 8 versions of this description exist in the game fil
 - Judaean Spearmen
 - Kabylian Lancers
 - Karian Heavy Infantry
+- Karian Hoplites
 - Karian Light Infantry
+- Karian Thureophoroi
 - Kasai Cataphracts
 - Kestros Slingers
 - Kian Archers
@@ -410,6 +413,7 @@ _Wording varies by culture: 8 versions of this description exist in the game fil
 - Legionary Cohort
 - Leukaspides
 - Leves
+- Leves Armaturae
 - Liburnian Marines
 - Liburnian Pirates
 - Liburnian Thureophoroi
@@ -749,10 +753,10 @@ _Wording varies by culture: 6 versions of this description exist in the game fil
 
 </details>
 
-**Recruitment** — unlocks 623 units. Which of them you can actually raise depends on your faction, your government and the region, exactly as the game files state it.
+**Recruitment** — unlocks 627 units. Which of them you can actually raise depends on your faction, your government and the region, exactly as the game files state it.
 
 <details>
-<summary>Show the 623 units</summary>
+<summary>Show the 627 units</summary>
 
 - Achaian Epilektoi
 - Achaian Epilektoi Phalangites
@@ -782,6 +786,7 @@ _Wording varies by culture: 6 versions of this description exist in the game fil
 - Akarnanian Hoplites
 - Akarnanian Slingers
 - Akontistai
+- Alabandian Aspidophoroi
 - Alanic Horse Archers
 - Albanian Cataphracts
 - Allobrogian Infantry
@@ -1054,7 +1059,9 @@ _Wording varies by culture: 6 versions of this description exist in the game fil
 - Judaean Spearmen
 - Kabylian Lancers
 - Karian Heavy Infantry
+- Karian Hoplites
 - Karian Light Infantry
+- Karian Thureophoroi
 - Kasai Cataphracts
 - Kestros Slingers
 - Kian Archers
@@ -1091,6 +1098,7 @@ _Wording varies by culture: 6 versions of this description exist in the game fil
 - Legionary Cohort
 - Leukaspides
 - Leves
+- Leves Armaturae
 - Liburnian Marines
 - Liburnian Pirates
 - Liburnian Thureophoroi
@@ -1429,10 +1437,10 @@ _Wording varies by culture: 5 versions of this description exist in the game fil
 
 </details>
 
-**Recruitment** — unlocks 623 units. Which of them you can actually raise depends on your faction, your government and the region, exactly as the game files state it.
+**Recruitment** — unlocks 627 units. Which of them you can actually raise depends on your faction, your government and the region, exactly as the game files state it.
 
 <details>
-<summary>Show the 623 units</summary>
+<summary>Show the 627 units</summary>
 
 - Achaian Epilektoi (1 experience)
 - Achaian Epilektoi Phalangites (1 experience)
@@ -1462,6 +1470,7 @@ _Wording varies by culture: 5 versions of this description exist in the game fil
 - Akarnanian Hoplites (1 experience)
 - Akarnanian Slingers (1 experience)
 - Akontistai (1 experience)
+- Alabandian Aspidophoroi (1 experience)
 - Alanic Horse Archers (1 experience)
 - Albanian Cataphracts (1 experience)
 - Allobrogian Infantry (1 experience)
@@ -1734,7 +1743,9 @@ _Wording varies by culture: 5 versions of this description exist in the game fil
 - Judaean Spearmen (1 experience)
 - Kabylian Lancers (1 experience)
 - Karian Heavy Infantry (1 experience)
+- Karian Hoplites (1 experience)
 - Karian Light Infantry (1 experience)
+- Karian Thureophoroi (1 experience)
 - Kasai Cataphracts (1 experience)
 - Kestros Slingers (1 experience)
 - Kian Archers (1 experience)
@@ -1771,6 +1782,7 @@ _Wording varies by culture: 5 versions of this description exist in the game fil
 - Legionary Cohort (1 experience)
 - Leukaspides (1 experience)
 - Leves (1 experience)
+- Leves Armaturae (1 experience)
 - Liburnian Marines (1 experience)
 - Liburnian Pirates (1 experience)
 - Liburnian Thureophoroi (1 experience)

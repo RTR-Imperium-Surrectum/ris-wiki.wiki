@@ -141,14 +141,14 @@ The two vocabularies do not line up exactly. **7** regions name this people but 
 
 ## Who follows it
 
-**16** of the 239 factions in descr_sm_factions.txt carry `"default religion": "ionian"`. Between them they hold **525** of the 1,306 settlements the campaign file places.
+**16** of the 239 factions in descr_sm_factions.txt carry `"default religion": "ionian"`. Between them they hold **523** of the 1,306 settlements the campaign file places.
 
 <details>
 <summary>The 16 factions</summary>
 
 | Faction | Culture | Provinces |
 |---|---|---:|
-| [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) | 502 |
+| [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) | 500 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/pentapolis.png" alt="" width="24" height="24" style="vertical-align:middle"> [Pontic Pentapolis](/Tarnholm/ris-wiki/wiki/factions-pentapolis) | [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) | 5 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/athens.png" alt="" width="24" height="24" style="vertical-align:middle"> [Athens](/Tarnholm/ris-wiki/wiki/factions-athens) | [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) | 3 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/emporion.png" alt="" width="24" height="24" style="vertical-align:middle"> [Emporion](/Tarnholm/ris-wiki/wiki/factions-emporion) | [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) | 3 |
@@ -211,7 +211,7 @@ Beyond the tier table, **34** further `religious_belief ionian` lines grant it o
 ## What it gates
 
 _**Nothing.** No building level and no recruitment line in the mod is conditioned on a belief:
-all 272 building level blocks and all 29,752 `recruit` lines were checked against every
+all 272 building level blocks and all 29,797 `recruit` lines were checked against every
 `rel_<belief>_<tier>` token, and **0** levels and **0** recruit lines came back. A belief is a
 number a settlement carries, not a key that opens anything._
 

@@ -89,10 +89,10 @@ _Wording varies by culture: 3 versions of this description exist in the game fil
 
 </details>
 
-**Recruitment** — unlocks 421 units. Which of them you can actually raise depends on your faction, your government and the region, exactly as the game files state it.
+**Recruitment** — unlocks 422 units. Which of them you can actually raise depends on your faction, your government and the region, exactly as the game files state it.
 
 <details>
-<summary>Show the 421 units</summary>
+<summary>Show the 422 units</summary>
 
 - Achaian Hoplites
 - Achaian Peltasts
@@ -324,6 +324,7 @@ _Wording varies by culture: 3 versions of this description exist in the game fil
 - Legionary Cohort
 - Leukaspides
 - Leves
+- Leves Armaturae
 - Liburnian Marines
 - Liburnian Pirates
 - Libyan Chariots

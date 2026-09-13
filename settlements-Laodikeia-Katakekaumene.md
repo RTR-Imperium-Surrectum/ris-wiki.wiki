@@ -4,7 +4,7 @@
 
 The settlement of the region of **[Katakekaumene Lykaonia](/Tarnholm/ris-wiki/wiki/regions-Katakekaumene_Lykaonia)**, held at the campaign start by [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)).
 
-**Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Population:** 1,600 · **Buildings:** 6
+**Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Population:** 1,600 · **Buildings:** 5
 
 ## What is already built
 
@@ -15,23 +15,10 @@ The settlement of the region of **[Katakekaumene Lykaonia](/Tarnholm/ris-wiki/wi
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/e_hellenistic__gov3.png" alt="" width="32"> | [Government (direct rule)](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | [**Direct Rule**](/Tarnholm/ris-wiki/wiki/buildings-governmentc) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/e_hellenistic__region_base.png" alt="" width="32"> | [Region Information](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [**Region Information Scroll**](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__shrine.png" alt="" width="32"> | [Temples](/Tarnholm/ris-wiki/wiki/buildings-temples_standard) | [**Shrine**](/Tarnholm/ris-wiki/wiki/buildings-temples_standard) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/greek__garrison.png" alt="" width="32"> | [Garrison](/Tarnholm/ris-wiki/wiki/buildings-garrison) | [**Local Garrisons**](/Tarnholm/ris-wiki/wiki/buildings-garrison) |
 
 ## What can be recruited here
 
-| | Unit | Raised at | Cost | Upkeep |
-|:-:|---|---|---:|---:|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/psiloi.png" alt="" width="41" height="56"> | [**Akontistai**](/Tarnholm/ris-wiki/wiki/units-psiloi) | [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | 803 | 294 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/greek_archers.png" alt="" width="41" height="56"> | [**Greek Archers**](/Tarnholm/ris-wiki/wiki/units-greek_archers) | [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | 1,081 | 396 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/greek_hoplites.png" alt="" width="41" height="56"> | [**Greek Hoplites**](/Tarnholm/ris-wiki/wiki/units-greek_hoplites) | [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | 1,607 | 588 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/greek_peltasts.png" alt="" width="41" height="56"> | [**Greek Peltasts**](/Tarnholm/ris-wiki/wiki/units-greek_peltasts) | [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | 1,047 | 383 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/greek_slingers.png" alt="" width="41" height="56"> | [**Greek Slingers**](/Tarnholm/ris-wiki/wiki/units-greek_slingers) | [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | 916 | 335 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/phrygian_cavalry.png" alt="" width="41" height="56"> | [**Phrygian Cavalry**](/Tarnholm/ris-wiki/wiki/units-phrygian_cavalry) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 1,580 | 636 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/phrygian_javelinmen.png" alt="" width="41" height="56"> | [**Phrygian Javelinmen**](/Tarnholm/ris-wiki/wiki/units-phrygian_javelinmen) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 816 | 299 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/phrygian_slingers.png" alt="" width="41" height="56"> | [**Phrygian Slingers**](/Tarnholm/ris-wiki/wiki/units-phrygian_slingers) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 917 | 336 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/phrygian_spearmen.png" alt="" width="41" height="56"> | [**Phrygian Spearmen**](/Tarnholm/ris-wiki/wiki/units-phrygian_spearmen) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 1,482 | 542 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/prodromoi.png" alt="" width="41" height="56"> | [**Prodromoi**](/Tarnholm/ris-wiki/wiki/units-prodromoi) | [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | 1,338 | 539 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/thureophoroi.png" alt="" width="41" height="56"> | [**Thureophoroi**](/Tarnholm/ris-wiki/wiki/units-thureophoroi) | [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | 1,716 | 628 |
+_Nothing can be raised here at the campaign start._
 
 **3 more units once the building is up** — greyed out, with what each needs.
 

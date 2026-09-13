@@ -2,7 +2,7 @@
 
 [← all traits](/Tarnholm/ris-wiki/wiki/traits) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-**64** traits whose display name begins with **M**.
+**65** traits whose display name begins with **M**.
 [A](/Tarnholm/ris-wiki/wiki/traits-a) · [B](/Tarnholm/ris-wiki/wiki/traits-b) · [C](/Tarnholm/ris-wiki/wiki/traits-c) · [D](/Tarnholm/ris-wiki/wiki/traits-d) · [E](/Tarnholm/ris-wiki/wiki/traits-e) · [F](/Tarnholm/ris-wiki/wiki/traits-f) · [G](/Tarnholm/ris-wiki/wiki/traits-g) · [H](/Tarnholm/ris-wiki/wiki/traits-h) · [I](/Tarnholm/ris-wiki/wiki/traits-i) · [J](/Tarnholm/ris-wiki/wiki/traits-j) · [K](/Tarnholm/ris-wiki/wiki/traits-k) · [L](/Tarnholm/ris-wiki/wiki/traits-l) · **M** · [N](/Tarnholm/ris-wiki/wiki/traits-n) · [O](/Tarnholm/ris-wiki/wiki/traits-o) · [P](/Tarnholm/ris-wiki/wiki/traits-p) · [Q](/Tarnholm/ris-wiki/wiki/traits-q) · [R](/Tarnholm/ris-wiki/wiki/traits-r) · [S](/Tarnholm/ris-wiki/wiki/traits-s) · [T](/Tarnholm/ris-wiki/wiki/traits-t) · [U](/Tarnholm/ris-wiki/wiki/traits-u) · [V](/Tarnholm/ris-wiki/wiki/traits-v) · [W](/Tarnholm/ris-wiki/wiki/traits-w) · [Y](/Tarnholm/ris-wiki/wiki/traits-y) · [Z](/Tarnholm/ris-wiki/wiki/traits-z)
 
 ### Maduatenoi
@@ -278,7 +278,7 @@ Appears on family members — generals, governors, leaders · at most **15** cha
 
 **Effects:** -1 Influence, +1 Management
 
-> This man’s wife is as beautiful as she is manipulative, but her constant interference in his affairs is starting to raise eyebrows among his peers. Being under her thumb isn’t exactly helping this man reputation, and people are beginning to talk.
+> This man’s wife is as beautiful as she is manipulative, but her constant interference in his affairs is starting to raise concerns among his peers. Being under her thumb isn’t exactly helping this man reputation, and people are beginning to talk.
 
 <details>
 <summary>How it is gained — 9 triggers, on marriage, when offered for adoption, when offered for marriage, lesser general offered for adoption</summary>
@@ -301,7 +301,7 @@ Appears on family members — generals, governors, leaders · at most **15** cha
 
 ### Manvmitor
 
-Appears on family members — generals, governors, leaders · at most **4** characters may hold it.
+Appears on family members — generals, governors, leaders · at most **5** characters may hold it.
 
 **Effects:** -1 Unrest
 
@@ -893,7 +893,7 @@ Appears on family members — generals, governors, leaders · **3** levels · ne
 |---|---:|---|
 | **Mercenary Connections** | 3 | +5 Looting |
 | **Patron of Mercenaries** | 6 | -10 Tax Collection, +15 Looting, -1 Management, +4 Personal Security, +1 Command |
-| **Pawn of the Mercenaries** | 15 | -15 Tax Collection, +30 Looting, +2 Squalor, -2 Management, +5 Personal Security, -1 Command |
+| **Pawn of the Mercenaries** | 15 | -15 Tax Collection, +30 Looting, +3 Squalor, -2 Management, +5 Personal Security, -1 Command |
 
 <details>
 <summary>What the game says at each level</summary>
@@ -924,6 +924,18 @@ Appears on family members — generals, governors, leaders · **3** levels · ne
 | ending a turn in a settlement | loses1 | 20% | `Trait Mercenary_Connections > 0 and Trait Indebted > 1` |
 
 </details>
+
+---
+
+### Merciful Victor
+
+Appears on family members — generals, governors, leaders.
+
+**Effects:** +1 Local Popularity, +1 Influence
+
+> Renowned for his honour and respect towards his enemies, this general often returns captured nobles unharmed and grants honorable terms to vanquished enemies, making his name well spoken among his friends and enemies alike.
+
+_No trigger in the file grants this trait. It comes from the campaign script, from birth, or from inheritance — the trait file itself does not say which._
 
 ---
 
@@ -1338,12 +1350,12 @@ Retinue whose arrival is tied to this trait: [Artist](/Tarnholm/ris-wiki/wiki/an
 |---|---|---:|---|
 | on coming of age | +1 | 25% | `FatherTrait ExpensiveTastes >= 1` |
 | on coming of age | +1 | 2% | always |
-| ending a turn in a settlement | +1 | 1% | `RemainingMPPercentage = 100 and SettlementBuildingExists >= awesome_temple and Trait Selflessness < 5 and Trait Humble < 1 and RandomPercent < 10` |
-| ending a turn in a settlement | +1 | 3% | `RemainingMPPercentage = 100 and SettlementBuildingExists >= awesome_temple and Trait Selflessness < 5 and Trait Humble < 1 and RandomPercent < 10` |
-| ending a turn in a settlement | +1 | 3% | `RemainingMPPercentage = 100 and SettlementBuildingExists >= city_plumbing and Trait Selflessness < 5 and Trait Humble < 1 and RandomPercent < 10` |
-| ending a turn in a settlement | +1 | 3% | `RemainingMPPercentage = 100 and SettlementBuildingExists >= lyceum and Trait Selflessness < 5 and Trait Humble < 1 and RandomPercent < 10` |
-| ending a turn in a settlement | +1 | 3% | `RemainingMPPercentage = 100 and SettlementBuildingExists >= silk_2 and Trait Selflessness < 5 and Trait Humble < 1 and RandomPercent < 10` |
-| ending a turn in a settlement | +1 | 3% | `RemainingMPPercentage = 100 and SettlementBuildingExists >= silk_2 and Trait Selflessness < 5 and Trait Humble < 1 and RandomPercent < 10` |
+| ending a turn in a settlement | +1 | 1% | `RemainingMPPercentage > 90 and SettlementBuildingExists >= awesome_temple and Trait Selflessness < 5 and Trait Humble < 1 and RandomPercent < 10` |
+| ending a turn in a settlement | +1 | 3% | `RemainingMPPercentage > 90 and SettlementBuildingExists >= awesome_temple and Trait Selflessness < 5 and Trait Humble < 1 and RandomPercent < 10` |
+| ending a turn in a settlement | +1 | 3% | `RemainingMPPercentage > 90 and SettlementBuildingExists >= city_plumbing and Trait Selflessness < 5 and Trait Humble < 1 and RandomPercent < 10` |
+| ending a turn in a settlement | +1 | 3% | `RemainingMPPercentage > 90 and SettlementBuildingExists >= lyceum and Trait Selflessness < 5 and Trait Humble < 1 and RandomPercent < 10` |
+| ending a turn in a settlement | +1 | 3% | `RemainingMPPercentage > 90 and SettlementBuildingExists >= silk_2 and Trait Selflessness < 5 and Trait Humble < 1 and RandomPercent < 10` |
+| ending a turn in a settlement | +1 | 3% | `RemainingMPPercentage > 90 and SettlementBuildingExists >= silk_2 and Trait Selflessness < 5 and Trait Humble < 1 and RandomPercent < 10` |
 | ending a turn in a settlement | +1 | 3% | `Trait NaturalIntelligence > 2 and Trait Ignorance < 1 and Trait Insane <= 1 and SettlementBuildingExists = centralized_mint and Trait TurnsAlive < 5 and RandomPercent < 10` |
 | ending a turn in a settlement | +1 | 3% | `Trait NaturalIntelligence > 2 and Trait Ignorance < 1 and Trait Insane <= 1 and SettlementBuildingExists = autonomous_mint and Trait TurnsAlive < 5 and RandomPercent < 10` |
 | brother adopted | +1 | 3% | always |
@@ -1426,7 +1438,7 @@ Appears on family members — generals, governors, leaders · **3** levels · pu
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| ending a turn in a settlement | +1 | 3% | `RemainingMPPercentage = 100 and SettlementBuildingExists >= mines and RandomPercent < 40` |
+| ending a turn in a settlement | +1 | 3% | `RemainingMPPercentage > 90 and SettlementBuildingExists >= mines and RandomPercent < 40` |
 | on coming of age | +1 | 6% | always |
 | ending a turn in a settlement | +1 | 1% | `Trait NaturalIntelligence > 2 and Trait NaturalEnergy > 2 and HasResource gold and Trait GoodMiner < 3` |
 
@@ -1463,17 +1475,14 @@ Appears on family members — generals, governors, leaders · **5** levels.
 </details>
 
 <details>
-<summary>How it is gained — 12 triggers, general devastates tile, character selected (5 remove points)</summary>
+<summary>How it is gained — 9 triggers, general devastates tile, character selected (5 remove points)</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| general devastates tile | +5 | 20% | `Trait Raiding_Gains < 1 and ( Trait GoodRaider > 0 or Trait Despoiler > 0 or Trait GoodRiskyAttacker > 1 or Trait Disciplinarian > 0 or Trait GoodCommander > 1 or Trait Greed > 0 or Trait Brave > 1 or Trait NaturalEnergy…` |
-| general devastates tile | +4 | 20% | `Trait Raiding_Gains < 1 and ( Trait GoodRaider > 0 or Trait Despoiler > 0 or Trait GoodRiskyAttacker > 1 or Trait Disciplinarian > 0 or Trait GoodCommander > 1 or Trait Greed > 0 or Trait Brave > 1 or Trait NaturalEnergy…` |
-| general devastates tile | +1 | 15% | `Trait Raiding_Gains < 1 and not IsBesieging` |
-| general devastates tile | +2 | 15% | `Trait Raiding_Gains < 1 and not IsBesieging` |
-| general devastates tile | +3 | 15% | `Trait Raiding_Gains < 1 and not IsBesieging` |
-| general devastates tile | +4 | 10% | `Trait Raiding_Gains < 1 and not IsBesieging` |
-| general devastates tile | +5 | 5% | `Trait Raiding_Gains < 1 and not IsBesieging` |
+| general devastates tile | +1 | 100% | `Trait Raiding_Gains < 1 and ( Trait GoodRaider > 1 or Trait Despoiler > 1 or Trait Genocide > 1 or Trait Pirate > 1 or Trait GoodRiskyAttacker > 1 or Trait Disciplinarian > 1 or Trait GoodCommander > 1 or Trait Greed > 1…` |
+| general devastates tile | +1 | 50% | `Trait Raiding_Gains < 1 and ( Trait GoodRaider > 1 or Trait Despoiler > 1 or Trait Genocide > 1 or Trait Pirate > 1 or Trait GoodRiskyAttacker > 1 or Trait Disciplinarian > 1 or Trait GoodCommander > 1 or Trait Greed > 1…` |
+| general devastates tile | +2 | 50% | `Trait Raiding_Gains < 1 and ( Trait GoodRaider > 1 or Trait Despoiler > 1 or Trait Genocide > 1 or Trait Pirate > 1 or Trait GoodRiskyAttacker > 1 or Trait Disciplinarian > 1 or Trait GoodCommander > 1 or Trait Greed > 1…` |
+| general devastates tile | +1 | 50% | `Trait Raiding_Gains < 1 and ( Trait GoodRaider > 1 or Trait Despoiler > 1 or Trait Genocide > 1 or Trait Pirate > 1 or Trait GoodRiskyAttacker > 1 or Trait Disciplinarian > 1 or Trait GoodCommander > 1 or Trait Greed > 1…` |
 | character selected | loses1 | 100% | `Trait Raiding_Gains = 1` |
 | character selected | loses2 | 100% | `Trait Raiding_Gains = 2` |
 | character selected | loses3 | 100% | `Trait Raiding_Gains = 3` |
@@ -1715,9 +1724,9 @@ Appears on family members — generals, governors, leaders · **4** levels · pu
 | on coming of age | +3 | 50% | `FatherTrait Drink >= 1 and FatherTrait Drink <= 2` |
 | on coming of age | +9 | 55% | `FatherTrait Drink >= 3 and FatherTrait Drink <= 4` |
 | on coming of age | +18 | 90% | `FatherTrait Drink >= 5 and FatherTrait Drink <= 6` |
-| ending a turn in a settlement | +1 | 5% | `RemainingMPPercentage = 100 and SettlementBuildingExists >= magistrate_court and Trait Selflessness < 3 and Trait Temperament < 3` |
-| ending a turn in a settlement | +1 | 5% | `RemainingMPPercentage = 100 and SettlementBuildingExists >= magistrate_court and Trait Selflessness < 5 and Trait Temperament > 3` |
-| ending a turn in a settlement | +1 | 5% | `RemainingMPPercentage = 100 and SettlementBuildingExists >= magistrate_court and Trait Selflessness > 4 and Trait Temperament > 3` |
+| ending a turn in a settlement | +1 | 5% | `RemainingMPPercentage > 90 and SettlementBuildingExists >= magistrate_court and Trait Selflessness < 3 and Trait Temperament < 3` |
+| ending a turn in a settlement | +1 | 5% | `RemainingMPPercentage > 90 and SettlementBuildingExists >= magistrate_court and Trait Selflessness < 5 and Trait Temperament > 3` |
+| ending a turn in a settlement | +1 | 5% | `RemainingMPPercentage > 90 and SettlementBuildingExists >= magistrate_court and Trait Selflessness > 4 and Trait Temperament > 3` |
 | on coming of age | +1 | 5% | `FatherTrait Upright >= 1` |
 | on marriage | +1 | 80% | `Trait Drink >= 2` |
 | on marriage | +2 | 60% | `Trait Drink >= 3` |

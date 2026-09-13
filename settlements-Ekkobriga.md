@@ -4,7 +4,7 @@
 
 The settlement of the region of **[Trokmia](/Tarnholm/ris-wiki/wiki/regions-Trokmia)**, held at the campaign start by [Galatians](/Tarnholm/ris-wiki/wiki/factions-galatians) ([Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)).
 
-**Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Population:** 2,500 · **Buildings:** 4
+**Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Population:** 2,500 · **Buildings:** 5
 
 ## What is already built
 
@@ -14,20 +14,20 @@ The settlement of the region of **[Trokmia](/Tarnholm/ris-wiki/wiki/regions-Trok
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/barbarian__gov4.png" alt="" width="32"> | [Government (homeland)](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | [**Homeland**](/Tarnholm/ris-wiki/wiki/buildings-governmentd) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/barbarian__slope_herding.png" alt="" width="32"> | [Highland Pastoralism (husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism) | [**Slope Pasturing (Husbandry)**](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/barbarian__region_base.png" alt="" width="32"> | [Region Information](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [**Region Information Scroll**](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/barbarian__mic_1.png" alt="" width="32"> | [Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) | [**Training Grounds**](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) |
 
 ## What can be recruited here
 
-_Nothing can be raised here at the campaign start._
-
-**3 more units are raised here once something changes** — greyed out below, grouped by what each is waiting on.
-
-**Waiting on a condition whose bracketing the mod does not state** — 3 units
-
-| | Unit | Once you have | Cost | Upkeep |
+| | Unit | Raised at | Cost | Upkeep |
 |:-:|---|---|---:|---:|
-| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/gallic_light_cavalry.png" alt="" width="41" height="56"> | [**Celtic Light Cavalry**](/Tarnholm/ris-wiki/wiki/units-gallic_light_cavalry) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 1,568 | 631 |
-| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/bellovacian_infantry.png" alt="" width="41" height="56"> | [**Celtic Spearmen**](/Tarnholm/ris-wiki/wiki/units-bellovacian_infantry) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 1,554 | 569 |
-| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/scordiscian_infantry.png" alt="" width="41" height="56"> | [**Celtic Swordsmen**](/Tarnholm/ris-wiki/wiki/units-scordiscian_infantry) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 1,588 | 581 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/gallic_light_cavalry.png" alt="" width="41" height="56"> | [**Celtic Light Cavalry**](/Tarnholm/ris-wiki/wiki/units-gallic_light_cavalry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd), [Training Grounds](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) | 1,568 | 631 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/bellovacian_infantry.png" alt="" width="41" height="56"> | [**Celtic Spearmen**](/Tarnholm/ris-wiki/wiki/units-bellovacian_infantry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd), [Training Grounds](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) | 1,554 | 569 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/scordiscian_infantry.png" alt="" width="41" height="56"> | [**Celtic Swordsmen**](/Tarnholm/ris-wiki/wiki/units-scordiscian_infantry) | [Training Grounds](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) | 1,588 | 581 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/galatian_archers.png" alt="" width="41" height="56"> | [**Galatian Archers**](/Tarnholm/ris-wiki/wiki/units-galatian_archers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,095 | 401 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/galatian_skirmishers.png" alt="" width="41" height="56"> | [**Galatian Skirmishers**](/Tarnholm/ris-wiki/wiki/units-galatian_skirmishers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 820 | 300 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/galatian_slingers.png" alt="" width="41" height="56"> | [**Galatian Slingers**](/Tarnholm/ris-wiki/wiki/units-galatian_slingers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 916 | 335 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/galatian_swordsmen.png" alt="" width="41" height="56"> | [**Galatian Swordsmen**](/Tarnholm/ris-wiki/wiki/units-galatian_swordsmen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,533 | 561 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/galatian_warbands.png" alt="" width="41" height="56"> | [**Galatian Warband**](/Tarnholm/ris-wiki/wiki/units-galatian_warbands) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,491 | 546 |
 
 **3 more units once the building is up** — greyed out, with what each needs.
 

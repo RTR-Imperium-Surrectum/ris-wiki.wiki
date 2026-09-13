@@ -10,18 +10,18 @@
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 30 | `█·········` 8% |
+| Men per unit | 30 | `█·········` 7% |
 | Attack | 10 | `███·······` 28% |
 | Charge bonus | 26 | `████████··` 84% |
-| Defence | 29 | `████······` 41% |
-| &nbsp;&nbsp;· armour | 13 | `████████··` 77% |
+| Defence | 30 | `████······` 44% |
+| &nbsp;&nbsp;· armour | 14 | `████████··` 80% |
 | &nbsp;&nbsp;· defence skill | 16 | `███·······` 28% |
 | &nbsp;&nbsp;· shield | 0 | `█·········` 0% |
 | Morale | 10 | `███·······` 30% |
 | Discipline | normal | |
 | Training | highly_trained | |
-| Recruitment cost | 1,738 dn | `████······` 35% |
-| Upkeep per turn | 700 dn | `███████···` 67% |
+| Recruitment cost | 1,748 dn | `████······` 36% |
+| Upkeep per turn | 704 dn | `███████···` 68% |
 | Turns to recruit | 2 |  |
 
 ### Weapons
@@ -41,8 +41,8 @@
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 29 | — |
-| Armour | 13 | — |
+| Total | 30 | — |
+| Armour | 14 | — |
 | Defence skill | 16 | — |
 | Shield | 0 | — |
 | Material | metal | — |
@@ -53,7 +53,7 @@
 |---|---|
 | Hit points | 1 · mount 7 |
 | Mount | heavy horse |
-| Ground: scrub / sand / forest / snow | -2 / -1 / -7 / -1 |
+| Ground: scrub / sand / forest / snow | -4 / -1 / -8 / -1 |
 | Heat penalty | 4 |
 | Charge distance | 40 |
 | Fire delay | 0 |

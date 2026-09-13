@@ -28,7 +28,7 @@ always agree, and both are shown.
 ## What a belief does, and what it does not
 
 - **It is a number, not a key.** No building level and no recruitment line in the mod is
-  conditioned on a belief. All 272 building level blocks and all 29,752 `recruit` lines were
+  conditioned on a belief. All 272 building level blocks and all 29,797 `recruit` lines were
   checked against every `rel_<belief>_<tier>` token: **0** levels and **0** recruit lines
   came back. Nothing is unlocked by what a province believes.
 - **No belief creates unrest against another.** All 53 declare a heretic multiplier of

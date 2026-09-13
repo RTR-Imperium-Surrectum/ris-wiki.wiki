@@ -132,7 +132,7 @@ All 8 of the ladders in descr_sm_settlements.txt include it.
 
 ### Units first raisable here — 0
 
-_No unit first becomes raisable at this size. All 29,752 recruit lines in the mod were resolved to the 744 distinct units they name, and each unit's minimum size taken from the smallest level that can raise it. 740 of them are raisable at this size, every one of them from lower down the ladder._
+_No unit first becomes raisable at this size. All 29,797 recruit lines in the mod were resolved to the 749 distinct units they name, and each unit's minimum size taken from the smallest level that can raise it. 745 of them are raisable at this size, every one of them from lower down the ladder._
 
 ### What it blocks — none
 
@@ -172,7 +172,7 @@ file mention a settlement size at all._
 | [Indians](/Tarnholm/ris-wiki/wiki/factions-indians) | indian | 3 |
 | [Minaeans](/Tarnholm/ris-wiki/wiki/factions-minaeans) | arab | 3 |
 | [Pontic Pentapolis](/Tarnholm/ris-wiki/wiki/factions-pentapolis) | greek | 3 |
-| [Seleucid Rebels](/Tarnholm/ris-wiki/wiki/factions-non-playable) | e_hellenistic | 3 |
+| [Seleucid Dynasts](/Tarnholm/ris-wiki/wiki/factions-non-playable) | e_hellenistic | 3 |
 | [Vindelici](/Tarnholm/ris-wiki/wiki/factions-vindelici) | barbarian | 3 |
 | [Anartes](/Tarnholm/ris-wiki/wiki/factions-anartes) | barbarian | 2 |
 | [Aorsi](/Tarnholm/ris-wiki/wiki/factions-aorsi) | scythian | 2 |
@@ -378,7 +378,7 @@ file mention a settlement size at all._
 | [Ankon](/Tarnholm/ris-wiki/wiki/settlements-Ankon) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 3,800 | 7 |
 | [Ansamenium](/Tarnholm/ris-wiki/wiki/settlements-Ansamenium) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 2,300 | 7 |
 | [Antiocheia-Skythia](/Tarnholm/ris-wiki/wiki/settlements-Antiocheia-Skythia) | [Bactria](/Tarnholm/ris-wiki/wiki/factions-bactria) | 2,800 | 13 |
-| [Aornos-Baktria](/Tarnholm/ris-wiki/wiki/settlements-Aornos-Baktria) | [Bactria](/Tarnholm/ris-wiki/wiki/factions-bactria) | 1,600 | 11 |
+| [Aornos-Baktria](/Tarnholm/ris-wiki/wiki/settlements-Aornos-Baktria) | [Bactria](/Tarnholm/ris-wiki/wiki/factions-bactria) | 1,600 | 10 |
 | [Aorson Taphai](/Tarnholm/ris-wiki/wiki/settlements-Aorson_Taphai) | [Aorsi](/Tarnholm/ris-wiki/wiki/factions-aorsi) | 2,800 | 11 |
 | [Apameia-Kelainai](/Tarnholm/ris-wiki/wiki/settlements-Apameia-Kelainai) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 5,000 | 12 |
 | [Apameia-Rhagiane](/Tarnholm/ris-wiki/wiki/settlements-Apameia-Rhagiane) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 2,800 | 11 |
@@ -563,7 +563,7 @@ file mention a settlement size at all._
 | [Isarcium-Brixenetium](/Tarnholm/ris-wiki/wiki/settlements-Isarcium-Brixenetium) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 2,500 | 5 |
 | [Issa](/Tarnholm/ris-wiki/wiki/settlements-Issa) ★ | [Issa](/Tarnholm/ris-wiki/wiki/factions-issa) | 3,100 | 11 |
 | [Issedonon Taphai](/Tarnholm/ris-wiki/wiki/settlements-Issedonon_Taphai) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 3,000 | 8 |
-| [Issos](/Tarnholm/ris-wiki/wiki/settlements-Issos) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 2,100 | 12 |
+| [Issos](/Tarnholm/ris-wiki/wiki/settlements-Issos) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 2,100 | 11 |
 | [Istrie](/Tarnholm/ris-wiki/wiki/settlements-Istrie) ★ | [Histria](/Tarnholm/ris-wiki/wiki/factions-histria) | 3,900 | 11 |
 | [Itanos](/Tarnholm/ris-wiki/wiki/settlements-Itanos) | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) | 3,200 | 10 |
 | [Ivernis](/Tarnholm/ris-wiki/wiki/settlements-Ivernis) ★ | [Iverni](/Tarnholm/ris-wiki/wiki/factions-iverni) | 1,900 | 9 |
@@ -583,7 +583,7 @@ file mention a settlement size at all._
 | [Kibyra](/Tarnholm/ris-wiki/wiki/settlements-Kibyra) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 2,800 | 8 |
 | [Kios](/Tarnholm/ris-wiki/wiki/settlements-Kios) ★ | [Cius](/Tarnholm/ris-wiki/wiki/factions-cius) | 3,600 | 11 |
 | [Kition](/Tarnholm/ris-wiki/wiki/settlements-Kition) | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) | 2,500 | 12 |
-| [Klazomenai](/Tarnholm/ris-wiki/wiki/settlements-Klazomenai) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 3,500 | 11 |
+| [Klazomenai](/Tarnholm/ris-wiki/wiki/settlements-Klazomenai) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 3,500 | 10 |
 | [Knidos](/Tarnholm/ris-wiki/wiki/settlements-Knidos) | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) | 2,500 | 13 |
 | [Knosos](/Tarnholm/ris-wiki/wiki/settlements-Knosos) ★ | [Knossos](/Tarnholm/ris-wiki/wiki/factions-knossos) | 4,700 | 12 |
 | [Komana-Kappadokia](/Tarnholm/ris-wiki/wiki/settlements-Komana-Kappadokia) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 2,800 | 9 |
@@ -595,9 +595,9 @@ file mention a settlement size at all._
 | [Kushi](/Tarnholm/ris-wiki/wiki/settlements-Kushi) ★ | [Kucha](/Tarnholm/ris-wiki/wiki/factions-kucha) | 3,800 | 11 |
 | [Kydonia](/Tarnholm/ris-wiki/wiki/settlements-Kydonia) ★ | [Kydonia](/Tarnholm/ris-wiki/wiki/factions-kydonia) | 3,900 | 11 |
 | [Kyme](/Tarnholm/ris-wiki/wiki/settlements-Kyme) | [Pergamon](/Tarnholm/ris-wiki/wiki/factions-pergamon) | 2,700 | 11 |
-| [Kypsela](/Tarnholm/ris-wiki/wiki/settlements-Kypsela) ★ | [Seleucid Rebels](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 2,200 | 11 |
+| [Kypsela](/Tarnholm/ris-wiki/wiki/settlements-Kypsela) ★ | [Seleucid Dynasts](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 2,200 | 11 |
 | [Kyropolis](/Tarnholm/ris-wiki/wiki/settlements-Kyropolis) | [Bactria](/Tarnholm/ris-wiki/wiki/factions-bactria) | 2,000 | 8 |
-| [Kyrrhos](/Tarnholm/ris-wiki/wiki/settlements-Kyrrhos) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 3,400 | 13 |
+| [Kyrrhos](/Tarnholm/ris-wiki/wiki/settlements-Kyrrhos) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 3,400 | 12 |
 | [Lamia](/Tarnholm/ris-wiki/wiki/settlements-Lamia) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 3,100 | 8 |
 | [Lancia](/Tarnholm/ris-wiki/wiki/settlements-Lancia) ★ | [Astures](/Tarnholm/ris-wiki/wiki/factions-astures) | 2,300 | 11 |
 | [Leinon](/Tarnholm/ris-wiki/wiki/settlements-Leinon) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 2,400 | 8 |
@@ -618,14 +618,14 @@ file mention a settlement size at all._
 | [Lyktos](/Tarnholm/ris-wiki/wiki/settlements-Lyktos) ★ | [Lyttos](/Tarnholm/ris-wiki/wiki/factions-lyttos) | 3,600 | 11 |
 | [Magnesia-Maiandros](/Tarnholm/ris-wiki/wiki/settlements-Magnesia-Maiandros) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 2,600 | 12 |
 | [Magnesia-Sipylos](/Tarnholm/ris-wiki/wiki/settlements-Magnesia-Sipylos) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 1,700 | 11 |
-| [Makoua](/Tarnholm/ris-wiki/wiki/settlements-Makoua) | [Kush](/Tarnholm/ris-wiki/wiki/factions-kush) | 2,000 | 10 |
+| [Makoua](/Tarnholm/ris-wiki/wiki/settlements-Makoua) | [Kush](/Tarnholm/ris-wiki/wiki/factions-kush) | 2,000 | 9 |
 | [Malaca](/Tarnholm/ris-wiki/wiki/settlements-Malaca) | [Carthage](/Tarnholm/ris-wiki/wiki/factions-carthage) | 4,700 | 12 |
 | [Maleventum](/Tarnholm/ris-wiki/wiki/settlements-Maleventum) | [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii) | 2,600 | 12 |
-| [Mallos](/Tarnholm/ris-wiki/wiki/settlements-Mallos) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 3,300 | 12 |
+| [Mallos](/Tarnholm/ris-wiki/wiki/settlements-Mallos) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 3,300 | 11 |
 | [Mantineia](/Tarnholm/ris-wiki/wiki/settlements-Mantineia) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 3,200 | 6 |
 | [Marionis](/Tarnholm/ris-wiki/wiki/settlements-Marionis) ★ | [Langobardi](/Tarnholm/ris-wiki/wiki/factions-langobardi) | 2,300 | 11 |
-| [Maroneia](/Tarnholm/ris-wiki/wiki/settlements-Maroneia) | [Seleucid Rebels](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 3,000 | 12 |
-| [Marouka](/Tarnholm/ris-wiki/wiki/settlements-Marouka) | [Bactria](/Tarnholm/ris-wiki/wiki/factions-bactria) | 2,100 | 9 |
+| [Maroneia](/Tarnholm/ris-wiki/wiki/settlements-Maroneia) | [Seleucid Dynasts](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 3,000 | 12 |
+| [Marouka](/Tarnholm/ris-wiki/wiki/settlements-Marouka) | [Bactria](/Tarnholm/ris-wiki/wiki/factions-bactria) | 2,100 | 8 |
 | [Massageton Taphai](/Tarnholm/ris-wiki/wiki/settlements-Massageton_Taphai) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 4,200 | 7 |
 | [Mazaka](/Tarnholm/ris-wiki/wiki/settlements-Mazaka) ★ | [Cappadocia](/Tarnholm/ris-wiki/wiki/factions-cappadocia) | 4,200 | 12 |
 | [Megara](/Tarnholm/ris-wiki/wiki/settlements-Megara) | [Antigonid Kingdom](/Tarnholm/ris-wiki/wiki/factions-antigonid) | 2,500 | 11 |
@@ -652,14 +652,14 @@ file mention a settlement size at all._
 | [Naskos](/Tarnholm/ris-wiki/wiki/settlements-Naskos) | [Minaeans](/Tarnholm/ris-wiki/wiki/factions-minaeans) | 2,300 | 9 |
 | [Naukratis](/Tarnholm/ris-wiki/wiki/settlements-Naukratis) | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) | 3,800 | 15 |
 | [Naupaktos](/Tarnholm/ris-wiki/wiki/settlements-Naupaktos) | [Aetolian League](/Tarnholm/ris-wiki/wiki/factions-aetolia) | 3,700 | 11 |
-| [Nautaka](/Tarnholm/ris-wiki/wiki/settlements-Nautaka) | [Bactria](/Tarnholm/ris-wiki/wiki/factions-bactria) | 1,600 | 10 |
+| [Nautaka](/Tarnholm/ris-wiki/wiki/settlements-Nautaka) | [Bactria](/Tarnholm/ris-wiki/wiki/factions-bactria) | 1,600 | 9 |
 | [Naxos](/Tarnholm/ris-wiki/wiki/settlements-Naxos) | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) | 2,500 | 12 |
 | [Neapolis](/Tarnholm/ris-wiki/wiki/settlements-Neapolis) | [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii) | 4,000 | 13 |
 | [Nervium](/Tarnholm/ris-wiki/wiki/settlements-Nervium) ★ | [Nervii](/Tarnholm/ris-wiki/wiki/factions-nervii) | 3,500 | 10 |
 | [Nesactium](/Tarnholm/ris-wiki/wiki/settlements-Nesactium) ★ | [Histri](/Tarnholm/ris-wiki/wiki/factions-histri) | 2,600 | 11 |
 | [Nigira Metropolis](/Tarnholm/ris-wiki/wiki/settlements-Nigira_Metropolis) ★ | [Timbuktu](/Tarnholm/ris-wiki/wiki/factions-timbuktu) | 4,300 | 9 |
 | [Nikaia](/Tarnholm/ris-wiki/wiki/settlements-Nikaia) ★ | [Bithynia](/Tarnholm/ris-wiki/wiki/factions-bithynia) | 4,000 | 11 |
-| [Ninos](/Tarnholm/ris-wiki/wiki/settlements-Ninos) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 1,600 | 12 |
+| [Ninos](/Tarnholm/ris-wiki/wiki/settlements-Ninos) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 1,600 | 11 |
 | [Nippur](/Tarnholm/ris-wiki/wiki/settlements-Nippur) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 3,000 | 13 |
 | [Noreia](/Tarnholm/ris-wiki/wiki/settlements-Noreia) ★ | [Norici](/Tarnholm/ris-wiki/wiki/factions-norici) | 3,400 | 12 |
 | [Numantia](/Tarnholm/ris-wiki/wiki/settlements-Numantia) ★ | [Arevaci](/Tarnholm/ris-wiki/wiki/factions-arevaci) | 4,900 | 12 |
@@ -677,8 +677,8 @@ file mention a settlement size at all._
 | [Oppidum Treverorum](/Tarnholm/ris-wiki/wiki/settlements-Oppidum_Treverorum) | [Treveri](/Tarnholm/ris-wiki/wiki/factions-treveri) | 3,200 | 10 |
 | [Orchomenos](/Tarnholm/ris-wiki/wiki/settlements-Orchomenos) ★ | [Boeotians](/Tarnholm/ris-wiki/wiki/factions-boeotia) | 3,800 | 13 |
 | [Oscela](/Tarnholm/ris-wiki/wiki/settlements-Oscela) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 3,100 | 6 |
-| [Ouskoudama](/Tarnholm/ris-wiki/wiki/settlements-Ouskoudama) | [Seleucid Rebels](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 2,400 | 12 |
-| [Oxeiana](/Tarnholm/ris-wiki/wiki/settlements-Oxeiana) | [Bactria](/Tarnholm/ris-wiki/wiki/factions-bactria) | 1,600 | 12 |
+| [Ouskoudama](/Tarnholm/ris-wiki/wiki/settlements-Ouskoudama) | [Seleucid Dynasts](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 2,400 | 12 |
+| [Oxeiana](/Tarnholm/ris-wiki/wiki/settlements-Oxeiana) | [Bactria](/Tarnholm/ris-wiki/wiki/factions-bactria) | 1,600 | 11 |
 | [Oxthracae](/Tarnholm/ris-wiki/wiki/settlements-Oxthracae) ★ | [Lusitanians](/Tarnholm/ris-wiki/wiki/factions-lusitani) | 5,000 | 11 |
 | [Paestum](/Tarnholm/ris-wiki/wiki/settlements-Paestum) | [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii) | 3,400 | 14 |
 | [Pallantia](/Tarnholm/ris-wiki/wiki/settlements-Pallantia) ★ | [Vaccaei](/Tarnholm/ris-wiki/wiki/factions-vaccaei) | 4,300 | 11 |
@@ -761,7 +761,7 @@ file mention a settlement size at all._
 | [Singidounon](/Tarnholm/ris-wiki/wiki/settlements-Singidounon) ★ | [Scordisci](/Tarnholm/ris-wiki/wiki/factions-scordisci) | 2,500 | 12 |
 | [Singone](/Tarnholm/ris-wiki/wiki/settlements-Singone) | [Boii](/Tarnholm/ris-wiki/wiki/factions-boii) | 2,500 | 9 |
 | [Sisapo](/Tarnholm/ris-wiki/wiki/settlements-Sisapo) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 2,600 | 8 |
-| [Skepsis](/Tarnholm/ris-wiki/wiki/settlements-Skepsis) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 2,000 | 10 |
+| [Skepsis](/Tarnholm/ris-wiki/wiki/settlements-Skepsis) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 2,000 | 9 |
 | [Skodra](/Tarnholm/ris-wiki/wiki/settlements-Skodra) ★ | [Labeatae](/Tarnholm/ris-wiki/wiki/factions-labeatae) | 3,800 | 11 |
 | [Skythopolis](/Tarnholm/ris-wiki/wiki/settlements-Skythopolis) ★ | [Royal Scythians](/Tarnholm/ris-wiki/wiki/factions-royal_scythians) | 3,900 | 11 |
 | [Soloi-Kilikia](/Tarnholm/ris-wiki/wiki/settlements-Soloi-Kilikia) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 2,400 | 13 |
@@ -790,7 +790,7 @@ file mention a settlement size at all._
 | [Teuriscium](/Tarnholm/ris-wiki/wiki/settlements-Teuriscium) ★ | [Teurisci](/Tarnholm/ris-wiki/wiki/factions-teurisci) | 2,100 | 11 |
 | [Teurnia](/Tarnholm/ris-wiki/wiki/settlements-Teurnia) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 3,100 | 7 |
 | [Thasos](/Tarnholm/ris-wiki/wiki/settlements-Thasos) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 2,500 | 8 |
-| [Thelme](/Tarnholm/ris-wiki/wiki/settlements-Thelme) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 1,900 | 11 |
+| [Thelme](/Tarnholm/ris-wiki/wiki/settlements-Thelme) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 1,900 | 10 |
 | [Theodosia](/Tarnholm/ris-wiki/wiki/settlements-Theodosia) | [Bosporans](/Tarnholm/ris-wiki/wiki/factions-bosporan) | 3,300 | 13 |
 | [Thera](/Tarnholm/ris-wiki/wiki/settlements-Thera) | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) | 2,200 | 11 |
 | [Thermon](/Tarnholm/ris-wiki/wiki/settlements-Thermon) ★ | [Aetolian League](/Tarnholm/ris-wiki/wiki/factions-aetolia) | 2,500 | 11 |

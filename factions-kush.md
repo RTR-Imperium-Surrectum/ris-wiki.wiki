@@ -10,7 +10,7 @@
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/kush.png" alt="Kush" width="120" height="120" style="vertical-align:middle">
 
-**[Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/ethiopian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Ethiopian](/Tarnholm/ris-wiki/wiki/religions-ethiopian) · **8** settlements · capital **Meroe** · **21,300** people · **4** characters · **11** faction units · **435** regional
+**[Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/ethiopian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Ethiopian](/Tarnholm/ris-wiki/wiki/religions-ethiopian) · **8** settlements · capital **Meroe** · **21,300** people · **4** characters · **11** faction units · **438** regional
 
 </div>
 
@@ -37,7 +37,7 @@ Kush begins with **8 settlements** and **21,300** people.
 | [Sekande](/Tarnholm/ris-wiki/wiki/settlements-Sekande) | [Sirtibis](/Tarnholm/ris-wiki/wiki/regions-Sirtibis) | town | 1,600 | 5 buildings |
 | [Mikra Primis](/Tarnholm/ris-wiki/wiki/settlements-Mikra_Primis) | [Pedeme](/Tarnholm/ris-wiki/wiki/regions-Pedeme) | large town | 2,100 | 9 buildings |
 | [Attena](/Tarnholm/ris-wiki/wiki/settlements-Attena) | [Euonymitaia](/Tarnholm/ris-wiki/wiki/regions-Euonymitaia) | town | 1,800 | 5 buildings |
-| [Makoua](/Tarnholm/ris-wiki/wiki/settlements-Makoua) | [Notia Euonymitaia](/Tarnholm/ris-wiki/wiki/regions-Notia_Euonymitaia) | large town | 2,000 | 10 buildings |
+| [Makoua](/Tarnholm/ris-wiki/wiki/settlements-Makoua) | [Notia Euonymitaia](/Tarnholm/ris-wiki/wiki/regions-Notia_Euonymitaia) | large town | 2,000 | 9 buildings |
 | [Araba](/Tarnholm/ris-wiki/wiki/settlements-Araba) | [Aborepi](/Tarnholm/ris-wiki/wiki/regions-Aborepi) | town | 2,000 | 5 buildings |
 | [Kandragori](/Tarnholm/ris-wiki/wiki/settlements-Kandragori) | [Notia Meroitis](/Tarnholm/ris-wiki/wiki/regions-Notia_Meroitis) | large town | 2,800 | 12 buildings |
 
@@ -50,15 +50,15 @@ Kush begins with **8 settlements** and **21,300** people.
 
 **[Sekande](/Tarnholm/ris-wiki/wiki/settlements-Sekande), in [Sirtibis](/Tarnholm/ris-wiki/wiki/regions-Sirtibis)** — [Small Colony](/Tarnholm/ris-wiki/wiki/buildings-colony), [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market)
 
-**[Mikra Primis](/Tarnholm/ris-wiki/wiki/settlements-Mikra_Primis), in [Pedeme](/Tarnholm/ris-wiki/wiki/regions-Pedeme)** — [Large Colony](/Tarnholm/ris-wiki/wiki/buildings-colony), [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Training Grounds](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Nomad Communal Herding (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-nomadic_pastoralism), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Mikra Primis](/Tarnholm/ris-wiki/wiki/settlements-Mikra_Primis), in [Pedeme](/Tarnholm/ris-wiki/wiki/regions-Pedeme)** — [Large Colony](/Tarnholm/ris-wiki/wiki/buildings-colony), [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), [Local Garrisons](/Tarnholm/ris-wiki/wiki/buildings-garrison), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Nomad Communal Herding (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-nomadic_pastoralism), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
 
 **[Attena](/Tarnholm/ris-wiki/wiki/settlements-Attena), in [Euonymitaia](/Tarnholm/ris-wiki/wiki/regions-Euonymitaia)** — [Small Colony](/Tarnholm/ris-wiki/wiki/buildings-colony), [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market)
 
-**[Makoua](/Tarnholm/ris-wiki/wiki/settlements-Makoua), in [Notia Euonymitaia](/Tarnholm/ris-wiki/wiki/regions-Notia_Euonymitaia)** — [Large Colony](/Tarnholm/ris-wiki/wiki/buildings-colony), [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Irrigation Ditches (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Training Grounds](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Makoua](/Tarnholm/ris-wiki/wiki/settlements-Makoua), in [Notia Euonymitaia](/Tarnholm/ris-wiki/wiki/regions-Notia_Euonymitaia)** — [Large Colony](/Tarnholm/ris-wiki/wiki/buildings-colony), [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Irrigation Ditches (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
 
 **[Araba](/Tarnholm/ris-wiki/wiki/settlements-Araba), in [Aborepi](/Tarnholm/ris-wiki/wiki/regions-Aborepi)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Irrigation Ditches (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market)
 
-**[Kandragori](/Tarnholm/ris-wiki/wiki/settlements-Kandragori), in [Notia Meroitis](/Tarnholm/ris-wiki/wiki/regions-Notia_Meroitis)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Irrigation Ditches (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Training Grounds](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Herb gatherer (Urban)](/Tarnholm/ris-wiki/wiki/buildings-perfumes_industry), [Horse Trainer (Rural)](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer)
+**[Kandragori](/Tarnholm/ris-wiki/wiki/settlements-Kandragori), in [Notia Meroitis](/Tarnholm/ris-wiki/wiki/regions-Notia_Meroitis)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Irrigation Ditches (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Local Garrisons](/Tarnholm/ris-wiki/wiki/buildings-garrison), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Herb gatherer (Urban)](/Tarnholm/ris-wiki/wiki/buildings-perfumes_industry), [Horse Trainer (Rural)](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer)
 
 </details>
 
@@ -74,13 +74,13 @@ Kush begins with **8 settlements** and **21,300** people.
 
 ## Units you can recruit
 
-446 unit types are available to Kush: 11 faction units and 435 regional. The requirement column is what the mod states for the easiest route to that unit.
+449 unit types are available to Kush: 11 faction units and 438 regional. The requirement column is what the mod states for the easiest route to that unit.
 
 ### Faction units
 
 | Unit | Requires |
 |---|---|
-| [Ballistas](/Tarnholm/ris-wiki/wiki/units-ballistas) | Government Building · not [Small School (Civic)](/Tarnholm/ris-wiki/wiki/buildings-academic) |
+| [Ballistas](/Tarnholm/ris-wiki/wiki/units-ballistas) | Government Building · not [Academies](/Tarnholm/ris-wiki/wiki/buildings-academic) |
 | [Kushite Axemen](/Tarnholm/ris-wiki/wiki/units-kushite_axemen) | Garrison Building or Tier 1 Military Industrial Complex |
 | [Kushite General's Bodyguard](/Tarnholm/ris-wiki/wiki/units-kushite_general) | Tier 2 Military Industrial Complex |
 | [Kushite Guard Infantry](/Tarnholm/ris-wiki/wiki/units-kushite_guard_infantry) | Tier 2 Military Industrial Complex |
@@ -89,13 +89,13 @@ Kush begins with **8 settlements** and **21,300** people.
 | [Kushite Javelinmen](/Tarnholm/ris-wiki/wiki/units-kushite_javelinmen) | Garrison Building or Tier 1 Military Industrial Complex |
 | [Kushite Light Cavalry](/Tarnholm/ris-wiki/wiki/units-kushite_light_cavalry) | Garrison Building or Tier 1 Military Industrial Complex |
 | [Kushite Spearmen](/Tarnholm/ris-wiki/wiki/units-kushite_spearmen) | Garrison Building or Tier 1 Military Industrial Complex |
-| [Large Lithoboloi](/Tarnholm/ris-wiki/wiki/units-large_lithoboloi) | Government Building · not [Small School (Civic)](/Tarnholm/ris-wiki/wiki/buildings-academic) |
-| [Lithoboloi](/Tarnholm/ris-wiki/wiki/units-lithoboloi) | Government Building · not [Small School (Civic)](/Tarnholm/ris-wiki/wiki/buildings-academic) |
+| [Large Lithoboloi](/Tarnholm/ris-wiki/wiki/units-large_lithoboloi) | Government Building · not [Academies](/Tarnholm/ris-wiki/wiki/buildings-academic) |
+| [Lithoboloi](/Tarnholm/ris-wiki/wiki/units-lithoboloi) | Government Building · not [Academies](/Tarnholm/ris-wiki/wiki/buildings-academic) |
 
 ### Regional units (AOR)
 
 <details>
-<summary><strong>Show all 435 regional units</strong></summary>
+<summary><strong>Show all 438 regional units</strong></summary>
 
 | Unit | Requires |
 |---|---|
@@ -116,6 +116,7 @@ Kush begins with **8 settlements** and **21,300** people.
 | [Aitolian Thureophoroi](/Tarnholm/ris-wiki/wiki/units-aitolian_thureophoroi) | Garrison Building or Tier 1 Military Industrial Complex · Aitolian area of recruitment · Any Government \| Tier 2 Colony not built |
 | [Akarnanian Hoplites](/Tarnholm/ris-wiki/wiki/units-akarnanian_hoplites) | Garrison Building or Tier 1 Military Industrial Complex · Akarnanian area of recruitment · Any Government \| Tier 2 Colony not built |
 | [Akarnanian Slingers](/Tarnholm/ris-wiki/wiki/units-akarnanian_slingers) | Garrison Building or Tier 1 Military Industrial Complex · Akarnanian area of recruitment · Any Government \| Tier 2 Colony not built |
+| [Alabandian Aspidophoroi](/Tarnholm/ris-wiki/wiki/units-alabandian_aspidophoroi) | Tier 2 Military Industrial Complex · Alabandian area of recruitment · Aspidophoroi two reforms · Any Government · not Direct Rule · not Tier 1 Colony |
 | [Alanic Horse Archers](/Tarnholm/ris-wiki/wiki/units-alanic_horse_archers) | Tier 2 Military Industrial Complex · Alanic area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built |
 | [Ankonitan Archers](/Tarnholm/ris-wiki/wiki/units-ankonitan_archers) | Tier 2 Military Industrial Complex · Ankonitan area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built |
 | [Ankonitan Hoplites](/Tarnholm/ris-wiki/wiki/units-ankonitan_hoplites) | Garrison Building or Tier 1 Military Industrial Complex · Ankonitan area of recruitment · Any Government \| Tier 2 Colony not built |
@@ -152,7 +153,7 @@ Kush begins with **8 settlements** and **21,300** people.
 | [Autariatai Swordsmen](/Tarnholm/ris-wiki/wiki/units-autariatai_swordsmen) | Garrison Building or Tier 1 Military Industrial Complex · Autariataian area of recruitment · Any Government \| Tier 2 Colony not built |
 | [Babylonian Horse Archers](/Tarnholm/ris-wiki/wiki/units-babylonian_horse_archers) | Tier 2 Military Industrial Complex · Babylonian area of recruitment · Dependency only \| Tier 1 Colony not built |
 | [Bactrian Hoplites](/Tarnholm/ris-wiki/wiki/units-baktrian_hoplites) | Tier 2 Military Industrial Complex · Greco bactrian area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built |
-| [Bactrian Thureophoroi](/Tarnholm/ris-wiki/wiki/units-baktrian_thureophoroi) | Garrison Building or Tier 1 Military Industrial Complex · Greco bactrian area of recruitment · Any Government \| Tier 2 Colony not built |
+| [Bactrian Thureophoroi](/Tarnholm/ris-wiki/wiki/units-baktrian_thureophoroi) | Garrison Building or Tier 1 Military Industrial Complex · Greco bactrian area of recruitment · Any Government \| Tier 2 Colony not built · Bactria reforms |
 | [Mercenary Balearic Slingers](/Tarnholm/ris-wiki/wiki/units-balearic_slingers) | Tier 2 Military Industrial Complex · Balearic area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built |
 | [Bastarnian Infantry](/Tarnholm/ris-wiki/wiki/units-bastarnian_infantry) | Garrison Building or Tier 1 Military Industrial Complex · Bastarnian area of recruitment · Any Government \| Tier 2 Colony not built |
 | [Bastarnian Swordsmen](/Tarnholm/ris-wiki/wiki/units-bastarnian_swordsmen) | Tier 2 Military Industrial Complex · Bastarnian area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built |
@@ -321,7 +322,9 @@ Kush begins with **8 settlements** and **21,300** people.
 | [Judaean Spearmen](/Tarnholm/ris-wiki/wiki/units-judaean_spearmen) | Garrison Building or Tier 1 Military Industrial Complex · Judaean area of recruitment · Any Government \| Tier 2 Colony not built |
 | [Kabylian Lancers](/Tarnholm/ris-wiki/wiki/units-kabylian_lancers) | Tier 2 Military Industrial Complex · Kabylean area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built |
 | [Karian Heavy Infantry](/Tarnholm/ris-wiki/wiki/units-karian_heavy_infantry) | Tier 2 Military Industrial Complex · Karian area of recruitment · Dependency only \| Tier 1 Colony not built |
+| [Karian Hoplites](/Tarnholm/ris-wiki/wiki/units-karian_hoplites) | Garrison Building or Tier 1 Military Industrial Complex · Karian area of recruitment · not Kaunian area of recruitment · Any Government · not Tier 2 Colony |
 | [Karian Light Infantry](/Tarnholm/ris-wiki/wiki/units-karian_light_infantry) | Garrison Building or Tier 1 Military Industrial Complex · Karian area of recruitment · Any Government \| Tier 2 Colony not built |
+| [Karian Thureophoroi](/Tarnholm/ris-wiki/wiki/units-karian_thureophoroi) | Tier 2 Military Industrial Complex · Karian area of recruitment · Any Government · not Direct Rule · not Tier 1 Colony |
 | [Kian Archers](/Tarnholm/ris-wiki/wiki/units-kian_archers) | Tier 2 Military Industrial Complex · Kian area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built |
 | [Kietaian Hillmen](/Tarnholm/ris-wiki/wiki/units-kietaian_hillmen) | Garrison Building or Tier 1 Military Industrial Complex · Cilician area of recruitment · Any Government \| Tier 2 Colony not built |
 | [Knossian Agelai](/Tarnholm/ris-wiki/wiki/units-knossian_erastai) | Garrison Building or Tier 1 Military Industrial Complex · Knossian area of recruitment · Any Government \| Tier 2 Colony not built |

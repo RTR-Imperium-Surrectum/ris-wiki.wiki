@@ -95,7 +95,7 @@ Beyond the tier table, **30** further `religious_belief paeonian` lines grant it
 ## What it gates
 
 _**Nothing.** No building level and no recruitment line in the mod is conditioned on a belief:
-all 272 building level blocks and all 29,752 `recruit` lines were checked against every
+all 272 building level blocks and all 29,797 `recruit` lines were checked against every
 `rel_<belief>_<tier>` token, and **0** levels and **0** recruit lines came back. A belief is a
 number a settlement carries, not a key that opens anything._
 

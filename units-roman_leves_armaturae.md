@@ -8,9 +8,9 @@
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 27% |
+| Men per unit | 40 | `███·······` 28% |
 | Attack | 10 | `███·······` 28% |
-| Charge bonus | 4 | `██········` 22% |
+| Charge bonus | 4 | `██········` 21% |
 | Defence | 24 | `███·······` 27% |
 | &nbsp;&nbsp;· armour | 3 | `██········` 22% |
 | &nbsp;&nbsp;· defence skill | 17 | `████······` 35% |
@@ -75,7 +75,20 @@ puts into words is left as the file writes it rather than given a meaning it nev
 
 ## Who can recruit it
 
-_No recruitment route for this unit was found in the building files._
+A core roster unit for 4 factions, each able to raise it anywhere they hold the right building:
+
+[Roman Rebels `roman_rebels_1`](/Tarnholm/ris-wiki/wiki/factions-non-playable) _(not playable)_ · [Roman Rebels `roman_rebels_2`](/Tarnholm/ris-wiki/wiki/factions-non-playable) _(not playable)_ · [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii) · [The Roman Senate](/Tarnholm/ris-wiki/wiki/factions-non-playable) _(not playable)_
+
+<details>
+<summary>Exactly what a settlement must have, route by route (3)</summary>
+
+| Building | Also requires |
+|---|---|
+| Indirect Rule | Garrison Building or Tier 1 Military Industrial Complex · Tier 1 Colony · Late republican reforms · not Marian reforms |
+| Direct Rule | Garrison Building or Tier 1 Military Industrial Complex · Tier 1 Colony · Late republican reforms · not Marian reforms |
+| Homeland | Garrison Building or Tier 1 Military Industrial Complex · Tier 1 Colony · Late republican reforms · not Marian reforms |
+
+</details>
 
 ## Description
 

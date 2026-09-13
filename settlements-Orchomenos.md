@@ -45,7 +45,7 @@ The settlement of the region of **[Boiotia](/Tarnholm/ris-wiki/wiki/regions-Boio
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|
 | <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/aspidophoroi.png" alt="" width="41" height="56"> | [**Aspidophoroi**](/Tarnholm/ris-wiki/wiki/units-aspidophoroi) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 2,453 | 988 |
-| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/xystophoroi.png" alt="" width="41" height="56"> | [**Xystophoroi**](/Tarnholm/ris-wiki/wiki/units-xystophoroi) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 2,065 | 831 |
+| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/xystophoroi.png" alt="" width="41" height="56"> | [**Xystophoroi**](/Tarnholm/ris-wiki/wiki/units-xystophoroi) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 2,076 | 836 |
 
 **3 more units once the building is up** — greyed out, with what each needs.
 

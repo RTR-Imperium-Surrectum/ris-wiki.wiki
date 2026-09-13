@@ -2,7 +2,7 @@
 
 [← all cultures](/Tarnholm/ris-wiki/wiki/cultures) · [all factions](/Tarnholm/ris-wiki/wiki/factions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-Internal token `libyan`, localised from `LIBYAN`. **8** factions · **514** of 1,306 provinces at the campaign start · **34** building levels · **3** units
+Internal token `libyan`, localised from `LIBYAN`. **8** factions · **512** of 1,306 provinces at the campaign start · **34** building levels · **3** units
 
 <details>
 <summary>Where these answers come from</summary>
@@ -13,11 +13,11 @@ Internal token `libyan`, localised from `LIBYAN`. **8** factions · **514** of 1
 
 ## The factions in it
 
-**8** of the 239 factions in descr_sm_factions.txt are Libyan. Between them they hold **514** of the 1,306 settlements the campaign file places — **39.4%** of the map at turn 0. 1 of them cannot be played and are documented together on [factions you cannot play](/Tarnholm/ris-wiki/wiki/factions-non-playable).
+**8** of the 239 factions in descr_sm_factions.txt are Libyan. Between them they hold **512** of the 1,306 settlements the campaign file places — **39.2%** of the map at turn 0. 1 of them cannot be played and are documented together on [factions you cannot play](/Tarnholm/ris-wiki/wiki/factions-non-playable).
 
 | Faction | Provinces at the start | Default belief |
 |---|---:|---|
-| [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 502 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/ionian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [**Ionian**](/Tarnholm/ris-wiki/wiki/religions-ionian) |
+| [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 500 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/ionian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [**Ionian**](/Tarnholm/ris-wiki/wiki/religions-ionian) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/garamantes.png" alt="" width="24" height="24" style="vertical-align:middle"> [Garamantes](/Tarnholm/ris-wiki/wiki/factions-garamantes) | 3 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/libyan.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [**Libyan**](/Tarnholm/ris-wiki/wiki/religions-libyan) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/masaesyli.png" alt="" width="24" height="24" style="vertical-align:middle"> [Masaesyli](/Tarnholm/ris-wiki/wiki/factions-masaesyli) | 2 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/libyan.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [**Libyan**](/Tarnholm/ris-wiki/wiki/religions-libyan) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/massylii.png" alt="" width="24" height="24" style="vertical-align:middle"> [Massylii](/Tarnholm/ris-wiki/wiki/factions-massylii) | 2 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/libyan.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [**Libyan**](/Tarnholm/ris-wiki/wiki/religions-libyan) |
@@ -106,7 +106,7 @@ _No government level names this culture. All 4 levels of the 4 government chains
 
 ## What it lets you raise
 
-**3** unit types name this culture in a recruitment gate, out of the 744 distinct units the mod's 29,752 `recruit` lines name. These are the ones open to a Libyan faction *because* it is Libyan — a faction's own roster and the regional units it can raise where it holds the right province are on its own page.
+**3** unit types name this culture in a recruitment gate, out of the 749 distinct units the mod's 29,797 `recruit` lines name. These are the ones open to a Libyan faction *because* it is Libyan — a faction's own roster and the regional units it can raise where it holds the right province are on its own page.
 
 | | Unit | Raised at |
 |:-:|---|---|

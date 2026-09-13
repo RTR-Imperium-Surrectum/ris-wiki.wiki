@@ -10,7 +10,7 @@
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 27% |
+| Men per unit | 40 | `███·······` 28% |
 | Attack | 9 | `█·········` 14% |
 | Charge bonus | 13 | `█████·····` 53% |
 | Defence | 41 | `████████··` 76% |
@@ -74,9 +74,9 @@ puts into words is left as the file writes it rather than given a meaning it nev
 
 ## Who can recruit it
 
-A core roster unit for 17 factions, each able to raise it anywhere they hold the right building:
+A core roster unit for 16 factions, each able to raise it anywhere they hold the right building:
 
-[Acragas](/Tarnholm/ris-wiki/wiki/factions-acragas) · [Argos](/Tarnholm/ris-wiki/wiki/factions-argos) · [Byzantium](/Tarnholm/ris-wiki/wiki/factions-byzantium) · [Chios](/Tarnholm/ris-wiki/wiki/factions-chios) · [Chrysaorian League](/Tarnholm/ris-wiki/wiki/factions-chrysaoria) · [Cius](/Tarnholm/ris-wiki/wiki/factions-cius) · [Epirus](/Tarnholm/ris-wiki/wiki/factions-epirus) · [Histria](/Tarnholm/ris-wiki/wiki/factions-histria) · [Megalopolis](/Tarnholm/ris-wiki/wiki/factions-megalopolis) · [Messene](/Tarnholm/ris-wiki/wiki/factions-messene) · [Pontic Pentapolis](/Tarnholm/ris-wiki/wiki/factions-pentapolis) · [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) · [Seleucid Rebels `seleucid_rebels`](/Tarnholm/ris-wiki/wiki/factions-non-playable) _(not playable)_ · [Seleucid Rebels `seleucid_rebels2`](/Tarnholm/ris-wiki/wiki/factions-non-playable) _(not playable)_ · [Selge](/Tarnholm/ris-wiki/wiki/factions-selge) · [Thessalian League](/Tarnholm/ris-wiki/wiki/factions-thessaly) · [Trapezus](/Tarnholm/ris-wiki/wiki/factions-trapezus)
+[Acragas](/Tarnholm/ris-wiki/wiki/factions-acragas) · [Argos](/Tarnholm/ris-wiki/wiki/factions-argos) · [Byzantium](/Tarnholm/ris-wiki/wiki/factions-byzantium) · [Chios](/Tarnholm/ris-wiki/wiki/factions-chios) · [Cius](/Tarnholm/ris-wiki/wiki/factions-cius) · [Epirus](/Tarnholm/ris-wiki/wiki/factions-epirus) · [Histria](/Tarnholm/ris-wiki/wiki/factions-histria) · [Megalopolis](/Tarnholm/ris-wiki/wiki/factions-megalopolis) · [Messene](/Tarnholm/ris-wiki/wiki/factions-messene) · [Pontic Pentapolis](/Tarnholm/ris-wiki/wiki/factions-pentapolis) · [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) · [Seleucid Rebels `seleucid_rebels`](/Tarnholm/ris-wiki/wiki/factions-non-playable) _(not playable)_ · [Seleucid Rebels `seleucid_rebels2`](/Tarnholm/ris-wiki/wiki/factions-non-playable) _(not playable)_ · [Selge](/Tarnholm/ris-wiki/wiki/factions-selge) · [Thessalian League](/Tarnholm/ris-wiki/wiki/factions-thessaly) · [Trapezus](/Tarnholm/ris-wiki/wiki/factions-trapezus)
 
 Any faction holding one of the provinces below can field it.
 

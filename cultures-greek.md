@@ -178,7 +178,7 @@ _No building level in the mod excludes this culture. All 272 level blocks were c
 
 ## What it lets you raise
 
-**4** unit types name this culture in a recruitment gate, out of the 744 distinct units the mod's 29,752 `recruit` lines name. These are the ones open to a Greek faction *because* it is Greek — a faction's own roster and the regional units it can raise where it holds the right province are on its own page.
+**4** unit types name this culture in a recruitment gate, out of the 749 distinct units the mod's 29,797 `recruit` lines name. These are the ones open to a Greek faction *because* it is Greek — a faction's own roster and the regional units it can raise where it holds the right province are on its own page.
 
 | | Unit | Raised at |
 |:-:|---|---|

@@ -85,10 +85,10 @@ _Wording varies by culture: 2 versions of this description exist in the game fil
 
 </details>
 
-**Recruitment** — unlocks 684 units. Which of them you can actually raise depends on your faction, your government and the region, exactly as the game files state it.
+**Recruitment** — unlocks 689 units. Which of them you can actually raise depends on your faction, your government and the region, exactly as the game files state it.
 
 <details>
-<summary>Show the 684 units</summary>
+<summary>Show the 689 units</summary>
 
 - Achaian Epilektoi
 - Achaian Epilektoi Phalangites
@@ -120,6 +120,7 @@ _Wording varies by culture: 2 versions of this description exist in the game fil
 - Akarnanian Hoplites
 - Akarnanian Slingers
 - Akontistai
+- Alabandian Aspidophoroi
 - Albanian Cataphracts
 - Allobrogian Infantry
 - Ambacti
@@ -417,7 +418,10 @@ _Wording varies by culture: 2 versions of this description exist in the game fil
 - Italiote Hoplites
 - Kabylian Lancers
 - Karian Heavy Infantry
+- Karian Hoplites
+- Karian Leukaspides Swordsmen
 - Karian Light Infantry
+- Karian Thureophoroi
 - Kasai Cataphracts
 - Kestros Slingers
 - Kian Archers
@@ -456,6 +460,7 @@ _Wording varies by culture: 2 versions of this description exist in the game fil
 - Legionary Cohort
 - Leukaspides
 - Leves
+- Leves Armaturae
 - Liburnian Marines
 - Liburnian Pirates
 - Liburnian Thureophoroi

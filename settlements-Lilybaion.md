@@ -29,7 +29,7 @@ The settlement of the region of **[Epikrateia](/Tarnholm/ris-wiki/wiki/regions-E
 
 | | Unit | Raised at | Cost | Upkeep |
 |:-:|---|---|---:|---:|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/caetrati_cavalry.png" alt="" width="41" height="56"> | [**Caetrati Cavalry**](/Tarnholm/ris-wiki/wiki/units-caetrati_cavalry) | [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | 1,694 | 682 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/caetrati_cavalry.png" alt="" width="41" height="56"> | [**Caetrati Cavalry**](/Tarnholm/ris-wiki/wiki/units-caetrati_cavalry) | [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | 1,696 | 683 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/caetrati_swordsmen.png" alt="" width="41" height="56"> | [**Caetrati Infantry**](/Tarnholm/ris-wiki/wiki/units-caetrati_swordsmen) | [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | 1,552 | 568 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/libyan_light_infantry.png" alt="" width="41" height="56"> | [**Libyan Light Infantry**](/Tarnholm/ris-wiki/wiki/units-libyan_light_infantry) | [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | 1,617 | 592 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/libyan_skirmishers.png" alt="" width="41" height="56"> | [**Libyan Skirmishers**](/Tarnholm/ris-wiki/wiki/units-libyan_skirmishers) | [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | 1,012 | 370 |

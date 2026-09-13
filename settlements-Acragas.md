@@ -37,7 +37,7 @@ The settlement of the region of **[Akragas](/Tarnholm/ris-wiki/wiki/regions-Akra
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/prodromoi.png" alt="" width="41" height="56"> | [**Prodromoi**](/Tarnholm/ris-wiki/wiki/units-prodromoi) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,338 | 539 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/sicel_peltophoroi.png" alt="" width="41" height="56"> | [**Sicel Peltophoroi**](/Tarnholm/ris-wiki/wiki/units-sicel_peltophoroi) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 936 | 343 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/sicel_thureophoroi.png" alt="" width="41" height="56"> | [**Sicel Thureophoroi**](/Tarnholm/ris-wiki/wiki/units-sicel_thureophoroi) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,598 | 585 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/xystophoroi.png" alt="" width="41" height="56"> | [**Xystophoroi**](/Tarnholm/ris-wiki/wiki/units-xystophoroi) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 2,065 | 831 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/xystophoroi.png" alt="" width="41" height="56"> | [**Xystophoroi**](/Tarnholm/ris-wiki/wiki/units-xystophoroi) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 2,076 | 836 |
 
 **3 more units once the building is up** — greyed out, with what each needs.
 

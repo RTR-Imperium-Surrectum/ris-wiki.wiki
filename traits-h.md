@@ -404,8 +404,8 @@ Retinue whose arrival is tied to this trait: [Kleitomachos](/Tarnholm/ris-wiki/w
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| at the end of the character's turn | +1 | 1% | `not EndedInSettlement and RemainingMPPercentage = 100 and Trait Prim < 1 and Trait GeneralExperience > 2 and RandomPercent < 10` |
-| ending a turn in a settlement | +1 | 1% | `RemainingMPPercentage = 100 and SettlementBuildingExists >= hospital_1 and RandomPercent < 40` |
+| at the end of the character's turn | +1 | 1% | `not EndedInSettlement and RemainingMPPercentage > 90 and Trait Prim < 1 and Trait GeneralExperience > 2 and RandomPercent < 10` |
+| ending a turn in a settlement | +1 | 1% | `RemainingMPPercentage > 90 and SettlementBuildingExists >= hospital_1 and RandomPercent < 40` |
 | on coming of age | +2 | 3% | `Trait NaturalEnergy > 2` |
 | on coming of age | +2 | 3% | `CultureType barbarian` |
 | on coming of age | +2 | 4% | `CultureType scythian` |
@@ -1378,7 +1378,7 @@ Appears on family members — generals, governors, leaders.
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| after a battle | +1 | 15% | `IsGeneral and Trait Hostages_Ransomed < 1 and ( Trait Selflessness > 2 or Trait Generous > 0 or Trait LenientJustice > 0 or Trait Upright > 0 or Trait Prim > 0 or Trait Just > 0 ) and WonBattle and not GeneralFoughtFacti…` |
+| after a battle | +1 | 100% | `IsGeneral and ( Trait Selflessness > 2 or Trait Generous > 0 or Trait LenientJustice > 0 or Trait Upright > 0 or Trait Prim > 0 or Trait Just > 0 ) and I_ConflictType Normal and WonBattle and not GeneralFoughtFaction sla…` |
 | character selected | loses1 | 100% | `Trait Hostages_Ransomed = 1` |
 
 </details>
@@ -1502,9 +1502,9 @@ Retinue whose arrival is tied to this trait: [Actor](/Tarnholm/ris-wiki/wiki/anc
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| ending a turn in a settlement | +1 | 1% | `RemainingMPPercentage = 100 and Trait DramasFanGreekVice < 3 and Trait Reclusive > 0 and SettlementBuildingExists >= odeon and ( CultureType greek or CultureType w_hellenistic or CultureType e_hellenistic )` |
-| ending a turn in a settlement | +1 | 1% | `RemainingMPPercentage = 100 and Trait DramasFanGreekVice < 3 and Trait NaturalEnergy < 5 and Trait Scholarly > 2 and SettlementBuildingExists >= odeon and ( CultureType greek or CultureType w_hellenistic or CultureType e…` |
-| ending a turn in a settlement | +1 | 1% | `RemainingMPPercentage = 100 and Trait DramasFanGreekVice < 3 and Trait NaturalEnergy < 5 and Trait Scholarly > 0 and SettlementBuildingExists >= odeon and ( CultureType greek or CultureType w_hellenistic or CultureType e…` |
+| ending a turn in a settlement | +1 | 1% | `RemainingMPPercentage > 90 and Trait DramasFanGreekVice < 3 and Trait Reclusive > 0 and SettlementBuildingExists >= odeon and ( CultureType greek or CultureType w_hellenistic or CultureType e_hellenistic )` |
+| ending a turn in a settlement | +1 | 1% | `RemainingMPPercentage > 90 and Trait DramasFanGreekVice < 3 and Trait NaturalEnergy < 5 and Trait Scholarly > 2 and SettlementBuildingExists >= odeon and ( CultureType greek or CultureType w_hellenistic or CultureType e_…` |
+| ending a turn in a settlement | +1 | 1% | `RemainingMPPercentage > 90 and Trait DramasFanGreekVice < 3 and Trait NaturalEnergy < 5 and Trait Scholarly > 0 and SettlementBuildingExists >= odeon and ( CultureType greek or CultureType w_hellenistic or CultureType e_…` |
 | on coming of age | +1 | 20% | `FatherTrait DramasFanGreekVice >= 1` |
 | on coming of age | +1 | 8% | `CultureType greek` |
 | on coming of age | +2 | 6% | `CultureType greek` |

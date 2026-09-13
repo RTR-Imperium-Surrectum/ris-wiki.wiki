@@ -4,7 +4,7 @@
 
 The settlement of the region of **[Babylonia](/Tarnholm/ris-wiki/wiki/regions-Babylonia)**, held at the campaign start by [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)).
 
-**Size:** [Large city](/Tarnholm/ris-wiki/wiki/sizes-large_city) · **Population:** 7,000 · **Buildings:** 15
+**Size:** [Large city](/Tarnholm/ris-wiki/wiki/sizes-large_city) · **Population:** 6,400 · **Buildings:** 15
 
 ## What is already built
 
@@ -24,7 +24,7 @@ The settlement of the region of **[Babylonia](/Tarnholm/ris-wiki/wiki/regions-Ba
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__stone_2.png" alt="" width="32"> | [Stone Quarry](/Tarnholm/ris-wiki/wiki/buildings-stone_quarry) | [**Stone Cutter (Industry)**](/Tarnholm/ris-wiki/wiki/buildings-stone_quarry) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__brewery.png" alt="" width="32"> | [Grain Industry](/Tarnholm/ris-wiki/wiki/buildings-grain_industry) | [**Brewing Quarter (Urban)**](/Tarnholm/ris-wiki/wiki/buildings-grain_industry) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/e_hellenistic__farms_3.png" alt="" width="32"> | [Dates Cultivation](/Tarnholm/ris-wiki/wiki/buildings-dates_cultivation) | [**Date & Palm Wine Market (Rural)**](/Tarnholm/ris-wiki/wiki/buildings-dates_cultivation) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__garrison_1.png" alt="" width="32"> | [Garrison](/Tarnholm/ris-wiki/wiki/buildings-garrison) | [**Waystations and Garrisons**](/Tarnholm/ris-wiki/wiki/buildings-garrison) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/greek__garrison.png" alt="" width="32"> | [Garrison](/Tarnholm/ris-wiki/wiki/buildings-garrison) | [**Local Garrisons**](/Tarnholm/ris-wiki/wiki/buildings-garrison) |
 
 ## What can be recruited here
 

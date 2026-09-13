@@ -885,10 +885,10 @@ Retinue whose arrival is tied to this trait: [Cauldron](/Tarnholm/ris-wiki/wiki/
 | when offered for adoption | +1 | 2% | always |
 | when offered for marriage | +1 | 2% | always |
 | when offered for marriage | +1 | 10% | always |
-| ending a turn in a settlement | +1 | 1% | `RemainingMPPercentage = 100 and SettlementBuildingExists >= magistrate_court and Trait Selflessness < 3 and Trait Temperament < 3` |
-| ending a turn in a settlement | +1 | 1% | `RemainingMPPercentage = 100 and SettlementBuildingExists >= magistrate_court and Trait Selflessness < 5 and Trait Temperament > 3` |
-| ending a turn in a settlement | +1 | 2% | `RemainingMPPercentage = 100 and SettlementBuildingExists >= magistrate_court and Trait Selflessness > 4 and Trait Temperament > 3` |
-| ending a turn in a settlement | +1 | 1% | `RemainingMPPercentage = 100 and SettlementBuildingExists >= awesome_temple and RandomPercent < 40` |
+| ending a turn in a settlement | +1 | 1% | `RemainingMPPercentage > 90 and SettlementBuildingExists >= magistrate_court and Trait Selflessness < 3 and Trait Temperament < 3` |
+| ending a turn in a settlement | +1 | 1% | `RemainingMPPercentage > 90 and SettlementBuildingExists >= magistrate_court and Trait Selflessness < 5 and Trait Temperament > 3` |
+| ending a turn in a settlement | +1 | 2% | `RemainingMPPercentage > 90 and SettlementBuildingExists >= magistrate_court and Trait Selflessness > 4 and Trait Temperament > 3` |
+| ending a turn in a settlement | +1 | 1% | `RemainingMPPercentage > 90 and SettlementBuildingExists >= awesome_temple and RandomPercent < 40` |
 | on coming of age | +1 | 5% | `FatherTrait Upright >= 1` |
 | on coming of age | +1 | 20% | `FatherTrait PublicFaith >= 1` |
 | on coming of age | +1 | 5% | always |
@@ -1504,13 +1504,16 @@ Appears on family members — generals, governors, leaders · pulls against [Fac
 > Once the heir to the throne, now the heir to nothing. Looks like he wasn’t cut out for greatness.
 
 <details>
-<summary>How it is gained — 3 triggers, ceased faction heir, at the end of the character's turn</summary>
+<summary>How it is gained — 6 triggers, ceased faction heir, at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| ceased faction heir | +2 | 100% | `not Trait Exheir = 1 and not IsFactionLeader` |
+| ceased faction heir | +2 | 100% | `FactionType seleucid and not IsFactionLeader and Trait Exheir < 1 and I_NumberOfSettlements seleucid >= 2` |
+| ceased faction heir | +2 | 100% | `FactionType ptolemaic and not IsFactionLeader and Trait Exheir < 1 and I_NumberOfSettlements ptolemaic >= 2` |
+| ceased faction heir | +2 | 100% | `FactionType antigonid and not IsFactionLeader and Trait Exheir < 1 and I_NumberOfSettlements antigonid >= 2` |
+| ceased faction heir | +2 | 100% | `FactionType boii and not IsFactionLeader and Trait Exheir < 1 and I_NumberOfSettlements boii >= 2` |
 | at the end of the character's turn | +1 | 100% | `not IsFactionHeir and FactionType seleucid and Trait Archistrategos = 1` |
-| ceased faction heir | +1 | 100% | `FactionType carthage and not IsFactionLeader` |
+| ceased faction heir | +1 | 100% | `FactionType carthage and not IsFactionLeader and I_NumberOfSettlements carthage >= 2` |
 
 </details>
 

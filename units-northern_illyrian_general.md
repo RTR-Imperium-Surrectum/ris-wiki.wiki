@@ -12,12 +12,12 @@
 |---|---:|---|
 | Men per unit | 6 | `█·········` 0% |
 | Attack | 12 | `██████····` 55% |
-| Charge bonus | 21 | `████████··` 76% |
+| Charge bonus | 21 | `████████··` 75% |
 | Defence | 30 | `████······` 44% |
 | &nbsp;&nbsp;· armour | 9 | `█████·····` 51% |
 | &nbsp;&nbsp;· defence skill | 21 | `█████·····` 54% |
 | &nbsp;&nbsp;· shield | 0 | `█·········` 0% |
-| Morale | 14 | `████████··` 79% |
+| Morale | 14 | `████████··` 80% |
 | Discipline | normal | |
 | Training | trained | |
 | Recruitment cost | 3,854 dn | `█████████·` 92% |

@@ -26,6 +26,15 @@ _Wording varies by culture: 4 versions of this description exist in the game fil
 
 - +1 public order (law)
 
+<details>
+<summary>Show 3 effects that apply only in the circumstances shown</summary>
+
+- -2 public order (happiness) — only when `religion macedonian > 74 and factions { seleucid, ptolemaic, }`
+- -4 public order (happiness) — only when `religion macedonian < 75 and religion macedonian > 49 and factions { seleucid, ptolemaic, }`
+- -6 public order (happiness) — only when `religion macedonian < 50 and factions { seleucid, ptolemaic, }`
+
+</details>
+
 **Religious belief** — spreads 51 beliefs, by how much depending on what the region already believes.
 
 <details>
@@ -85,10 +94,10 @@ _Wording varies by culture: 4 versions of this description exist in the game fil
 
 </details>
 
-**Recruitment** — unlocks 684 units. Which of them you can actually raise depends on your faction, your government and the region, exactly as the game files state it.
+**Recruitment** — unlocks 689 units. Which of them you can actually raise depends on your faction, your government and the region, exactly as the game files state it.
 
 <details>
-<summary>Show the 684 units</summary>
+<summary>Show the 689 units</summary>
 
 - Achaian Epilektoi
 - Achaian Epilektoi Phalangites
@@ -120,6 +129,7 @@ _Wording varies by culture: 4 versions of this description exist in the game fil
 - Akarnanian Hoplites
 - Akarnanian Slingers
 - Akontistai
+- Alabandian Aspidophoroi
 - Albanian Cataphracts
 - Allobrogian Infantry
 - Ambacti
@@ -417,7 +427,10 @@ _Wording varies by culture: 4 versions of this description exist in the game fil
 - Italiote Hoplites
 - Kabylian Lancers
 - Karian Heavy Infantry
+- Karian Hoplites
+- Karian Leukaspides Swordsmen
 - Karian Light Infantry
+- Karian Thureophoroi
 - Kasai Cataphracts
 - Kestros Slingers
 - Kian Archers
@@ -456,6 +469,7 @@ _Wording varies by culture: 4 versions of this description exist in the game fil
 - Legionary Cohort
 - Leukaspides
 - Leves
+- Leves Armaturae
 - Liburnian Marines
 - Liburnian Pirates
 - Liburnian Thureophoroi

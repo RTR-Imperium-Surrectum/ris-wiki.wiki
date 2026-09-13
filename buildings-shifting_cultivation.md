@@ -184,7 +184,7 @@ Limited to: Tier 5: forest
 
 **Vast farming estates built upon permanently cleared forest land.**
 
-The great forests that once stood here have been reduced to mere patches of trees on ridges and outskirts, while great agricultural estates have taken over the landscape. The unstoppable march of civilization has tamed the chaos of the wilderness. Our nobles profit greatly from this advance, as does our state treasury. Where before this landscape could hardly support scattered villages, we now see a surfeit of food being brought to great cities' markets.
+The great forests that once stood here have been reduced to mere patches of trees on ridges and outskirts, while great agricultural Latifundia have taken over the landscape. The unstoppable march of civilization has tamed the chaos of the wilderness. Our nobles profit greatly from this advance, as does our state treasury. Where before this landscape could hardly support scattered villages, we now see a surfeit of food being brought to great cities' markets.
 
 Note: Some levels may have both positive and negative growth modifiers due to modding limitations. All effects apply, so +3 growth and -0.5 growth means +2.5 total growth.
 
@@ -197,6 +197,8 @@ Availability
 Only available in forest terrain regions. Forest regions allow only Forest Clearance Farming and Forest Pastoralism. Not available in sub-arctic and alpine climates.
 
 Limited to: Tier 5: forest
+
+_Wording varies by culture: 2 versions of this description exist in the game files._
 
 | | |
 |---|---|

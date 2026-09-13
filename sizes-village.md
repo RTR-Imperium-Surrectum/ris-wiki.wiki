@@ -48,7 +48,7 @@ One level declares `settlement_min village`, so it is the building a settlement 
 
 ### Units first raisable here — 0
 
-_No unit first becomes raisable at this size. All 29,752 recruit lines in the mod were resolved to the 744 distinct units they name, and each unit's minimum size taken from the smallest level that can raise it. None of them can be raised at this size at all._
+_No unit first becomes raisable at this size. All 29,797 recruit lines in the mod were resolved to the 749 distinct units they name, and each unit's minimum size taken from the smallest level that can raise it. None of them can be raised at this size at all._
 
 ### What it blocks — none
 

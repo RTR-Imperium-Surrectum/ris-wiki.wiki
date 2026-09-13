@@ -4,24 +4,24 @@
 
 <a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/caetrati_cavalry_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/caetrati_cavalry.png" alt="Caetrati Cavalry unit card" width="164" align="right"></a>
 
-**Class:** light · **Category:** cavalry · **Men per unit:** 30
+**Class:** light · **Category:** cavalry · **Men per unit:** 32
 
 ## Stats
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 30 | `█·········` 8% |
+| Men per unit | 32 | `███·······` 26% |
 | Attack | 9 | `█·········` 14% |
 | Charge bonus | 22 | `████████··` 77% |
 | Defence | 25 | `███·······` 29% |
 | &nbsp;&nbsp;· armour | 6 | `████······` 39% |
-| &nbsp;&nbsp;· defence skill | 18 | `████······` 38% |
+| &nbsp;&nbsp;· defence skill | 18 | `████······` 39% |
 | &nbsp;&nbsp;· shield | 1 | `███·······` 25% |
 | Morale | 10 | `███·······` 30% |
 | Discipline | normal | |
 | Training | trained | |
-| Recruitment cost | 1,694 dn | `███·······` 34% |
-| Upkeep per turn | 682 dn | `███████···` 65% |
+| Recruitment cost | 1,696 dn | `███·······` 34% |
+| Upkeep per turn | 683 dn | `███████···` 65% |
 | Turns to recruit | 2 |  |
 
 ### Weapons
@@ -61,7 +61,7 @@
 | Food consumed (low / high) | 60 / 300 |
 | Mass per man | 2.95 |
 | Formation: close / loose | 2.2 x 5.2 / 3.3 x 7.8 · 5 ranks · square |
-| Men per unit | 30 as the unit file states — the game multiplies this by your unit size |
+| Men per unit | 32 as the unit file states — the game multiplies this by your unit size |
 
 
 **In battle:** Very good stamina

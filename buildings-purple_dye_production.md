@@ -36,6 +36,8 @@ Tyrian Purple, prized since the Bronze Age, is a dye extracted from the murex sh
 
 For everyone else, it’s just a bad-smelling job. But a profitable one!
 
+_Wording varies by culture: 2 versions of this description exist in the game files._
+
 | | |
 |---|---|
 | Cost | 2,500 denarii |
@@ -63,15 +65,17 @@ _The game ships no picture of its own for this level and shows the Local Market 
 
 **A large purple dye industry is flourishing, meeting the demands of the wealthy and influential, and the smell, well, it’s just part of the process.**
 
-The city wants purple? The city gets purple. Time to expand!
+The city of Rome wants purple? The city gets purple. Time to expand!
 
-As the demand for Tyrian purple grows, so too does the scale of this peculiar industry, filling the air with the unmistakable odor of murex snail dye.
+As the demand for Tyrian purple grows across the Roman Republic, so too does the scale of this peculiar industry, filling the air with the unmistakable odor of murex snail dye.
 
 More snails, more dye, more purple cloth, just what every aristocrat dreams of.
 
 Phoenician myth tells the tale of a beautiful sea nymph, Tyrus, and the god Melqart, who sought to win her heart, proving that even gods had to get creative to win over a lover. Melqart dispatched his faithful hound to scour the beaches of modern-day Lebanon in search of a gift for her. When the dog returned, his muzzle was stained violet. When Melqart looked closer, he found in the dog’s teeth a crushed sea snail, oozing and purple. The god’s dog had certainly stumbled on a treasure, and Melqart showed it to Tyrus. Immediately smitten with the color, Tyrus agreed to marry Melqart if he could fashion her a robe in the same vibrant hue. Determined and resourceful, Melqart collected enough sea snails to fulfill the wish of his beloved, and thus “Tyrian purple” was born.
 
 Today, it's not love but wealth that drives the dye industry, so bring on the snails, the dye, and the riches. Just remember to not breathe too deeply.
+
+_Wording varies by culture: 3 versions of this description exist in the game files._
 
 | | |
 |---|---|
@@ -103,15 +107,17 @@ _The game ships no picture of its own for this level and shows the Forum picture
 
 Nothing says ‘luxury’ quite like a warehouse full of dead snails.
 
-Purple dye production has become a full-blown industry in this region, with a small city’s worth of snails sacrificed for the nobles desires.
+Purple dye production has become a huge industry in this region, with a small city’s worth of snails sacrificed for the nobles desires.
 
-The aristocrats cannot get enough of Tyrian purple, and this region is happy to oblige, if you can handle the smell.
+As the wealthy Romans cannot get enough of Tyrian purple, this region is happy to oblige, if you can handle the smell.
 
 While the dye fetches a fortune, the foul stench from the murex sea snail fills the air. From submerging traps to boiling snail glands for days, the process is as laborious as it is putrid.
 
-But the payout is unmatched, as nobles, generals, and royalty pay a fortune for a robe in Tyrian purple, a dye often compared to the price of gold.
+But the payout is unmatched, as nobles, generals, and even foreign royalty pay a fortune for a robe in Tyrian purple, a dye often compared to the price of gold.
 
-Sure, some may question your wisdom for entering this line of work, but the overflowing coffers will silence them all!
+Sure, some may question your wisdom for entering this line of work, but your coffers will silence them all! Money does not stink after all...
+
+_Wording varies by culture: 3 versions of this description exist in the game files._
 
 | | |
 |---|---|
@@ -141,7 +147,7 @@ _The game ships no picture of its own for this level and shows the Large Forum p
 
 **Purple dye is being exported far and wide, making the region renowned for this rare and coveted color, bringing in a tidal wave of wealth, and a reputation as the source of aristocratic luxury.**
 
-Even emperors know where to get the finest purple!
+Even Roman emperors know where to get the finest purple!
 
 With the dye business booming, your region is now the prime exporter of Tyrian purple, being sent across all the Mediterranean.
 
@@ -149,9 +155,11 @@ From kings to emperors, everyone who’s anyone is draping themselves in your lu
 
 This region’s coffers are filling with gold as fast as the snails are harvested, and your merchants are enjoying a high-status life themselves.
 
-Their names are whispered in royal courts, not for politics or war, but for the finest purple robes that money can buy.
+Their names are mentioned in foreign courts, not for politics or war, but for the finest purple robes that money can buy.
 
 This region now supplies your empire with purple dye, owning the colour of royalty gives us not only riches, but also a law bonus in all our regions.
+
+_Wording varies by culture: 7 versions of this description exist in the game files._
 
 | | |
 |---|---|

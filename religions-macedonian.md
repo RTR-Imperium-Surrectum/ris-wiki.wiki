@@ -241,12 +241,12 @@ The two vocabularies do not line up exactly. **46** regions name this people but
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/ptolemaic.png" alt="" width="24" height="24" style="vertical-align:middle"> [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) | [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) | 84 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/antigonid.png" alt="" width="24" height="24" style="vertical-align:middle"> [Antigonid Kingdom](/Tarnholm/ris-wiki/wiki/factions-antigonid) | [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic) | 34 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/cyrene.png" alt="" width="24" height="24" style="vertical-align:middle"> [Cyrene](/Tarnholm/ris-wiki/wiki/factions-cyrene) | [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) | 7 |
-| [Seleucid Rebels](/Tarnholm/ris-wiki/wiki/factions-non-playable) | [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) | 4 |
+| [Seleucid Dynasts](/Tarnholm/ris-wiki/wiki/factions-non-playable) | [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) | 4 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/pergamon.png" alt="" width="24" height="24" style="vertical-align:middle"> [Pergamon](/Tarnholm/ris-wiki/wiki/factions-pergamon) | [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic) | 2 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/lysiad.png" alt="" width="24" height="24" style="vertical-align:middle"> [Lysiad Kingdom](/Tarnholm/ris-wiki/wiki/factions-lysiad) | [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) | 1 |
 | [Hellenistic Rebels](/Tarnholm/ris-wiki/wiki/factions-non-playable) | [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic) | — |
-| [Ptolemaic Rebels](/Tarnholm/ris-wiki/wiki/factions-non-playable) | [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) | — |
-| [Seleucid Rebels](/Tarnholm/ris-wiki/wiki/factions-non-playable) | [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) | — |
+| [Ptolemaic Dynasts](/Tarnholm/ris-wiki/wiki/factions-non-playable) | [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) | — |
+| [Seleucid Satraps](/Tarnholm/ris-wiki/wiki/factions-non-playable) | [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) | — |
 
 export_descr_buildings.txt answers the same question separately, with `alias faction_religion_macedonian`, and that alias is what the temples and government levels actually test. It names **9** entries.
 
@@ -292,7 +292,7 @@ Beyond the tier table, **35** further `religious_belief macedonian` lines grant 
 ## What it gates
 
 _**Nothing.** No building level and no recruitment line in the mod is conditioned on a belief:
-all 272 building level blocks and all 29,752 `recruit` lines were checked against every
+all 272 building level blocks and all 29,797 `recruit` lines were checked against every
 `rel_<belief>_<tier>` token, and **0** levels and **0** recruit lines came back. A belief is a
 number a settlement carries, not a key that opens anything._
 

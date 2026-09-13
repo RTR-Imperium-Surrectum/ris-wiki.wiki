@@ -56,13 +56,13 @@ them). So all **1,116** are published, and an entry no trigger grants says so on
 
 | Stat | Effect lines |
 |---|---:|
-| Influence | 388 |
+| Influence | 387 |
 | Management | 277 |
-| Command | 178 |
+| Command | 177 |
 | Law | 149 |
 | Naval Command | 115 |
+| Trading | 93 |
 | Troop Morale | 93 |
-| Trading | 92 |
 | Unrest | 91 |
 | Fertility | 68 |
 | Personal Security | 63 |

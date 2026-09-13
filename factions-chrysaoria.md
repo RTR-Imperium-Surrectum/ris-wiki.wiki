@@ -18,33 +18,34 @@ _No starting characters are defined for this faction._
 
 ## Units you can recruit
 
-444 unit types are available to Chrysaorian League: 16 faction units and 428 regional. The requirement column is what the mod states for the easiest route to that unit.
+447 unit types are available to Chrysaorian League: 17 faction units and 430 regional. The requirement column is what the mod states for the easiest route to that unit.
 
 ### Faction units
 
 | Unit | Requires |
 |---|---|
-| [Aspidophoroi](/Tarnholm/ris-wiki/wiki/units-aspidophoroi) | Tier 2 Military Industrial Complex · Aspidophoroi two reforms |
-| [Ballistas](/Tarnholm/ris-wiki/wiki/units-ballistas) | Government Building · not [Small School (Civic)](/Tarnholm/ris-wiki/wiki/buildings-academic) |
+| [Alabandian Aspidophoroi](/Tarnholm/ris-wiki/wiki/units-alabandian_aspidophoroi) | Garrison Building or Tier 1 Military Industrial Complex · Aspidophoroi two reforms |
+| [Ballistas](/Tarnholm/ris-wiki/wiki/units-ballistas) | Government Building · not [Academies](/Tarnholm/ris-wiki/wiki/buildings-academic) |
 | [Greek Archers](/Tarnholm/ris-wiki/wiki/units-greek_archers) | Garrison Building or Tier 1 Military Industrial Complex |
 | [Greek General's Bodyguard](/Tarnholm/ris-wiki/wiki/units-greek_general) | Tier 2 Military Industrial Complex |
-| [Greek Hoplites](/Tarnholm/ris-wiki/wiki/units-greek_hoplites) | Garrison Building or Tier 1 Military Industrial Complex |
 | [Greek Peltasts](/Tarnholm/ris-wiki/wiki/units-greek_peltasts) | Garrison Building or Tier 1 Military Industrial Complex |
 | [Greek Slingers](/Tarnholm/ris-wiki/wiki/units-greek_slingers) | Garrison Building or Tier 1 Military Industrial Complex |
 | [Karian Heavy Infantry](/Tarnholm/ris-wiki/wiki/units-karian_heavy_infantry) | Tier 2 Military Industrial Complex |
+| [Karian Hoplites](/Tarnholm/ris-wiki/wiki/units-karian_hoplites) | Garrison Building or Tier 1 Military Industrial Complex |
+| [Karian Leukaspides Swordsmen](/Tarnholm/ris-wiki/wiki/units-karian_leukaspides_swordsmen) | Tier 2 Military Industrial Complex |
 | [Karian Light Infantry](/Tarnholm/ris-wiki/wiki/units-karian_light_infantry) | Garrison Building or Tier 1 Military Industrial Complex |
-| [Large Lithoboloi](/Tarnholm/ris-wiki/wiki/units-large_lithoboloi) | Government Building · not [Small School (Civic)](/Tarnholm/ris-wiki/wiki/buildings-academic) |
-| [Lithoboloi](/Tarnholm/ris-wiki/wiki/units-lithoboloi) | Government Building · not [Small School (Civic)](/Tarnholm/ris-wiki/wiki/buildings-academic) |
+| [Karian Thureophoroi](/Tarnholm/ris-wiki/wiki/units-karian_thureophoroi) | Garrison Building or Tier 1 Military Industrial Complex |
+| [Large Lithoboloi](/Tarnholm/ris-wiki/wiki/units-large_lithoboloi) | Government Building · not [Academies](/Tarnholm/ris-wiki/wiki/buildings-academic) |
+| [Lithoboloi](/Tarnholm/ris-wiki/wiki/units-lithoboloi) | Government Building · not [Academies](/Tarnholm/ris-wiki/wiki/buildings-academic) |
 | [Prodromoi](/Tarnholm/ris-wiki/wiki/units-prodromoi) | Garrison Building or Tier 1 Military Industrial Complex |
 | [Akontistai](/Tarnholm/ris-wiki/wiki/units-psiloi) | Garrison Building or Tier 1 Military Industrial Complex |
-| [Thureophoroi](/Tarnholm/ris-wiki/wiki/units-thureophoroi) | Garrison Building or Tier 1 Military Industrial Complex |
 | [Thureophoroi Cavalry](/Tarnholm/ris-wiki/wiki/units-thureophoroi_cavalry) | Garrison Building or Tier 1 Military Industrial Complex · Thureophoroi cavalry reforms |
 | [Xystophoroi](/Tarnholm/ris-wiki/wiki/units-xystophoroi) | Tier 2 Military Industrial Complex · not Aspidophoroi two reforms |
 
 ### Regional units (AOR)
 
 <details>
-<summary><strong>Show all 428 regional units</strong></summary>
+<summary><strong>Show all 430 regional units</strong></summary>
 
 | Unit | Requires |
 |---|---|
@@ -101,7 +102,7 @@ _No starting characters are defined for this faction._
 | [Autariatai Swordsmen](/Tarnholm/ris-wiki/wiki/units-autariatai_swordsmen) | Garrison Building or Tier 1 Military Industrial Complex · Autariataian area of recruitment · Any Government \| Tier 2 Colony not built |
 | [Babylonian Horse Archers](/Tarnholm/ris-wiki/wiki/units-babylonian_horse_archers) | Tier 2 Military Industrial Complex · Babylonian area of recruitment · Dependency only \| Tier 1 Colony not built |
 | [Bactrian Hoplites](/Tarnholm/ris-wiki/wiki/units-baktrian_hoplites) | Tier 2 Military Industrial Complex · Greco bactrian area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built |
-| [Bactrian Thureophoroi](/Tarnholm/ris-wiki/wiki/units-baktrian_thureophoroi) | Garrison Building or Tier 1 Military Industrial Complex · Greco bactrian area of recruitment · Any Government \| Tier 2 Colony not built |
+| [Bactrian Thureophoroi](/Tarnholm/ris-wiki/wiki/units-baktrian_thureophoroi) | Garrison Building or Tier 1 Military Industrial Complex · Greco bactrian area of recruitment · Any Government \| Tier 2 Colony not built · Bactria reforms |
 | [Mercenary Balearic Slingers](/Tarnholm/ris-wiki/wiki/units-balearic_slingers) | Tier 2 Military Industrial Complex · Balearic area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built |
 | [Bastarnian Infantry](/Tarnholm/ris-wiki/wiki/units-bastarnian_infantry) | Garrison Building or Tier 1 Military Industrial Complex · Bastarnian area of recruitment · Any Government \| Tier 2 Colony not built |
 | [Bastarnian Swordsmen](/Tarnholm/ris-wiki/wiki/units-bastarnian_swordsmen) | Tier 2 Military Industrial Complex · Bastarnian area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built |
@@ -217,6 +218,7 @@ _No starting characters are defined for this faction._
 | [Gortynian Hippeis](/Tarnholm/ris-wiki/wiki/units-gortynian_hippeis) | Tier 2 Military Industrial Complex · Gortynian area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built |
 | [Gortynian Hoplites](/Tarnholm/ris-wiki/wiki/units-gortynian_hoplites) | Garrison Building or Tier 1 Military Industrial Complex · Gortynian area of recruitment · Any Government \| Tier 2 Colony not built |
 | [Gortynian Thureophoroi](/Tarnholm/ris-wiki/wiki/units-gortynian_thureophoroi) | Garrison Building or Tier 1 Military Industrial Complex · Reforms 2 · Gortynian area of recruitment · Any Government \| Tier 2 Colony not built |
+| [Greek Hoplites](/Tarnholm/ris-wiki/wiki/units-greek_hoplites) | Garrison Building or Tier 1 Military Industrial Complex · Greek area of recruitment · not Prienian area of recruitment · not Olbian · not Milesian area of recruitment · not Kyzikan area of recruitment · not Knossian area of recruitment · not Issaian area of recruitment · not Herakleiote area of recruitment · not Gortynian area of recruitment · not Elean area of recruitment · not Akarnanian area of recruitment · not Emporitan area of recruitment · not Sicel area of recruitment · not Rhodian area of recruitment · not Massaliote area of recruitment · not Boiotian area of recruitment · not Athenian area of recruitment · not Aitolian area of recruitment · not Achaian area of recruitment · not Italiote area of recruitment · not Ankonitan area of recruitment · not Cretan area of recruitment · not Bosporan area of recruitment · not Chersonesian area of recruitment · not Macedonian area of recruitment · not Greco bactrian area of recruitment · not Kyrenaean area of recruitment · not Pergamene area of recruitment · not Lycian area of recruitment · not Phrygian area of recruitment · not Bithynian area of recruitment · not Syracusan area of recruitment · not Pamphylian area of recruitment · not Messenian area of recruitment · Any Government \| Tier 2 Colony not built |
 | [Greek Thorakitai](/Tarnholm/ris-wiki/wiki/units-greek_thorakitai) | Tier 2 Military Industrial Complex · Reforms · Greek area of recruitment · not Achaian area of recruitment · not Aitolian area of recruitment · not Massaliote area of recruitment · not Syracusan area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built |
 | [Harian Night Fighters](/Tarnholm/ris-wiki/wiki/units-harian_night_fighters) | Tier 2 Military Industrial Complex · Harian area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built |
 | [Allobrogian Infantry](/Tarnholm/ris-wiki/wiki/units-helvetian_infantry) | Tier 2 Military Industrial Complex · Allobrogian area of recruitment · Dependency only \| Tier 1 Colony not built |
@@ -461,6 +463,7 @@ _No starting characters are defined for this faction._
 | [Thracian Sica Cavalry](/Tarnholm/ris-wiki/wiki/units-thracian_sica_cavalry) | Tier 2 Military Industrial Complex · Thracian area of recruitment · Reforms 2 · Dependency or Indirect Rule \| Tier 1 Colony not built |
 | [Thracian Hippakontistai](/Tarnholm/ris-wiki/wiki/units-thracian_skirmisher_cavalry) | Garrison Building or Tier 1 Military Industrial Complex · Thracian area of recruitment · Any Government \| Tier 2 Colony not built |
 | [Thracian Slingers](/Tarnholm/ris-wiki/wiki/units-thracian_slingers) | Garrison Building or Tier 1 Military Industrial Complex · Thracian area of recruitment · Any Government \| Tier 2 Colony not built |
+| [Thureophoroi](/Tarnholm/ris-wiki/wiki/units-thureophoroi) | Garrison Building or Tier 1 Military Industrial Complex · Reforms · Greek area of recruitment · not Gortynian area of recruitment · not Sicel area of recruitment · not Boiotian area of recruitment · not Aitolian area of recruitment · not Greco bactrian area of recruitment · not Lycian area of recruitment · not Pisidian area of recruitment · Any Government \| Tier 2 Colony not built |
 | [Thynoi Clubmen](/Tarnholm/ris-wiki/wiki/units-thynoi_clubmen) | Garrison Building or Tier 1 Military Industrial Complex · Thynian area of recruitment · Any Government \| Tier 2 Colony not built |
 | [Towered Forest Elephants](/Tarnholm/ris-wiki/wiki/units-towered_forest_elephants) | Tier 2 Military Industrial Complex · Elephants · not Indian area of recruitment · not Greco bactrian area of recruitment · not Seleucid · not Babylonian area of recruitment · not Syrian area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built |
 | [Celtic Cavalry](/Tarnholm/ris-wiki/wiki/units-treverian_noble_cavalry) | Tier 2 Military Industrial Complex · Gallic area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built |

@@ -1,8 +1,6 @@
-# legio vii paterna macedonica early
+# Legio VII Paterna Macedonica
 
 [← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
-
-> _This unit has no display name in the text files, so its internal name is shown._
 
 **Class:** heavy · **Category:** infantry · **Men per unit:** 40
 
@@ -10,7 +8,7 @@
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 27% |
+| Men per unit | 40 | `███·······` 28% |
 | Attack | 14 | `███████···` 73% |
 | Charge bonus | 13 | `█████·····` 53% |
 | Defence | 40 | `███████···` 74% |
@@ -22,7 +20,7 @@
 | Training | highly_trained | |
 | Recruitment cost | 1,621 dn | `███·······` 28% |
 | Upkeep per turn | 593 dn | `████······` 41% |
-| Turns to recruit | 16 |  |
+| Turns to recruit | 3 |  |
 
 ### Weapons
 
@@ -79,6 +77,8 @@ puts into words is left as the file writes it rather than given a meaning it nev
 
 _No recruitment route for this unit was found in the building files._
 
-> This unit has no written description in the mod yet.
+## Description
+
+Macedonica with two C:s!
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

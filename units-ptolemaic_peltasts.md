@@ -12,11 +12,11 @@
 |---|---:|---|
 | Men per unit | 60 | `█████████·` 89% |
 | Attack | 15 | `████████··` 84% |
-| Charge bonus | 11 | `████······` 39% |
+| Charge bonus | 11 | `████······` 40% |
 | Defence | 35 | `██████····` 58% |
 | &nbsp;&nbsp;· armour | 10 | `██████····` 55% |
-| &nbsp;&nbsp;· defence skill | 22 | `██████····` 59% |
-| &nbsp;&nbsp;· shield | 3 | `████······` 37% |
+| &nbsp;&nbsp;· defence skill | 22 | `██████····` 60% |
+| &nbsp;&nbsp;· shield | 3 | `████······` 38% |
 | Morale | 13 | `███████···` 71% |
 | Discipline | normal | |
 | Training | highly_trained | |

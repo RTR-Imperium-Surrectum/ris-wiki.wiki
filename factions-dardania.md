@@ -10,7 +10,7 @@
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/dardania.png" alt="Dardania" width="120" height="120" style="vertical-align:middle">
 
-**[Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/dardanian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Dardanian](/Tarnholm/ris-wiki/wiki/religions-dardanian) · **3** settlements · capital **Dardanopolis** · **7,100** people · **5** characters · **13** faction units · **434** regional
+**[Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/dardanian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Dardanian](/Tarnholm/ris-wiki/wiki/religions-dardanian) · **3** settlements · capital **Dardanopolis** · **7,100** people · **5** characters · **13** faction units · **437** regional
 
 </div>
 
@@ -54,13 +54,13 @@ Dardania begins with **3 settlements** and **7,100** people.
 
 ## Units you can recruit
 
-447 unit types are available to Dardania: 13 faction units and 434 regional. The requirement column is what the mod states for the easiest route to that unit.
+450 unit types are available to Dardania: 13 faction units and 437 regional. The requirement column is what the mod states for the easiest route to that unit.
 
 ### Faction units
 
 | Unit | Requires |
 |---|---|
-| [Ballistas](/Tarnholm/ris-wiki/wiki/units-ballistas) | Government Building · not [Small School (Civic)](/Tarnholm/ris-wiki/wiki/buildings-academic) |
+| [Ballistas](/Tarnholm/ris-wiki/wiki/units-ballistas) | Government Building · not [Academies](/Tarnholm/ris-wiki/wiki/buildings-academic) |
 | [Dardanian Light Cavalry](/Tarnholm/ris-wiki/wiki/units-dardanian_light_cavalry) | Garrison Building or Tier 1 Military Industrial Complex |
 | [Dardanian Noble Spearmen](/Tarnholm/ris-wiki/wiki/units-dardanian_noble_spearmen) | Tier 2 Military Industrial Complex |
 | [Dardanian Pikemen](/Tarnholm/ris-wiki/wiki/units-dardanian_pikemen) | Tier 2 Military Industrial Complex · Dardanian reform |
@@ -70,14 +70,14 @@ Dardania begins with **3 settlements** and **7,100** people.
 | [Illyrian Thureophoroi Cavalry](/Tarnholm/ris-wiki/wiki/units-illyrian_thureophoroi_cavalry) | Garrison Building or Tier 1 Military Industrial Complex · Illyrian thureophoroi cav reform |
 | [Southern Illyrian Skirmishers](/Tarnholm/ris-wiki/wiki/units-illyrian_warband) | Tier 2 Military Industrial Complex |
 | [Southern Illyrian General's Bodyguard](/Tarnholm/ris-wiki/wiki/units-illyrian_warlords_bodyguard) | Tier 2 Military Industrial Complex |
-| [Large Lithoboloi](/Tarnholm/ris-wiki/wiki/units-large_lithoboloi) | Government Building · not [Small School (Civic)](/Tarnholm/ris-wiki/wiki/buildings-academic) |
-| [Lithoboloi](/Tarnholm/ris-wiki/wiki/units-lithoboloi) | Government Building · not [Small School (Civic)](/Tarnholm/ris-wiki/wiki/buildings-academic) |
+| [Large Lithoboloi](/Tarnholm/ris-wiki/wiki/units-large_lithoboloi) | Government Building · not [Academies](/Tarnholm/ris-wiki/wiki/buildings-academic) |
+| [Lithoboloi](/Tarnholm/ris-wiki/wiki/units-lithoboloi) | Government Building · not [Academies](/Tarnholm/ris-wiki/wiki/buildings-academic) |
 | [Southern Illyrian Axemen](/Tarnholm/ris-wiki/wiki/units-southern_illyrian_axemen) | Garrison Building or Tier 1 Military Industrial Complex |
 
 ### Regional units (AOR)
 
 <details>
-<summary><strong>Show all 434 regional units</strong></summary>
+<summary><strong>Show all 437 regional units</strong></summary>
 
 | Unit | Requires |
 |---|---|
@@ -98,6 +98,7 @@ Dardania begins with **3 settlements** and **7,100** people.
 | [Aitolian Thureophoroi](/Tarnholm/ris-wiki/wiki/units-aitolian_thureophoroi) | Garrison Building or Tier 1 Military Industrial Complex · Aitolian area of recruitment · Any Government \| Tier 2 Colony not built |
 | [Akarnanian Hoplites](/Tarnholm/ris-wiki/wiki/units-akarnanian_hoplites) | Garrison Building or Tier 1 Military Industrial Complex · Akarnanian area of recruitment · Any Government \| Tier 2 Colony not built |
 | [Akarnanian Slingers](/Tarnholm/ris-wiki/wiki/units-akarnanian_slingers) | Garrison Building or Tier 1 Military Industrial Complex · Akarnanian area of recruitment · Any Government \| Tier 2 Colony not built |
+| [Alabandian Aspidophoroi](/Tarnholm/ris-wiki/wiki/units-alabandian_aspidophoroi) | Tier 2 Military Industrial Complex · Alabandian area of recruitment · Aspidophoroi two reforms · Any Government · not Direct Rule · not Tier 1 Colony |
 | [Alanic Horse Archers](/Tarnholm/ris-wiki/wiki/units-alanic_horse_archers) | Tier 2 Military Industrial Complex · Alanic area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built |
 | [Ankonitan Archers](/Tarnholm/ris-wiki/wiki/units-ankonitan_archers) | Tier 2 Military Industrial Complex · Ankonitan area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built |
 | [Ankonitan Hoplites](/Tarnholm/ris-wiki/wiki/units-ankonitan_hoplites) | Garrison Building or Tier 1 Military Industrial Complex · Ankonitan area of recruitment · Any Government \| Tier 2 Colony not built |
@@ -134,7 +135,7 @@ Dardania begins with **3 settlements** and **7,100** people.
 | [Autariatai Swordsmen](/Tarnholm/ris-wiki/wiki/units-autariatai_swordsmen) | Garrison Building or Tier 1 Military Industrial Complex · Autariataian area of recruitment · Any Government \| Tier 2 Colony not built |
 | [Babylonian Horse Archers](/Tarnholm/ris-wiki/wiki/units-babylonian_horse_archers) | Tier 2 Military Industrial Complex · Babylonian area of recruitment · Dependency only \| Tier 1 Colony not built |
 | [Bactrian Hoplites](/Tarnholm/ris-wiki/wiki/units-baktrian_hoplites) | Tier 2 Military Industrial Complex · Greco bactrian area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built |
-| [Bactrian Thureophoroi](/Tarnholm/ris-wiki/wiki/units-baktrian_thureophoroi) | Garrison Building or Tier 1 Military Industrial Complex · Greco bactrian area of recruitment · Any Government \| Tier 2 Colony not built |
+| [Bactrian Thureophoroi](/Tarnholm/ris-wiki/wiki/units-baktrian_thureophoroi) | Garrison Building or Tier 1 Military Industrial Complex · Greco bactrian area of recruitment · Any Government \| Tier 2 Colony not built · Bactria reforms |
 | [Mercenary Balearic Slingers](/Tarnholm/ris-wiki/wiki/units-balearic_slingers) | Tier 2 Military Industrial Complex · Balearic area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built |
 | [Bastarnian Infantry](/Tarnholm/ris-wiki/wiki/units-bastarnian_infantry) | Garrison Building or Tier 1 Military Industrial Complex · Bastarnian area of recruitment · Any Government \| Tier 2 Colony not built |
 | [Bastarnian Swordsmen](/Tarnholm/ris-wiki/wiki/units-bastarnian_swordsmen) | Tier 2 Military Industrial Complex · Bastarnian area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built |
@@ -299,7 +300,9 @@ Dardania begins with **3 settlements** and **7,100** people.
 | [Judaean Spearmen](/Tarnholm/ris-wiki/wiki/units-judaean_spearmen) | Garrison Building or Tier 1 Military Industrial Complex · Judaean area of recruitment · Any Government \| Tier 2 Colony not built |
 | [Kabylian Lancers](/Tarnholm/ris-wiki/wiki/units-kabylian_lancers) | Tier 2 Military Industrial Complex · Kabylean area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built |
 | [Karian Heavy Infantry](/Tarnholm/ris-wiki/wiki/units-karian_heavy_infantry) | Tier 2 Military Industrial Complex · Karian area of recruitment · Dependency only \| Tier 1 Colony not built |
+| [Karian Hoplites](/Tarnholm/ris-wiki/wiki/units-karian_hoplites) | Garrison Building or Tier 1 Military Industrial Complex · Karian area of recruitment · not Kaunian area of recruitment · Any Government · not Tier 2 Colony |
 | [Karian Light Infantry](/Tarnholm/ris-wiki/wiki/units-karian_light_infantry) | Garrison Building or Tier 1 Military Industrial Complex · Karian area of recruitment · Any Government \| Tier 2 Colony not built |
+| [Karian Thureophoroi](/Tarnholm/ris-wiki/wiki/units-karian_thureophoroi) | Tier 2 Military Industrial Complex · Karian area of recruitment · Any Government · not Direct Rule · not Tier 1 Colony |
 | [Kian Archers](/Tarnholm/ris-wiki/wiki/units-kian_archers) | Tier 2 Military Industrial Complex · Kian area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built |
 | [Kietaian Hillmen](/Tarnholm/ris-wiki/wiki/units-kietaian_hillmen) | Garrison Building or Tier 1 Military Industrial Complex · Cilician area of recruitment · Any Government \| Tier 2 Colony not built |
 | [Knossian Agelai](/Tarnholm/ris-wiki/wiki/units-knossian_erastai) | Garrison Building or Tier 1 Military Industrial Complex · Knossian area of recruitment · Any Government \| Tier 2 Colony not built |

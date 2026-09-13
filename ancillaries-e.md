@@ -792,7 +792,7 @@ Acquisition is tied to traits: [Reverent](/Tarnholm/ris-wiki/wiki/traits-r#rever
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/explorer.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">
 
-**Effects:** +1 Influence
+**Effects:** -5 Tax Collection, +10 Construction
 
 > From this man work, comes the greatest pieces of art! Chimaeras with eyes that seem to follow you, warriors frozen mid-charge, and gods whose bronze faces shift expression with the changing light.
 

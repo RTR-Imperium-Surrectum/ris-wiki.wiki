@@ -7,7 +7,7 @@
 | Playable factions | 19 | 230 | +211 | 12.1x |
 | Of those, holding territory at start | 19 | 215 | +196 | 11.3x |
 | Factions defined | 21 | 239 | +218 | 11.4x |
-| Factions holding territory at start | 21 | 218 | +197 | 10.4x |
+| Factions holding territory at start | 21 | 220 | +199 | 10.5x |
 | Cultures | 6 | 22 | +16 | 3.7x |
 
 ## What this means to play
@@ -17,9 +17,9 @@ RIS intends every faction to be playable except the ones that are not real playe
 230 of them.
 
 **The world is genuinely crowded.** Vanilla's 21 factions become
-239, of which 218 hold territory at the start. Most are
-small: 1,306 settlements shared between 218 factions
-averages **6.0 settlements each**, against
+239, of which 220 hold territory at the start. Most are
+small: 1,306 settlements shared between 220 factions
+averages **5.9 settlements each**, against
 **4.6** in vanilla. So the average state is a similar
 size — there are simply far more of them, and therefore far more neighbours.
 

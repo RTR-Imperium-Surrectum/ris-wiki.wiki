@@ -10,14 +10,14 @@
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 27% |
+| Men per unit | 40 | `███·······` 28% |
 | Attack | 14 | `███████···` 73% |
 | Charge bonus | 14 | `██████····` 60% |
 | Defence | 45 | `█████████·` 87% |
 | &nbsp;&nbsp;· armour | 11 | `███████···` 66% |
 | &nbsp;&nbsp;· defence skill | 29 | `█████████·` 91% |
 | &nbsp;&nbsp;· shield | 5 | `██████····` 58% |
-| Morale | 14 | `████████··` 79% |
+| Morale | 14 | `████████··` 80% |
 | Discipline | normal | |
 | Training | highly_trained | |
 | Recruitment cost | 1,776 dn | `████······` 38% |
@@ -88,8 +88,8 @@ A core roster unit for 4 factions, each able to raise it anywhere they hold the 
 
 | Building | Also requires |
 |---|---|
-| Direct Rule | Tier 3 Military Industrial Complex · Tier 2 Colony · Polybian reforms · not Marian reforms |
-| Homeland | Tier 2 Military Industrial Complex · Polybian reforms · not Marian reforms |
+| Direct Rule | Tier 3 Military Industrial Complex · Tier 2 Colony · Polybian reforms · not Late republican reforms |
+| Homeland | Tier 2 Military Industrial Complex · Polybian reforms · not Late republican reforms |
 
 </details>
 

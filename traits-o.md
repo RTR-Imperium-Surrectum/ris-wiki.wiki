@@ -2,7 +2,7 @@
 
 [← all traits](/Tarnholm/ris-wiki/wiki/traits) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-**41** traits whose display name begins with **O**.
+**42** traits whose display name begins with **O**.
 [A](/Tarnholm/ris-wiki/wiki/traits-a) · [B](/Tarnholm/ris-wiki/wiki/traits-b) · [C](/Tarnholm/ris-wiki/wiki/traits-c) · [D](/Tarnholm/ris-wiki/wiki/traits-d) · [E](/Tarnholm/ris-wiki/wiki/traits-e) · [F](/Tarnholm/ris-wiki/wiki/traits-f) · [G](/Tarnholm/ris-wiki/wiki/traits-g) · [H](/Tarnholm/ris-wiki/wiki/traits-h) · [I](/Tarnholm/ris-wiki/wiki/traits-i) · [J](/Tarnholm/ris-wiki/wiki/traits-j) · [K](/Tarnholm/ris-wiki/wiki/traits-k) · [L](/Tarnholm/ris-wiki/wiki/traits-l) · [M](/Tarnholm/ris-wiki/wiki/traits-m) · [N](/Tarnholm/ris-wiki/wiki/traits-n) · **O** · [P](/Tarnholm/ris-wiki/wiki/traits-p) · [Q](/Tarnholm/ris-wiki/wiki/traits-q) · [R](/Tarnholm/ris-wiki/wiki/traits-r) · [S](/Tarnholm/ris-wiki/wiki/traits-s) · [T](/Tarnholm/ris-wiki/wiki/traits-t) · [U](/Tarnholm/ris-wiki/wiki/traits-u) · [V](/Tarnholm/ris-wiki/wiki/traits-v) · [W](/Tarnholm/ris-wiki/wiki/traits-w) · [Y](/Tarnholm/ris-wiki/wiki/traits-y) · [Z](/Tarnholm/ris-wiki/wiki/traits-z)
 
 ### Oblivious about Geography
@@ -131,6 +131,26 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 </details>
 
 _No trigger in the file grants this trait. It comes from the campaign script, from birth, or from inheritance — the trait file itself does not say which._
+
+---
+
+### Odrysian Chieftains Ransomed
+
+Appears on family members — generals, governors, leaders.
+
+**Effects:** no stat effects
+
+> Following our conquest of an Odrysian city, some members of the Odrysian royal family were taken into custody. Unwilling to see their noble lineage broken, their kin sent emissaries with chests full of silver to purchase their freedom.
+
+<details>
+<summary>How it is gained — 2 triggers, enslave population, character selected (1 remove points)</summary>
+
+| When | Points | Chance | Conditions |
+|---|---|---:|---|
+| enslave population | +1 | 20% | `TargetFactionType odrysians and Trait Odrysian_Hostages < 1` |
+| character selected | loses1 | 100% | `Trait Odrysian_Hostages = 1` |
+
+</details>
 
 ---
 
@@ -670,7 +690,7 @@ Appears on family members — generals, governors, leaders · **4** levels · pu
 </details>
 
 <details>
-<summary>How it is gained — 57 triggers, at the end of the character's turn, on coming of age, when offered for marriage, when offered for adoption</summary>
+<summary>How it is gained — 56 triggers, at the end of the character's turn, on coming of age, when offered for marriage, when offered for adoption</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -688,31 +708,29 @@ Appears on family members — generals, governors, leaders · **4** levels · pu
 | when a building completes in the governed city | +1 | 25% | `SettlementBuildingFinished = treasury and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 ) and Trait Popularis < 3` |
 | when a building completes in the governed city | +2 | 100% | `SettlementBuildingFinished = imperial_treasury and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 ) and Trait Popularis < 3` |
 | when a building completes in the governed city | +1 | 25% | `SettlementBuildingFinished = imperial_treasury and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 ) and Trait Popularis < 3` |
-| when a building completes in the governed city | +2 | 100% | `SettlementBuildingFinished = slave_trader and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 ) and Trait Popularis < 3` |
-| when a building completes in the governed city | +2 | 100% | `SettlementBuildingFinished = slave_supply and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 ) and Trait Popularis < 3` |
-| when a building completes in the governed city | +1 | 25% | `SettlementBuildingFinished = slave_supply and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 ) and Trait Popularis < 3` |
+| when a building completes in the governed city | +2 | 100% | `SettlementBuildingFinished >= slave_trader and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 ) and Trait Popularis < 3` |
 | when a building completes in the governed city | +2 | 100% | `SettlementBuildingFinished = farms+3 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 ) and Trait Popularis < 3` |
 | when a building completes in the governed city | +1 | 25% | `SettlementBuildingFinished = farms+3 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 ) and Trait Popularis < 3` |
 | when a building completes in the governed city | +2 | 100% | `SettlementBuildingFinished = farms+4 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 ) and Trait Popularis < 3` |
 | when a building completes in the governed city | +1 | 25% | `SettlementBuildingFinished = farms+4 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 ) and Trait Popularis < 3` |
-| when a building completes in the governed city | +2 | 100% | `SettlementBuildingFinished = silk_supply and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| when a building completes in the governed city | +1 | 25% | `SettlementBuildingFinished = silk_supply and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| when a building completes in the governed city | +2 | 100% | `SettlementBuildingFinished = incense_supply and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| when a building completes in the governed city | +1 | 25% | `SettlementBuildingFinished = incense_supply and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| when a building completes in the governed city | +1 | 100% | `SettlementBuildingFinished = amber_supply and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| when a building completes in the governed city | +1 | 25% | `SettlementBuildingFinished = amber_supply and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| when a building completes in the governed city | +1 | 100% | `SettlementBuildingFinished = perfumes_supply and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| when a building completes in the governed city | +1 | 25% | `SettlementBuildingFinished = perfumes_supply and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| when a building completes in the governed city | +1 | 100% | `SettlementBuildingFinished = spices_supply and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| when a building completes in the governed city | +1 | 25% | `SettlementBuildingFinished = spices_supply and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| when a building completes in the governed city | +1 | 100% | `SettlementBuildingFinished = jewelry_supply and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| when a building completes in the governed city | +1 | 25% | `SettlementBuildingFinished = jewelry_supply and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| when a building completes in the governed city | +1 | 100% | `SettlementBuildingFinished = marble_supply and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| when a building completes in the governed city | +1 | 25% | `SettlementBuildingFinished = marble_supply and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| when a building completes in the governed city | +1 | 100% | `SettlementBuildingFinished = purple_dye_supply and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| when a building completes in the governed city | +1 | 25% | `SettlementBuildingFinished = purple_dye_supply and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| when a building completes in the governed city | +1 | 100% | `SettlementBuildingFinished = ivory_3 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| when a building completes in the governed city | +1 | 25% | `SettlementBuildingFinished = ivory_3 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
+| when a building completes in the governed city | +2 | 100% | `SettlementBuildingFinished >= silk_1 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
+| when a building completes in the governed city | +1 | 25% | `SettlementBuildingFinished >= silk_1 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
+| when a building completes in the governed city | +2 | 100% | `SettlementBuildingFinished >= incense_1 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
+| when a building completes in the governed city | +1 | 25% | `SettlementBuildingFinished >= incense_1 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
+| when a building completes in the governed city | +1 | 100% | `SettlementBuildingFinished >= amber_1 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
+| when a building completes in the governed city | +1 | 25% | `SettlementBuildingFinished >= amber_1 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
+| when a building completes in the governed city | +1 | 100% | `SettlementBuildingFinished >= perfumes_1 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
+| when a building completes in the governed city | +1 | 25% | `SettlementBuildingFinished >= perfumes_1 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
+| when a building completes in the governed city | +1 | 100% | `SettlementBuildingFinished >= spices_1 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
+| when a building completes in the governed city | +1 | 25% | `SettlementBuildingFinished >= spices_1 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
+| when a building completes in the governed city | +1 | 100% | `SettlementBuildingFinished >= jewelry_1 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
+| when a building completes in the governed city | +1 | 25% | `SettlementBuildingFinished >= jewelry_1 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
+| when a building completes in the governed city | +1 | 100% | `SettlementBuildingFinished >= marble_1 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
+| when a building completes in the governed city | +1 | 25% | `SettlementBuildingFinished >= marble_1 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
+| when a building completes in the governed city | +1 | 100% | `SettlementBuildingFinished >= purple_dye_1 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
+| when a building completes in the governed city | +1 | 25% | `SettlementBuildingFinished >= purple_dye_1 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
+| when a building completes in the governed city | +1 | 100% | `SettlementBuildingFinished >= ivory_1 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
+| when a building completes in the governed city | +1 | 25% | `SettlementBuildingFinished >= ivory_1 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
 | when a building completes in the governed city | +1 | 40% | `SettlementBuildingFinished >= temple and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
 | when a building completes in the governed city | +1 | 40% | `SettlementBuildingFinished = centralized_mint and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
 | when a building completes in the governed city | +2 | 50% | `SettlementBuildingFinished = royal_mint and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
@@ -725,12 +743,13 @@ Appears on family members — generals, governors, leaders · **4** levels · pu
 | when a building completes in the governed city | +1 | 30% | `SettlementBuildingFinished >= proconsuls_palace and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
 | when a building completes in the governed city | +1 | 100% | `SettlementBuildingFinished = imperial_palace and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
 | when a building completes in the governed city | +1 | 25% | `SettlementBuildingFinished = imperial_palace and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| ending a turn in a settlement | +1 | 10% | `GovernorLoyaltyLevel < loyalty_content and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
+| ending a turn in a settlement | +1 | 10% | `GovernorLoyaltyLevel < loyalty_content and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 ) and MajorEventActive "gracchi_reform"` |
 | at the end of the character's turn | +1 | 70% | `FatherTrait Optimate > 0 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 ) and Trait Popularis = 0 and Trait Optimate = 0` |
 | at the end of the character's turn | +2 | 15% | `FatherTrait Popularis > 2 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 ) and Trait Popularis = 0 and Trait Optimate = 0` |
-| at the end of the character's turn | +1 | 5% | `FactionLeaderTrait Optimate > 1 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 ) and Trait Popularis < 2` |
+| at the end of the character's turn | +1 | 5% | `FactionLeaderTrait Optimate > 1 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 ) and Trait Popularis < 3 and Trait Optimate < 4 and MajorEventActive "gracchi_reform"` |
+| at the end of the character's turn | +1 | 5% | `Attribute Command > 3 and DistanceCapital < 60 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 ) and Trait Popularis < 3 and Trait BadGeneral > 0 and Trait Selflessness < 5 and …` |
 | when a building completes in the governed city | +1 | 60% | `SettlementBuildingFinished >= slave_trader and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 ) and Trait Optimate > 2` |
-| when a building completes in the governed city | +1 | 40% | `SettlementBuildingFinished = pantheon and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 ) and Trait Optimate > 2` |
+| when a building completes in the governed city | +1 | 40% | `SettlementBuildingFinished = pantheon and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 ) and Trait Optimate > 2 and MajorEventActive "gracchi_reform"` |
 
 </details>
 
@@ -1120,7 +1139,7 @@ Appears on family members — generals, governors, leaders · **2** levels · pu
 <details>
 <summary>What the game says at each level</summary>
 
-**Overworked Barracks** — The barracks and military infrastructure of the settlement struggle to accommodate the large number of troops, leading to overcrowding and declining conditions. The barracks are so packed that soldiers are stacking like amphorae in a storage room.
+**Overworked Barracks** — The barracks and military infrastructure of the settlement struggle to accommodate the large number of troops, leading to overcrowding and declining conditions.
 
 **Deteriorating Conditions** — The garrison faces deteriorating conditions as the settlement’s military infrastructure fails to support the number of stationed troops. Poor living conditions are eroding morale and contributing to growing disorder within the ranks.
 

@@ -10,9 +10,9 @@
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 27% |
+| Men per unit | 40 | `███·······` 28% |
 | Attack | 13 | `██████····` 64% |
-| Charge bonus | 21 | `████████··` 76% |
+| Charge bonus | 21 | `████████··` 75% |
 | Defence | 50 | `█████████·` 94% |
 | &nbsp;&nbsp;· armour | 16 | `█████████·` 89% |
 | &nbsp;&nbsp;· defence skill | 29 | `█████████·` 91% |

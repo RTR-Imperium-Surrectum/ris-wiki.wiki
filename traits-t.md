@@ -2,7 +2,7 @@
 
 [← all traits](/Tarnholm/ris-wiki/wiki/traits) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-**77** traits whose display name begins with **T**.
+**78** traits whose display name begins with **T**.
 [A](/Tarnholm/ris-wiki/wiki/traits-a) · [B](/Tarnholm/ris-wiki/wiki/traits-b) · [C](/Tarnholm/ris-wiki/wiki/traits-c) · [D](/Tarnholm/ris-wiki/wiki/traits-d) · [E](/Tarnholm/ris-wiki/wiki/traits-e) · [F](/Tarnholm/ris-wiki/wiki/traits-f) · [G](/Tarnholm/ris-wiki/wiki/traits-g) · [H](/Tarnholm/ris-wiki/wiki/traits-h) · [I](/Tarnholm/ris-wiki/wiki/traits-i) · [J](/Tarnholm/ris-wiki/wiki/traits-j) · [K](/Tarnholm/ris-wiki/wiki/traits-k) · [L](/Tarnholm/ris-wiki/wiki/traits-l) · [M](/Tarnholm/ris-wiki/wiki/traits-m) · [N](/Tarnholm/ris-wiki/wiki/traits-n) · [O](/Tarnholm/ris-wiki/wiki/traits-o) · [P](/Tarnholm/ris-wiki/wiki/traits-p) · [Q](/Tarnholm/ris-wiki/wiki/traits-q) · [R](/Tarnholm/ris-wiki/wiki/traits-r) · [S](/Tarnholm/ris-wiki/wiki/traits-s) · **T** · [U](/Tarnholm/ris-wiki/wiki/traits-u) · [V](/Tarnholm/ris-wiki/wiki/traits-v) · [W](/Tarnholm/ris-wiki/wiki/traits-w) · [Y](/Tarnholm/ris-wiki/wiki/traits-y) · [Z](/Tarnholm/ris-wiki/wiki/traits-z)
 
 ### Tamias
@@ -345,7 +345,7 @@ Appears on family members — generals, governors, leaders · at most **5** char
 
 **Effects:** -1 Influence
 
-> Like Socrates' wife, this man's spouse has a temper that would make even the calmest philosopher think twice before intervening. They say that one day, after a particularly fierce argument, Socrate's wife poured a bucket of water over his head. Socrates calmly remarked, "After thunder comes the rain."
+> Like Socrates' wife, this man's spouse has a temper that would make even the calmest person think twice before intervening. They say that one day, after a particularly fierce argument, Socrate's wife poured a bucket of water over his head. Socrates calmly remarked, "After thunder comes the rain."
 
 <details>
 <summary>How it is gained — 16 triggers, on marriage, when offered for adoption, when offered for marriage, lesser general offered for adoption</summary>
@@ -1508,7 +1508,7 @@ Appears on family members — generals, governors, leaders · never on 21 of the
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| when a building completes in the governed city | +1 | 40% | `SettlementBuildingFinished = pantheon and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 ) and Trait Optimate > 2` |
+| when a building completes in the governed city | +1 | 40% | `SettlementBuildingFinished = pantheon and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 ) and Trait Optimate > 2 and MajorEventActive "gracchi_reform"` |
 
 </details>
 
@@ -2169,7 +2169,7 @@ Retinue whose arrival is tied to this trait: [Marcus Porcius Cato Censorius](/Ta
 | at the start of the character's turn | +1 | 10% | `Trait STRating < 1 and Trait Selflessness > 3 and Trait Temperament = 3 and AgentType = family` |
 | at the start of the character's turn | +3 | 5% | `Trait STRating < 1 and Trait Selflessness > 3 and Trait Temperament = 3 and AgentType = family` |
 | at the start of the character's turn | +3 | 5% | `Trait STRating < 1 and Trait Selflessness = 5 and Trait Temperament = 5 and AgentType = family` |
-| ending a turn in a settlement | +1 | 1% | `RemainingMPPercentage = 100 and SettlementBuildingExists >= magistrate_court and Trait Selflessness > 4 and Trait Temperament > 3` |
+| ending a turn in a settlement | +1 | 1% | `RemainingMPPercentage > 90 and SettlementBuildingExists >= magistrate_court and Trait Selflessness > 4 and Trait Temperament > 3` |
 | on coming of age | +1 | 15% | `FatherTrait Corrupt >= 1` |
 | on coming of age | +1 | 30% | `FatherTrait Upright >= 1` |
 | on coming of age | +1 | 12% | always |
@@ -2207,6 +2207,27 @@ Appears on family members — generals, governors, leaders · at most **2** char
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
 | at the end of the character's turn | +1 | 1% | `Trait Pompous > 0 and CultureType greek and Trait VictorOthersVirtue > 2 and Attribute Influence > 5 and Trait Insane < 1 and Trait NaturalEnergy < 3 and Trait Baryphron < 1 and Trait Tryphon < 1 and Trait Kallinikos < 1…` |
+
+</details>
+
+---
+
+### Turdetanian Elders Liberated
+
+Appears on family members — generals, governors, leaders.
+
+**Effects:** no stat effects
+
+> The capture of a wealthy Turdetanian city saw prominent magistrates and magnates of the Turdetani taken into our custody. Renowned for their vast mineral wealth, the city elders quickly organized a large ransom.
+
+<details>
+<summary>How it is gained — 3 triggers, enslave population, character selected (1 remove points)</summary>
+
+| When | Points | Chance | Conditions |
+|---|---|---:|---|
+| enslave population | +1 | 30% | `TargetFactionType asta and Trait Turdetanian_Hostages < 1` |
+| enslave population | +1 | 30% | `TargetFactionType carmo and Trait Turdetanian_Hostages < 1` |
+| character selected | loses1 | 100% | `Trait Turdetanian_Hostages = 1` |
 
 </details>
 

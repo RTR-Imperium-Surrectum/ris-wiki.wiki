@@ -2,10 +2,12 @@
 
 [← all regions](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-**Its settlement is [Han Settlement](/Tarnholm/ris-wiki/wiki/settlements-Han_Settlement)**, held at the campaign start by [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)). That page has the town —
+**Its settlement is [Han Settlement](/Tarnholm/ris-wiki/wiki/settlements-Han_Settlement)**. That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Iranian](/Tarnholm/ris-wiki/wiki/religions-iranian) 100%
+
+This region begins **independent**. If it revolts, the rebels are Saka.
 
 ## Trade goods
 

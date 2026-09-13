@@ -4,13 +4,13 @@
 
 <a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/iberian_heavy_cavalry_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/iberian_heavy_cavalry.png" alt="Scutarii Cavalry unit card" width="164" align="right"></a>
 
-**Class:** heavy · **Category:** cavalry · **Men per unit:** 30
+**Class:** heavy · **Category:** cavalry · **Men per unit:** 32
 
 ## Stats
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 30 | `█·········` 8% |
+| Men per unit | 32 | `███·······` 26% |
 | Attack | 10 | `███·······` 28% |
 | Charge bonus | 24 | `████████··` 81% |
 | Defence | 29 | `████······` 41% |
@@ -20,8 +20,8 @@
 | Morale | 12 | `██████····` 58% |
 | Discipline | normal | |
 | Training | highly_trained | |
-| Recruitment cost | 2,249 dn | `██████····` 60% |
-| Upkeep per turn | 905 dn | `█████████·` 86% |
+| Recruitment cost | 2,252 dn | `██████····` 60% |
+| Upkeep per turn | 907 dn | `█████████·` 86% |
 | Turns to recruit | 3 |  |
 
 ### Weapons
@@ -63,7 +63,7 @@
 | Food consumed (low / high) | 60 / 300 |
 | Mass per man | 3.03 |
 | Formation: close / loose | 2 x 4.8 / 3 x 7.2 · 5 ranks · square |
-| Men per unit | 30 as the unit file states — the game multiplies this by your unit size |
+| Men per unit | 32 as the unit file states — the game multiplies this by your unit size |
 
 
 **In battle:** Very good stamina

@@ -10,7 +10,7 @@
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/romans_julii.png" alt="Rome" width="120" height="120" style="vertical-align:middle">
 
-**[Roman](/Tarnholm/ris-wiki/wiki/cultures-roman)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/italic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Italic](/Tarnholm/ris-wiki/wiki/religions-italic) · **26** settlements · capital **Rome** · **78,300** people · **30** characters · **24** faction units · **438** regional
+**[Roman](/Tarnholm/ris-wiki/wiki/cultures-roman)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/italic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Italic](/Tarnholm/ris-wiki/wiki/religions-italic) · **26** settlements · capital **Rome** · **78,300** people · **30** characters · **25** faction units · **441** regional
 
 </div>
 
@@ -158,41 +158,42 @@ Rome begins with **26 settlements** and **78,300** people.
 
 ## Units you can recruit
 
-462 unit types are available to Rome: 24 faction units and 438 regional. The requirement column is what the mod states for the easiest route to that unit.
+466 unit types are available to Rome: 25 faction units and 441 regional. The requirement column is what the mod states for the easiest route to that unit.
 
 ### Faction units
 
 | Unit | Requires |
 |---|---|
-| [Ballistas](/Tarnholm/ris-wiki/wiki/units-ballistas) | Government Building · not [Small School (Civic)](/Tarnholm/ris-wiki/wiki/buildings-academic) |
-| [Large Lithoboloi](/Tarnholm/ris-wiki/wiki/units-large_lithoboloi) | Government Building · not [Small School (Civic)](/Tarnholm/ris-wiki/wiki/buildings-academic) |
+| [Ballistas](/Tarnholm/ris-wiki/wiki/units-ballistas) | Government Building · not [Academies](/Tarnholm/ris-wiki/wiki/buildings-academic) |
+| [Large Lithoboloi](/Tarnholm/ris-wiki/wiki/units-large_lithoboloi) | Government Building · not [Academies](/Tarnholm/ris-wiki/wiki/buildings-academic) |
 | [Legatus Legionis](/Tarnholm/ris-wiki/wiki/units-legatus_legionis) | Tier 2 Military Industrial Complex · Marian reforms |
 | [Legionary Cohort](/Tarnholm/ris-wiki/wiki/units-legionary_cohort) | Garrison Building or Tier 1 Military Industrial Complex · Marian reforms |
 | [First Cohort](/Tarnholm/ris-wiki/wiki/units-legionary_first_cohort) | Tier 2 Military Industrial Complex · Marian reforms |
-| [Lithoboloi](/Tarnholm/ris-wiki/wiki/units-lithoboloi) | Government Building · not [Small School (Civic)](/Tarnholm/ris-wiki/wiki/buildings-academic) |
+| [Lithoboloi](/Tarnholm/ris-wiki/wiki/units-lithoboloi) | Government Building · not [Academies](/Tarnholm/ris-wiki/wiki/buildings-academic) |
 | [Cohors Thracum Sagittariorum](/Tarnholm/ris-wiki/wiki/units-roman_archer_auxillia) | Garrison Building or Tier 1 Military Industrial Complex · Marian reforms |
 | [Equites (Early)](/Tarnholm/ris-wiki/wiki/units-roman_equites_early) | Garrison Building or Tier 1 Military Industrial Complex · Camillan area of recruitment · not Marian reforms · not Polybian reforms |
 | [Funditores](/Tarnholm/ris-wiki/wiki/units-roman_funditores) | Garrison Building or Tier 1 Military Industrial Complex · Camillan area of recruitment |
 | [Hastati (Early)](/Tarnholm/ris-wiki/wiki/units-roman_hastati_early) | Garrison Building or Tier 1 Military Industrial Complex · Camillan area of recruitment · not Marian reforms · not Polybian reforms |
 | [Late Praetorian Cohort](/Tarnholm/ris-wiki/wiki/units-roman_late_praetorian) | Tier 2 Military Industrial Complex · Marian reforms |
 | [Leves](/Tarnholm/ris-wiki/wiki/units-roman_leves) | Garrison Building or Tier 1 Military Industrial Complex · Camillan area of recruitment · not Marian reforms · not Polybian reforms |
-| [Equites (Polybian)](/Tarnholm/ris-wiki/wiki/units-roman_polybian_equites) | Garrison Building or Tier 1 Military Industrial Complex · Polybian reforms · not Marian reforms |
-| [Hastati (Polybian)](/Tarnholm/ris-wiki/wiki/units-roman_polybian_hastati) | Garrison Building or Tier 1 Military Industrial Complex · Polybian reforms · not Marian reforms |
-| [Principes (Polybian)](/Tarnholm/ris-wiki/wiki/units-roman_polybian_principes) | Tier 2 Military Industrial Complex · Polybian reforms · not Marian reforms |
+| [Leves Armaturae](/Tarnholm/ris-wiki/wiki/units-roman_leves_armaturae) | Garrison Building or Tier 1 Military Industrial Complex · Tier 1 Colony · Late republican reforms · not Marian reforms |
+| [Equites (Polybian)](/Tarnholm/ris-wiki/wiki/units-roman_polybian_equites) | Garrison Building or Tier 1 Military Industrial Complex · Polybian reforms · not Late republican reforms |
+| [Hastati (Polybian)](/Tarnholm/ris-wiki/wiki/units-roman_polybian_hastati) | Garrison Building or Tier 1 Military Industrial Complex · Polybian reforms · not Late republican reforms |
+| [Principes (Polybian)](/Tarnholm/ris-wiki/wiki/units-roman_polybian_principes) | Tier 2 Military Industrial Complex · Polybian reforms · not Late republican reforms |
 | [Socii Cavalry Extraordinarii](/Tarnholm/ris-wiki/wiki/units-roman_polybian_socii_cavalry_ext) | Tier 2 Military Industrial Complex · Polybian reforms · not Marian reforms |
-| [Socii Cohort](/Tarnholm/ris-wiki/wiki/units-roman_polybian_socii_cohort) | Garrison Building or Tier 1 Military Industrial Complex · Polybian reforms · not Marian reforms |
-| [Socii Extraordinarii](/Tarnholm/ris-wiki/wiki/units-roman_polybian_socii_extraordinarii) | Tier 2 Military Industrial Complex · Polybian reforms · not Marian reforms |
-| [Triarii (Polybian)](/Tarnholm/ris-wiki/wiki/units-roman_polybian_triarii) | Tier 2 Military Industrial Complex · Polybian reforms · not Marian reforms |
+| [Socii Cohort](/Tarnholm/ris-wiki/wiki/units-roman_polybian_socii_cohort) | Garrison Building or Tier 1 Military Industrial Complex · Polybian reforms · not Late republican reforms |
+| [Socii Extraordinarii](/Tarnholm/ris-wiki/wiki/units-roman_polybian_socii_extraordinarii) | Tier 2 Military Industrial Complex · Polybian reforms · not Late republican reforms |
+| [Triarii (Polybian)](/Tarnholm/ris-wiki/wiki/units-roman_polybian_triarii) | Tier 2 Military Industrial Complex · Polybian reforms · not Late republican reforms |
 | [Roman Praetorian Cavalry](/Tarnholm/ris-wiki/wiki/units-roman_praetorian_cavalry) | Tier 2 Military Industrial Complex · Marian reforms |
 | [Principes (Early)](/Tarnholm/ris-wiki/wiki/units-roman_principes_early) | Garrison Building or Tier 1 Military Industrial Complex · Camillan area of recruitment · not Marian reforms · not Polybian reforms |
 | [Rorarii](/Tarnholm/ris-wiki/wiki/units-roman_rorarii) | Garrison Building or Tier 1 Military Industrial Complex · Camillan area of recruitment · not Marian reforms · not Polybian reforms |
 | [Triarii (Early)](/Tarnholm/ris-wiki/wiki/units-roman_triarii_early) | Tier 2 Military Industrial Complex · Camillan area of recruitment · not Marian reforms · not Polybian reforms |
-| [Velites](/Tarnholm/ris-wiki/wiki/units-roman_velite_remastered) | Garrison Building or Tier 1 Military Industrial Complex · Polybian reforms · not Marian reforms |
+| [Velites](/Tarnholm/ris-wiki/wiki/units-roman_velite_remastered) | Garrison Building or Tier 1 Military Industrial Complex · Polybian reforms · not Late republican reforms |
 
 ### Regional units (AOR)
 
 <details>
-<summary><strong>Show all 438 regional units</strong></summary>
+<summary><strong>Show all 441 regional units</strong></summary>
 
 | Unit | Requires |
 |---|---|
@@ -213,6 +214,7 @@ Rome begins with **26 settlements** and **78,300** people.
 | [Aitolian Thureophoroi](/Tarnholm/ris-wiki/wiki/units-aitolian_thureophoroi) | Garrison Building or Tier 1 Military Industrial Complex · Aitolian area of recruitment · Any Government \| Tier 2 Colony not built |
 | [Akarnanian Hoplites](/Tarnholm/ris-wiki/wiki/units-akarnanian_hoplites) | Garrison Building or Tier 1 Military Industrial Complex · Akarnanian area of recruitment · Any Government \| Tier 2 Colony not built |
 | [Akarnanian Slingers](/Tarnholm/ris-wiki/wiki/units-akarnanian_slingers) | Garrison Building or Tier 1 Military Industrial Complex · Akarnanian area of recruitment · Any Government \| Tier 2 Colony not built |
+| [Alabandian Aspidophoroi](/Tarnholm/ris-wiki/wiki/units-alabandian_aspidophoroi) | Tier 2 Military Industrial Complex · Alabandian area of recruitment · Aspidophoroi two reforms · Any Government · not Direct Rule · not Tier 1 Colony |
 | [Alanic Horse Archers](/Tarnholm/ris-wiki/wiki/units-alanic_horse_archers) | Tier 2 Military Industrial Complex · Alanic area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built |
 | [Ankonitan Archers](/Tarnholm/ris-wiki/wiki/units-ankonitan_archers) | Tier 2 Military Industrial Complex · Ankonitan area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built |
 | [Ankonitan Hoplites](/Tarnholm/ris-wiki/wiki/units-ankonitan_hoplites) | Garrison Building or Tier 1 Military Industrial Complex · Ankonitan area of recruitment · Any Government \| Tier 2 Colony not built |
@@ -249,7 +251,7 @@ Rome begins with **26 settlements** and **78,300** people.
 | [Autariatai Swordsmen](/Tarnholm/ris-wiki/wiki/units-autariatai_swordsmen) | Garrison Building or Tier 1 Military Industrial Complex · Autariataian area of recruitment · Any Government \| Tier 2 Colony not built |
 | [Babylonian Horse Archers](/Tarnholm/ris-wiki/wiki/units-babylonian_horse_archers) | Tier 2 Military Industrial Complex · Babylonian area of recruitment · Dependency only \| Tier 1 Colony not built |
 | [Bactrian Hoplites](/Tarnholm/ris-wiki/wiki/units-baktrian_hoplites) | Tier 2 Military Industrial Complex · Greco bactrian area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built |
-| [Bactrian Thureophoroi](/Tarnholm/ris-wiki/wiki/units-baktrian_thureophoroi) | Garrison Building or Tier 1 Military Industrial Complex · Greco bactrian area of recruitment · Any Government \| Tier 2 Colony not built |
+| [Bactrian Thureophoroi](/Tarnholm/ris-wiki/wiki/units-baktrian_thureophoroi) | Garrison Building or Tier 1 Military Industrial Complex · Greco bactrian area of recruitment · Any Government \| Tier 2 Colony not built · Bactria reforms |
 | [Mercenary Balearic Slingers](/Tarnholm/ris-wiki/wiki/units-balearic_slingers) | Tier 2 Military Industrial Complex · Balearic area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built |
 | [Bastarnian Infantry](/Tarnholm/ris-wiki/wiki/units-bastarnian_infantry) | Garrison Building or Tier 1 Military Industrial Complex · Bastarnian area of recruitment · Any Government \| Tier 2 Colony not built |
 | [Bastarnian Swordsmen](/Tarnholm/ris-wiki/wiki/units-bastarnian_swordsmen) | Tier 2 Military Industrial Complex · Bastarnian area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built |
@@ -418,7 +420,9 @@ Rome begins with **26 settlements** and **78,300** people.
 | [Judaean Spearmen](/Tarnholm/ris-wiki/wiki/units-judaean_spearmen) | Garrison Building or Tier 1 Military Industrial Complex · Judaean area of recruitment · Any Government \| Tier 2 Colony not built |
 | [Kabylian Lancers](/Tarnholm/ris-wiki/wiki/units-kabylian_lancers) | Tier 2 Military Industrial Complex · Kabylean area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built |
 | [Karian Heavy Infantry](/Tarnholm/ris-wiki/wiki/units-karian_heavy_infantry) | Tier 2 Military Industrial Complex · Karian area of recruitment · Dependency only \| Tier 1 Colony not built |
+| [Karian Hoplites](/Tarnholm/ris-wiki/wiki/units-karian_hoplites) | Garrison Building or Tier 1 Military Industrial Complex · Karian area of recruitment · not Kaunian area of recruitment · Any Government · not Tier 2 Colony |
 | [Karian Light Infantry](/Tarnholm/ris-wiki/wiki/units-karian_light_infantry) | Garrison Building or Tier 1 Military Industrial Complex · Karian area of recruitment · Any Government \| Tier 2 Colony not built |
+| [Karian Thureophoroi](/Tarnholm/ris-wiki/wiki/units-karian_thureophoroi) | Tier 2 Military Industrial Complex · Karian area of recruitment · Any Government · not Direct Rule · not Tier 1 Colony |
 | [Kian Archers](/Tarnholm/ris-wiki/wiki/units-kian_archers) | Tier 2 Military Industrial Complex · Kian area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built |
 | [Kietaian Hillmen](/Tarnholm/ris-wiki/wiki/units-kietaian_hillmen) | Garrison Building or Tier 1 Military Industrial Complex · Cilician area of recruitment · Any Government \| Tier 2 Colony not built |
 | [Knossian Agelai](/Tarnholm/ris-wiki/wiki/units-knossian_erastai) | Garrison Building or Tier 1 Military Industrial Complex · Knossian area of recruitment · Any Government \| Tier 2 Colony not built |

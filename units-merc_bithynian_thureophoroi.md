@@ -6,32 +6,32 @@
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building. The mod calls it "Bithynian Thureophoroi"; this wiki prefixes "Mercenary" so the roster reads unambiguously.
 
-**Class:** spearmen · **Category:** infantry · **Men per unit:** 60
+**Class:** spearmen · **Category:** infantry · **Men per unit:** 40
 
 ## Stats
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 60 | `█████████·` 89% |
-| Attack | 10 | `███·······` 28% |
-| Charge bonus | 2 | `█·········` 11% |
-| Defence | 30 | `████······` 44% |
+| Men per unit | 40 | `███·······` 28% |
+| Attack | 13 | `██████····` 64% |
+| Charge bonus | 8 | `███·······` 31% |
+| Defence | 31 | `█████·····` 47% |
 | &nbsp;&nbsp;· armour | 3 | `██········` 22% |
-| &nbsp;&nbsp;· defence skill | 22 | `██████····` 59% |
+| &nbsp;&nbsp;· defence skill | 23 | `███████···` 66% |
 | &nbsp;&nbsp;· shield | 5 | `██████····` 58% |
-| Morale | 7 | `█·········` 11% |
-| Discipline | low | |
+| Morale | 11 | `████······` 40% |
+| Discipline | normal | |
 | Training | untrained | |
-| Recruitment cost | 2,325 dn | `██████····` 63% |
-| Upkeep per turn | 567 dn | `███·······` 33% |
+| Recruitment cost | 2,427 dn | `███████···` 69% |
+| Upkeep per turn | 592 dn | `████······` 41% |
 | Turns to recruit | 2 |  |
 
 ### Weapons
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 10 | 6 |
-| Charge bonus | 2 | 5 |
+| Attack | 13 | 11 |
+| Charge bonus | 8 | 11 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | piercing |
 | Projectile | javelin | — |
@@ -44,9 +44,9 @@
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 30 | — |
+| Total | 31 | — |
 | Armour | 3 | — |
-| Defence skill | 22 | — |
+| Defence skill | 23 | — |
 | Shield | 5 | — |
 | Material | flesh | — |
 
@@ -62,7 +62,7 @@
 | Food consumed (low / high) | 60 / 300 |
 | Mass per man | 0.96 |
 | Formation: close / loose | 1 x 1.2 / 2 x 2.4 · 5 ranks · square |
-| Men per unit | 60 as the unit file states — the game multiplies this by your unit size |
+| Men per unit | 40 as the unit file states — the game multiplies this by your unit size |
 
 
 **In battle:** Can sap · Very good stamina

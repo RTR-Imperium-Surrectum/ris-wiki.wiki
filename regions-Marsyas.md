@@ -35,7 +35,7 @@ a homeland unlocks, a mineral the mines chain needs.
 
 | | |
 |---|---|
-| Recruitment zones | [Karian](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#karian), [Ferrata early](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#ferrata-early) |
+| Recruitment zones | [Karian](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#karian), Alabandian, [Ferrata early](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#ferrata-early) |
 | Cultural homeland | [Chrysaorian](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#chrysaorian) |
 | Geography and gating | Asia minor |
 

@@ -556,7 +556,7 @@ Retinue whose arrival is tied to this trait: [Druidic Doctor](/Tarnholm/ris-wiki
 | lesser general offered for adoption | +2 | 5% | `Trait NaturalIntelligence < 3 and Trait NaturalCharisma > 2 and Trait NaturalEnergy < 3` |
 | lesser general offered for adoption | +2 | 6% | `Trait NaturalIntelligence > 2 and Trait NaturalCharisma < 3 and Trait NaturalEnergy < 3` |
 | lesser general offered for adoption | +2 | 1% | `Trait NaturalIntelligence > 2 and Trait NaturalCharisma > 2 and Trait NaturalEnergy < 3` |
-| ending a turn in a settlement | +1 | 1% | `RemainingMPPercentage = 100 and SettlementBuildingExists >= hospital_2 and Trait Hypochondriac > 0 and Trait Hypochondriac < 3` |
+| ending a turn in a settlement | +1 | 1% | `RemainingMPPercentage > 90 and SettlementBuildingExists >= hospital_2 and Trait Hypochondriac > 0 and Trait Hypochondriac < 3` |
 | on coming of age | +2 | 2% | always |
 | on coming of age | +2 | 1% | `Trait NaturalEnergy < 3` |
 | at the end of the character's turn | +1 | 1% | `Trait NaturalEnergy < 3 and Trait Temperament < 4 and Trait Hypochondriac < 3 and RandomPercent < 40` |
@@ -708,7 +708,7 @@ Retinue whose arrival is tied to this trait: [Treasurer](/Tarnholm/ris-wiki/wiki
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| ending a turn in a settlement | +1 | 1% | `RemainingMPPercentage = 100 and SettlementBuildingExists >= forum and RandomPercent < 20` |
+| ending a turn in a settlement | +1 | 1% | `RemainingMPPercentage > 90 and SettlementBuildingExists >= forum and RandomPercent < 20` |
 | on coming of age | +1 | 2% | `Trait Selflessness < 2` |
 | on coming of age | +1 | 2% | `Trait Selflessness < 4` |
 | ending a turn in a settlement | +1 | 1% | `CharacterIsLocal and SettlementOrderLevel law <= 4 and RandomPercent < 11` |
@@ -2021,7 +2021,7 @@ Appears on family members — generals, governors, leaders · **3** levels · pu
 |---|---:|---|
 | **Freed from Slavery** | 1 | -2 Influence, +1 Management |
 | **Purchased His Freedom** | 2 | -1 Influence, +2 Management, +10 Tax Collection |
-| **Broke His Bonds** | 3 | -2 Influence, -4 Mining, +2 Infantry Command, -2 Squalor, +2 Ambush |
+| **Broke His Bonds** | 3 | -2 Influence, -4 Mining, +2 Infantry Command, -1 Squalor, +2 Ambush |
 
 <details>
 <summary>What the game says at each level</summary>
@@ -2145,26 +2145,26 @@ Appears on every character, agents included · **7** levels.
 |---|---|---:|---|
 | agent created | +1 | 100% | `not FactionType slave and AgentType = spy` |
 | agent created | +1 | 100% | `not FactionType slave and AgentType = assassin` |
-| ending a turn in a settlement | +1 | 50% | `Trait AgentTraining = 1 and RemainingMPPercentage = 100 and SettlementBuildingExists = forum and Trait NaturalSpySkill < 2 and Trait AgentTraining < 3` |
-| ending a turn in a settlement | +1 | 75% | `Trait AgentTraining = 1 and RemainingMPPercentage = 100 and SettlementBuildingExists = great_forum and Trait NaturalSpySkill < 2 and Trait AgentTraining < 2` |
-| ending a turn in a settlement | +1 | 100% | `Trait AgentTraining = 1 and RemainingMPPercentage = 100 and SettlementBuildingExists = curia and Trait NaturalSpySkill < 2 and Trait AgentTraining < 2` |
-| ending a turn in a settlement | +1 | 75% | `Trait AgentTraining < 5 and RemainingMPPercentage = 100 and SettlementBuildingExists = forum and Trait NaturalSpySkill = 2` |
-| ending a turn in a settlement | +1 | 10% | `Trait AgentTraining < 5 and RemainingMPPercentage = 100 and SettlementBuildingExists = great_forum and Trait NaturalSpySkill = 2` |
-| ending a turn in a settlement | +1 | 10% | `Trait AgentTraining < 6 and RemainingMPPercentage = 100 and SettlementBuildingExists = curia and Trait NaturalSpySkill = 2` |
-| ending a turn in a settlement | +1 | 100% | `Trait AgentTraining < 6 and RemainingMPPercentage = 100 and SettlementBuildingExists = forum and Trait NaturalSpySkill = 3` |
-| ending a turn in a settlement | +1 | 10% | `Trait AgentTraining < 6 and RemainingMPPercentage = 100 and SettlementBuildingExists = great_forum and Trait NaturalSpySkill = 3` |
-| ending a turn in a settlement | +1 | 15% | `Trait AgentTraining < 6 and RemainingMPPercentage = 100 and SettlementBuildingExists = curia and Trait NaturalSpySkill = 3` |
-| ending a turn in a settlement | +1 | 1% | `Trait AgentTraining < 6 and RemainingMPPercentage = 100 and SettlementBuildingExists >= market and Trait SpyIntelligence > 0` |
+| ending a turn in a settlement | +1 | 50% | `Trait AgentTraining = 1 and RemainingMPPercentage > 90 and SettlementBuildingExists = forum and Trait NaturalSpySkill < 2 and Trait AgentTraining < 3` |
+| ending a turn in a settlement | +1 | 75% | `Trait AgentTraining = 1 and RemainingMPPercentage > 90 and SettlementBuildingExists = great_forum and Trait NaturalSpySkill < 2 and Trait AgentTraining < 2` |
+| ending a turn in a settlement | +1 | 100% | `Trait AgentTraining = 1 and RemainingMPPercentage > 90 and SettlementBuildingExists = curia and Trait NaturalSpySkill < 2 and Trait AgentTraining < 2` |
+| ending a turn in a settlement | +1 | 75% | `Trait AgentTraining < 5 and RemainingMPPercentage > 90 and SettlementBuildingExists = forum and Trait NaturalSpySkill = 2` |
+| ending a turn in a settlement | +1 | 10% | `Trait AgentTraining < 5 and RemainingMPPercentage > 90 and SettlementBuildingExists = great_forum and Trait NaturalSpySkill = 2` |
+| ending a turn in a settlement | +1 | 10% | `Trait AgentTraining < 6 and RemainingMPPercentage > 90 and SettlementBuildingExists = curia and Trait NaturalSpySkill = 2` |
+| ending a turn in a settlement | +1 | 100% | `Trait AgentTraining < 6 and RemainingMPPercentage > 90 and SettlementBuildingExists = forum and Trait NaturalSpySkill = 3` |
+| ending a turn in a settlement | +1 | 10% | `Trait AgentTraining < 6 and RemainingMPPercentage > 90 and SettlementBuildingExists = great_forum and Trait NaturalSpySkill = 3` |
+| ending a turn in a settlement | +1 | 15% | `Trait AgentTraining < 6 and RemainingMPPercentage > 90 and SettlementBuildingExists = curia and Trait NaturalSpySkill = 3` |
+| ending a turn in a settlement | +1 | 1% | `Trait AgentTraining < 6 and RemainingMPPercentage > 90 and SettlementBuildingExists >= market and Trait SpyIntelligence > 0` |
 | at the end of the character's turn | +4 | 100% | `Trait AgentTraining = 1 and Trait GoodSpy > 0 and Trait AgentTraining < 2` |
-| ending a turn in a settlement | +1 | 50% | `Trait AgentTraining = 1 and RemainingMPPercentage = 100 and SettlementBuildingExists = forum and Trait NaturalAssassinSkill < 2 and Trait AgentTraining < 2` |
-| ending a turn in a settlement | +1 | 75% | `Trait AgentTraining = 1 and RemainingMPPercentage = 100 and SettlementBuildingExists = great_forum and Trait NaturalAssassinSkill < 2 and Trait AgentTraining < 2` |
-| ending a turn in a settlement | +1 | 100% | `Trait AgentTraining = 1 and RemainingMPPercentage = 100 and SettlementBuildingExists = curia and Trait NaturalAssassinSkill < 2 and Trait AgentTraining < 2` |
-| ending a turn in a settlement | +1 | 75% | `Trait AgentTraining = 1 and RemainingMPPercentage = 100 and SettlementBuildingExists = forum and Trait NaturalAssassinSkill = 2 and Trait AgentTraining < 2` |
-| ending a turn in a settlement | +1 | 100% | `Trait AgentTraining = 1 and RemainingMPPercentage = 100 and SettlementBuildingExists = great_forum and Trait NaturalAssassinSkill = 2 and Trait AgentTraining < 2` |
-| ending a turn in a settlement | +1 | 10% | `Trait AgentTraining < 6 and RemainingMPPercentage = 100 and SettlementBuildingExists = curia and Trait NaturalAssassinSkill = 2` |
-| ending a turn in a settlement | +1 | 10% | `Trait AgentTraining < 6 and RemainingMPPercentage = 100 and SettlementBuildingExists = forum and Trait NaturalAssassinSkill = 3` |
-| ending a turn in a settlement | +1 | 10% | `Trait AgentTraining < 6 and RemainingMPPercentage = 100 and SettlementBuildingExists = great_forum and Trait NaturalAssassinSkill = 3` |
-| ending a turn in a settlement | +1 | 15% | `Trait AgentTraining < 6 and RemainingMPPercentage = 100 and SettlementBuildingExists = curia and Trait NaturalAssassinSkill = 3` |
+| ending a turn in a settlement | +1 | 50% | `Trait AgentTraining = 1 and RemainingMPPercentage > 90 and SettlementBuildingExists = forum and Trait NaturalAssassinSkill < 2 and Trait AgentTraining < 2` |
+| ending a turn in a settlement | +1 | 75% | `Trait AgentTraining = 1 and RemainingMPPercentage > 90 and SettlementBuildingExists = great_forum and Trait NaturalAssassinSkill < 2 and Trait AgentTraining < 2` |
+| ending a turn in a settlement | +1 | 100% | `Trait AgentTraining = 1 and RemainingMPPercentage > 90 and SettlementBuildingExists = curia and Trait NaturalAssassinSkill < 2 and Trait AgentTraining < 2` |
+| ending a turn in a settlement | +1 | 75% | `Trait AgentTraining = 1 and RemainingMPPercentage > 90 and SettlementBuildingExists = forum and Trait NaturalAssassinSkill = 2 and Trait AgentTraining < 2` |
+| ending a turn in a settlement | +1 | 100% | `Trait AgentTraining = 1 and RemainingMPPercentage > 90 and SettlementBuildingExists = great_forum and Trait NaturalAssassinSkill = 2 and Trait AgentTraining < 2` |
+| ending a turn in a settlement | +1 | 10% | `Trait AgentTraining < 6 and RemainingMPPercentage > 90 and SettlementBuildingExists = curia and Trait NaturalAssassinSkill = 2` |
+| ending a turn in a settlement | +1 | 10% | `Trait AgentTraining < 6 and RemainingMPPercentage > 90 and SettlementBuildingExists = forum and Trait NaturalAssassinSkill = 3` |
+| ending a turn in a settlement | +1 | 10% | `Trait AgentTraining < 6 and RemainingMPPercentage > 90 and SettlementBuildingExists = great_forum and Trait NaturalAssassinSkill = 3` |
+| ending a turn in a settlement | +1 | 15% | `Trait AgentTraining < 6 and RemainingMPPercentage > 90 and SettlementBuildingExists = curia and Trait NaturalAssassinSkill = 3` |
 | at the end of the character's turn | +4 | 100% | `Trait AgentTraining = 1 and Trait GoodAssassin > 0` |
 | assassination mission | +3 | 100% | `MissionSucceeded and Trait AgentTraining = 1` |
 | assassination mission | +1 | 70% | `MissionSucceeded and Trait AgentTraining > 1 and Trait AgentTraining < 7` |
@@ -2268,7 +2268,7 @@ Appears on family members — generals, governors, leaders · **3** levels · pu
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| ending a turn in a settlement | +1 | 1% | `RemainingMPPercentage = 100 and SettlementBuildingExists >= forum and RandomPercent < 20` |
+| ending a turn in a settlement | +1 | 1% | `RemainingMPPercentage > 90 and SettlementBuildingExists >= forum and RandomPercent < 20` |
 | on coming of age | +1 | 10% | `FatherTrait ExpensiveTastes >= 1` |
 | on coming of age | +1 | 3% | always |
 | at the end of the character's turn | +1 | 1% | `Trait Cheapskate >= 1` |
@@ -2344,8 +2344,8 @@ Retinue whose arrival is tied to this trait: [Priest of Adonis](/Tarnholm/ris-wi
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| ending a turn in a settlement | +1 | 5% | `RemainingMPPercentage = 100 and SettlementBuildingExists >= hospital_2` |
-| ending a turn in a settlement | +1 | 1% | `RemainingMPPercentage = 100 and SettlementBuildingExists >= hospital_1 and RandomPercent < 40` |
+| ending a turn in a settlement | +1 | 5% | `RemainingMPPercentage > 90 and SettlementBuildingExists >= hospital_2` |
+| ending a turn in a settlement | +1 | 1% | `RemainingMPPercentage > 90 and SettlementBuildingExists >= hospital_1 and RandomPercent < 40` |
 | on coming of age | +1 | 2% | `Trait NaturalEnergy > 2` |
 | on coming of age | +1 | 50% | `Trait Fertile >= 1` |
 | on coming of age | +1 | 50% | `Trait Fertile >= 2` |

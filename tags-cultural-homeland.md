@@ -18,8 +18,8 @@ write a paired condition — `requires factions { massalia, } and hidden_resourc
 homeland_massaliote` — and all 222 of those pairs are or-ed together into one
 `homeland` condition. That condition is what has consequences:
 
-- **It is required by [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd).** A faction can only install that government in its own homeland, and that level carries 2,922 recruit lines of its own.
-- **It blocks 7 other levels**: [Liberation](/Tarnholm/ris-wiki/wiki/buildings-liberation), [Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc), [Small Colony](/Tarnholm/ris-wiki/wiki/buildings-colony), [Large Colony](/Tarnholm/ris-wiki/wiki/buildings-colony), [Local Mint (Civic)](/Tarnholm/ris-wiki/wiki/buildings-autonomous_mint). Your own homeland cannot be given a lesser government, made a colony, or given a local mint.
+- **It is required by [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd).** A faction can only install that government in its own homeland, and that level carries 2,925 recruit lines of its own.
+- **It blocks 7 other levels**: [Abandon Settlement](/Tarnholm/ris-wiki/wiki/buildings-liberation), [Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc), [Small Colony](/Tarnholm/ris-wiki/wiki/buildings-colony), [Large Colony](/Tarnholm/ris-wiki/wiki/buildings-colony), [Local Mint (Civic)](/Tarnholm/ris-wiki/wiki/buildings-autonomous_mint). Your own homeland cannot be given a lesser government, made a colony, or given a local mint.
 - The tag only counts **for the faction it belongs to**. Anyone else holding the region gets nothing from it — the condition tests the owner as well as the tag.
 
 | Homeland | Faction | Regions |

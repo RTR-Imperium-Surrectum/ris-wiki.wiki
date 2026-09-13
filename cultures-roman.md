@@ -2,7 +2,7 @@
 
 [← all cultures](/Tarnholm/ris-wiki/wiki/cultures) · [all factions](/Tarnholm/ris-wiki/wiki/factions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-Internal token `roman`, localised from `ROMAN`. **14** factions · **39** of 1,306 provinces at the campaign start · **69** building levels · **3** units
+Internal token `roman`, localised from `ROMAN`. **14** factions · **41** of 1,306 provinces at the campaign start · **69** building levels · **3** units
 
 <details>
 <summary>Where these answers come from</summary>
@@ -13,7 +13,7 @@ Internal token `roman`, localised from `ROMAN`. **14** factions · **39** of 1,3
 
 ## The factions in it
 
-**14** of the 239 factions in descr_sm_factions.txt are Roman. Between them they hold **39** of the 1,306 settlements the campaign file places — **3.0%** of the map at turn 0. 3 of them cannot be played and are documented together on [factions you cannot play](/Tarnholm/ris-wiki/wiki/factions-non-playable).
+**14** of the 239 factions in descr_sm_factions.txt are Roman. Between them they hold **41** of the 1,306 settlements the campaign file places — **3.1%** of the map at turn 0. 3 of them cannot be played and are documented together on [factions you cannot play](/Tarnholm/ris-wiki/wiki/factions-non-playable).
 
 <details>
 <summary>The 14 factions</summary>
@@ -28,11 +28,11 @@ Internal token `roman`, localised from `ROMAN`. **14** factions · **39** of 1,3
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/capua.png" alt="" width="24" height="24" style="vertical-align:middle"> [Capua](/Tarnholm/ris-wiki/wiki/factions-capua) | 1 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/italic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [**Italic**](/Tarnholm/ris-wiki/wiki/religions-italic) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/mamertines.png" alt="" width="24" height="24" style="vertical-align:middle"> [Mamertines](/Tarnholm/ris-wiki/wiki/factions-mamertines) | 1 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/italic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [**Italic**](/Tarnholm/ris-wiki/wiki/religions-italic) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/picentes.png" alt="" width="24" height="24" style="vertical-align:middle"> [Picentes](/Tarnholm/ris-wiki/wiki/factions-picentes) | 1 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/italic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [**Italic**](/Tarnholm/ris-wiki/wiki/religions-italic) |
+| [Rome](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/italic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [**Italic**](/Tarnholm/ris-wiki/wiki/religions-italic) |
+| [Rome](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/italic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [**Italic**](/Tarnholm/ris-wiki/wiki/religions-italic) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/sarsinates.png" alt="" width="24" height="24" style="vertical-align:middle"> [Sarsinates](/Tarnholm/ris-wiki/wiki/factions-sarsinates) | 1 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/italic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [**Italic**](/Tarnholm/ris-wiki/wiki/religions-italic) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/volsinii.png" alt="" width="24" height="24" style="vertical-align:middle"> [Volsinii](/Tarnholm/ris-wiki/wiki/factions-volsinii) | 1 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/italic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [**Italic**](/Tarnholm/ris-wiki/wiki/religions-italic) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/italics.png" alt="" width="24" height="24" style="vertical-align:middle"> [Italics](/Tarnholm/ris-wiki/wiki/factions-italics) | — | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/italic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [**Italic**](/Tarnholm/ris-wiki/wiki/religions-italic) |
-| [Roman Rebels](/Tarnholm/ris-wiki/wiki/factions-non-playable) | — | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/italic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [**Italic**](/Tarnholm/ris-wiki/wiki/religions-italic) |
-| [Roman Rebels](/Tarnholm/ris-wiki/wiki/factions-non-playable) | — | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/italic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [**Italic**](/Tarnholm/ris-wiki/wiki/religions-italic) |
 | [S.P.Q.R.](/Tarnholm/ris-wiki/wiki/factions-non-playable) | — | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/italic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [**Italic**](/Tarnholm/ris-wiki/wiki/religions-italic) |
 
 </details>
@@ -43,7 +43,7 @@ descr_sm_factions.txt gives every faction a `default religion`. All 14 Roman fac
 
 | Belief | Factions | Who |
 |---|---:|---|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/italic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [**Italic**](/Tarnholm/ris-wiki/wiki/religions-italic) | 14 | Rome, Bruttians, Lucanians, Messapians, Samnites, Capua, Mamertines, Picentes, Sarsinates, Volsinii, Italics, Roman Rebels, Roman Rebels, The Roman Senate |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/italic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [**Italic**](/Tarnholm/ris-wiki/wiki/religions-italic) | 14 | Rome, Bruttians, Lucanians, Messapians, Samnites, Capua, Mamertines, Picentes, Roman Rebels, Roman Rebels, Sarsinates, Volsinii, Italics, The Roman Senate |
 
 ## What its settlements look like
 
@@ -167,7 +167,7 @@ _No government level names this culture. All 4 levels of the 4 government chains
 
 ## What it lets you raise
 
-**3** unit types name this culture in a recruitment gate, out of the 744 distinct units the mod's 29,752 `recruit` lines name. These are the ones open to a Roman faction *because* it is Roman — a faction's own roster and the regional units it can raise where it holds the right province are on its own page.
+**3** unit types name this culture in a recruitment gate, out of the 749 distinct units the mod's 29,797 `recruit` lines name. These are the ones open to a Roman faction *because* it is Roman — a faction's own roster and the regional units it can raise where it holds the right province are on its own page.
 
 | | Unit | Raised at |
 |:-:|---|---|

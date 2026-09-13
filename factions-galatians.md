@@ -10,7 +10,7 @@
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/galatians.png" alt="Galatians" width="120" height="120" style="vertical-align:middle">
 
-**[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) · **6** settlements · capital **Tektosagikon Phrourion** · **13,600** people · **6** characters · **21** faction units · **429** regional
+**[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) · **6** settlements · capital **Tektosagikon Phrourion** · **13,600** people · **6** characters · **21** faction units · **432** regional
 
 </div>
 
@@ -35,18 +35,18 @@ Galatians begins with **6 settlements** and **13,600** people.
 | Settlement | Region | Size | Population | Already built |
 |---|---|---|---:|---|
 | [Tektosagikon Phrourion](/Tarnholm/ris-wiki/wiki/settlements-Tektosagikon_Phrourion) **(capital)** | [Tektosagia](/Tarnholm/ris-wiki/wiki/regions-Tektosagia) | large town | 2,000 | 10 buildings |
-| [Ankyra](/Tarnholm/ris-wiki/wiki/settlements-Ankyra) | [Nea Tektosagia](/Tarnholm/ris-wiki/wiki/regions-Nea_Tektosagia) | town | 3,000 | 6 buildings |
+| [Ankyra](/Tarnholm/ris-wiki/wiki/settlements-Ankyra) | [Nea Tektosagia](/Tarnholm/ris-wiki/wiki/regions-Nea_Tektosagia) | town | 3,000 | 7 buildings |
 | [Bithynion](/Tarnholm/ris-wiki/wiki/settlements-Bithynion) | [Salone](/Tarnholm/ris-wiki/wiki/regions-Salone) | town | 1,900 | 5 buildings |
 | [Bloukion](/Tarnholm/ris-wiki/wiki/settlements-Bloukion) | [Anatolike Tolistobogia](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Tolistobogia) | large town | 2,400 | 7 buildings |
 | [Peion](/Tarnholm/ris-wiki/wiki/settlements-Peion) | [Tolistobogia](/Tarnholm/ris-wiki/wiki/regions-Tolistobogia) | town | 1,800 | 3 buildings |
-| [Ekkobriga](/Tarnholm/ris-wiki/wiki/settlements-Ekkobriga) | [Trokmia](/Tarnholm/ris-wiki/wiki/regions-Trokmia) | town | 2,500 | 4 buildings |
+| [Ekkobriga](/Tarnholm/ris-wiki/wiki/settlements-Ekkobriga) | [Trokmia](/Tarnholm/ris-wiki/wiki/regions-Trokmia) | town | 2,500 | 5 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
 **[Tektosagikon Phrourion](/Tarnholm/ris-wiki/wiki/settlements-Tektosagikon_Phrourion), in [Tektosagia](/Tarnholm/ris-wiki/wiki/regions-Tektosagia)** — [Small Treasury](/Tarnholm/ris-wiki/wiki/buildings-capital_treasury), [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Highland Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
 
-**[Ankyra](/Tarnholm/ris-wiki/wiki/settlements-Ankyra), in [Nea Tektosagia](/Tarnholm/ris-wiki/wiki/regions-Nea_Tektosagia)** — [Small Colony](/Tarnholm/ris-wiki/wiki/buildings-colony), [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Direct Rule, [Slope Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market)
+**[Ankyra](/Tarnholm/ris-wiki/wiki/settlements-Ankyra), in [Nea Tektosagia](/Tarnholm/ris-wiki/wiki/regions-Nea_Tektosagia)** — [Small Colony](/Tarnholm/ris-wiki/wiki/buildings-colony), [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Direct Rule, [Slope Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Training Grounds](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market)
 
 **[Bithynion](/Tarnholm/ris-wiki/wiki/settlements-Bithynion), in [Salone](/Tarnholm/ris-wiki/wiki/regions-Salone)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Dependency, [Slope Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Lumber Camp (Rural)](/Tarnholm/ris-wiki/wiki/buildings-timber_industry)
 
@@ -54,7 +54,7 @@ Galatians begins with **6 settlements** and **13,600** people.
 
 **[Peion](/Tarnholm/ris-wiki/wiki/settlements-Peion), in [Tolistobogia](/Tarnholm/ris-wiki/wiki/regions-Tolistobogia)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region)
 
-**[Ekkobriga](/Tarnholm/ris-wiki/wiki/settlements-Ekkobriga), in [Trokmia](/Tarnholm/ris-wiki/wiki/regions-Trokmia)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Slope Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region)
+**[Ekkobriga](/Tarnholm/ris-wiki/wiki/settlements-Ekkobriga), in [Trokmia](/Tarnholm/ris-wiki/wiki/regions-Trokmia)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Slope Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Training Grounds](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex)
 
 </details>
 
@@ -72,14 +72,14 @@ Galatians begins with **6 settlements** and **13,600** people.
 
 ## Units you can recruit
 
-450 unit types are available to Galatians: 21 faction units and 429 regional. The requirement column is what the mod states for the easiest route to that unit.
+453 unit types are available to Galatians: 21 faction units and 432 regional. The requirement column is what the mod states for the easiest route to that unit.
 
 ### Faction units
 
 | Unit | Requires |
 |---|---|
 | [Celtic Dismounted General](/Tarnholm/ris-wiki/wiki/units-arvernian_champions) | Tier 2 Military Industrial Complex |
-| [Ballistas](/Tarnholm/ris-wiki/wiki/units-ballistas) | Government Building · not [Small School (Civic)](/Tarnholm/ris-wiki/wiki/buildings-academic) |
+| [Ballistas](/Tarnholm/ris-wiki/wiki/units-ballistas) | Government Building · not [Academies](/Tarnholm/ris-wiki/wiki/buildings-academic) |
 | [Celtic Spearmen](/Tarnholm/ris-wiki/wiki/units-bellovacian_infantry) | Garrison Building or Tier 1 Military Industrial Complex |
 | [Galatian Ambacti](/Tarnholm/ris-wiki/wiki/units-galatian_ambacti) | Tier 2 Military Industrial Complex |
 | [Galatian Archers](/Tarnholm/ris-wiki/wiki/units-galatian_archers) | Garrison Building or Tier 1 Military Industrial Complex |
@@ -92,8 +92,8 @@ Galatians begins with **6 settlements** and **13,600** people.
 | [Galatian Warband](/Tarnholm/ris-wiki/wiki/units-galatian_warbands) | Garrison Building or Tier 1 Military Industrial Complex |
 | [Celtic Heavy Swordsmen](/Tarnholm/ris-wiki/wiki/units-gallic_ambacti) | Tier 2 Military Industrial Complex |
 | [Celtic Light Cavalry](/Tarnholm/ris-wiki/wiki/units-gallic_light_cavalry) | Garrison Building or Tier 1 Military Industrial Complex |
-| [Large Lithoboloi](/Tarnholm/ris-wiki/wiki/units-large_lithoboloi) | Government Building · not [Small School (Civic)](/Tarnholm/ris-wiki/wiki/buildings-academic) |
-| [Lithoboloi](/Tarnholm/ris-wiki/wiki/units-lithoboloi) | Government Building · not [Small School (Civic)](/Tarnholm/ris-wiki/wiki/buildings-academic) |
+| [Large Lithoboloi](/Tarnholm/ris-wiki/wiki/units-large_lithoboloi) | Government Building · not [Academies](/Tarnholm/ris-wiki/wiki/buildings-academic) |
+| [Lithoboloi](/Tarnholm/ris-wiki/wiki/units-lithoboloi) | Government Building · not [Academies](/Tarnholm/ris-wiki/wiki/buildings-academic) |
 | [Mercenary Galatians](/Tarnholm/ris-wiki/wiki/units-merc_tectosagian_ambacti) | Tier 2 Military Industrial Complex |
 | [Celtic Swordsmen](/Tarnholm/ris-wiki/wiki/units-scordiscian_infantry) | Tier 2 Military Industrial Complex |
 | [Galatian Naked Warriors](/Tarnholm/ris-wiki/wiki/units-tolistoboii_naked_fanatics) | Tier 2 Military Industrial Complex |
@@ -103,7 +103,7 @@ Galatians begins with **6 settlements** and **13,600** people.
 ### Regional units (AOR)
 
 <details>
-<summary><strong>Show all 429 regional units</strong></summary>
+<summary><strong>Show all 432 regional units</strong></summary>
 
 | Unit | Requires |
 |---|---|
@@ -124,6 +124,7 @@ Galatians begins with **6 settlements** and **13,600** people.
 | [Aitolian Thureophoroi](/Tarnholm/ris-wiki/wiki/units-aitolian_thureophoroi) | Garrison Building or Tier 1 Military Industrial Complex · Aitolian area of recruitment · Any Government \| Tier 2 Colony not built |
 | [Akarnanian Hoplites](/Tarnholm/ris-wiki/wiki/units-akarnanian_hoplites) | Garrison Building or Tier 1 Military Industrial Complex · Akarnanian area of recruitment · Any Government \| Tier 2 Colony not built |
 | [Akarnanian Slingers](/Tarnholm/ris-wiki/wiki/units-akarnanian_slingers) | Garrison Building or Tier 1 Military Industrial Complex · Akarnanian area of recruitment · Any Government \| Tier 2 Colony not built |
+| [Alabandian Aspidophoroi](/Tarnholm/ris-wiki/wiki/units-alabandian_aspidophoroi) | Tier 2 Military Industrial Complex · Alabandian area of recruitment · Aspidophoroi two reforms · Any Government · not Direct Rule · not Tier 1 Colony |
 | [Alanic Horse Archers](/Tarnholm/ris-wiki/wiki/units-alanic_horse_archers) | Tier 2 Military Industrial Complex · Alanic area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built |
 | [Ankonitan Archers](/Tarnholm/ris-wiki/wiki/units-ankonitan_archers) | Tier 2 Military Industrial Complex · Ankonitan area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built |
 | [Ankonitan Hoplites](/Tarnholm/ris-wiki/wiki/units-ankonitan_hoplites) | Garrison Building or Tier 1 Military Industrial Complex · Ankonitan area of recruitment · Any Government \| Tier 2 Colony not built |
@@ -160,7 +161,7 @@ Galatians begins with **6 settlements** and **13,600** people.
 | [Autariatai Swordsmen](/Tarnholm/ris-wiki/wiki/units-autariatai_swordsmen) | Garrison Building or Tier 1 Military Industrial Complex · Autariataian area of recruitment · Any Government \| Tier 2 Colony not built |
 | [Babylonian Horse Archers](/Tarnholm/ris-wiki/wiki/units-babylonian_horse_archers) | Tier 2 Military Industrial Complex · Babylonian area of recruitment · Dependency only \| Tier 1 Colony not built |
 | [Bactrian Hoplites](/Tarnholm/ris-wiki/wiki/units-baktrian_hoplites) | Tier 2 Military Industrial Complex · Greco bactrian area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built |
-| [Bactrian Thureophoroi](/Tarnholm/ris-wiki/wiki/units-baktrian_thureophoroi) | Garrison Building or Tier 1 Military Industrial Complex · Greco bactrian area of recruitment · Any Government \| Tier 2 Colony not built |
+| [Bactrian Thureophoroi](/Tarnholm/ris-wiki/wiki/units-baktrian_thureophoroi) | Garrison Building or Tier 1 Military Industrial Complex · Greco bactrian area of recruitment · Any Government \| Tier 2 Colony not built · Bactria reforms |
 | [Mercenary Balearic Slingers](/Tarnholm/ris-wiki/wiki/units-balearic_slingers) | Tier 2 Military Industrial Complex · Balearic area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built |
 | [Bastarnian Infantry](/Tarnholm/ris-wiki/wiki/units-bastarnian_infantry) | Garrison Building or Tier 1 Military Industrial Complex · Bastarnian area of recruitment · Any Government \| Tier 2 Colony not built |
 | [Bastarnian Swordsmen](/Tarnholm/ris-wiki/wiki/units-bastarnian_swordsmen) | Tier 2 Military Industrial Complex · Bastarnian area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built |
@@ -321,7 +322,9 @@ Galatians begins with **6 settlements** and **13,600** people.
 | [Judaean Spearmen](/Tarnholm/ris-wiki/wiki/units-judaean_spearmen) | Garrison Building or Tier 1 Military Industrial Complex · Judaean area of recruitment · Any Government \| Tier 2 Colony not built |
 | [Kabylian Lancers](/Tarnholm/ris-wiki/wiki/units-kabylian_lancers) | Tier 2 Military Industrial Complex · Kabylean area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built |
 | [Karian Heavy Infantry](/Tarnholm/ris-wiki/wiki/units-karian_heavy_infantry) | Tier 2 Military Industrial Complex · Karian area of recruitment · Dependency only \| Tier 1 Colony not built |
+| [Karian Hoplites](/Tarnholm/ris-wiki/wiki/units-karian_hoplites) | Garrison Building or Tier 1 Military Industrial Complex · Karian area of recruitment · not Kaunian area of recruitment · Any Government · not Tier 2 Colony |
 | [Karian Light Infantry](/Tarnholm/ris-wiki/wiki/units-karian_light_infantry) | Garrison Building or Tier 1 Military Industrial Complex · Karian area of recruitment · Any Government \| Tier 2 Colony not built |
+| [Karian Thureophoroi](/Tarnholm/ris-wiki/wiki/units-karian_thureophoroi) | Tier 2 Military Industrial Complex · Karian area of recruitment · Any Government · not Direct Rule · not Tier 1 Colony |
 | [Kian Archers](/Tarnholm/ris-wiki/wiki/units-kian_archers) | Tier 2 Military Industrial Complex · Kian area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built |
 | [Kietaian Hillmen](/Tarnholm/ris-wiki/wiki/units-kietaian_hillmen) | Garrison Building or Tier 1 Military Industrial Complex · Cilician area of recruitment · Any Government \| Tier 2 Colony not built |
 | [Knossian Agelai](/Tarnholm/ris-wiki/wiki/units-knossian_erastai) | Garrison Building or Tier 1 Military Industrial Complex · Knossian area of recruitment · Any Government \| Tier 2 Colony not built |

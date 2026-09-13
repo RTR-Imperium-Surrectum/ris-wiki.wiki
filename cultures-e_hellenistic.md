@@ -21,10 +21,10 @@ Internal token `e_hellenistic`, localised from `E_HELLENISTIC`. **8** factions �
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/ptolemaic.png" alt="" width="24" height="24" style="vertical-align:middle"> [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) | 84 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/macedonian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [**Macedonian**](/Tarnholm/ris-wiki/wiki/religions-macedonian) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/bactria.png" alt="" width="24" height="24" style="vertical-align:middle"> [Bactria](/Tarnholm/ris-wiki/wiki/factions-bactria) | 12 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/greco_bactrian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [**Greco-Bactrian**](/Tarnholm/ris-wiki/wiki/religions-greco_bactrian) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/cyrene.png" alt="" width="24" height="24" style="vertical-align:middle"> [Cyrene](/Tarnholm/ris-wiki/wiki/factions-cyrene) | 7 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/macedonian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [**Macedonian**](/Tarnholm/ris-wiki/wiki/religions-macedonian) |
-| [Seleucid Rebels](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 4 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/macedonian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [**Macedonian**](/Tarnholm/ris-wiki/wiki/religions-macedonian) |
+| [Seleucid Dynasts](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 4 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/macedonian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [**Macedonian**](/Tarnholm/ris-wiki/wiki/religions-macedonian) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/hasmonean.png" alt="" width="24" height="24" style="vertical-align:middle"> [Hasmonean Kingdom](/Tarnholm/ris-wiki/wiki/factions-hasmonean) | — | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/judaean.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [**Judaean**](/Tarnholm/ris-wiki/wiki/religions-judaean) |
-| [Ptolemaic Rebels](/Tarnholm/ris-wiki/wiki/factions-non-playable) | — | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/macedonian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [**Macedonian**](/Tarnholm/ris-wiki/wiki/religions-macedonian) |
-| [Seleucid Rebels](/Tarnholm/ris-wiki/wiki/factions-non-playable) | — | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/macedonian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [**Macedonian**](/Tarnholm/ris-wiki/wiki/religions-macedonian) |
+| [Ptolemaic Dynasts](/Tarnholm/ris-wiki/wiki/factions-non-playable) | — | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/macedonian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [**Macedonian**](/Tarnholm/ris-wiki/wiki/religions-macedonian) |
+| [Seleucid Satraps](/Tarnholm/ris-wiki/wiki/factions-non-playable) | — | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/macedonian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [**Macedonian**](/Tarnholm/ris-wiki/wiki/religions-macedonian) |
 
 ## What its factions believe
 
@@ -124,7 +124,7 @@ _No building level in the mod excludes this culture. All 272 level blocks were c
 
 ## What it lets you raise
 
-**4** unit types name this culture in a recruitment gate, out of the 744 distinct units the mod's 29,752 `recruit` lines name. These are the ones open to a Eastern Hellenistic faction *because* it is Eastern Hellenistic — a faction's own roster and the regional units it can raise where it holds the right province are on its own page.
+**4** unit types name this culture in a recruitment gate, out of the 749 distinct units the mod's 29,797 `recruit` lines name. These are the ones open to a Eastern Hellenistic faction *because* it is Eastern Hellenistic — a faction's own roster and the regional units it can raise where it holds the right province are on its own page.
 
 | | Unit | Raised at |
 |:-:|---|---|

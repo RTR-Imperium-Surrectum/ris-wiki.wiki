@@ -33,7 +33,7 @@ this is the column that shows how far the two come apart.
 | [Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) | 43 | 103 | 21 | 2 | 2 |
 | [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) | 38 | 76 | 51 | 4 | 6 |
 | [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) | 16 | 24 | 18 | 6 | 1 |
-| [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) | 14 | 39 | 69 | 3 | 1 |
+| [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) | 14 | 41 | 69 | 3 | 1 |
 | [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) | 11 | 23 | 21 | 2 | 1 |
 | [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian) | 11 | 20 | 18 | 2 | 1 |
 | [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) | 10 | 31 | 42 | 3 | 1 |
@@ -43,7 +43,7 @@ this is the column that shows how far the two come apart.
 | [Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian) | 9 | 23 | 26 | 2 | 5 |
 | [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) | 9 | 13 | 25 | 3 | 4 |
 | [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) | 8 | 222 | 51 | 4 | 3 |
-| [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) | 8 | 514 | 34 | 3 | 2 |
+| [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) | 8 | 512 | 34 | 3 | 2 |
 | [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) | 7 | 21 | 47 | 3 | 3 |
 | [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) | 5 | 2 | 49 | 3 | 5 |
 | [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) | 5 | 9 | 18 | 2 | 1 |
@@ -53,7 +53,7 @@ this is the column that shows how far the two come apart.
 | [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian) | 2 | 21 | 47 | 3 | 1 |
 | [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) | 1 | 0 | 25 | 2 | 1 |
 
-Read the Provinces column with care: **Free Peoples** alone holds **502** settlements — 38% of the map — and descr_sm_factions.txt gives that faction the culture **Libyan**, so every one of them counts on that row. It is unclaimed ground, not a people.
+Read the Provinces column with care: **Free Peoples** alone holds **500** settlements — 38% of the map — and descr_sm_factions.txt gives that faction the culture **Libyan**, so every one of them counts on that row. It is unclaimed ground, not a people.
 
 ## What the files agree and disagree on
 

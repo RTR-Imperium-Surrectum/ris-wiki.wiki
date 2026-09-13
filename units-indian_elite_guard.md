@@ -16,7 +16,7 @@
 | &nbsp;&nbsp;· armour | 9 | `█████·····` 51% |
 | &nbsp;&nbsp;· defence skill | 30 | `█████████·` 94% |
 | &nbsp;&nbsp;· shield | 2 | `███·······` 26% |
-| Morale | 14 | `████████··` 79% |
+| Morale | 14 | `████████··` 80% |
 | Discipline | normal | |
 | Training | trained | |
 | Recruitment cost | 1,905 dn | `█████·····` 47% |

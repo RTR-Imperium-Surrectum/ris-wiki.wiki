@@ -129,7 +129,7 @@ These are the mod's own, quoted from the game files unchanged.
 
 | Shorthand | Stands for |
 |---|---|
-| `beer_factions` | `not factions { greek, roman, }` |
+| `beer_factions` | `not factions { greek, roman, w_hellenistic, }` |
 
 </details>
 

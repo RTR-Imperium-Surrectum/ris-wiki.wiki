@@ -10,7 +10,7 @@
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 30 | `█·········` 8% |
+| Men per unit | 30 | `█·········` 7% |
 | Attack | 10 | `███·······` 28% |
 | Charge bonus | 24 | `████████··` 81% |
 | Defence | 30 | `████······` 44% |
@@ -20,8 +20,8 @@
 | Morale | 12 | `██████····` 58% |
 | Discipline | normal | |
 | Training | highly_trained | |
-| Recruitment cost | 2,063 dn | `█████·····` 53% |
-| Upkeep per turn | 831 dn | `████████··` 81% |
+| Recruitment cost | 2,152 dn | `██████····` 56% |
+| Upkeep per turn | 953 dn | `█████████·` 87% |
 | Turns to recruit | 3 |  |
 
 ### Weapons
@@ -83,9 +83,9 @@ puts into words is left as the file writes it rather than given a meaning it nev
 
 ## Who can recruit it
 
-A core roster unit for 27 factions, each able to raise it anywhere they hold the right building:
+A core roster unit for 26 factions, each able to raise it anywhere they hold the right building:
 
-[Acarnanian League](/Tarnholm/ris-wiki/wiki/factions-acarnania) · [Achaean League](/Tarnholm/ris-wiki/wiki/factions-achaea) · [Acragas](/Tarnholm/ris-wiki/wiki/factions-acragas) · [Antigonid Kingdom](/Tarnholm/ris-wiki/wiki/factions-antigonid) · [Argos](/Tarnholm/ris-wiki/wiki/factions-argos) · [Athens](/Tarnholm/ris-wiki/wiki/factions-athens) · [Boeotians](/Tarnholm/ris-wiki/wiki/factions-boeotia) · [Byzantium](/Tarnholm/ris-wiki/wiki/factions-byzantium) · [Chios](/Tarnholm/ris-wiki/wiki/factions-chios) · [Chrysaorian League](/Tarnholm/ris-wiki/wiki/factions-chrysaoria) · [Cius](/Tarnholm/ris-wiki/wiki/factions-cius) · [Elis](/Tarnholm/ris-wiki/wiki/factions-elis) · [Epirus](/Tarnholm/ris-wiki/wiki/factions-epirus) · [Heraclea Pontica](/Tarnholm/ris-wiki/wiki/factions-heraclea_pontica) · [Issa](/Tarnholm/ris-wiki/wiki/factions-issa) · [Kydonia](/Tarnholm/ris-wiki/wiki/factions-kydonia) · [Lycian League](/Tarnholm/ris-wiki/wiki/factions-lycia) · [Megalopolis](/Tarnholm/ris-wiki/wiki/factions-megalopolis) · [Messene](/Tarnholm/ris-wiki/wiki/factions-messene) · [Miletus](/Tarnholm/ris-wiki/wiki/factions-miletus) · [Pergamon](/Tarnholm/ris-wiki/wiki/factions-pergamon) · [Priene](/Tarnholm/ris-wiki/wiki/factions-priene) · [Rhodes](/Tarnholm/ris-wiki/wiki/factions-rhodes) · [Selge](/Tarnholm/ris-wiki/wiki/factions-selge) · [Sinope](/Tarnholm/ris-wiki/wiki/factions-sinope) · [Taras](/Tarnholm/ris-wiki/wiki/factions-taras) · [Thessalian League](/Tarnholm/ris-wiki/wiki/factions-thessaly)
+[Acarnanian League](/Tarnholm/ris-wiki/wiki/factions-acarnania) · [Achaean League](/Tarnholm/ris-wiki/wiki/factions-achaea) · [Acragas](/Tarnholm/ris-wiki/wiki/factions-acragas) · [Antigonid Kingdom](/Tarnholm/ris-wiki/wiki/factions-antigonid) · [Argos](/Tarnholm/ris-wiki/wiki/factions-argos) · [Athens](/Tarnholm/ris-wiki/wiki/factions-athens) · [Boeotians](/Tarnholm/ris-wiki/wiki/factions-boeotia) · [Byzantium](/Tarnholm/ris-wiki/wiki/factions-byzantium) · [Chios](/Tarnholm/ris-wiki/wiki/factions-chios) · [Cius](/Tarnholm/ris-wiki/wiki/factions-cius) · [Elis](/Tarnholm/ris-wiki/wiki/factions-elis) · [Epirus](/Tarnholm/ris-wiki/wiki/factions-epirus) · [Heraclea Pontica](/Tarnholm/ris-wiki/wiki/factions-heraclea_pontica) · [Issa](/Tarnholm/ris-wiki/wiki/factions-issa) · [Kydonia](/Tarnholm/ris-wiki/wiki/factions-kydonia) · [Lycian League](/Tarnholm/ris-wiki/wiki/factions-lycia) · [Megalopolis](/Tarnholm/ris-wiki/wiki/factions-megalopolis) · [Messene](/Tarnholm/ris-wiki/wiki/factions-messene) · [Miletus](/Tarnholm/ris-wiki/wiki/factions-miletus) · [Pergamon](/Tarnholm/ris-wiki/wiki/factions-pergamon) · [Priene](/Tarnholm/ris-wiki/wiki/factions-priene) · [Rhodes](/Tarnholm/ris-wiki/wiki/factions-rhodes) · [Selge](/Tarnholm/ris-wiki/wiki/factions-selge) · [Sinope](/Tarnholm/ris-wiki/wiki/factions-sinope) · [Taras](/Tarnholm/ris-wiki/wiki/factions-taras) · [Thessalian League](/Tarnholm/ris-wiki/wiki/factions-thessaly)
 
 <details>
 <summary>Exactly what a settlement must have, route by route (33)</summary>

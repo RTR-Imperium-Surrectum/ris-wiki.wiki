@@ -4,7 +4,7 @@
 
 The settlement of the region of **[Taokene](/Tarnholm/ris-wiki/wiki/regions-Taokene)**, held at the campaign start by [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)).
 
-**Size:** [City](/Tarnholm/ris-wiki/wiki/sizes-city) · **Population:** 2,600 · **Buildings:** 14
+**Size:** [City](/Tarnholm/ris-wiki/wiki/sizes-city) · **Population:** 3,600 · **Buildings:** 14
 
 ## What is already built
 
@@ -23,7 +23,7 @@ The settlement of the region of **[Taokene](/Tarnholm/ris-wiki/wiki/regions-Taok
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/e_hellenistic__odeon.png" alt="" width="32"> | [Theatre & Music](/Tarnholm/ris-wiki/wiki/buildings-theatres) | [**Odeon (Leisure)**](/Tarnholm/ris-wiki/wiki/buildings-theatres) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/e_hellenistic__salted_fish_1.png" alt="" width="32"> | [Fish Salting Industry](/Tarnholm/ris-wiki/wiki/buildings-salted_fish) | [**Fish Salter (Urban)**](/Tarnholm/ris-wiki/wiki/buildings-salted_fish) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/e_hellenistic__farms_2.png" alt="" width="32"> | [Dates Cultivation](/Tarnholm/ris-wiki/wiki/buildings-dates_cultivation) | [**Palm Wine Maker (Rural)**](/Tarnholm/ris-wiki/wiki/buildings-dates_cultivation) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__garrison_1.png" alt="" width="32"> | [Garrison](/Tarnholm/ris-wiki/wiki/buildings-garrison) | [**Waystations and Garrisons**](/Tarnholm/ris-wiki/wiki/buildings-garrison) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/greek__garrison.png" alt="" width="32"> | [Garrison](/Tarnholm/ris-wiki/wiki/buildings-garrison) | [**Local Garrisons**](/Tarnholm/ris-wiki/wiki/buildings-garrison) |
 
 ## What can be recruited here
 

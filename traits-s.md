@@ -2,7 +2,7 @@
 
 [← all traits](/Tarnholm/ris-wiki/wiki/traits) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-**105** traits whose display name begins with **S**.
+**106** traits whose display name begins with **S**.
 [A](/Tarnholm/ris-wiki/wiki/traits-a) · [B](/Tarnholm/ris-wiki/wiki/traits-b) · [C](/Tarnholm/ris-wiki/wiki/traits-c) · [D](/Tarnholm/ris-wiki/wiki/traits-d) · [E](/Tarnholm/ris-wiki/wiki/traits-e) · [F](/Tarnholm/ris-wiki/wiki/traits-f) · [G](/Tarnholm/ris-wiki/wiki/traits-g) · [H](/Tarnholm/ris-wiki/wiki/traits-h) · [I](/Tarnholm/ris-wiki/wiki/traits-i) · [J](/Tarnholm/ris-wiki/wiki/traits-j) · [K](/Tarnholm/ris-wiki/wiki/traits-k) · [L](/Tarnholm/ris-wiki/wiki/traits-l) · [M](/Tarnholm/ris-wiki/wiki/traits-m) · [N](/Tarnholm/ris-wiki/wiki/traits-n) · [O](/Tarnholm/ris-wiki/wiki/traits-o) · [P](/Tarnholm/ris-wiki/wiki/traits-p) · [Q](/Tarnholm/ris-wiki/wiki/traits-q) · [R](/Tarnholm/ris-wiki/wiki/traits-r) · **S** · [T](/Tarnholm/ris-wiki/wiki/traits-t) · [U](/Tarnholm/ris-wiki/wiki/traits-u) · [V](/Tarnholm/ris-wiki/wiki/traits-v) · [W](/Tarnholm/ris-wiki/wiki/traits-w) · [Y](/Tarnholm/ris-wiki/wiki/traits-y) · [Z](/Tarnholm/ris-wiki/wiki/traits-z)
 
 ### Sacker of Cirta
@@ -92,11 +92,12 @@ Appears on family members — generals, governors, leaders · sons inherit it 1%
 </details>
 
 <details>
-<summary>How it is gained — 1 trigger, on coming of age</summary>
+<summary>How it is gained — 2 triggers, on coming of age</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
 | on coming of age | +1 | 100% | `FatherTrait Salinator > 0 and Trait Salinator_Dynasty < 1` |
+| on coming of age | +1 | 100% | `FatherTrait Salinator_Dynasty > 0 and Trait Salinator_Dynasty < 1` |
 
 </details>
 
@@ -472,7 +473,7 @@ Appears on family members — generals, governors, leaders · **3** levels · pu
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| ending a turn in a settlement | +1 | 1% | `RemainingMPPercentage = 100 and SettlementBuildingExists >= forum and RandomPercent < 20` |
+| ending a turn in a settlement | +1 | 1% | `RemainingMPPercentage > 90 and SettlementBuildingExists >= forum and RandomPercent < 20` |
 | on coming of age | +1 | 5% | `FatherTrait PoliticsSkill >= 2` |
 | on coming of age | +1 | 4% | `Trait ICERating >= 4` |
 | on coming of age | +1 | 4% | always |
@@ -1443,7 +1444,7 @@ Appears on every character, agents included · at most **2** characters may hold
 
 Appears on family members — generals, governors, leaders.
 
-**Effects:** -2 Troop Morale, -2 Training Units, +15 Looting
+**Effects:** -3 Troop Morale, -2 Training Units, +15 Looting
 
 > This man’s army might win glorious victories, but he keeps claiming nearly every last bit of the spoils for himself and his loyal friends. His soldiers are reluctant to serve under someone who steals from them what should be rightfully theirs.
 
@@ -2234,13 +2235,13 @@ Retinue whose arrival is tied to this trait: [Brewer](/Tarnholm/ris-wiki/wiki/an
 | after a battle | +1 | 15% | `IsGeneral and PercentageOfArmyKilled > 40 and Trait Survivor < 3 and Trait Selflessness > 2 and GeneralFoughtInCombat and CharacterIsLocal` |
 | when offered for adoption | +1 | 8% | always |
 | when offered for marriage | +1 | 10% | always |
-| ending a turn in a settlement | +1 | 1% | `RemainingMPPercentage = 100 and SettlementBuildingExists >= stone_amphitheatre` |
-| ending a turn in a settlement | +1 | 1% | `RemainingMPPercentage = 100 and SettlementBuildingExists >= odeon` |
-| ending a turn in a settlement | +1 | 1% | `RemainingMPPercentage = 100 and SettlementBuildingExists >= tavern` |
-| ending a turn in a settlement | +1 | 5% | `RemainingMPPercentage = 100 and SettlementBuildingExists >= tavern` |
-| ending a turn in a settlement | +1 | 1% | `RemainingMPPercentage = 100 and Trait Prim < 1 and Trait Duty < 2 and Trait Upright < 2 and RandomPercent < 10` |
-| ending a turn in a settlement | +1 | 1% | `RemainingMPPercentage = 100 and Trait RacesFanRomanVice < 3 and Trait NaturalEnergy > 2 and Trait Reclusive < 2 and Trait Aloof < 1 and CultureType roman and SettlementBuildingExists >= small_stadium` |
-| ending a turn in a settlement | +1 | 1% | `RemainingMPPercentage = 100 and Trait DramasHaterGreekVice < 3 and Trait NaturalEnergy > 3 and SettlementBuildingExists >= odeon and ( CultureType greek or CultureType w_hellenistic or CultureType e_hellenistic )` |
+| ending a turn in a settlement | +1 | 1% | `RemainingMPPercentage > 90 and SettlementBuildingExists >= stone_amphitheatre` |
+| ending a turn in a settlement | +1 | 1% | `RemainingMPPercentage > 90 and SettlementBuildingExists >= odeon` |
+| ending a turn in a settlement | +1 | 1% | `RemainingMPPercentage > 90 and SettlementBuildingExists >= tavern` |
+| ending a turn in a settlement | +1 | 5% | `RemainingMPPercentage > 90 and SettlementBuildingExists >= tavern` |
+| ending a turn in a settlement | +1 | 1% | `RemainingMPPercentage > 90 and Trait Prim < 1 and Trait Duty < 2 and Trait Upright < 2 and RandomPercent < 10` |
+| ending a turn in a settlement | +1 | 1% | `RemainingMPPercentage > 90 and Trait RacesFanRomanVice < 3 and Trait NaturalEnergy > 2 and Trait Reclusive < 2 and Trait Aloof < 1 and CultureType roman and SettlementBuildingExists >= small_stadium` |
+| ending a turn in a settlement | +1 | 1% | `RemainingMPPercentage > 90 and Trait DramasHaterGreekVice < 3 and Trait NaturalEnergy > 3 and SettlementBuildingExists >= odeon and ( CultureType greek or CultureType w_hellenistic or CultureType e_hellenistic )` |
 | on coming of age | +1 | 30% | `FatherTrait Drink >= 1 and FatherTrait Drink <= 2` |
 | on coming of age | +1 | 20% | `FatherTrait Drink >= 3 and FatherTrait Drink <= 4` |
 | on coming of age | +1 | 30% | `FatherTrait Drink >= 5 and FatherTrait Drink <= 6` |
@@ -2819,14 +2820,14 @@ Retinue whose arrival is tied to this trait: [Barber](/Tarnholm/ris-wiki/wiki/an
 | lesser general offered for adoption | +1 | 10% | `Trait NaturalIntelligence > 2 and Trait NaturalCharisma < 3 and Trait NaturalEnergy < 3` |
 | lesser general offered for adoption | +1 | 5% | `Trait NaturalIntelligence > 2 and Trait NaturalCharisma < 3 and Trait NaturalEnergy > 2` |
 | lesser general offered for adoption | +1 | 5% | `Trait NaturalIntelligence > 2 and Trait NaturalCharisma > 2 and Trait NaturalEnergy < 3` |
-| ending a turn in a settlement | +1 | 2% | `RemainingMPPercentage = 100 and SettlementBuildingExists >= magistrate_court and Trait Selflessness < 3 and Trait Temperament < 3` |
-| ending a turn in a settlement | +1 | 2% | `RemainingMPPercentage = 100 and SettlementBuildingExists >= magistrate_court and Trait Selflessness < 5 and Trait Temperament > 3` |
+| ending a turn in a settlement | +1 | 2% | `RemainingMPPercentage > 90 and SettlementBuildingExists >= magistrate_court and Trait Selflessness < 3 and Trait Temperament < 3` |
+| ending a turn in a settlement | +1 | 2% | `RemainingMPPercentage > 90 and SettlementBuildingExists >= magistrate_court and Trait Selflessness < 5 and Trait Temperament > 3` |
 | on coming of age | +1 | 5% | `FatherTrait Austere >= 1` |
 | on coming of age | +1 | 15% | `FatherTrait Aesthetic >= 1` |
 | on coming of age | +1 | 4% | always |
-| ending a turn in a settlement | +1 | 2% | `RemainingMPPercentage = 100 and SettlementBuildingExists = governors_house and RandomPercent < 10 and Trait NaturalIntelligence < 4 and ( Trait Wealthy < 3 or Trait Wealthy_Barbarian < 3 )` |
+| ending a turn in a settlement | +1 | 2% | `RemainingMPPercentage > 90 and SettlementBuildingExists = governors_house and RandomPercent < 10 and Trait NaturalIntelligence < 4 and ( Trait Wealthy < 3 or Trait Wealthy_Barbarian < 3 )` |
 | at the end of the character's turn | +1 | 3% | `not EndedInSettlement and RemainingMPPercentage > 80 and InBarbarianLands and RandomPercent < 10 and Trait NaturalIntelligence > 3` |
-| ending a turn in a settlement | +1 | 1% | `RemainingMPPercentage = 100 and Trait Indebted > 0` |
+| ending a turn in a settlement | +1 | 1% | `RemainingMPPercentage > 90 and Trait Indebted > 0` |
 | at the end of the character's turn | +1 | 15% | `IsUnderSiege` |
 | at the end of the character's turn | +1 | 1% | `Trait Austere >= 1` |
 | at the end of the character's turn | +1 | 1% | `IsGeneral and Trait Supplies < 3 and Trait Bad_Logistics < 1` |
@@ -2942,7 +2943,7 @@ Appears on family members — generals, governors, leaders · **3** levels · pu
 Retinue whose arrival is tied to this trait: [Carnifex](/Tarnholm/ris-wiki/wiki/ancillaries-c#carnifex), [Lictor](/Tarnholm/ris-wiki/wiki/ancillaries-l#lictor), [Nosy Mother](/Tarnholm/ris-wiki/wiki/ancillaries-n#nosy-mother), [Overseer](/Tarnholm/ris-wiki/wiki/ancillaries-o#overseer).
 
 <details>
-<summary>How it is gained — 10 triggers, on coming of age, when the governed city riots, when the governed city rebels, ending a turn in a settlement</summary>
+<summary>How it is gained — 7 triggers, on coming of age, when the governed city riots, when the governed city rebels, ending a turn in a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -2953,9 +2954,6 @@ Retinue whose arrival is tied to this trait: [Carnifex](/Tarnholm/ris-wiki/wiki/
 | when the governed city rebels | +1 | 5% | `not CultureType roman` |
 | ending a turn in a settlement | +1 | 1% | `CharacterIsLocal and SettlementOrderLevel law <= 4 and RandomPercent < 11` |
 | at the end of the character's turn | +1 | 1% | `Trait Authoritarian >= 1` |
-| when a building completes in the governed city | +2 | 70% | `SettlementBuildingFinished = secret_police_hq and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| when a building completes in the governed city | +3 | 80% | `SettlementBuildingFinished = secret_police_network and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| when a building completes in the governed city | +2 | 70% | `SettlementBuildingFinished = execution_square and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
 
 </details>
 
@@ -3014,7 +3012,7 @@ Retinue whose arrival is tied to this trait: [Priest of Epona](/Tarnholm/ris-wik
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| at the end of the character's turn | +1 | 1% | `not EndedInSettlement and RemainingMPPercentage = 100 and Trait Prim < 1 and Trait GeneralExperience > 2 and RandomPercent < 10` |
+| at the end of the character's turn | +1 | 1% | `not EndedInSettlement and RemainingMPPercentage > 90 and Trait Prim < 1 and Trait GeneralExperience > 2 and RandomPercent < 10` |
 | on coming of age | +1 | 10% | `FatherTrait Prim >= 1` |
 | on coming of age | +1 | 3% | `Trait Selflessness < 2` |
 | on coming of age | +1 | 3% | `Trait Selflessness < 4` |
@@ -3039,9 +3037,9 @@ Appears on family members — generals, governors, leaders · **2** levels · pu
 <details>
 <summary>What the game says at each level</summary>
 
-**Struggling City** — The city is struggling under the burden of maintaining such a large garrison. Resources are stretched thin, leading to declining public satisfaction and economic difficulties. Cities often struggle under the heavy costs of maintaining large garrisons, especially in regions far from the heartlands.
+**Struggling City** — The city and its finances are struggling under the burden of maintaining such a large garrison, leading to declining public satisfaction and economic difficulties. Cities often struggle under the heavy costs of maintaining large garrisons, especially in regions far from the heartlands.
 
-**Collapsing City** — The local economy is collapsing under the strain of maintaining a large military garrison, diverting resources away from civilian needs. The burden of military upkeep causes public dissatisfaction, with the citizens now asking if maybe, just maybe, their taxes could go to things like food and not just the army.
+**Collapsing City** — The local economy is collapsing under the strain of maintaining such a large military garrison, diverting resources away from civilian needs. The burden of military upkeep causes public dissatisfaction, with the citizens now asking if maybe, just maybe, their taxes could go to things like food and not just the army.
 
 
 </details>
@@ -3560,6 +3558,26 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 | when offered for marriage | +1 | 100% | `FactionType antigonid and Trait GreekCityAssigned < 1 and I_SettlementOwner Syracuse = antigonid and RandomPercent < 3` |
 | when offered for adoption | +1 | 100% | `FactionType antigonid and Trait GreekCityAssigned < 1 and I_SettlementOwner Syracuse = antigonid and RandomPercent < 3` |
 | lesser general offered for adoption | +1 | 100% | `FactionType antigonid and Trait GreekCityAssigned < 1 and I_SettlementOwner Syracuse = antigonid and RandomPercent < 3` |
+
+</details>
+
+---
+
+### Syracusan Nobles Liberated
+
+Appears on family members — generals, governors, leaders.
+
+**Effects:** no stat effects
+
+> The conquest of a Syracusan city resulted in the capture of prominent Syracusan citizens and wealthy oligarchs. Fearing the loss of their distinguished citizens, Syracuse dispatched treasurers carrying silver tetradrachms to obtain the freedom of their people.
+
+<details>
+<summary>How it is gained — 2 triggers, enslave population, character selected (1 remove points)</summary>
+
+| When | Points | Chance | Conditions |
+|---|---|---:|---|
+| enslave population | +1 | 20% | `TargetFactionType syracuse and Trait Syracuse_Hostages < 1` |
+| character selected | loses1 | 100% | `Trait Syracuse_Hostages = 1` |
 
 </details>
 

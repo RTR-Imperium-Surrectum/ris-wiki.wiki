@@ -2,7 +2,7 @@
 
 [← all traits](/Tarnholm/ris-wiki/wiki/traits) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-**179** traits whose display name begins with **P**.
+**180** traits whose display name begins with **P**.
 [A](/Tarnholm/ris-wiki/wiki/traits-a) · [B](/Tarnholm/ris-wiki/wiki/traits-b) · [C](/Tarnholm/ris-wiki/wiki/traits-c) · [D](/Tarnholm/ris-wiki/wiki/traits-d) · [E](/Tarnholm/ris-wiki/wiki/traits-e) · [F](/Tarnholm/ris-wiki/wiki/traits-f) · [G](/Tarnholm/ris-wiki/wiki/traits-g) · [H](/Tarnholm/ris-wiki/wiki/traits-h) · [I](/Tarnholm/ris-wiki/wiki/traits-i) · [J](/Tarnholm/ris-wiki/wiki/traits-j) · [K](/Tarnholm/ris-wiki/wiki/traits-k) · [L](/Tarnholm/ris-wiki/wiki/traits-l) · [M](/Tarnholm/ris-wiki/wiki/traits-m) · [N](/Tarnholm/ris-wiki/wiki/traits-n) · [O](/Tarnholm/ris-wiki/wiki/traits-o) · **P** · [Q](/Tarnholm/ris-wiki/wiki/traits-q) · [R](/Tarnholm/ris-wiki/wiki/traits-r) · [S](/Tarnholm/ris-wiki/wiki/traits-s) · [T](/Tarnholm/ris-wiki/wiki/traits-t) · [U](/Tarnholm/ris-wiki/wiki/traits-u) · [V](/Tarnholm/ris-wiki/wiki/traits-v) · [W](/Tarnholm/ris-wiki/wiki/traits-w) · [Y](/Tarnholm/ris-wiki/wiki/traits-y) · [Z](/Tarnholm/ris-wiki/wiki/traits-z)
 
 ### Paeonian Culture
@@ -598,7 +598,7 @@ Appears on family members — generals, governors, leaders.
 
 **Effects:** +2 Influence, +1 Troop Morale, +2 Local Popularity
 
-> Having presided over and funded the magnificent Ptolemaieia festival in Alexandria, this man prestige is celebrated throughout the Hellenistic world, inspiring his troops and elevating his public influence!
+> Having presided over and funded the magnificent Ptolemaieia festival in Alexandria, this man prestige is celebrated throughout the Hellenistic world, inspiring his troops and increasing his public influence!
 
 <details>
 <summary>How it is gained — 1 trigger, at the end of the character's turn</summary>
@@ -1833,8 +1833,8 @@ Appears on family members — generals, governors, leaders · **5** levels · pu
 |---|---|---:|---|
 | when offered for marriage | +1 | 5% | `Trait Selflessness < 3 and Trait LoyaltyLevel > 5` |
 | when offered for marriage | +2 | 5% | `Trait Selflessness < 3 and Trait LoyaltyLevel > 5` |
-| when offered for adoption | +1 | 5% | `Trait Selflessness < 3 and Trait LoyaltyLevel < 5` |
-| lesser general offered for adoption | +1 | 5% | `Trait Selflessness < 3 and Trait LoyaltyLevel < 5` |
+| when offered for adoption | +1 | 10% | `Trait Selflessness < 3 and Trait LoyaltyLevel < 5` |
+| lesser general offered for adoption | +1 | 10% | `Trait Selflessness < 3 and Trait LoyaltyLevel < 5` |
 | on coming of age | +1 | 50% | `FatherTrait Ugly >= 1` |
 | on coming of age | +1 | 35% | `FatherTrait Ugly >= 1` |
 | on coming of age | +1 | 30% | `FatherTrait Ugly >= 1` |
@@ -1850,7 +1850,7 @@ Appears on family members — generals, governors, leaders · **5** levels · pu
 | on coming of age | +1 | 50% | `Trait Ugly >= 2` |
 | on coming of age | +1 | 50% | `Trait Ugly >= 3` |
 | on coming of age | +1 | 50% | `Trait Ugly >= 4` |
-| at the end of the character's turn | +1 | 5% | `Trait BattleScarred > 2 and Trait Ugly < 5` |
+| at the end of the character's turn | +1 | 5% | `Trait BattleScarred > 1 and Trait Ugly < 5` |
 
 </details>
 
@@ -2164,6 +2164,26 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 
 ---
 
+### Pontic Princes Ransomed
+
+Appears on family members — generals, governors, leaders.
+
+**Effects:** no stat effects
+
+> Following our conquest of a Pontic city, high-born dynasts of the Mithridatic royal line fell into our hands. Anxious to preserve their bloodline, the Pontic court dispatched an embassy bearing gifs of silver, gold, and fine silk garments. Once our men verified the payment, our general formally removed their chains, allowing the Pontic princes to return to their palaces.
+
+<details>
+<summary>How it is gained — 2 triggers, enslave population, character selected (1 remove points)</summary>
+
+| When | Points | Chance | Conditions |
+|---|---|---:|---|
+| enslave population | +1 | 20% | `TargetFactionType pontus and Trait Pontic_Hostages < 1` |
+| character selected | loses1 | 100% | `Trait Pontic_Hostages = 1` |
+
+</details>
+
+---
+
 ### Pontoherakleian
 
 Appears on every character, agents included · sons inherit it 1% of the time · never on 17 of the cultures.
@@ -2335,7 +2355,7 @@ Appears on family members — generals, governors, leaders · **3** levels · pu
 | ending a turn in a settlement | +1 | 1% | `Trait Interested_Sciences > 1 and Attribute Command < 3 and Trait NaturalMilitarySkill < 1 and Trait GeneralExperience < 4 and Trait Scholarly > 1 and RandomPercent < 10` |
 | at the end of the character's turn | +1 | 1% | `Trait Uninterested_Military > 1 and Attribute Command < 5` |
 | enslave population | +1 | 10% | always |
-| at the end of the character's turn | +1 | 1% | `Trait Selflessness > 3 and Trait NaturalIntelligence < 4 and not InEnemyLands and not EndedInSettlement and RandomPercent < 10 and CharacterIsLocal and RemainingMPPercentage = 100` |
+| at the end of the character's turn | +1 | 1% | `Trait Selflessness > 3 and Trait NaturalIntelligence < 4 and not InEnemyLands and not EndedInSettlement and RandomPercent < 10 and CharacterIsLocal and RemainingMPPercentage > 90` |
 | at the end of the character's turn | +1 | 10% | `Trait SpoilsRaided > 0` |
 
 </details>
@@ -2599,8 +2619,7 @@ Appears on family members — generals, governors, leaders · **4** levels · pu
 | when a building completes in the governed city | +1 | 100% | `SettlementBuildingFinished = colony_1 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
 | when a building completes in the governed city | +2 | 100% | `SettlementBuildingFinished = colony_2 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
 | when a building completes in the governed city | +1 | 20% | `SettlementBuildingFinished = colony_2 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| when a building completes in the governed city | +1 | 60% | `SettlementBuildingFinished = granary and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| when a building completes in the governed city | +2 | 60% | `SettlementBuildingFinished = granary+2 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
+| when a building completes in the governed city | +1 | 60% | `SettlementBuildingFinished >= granary and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
 | when a building completes in the governed city | +1 | 60% | `SettlementBuildingFinished = grain and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
 | when a building completes in the governed city | +2 | 60% | `SettlementBuildingFinished = grain-1 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
 | when a building completes in the governed city | +1 | 50% | `SettlementBuildingFinished = stone_amphitheatre and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
@@ -2613,7 +2632,7 @@ Appears on family members — generals, governors, leaders · **4** levels · pu
 | when a building completes in the governed city | +1 | 30% | `SettlementBuildingFinished = large_stadium and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
 | when a building completes in the governed city | +1 | 100% | `SettlementBuildingFinished = huge_stadium and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
 | when a building completes in the governed city | +1 | 50% | `SettlementBuildingFinished = huge_stadium and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| when a building completes in the governed city | +1 | 40% | `SettlementBuildingFinished = town_theatre and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
+| when a building completes in the governed city | +1 | 40% | `SettlementBuildingFinished >= town_theatre and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
 | when a building completes in the governed city | +1 | 30% | `SettlementBuildingFinished = tavern and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
 | when a building completes in the governed city | +1 | 50% | `SettlementBuildingFinished = baths and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
 | when a building completes in the governed city | +1 | 40% | `SettlementBuildingFinished = aqueduct and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
@@ -2626,16 +2645,17 @@ Appears on family members — generals, governors, leaders · **4** levels · pu
 | when a building completes in the governed city | +1 | 25% | `SettlementBuildingFinished = roads and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
 | when a building completes in the governed city | +1 | 50% | `SettlementBuildingFinished = paved_roads and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
 | when a building completes in the governed city | +1 | 100% | `SettlementBuildingFinished = highways and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| ending a turn in a settlement | +1 | 10% | `GovernorLoyaltyLevel > loyalty_content and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| ending a turn in a settlement | +1 | 20% | `GovernorTaxLevel = tax_low and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| ending a turn in a settlement | +1 | 10% | `GovernorTaxLevel < tax_high and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 ) and Trait Popularis < 4 and Trait Rabblerouser > 1` |
-| ending a turn in a settlement | +1 | 10% | `GovernorTaxLevel < tax_high and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 ) and Trait Popularis < 4 and Trait Rabblerouser > 1` |
+| ending a turn in a settlement | +1 | 10% | `GovernorLoyaltyLevel > loyalty_content and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 ) and MajorEventActive "gracchi_reform"` |
+| ending a turn in a settlement | +1 | 20% | `GovernorTaxLevel = tax_low and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 ) and MajorEventActive "gracchi_reform"` |
+| ending a turn in a settlement | +1 | 10% | `GovernorTaxLevel < tax_high and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 ) and Trait Popularis < 4 and Trait Rabblerouser > 1 and MajorEventActive "gracchi_reform"` |
+| ending a turn in a settlement | +1 | 10% | `GovernorTaxLevel < tax_high and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 ) and Trait Popularis < 4 and Trait Rabblerouser > 1 and MajorEventActive "gracchi_reform"` |
 | at the end of the character's turn | +1 | 70% | `FatherTrait Popularis > 0 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 ) and Trait Popularis = 0 and Trait Optimate = 0` |
 | at the end of the character's turn | +2 | 15% | `FatherTrait Optimate > 2 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 ) and Trait Popularis = 0 and Trait Optimate = 0` |
-| at the end of the character's turn | +1 | 5% | `FactionLeaderTrait Popularis > 1 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 ) and Trait Optimate < 2` |
-| at the end of the character's turn | +1 | 10% | `Attribute Command > 4 and DistanceCapital > 50 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 ) and Trait Optimate < 3` |
+| at the end of the character's turn | +1 | 5% | `FactionLeaderTrait Popularis > 1 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 ) and Trait Optimate < 3 and Trait Popularis < 4 and MajorEventActive "gracchi_reform"` |
+| at the end of the character's turn | +1 | 5% | `Attribute Command > 3 and DistanceCapital > 70 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 ) and Trait Optimate < 3 and Trait GoodGeneral > 0 and MajorEventActive "gracchi_r…` |
+| at the end of the character's turn | +1 | 5% | `Attribute Command > 3 and DistanceCapital > 70 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 ) and Trait Optimate < 3 and Trait GeneralExperience > 3 and Trait Selflessness > …` |
 | when a building completes in the governed city | +1 | 50% | `SettlementBuildingFinished = grain_supply and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| when a building completes in the governed city | +1 | 40% | `SettlementBuildingFinished = great_amphitheatre and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 ) and Trait Popularis > 2` |
+| when a building completes in the governed city | +1 | 40% | `SettlementBuildingFinished = great_amphitheatre and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 ) and Trait Popularis > 2 and MajorEventActive "gracchi_reform"` |
 
 </details>
 
@@ -4492,7 +4512,7 @@ Appears on family members — generals, governors, leaders · **5** levels · pu
 Retinue whose arrival is tied to this trait: [Asclepiodotus the Philosopher](/Tarnholm/ris-wiki/wiki/ancillaries-a#asclepiodotus-the-philosopher), [Celtic Ally](/Tarnholm/ris-wiki/wiki/ancillaries-c#celtic-ally), [Scout](/Tarnholm/ris-wiki/wiki/ancillaries-s#scout).
 
 <details>
-<summary>How it is gained — 123 triggers, when offered for marriage, when offered for adoption, lesser general offered for adoption, at the end of the character's turn (1 remove points)</summary>
+<summary>How it is gained — 125 triggers, when offered for marriage, when offered for adoption, lesser general offered for adoption, at the end of the character's turn (1 remove points)</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -4546,17 +4566,17 @@ Retinue whose arrival is tied to this trait: [Asclepiodotus the Philosopher](/Ta
 | on capturing a settlement | +1 | 100% | `SettlementName Carmo and FactionType carthage and Trait Captured_Carmo < 1` |
 | on capturing a settlement | +1 | 100% | `SettlementName Nertobriga_Celticorum and FactionType carthage and Trait Captured_Nertobriga < 1` |
 | on capturing a settlement | +1 | 100% | `SettlementName Gades and FactionType carthage and Trait Captured_Gades < 1` |
-| on capturing a settlement | +1 | 100% | `SettlementName Pella and Trait Makedonia_Captured < 1 and ( CultureType e_hellenistic or CultureType w_hellenistic or CultureType greek )` |
-| on capturing a settlement | +1 | 100% | `SettlementName Rhodes and Trait Rhodes_Captured < 1 and ( CultureType e_hellenistic or CultureType w_hellenistic or CultureType greek )` |
-| on capturing a settlement | +1 | 100% | `SettlementName Adramyttion and Trait Mysia_Captured < 1 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| on capturing a settlement | +1 | 100% | `SettlementName Athens and Trait Athens_Captured_Romans < 1 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| on capturing a settlement | +1 | 100% | `SettlementName Ammonion and Trait Ammonion_Captured < 1 and ( CultureType e_hellenistic or CultureType w_hellenistic or CultureType greek )` |
-| on capturing a settlement | +1 | 100% | `SettlementName Pasargadai and Trait Pasargadai_Captured < 1` |
-| on capturing a settlement | +1 | 100% | `SettlementName Babylon and Trait Babylon_Captured < 1 and not FactionType antigonid` |
-| on capturing a settlement | +1 | 100% | `SettlementName Babylon and Trait Babylon_Captured_A < 1 and FactionType antigonid` |
-| on capturing a settlement | +1 | 100% | `SettlementName Delphoi and Trait Delphoi_Captured < 1` |
-| on capturing a settlement | +1 | 100% | `SettlementName Olympia and Trait Olympia_Captured < 1` |
-| _…and 63 more_ | | | |
+| on capturing a settlement | +1 | 20% | `SettlementName Pella and Trait Makedonia_Captured < 1 and ( CultureType e_hellenistic or CultureType w_hellenistic or CultureType greek )` |
+| on capturing a settlement | +1 | 20% | `SettlementName Rhodes and Trait Rhodes_Captured < 1 and ( CultureType e_hellenistic or CultureType w_hellenistic or CultureType greek )` |
+| on capturing a settlement | +1 | 20% | `SettlementName Adramyttion and Trait Mysia_Captured < 1 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
+| on capturing a settlement | +1 | 20% | `SettlementName Athens and Trait Athens_Captured_Romans < 1 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
+| on capturing a settlement | +1 | 20% | `SettlementName Ammonion and Trait Ammonion_Captured < 1 and ( CultureType e_hellenistic or CultureType w_hellenistic or CultureType greek )` |
+| on capturing a settlement | +1 | 20% | `SettlementName Pasargadai and Trait Pasargadai_Captured < 1` |
+| on capturing a settlement | +1 | 20% | `SettlementName Babylon and Trait Babylon_Captured < 1 and not FactionType antigonid` |
+| on capturing a settlement | +1 | 20% | `SettlementName Babylon and Trait Babylon_Captured_A < 1 and FactionType antigonid` |
+| on capturing a settlement | +1 | 20% | `SettlementName Delphoi and Trait Delphoi_Captured < 1` |
+| on capturing a settlement | +1 | 20% | `SettlementName Olympia and Trait Olympia_Captured < 1` |
+| _…and 65 more_ | | | |
 
 </details>
 
@@ -5115,7 +5135,17 @@ Appears on family members — generals, governors, leaders.
 
 > This man had been proscribed by his enemies. His name was published in public lists and not only was he stripped of citizenship, he was also marked as an outlaw, to be killed by any citizen with total legal immunity. His land, money, and houses were confiscated and sold at public auctions. His sons and grandsons shall lose citizenship rights and are banned from holding public office.
 
-_No trigger in the file grants this trait. It comes from the campaign script, from birth, or from inheritance — the trait file itself does not say which._
+<details>
+<summary>How it is gained — 4 triggers, at the start of the character's turn</summary>
+
+| When | Points | Chance | Conditions |
+|---|---|---:|---|
+| at the start of the character's turn | +1 | 15% | `Trait Proscripted_Start = 1 and Trait Optimate > 0 and FactionType romans_julii` |
+| at the start of the character's turn | +1 | 60% | `Trait Proscripted_Start = 1 and Trait Optimate > 1 and Trait Political_Enemies > 0 and FactionType romans_julii` |
+| at the start of the character's turn | +1 | 10% | `Trait Proscripted_Start = 1 and Trait Popularis > 0 and FactionType roman_rebels_1` |
+| at the start of the character's turn | +1 | 20% | `Trait Proscripted_Start = 1 and Trait Popularis > 0 and Trait Political_Enemies > 0 and FactionType roman_rebels_1` |
+
+</details>
 
 ---
 
@@ -5266,7 +5296,7 @@ Appears on family members — generals, governors, leaders · **5** levels · pu
 | pre battle withdrawal | +1 | 1% | `IsGeneral and I_WithdrawsBeforeBattle and BattleOdds > 2` |
 | after a battle | +1 | 5% | `IsGeneral and PercentageOfArmyKilled > 40 and not WonBattle` |
 | after a battle | +1 | 2% | `IsGeneral and PercentageOfArmyKilled > 40 and Trait Survivor < 3 and Trait Selflessness > 2 and GeneralFoughtInCombat and CharacterIsLocal` |
-| at the end of the character's turn | +1 | 1% | `not EndedInSettlement and RemainingMPPercentage = 100 and Trait Bad_Scout < 3 and Trait NaturalEnergy < 4 and RandomPercent < 10` |
+| at the end of the character's turn | +1 | 1% | `not EndedInSettlement and RemainingMPPercentage > 90 and Trait Bad_Scout < 3 and Trait NaturalEnergy < 4 and RandomPercent < 10` |
 | after a battle | +1 | 35% | `WasAttacker and WonBattle and I_ConflictType SuccessfulAmbush` |
 | on coming of age | +2 | 6% | always |
 | at the end of the character's turn | +1 | 1% | `not EndedInSettlement and RemainingMPPercentage > 80 and InBarbarianLands and RandomPercent < 10 and Trait NaturalIntelligence > 3` |
@@ -5278,7 +5308,7 @@ Appears on family members — generals, governors, leaders · **5** levels · pu
 | at the end of the character's turn | +1 | 1% | `Trait NaturalEnergy < 4 and RandomPercent < 10` |
 | at the end of the character's turn | +1 | 1% | `Trait Slothful >= 1 and Trait NaturalEnergy < 4` |
 | at the end of the character's turn | +1 | 1% | `Trait Stoic >= 1` |
-| at the end of the character's turn | +1 | 1% | `Trait NaturalEnergy < 4 and RandomPercent < 5 and RemainingMPPercentage = 100` |
+| at the end of the character's turn | +1 | 1% | `Trait NaturalEnergy < 4 and RandomPercent < 5 and RemainingMPPercentage > 90` |
 | at the end of the character's turn | +1 | 1% | `Trait Disciplinarian > 2 and Trait BadGeneral < 3 and RandomPercent < 10` |
 | at the end of the character's turn | +1 | 3% | `FactionType carthage and Trait Cautious_Commander < 5 and Trait PoliticalSupport < 5` |
 | after a battle | +1 | 10% | `Trait Over_Confidence > 0 and not WonBattle and CharacterIsLocal` |
@@ -5498,8 +5528,8 @@ Retinue whose arrival is tied to this trait: [Erasistratus](/Tarnholm/ris-wiki/w
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| ending a turn in a settlement | +1 | 2% | `RemainingMPPercentage = 100 and SettlementBuildingExists >= magistrate_court and Trait Selflessness < 3 and Trait Temperament < 3` |
-| ending a turn in a settlement | +1 | 2% | `RemainingMPPercentage = 100 and SettlementBuildingExists >= magistrate_court and Trait Selflessness < 5 and Trait Temperament > 3` |
+| ending a turn in a settlement | +1 | 2% | `RemainingMPPercentage > 90 and SettlementBuildingExists >= magistrate_court and Trait Selflessness < 3 and Trait Temperament < 3` |
+| ending a turn in a settlement | +1 | 2% | `RemainingMPPercentage > 90 and SettlementBuildingExists >= magistrate_court and Trait Selflessness < 5 and Trait Temperament > 3` |
 | on coming of age | +1 | 5% | `Trait Temperament < 2` |
 | on coming of age | +1 | 2% | `Trait Temperament < 4` |
 | on coming of age | +1 | 3% | `Trait Selflessness < 2` |

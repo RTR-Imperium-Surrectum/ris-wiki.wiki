@@ -111,7 +111,7 @@ The two vocabularies do not line up exactly. **2** regions name this people but 
 
 ## Who follows it
 
-**14** of the 239 factions in descr_sm_factions.txt carry `"default religion": "italic"`. Between them they hold **39** of the 1,306 settlements the campaign file places.
+**14** of the 239 factions in descr_sm_factions.txt carry `"default religion": "italic"`. Between them they hold **41** of the 1,306 settlements the campaign file places.
 
 <details>
 <summary>The 14 factions</summary>
@@ -126,11 +126,11 @@ The two vocabularies do not line up exactly. **2** regions name this people but 
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/capua.png" alt="" width="24" height="24" style="vertical-align:middle"> [Capua](/Tarnholm/ris-wiki/wiki/factions-capua) | [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) | 1 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/mamertines.png" alt="" width="24" height="24" style="vertical-align:middle"> [Mamertines](/Tarnholm/ris-wiki/wiki/factions-mamertines) | [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) | 1 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/picentes.png" alt="" width="24" height="24" style="vertical-align:middle"> [Picentes](/Tarnholm/ris-wiki/wiki/factions-picentes) | [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) | 1 |
+| [Rome](/Tarnholm/ris-wiki/wiki/factions-non-playable) | [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) | 1 |
+| [Rome](/Tarnholm/ris-wiki/wiki/factions-non-playable) | [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) | 1 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/sarsinates.png" alt="" width="24" height="24" style="vertical-align:middle"> [Sarsinates](/Tarnholm/ris-wiki/wiki/factions-sarsinates) | [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) | 1 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/volsinii.png" alt="" width="24" height="24" style="vertical-align:middle"> [Volsinii](/Tarnholm/ris-wiki/wiki/factions-volsinii) | [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) | 1 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/italics.png" alt="" width="24" height="24" style="vertical-align:middle"> [Italics](/Tarnholm/ris-wiki/wiki/factions-italics) | [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) | — |
-| [Roman Rebels](/Tarnholm/ris-wiki/wiki/factions-non-playable) | [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) | — |
-| [Roman Rebels](/Tarnholm/ris-wiki/wiki/factions-non-playable) | [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) | — |
 | [S.P.Q.R.](/Tarnholm/ris-wiki/wiki/factions-non-playable) | [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) | — |
 
 </details>
@@ -181,7 +181,7 @@ Beyond the tier table, **41** further `religious_belief italic` lines grant it o
 ## What it gates
 
 _**Nothing.** No building level and no recruitment line in the mod is conditioned on a belief:
-all 272 building level blocks and all 29,752 `recruit` lines were checked against every
+all 272 building level blocks and all 29,797 `recruit` lines were checked against every
 `rel_<belief>_<tier>` token, and **0** levels and **0** recruit lines came back. A belief is a
 number a settlement carries, not a key that opens anything._
 

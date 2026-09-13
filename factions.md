@@ -83,7 +83,7 @@ those, so the number tells you nothing about the faction. Each faction's page li
 | [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/issa.png" alt="" width="24" height="24" style="vertical-align:middle"> Issa](/Tarnholm/ris-wiki/wiki/factions-issa) | 4 | 6 | 17 |
 | [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/acarnania.png" alt="" width="24" height="24" style="vertical-align:middle"> Acarnanian League](/Tarnholm/ris-wiki/wiki/factions-acarnania) | 3 | 5 | 14 |
 | [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/achaea.png" alt="" width="24" height="24" style="vertical-align:middle"> Achaean League](/Tarnholm/ris-wiki/wiki/factions-achaea) | 3 | 4 | 21 |
-| [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/athens.png" alt="" width="24" height="24" style="vertical-align:middle"> Athens](/Tarnholm/ris-wiki/wiki/factions-athens) | 3 | 5 | 20 |
+| [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/athens.png" alt="" width="24" height="24" style="vertical-align:middle"> Athens](/Tarnholm/ris-wiki/wiki/factions-athens) | 3 | 5 | 22 |
 | [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/boeotia.png" alt="" width="24" height="24" style="vertical-align:middle"> Boeotians](/Tarnholm/ris-wiki/wiki/factions-boeotia) | 3 | 4 | 17 |
 | [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/byzantium.png" alt="" width="24" height="24" style="vertical-align:middle"> Byzantium](/Tarnholm/ris-wiki/wiki/factions-byzantium) | 3 | 4 | 15 |
 | [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/emporion.png" alt="" width="24" height="24" style="vertical-align:middle"> Emporion](/Tarnholm/ris-wiki/wiki/factions-emporion) | 3 | 4 | 12 |
@@ -97,7 +97,7 @@ those, so the number tells you nothing about the faction. Each faction's page li
 | [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/knossos.png" alt="" width="24" height="24" style="vertical-align:middle"> Knossos](/Tarnholm/ris-wiki/wiki/factions-knossos) | 2 | 4 | 17 |
 | [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/kydonia.png" alt="" width="24" height="24" style="vertical-align:middle"> Kydonia](/Tarnholm/ris-wiki/wiki/factions-kydonia) | 2 | 4 | 14 |
 | [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/lyttos.png" alt="" width="24" height="24" style="vertical-align:middle"> Lyttos](/Tarnholm/ris-wiki/wiki/factions-lyttos) | 2 | 4 | 15 |
-| [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/rhodes.png" alt="" width="24" height="24" style="vertical-align:middle"> Rhodes](/Tarnholm/ris-wiki/wiki/factions-rhodes) | 2 | 4 | 17 |
+| [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/rhodes.png" alt="" width="24" height="24" style="vertical-align:middle"> Rhodes](/Tarnholm/ris-wiki/wiki/factions-rhodes) | 2 | 4 | 19 |
 | [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/acragas.png" alt="" width="24" height="24" style="vertical-align:middle"> Acragas](/Tarnholm/ris-wiki/wiki/factions-acragas) | 1 | 3 | 13 |
 | [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/chios.png" alt="" width="24" height="24" style="vertical-align:middle"> Chios](/Tarnholm/ris-wiki/wiki/factions-chios) | 1 | 3 | 16 |
 | [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/cius.png" alt="" width="24" height="24" style="vertical-align:middle"> Cius](/Tarnholm/ris-wiki/wiki/factions-cius) | 1 | 3 | 14 |
@@ -162,7 +162,7 @@ those, so the number tells you nothing about the faction. Each faction's page li
 
 | Faction | Provinces | Characters | Units |
 |---|---:|---:|---:|
-| [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/romans_julii.png" alt="" width="24" height="24" style="vertical-align:middle"> Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii) | 26 | 30 | 24 |
+| [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/romans_julii.png" alt="" width="24" height="24" style="vertical-align:middle"> Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii) | 26 | 30 | 25 |
 | [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/bruttians.png" alt="" width="24" height="24" style="vertical-align:middle"> Bruttians](/Tarnholm/ris-wiki/wiki/factions-bruttians) | 2 | 2 | 12 |
 | [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/lucanians.png" alt="" width="24" height="24" style="vertical-align:middle"> Lucanians](/Tarnholm/ris-wiki/wiki/factions-lucanians) | 2 | 2 | 13 |
 | [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/messapians.png" alt="" width="24" height="24" style="vertical-align:middle"> Messapians](/Tarnholm/ris-wiki/wiki/factions-messapians) | 2 | 2 | 12 |
@@ -327,7 +327,7 @@ those, so the number tells you nothing about the faction. Each faction's page li
 |---|---:|---:|---:|
 | [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/paphlagonia.png" alt="" width="24" height="24" style="vertical-align:middle"> Paphlagonia](/Tarnholm/ris-wiki/wiki/factions-paphlagonia) | 1 | 2 | 11 |
 | [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/selge.png" alt="" width="24" height="24" style="vertical-align:middle"> Selge](/Tarnholm/ris-wiki/wiki/factions-selge) | 1 | 2 | 14 |
-| [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/chrysaoria.png" alt="" width="24" height="24" style="vertical-align:middle"> Chrysaorian League](/Tarnholm/ris-wiki/wiki/factions-chrysaoria) | 0 | 0 | 16 |
+| [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/chrysaoria.png" alt="" width="24" height="24" style="vertical-align:middle"> Chrysaorian League](/Tarnholm/ris-wiki/wiki/factions-chrysaoria) | 0 | 0 | 17 |
 | [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/cilicians.png" alt="" width="24" height="24" style="vertical-align:middle"> Cilician Pirates](/Tarnholm/ris-wiki/wiki/factions-cilicians) | 0 | 0 | 12 |
 | [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/lycia.png" alt="" width="24" height="24" style="vertical-align:middle"> Lycian League](/Tarnholm/ris-wiki/wiki/factions-lycia) | 0 | 0 | 16 |
 
@@ -349,7 +349,7 @@ those, so the number tells you nothing about the faction. Each faction's page li
 
 | Faction | Provinces | Characters | Units |
 |---|---:|---:|---:|
-| [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/seleucid.png" alt="" width="24" height="24" style="vertical-align:middle"> Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 115 | 119 | 27 |
+| [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/seleucid.png" alt="" width="24" height="24" style="vertical-align:middle"> Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 115 | 120 | 27 |
 | [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/ptolemaic.png" alt="" width="24" height="24" style="vertical-align:middle"> Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) | 84 | 90 | 28 |
 | [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/bactria.png" alt="" width="24" height="24" style="vertical-align:middle"> Bactria](/Tarnholm/ris-wiki/wiki/factions-bactria) | 12 | 12 | 20 |
 | [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/cyrene.png" alt="" width="24" height="24" style="vertical-align:middle"> Cyrene](/Tarnholm/ris-wiki/wiki/factions-cyrene) | 7 | 8 | 19 |

@@ -181,7 +181,7 @@ Tip: put any building in the building queue (and only that one) and look at the 
 
 **Vast estates on what was previously a marshland**
 
-As it has now been practically drained, this land is no longer a literal swamp, though perhaps in figurative sense it still is as the nobility has been drawn to it as were the flies before. The elite has profited greatly from speculating in the reclamation projects and have bought up the land to set up great estates worked by contract farmers and slaves. From what was previously a useless and dangerous morass, a bounty of goods now flows. Though without careful attention to the drainage works it could all sink back into a mire.
+As it has now been practically drained, this land is no longer a literal swamp, though perhaps in figurative sense it still is as the nobility has been drawn to it as were the flies before. The elite has profited greatly from speculating in the reclamation projects and have bought up the land to set up new Latifundia worked by contract farmers and slaves. From what was previously a useless and dangerous morass, a bounty of goods now flows. Though without careful attention to the drainage works it could all sink back into a mire.
 
 Marshland reclamation farming is available here because this is a wetlands region, and your faction has the technological knowhow to drain it.
 
@@ -190,6 +190,8 @@ Note on the effects
 Some levels of this building chain might have both positive and negative growth modifiers on the same building, this is due to a modding limitation. In these cases, all effects apply. So if it says +3 growth and -0.5 growth, your total growth is +2.5.
 
 Tip: put any building in the building queue (and only that one) and look at the 'Settlement income' and 'Settlement details' tabs to see its complete effects highlighted in green and red.
+
+_Wording varies by culture: 2 versions of this description exist in the game files._
 
 | | |
 |---|---|

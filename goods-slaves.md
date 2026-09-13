@@ -36,11 +36,11 @@ The mod calls this good `slaves` internally; that is the word the conditions on 
 It is on **every region on the map**, so its presence says nothing about a region — only a surplus does. 1 region has more than one, and a region page lists it only where there is a surplus.
 
 <details>
-<summary>Who holds those regions at the campaign start (219 factions)</summary>
+<summary>Who holds those regions at the campaign start (221 factions)</summary>
 
 | Faction | Regions |
 |---|---:|
-| Rebels | 502 |
+| Rebels | 500 |
 | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 115 |
 | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) | 84 |
 | [Carthage](/Tarnholm/ris-wiki/wiki/factions-carthage) | 41 |
@@ -240,6 +240,8 @@ It is on **every region on the map**, so its presence says nothing about a regio
 | [Priene](/Tarnholm/ris-wiki/wiki/factions-priene) | 1 |
 | [Quadi](/Tarnholm/ris-wiki/wiki/factions-quadi) | 1 |
 | [Rhoxolani](/Tarnholm/ris-wiki/wiki/factions-rhoxolani) | 1 |
+| Roman Rebels | 1 |
+| Roman Rebels | 1 |
 | [Sarsinates](/Tarnholm/ris-wiki/wiki/factions-sarsinates) | 1 |
 | [Selge](/Tarnholm/ris-wiki/wiki/factions-selge) | 1 |
 | [Sidon](/Tarnholm/ris-wiki/wiki/factions-sidon) | 1 |
@@ -773,7 +775,7 @@ It is on **every region on the map**, so its presence says nothing about a regio
 | [Haemodae](/Tarnholm/ris-wiki/wiki/regions-Haemodae) | 1 | Rebels |
 | [Halikarnassia](/Tarnholm/ris-wiki/wiki/regions-Halikarnassia) | 1 | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) |
 | [Halmyris](/Tarnholm/ris-wiki/wiki/regions-Halmyris) | 1 | [Histria](/Tarnholm/ris-wiki/wiki/factions-histria) |
-| [Han Region](/Tarnholm/ris-wiki/wiki/regions-Han_Region) | 1 | Rebels |
+| [Han Region](/Tarnholm/ris-wiki/wiki/regions-Han_Region) | 1 | _independent_ |
 | [Haria](/Tarnholm/ris-wiki/wiki/regions-Haria) | 1 | [Lugii](/Tarnholm/ris-wiki/wiki/factions-lugii) |
 | [Haribut](/Tarnholm/ris-wiki/wiki/regions-Haribut) | 1 | [Qataban](/Tarnholm/ris-wiki/wiki/factions-qataban) |
 | [Harudia](/Tarnholm/ris-wiki/wiki/regions-Harudia) | 1 | Rebels |
@@ -1306,8 +1308,8 @@ It is on **every region on the map**, so its presence says nothing about a regio
 | [Rhoxolania](/Tarnholm/ris-wiki/wiki/regions-Rhoxolania) | 1 | [Rhoxolani](/Tarnholm/ris-wiki/wiki/factions-rhoxolani) |
 | [Rithymna](/Tarnholm/ris-wiki/wiki/regions-Rithymna) | 1 | Rebels |
 | [Roma](/Tarnholm/ris-wiki/wiki/regions-Roma) | 1 | [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii) |
-| [Roman Rebels 1 Region](/Tarnholm/ris-wiki/wiki/regions-Roman_Rebels_1_Region) | 1 | _independent_ |
-| [Roman Rebels 2 Region](/Tarnholm/ris-wiki/wiki/regions-Roman_Rebels_2_Region) | 1 | Rebels |
+| [Roman Rebels 1 Region](/Tarnholm/ris-wiki/wiki/regions-Roman_Rebels_1_Region) | 1 | Roman Rebels |
+| [Roman Rebels 2 Region](/Tarnholm/ris-wiki/wiki/regions-Roman_Rebels_2_Region) | 1 | Roman Rebels |
 | [Rucinatia](/Tarnholm/ris-wiki/wiki/regions-Rucinatia) | 1 | [Vindelici](/Tarnholm/ris-wiki/wiki/factions-vindelici) |
 | [Rugia](/Tarnholm/ris-wiki/wiki/regions-Rugia) | 1 | Rebels |
 | [Rush Adir](/Tarnholm/ris-wiki/wiki/regions-Rush_Adir) | 1 | [Carthage](/Tarnholm/ris-wiki/wiki/factions-carthage) |

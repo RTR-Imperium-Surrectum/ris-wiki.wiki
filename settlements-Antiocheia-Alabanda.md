@@ -20,6 +20,7 @@ The settlement of the region of **[Marsyas](/Tarnholm/ris-wiki/wiki/regions-Mars
 
 | | Unit | Raised at | Cost | Upkeep |
 |:-:|---|---|---:|---:|
+|  | [**Karian Hoplites**](/Tarnholm/ris-wiki/wiki/units-karian_hoplites) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 1,561 | 571 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/karian_light_infantry.png" alt="" width="41" height="56"> | [**Karian Light Infantry**](/Tarnholm/ris-wiki/wiki/units-karian_light_infantry) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 1,616 | 591 |
 
 **10 more units once the building is up** — greyed out, with what each needs.

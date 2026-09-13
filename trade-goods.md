@@ -147,8 +147,8 @@ None of those 15 names is used as a condition anywhere — every condition in th
 
 - **Goods** — the non-hidden blocks in descr_sm_resources.txt, found by brace depth with
   comments stripped. The block count was checked a second way against the flat pattern the
-  other generators use over the same file; both find 927 blocks,
-  881 of them hidden.
+  other generators use over the same file; both find 938 blocks,
+  892 of them hidden.
 - **Markers and regions** — the `resource` lines in descr_strat.txt, each mapped to a region
   through map_regions.tga. Every good's region set was then derived a second, independent way
   from the region each line names in its own trailing comment. The two agree for all

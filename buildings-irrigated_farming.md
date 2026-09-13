@@ -231,7 +231,7 @@ Tier 1: mountains, karst terrain
 
 **Vast, slave-worked estates that are highly productive but cause social unrest**
 
-Over time these lands have needed much investment to make them truly profitable, and so those who can invest the most have come to acquire the land. Here on their great estates, our elites see their wealth increase, thanks to thousands of slaves labouring well-watered fields stretching to the horizon. The overseers have become experts in disciplining slaves and maintaining the irrigation works built over generations. The dispossessed farmers have had no choice but to seek employment in the cities.
+Over time these lands have needed much investment to make them truly profitable, and so those who can invest the most have come to acquire the land. Here on their great Latifundia, our elites see their wealth increase, thanks to thousands of slaves labouring well-watered fields stretching to the horizon. The overseers have become experts in disciplining slaves and maintaining the irrigation works built over generations. The dispossessed farmers have had no choice but to seek employment in the cities.
 
 Note: Some levels may have both positive and negative growth modifiers due to modding limitations. All effects apply, so +3 growth and -0.5 growth means +2.5 total growth.
 
@@ -254,6 +254,8 @@ Tier 3: hills
 Tier 2: steppe, desert, small islands/rocky coast
 
 Tier 1: mountains, karst terrain
+
+_Wording varies by culture: 2 versions of this description exist in the game files._
 
 | | |
 |---|---|

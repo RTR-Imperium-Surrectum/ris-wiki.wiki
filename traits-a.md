@@ -2,7 +2,7 @@
 
 [← all traits](/Tarnholm/ris-wiki/wiki/traits) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-**123** traits whose display name begins with **A**.
+**128** traits whose display name begins with **A**.
 **A** · [B](/Tarnholm/ris-wiki/wiki/traits-b) · [C](/Tarnholm/ris-wiki/wiki/traits-c) · [D](/Tarnholm/ris-wiki/wiki/traits-d) · [E](/Tarnholm/ris-wiki/wiki/traits-e) · [F](/Tarnholm/ris-wiki/wiki/traits-f) · [G](/Tarnholm/ris-wiki/wiki/traits-g) · [H](/Tarnholm/ris-wiki/wiki/traits-h) · [I](/Tarnholm/ris-wiki/wiki/traits-i) · [J](/Tarnholm/ris-wiki/wiki/traits-j) · [K](/Tarnholm/ris-wiki/wiki/traits-k) · [L](/Tarnholm/ris-wiki/wiki/traits-l) · [M](/Tarnholm/ris-wiki/wiki/traits-m) · [N](/Tarnholm/ris-wiki/wiki/traits-n) · [O](/Tarnholm/ris-wiki/wiki/traits-o) · [P](/Tarnholm/ris-wiki/wiki/traits-p) · [Q](/Tarnholm/ris-wiki/wiki/traits-q) · [R](/Tarnholm/ris-wiki/wiki/traits-r) · [S](/Tarnholm/ris-wiki/wiki/traits-s) · [T](/Tarnholm/ris-wiki/wiki/traits-t) · [U](/Tarnholm/ris-wiki/wiki/traits-u) · [V](/Tarnholm/ris-wiki/wiki/traits-v) · [W](/Tarnholm/ris-wiki/wiki/traits-w) · [Y](/Tarnholm/ris-wiki/wiki/traits-y) · [Z](/Tarnholm/ris-wiki/wiki/traits-z)
 
 ### 'Amm Gades
@@ -573,6 +573,26 @@ _No trigger in the file grants this trait. It comes from the campaign script, fr
 
 ---
 
+### Aeacid Princes Ransomed
+
+Appears on family members — generals, governors, leaders.
+
+**Effects:** no stat effects
+
+> Following our conquest of an Epirote city, members of the Aeacid house, the lineage of Pyrrhus himself, were captured and brought before our general. Fearing the humiliation of their royal house, the Epirote Assembly gathered thousands of silver drachmas as a ransom price. The general accepted the tribute and released the hostages, escorting them safely to their halls.
+
+<details>
+<summary>How it is gained — 2 triggers, enslave population, character selected (1 remove points)</summary>
+
+| When | Points | Chance | Conditions |
+|---|---|---:|---|
+| enslave population | +1 | 20% | `TargetFactionType epirus and Trait Epirote_Hostages < 1` |
+| character selected | loses1 | 100% | `Trait Epirote_Hostages = 1` |
+
+</details>
+
+---
+
 ### Aedile
 
 Appears on family members — generals, governors, leaders · pulls against [Former Aedile](/Tarnholm/ris-wiki/wiki/traits-f#former-aedile), [Imperator Caesar](/Tarnholm/ris-wiki/wiki/traits-i#imperator-caesar), Restore Aedile · at most **2** characters may hold it · never on 21 of the cultures.
@@ -982,7 +1002,7 @@ Retinue whose arrival is tied to this trait: [Caius Gracchus](/Tarnholm/ris-wiki
 | at the start of the character's turn | +4 | 10% | `Trait NaturalIntelligence < 3 and Trait NaturalCharisma > 2 and Trait NaturalEnergy > 2 and Trait ICERating < 1 and AgentType = family` |
 | when the governed city riots | +1 | 60% | `CultureType roman` |
 | when the governed city rebels | +1 | 20% | `CultureType roman` |
-| at the end of the character's turn | +1 | 1% | `Trait NaturalCharisma > 3 and Trait NaturalIntelligence < 4 and Trait Rabblerouser > 0 and Trait PoliticsSkill > 0 and RemainingMPPercentage = 100` |
+| at the end of the character's turn | +1 | 1% | `Trait NaturalCharisma > 3 and Trait NaturalIntelligence < 4 and Trait Rabblerouser > 0 and Trait PoliticsSkill > 0 and RemainingMPPercentage > 90` |
 
 </details>
 
@@ -1214,7 +1234,7 @@ _No trigger in the file grants this trait. It comes from the campaign script, fr
 
 Appears on family members — generals, governors, leaders · pulls against [Summer](/Tarnholm/ris-wiki/wiki/traits-s#summer).
 
-**Effects:** -1 Unrest, +1 Influence
+**Effects:** -1 Unrest, +1 Influence, -2 Squalor
 
 > The Basileus is in his rightful place this spring, celebrating the festival of Akitu, the New year's festival, to honour the supreme god Marduk, his crown prince Nabû and other gods, with his loyal subjects in Mesopotamia who are satisfied to see their ruler paying respect to their religious tradition. Truly he is favoured by the gods, and this harvest will be bountiful.
 
@@ -2412,7 +2432,7 @@ Retinue whose arrival is tied to this trait: [Dye Merchant](/Tarnholm/ris-wiki/w
 | when offered for adoption | +2 | 5% | `Trait NaturalIntelligence > 2 and Trait NaturalCharisma > 2 and Trait NaturalEnergy > 2` |
 | lesser general offered for adoption | +2 | 6% | `Trait NaturalIntelligence > 2 and Trait NaturalCharisma < 3 and Trait NaturalEnergy > 2` |
 | lesser general offered for adoption | +2 | 4% | `Trait NaturalIntelligence > 2 and Trait NaturalCharisma > 2 and Trait NaturalEnergy > 2` |
-| ending a turn in a settlement | +1 | 1% | `RemainingMPPercentage = 100 and SettlementBuildingExists >= forum and RandomPercent < 20` |
+| ending a turn in a settlement | +1 | 1% | `RemainingMPPercentage > 90 and SettlementBuildingExists >= forum and RandomPercent < 20` |
 | on coming of age | +2 | 3% | `Trait NaturalIntelligence >= 3` |
 | on coming of age | +2 | 10% | `CultureType carthaginian` |
 | ending a turn in a settlement | +1 | 1% | `Trait NaturalIntelligence > 2 and Trait Ignorance < 1 and Trait Insane <= 1 and SettlementName Alexandria and Trait NaturalEnergy > 2 and Trait TurnsAlive < 3` |
@@ -2659,7 +2679,7 @@ Appears on family members — generals, governors, leaders · at most **1** char
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| ending a turn in a settlement | +1 | 100% | `RemainingMPPercentage = 100 and SettlementName Sarmizegetusa and FactionType getae and Trait ArchonHiereonZalmoxou < 1 and Trait Pious > 0 and Trait FollowerOfZalmoxis > 0 and Attribute Influence > 4` |
+| ending a turn in a settlement | +1 | 100% | `RemainingMPPercentage > 90 and SettlementName Sarmizegetusa and FactionType getae and Trait ArchonHiereonZalmoxou < 1 and Trait Pious > 0 and Trait FollowerOfZalmoxis > 0 and Attribute Influence > 4` |
 
 </details>
 
@@ -2700,6 +2720,26 @@ Appears on family members — generals, governors, leaders · sons inherit it 1%
 </details>
 
 _No trigger in the file grants this trait. It comes from the campaign script, from birth, or from inheritance — the trait file itself does not say which._
+
+---
+
+### Ariarathid Hostages Returned
+
+Appears on family members — generals, governors, leaders.
+
+**Effects:** no stat effects
+
+> With the conquest of a Cappadocian city, several high-born relatives of the Ariarathid royal house were captured and taken into our custody. To preserve their lineage, they sent emissaries with a great amount of silver.
+
+<details>
+<summary>How it is gained — 2 triggers, enslave population, character selected (1 remove points)</summary>
+
+| When | Points | Chance | Conditions |
+|---|---|---:|---|
+| enslave population | +1 | 20% | `TargetFactionType cappadocia and Trait Cappadocia_Hostages < 1` |
+| character selected | loses1 | 100% | `Trait Cappadocia_Hostages = 1` |
+
+</details>
 
 ---
 
@@ -3191,6 +3231,52 @@ Retinue whose arrival is tied to this trait: [Biographer](/Tarnholm/ris-wiki/wik
 
 ---
 
+### Asina
+
+Appears on family members — generals, governors, leaders · at most **1** character may hold it · never on 21 of the cultures.
+
+**Effects:** no stat effects · grants the epithet _Asina_
+
+> While patrolling the waters of the Messina strait between Italy and Sicily, Gnaeus Cornelius Scipio received the information that Lipara, in the Lipari Islands, was about to change to the Roman side. Eager to secure such an important port and to gain glory for himself, he rushed to the islands without considering security and was trapped with his fleet in the harbor by the Carthaginian admiral. Without naval warfare experience, the crews panicked and escaped to land, leaving the ships unattended and Scipio Asina to be made prisoner. He was later released from captivity, but his misfortune earned him the pejorative surname Asina ("ass", literally "female donkey", in Latin), given by his political opponents.
+
+<details>
+<summary>Cultures that never receive it (21)</summary>
+
+[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) · [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian) · [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) · [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) · [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) · [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) · [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) · [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) · [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) · [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian) · [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic) · [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) · [Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian) · [Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian)
+
+</details>
+
+_No trigger in the file grants this trait. It comes from the campaign script, from birth, or from inheritance — the trait file itself does not say which._
+
+---
+
+### Asina (Asina Dynasty)
+
+Appears on family members — generals, governors, leaders · sons inherit it 1% of the time · never on 21 of the cultures.
+
+**Effects:** no stat effects · grants the epithet _Asina_
+
+> This man is descended from an influential Roman who was nicknamed Asina ("ass", "female donkey", in Latin) due to a spectacular failure in the Battle of the Lipara Islands. Now the name is part of the family's name.
+
+<details>
+<summary>Cultures that never receive it (21)</summary>
+
+[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) · [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian) · [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) · [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) · [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) · [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) · [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) · [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) · [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) · [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian) · [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic) · [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) · [Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian) · [Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian)
+
+</details>
+
+<details>
+<summary>How it is gained — 2 triggers, on coming of age</summary>
+
+| When | Points | Chance | Conditions |
+|---|---|---:|---|
+| on coming of age | +1 | 100% | `FatherTrait Asina > 0 and Trait Asina_Dynasty < 1` |
+| on coming of age | +1 | 100% | `FatherTrait Asina_Dynasty > 0 and Trait Asina_Dynasty < 1` |
+
+</details>
+
+---
+
 ### Aspiration to Sicilian Hegemony
 
 Appears on family members — generals, governors, leaders · pulls against [Hegemon of Sicily](/Tarnholm/ris-wiki/wiki/traits-h#hegemon-of-sicily-sicily-hegemon).
@@ -3591,6 +3677,26 @@ Appears on family members — generals, governors, leaders · sons inherit it 1%
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
 | on coming of age | +1 | 100% | `FatherTrait Attalid > 0` |
+
+</details>
+
+---
+
+### Attalid Royal Ransomed
+
+Appears on family members — generals, governors, leaders.
+
+**Effects:** no stat effects
+
+> Following the conquest of Pergamon, princes of the Attalid royal house were captured and taken into our custody. Anxious to preserve their royal line, the council of Pergamon dispatched emissaries laden with gold talents to purchase their release.
+
+<details>
+<summary>How it is gained — 2 triggers, on capturing a settlement, character selected (1 remove points)</summary>
+
+| When | Points | Chance | Conditions |
+|---|---|---:|---|
+| on capturing a settlement | +1 | 100% | `SettlementName Pergamon and TargetFactionType pergamon and Trait Pergamon_Hostages < 1` |
+| character selected | loses1 | 100% | `Trait Pergamon_Hostages = 1` |
 
 </details>
 

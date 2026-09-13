@@ -22,7 +22,7 @@ The settlement of the region of **[Kyrnos](/Tarnholm/ris-wiki/wiki/regions-Kyrno
 
 | | Unit | Raised at | Cost | Upkeep |
 |:-:|---|---|---:|---:|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/caetrati_cavalry.png" alt="" width="41" height="56"> | [**Caetrati Cavalry**](/Tarnholm/ris-wiki/wiki/units-caetrati_cavalry) | [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) | 1,694 | 682 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/caetrati_cavalry.png" alt="" width="41" height="56"> | [**Caetrati Cavalry**](/Tarnholm/ris-wiki/wiki/units-caetrati_cavalry) | [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) | 1,696 | 683 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/caetrati_swordsmen.png" alt="" width="41" height="56"> | [**Caetrati Infantry**](/Tarnholm/ris-wiki/wiki/units-caetrati_swordsmen) | [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) | 1,552 | 568 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/etruscan_javelinmen.png" alt="" width="41" height="56"> | [**Etruscan Javelinmen**](/Tarnholm/ris-wiki/wiki/units-etruscan_javelinmen) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 733 | 268 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/etruscan_slingers.png" alt="" width="41" height="56"> | [**Etruscan Slingers**](/Tarnholm/ris-wiki/wiki/units-etruscan_slingers) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 834 | 305 |

@@ -180,7 +180,7 @@ Tip: put any building in the building queue (and only that one) and look at the 
 
 **Elite ranches that produce luxury animal goods for significant profit.**
 
-Our noblity no longer just feed from the trough, they have monopolized it as their great livestock estates now dot the countryside. Pigs are raised in great numbers and are brought either live or cured into the cities. Cattle are in ever greater demand as well and this region has risen to meet it. Other estates breed cavalry horses for our armies and some estates even specialize in farming wild game such as boar, deer, rabbits and fowl for the most gourmet banquets.
+Where once the Saltus was a word to describe the rough land of herdsmen it has now come to mean the greatest ranches of our most refined nobles. Our noblity no longer just feed from the trough, they have monopolized it as their great livestock estates now dot the once wild countryside. Pigs are raised in great numbers and are brought either live or cured into the cities. Cattle are in ever greater demand as well and this region has risen to meet it. Other estates breed cavalry horses for our armies and some estates even specialize in farming wild game such as boar, deer, rabbits and fowl for the most gourmet banquets.
 
 Livestock farms are available here because it is a grassland, small island/rocky coast, river valley or floodplain region. Note that nomadic factions prefer nomadic pastoralism in grassland region instead.
 
@@ -189,6 +189,8 @@ Note on the effects
 Some levels of this building chain might have both positive and negative growth modifiers on the same building, this is due to a modding limitation. In these cases, all effects apply. So if it says +3 growth and -0.5 growth, your total growth is +2.5.
 
 Tip: put any building in the building queue (and only that one) and look at the 'Settlement income' and 'Settlement details' tabs to see its complete effects highlighted in green and red.
+
+_Wording varies by culture: 2 versions of this description exist in the game files._
 
 | | |
 |---|---|

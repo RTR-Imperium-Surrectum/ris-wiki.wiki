@@ -576,45 +576,6 @@ Appears on family members — generals, governors, leaders · at most **8** char
 
 ---
 
-### Eligible Age for Questorship
-
-Appears on family members — generals, governors, leaders · **4** levels · cannot fall back below level 5.
-
-| Level | At points | Effects |
-|---|---:|---|
-| **Eligible Age for Questorship** | 1 | no stat effects |
-| **Eligible Age for Aedile** | 2 | no stat effects |
-| **Eligible Age for Praetor** | 3 | no stat effects |
-| **Eligible Age for Consulship** | 4 | no stat effects |
-
-<details>
-<summary>What the game says at each level</summary>
-
-**Eligible Age for Questorship** — This man has now reached the required age to start his political career as a candidate for the office of questor, the lowest senatorial magistracy and required first step on the path to other, more powerful magistracies.
-
-**Eligible Age for Aedile** — This man is now old enough to qualify for the office of Aedile.
-
-**Eligible Age for Praetor** — This man is now old enough to qualify for the office of Praetor.
-
-**Eligible Age for Consulship** — This man is now old enough to qualify for the office of Consul.
-
-
-</details>
-
-<details>
-<summary>How it is gained — 4 triggers, at the start of the character's turn</summary>
-
-| When | Points | Chance | Conditions |
-|---|---|---:|---|
-| at the start of the character's turn | +1 | 100% | `AgentType = family and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 ) and Trait SenatorAges < 1 and ( character_age = 30 or character_age = 31 or character_age = 32 or character_…` |
-| at the start of the character's turn | +1 | 100% | `AgentType = family and CultureType roman and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 ) and Trait SenatorAges < 2 and ( character_age = 36 or character_age = 37 or character_…` |
-| at the start of the character's turn | +1 | 100% | `AgentType = family and Trait SenatorAges < 3 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 ) and ( character_age = 39 or character_age = 40 or character_age = 41 )` |
-| at the start of the character's turn | +1 | 100% | `AgentType = family and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 ) and Trait SenatorAges < 4 and Trait TurnsAlive > 3` |
-
-</details>
-
----
-
 ### Eligible For Feasting
 
 Appears on family members — generals, governors, leaders · **5** levels · never on 13 of the cultures.
@@ -1089,7 +1050,7 @@ Retinue whose arrival is tied to this trait: [Ctesibius](/Tarnholm/ris-wiki/wiki
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| ending a turn in a settlement | +1 | 3% | `RemainingMPPercentage = 100 and SettlementBuildingExists >= mines and RandomPercent < 40` |
+| ending a turn in a settlement | +1 | 3% | `RemainingMPPercentage > 90 and SettlementBuildingExists >= mines and RandomPercent < 40` |
 | on coming of age | +1 | 10% | `Trait NaturalIntelligence > 3` |
 | on coming of age | +1 | 6% | always |
 | ending a turn in a settlement | +1 | 3% | `Trait NaturalIntelligence > 3 and Trait Ignorance < 1 and Trait CarthageEducation < 1 and Trait SyracuseEducation < 1 and Trait AthenianEducation < 1 and Trait Unschooled < 1 and SettlementName Syracuse and Trait TurnsAl…` |
@@ -2578,6 +2539,26 @@ Retinue whose arrival is tied to this trait: [Dyshomilos](/Tarnholm/ris-wiki/wik
 | at the end of the character's turn | +1 | 1% | `Trait Trusting >= 1` |
 | at the end of the character's turn | +1 | 1% | `Trait NonAuthoritarian >= 1` |
 | ending a turn in a settlement | +1 | 1% | `Trait Gregarious < 2 and RemainingMPPercentage > 80 and Trait NaturalCharisma > 3 and Trait Selflessness > 2 and Trait Temperament > 2` |
+
+</details>
+
+---
+
+### Eye On Sinope
+
+Appears on family members — generals, governors, leaders.
+
+**Effects:** no stat effects
+
+> Believing it to be the future royal seat of the Pontic Kingdom, this man looks toward the wealthy port of Sinope with an insatiable ambition, directing all state resources toward its conquest.
+
+<details>
+<summary>How it is gained — 2 triggers, on capturing a settlement, at the end of the character's turn</summary>
+
+| When | Points | Chance | Conditions |
+|---|---|---:|---|
+| on capturing a settlement | +1 | 100% | `SettlementName Sinope and Trait Ambition_Sinope = 1` |
+| at the end of the character's turn | +1 | 100% | `FactionType pontus and Trait Ambition_Sinope = 0 and IsFactionLeader and not I_SettlementOwner Sinope = pontus` |
 
 </details>
 

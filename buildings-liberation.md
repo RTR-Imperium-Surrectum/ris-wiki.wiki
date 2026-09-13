@@ -6,19 +6,21 @@ A single-level building: there is nothing to upgrade it into.
 
 Pictures are the game's own building art. Where a culture ships none of its own, the game falls back to another culture's, and that is what is shown here.
 
-## Liberation
+## Abandon Settlement
 
-![Liberation](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/art/roman__liberation.png)
+![Abandon Settlement](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/art/roman__liberation.png)
 
 **A choice has been made to grant the citizens of this settlement full autonomy!**
 
-To rule everything is exhausting; sometimes, it is easier to let others do it for you, under close supervision, of course
+By choosing this policy, you will abandon this settlement, withdrawing your garrison from it at the end of this turn!
 
-Rome’s power is not always wielded through the sword. There are times when wisdom dictates that granting a province a semblance of autonomy is far more beneficial than governing it directly. By allowing local elites to remain in control, the Republic avoids unnecessary uprisings, maintains stability, and, most importantly, ensures that taxes and tribute continue to flow, voluntarily, of course. But make no mistake: Rome does not simply let go. Even when a province is granted self-rule, the shadow of the Republic looms over it. Freed cities quickly find that their armies still march with Roman steel, their trade routes still follow Roman roads, and their leaders remain ever conscious of Rome’s favour, or Rome’s displeasure. True autonomy? Perhaps. True independence? Never.
+Sometimes, withdrawal is the best option for a general. Our Republic reach is never without limit, and holding every conquered town comes at a cost, in grain, in coin, in soldiers who might be better used elsewhere. Rather than lose men and treasure defending a place of little worth, commanders often have to pull back, leaving the population to fend for itself.
+
+Such decisions are rarely made lightly. A garrison withdrawn is a city lost, and a city lost may not remain empty for long. If old loyalties still burn beneath the surface, the departure of one master often means the return of another.
 
 Strategy
 
-By constructing this building, you will give this city freedom and retreat your forces from it in the next turn! Be aware that if this city is part of the homeland of another faction, it will most certainly revolt back to that faction.
+By constructing this building, your garrison will withdraw from this settlement at the end of the turn. The population will rise against what remains of your authority, and any troops left behind will be expelled. Should this settlement lie within the historical heartland of another faction that still survives, it has a strong chance of falling back under that faction's rule.
 
 _Wording varies by culture: 7 versions of this description exist in the game files._
 

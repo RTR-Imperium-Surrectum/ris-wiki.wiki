@@ -2,7 +2,7 @@
 
 [← all settlements](/Tarnholm/ris-wiki/wiki/settlements) · [all regions](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-The settlement of the region of **[Hebros](/Tarnholm/ris-wiki/wiki/regions-Hebros)**, held at the campaign start by [Seleucid Rebels](/Tarnholm/ris-wiki/wiki/factions-non-playable) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)) — **their capital**.
+The settlement of the region of **[Hebros](/Tarnholm/ris-wiki/wiki/regions-Hebros)**, held at the campaign start by [Seleucid Dynasts](/Tarnholm/ris-wiki/wiki/factions-non-playable) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)) — **their capital**.
 
 **Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 2,200 · **Buildings:** 11
 
@@ -41,7 +41,7 @@ The settlement of the region of **[Hebros](/Tarnholm/ris-wiki/wiki/regions-Hebro
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/seleucid_hetairoi.png" alt="" width="41" height="56"> | [**Seleucid Hetairoi**](/Tarnholm/ris-wiki/wiki/units-seleucid_hetairoi) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 2,931 | 1,180 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/seleucid_hypaspists.png" alt="" width="41" height="56"> | [**Seleucid Hypaspists**](/Tarnholm/ris-wiki/wiki/units-seleucid_hypaspists) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 2,450 | 897 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/seleucid_scythed_chariot.png" alt="" width="41" height="56"> | [**Seleucid Scythed Chariots**](/Tarnholm/ris-wiki/wiki/units-seleucid_scythed_chariot) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 5,118 | 1,873 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/seleucid_xystophoroi.png" alt="" width="41" height="56"> | [**Seleucid Xystophoroi**](/Tarnholm/ris-wiki/wiki/units-seleucid_xystophoroi) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 2,079 | 837 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/seleucid_xystophoroi.png" alt="" width="41" height="56"> | [**Seleucid Xystophoroi**](/Tarnholm/ris-wiki/wiki/units-seleucid_xystophoroi) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 2,090 | 841 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/thureophoroi.png" alt="" width="41" height="56"> | [**Thureophoroi**](/Tarnholm/ris-wiki/wiki/units-thureophoroi) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,716 | 628 |
 
 </details>

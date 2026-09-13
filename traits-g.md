@@ -2,7 +2,7 @@
 
 [← all traits](/Tarnholm/ris-wiki/wiki/traits) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-**37** traits whose display name begins with **G**.
+**38** traits whose display name begins with **G**.
 [A](/Tarnholm/ris-wiki/wiki/traits-a) · [B](/Tarnholm/ris-wiki/wiki/traits-b) · [C](/Tarnholm/ris-wiki/wiki/traits-c) · [D](/Tarnholm/ris-wiki/wiki/traits-d) · [E](/Tarnholm/ris-wiki/wiki/traits-e) · [F](/Tarnholm/ris-wiki/wiki/traits-f) · **G** · [H](/Tarnholm/ris-wiki/wiki/traits-h) · [I](/Tarnholm/ris-wiki/wiki/traits-i) · [J](/Tarnholm/ris-wiki/wiki/traits-j) · [K](/Tarnholm/ris-wiki/wiki/traits-k) · [L](/Tarnholm/ris-wiki/wiki/traits-l) · [M](/Tarnholm/ris-wiki/wiki/traits-m) · [N](/Tarnholm/ris-wiki/wiki/traits-n) · [O](/Tarnholm/ris-wiki/wiki/traits-o) · [P](/Tarnholm/ris-wiki/wiki/traits-p) · [Q](/Tarnholm/ris-wiki/wiki/traits-q) · [R](/Tarnholm/ris-wiki/wiki/traits-r) · [S](/Tarnholm/ris-wiki/wiki/traits-s) · [T](/Tarnholm/ris-wiki/wiki/traits-t) · [U](/Tarnholm/ris-wiki/wiki/traits-u) · [V](/Tarnholm/ris-wiki/wiki/traits-v) · [W](/Tarnholm/ris-wiki/wiki/traits-w) · [Y](/Tarnholm/ris-wiki/wiki/traits-y) · [Z](/Tarnholm/ris-wiki/wiki/traits-z)
 
 ### Galabrioi
@@ -21,6 +21,26 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 </details>
 
 _No trigger in the file grants this trait. It comes from the campaign script, from birth, or from inheritance — the trait file itself does not say which._
+
+---
+
+### Galatian Chieftains Ransomed
+
+Appears on family members — generals, governors, leaders.
+
+**Effects:** no stat effects
+
+> Following the fall of the Galatian settlement, high-born chieftains and wives of the Tectosages and Tolistobogii tribes were brought before our general in chains. Desperate to reclaim their war-leaders, the Galatian tribal council gathered a large amount of silver as a ransom price.
+
+<details>
+<summary>How it is gained — 2 triggers, enslave population, character selected (1 remove points)</summary>
+
+| When | Points | Chance | Conditions |
+|---|---|---:|---|
+| enslave population | +1 | 15% | `TargetFactionType galatians and Trait Galatian_Hostages < 1` |
+| character selected | loses1 | 100% | `Trait Galatian_Hostages = 1` |
+
+</details>
 
 ---
 
@@ -71,7 +91,7 @@ Appears on family members — generals, governors, leaders · **4** levels · pu
 Retinue whose arrival is tied to this trait: [Epimachus of Athens](/Tarnholm/ris-wiki/wiki/ancillaries-e#epimachus-of-athens), [Marcus Vitruvius Pollio](/Tarnholm/ris-wiki/wiki/ancillaries-m#marcus-vitruvius-pollio), [Siege Engineer](/Tarnholm/ris-wiki/wiki/ancillaries-s#siege-engineer).
 
 <details>
-<summary>How it is gained — 96 triggers, at the end of the character's turn, when offered for adoption, on coming of age, on capturing a settlement</summary>
+<summary>How it is gained — 97 triggers, at the end of the character's turn, when offered for adoption, on coming of age, on capturing a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -116,16 +136,17 @@ Retinue whose arrival is tied to this trait: [Epimachus of Athens](/Tarnholm/ris
 | on capturing a settlement | +2 | 100% | `SettlementName Sardis and Trait Sardis_Captured < 1` |
 | on capturing a settlement | +2 | 100% | `SettlementName Byzantium and Trait Byzantium_Captured < 1` |
 | on capturing a settlement | +2 | 100% | `SettlementName Demetrias and Trait Demetrias_Captured < 1` |
-| on capturing a settlement | +2 | 100% | `SettlementName Chalkis and Trait Chalkis_Captured < 1` |
+| on capturing a settlement | +1 | 100% | `SettlementName Chalkis and Trait Chalkis_Captured < 1` |
 | on capturing a settlement | +2 | 100% | `SettlementName Herakleia-Pontos and Trait Herakleia_Pontos_Captured < 1` |
 | on capturing a settlement | +2 | 100% | `SettlementName Sinope and Trait Sinope_Captured < 1` |
+| on capturing a settlement | +2 | 100% | `SettlementName Amaseia and Trait Amaseia_Captured < 1` |
 | on capturing a settlement | +1 | 100% | `SettlementName Kios and Trait Kios_Captured < 1` |
-| on capturing a settlement | +2 | 100% | `SettlementName Tyre and Trait Tyre_Captured < 1 and not FactionType carthage` |
-| on capturing a settlement | +2 | 100% | `SettlementName Sidon and Trait Sidon_Captured < 1` |
-| on capturing a settlement | +2 | 100% | `SettlementName Apameia-Syria and Trait Apameia_Syria_Captured < 1` |
-| on capturing a settlement | +2 | 100% | `SettlementName Gaza and Trait Gaza_Captured < 1` |
-| on capturing a settlement | +2 | 100% | `SettlementName Ekbatana and Trait Ekbatana_Captured < 1` |
-| on capturing a settlement | +2 | 100% | `SettlementName Samos and Trait Samos_Captured < 1` |
+| on capturing a settlement | +1 | 100% | `SettlementName Tyre and Trait Tyre_Captured < 1 and not FactionType carthage` |
+| on capturing a settlement | +1 | 100% | `SettlementName Sidon and Trait Sidon_Captured < 1` |
+| on capturing a settlement | +1 | 100% | `SettlementName Apameia-Syria and Trait Apameia_Syria_Captured < 1` |
+| on capturing a settlement | +1 | 100% | `SettlementName Gaza and Trait Gaza_Captured < 1` |
+| on capturing a settlement | +1 | 100% | `SettlementName Ekbatana and Trait Ekbatana_Captured < 1` |
+| on capturing a settlement | +1 | 100% | `SettlementName Samos and Trait Samos_Captured < 1` |
 | on capturing a settlement | +2 | 100% | `SettlementName Dodona and Trait Dodona_Captured < 1` |
 | on capturing a settlement | +2 | 100% | `SettlementName Miletos and Trait Miletos_Captured < 1` |
 | on capturing a settlement | +2 | 100% | `SettlementName Messene and Trait Messene_Captured < 1` |
@@ -134,8 +155,7 @@ Retinue whose arrival is tied to this trait: [Epimachus of Athens](/Tarnholm/ris
 | on capturing a settlement | +2 | 100% | `SettlementName Gades and not FactionType carthage and Trait Gades_Captured < 1` |
 | on capturing a settlement | +2 | 100% | `SettlementName Seleucia and Trait Seleucid_Captured_Ptolemaics < 1 and FactionType ptolemaic` |
 | on capturing a settlement | +3 | 100% | `SettlementName Alexandria and Trait Alexandria_Captured_Seleucids < 1 and ( FactionType seleucid or FactionType seleucid_rebels or FactionType seleucid_rebels2 )` |
-| on capturing a settlement | +3 | 100% | `SettlementName Alexandria and Trait Alexandria_Captured < 1 and not FactionType antigonid and not FactionType seleucid and not FactionType cyrene` |
-| _…and 36 more_ | | | |
+| _…and 37 more_ | | | |
 
 </details>
 
@@ -217,7 +237,7 @@ Appears on family members — generals, governors, leaders · pulls against [Dis
 
 Appears on family members — generals, governors, leaders.
 
-**Effects:** +4 Training Units, +2 Troop Morale, -30 Looting
+**Effects:** +4 Training Units, +1 Troop Morale, -30 Looting
 
 > This man does not keep a single coin of plunder for himself. Every piece of gold, every herd of livestock, and every captive is divided equally among his men, down to the lowest soldier. His men would follow him into the very gates of the underworld.
 
@@ -607,7 +627,7 @@ Appears on family members — generals, governors, leaders · **4** levels · pu
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
 | when offered for adoption | +1 | 5% | `Trait Selflessness < 3 and Trait LoyaltyLevel < 5` |
-| lesser general offered for adoption | +1 | 5% | `Trait Selflessness < 3 and Trait LoyaltyLevel < 5` |
+| lesser general offered for adoption | +1 | 10% | `Trait Selflessness < 3 and Trait LoyaltyLevel < 5` |
 | on coming of age | +1 | 50% | `FatherTrait Handsome >= 1` |
 | on coming of age | +1 | 25% | `FatherTrait Handsome >= 1` |
 | on coming of age | +1 | 100% | `FatherTrait Handsome >= 2` |
@@ -694,7 +714,7 @@ Retinue whose arrival is tied to this trait: [Expert Scout](/Tarnholm/ris-wiki/w
 | after a battle | +1 | 15% | `not WasAttacker and IsGeneral and WonBattle and BattleSuccess = crushing and BattleOdds < 0.5 and BattleOdds > 0.16 and Toggled gradual trait loss and Trait BadRiskyDefender > 0` |
 | pre battle withdrawal | +1 | 2% | `IsGeneral and I_WithdrawsBeforeBattle and BattleOdds > 0.8 and BattleOdds < 3` |
 | pre battle withdrawal | +1 | 3% | `IsGeneral and I_WithdrawsBeforeBattle and BattleOdds > 2` |
-| at the end of the character's turn | +1 | 4% | `not EndedInSettlement and RemainingMPPercentage = 100 and Trait Prim < 1 and Trait GeneralExperience > 2 and RandomPercent < 10` |
+| at the end of the character's turn | +1 | 4% | `not EndedInSettlement and RemainingMPPercentage > 90 and Trait Prim < 1 and Trait GeneralExperience > 2 and RandomPercent < 10` |
 | at the end of the character's turn | +1 | 1% | `not EndedInSettlement and RemainingMPPercentage < 50 and Trait Scout < 3 and Trait NaturalEnergy > 2 and RandomPercent < 10` |
 | after a battle | +1 | 60% | `WasAttacker and WonBattle and I_ConflictType SuccessfulAmbush` |
 | on coming of age | +2 | 10% | always |
@@ -856,12 +876,12 @@ Retinue whose arrival is tied to this trait: [Colotes of Lampsacus](/Tarnholm/ri
 |---|---|---:|---|
 | on coming of age | +1 | 25% | `FatherTrait Epicurean >= 1` |
 | on coming of age | +1 | 2% | always |
-| ending a turn in a settlement | +1 | 1% | `RemainingMPPercentage = 100 and SettlementBuildingExists >= awesome_temple and Trait Selflessness < 5 and Trait Humble < 1 and RandomPercent < 10` |
-| ending a turn in a settlement | +1 | 3% | `RemainingMPPercentage = 100 and SettlementBuildingExists >= awesome_temple and Trait Selflessness < 5 and Trait Humble < 1 and RandomPercent < 10` |
-| ending a turn in a settlement | +1 | 3% | `RemainingMPPercentage = 100 and SettlementBuildingExists >= city_plumbing and Trait Selflessness < 5 and Trait Humble < 1 and RandomPercent < 10` |
-| ending a turn in a settlement | +1 | 3% | `RemainingMPPercentage = 100 and SettlementBuildingExists >= lyceum and Trait Selflessness < 5 and Trait Humble < 1 and RandomPercent < 10` |
-| ending a turn in a settlement | +1 | 3% | `RemainingMPPercentage = 100 and SettlementBuildingExists >= silk_2 and Trait Selflessness < 5 and Trait Humble < 1 and RandomPercent < 10` |
-| ending a turn in a settlement | +1 | 3% | `RemainingMPPercentage = 100 and SettlementBuildingExists >= silk_2 and Trait Selflessness < 5 and Trait Humble < 1 and RandomPercent < 10` |
+| ending a turn in a settlement | +1 | 1% | `RemainingMPPercentage > 90 and SettlementBuildingExists >= awesome_temple and Trait Selflessness < 5 and Trait Humble < 1 and RandomPercent < 10` |
+| ending a turn in a settlement | +1 | 3% | `RemainingMPPercentage > 90 and SettlementBuildingExists >= awesome_temple and Trait Selflessness < 5 and Trait Humble < 1 and RandomPercent < 10` |
+| ending a turn in a settlement | +1 | 3% | `RemainingMPPercentage > 90 and SettlementBuildingExists >= city_plumbing and Trait Selflessness < 5 and Trait Humble < 1 and RandomPercent < 10` |
+| ending a turn in a settlement | +1 | 3% | `RemainingMPPercentage > 90 and SettlementBuildingExists >= lyceum and Trait Selflessness < 5 and Trait Humble < 1 and RandomPercent < 10` |
+| ending a turn in a settlement | +1 | 3% | `RemainingMPPercentage > 90 and SettlementBuildingExists >= silk_2 and Trait Selflessness < 5 and Trait Humble < 1 and RandomPercent < 10` |
+| ending a turn in a settlement | +1 | 3% | `RemainingMPPercentage > 90 and SettlementBuildingExists >= silk_2 and Trait Selflessness < 5 and Trait Humble < 1 and RandomPercent < 10` |
 | at the end of the character's turn | +1 | 1% | `Trait Epicurean >= 1` |
 | ending a turn in a settlement | +1 | 1% | `Treasury > 105000 and Trait Austere < 1 and Trait Upright < 2 and Trait Just < 2 and Trait Selflessness < 5 and Attribute Management < 6 and RandomPercent < 10` |
 | ending a turn in a settlement | +1 | 1% | `Treasury > 150000 and Trait Austere < 2 and Trait Upright < 2 and Trait Just < 2 and Trait Selflessness < 5 and Attribute Management < 6 and RandomPercent < 10` |
@@ -1205,7 +1225,7 @@ Retinue whose arrival is tied to this trait: [Agricultural Expert](/Tarnholm/ris
 | lesser general offered for adoption | +2 | 5% | `Trait NaturalIntelligence < 3 and Trait NaturalCharisma > 2 and Trait NaturalEnergy > 2` |
 | lesser general offered for adoption | +1 | 6% | `Trait NaturalIntelligence > 2 and Trait NaturalCharisma < 3 and Trait NaturalEnergy > 2` |
 | lesser general offered for adoption | +1 | 3% | `Trait NaturalIntelligence > 2 and Trait NaturalCharisma > 2 and Trait NaturalEnergy > 2` |
-| ending a turn in a settlement | +1 | 3% | `RemainingMPPercentage = 100 and SettlementBuildingExists >= sulphur_2` |
+| ending a turn in a settlement | +1 | 3% | `RemainingMPPercentage > 90 and SettlementBuildingExists >= sulphur_2` |
 | on coming of age | +1 | 6% | always |
 | ending a turn in a settlement | +1 | 1% | `Trait NaturalIntelligence > 2 and Trait NaturalEnergy > 2 and HasResource grain and Trait GoodFarmer < 3` |
 | when a building completes in the governed city | +1 | 100% | `SettlementBuildingFinished >= irrigation_ditches and Trait GoodFarmer < 3` |

@@ -2,7 +2,7 @@
 
 [← all traits](/Tarnholm/ris-wiki/wiki/traits) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-**19** traits whose display name begins with **W**.
+**20** traits whose display name begins with **W**.
 [A](/Tarnholm/ris-wiki/wiki/traits-a) · [B](/Tarnholm/ris-wiki/wiki/traits-b) · [C](/Tarnholm/ris-wiki/wiki/traits-c) · [D](/Tarnholm/ris-wiki/wiki/traits-d) · [E](/Tarnholm/ris-wiki/wiki/traits-e) · [F](/Tarnholm/ris-wiki/wiki/traits-f) · [G](/Tarnholm/ris-wiki/wiki/traits-g) · [H](/Tarnholm/ris-wiki/wiki/traits-h) · [I](/Tarnholm/ris-wiki/wiki/traits-i) · [J](/Tarnholm/ris-wiki/wiki/traits-j) · [K](/Tarnholm/ris-wiki/wiki/traits-k) · [L](/Tarnholm/ris-wiki/wiki/traits-l) · [M](/Tarnholm/ris-wiki/wiki/traits-m) · [N](/Tarnholm/ris-wiki/wiki/traits-n) · [O](/Tarnholm/ris-wiki/wiki/traits-o) · [P](/Tarnholm/ris-wiki/wiki/traits-p) · [Q](/Tarnholm/ris-wiki/wiki/traits-q) · [R](/Tarnholm/ris-wiki/wiki/traits-r) · [S](/Tarnholm/ris-wiki/wiki/traits-s) · [T](/Tarnholm/ris-wiki/wiki/traits-t) · [U](/Tarnholm/ris-wiki/wiki/traits-u) · [V](/Tarnholm/ris-wiki/wiki/traits-v) · **W** · [Y](/Tarnholm/ris-wiki/wiki/traits-y) · [Z](/Tarnholm/ris-wiki/wiki/traits-z)
 
 ### Wants to conquer Mastia
@@ -82,6 +82,76 @@ Retinue whose arrival is tied to this trait: [Audax, Ditalcus & Minurus](/Tarnho
 | at the end of the character's turn | +1 | 50% | `Trait GeneralExperience > 3 and Trait TurnsAlive > 1 and Trait Warlord < 4 and Trait CelticFeast > 2 and Trait NaturalEnergy > 3 and Trait Unknown < 1 and Trait Brave > 1 and ( CultureType barbarian or CultureType dacian…` |
 | after a battle | +1 | 30% | `WonBattle and PercentageEnemyKilled >= 50 and Trait Warlord < 4 and Trait GeneralExperience > 1 and Trait NaturalEnergy > 3 and Trait TurnsAlive > 1 and GeneralFoughtInCombat and ( CultureType barbarian or CultureType da…` |
 | after a battle | +1 | 100% | `WonBattle and PercentageEnemyKilled >= 50 and Trait Warlord < 4 and Trait NaturalEnergy > 3 and not CharacterIsLocal and GeneralFoughtInCombat and ( CultureType barbarian or CultureType dacian or CultureType brittonic or…` |
+
+</details>
+
+---
+
+### War with Rome
+
+Appears on family members — generals, governors, leaders · **8** levels.
+
+| Level | At points | Effects |
+|---|---:|---|
+| **War with Rome** | 1 | no stat effects |
+| **Peace with Rome** | 2 | no stat effects |
+| **Second War with Rome** | 3 | no stat effects |
+| **Post-Second Roman War Era** | 4 | no stat effects |
+| **Third War with Rome** | 5 | no stat effects |
+| **Post-Third Roman War Era** | 6 | no stat effects |
+| **Fourth War with Rome** | 7 | no stat effects |
+| **Lasting Peace with Rome** | 8 | no stat effects |
+
+<details>
+<summary>What the game says at each level</summary>
+
+**War with Rome** — Rome has taken up arms against Carthage. This general commands our forces in a struggle that will decide who rules the western sea. May the Gods allow us to be victorious.
+
+**Peace with Rome** — Peace has been made with Rome. Our leaders turn their focus from the battlefield and back to expanding trade and rebuilding what the war has cost.
+
+**Second War with Rome** — The peace has broken. Rome and Carthage take up arms once more, and this general leads our armies in the struggle against the Roman Republic.
+
+**Post-Second Roman War Era** — With peace restored, Carthage rebuilds its trade and sends its forces across the territories newly brought under its rule.
+
+**Third War with Rome** — For a third time, Rome and Carthage go to war. Two generations have already been spent on this struggle. This general leads our armies against the Roman Republic once more.
+
+**Post-Third Roman War Era** — Peace has come again, though the cost is heavier each time. What war has broken, Carthage must now rebuild, and what has been won, it must now hold.
+
+**Fourth War with Rome** — Three wars have not been enough to settle the matter between Carthage and Rome. This general leads a final campaign to crush the Roman Republic for good.
+
+**Lasting Peace with Rome** — Rome has fallen, and with it, a war that spanned generations. Carthage stands victorious, and new lands fall under its sphere.
+
+
+</details>
+
+<details>
+<summary>How it is gained — 23 triggers, at the start of the character's turn, at the end of the character's turn</summary>
+
+| When | Points | Chance | Conditions |
+|---|---|---:|---|
+| at the start of the character's turn | +1 | 100% | `FactionType carthage and DiplomaticStanceFromCharacter romans_julii = AtWar and Trait CarthageRomeWar = 0 and IsFactionLeader and I_NumberOfSettlements romans_julii >= 1` |
+| at the start of the character's turn | +1 | 100% | `FactionType carthage and not DiplomaticStanceFromCharacter romans_julii = AtWar and Trait CarthageRomeWar = 1 and IsFactionLeader` |
+| at the start of the character's turn | +1 | 100% | `FactionType carthage and DiplomaticStanceFromCharacter romans_julii = AtWar and Trait CarthageRomeWar = 2 and I_NumberOfSettlements romans_julii >= 1 and IsFactionLeader` |
+| at the start of the character's turn | +1 | 100% | `FactionType carthage and not DiplomaticStanceFromCharacter romans_julii = AtWar and Trait CarthageRomeWar = 3 and I_NumberOfSettlements romans_julii >= 1 and IsFactionLeader` |
+| at the start of the character's turn | +1 | 100% | `FactionType carthage and DiplomaticStanceFromCharacter romans_julii = AtWar and Trait CarthageRomeWar = 4 and I_NumberOfSettlements romans_julii >= 1 and IsFactionLeader` |
+| at the start of the character's turn | +1 | 100% | `FactionType carthage and DiplomaticStanceFromCharacter romans_julii = AtWar and Trait CarthageRomeWar = 5 and I_NumberOfSettlements romans_julii >= 1 and IsFactionLeader` |
+| at the start of the character's turn | +1 | 100% | `FactionType carthage and DiplomaticStanceFromCharacter romans_julii = AtWar and Trait CarthageRomeWar = 6 and I_NumberOfSettlements romans_julii >= 1 and IsFactionLeader` |
+| at the start of the character's turn | +1 | 100% | `FactionType carthage and DiplomaticStanceFromCharacter romans_julii = AtWar and Trait CarthageRomeWar = 7 and I_NumberOfSettlements romans_julii >= 1 and IsFactionLeader` |
+| at the end of the character's turn | +1 | 100% | `FactionType carthage and FactionLeaderTrait CarthageRomeWar = 1 and Trait CarthageRomeWar < 1` |
+| at the end of the character's turn | +2 | 100% | `FactionType carthage and FactionLeaderTrait CarthageRomeWar = 2 and Trait CarthageRomeWar < 1` |
+| at the end of the character's turn | +3 | 100% | `FactionType carthage and FactionLeaderTrait CarthageRomeWar = 3 and Trait CarthageRomeWar < 1` |
+| at the end of the character's turn | +4 | 100% | `FactionType carthage and FactionLeaderTrait CarthageRomeWar = 4 and Trait CarthageRomeWar < 1` |
+| at the end of the character's turn | +5 | 100% | `FactionType carthage and FactionLeaderTrait CarthageRomeWar = 5 and Trait CarthageRomeWar < 1` |
+| at the end of the character's turn | +6 | 100% | `FactionType carthage and FactionLeaderTrait CarthageRomeWar = 6 and Trait CarthageRomeWar < 1` |
+| at the end of the character's turn | +7 | 100% | `FactionType carthage and FactionLeaderTrait CarthageRomeWar = 7 and Trait CarthageRomeWar < 1` |
+| at the end of the character's turn | +8 | 100% | `FactionType carthage and FactionLeaderTrait CarthageRomeWar = 8 and Trait CarthageRomeWar < 1` |
+| at the end of the character's turn | +1 | 100% | `FactionType carthage and FactionLeaderTrait CarthageRomeWar = 2 and Trait CarthageRomeWar = 1` |
+| at the end of the character's turn | +1 | 100% | `FactionType carthage and FactionLeaderTrait CarthageRomeWar = 3 and Trait CarthageRomeWar = 2` |
+| at the end of the character's turn | +1 | 100% | `FactionType carthage and FactionLeaderTrait CarthageRomeWar = 4 and Trait CarthageRomeWar = 3` |
+| at the end of the character's turn | +1 | 100% | `FactionType carthage and FactionLeaderTrait CarthageRomeWar = 5 and Trait CarthageRomeWar = 4` |
+| at the end of the character's turn | +1 | 100% | `FactionType carthage and FactionLeaderTrait CarthageRomeWar = 6 and Trait CarthageRomeWar = 5` |
+| at the end of the character's turn | +1 | 100% | `FactionType carthage and FactionLeaderTrait CarthageRomeWar = 7 and Trait CarthageRomeWar = 6` |
+| at the end of the character's turn | +1 | 100% | `FactionType carthage and FactionLeaderTrait CarthageRomeWar = 8 and Trait CarthageRomeWar = 7` |
 
 </details>
 
@@ -222,12 +292,25 @@ Appears on family members — generals, governors, leaders · **4** levels · pu
 Retinue whose arrival is tied to this trait: [Aristocrat Merchant](/Tarnholm/ris-wiki/wiki/ancillaries-a#aristocrat-merchant), [Aristocrat Merchant](/Tarnholm/ris-wiki/wiki/ancillaries-a#aristocrat-merchant-aristocrat-merchant2), [Aristocrat Merchant](/Tarnholm/ris-wiki/wiki/ancillaries-a#aristocrat-merchant-aristocrat-merchant3), [Barber of the Gods](/Tarnholm/ris-wiki/wiki/ancillaries-b#barber-of-the-gods), [Capuan Lanista](/Tarnholm/ris-wiki/wiki/ancillaries-c#capuan-lanista), [Carthaginian Flautist](/Tarnholm/ris-wiki/wiki/ancillaries-c#carthaginian-flautist), [Carthaginian High Priest](/Tarnholm/ris-wiki/wiki/ancillaries-c#carthaginian-high-priest), [Carthaginian High Priestess](/Tarnholm/ris-wiki/wiki/ancillaries-c#carthaginian-high-priestess), [Carthaginian Priestess](/Tarnholm/ris-wiki/wiki/ancillaries-c#carthaginian-priestess), [Chief of Estimated Costs](/Tarnholm/ris-wiki/wiki/ancillaries-c#chief-of-estimated-costs), [Chief of the Scribes](/Tarnholm/ris-wiki/wiki/ancillaries-c#chief-of-the-scribes), [Chief of the Trade Agents](/Tarnholm/ris-wiki/wiki/ancillaries-c#chief-of-the-trade-agents), and 75 more.
 
 <details>
-<summary>How it is gained — 138 triggers, after a battle, on coming of age, on capturing a settlement, ending a turn in a settlement</summary>
+<summary>How it is gained — 152 triggers, after a battle, character selected, on coming of age, on capturing a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
 | after a battle | +1 | 25% | `IsGeneral and WonBattle and not Toggled gradual trait loss` |
 | after a battle | +1 | 25% | `IsGeneral and WonBattle and Toggled gradual trait loss and Trait BadCommander = 0` |
+| character selected | +1 | 25% | `Trait Pontic_Hostages = 1` |
+| character selected | +1 | 25% | `Trait Epirote_Hostages = 1` |
+| character selected | +1 | 25% | `Trait Odrysian_Hostages = 1` |
+| character selected | +1 | 25% | `Trait Capuan_Hostages = 1` |
+| character selected | +1 | 25% | `Trait Spartan_Hostages = 1` |
+| character selected | +1 | 25% | `Trait Galatian_Hostages = 1` |
+| character selected | +1 | 25% | `Trait Turdetanian_Hostages = 1` |
+| character selected | +1 | 25% | `Trait Numidian_Hostages = 1` |
+| character selected | +1 | 25% | `Trait Syracuse_Hostages = 1` |
+| character selected | +1 | 25% | `Trait Boii_Hostages = 1` |
+| character selected | +1 | 25% | `Trait Pergamon_Hostages = 1` |
+| character selected | +1 | 25% | `Trait Cappadocia_Hostages = 1` |
+| character selected | +1 | 25% | `Trait Carthaginian_Hostages = 1` |
 | on coming of age | +2 | 80% | `FatherTrait Wealthy >= 2` |
 | on coming of age | +1 | 40% | `FatherTrait Wealthy >= 2` |
 | on coming of age | +1 | 20% | `FatherTrait Wealthy >= 2` |
@@ -273,20 +356,7 @@ Retinue whose arrival is tied to this trait: [Aristocrat Merchant](/Tarnholm/ris
 | on capturing a settlement | +2 | 100% | `SettlementName Capua and not FactionType carthage and Trait Capua_Taken < 1` |
 | on capturing a settlement | +2 | 100% | `SettlementName Tarentum and FactionType carthage and Trait TarasConqueror < 1` |
 | on capturing a settlement | +2 | 100% | `SettlementName Tarentum and not FactionType carthage and Trait TarasConqueror < 1` |
-| on capturing a settlement | +2 | 100% | `SettlementName Massalia and FactionType carthage and Trait MassaliaConqueror < 1` |
-| on capturing a settlement | +1 | 100% | `SettlementName Arse and FactionType carthage and Trait ArseConqueror < 1` |
-| on capturing a settlement | +1 | 100% | `SettlementName Cirta and FactionType carthage and Trait CirtaConqueror < 1` |
-| on capturing a settlement | +1 | 100% | `SettlementName Thugga and FactionType carthage and Trait ThuggaConqueror < 1` |
-| on capturing a settlement | +2 | 100% | `SettlementName Rome and FactionType carthage and Trait CarthageCapturedRoma < 1` |
-| on capturing a settlement | +2 | 100% | `SettlementName Athens and FactionType carthage and Trait CapturedAthenai < 1` |
-| on capturing a settlement | +1 | 100% | `SettlementName Tyre and FactionType carthage and Trait CapturedPhoenicia < 1` |
-| on capturing a settlement | +1 | 100% | `SettlementName Hermandica and FactionType carthage and Trait Captured_Hermandica < 1` |
-| on capturing a settlement | +1 | 100% | `SettlementName Salacia and FactionType carthage and Trait Captured_Salacia < 1` |
-| on capturing a settlement | +1 | 100% | `SettlementName Asta and FactionType carthage and Trait Captured_Asta < 1` |
-| on capturing a settlement | +1 | 100% | `SettlementName Carmo and FactionType carthage and Trait Captured_Carmo < 1` |
-| on capturing a settlement | +1 | 100% | `SettlementName Nertobriga_Celticorum and FactionType carthage and Trait Captured_Nertobriga < 1` |
-| on capturing a settlement | +1 | 100% | `SettlementName Gades and FactionType carthage and Trait Captured_Gades < 1` |
-| _…and 78 more_ | | | |
+| _…and 92 more_ | | | |
 
 </details>
 
@@ -485,9 +555,9 @@ Appears on family members — generals, governors, leaders · **4** levels · pu
 |---|---|---:|---|
 | character selected | +2 | 20% | `Trait Fitness_Normal < 1 and Trait Fitness_Overweight < 1 and Trait Fitness_Muscular < 1 and Trait TurnsAlive > 4` |
 | character selected | +2 | 20% | `Trait Fitness_Normal < 1 and Trait Fitness_Overweight < 1 and Trait Fitness_Muscular < 1 and IsGeneral` |
-| ending a turn in a settlement | +2 | 1% | `RemainingMPPercentage = 100 and Trait Prim < 1 and Trait Duty < 2 and Trait Upright < 2 and RandomPercent < 10` |
-| ending a turn in a settlement | +2 | 1% | `RemainingMPPercentage = 100 and Trait Fitness_Overweight < 4 and Trait NaturalEnergy < 5` |
-| ending a turn in a settlement | +2 | 1% | `RemainingMPPercentage = 100 and SettlementBuildingExists >= forum and RandomPercent < 20` |
+| ending a turn in a settlement | +2 | 1% | `RemainingMPPercentage > 90 and Trait Prim < 1 and Trait Duty < 2 and Trait Upright < 2 and RandomPercent < 10` |
+| ending a turn in a settlement | +2 | 1% | `RemainingMPPercentage > 90 and Trait Fitness_Overweight < 4 and Trait NaturalEnergy < 5` |
+| ending a turn in a settlement | +2 | 1% | `RemainingMPPercentage > 90 and SettlementBuildingExists >= forum and RandomPercent < 20` |
 | ending a turn in a settlement | +2 | 5% | `Trait LoyaltyLevel < 6 and DistanceCapital > 160 and not IsFactionLeader and not IsFactionHeir and Trait Humble < 1 and Trait Bored > 1 and CharacterIsLocal and RandomPercent < 30` |
 | at the end of the character's turn | +2 | 3% | `Trait Drink >= 1 and RandomPercent < 45` |
 | at the end of the character's turn | +2 | 1% | `Trait NaturalEnergy < 4 and RandomPercent < 10` |
@@ -765,7 +835,7 @@ Retinue whose arrival is tied to this trait: [Tax Farmer](/Tarnholm/ris-wiki/wik
 | at the end of the character's turn | +1 | 1% | `Trait Corrupt >= 1 and not CultureType barbarian and not CultureType dacian and not CultureType brittonic and not CultureType germanic and not CultureType celtiberian` |
 | at the end of the character's turn | +1 | 1% | `Trait Unschooled >= 1 and Trait Unschooled < 3` |
 | at the end of the character's turn | +1 | 1% | `Trait NaturalEnergy < 4 and Trait NaturalIntelligence < 4 and RandomPercent < 10 and CharacterIsLocal` |
-| at the end of the character's turn | +1 | 1% | `Trait Selflessness > 3 and Trait NaturalIntelligence < 4 and not InEnemyLands and not EndedInSettlement and RandomPercent < 10 and CharacterIsLocal and RemainingMPPercentage = 100` |
+| at the end of the character's turn | +1 | 1% | `Trait Selflessness > 3 and Trait NaturalIntelligence < 4 and not InEnemyLands and not EndedInSettlement and RandomPercent < 10 and CharacterIsLocal and RemainingMPPercentage > 90` |
 | at the end of the character's turn | +1 | 1% | `Trait Corrupt >= 1 and ( CultureType barbarian or CultureType dacian or CultureType brittonic or CultureType germanic or CultureType celtiberian )` |
 | ending a turn in a settlement | +1 | 1% | `Treasury > 100000 and GovernorTaxLevel > tax_high and RandomPercent < 5 and CharacterIsLocal` |
 | ending a turn in a settlement | +1 | 1% | `Trait Favoritism > 0 and RandomPercent < 5 and Trait Duty < 1 and CharacterIsLocal` |

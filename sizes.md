@@ -29,7 +29,7 @@ overcrowding starts. Both are the same for all 22 cultures. **Builds** and **uni
 | | Size | Population | Ceiling | Builds | Units | At the start |
 |:-:|---|---:|---:|---:|---:|---:|
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/settlement-cards/roman_village.png" alt="" width="48"> | [Village](/Tarnholm/ris-wiki/wiki/sizes-village) | 0 | 5,800 | 1 | — | 0 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/settlement-cards/roman_town.png" alt="" width="48"> | [Town](/Tarnholm/ris-wiki/wiki/sizes-town) | 1,500 | 9,000 | 47 | 740 | 717 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/settlement-cards/roman_town.png" alt="" width="48"> | [Town](/Tarnholm/ris-wiki/wiki/sizes-town) | 1,500 | 9,000 | 47 | 745 | 717 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/settlement-cards/roman_large_town.png" alt="" width="48"> | [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) | 4,000 | 16,000 | 80 | — | 481 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/settlement-cards/roman_city.png" alt="" width="48"> | [City](/Tarnholm/ris-wiki/wiki/sizes-city) | 9,000 | 22,000 | 75 | 3 | 89 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/settlement-cards/roman_large_city.png" alt="" width="48"> | [Large city](/Tarnholm/ris-wiki/wiki/sizes-large_city) | 17,000 | 30,000 | 46 | 1 | 15 |
@@ -44,17 +44,17 @@ The campaign file places **1,306** settlements and gives every one of them a siz
 
 Culture is the owning faction's, from descr_sm_factions.txt.
 
-Read the largest row with care: **Free Peoples** alone holds **502** settlements — 38% of the map — and descr_sm_factions.txt gives that faction the culture `libyan`, so every one of them counts on that row. It is unclaimed ground, not a people.
+Read the largest row with care: **Free Peoples** alone holds **500** settlements — 38% of the map — and descr_sm_factions.txt gives that faction the culture `libyan`, so every one of them counts on that row. It is unclaimed ground, not a people.
 
 | Culture | Town | Large town | City | Large city | Huge city | Total |
 |---|---:|---:|---:|---:|---:|---:|
-| libyan | 405 | 99 | 9 | 1 | — | 514 |
+| libyan | 403 | 99 | 9 | 1 | — | 512 |
 | e_hellenistic | 73 | 100 | 36 | 10 | 3 | 222 |
 | barbarian | 46 | 51 | 6 | — | — | 103 |
 | greek | 23 | 41 | 9 | 3 | — | 76 |
 | w_hellenistic | 21 | 24 | 8 | — | — | 53 |
 | carthaginian | 22 | 14 | 8 | — | 1 | 45 |
-| roman | 12 | 25 | 1 | 1 | — | 39 |
+| roman | 14 | 25 | 1 | 1 | — | 41 |
 | arab | 19 | 11 | 1 | — | — | 31 |
 | brittonic | 13 | 11 | — | — | — | 24 |
 | germanic | 9 | 15 | — | — | — | 24 |
@@ -84,7 +84,7 @@ Read the largest row with care: **Free Peoples** alone holds **502** settlements
 - **Builds** — the `settlement_min` field on each building level, counted through the shared
   parser (272 of 272 level blocks) and, independently, as a flat pattern over the
   file text (272 lines). The two agree.
-- **Units** — 29,752 recruit lines resolved to the 744 distinct units they name, keyed on
+- **Units** — 29,797 recruit lines resolved to the 749 distinct units they name, keyed on
   each unit's EDU `dictionary` so the same unit under three type names collapses to one.
   Every line resolved to a level its chain declares.
 - **Settlements at the start** — 1,306 from the campaign parser, and 1,306 `level` lines

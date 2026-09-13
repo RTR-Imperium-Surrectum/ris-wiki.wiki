@@ -2,7 +2,7 @@
 
 [← all traits](/Tarnholm/ris-wiki/wiki/traits) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-**53** traits whose display name begins with **B**.
+**54** traits whose display name begins with **B**.
 [A](/Tarnholm/ris-wiki/wiki/traits-a) · **B** · [C](/Tarnholm/ris-wiki/wiki/traits-c) · [D](/Tarnholm/ris-wiki/wiki/traits-d) · [E](/Tarnholm/ris-wiki/wiki/traits-e) · [F](/Tarnholm/ris-wiki/wiki/traits-f) · [G](/Tarnholm/ris-wiki/wiki/traits-g) · [H](/Tarnholm/ris-wiki/wiki/traits-h) · [I](/Tarnholm/ris-wiki/wiki/traits-i) · [J](/Tarnholm/ris-wiki/wiki/traits-j) · [K](/Tarnholm/ris-wiki/wiki/traits-k) · [L](/Tarnholm/ris-wiki/wiki/traits-l) · [M](/Tarnholm/ris-wiki/wiki/traits-m) · [N](/Tarnholm/ris-wiki/wiki/traits-n) · [O](/Tarnholm/ris-wiki/wiki/traits-o) · [P](/Tarnholm/ris-wiki/wiki/traits-p) · [Q](/Tarnholm/ris-wiki/wiki/traits-q) · [R](/Tarnholm/ris-wiki/wiki/traits-r) · [S](/Tarnholm/ris-wiki/wiki/traits-s) · [T](/Tarnholm/ris-wiki/wiki/traits-t) · [U](/Tarnholm/ris-wiki/wiki/traits-u) · [V](/Tarnholm/ris-wiki/wiki/traits-v) · [W](/Tarnholm/ris-wiki/wiki/traits-w) · [Y](/Tarnholm/ris-wiki/wiki/traits-y) · [Z](/Tarnholm/ris-wiki/wiki/traits-z)
 
 ### Babylonian Ties
@@ -202,7 +202,7 @@ Appears on family members — generals, governors, leaders · **3** levels · pu
 
 Appears on family members — generals, governors, leaders · pulls against [Effect Removed](/Tarnholm/ris-wiki/wiki/traits-e#effect-removed), [Fake Omens](/Tarnholm/ris-wiki/wiki/traits-f#fake-omens), [Unfavorable Omen](/Tarnholm/ris-wiki/wiki/traits-u#unfavorable-omen) · at most **2** characters may hold it.
 
-**Effects:** -1 Troop Morale
+**Effects:** -2 Troop Morale
 
 > This General and his army have interpreted a recent incident as a bad omen and are afraid that such a strange event might inevitably lead them to disaster.
 
@@ -261,8 +261,8 @@ Appears on family members — generals, governors, leaders · **3** levels · pu
 | after a battle | +1 | 15% | `WasAttacker and IsGeneral and not WonBattle and BattleSuccess = crushing and BattleOdds <= 0.16 and not Toggled gradual trait loss` |
 | after a battle | +1 | 15% | `WasAttacker and IsGeneral and not WonBattle and BattleSuccess = crushing and BattleOdds <= 0.16 and Toggled gradual trait loss and Trait GoodRiskyAttacker = 0` |
 | pre battle withdrawal | +1 | 1% | `IsGeneral and I_WithdrawsBeforeBattle and BattleOdds > 2` |
-| at the end of the character's turn | +1 | 1% | `not EndedInSettlement and RemainingMPPercentage = 100 and Trait Prim < 1 and Trait GeneralExperience > 2 and RandomPercent < 10` |
-| at the end of the character's turn | +1 | 1% | `not EndedInSettlement and RemainingMPPercentage = 100 and Trait Bad_Scout < 3 and Trait NaturalEnergy < 4 and RandomPercent < 10` |
+| at the end of the character's turn | +1 | 1% | `not EndedInSettlement and RemainingMPPercentage > 90 and Trait Prim < 1 and Trait GeneralExperience > 2 and RandomPercent < 10` |
+| at the end of the character's turn | +1 | 1% | `not EndedInSettlement and RemainingMPPercentage > 90 and Trait Bad_Scout < 3 and Trait NaturalEnergy < 4 and RandomPercent < 10` |
 | after a battle | +1 | 100% | `not WasAttacker and not WonBattle and I_ConflictType SuccessfulAmbush` |
 | after a battle | +1 | 50% | `WasAttacker and I_ConflictType FailedAmbush` |
 | on coming of age | +2 | 8% | always |
@@ -309,7 +309,7 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 
 **Effects:** +1 Influence, +2 Fertility · grants the epithet _Barca_
 
-> A direct descendent of Hamilqart Barca and his family, a Carthaginian general and statesman, who was the patriarch of one of the leading families in the ruling oligarchy of Carthage.  He was the father of Hannibaal, Hasdrubaal and Mago, that later mantained the nickname of the father as surname.
+> This man descends from the lineage of Hamilcar Barca, the popular aristocrat and founder of the Barcid faction. After fighting in Sicily against the Romans and defeating the rebel Libyans in Africa, that man’s genius was turned against Ispanya. Now, with pride, this man can claim to be the successor of great men, possessed of an unconquerable fury, builders of New Carthage, touched by Melqart.
 
 <details>
 <summary>Cultures that never receive it (17)</summary>
@@ -1041,6 +1041,26 @@ Appears on family members — generals, governors, leaders · **3** levels · at
 
 ---
 
+### Boii Nobles Liberated
+
+Appears on family members — generals, governors, leaders.
+
+**Effects:** no stat effects
+
+> After conquering the last Boii settlement in Cisalpine Gaul, several war-chiefs and elders of the Boii tribe were captured and taken in our camp. Determined to rescue their leaders, the Boian council collected gold, silver and vast herds of livestock as a ransom payment.
+
+<details>
+<summary>How it is gained — 2 triggers, enslave population, character selected (1 remove points)</summary>
+
+| When | Points | Chance | Conditions |
+|---|---|---:|---|
+| enslave population | +1 | 15% | `TargetFactionType cisalpine_boii and Trait Boii_Hostages < 1` |
+| character selected | loses1 | 100% | `Trait Boii_Hostages = 1` |
+
+</details>
+
+---
+
 ### Boiorix
 
 Appears on family members — generals, governors, leaders · pulls against [Orbios](/Tarnholm/ris-wiki/wiki/traits-o#orbios).
@@ -1113,7 +1133,7 @@ Appears on family members — generals, governors, leaders · **3** levels · pu
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| ending a turn in a settlement | +1 | 1% | `RemainingMPPercentage = 100 and Trait DramasHaterGreekVice < 3 and Trait NaturalEnergy > 3 and SettlementBuildingExists >= odeon and ( CultureType greek or CultureType w_hellenistic or CultureType e_hellenistic )` |
+| ending a turn in a settlement | +1 | 1% | `RemainingMPPercentage > 90 and Trait DramasHaterGreekVice < 3 and Trait NaturalEnergy > 3 and SettlementBuildingExists >= odeon and ( CultureType greek or CultureType w_hellenistic or CultureType e_hellenistic )` |
 | on coming of age | +1 | 20% | `FatherTrait DramasFanGreekVice >= 1` |
 | on coming of age | +2 | 4% | `CultureType greek` |
 | on coming of age | +1 | 4% | `CultureType greek` |
@@ -1159,8 +1179,8 @@ Retinue whose arrival is tied to this trait: [Lucius Cornelius Alexander Polyhis
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| ending a turn in a settlement | +1 | 1% | `RemainingMPPercentage = 100 and Trait RacesHaterRomanVice < 3 and Trait NaturalEnergy < 4 and Trait Reclusive > 1 and CultureType roman and SettlementBuildingExists >= small_stadium` |
-| ending a turn in a settlement | +1 | 1% | `RemainingMPPercentage = 100 and Trait RacesHaterRomanVice < 3 and Trait NaturalEnergy < 4 and Trait Scholarly > 2 and CultureType roman and SettlementBuildingExists >= small_stadium` |
+| ending a turn in a settlement | +1 | 1% | `RemainingMPPercentage > 90 and Trait RacesHaterRomanVice < 3 and Trait NaturalEnergy < 4 and Trait Reclusive > 1 and CultureType roman and SettlementBuildingExists >= small_stadium` |
+| ending a turn in a settlement | +1 | 1% | `RemainingMPPercentage > 90 and Trait RacesHaterRomanVice < 3 and Trait NaturalEnergy < 4 and Trait Scholarly > 2 and CultureType roman and SettlementBuildingExists >= small_stadium` |
 | on coming of age | +1 | 25% | `FatherTrait RacesFanRomanVice >= 1` |
 | on coming of age | +1 | 4% | `CultureType roman` |
 | at the end of the character's turn | +1 | 1% | `Trait RacesHaterRomanVice >= 1` |

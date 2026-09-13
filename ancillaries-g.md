@@ -1032,7 +1032,7 @@ Acquisition is tied to the trait: [Accepted by the Army](/Tarnholm/ris-wiki/wiki
 
 **Effects:** -1 Squalor
 
-> This merchant specialises in grain exporting. If there's a bushel to be had he'll find two.
+> This merchant specialises in grain exporting to feed the population. If there's a bushel to be had he'll find two.
 
 Acquisition is tied to traits: [Educated in Carthage](/Tarnholm/ris-wiki/wiki/traits-e#educated-in-carthage), NaturalIntelligence.
 
@@ -1054,7 +1054,7 @@ Acquisition is tied to traits: [Educated in Carthage](/Tarnholm/ris-wiki/wiki/tr
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/sophist.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">
 
-**Effects:** +1 Squalor
+**Effects:** +1 Squalor, +10 Trading
 
 > This speculator uses the grain scarcity in his favour, to drive up prices and profit on people's hunger. Trade income has indeed risen as he promised, but the Granaries are growing empty.
 

@@ -6,24 +6,24 @@
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building. The mod already names it as one.
 
-**Class:** light · **Category:** cavalry · **Men per unit:** 30
+**Class:** light · **Category:** cavalry · **Men per unit:** 32
 
 ## Stats
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 30 | `█·········` 8% |
+| Men per unit | 32 | `███·······` 26% |
 | Attack | 9 | `█·········` 14% |
 | Charge bonus | 22 | `████████··` 77% |
 | Defence | 25 | `███·······` 29% |
 | &nbsp;&nbsp;· armour | 6 | `████······` 39% |
-| &nbsp;&nbsp;· defence skill | 18 | `████······` 38% |
+| &nbsp;&nbsp;· defence skill | 18 | `████······` 39% |
 | &nbsp;&nbsp;· shield | 1 | `███·······` 25% |
 | Morale | 10 | `███·······` 30% |
 | Discipline | normal | |
 | Training | trained | |
-| Recruitment cost | 2,541 dn | `███████···` 73% |
-| Upkeep per turn | 682 dn | `███████···` 65% |
+| Recruitment cost | 2,544 dn | `███████···` 73% |
+| Upkeep per turn | 683 dn | `███████···` 65% |
 | Turns to recruit | 2 |  |
 
 ### Weapons
@@ -63,7 +63,7 @@
 | Food consumed (low / high) | 60 / 300 |
 | Mass per man | 2.95 |
 | Formation: close / loose | 2.2 x 5.2 / 3.3 x 7.8 · 5 ranks · square |
-| Men per unit | 30 as the unit file states — the game multiplies this by your unit size |
+| Men per unit | 32 as the unit file states — the game multiplies this by your unit size |
 
 
 **In battle:** Very good stamina

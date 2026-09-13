@@ -17,7 +17,7 @@ What each value **does** is read off the clauses the mod conditions on it — a 
 
 </details>
 
-**170** zones, covering **436** distinct units. 155 unlock at least one unit; 168 cover at least one region. **15** unlock nothing: Alaudae early, Brigantian, Cyrenaica early, Equestris early, Ferrata early, Gallica early, Gemina early, Germanica early, Hispana early, Mesembrian, Olbian, Parthica early, Paterna early, Praetorian, Tomian. **2** are on no region at all: Brigantian, Chian. 1 is both.
+**172** zones, covering **439** distinct units. 156 unlock at least one unit; 170 cover at least one region. **16** unlock nothing: Alaudae early, Brigantian, Cyrenaica early, Equestris early, Ferrata early, Gallica early, Gemina early, Germanica early, Hispana early, Kaunian, Mesembrian, Olbian, Parthica early, Paterna early, Praetorian, Tomian. **2** are on no region at all: Brigantian, Chian. 1 is both.
 
 | Zone | Units | Regions |
 |---|---:|---:|
@@ -55,6 +55,7 @@ What each value **does** is read off the clauses the mod conditions on it — a 
 | [Brittonic](#brittonic) | 4 | 55 |
 | [Germanic](#germanic) | 4 | 63 |
 | [Gortynian](#gortynian) | 4 | 1 |
+| [Karian](#karian) | 4 | 6 |
 | [Knossian](#knossian) | 4 | 1 |
 | [Libyan](#libyan) | 4 | 48 |
 | [Lycian](#lycian) | 4 | 6 |
@@ -98,7 +99,6 @@ What each value **does** is read off the clauses the mod conditions on it — a 
 | [Hyrkanian](#hyrkanian) | 2 | 3 |
 | [Iapodian](#iapodian) | 2 | 1 |
 | [Italiote](#italiote) | 2 | 6 |
-| [Karian](#karian) | 2 | 6 |
 | [Labeataean](#labeataean) | 2 | 2 |
 | [Lydian](#lydian) | 2 | 5 |
 | [Lyttian](#lyttian) | 2 | 1 |
@@ -112,6 +112,7 @@ What each value **does** is read off the clauses the mod conditions on it — a 
 | [Thessalian](#thessalian) | 2 | 4 |
 | [Aeduian](#aeduian) | 1 | 2 |
 | [Aestian](#aestian) | 1 | 5 |
+| [Alabandian](#alabandian) | 1 | 1 |
 | [Alanic](#alanic) | 1 | 5 |
 | [Allobrogian](#allobrogian) | 1 | 2 |
 | [Ambrakiote](#ambrakiote) | 1 | 1 |
@@ -185,6 +186,7 @@ What each value **does** is read off the clauses the mod conditions on it — a 
 | [Gemina early](#gemina-early) | — | 97 |
 | [Germanica early](#germanica-early) | — | 42 |
 | [Hispana early](#hispana-early) | — | 113 |
+| [Kaunian](#kaunian) | — | 1 |
 | [Mesembrian](#mesembrian) | — | 1 |
 | [Olbian](#olbian) | — | 1 |
 | [Parthica early](#parthica-early) | — | 159 |
@@ -287,6 +289,21 @@ What each value **does** is read off the clauses the mod conditions on it — a 
 
 </details>
 
+## Alabandian
+
+**1** region · **1** unit
+
+| Unit | Raised at |
+|---|---|
+| [**Alabandian Aspidophoroi**](/Tarnholm/ris-wiki/wiki/units-alabandian_aspidophoroi) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Training Grounds](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Barracks and Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Barracks and Foundry Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Local Garrisons](/Tarnholm/ris-wiki/wiki/buildings-garrison), [Waystations and Garrisons](/Tarnholm/ris-wiki/wiki/buildings-garrison), [Permanent Military Garrisons](/Tarnholm/ris-wiki/wiki/buildings-garrison) |
+
+<details>
+<summary>Regions in this zone (1)</summary>
+
+[Marsyas](/Tarnholm/ris-wiki/wiki/regions-Marsyas)
+
+</details>
+
 ## Alanic
 
 **5** regions · **1** unit
@@ -308,7 +325,7 @@ What each value **does** is read off the clauses the mod conditions on it — a 
 
 **30** regions · **0** units
 
-**No unit is gated on this zone.** 30 regions carry it, but nothing in the mod conditions a recruitment line on it, nothing else that could read it — the campaign script, the mercenary pools, the rebel-faction blocks, the spawn scripts — mentions it either. So as the mod ships it unlocks nothing.
+**No unit is gated on this zone.** 30 regions carry it, but nothing in the mod conditions a recruitment line on it, and the only files that name it at all are RIS_Campaign_Script.txt. So as the mod ships it unlocks nothing.
 
 <details>
 <summary>Regions in this zone (30)</summary>
@@ -1026,7 +1043,7 @@ What each value **does** is read off the clauses the mod conditions on it — a 
 
 **97** regions · **0** units
 
-**No unit is gated on this zone.** 97 regions carry it, but nothing in the mod conditions a recruitment line on it, nothing else that could read it — the campaign script, the mercenary pools, the rebel-faction blocks, the spawn scripts — mentions it either. So as the mod ships it unlocks nothing.
+**No unit is gated on this zone.** 97 regions carry it, but nothing in the mod conditions a recruitment line on it, and the only files that name it at all are RIS_Campaign_Script.txt. So as the mod ships it unlocks nothing.
 
 <details>
 <summary>Regions in this zone (97)</summary>
@@ -1181,7 +1198,7 @@ What each value **does** is read off the clauses the mod conditions on it — a 
 
 **47** regions · **0** units
 
-**No unit is gated on this zone.** 47 regions carry it, but nothing in the mod conditions a recruitment line on it, nothing else that could read it — the campaign script, the mercenary pools, the rebel-faction blocks, the spawn scripts — mentions it either. So as the mod ships it unlocks nothing.
+**No unit is gated on this zone.** 47 regions carry it, but nothing in the mod conditions a recruitment line on it, and the only files that name it at all are RIS_Campaign_Script.txt. So as the mod ships it unlocks nothing.
 
 <details>
 <summary>Regions in this zone (47)</summary>
@@ -1271,7 +1288,7 @@ What each value **does** is read off the clauses the mod conditions on it — a 
 
 **205** regions · **0** units
 
-**No unit is gated on this zone.** 205 regions carry it, but nothing in the mod conditions a recruitment line on it, nothing else that could read it — the campaign script, the mercenary pools, the rebel-faction blocks, the spawn scripts — mentions it either. So as the mod ships it unlocks nothing.
+**No unit is gated on this zone.** 205 regions carry it, but nothing in the mod conditions a recruitment line on it, and the only files that name it at all are RIS_Campaign_Script.txt. So as the mod ships it unlocks nothing.
 
 <details>
 <summary>Regions in this zone (205)</summary>
@@ -1367,7 +1384,7 @@ What each value **does** is read off the clauses the mod conditions on it — a 
 
 **34** regions · **0** units
 
-**No unit is gated on this zone.** 34 regions carry it, but nothing in the mod conditions a recruitment line on it, nothing else that could read it — the campaign script, the mercenary pools, the rebel-faction blocks, the spawn scripts — mentions it either. So as the mod ships it unlocks nothing.
+**No unit is gated on this zone.** 34 regions carry it, but nothing in the mod conditions a recruitment line on it, and the only files that name it at all are RIS_Campaign_Script.txt. So as the mod ships it unlocks nothing.
 
 <details>
 <summary>Regions in this zone (34)</summary>
@@ -1380,7 +1397,7 @@ What each value **does** is read off the clauses the mod conditions on it — a 
 
 **97** regions · **0** units
 
-**No unit is gated on this zone.** 97 regions carry it, but nothing in the mod conditions a recruitment line on it, nothing else that could read it — the campaign script, the mercenary pools, the rebel-faction blocks, the spawn scripts — mentions it either. So as the mod ships it unlocks nothing.
+**No unit is gated on this zone.** 97 regions carry it, but nothing in the mod conditions a recruitment line on it, and the only files that name it at all are RIS_Campaign_Script.txt. So as the mod ships it unlocks nothing.
 
 <details>
 <summary>Regions in this zone (97)</summary>
@@ -1411,7 +1428,7 @@ What each value **does** is read off the clauses the mod conditions on it — a 
 
 **42** regions · **0** units
 
-**No unit is gated on this zone.** 42 regions carry it, but nothing in the mod conditions a recruitment line on it, nothing else that could read it — the campaign script, the mercenary pools, the rebel-faction blocks, the spawn scripts — mentions it either. So as the mod ships it unlocks nothing.
+**No unit is gated on this zone.** 42 regions carry it, but nothing in the mod conditions a recruitment line on it, and the only files that name it at all are RIS_Campaign_Script.txt. So as the mod ships it unlocks nothing.
 
 <details>
 <summary>Regions in this zone (42)</summary>
@@ -1561,7 +1578,7 @@ What each value **does** is read off the clauses the mod conditions on it — a 
 
 **113** regions · **0** units
 
-**No unit is gated on this zone.** 113 regions carry it, but nothing in the mod conditions a recruitment line on it, nothing else that could read it — the campaign script, the mercenary pools, the rebel-faction blocks, the spawn scripts — mentions it either. So as the mod ships it unlocks nothing.
+**No unit is gated on this zone.** 113 regions carry it, but nothing in the mod conditions a recruitment line on it, and the only files that name it at all are RIS_Campaign_Script.txt. So as the mod ships it unlocks nothing.
 
 <details>
 <summary>Regions in this zone (113)</summary>
@@ -1824,17 +1841,34 @@ What each value **does** is read off the clauses the mod conditions on it — a 
 
 ## Karian
 
-**6** regions · **2** units
+**6** regions · **4** units
 
 | Unit | Raised at |
 |---|---|
 | [**Karian Heavy Infantry**](/Tarnholm/ris-wiki/wiki/units-karian_heavy_infantry) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Training Grounds](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Barracks and Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Barracks and Foundry Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Local Garrisons](/Tarnholm/ris-wiki/wiki/buildings-garrison), [Waystations and Garrisons](/Tarnholm/ris-wiki/wiki/buildings-garrison), [Permanent Military Garrisons](/Tarnholm/ris-wiki/wiki/buildings-garrison) |
+| [**Karian Hoplites**](/Tarnholm/ris-wiki/wiki/units-karian_hoplites) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Training Grounds](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Barracks and Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Barracks and Foundry Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Local Garrisons](/Tarnholm/ris-wiki/wiki/buildings-garrison), [Waystations and Garrisons](/Tarnholm/ris-wiki/wiki/buildings-garrison), [Permanent Military Garrisons](/Tarnholm/ris-wiki/wiki/buildings-garrison) |
 | [**Karian Light Infantry**](/Tarnholm/ris-wiki/wiki/units-karian_light_infantry) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Training Grounds](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Barracks and Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Barracks and Foundry Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Local Garrisons](/Tarnholm/ris-wiki/wiki/buildings-garrison), [Waystations and Garrisons](/Tarnholm/ris-wiki/wiki/buildings-garrison), [Permanent Military Garrisons](/Tarnholm/ris-wiki/wiki/buildings-garrison) |
+| [**Karian Thureophoroi**](/Tarnholm/ris-wiki/wiki/units-karian_thureophoroi) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Training Grounds](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Barracks and Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Barracks and Foundry Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Local Garrisons](/Tarnholm/ris-wiki/wiki/buildings-garrison), [Waystations and Garrisons](/Tarnholm/ris-wiki/wiki/buildings-garrison), [Permanent Military Garrisons](/Tarnholm/ris-wiki/wiki/buildings-garrison) |
 
 <details>
 <summary>Regions in this zone (6)</summary>
 
 [Boubastites-Arabia Nomoi](/Tarnholm/ris-wiki/wiki/regions-Boubastites-Arabia_Nomoi) · [Idrias](/Tarnholm/ris-wiki/wiki/regions-Idrias) · [Kalbia](/Tarnholm/ris-wiki/wiki/regions-Kalbia) · [Karia](/Tarnholm/ris-wiki/wiki/regions-Karia) · [Lelegia](/Tarnholm/ris-wiki/wiki/regions-Lelegia) · [Marsyas](/Tarnholm/ris-wiki/wiki/regions-Marsyas)
+
+</details>
+
+## Kaunian
+
+**1** region · **0** units
+
+**No unit is gated on this zone.** 1 region carries it, but nothing in the mod conditions a recruitment line on it, nothing else that could read it — the campaign script, the mercenary pools, the rebel-faction blocks, the spawn scripts — mentions it either. So as the mod ships it unlocks nothing.
+
+- Carrying this zone **withholds 1** unit that a broader zone would otherwise give — that is how the generic rosters step aside for a local one.
+
+<details>
+<summary>Regions in this zone (1)</summary>
+
+[Kalbia](/Tarnholm/ris-wiki/wiki/regions-Kalbia)
 
 </details>
 
@@ -2493,7 +2527,7 @@ What each value **does** is read off the clauses the mod conditions on it — a 
 
 **159** regions · **0** units
 
-**No unit is gated on this zone.** 159 regions carry it, but nothing in the mod conditions a recruitment line on it, nothing else that could read it — the campaign script, the mercenary pools, the rebel-faction blocks, the spawn scripts — mentions it either. So as the mod ships it unlocks nothing.
+**No unit is gated on this zone.** 159 regions carry it, but nothing in the mod conditions a recruitment line on it, and the only files that name it at all are RIS_Campaign_Script.txt. So as the mod ships it unlocks nothing.
 
 <details>
 <summary>Regions in this zone (159)</summary>
@@ -2506,7 +2540,7 @@ What each value **does** is read off the clauses the mod conditions on it — a 
 
 **98** regions · **0** units
 
-**No unit is gated on this zone.** 98 regions carry it, but nothing in the mod conditions a recruitment line on it, nothing else that could read it — the campaign script, the mercenary pools, the rebel-faction blocks, the spawn scripts — mentions it either. So as the mod ships it unlocks nothing.
+**No unit is gated on this zone.** 98 regions carry it, but nothing in the mod conditions a recruitment line on it, and the only files that name it at all are RIS_Campaign_Script.txt. So as the mod ships it unlocks nothing.
 
 <details>
 <summary>Regions in this zone (98)</summary>
@@ -2646,7 +2680,7 @@ What each value **does** is read off the clauses the mod conditions on it — a 
 
 **1** region · **0** units
 
-**No unit is gated on this zone.** 1 region carries it, but nothing in the mod conditions a recruitment line on it, nothing else that could read it — the campaign script, the mercenary pools, the rebel-faction blocks, the spawn scripts — mentions it either. So as the mod ships it unlocks nothing.
+**No unit is gated on this zone.** 1 region carries it, but nothing in the mod conditions a recruitment line on it, and the only files that name it at all are RIS_Campaign_Script.txt. So as the mod ships it unlocks nothing.
 
 <details>
 <summary>Regions in this zone (1)</summary>

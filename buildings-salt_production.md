@@ -25,13 +25,15 @@ Costs in denarii, build time in turns.
 
 **A modest salt extraction site has begun operations, keeping life a little less tasteless.**
 
-Without salt, by Hercules, one cannot have a civilized life - Well, Pliny the Elder wasn’t wrong about that...
+Without salt, by Jupiter, one cannot have a civilized life - Well, Pliny the Elder wasn’t wrong about that...
 
-A modest saltworks has been established, providing the region with this precious mineral that elevates meals from bland to divine.
+A dedicated saltwork exploitation industry has been established here, providing the region with this precious minerale, which some call "white gold".
 
-Salt may not be gold, but its value is in every kitchen and at every table. The workers here sweat and toil, gathering the salt that will preserve meats, season meals, and keep life a bit more flavorful. While temples may rise to the gods, it’s salt that ensures the gods’ offerings don’t spoil.
+Well, it may not be gold, but its value is in every kitchen and at every table. The workers here sweat and toil, gathering the mineral by allowing solar evaporation in coastal salt pans (salinae). To achieve this, seawater is channeled into shallow clay basins, where the sun evaporates the water, leaving behind crystallized sea salt. In salt marshes, this delicate, meticulous process relies on the natural evaporation of saltwater from the Ocean in successive basins. The ocean water is conveyed to large basins where it is clarified. This salt water is then directed into several smaller settling basins, where it concentrates its salt content under the effect of the sun and wind. Finally, the high salt concentration allows crystallization and the birth of salt.
 
-Gold may shine, but salt preserves food and life. For without salt, what is civilization but a barren table?
+Gold may shine, but salt preserves food and life.
+
+_Wording varies by culture: 6 versions of this description exist in the game files._
 
 | | |
 |---|---|
@@ -58,15 +60,17 @@ Gold may shine, but salt preserves food and life. For without salt, what is civi
 
 **A significant salt extraction center has been established, supplying the region and beyond.**
 
-More salt, more life! Our prosperity depends on these precious crystals.
+As increasingly amounts of salt are extracted, more profits reach the treasury in Rome! Truth be said, much of the prosperity in this region now depends on these precious crystals.
 
-Salt production has expanded, and the once-modest site has grown, attracting traders and merchants from afar.
+Salt production has expanded, and the once-small site has grown, attracting traders and workers from afar.
 
 Salt is no longer just a local commodity; it’s an exportable treasure, as prized for preserving food as for ensuring the soldiers’ loyalty.
 
-The salt from here keeps armies marching and merchants bartering, its gleam in the sunlight almost as brilliant as gold. Salt might not build temples, but it’s what keeps the granaries filled and the soldiers fed.
+The salt from here pays the armies marching and promotes trade in the entire region, its white shine in the sunlight is almost as brilliant as gold.
 
-For every grain sold, a small fortune comes home.
+Salt might not build temples, but it’s what keeps the granaries filled and the legions fed, and for every shipment sent, a small fortune comes home.
+
+_Wording varies by culture: 3 versions of this description exist in the game files._
 
 | | |
 |---|---|
@@ -100,7 +104,9 @@ Gold may shine, but salt preserves.
 
 The salt industry in this region has become a massive operation, exporting vast quantities of this highly valued resource.
 
-Fields of salt gleam under the sun, filling amphorae bound for distant markets and ensuring that the land’s wealth sparkles in every corner of the empire. Salt from here is more than a preservative; it is prosperity itself. Whether it’s seasoning a feast or preserving food for winter, salt from this region fortifies both the body and the treasury, proving that the smallest mineral can be the bedrock of a nation.
+Fields of salt shine under the sun, like white gold, filling amphorae destined for distant markets and ensuring that this mineral reaches every corner of the empire. The salt extracted from here is prosperity itself. Whether it’s seasoning a feast or preserving food for winter, salt from this region fortifies both the body and our treasury, proving that the smallest mineral can be the pillar on which a powerful and wealthy nation can stand.
+
+_Wording varies by culture: 4 versions of this description exist in the game files._
 
 | | |
 |---|---|

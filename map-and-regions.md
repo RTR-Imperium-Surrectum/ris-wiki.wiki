@@ -17,7 +17,7 @@ single biggest structural difference in RIS, and it changes the pace of everythi
 - **Borders are more intricate.** A province that was one region in vanilla may be
   several in RIS, so frontiers are less tidy and harder to hold.
 - **Small factions have somewhere to exist.** Fine-grained regions are what make
-  218 territory-holding factions possible at all.
+  220 territory-holding factions possible at all.
 
 Every region has its own page with its settlement, owner, trade goods and starting
 buildings — see [all regions](/Tarnholm/ris-wiki/wiki/regions).

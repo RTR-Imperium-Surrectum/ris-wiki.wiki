@@ -10,7 +10,7 @@
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/epirus.png" alt="Epirus" width="120" height="120" style="vertical-align:middle">
 
-**[Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/epirote.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Epirote](/Tarnholm/ris-wiki/wiki/religions-epirote) · **9** settlements · capital **Ambrakia** · **23,700** people · **10** characters · **21** faction units · **433** regional
+**[Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/epirote.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Epirote](/Tarnholm/ris-wiki/wiki/religions-epirote) · **9** settlements · capital **Ambrakia** · **23,700** people · **10** characters · **21** faction units · **436** regional
 
 </div>
 
@@ -43,7 +43,7 @@ Epirus begins with **9 settlements** and **23,700** people.
 | [Passaron](/Tarnholm/ris-wiki/wiki/settlements-Passaron) | [Molossia](/Tarnholm/ris-wiki/wiki/regions-Molossia) | large town | 2,900 | 10 buildings |
 | [Korkyra](/Tarnholm/ris-wiki/wiki/settlements-Korkyra) | [Kerkyra](/Tarnholm/ris-wiki/wiki/regions-Kerkyra) | large town | 3,500 | 12 buildings |
 | [Antigoneia-Chaonia](/Tarnholm/ris-wiki/wiki/settlements-Antigoneia-Chaonia) | [Ano Chaonia](/Tarnholm/ris-wiki/wiki/regions-Ano_Chaonia) | town | 1,600 | 5 buildings |
-| [Kichyros](/Tarnholm/ris-wiki/wiki/settlements-Kichyros) | [Thesprotia](/Tarnholm/ris-wiki/wiki/regions-Thesprotia) | town | 2,400 | 6 buildings |
+| [Kichyros](/Tarnholm/ris-wiki/wiki/settlements-Kichyros) | [Thesprotia](/Tarnholm/ris-wiki/wiki/regions-Thesprotia) | town | 2,400 | 7 buildings |
 | [Dodona](/Tarnholm/ris-wiki/wiki/settlements-Dodona) | [Hellas](/Tarnholm/ris-wiki/wiki/regions-Hellas) | town | 1,800 | 5 buildings |
 | [Orikon](/Tarnholm/ris-wiki/wiki/settlements-Orikon) | [Akrokeraunia](/Tarnholm/ris-wiki/wiki/regions-Akrokeraunia) | town | 1,700 | 6 buildings |
 | [Atintanopolis](/Tarnholm/ris-wiki/wiki/settlements-Atintanopolis) | [Atintania](/Tarnholm/ris-wiki/wiki/regions-Atintania) | town | 1,600 | 4 buildings |
@@ -61,7 +61,7 @@ Epirus begins with **9 settlements** and **23,700** people.
 
 **[Antigoneia-Chaonia](/Tarnholm/ris-wiki/wiki/settlements-Antigoneia-Chaonia), in [Ano Chaonia](/Tarnholm/ris-wiki/wiki/regions-Ano_Chaonia)** — [Small Colony](/Tarnholm/ris-wiki/wiki/buildings-colony), [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Lumber Camp (Rural)](/Tarnholm/ris-wiki/wiki/buildings-timber_industry)
 
-**[Kichyros](/Tarnholm/ris-wiki/wiki/settlements-Kichyros), in [Thesprotia](/Tarnholm/ris-wiki/wiki/regions-Thesprotia)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Slope Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings)
+**[Kichyros](/Tarnholm/ris-wiki/wiki/settlements-Kichyros), in [Thesprotia](/Tarnholm/ris-wiki/wiki/regions-Thesprotia)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Training Grounds](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Slope Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings)
 
 **[Dodona](/Tarnholm/ris-wiki/wiki/settlements-Dodona), in [Hellas](/Tarnholm/ris-wiki/wiki/regions-Hellas)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Slope Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [The Oracle of Dodona](/Tarnholm/ris-wiki/wiki/buildings-temples_unique)
 
@@ -89,7 +89,7 @@ Epirus begins with **9 settlements** and **23,700** people.
 
 ## Units you can recruit
 
-454 unit types are available to Epirus: 21 faction units and 433 regional. The requirement column is what the mod states for the easiest route to that unit.
+457 unit types are available to Epirus: 21 faction units and 436 regional. The requirement column is what the mod states for the easiest route to that unit.
 
 ### Faction units
 
@@ -97,7 +97,7 @@ Epirus begins with **9 settlements** and **23,700** people.
 |---|---|
 | [Aspidophoroi](/Tarnholm/ris-wiki/wiki/units-aspidophoroi) | Tier 2 Military Industrial Complex · Epirus reforms |
 | [Athamanian Peltasts](/Tarnholm/ris-wiki/wiki/units-athamanian_peltasts) | Tier 2 Military Industrial Complex |
-| [Ballistas](/Tarnholm/ris-wiki/wiki/units-ballistas) | Government Building · not [Small School (Civic)](/Tarnholm/ris-wiki/wiki/buildings-academic) |
+| [Ballistas](/Tarnholm/ris-wiki/wiki/units-ballistas) | Government Building · not [Academies](/Tarnholm/ris-wiki/wiki/buildings-academic) |
 | [Chaonian Agema](/Tarnholm/ris-wiki/wiki/units-chaonian_agema) | Tier 2 Military Industrial Complex |
 | [Deuteroi](/Tarnholm/ris-wiki/wiki/units-deuteroi) | Garrison Building or Tier 1 Military Industrial Complex |
 | [Epirote General's Bodyguard](/Tarnholm/ris-wiki/wiki/units-epirote_general) | Tier 2 Military Industrial Complex |
@@ -107,8 +107,8 @@ Epirus begins with **9 settlements** and **23,700** people.
 | [Greek Archers](/Tarnholm/ris-wiki/wiki/units-greek_archers) | Garrison Building or Tier 1 Military Industrial Complex |
 | [Greek Hoplites](/Tarnholm/ris-wiki/wiki/units-greek_hoplites) | Garrison Building or Tier 1 Military Industrial Complex |
 | [Greek Slingers](/Tarnholm/ris-wiki/wiki/units-greek_slingers) | Garrison Building or Tier 1 Military Industrial Complex |
-| [Large Lithoboloi](/Tarnholm/ris-wiki/wiki/units-large_lithoboloi) | Government Building · not [Small School (Civic)](/Tarnholm/ris-wiki/wiki/buildings-academic) |
-| [Lithoboloi](/Tarnholm/ris-wiki/wiki/units-lithoboloi) | Government Building · not [Small School (Civic)](/Tarnholm/ris-wiki/wiki/buildings-academic) |
+| [Large Lithoboloi](/Tarnholm/ris-wiki/wiki/units-large_lithoboloi) | Government Building · not [Academies](/Tarnholm/ris-wiki/wiki/buildings-academic) |
+| [Lithoboloi](/Tarnholm/ris-wiki/wiki/units-lithoboloi) | Government Building · not [Academies](/Tarnholm/ris-wiki/wiki/buildings-academic) |
 | [Mercenary Indian War Elephants](/Tarnholm/ris-wiki/wiki/units-merc_indian_elephants) | Tier 2 Military Industrial Complex · Elephants |
 | [Molossian Agema](/Tarnholm/ris-wiki/wiki/units-molossian_agema) | Tier 2 Military Industrial Complex |
 | [Prodromoi](/Tarnholm/ris-wiki/wiki/units-prodromoi) | Garrison Building or Tier 1 Military Industrial Complex |
@@ -120,7 +120,7 @@ Epirus begins with **9 settlements** and **23,700** people.
 ### Regional units (AOR)
 
 <details>
-<summary><strong>Show all 433 regional units</strong></summary>
+<summary><strong>Show all 436 regional units</strong></summary>
 
 | Unit | Requires |
 |---|---|
@@ -142,6 +142,7 @@ Epirus begins with **9 settlements** and **23,700** people.
 | [Aitolian Thureophoroi](/Tarnholm/ris-wiki/wiki/units-aitolian_thureophoroi) | Garrison Building or Tier 1 Military Industrial Complex · Aitolian area of recruitment · Any Government \| Tier 2 Colony not built |
 | [Akarnanian Hoplites](/Tarnholm/ris-wiki/wiki/units-akarnanian_hoplites) | Garrison Building or Tier 1 Military Industrial Complex · Akarnanian area of recruitment · Any Government \| Tier 2 Colony not built |
 | [Akarnanian Slingers](/Tarnholm/ris-wiki/wiki/units-akarnanian_slingers) | Garrison Building or Tier 1 Military Industrial Complex · Akarnanian area of recruitment · Any Government \| Tier 2 Colony not built |
+| [Alabandian Aspidophoroi](/Tarnholm/ris-wiki/wiki/units-alabandian_aspidophoroi) | Tier 2 Military Industrial Complex · Alabandian area of recruitment · Aspidophoroi two reforms · Any Government · not Direct Rule · not Tier 1 Colony |
 | [Alanic Horse Archers](/Tarnholm/ris-wiki/wiki/units-alanic_horse_archers) | Tier 2 Military Industrial Complex · Alanic area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built |
 | [Ankonitan Archers](/Tarnholm/ris-wiki/wiki/units-ankonitan_archers) | Tier 2 Military Industrial Complex · Ankonitan area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built |
 | [Ankonitan Hoplites](/Tarnholm/ris-wiki/wiki/units-ankonitan_hoplites) | Garrison Building or Tier 1 Military Industrial Complex · Ankonitan area of recruitment · Any Government \| Tier 2 Colony not built |
@@ -178,7 +179,7 @@ Epirus begins with **9 settlements** and **23,700** people.
 | [Autariatai Swordsmen](/Tarnholm/ris-wiki/wiki/units-autariatai_swordsmen) | Garrison Building or Tier 1 Military Industrial Complex · Autariataian area of recruitment · Any Government \| Tier 2 Colony not built |
 | [Babylonian Horse Archers](/Tarnholm/ris-wiki/wiki/units-babylonian_horse_archers) | Tier 2 Military Industrial Complex · Babylonian area of recruitment · Dependency only \| Tier 1 Colony not built |
 | [Bactrian Hoplites](/Tarnholm/ris-wiki/wiki/units-baktrian_hoplites) | Tier 2 Military Industrial Complex · Greco bactrian area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built |
-| [Bactrian Thureophoroi](/Tarnholm/ris-wiki/wiki/units-baktrian_thureophoroi) | Garrison Building or Tier 1 Military Industrial Complex · Greco bactrian area of recruitment · Any Government \| Tier 2 Colony not built |
+| [Bactrian Thureophoroi](/Tarnholm/ris-wiki/wiki/units-baktrian_thureophoroi) | Garrison Building or Tier 1 Military Industrial Complex · Greco bactrian area of recruitment · Any Government \| Tier 2 Colony not built · Bactria reforms |
 | [Mercenary Balearic Slingers](/Tarnholm/ris-wiki/wiki/units-balearic_slingers) | Tier 2 Military Industrial Complex · Balearic area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built |
 | [Bastarnian Infantry](/Tarnholm/ris-wiki/wiki/units-bastarnian_infantry) | Garrison Building or Tier 1 Military Industrial Complex · Bastarnian area of recruitment · Any Government \| Tier 2 Colony not built |
 | [Bastarnian Swordsmen](/Tarnholm/ris-wiki/wiki/units-bastarnian_swordsmen) | Tier 2 Military Industrial Complex · Bastarnian area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built |
@@ -343,7 +344,9 @@ Epirus begins with **9 settlements** and **23,700** people.
 | [Judaean Spearmen](/Tarnholm/ris-wiki/wiki/units-judaean_spearmen) | Garrison Building or Tier 1 Military Industrial Complex · Judaean area of recruitment · Any Government \| Tier 2 Colony not built |
 | [Kabylian Lancers](/Tarnholm/ris-wiki/wiki/units-kabylian_lancers) | Tier 2 Military Industrial Complex · Kabylean area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built |
 | [Karian Heavy Infantry](/Tarnholm/ris-wiki/wiki/units-karian_heavy_infantry) | Tier 2 Military Industrial Complex · Karian area of recruitment · Dependency only \| Tier 1 Colony not built |
+| [Karian Hoplites](/Tarnholm/ris-wiki/wiki/units-karian_hoplites) | Garrison Building or Tier 1 Military Industrial Complex · Karian area of recruitment · not Kaunian area of recruitment · Any Government · not Tier 2 Colony |
 | [Karian Light Infantry](/Tarnholm/ris-wiki/wiki/units-karian_light_infantry) | Garrison Building or Tier 1 Military Industrial Complex · Karian area of recruitment · Any Government \| Tier 2 Colony not built |
+| [Karian Thureophoroi](/Tarnholm/ris-wiki/wiki/units-karian_thureophoroi) | Tier 2 Military Industrial Complex · Karian area of recruitment · Any Government · not Direct Rule · not Tier 1 Colony |
 | [Kian Archers](/Tarnholm/ris-wiki/wiki/units-kian_archers) | Tier 2 Military Industrial Complex · Kian area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built |
 | [Kietaian Hillmen](/Tarnholm/ris-wiki/wiki/units-kietaian_hillmen) | Garrison Building or Tier 1 Military Industrial Complex · Cilician area of recruitment · Any Government \| Tier 2 Colony not built |
 | [Knossian Agelai](/Tarnholm/ris-wiki/wiki/units-knossian_erastai) | Garrison Building or Tier 1 Military Industrial Complex · Knossian area of recruitment · Any Government \| Tier 2 Colony not built |

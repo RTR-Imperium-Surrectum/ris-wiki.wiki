@@ -30,10 +30,9 @@ However, access to pure AOR units varies according to administrative structure: 
 
 - +75 taxable income at every settlement size _(player only)_
 - +100 taxable income at every settlement size _(AI only — does not apply to you)_
-- happiness +1 to +6, scaling with settlement size _(AI only — does not apply to you)_
 
 <details>
-<summary>Show 179 effects that apply only in the circumstances shown</summary>
+<summary>Show 178 effects that apply only in the circumstances shown</summary>
 
 - -5 taxable income — only when `hidden_resource undersiege1`
 - -5 trade income — only when `hidden_resource undersiege1`
@@ -64,80 +63,79 @@ However, access to pure AOR units varies according to administrative structure: 
 - +5 taxable income — only when `size3 and not no_other_government and not hidden_resource capital and is_player`
 - -3 trade income — only when `size3 and building_present_min_level core_building governors_palace`
 - -1 trade income — only when `size3 and not building_present_min_level core_building governors_palace`
+- +2 public order (law) — only when `size3 and not building_present_min_level core_building governors_palace`
+- -3 public order (happiness) — only when `size3 and not building_present_min_level core_building governors_palace`
 - +1 public order (law) — only when `size3 and building_present_min_level core_building governors_palace`
-- -2 public order (happiness) — only when `size3 and building_present_min_level core_building governors_palace`
-- +2 public order (law) — only when `size3 and building_present_min_level core_building governors_palace`
 - -3 public order (happiness) — only when `size3 and building_present_min_level core_building governors_palace`
 - +50 taxable income — only when `size4 and hidden_resource capital and not is_player`
 - +5 taxable income — only when `size4 and not hidden_resource capital and not is_player`
 - +50 taxable income — only when `size4 and hidden_resource capital and is_player`
 - -3 trade income — only when `size4 and building_present_min_level core_building governors_palace`
 - -1 trade income — only when `size4 and not building_present_min_level core_building governors_palace`
-- +1 public order (law) — only when `size4 and building_present_min_level core_building governors_palace`
-- -2 public order (happiness) — only when `size4 and building_present_min_level core_building governors_palace`
+- +3 public order (law) — only when `size4 and not building_present_min_level core_building governors_palace`
+- -4 public order (happiness) — only when `size4 and not building_present_min_level core_building governors_palace`
 - +2 public order (law) — only when `size4 and building_present_min_level core_building governors_palace`
-- -3 public order (happiness) — only when `size4 and building_present_min_level core_building governors_palace`
+- -4 public order (happiness) — only when `size4 and building_present_min_level core_building governors_palace`
 - +50 taxable income — only when `size5 and hidden_resource capital and not is_player`
 - -5 taxable income — only when `size5 and not hidden_resource capital and not is_player`
 - +40 taxable income — only when `size5 and hidden_resource capital and is_player`
 - -10 taxable income — only when `size5 and not no_other_government and not hidden_resource capital and is_player`
 - -3 trade income — only when `size5 and building_present_min_level core_building governors_palace`
 - -1 trade income — only when `size5 and not building_present_min_level core_building governors_palace`
-- +2 public order (law) — only when `size5 and building_present_min_level core_building governors_palace`
-- -3 public order (happiness) — only when `size5 and building_present_min_level core_building governors_palace`
+- +4 public order (law) — only when `size5 and not building_present_min_level core_building governors_palace`
+- -5 public order (happiness) — only when `size5 and not building_present_min_level core_building governors_palace`
 - +3 public order (law) — only when `size5 and building_present_min_level core_building governors_palace`
-- -4 public order (happiness) — only when `size5 and building_present_min_level core_building governors_palace`
+- -5 public order (happiness) — only when `size5 and building_present_min_level core_building governors_palace`
 - +50 taxable income — only when `size6 and hidden_resource capital and not is_player`
 - -15 taxable income — only when `size6 and not hidden_resource capital and not is_player`
 - +30 taxable income — only when `size6 and hidden_resource capital and is_player`
 - -20 taxable income — only when `size6 and not hidden_resource capital and is_player`
 - -4 trade income — only when `size6 and building_present_min_level core_building governors_palace`
 - -1 trade income — only when `size6 and not building_present_min_level core_building governors_palace`
-- +2 public order (law) — only when `size6 and building_present_min_level core_building governors_palace`
-- -3 public order (happiness) — only when `size6 and building_present_min_level core_building governors_palace`
+- +4 public order (law) — only when `size6 and not building_present_min_level core_building governors_palace`
+- -5 public order (happiness) — only when `size6 and not building_present_min_level core_building governors_palace`
 - +3 public order (law) — only when `size6 and building_present_min_level core_building governors_palace`
-- -4 public order (happiness) — only when `size6 and building_present_min_level core_building governors_palace`
+- -5 public order (happiness) — only when `size6 and building_present_min_level core_building governors_palace`
 - +50 taxable income — only when `size7 and hidden_resource capital and not is_player`
 - -25 taxable income — only when `size7 and not hidden_resource capital and not is_player`
 - +25 taxable income — only when `size7 and hidden_resource capital and is_player`
 - -30 taxable income — only when `size7 and not no_other_government and not hidden_resource capital and is_player`
 - -4 trade income — only when `size7 and building_present_min_level core_building governors_palace`
 - -1 trade income — only when `size7 and not building_present_min_level core_building governors_palace`
-- +2 public order (law) — only when `size7 and building_present_min_level core_building governors_palace`
-- -3 public order (happiness) — only when `size7 and building_present_min_level core_building governors_palace`
+- +5 public order (law) — only when `size7 and not building_present_min_level core_building governors_palace`
+- -7 public order (happiness) — only when `size7 and not building_present_min_level core_building governors_palace`
 - +4 public order (law) — only when `size7 and building_present_min_level core_building governors_palace`
-- -5 public order (happiness) — only when `size7 and building_present_min_level core_building governors_palace`
+- -7 public order (happiness) — only when `size7 and building_present_min_level core_building governors_palace`
 - +40 taxable income — only when `size8 and hidden_resource capital and not is_player`
 - -35 taxable income — only when `size8 and not hidden_resource capital and not is_player`
 - +20 taxable income — only when `size8 and hidden_resource capital and is_player`
 - -40 taxable income — only when `size8 and not no_other_government and not hidden_resource capital and is_player`
 - -5 trade income — only when `size8 and building_present_min_level core_building governors_palace`
 - -1 trade income — only when `size8 and not building_present_min_level core_building governors_palace`
-- +4 public order (law) — only when `size8 and factions { carthage, ptolemaic, seleucid, }`
-- +2 public order (law) — only when `size8 and building_present_min_level core_building governors_palace`
-- -3 public order (happiness) — only when `size8 and building_present_min_level core_building governors_palace`
-- +4 public order (law) — only when `size8 and building_present_min_level core_building governors_palace`
-- -5 public order (happiness) — only when `size8 and building_present_min_level core_building governors_palace`
+- +6 public order (law) — only when `size8 and not building_present_min_level core_building governors_palace`
+- -7 public order (happiness) — only when `size8 and not building_present_min_level core_building governors_palace`
+- +5 public order (law) — only when `size8 and building_present_min_level core_building governors_palace`
+- -7 public order (happiness) — only when `size8 and building_present_min_level core_building governors_palace`
 - +50 taxable income — only when `size9 and hidden_resource capital and not is_player`
 - -45 taxable income — only when `size9 and not hidden_resource capital and not is_player`
 - +15 taxable income — only when `size9 and hidden_resource capital and is_player`
 - -50 taxable income — only when `size9 and not no_other_government and not hidden_resource capital and is_player`
 - -5 trade income — only when `size9 and building_present_min_level core_building governors_palace`
 - -1 trade income — only when `size9 and not building_present_min_level core_building governors_palace`
-- +3 public order (law) — only when `size9 and building_present_min_level core_building governors_palace`
-- -4 public order (happiness) — only when `size9 and building_present_min_level core_building governors_palace`
-- +5 public order (law) — only when `size9 and building_present_min_level core_building governors_palace`
-- -6 public order (happiness) — only when `size9 and building_present_min_level core_building governors_palace`
+- +6 public order (law) — only when `size9 and not building_present_min_level core_building governors_palace`
+- -8 public order (happiness) — only when `size9 and not building_present_min_level core_building governors_palace`
+- +5 public order (law) — only when `size9 and not building_present_min_level core_building governors_palace`
+- -8 public order (happiness) — only when `size9 and not building_present_min_level core_building governors_palace`
 - +50 taxable income — only when `size10 and hidden_resource capital and not is_player`
 - -55 taxable income — only when `size10 and not hidden_resource capital and not is_player`
 - +20 taxable income — only when `size10 and hidden_resource capital and is_player`
 - -60 taxable income — only when `size10 and not no_other_government and not hidden_resource capital and is_player`
 - -6 trade income — only when `size10 and building_present_min_level core_building governors_palace`
 - -1 trade income — only when `size10 and not building_present_min_level core_building governors_palace`
-- +3 public order (law) — only when `size10 and building_present_min_level core_building governors_palace`
-- -4 public order (happiness) — only when `size10 and building_present_min_level core_building governors_palace`
+- +6 public order (law) — only when `size10 and not building_present_min_level core_building governors_palace`
+- -8 public order (happiness) — only when `size10 and not building_present_min_level core_building governors_palace`
 - +5 public order (law) — only when `size10 and building_present_min_level core_building governors_palace`
-- -6 public order (happiness) — only when `size10 and building_present_min_level core_building governors_palace`
+- -8 public order (happiness) — only when `size10 and building_present_min_level core_building governors_palace`
 - +5 taxable income — only when `factions { romans_julii, roman_rebels_1, roman_rebels_2, parni, carthage, aetolia, achaea, pontus, } and not is_player and size1`
 - recruits gain 1 experience — only when `factions { romans_julii, roman_rebels_1, roman_rebels_2, parni, carthage, aetolia, achaea, pontus, } and not is_player and size1`
 - extra construction points 1 — only when `factions { romans_julii, roman_rebels_1, roman_rebels_2, parni, carthage, aetolia, achaea, pontus, } and not is_player and size1`
@@ -276,10 +274,10 @@ However, access to pure AOR units varies according to administrative structure: 
 
 </details>
 
-**Recruitment** — unlocks 446 units. Which of them you can actually raise depends on your faction, your government and the region, exactly as the game files state it.
+**Recruitment** — unlocks 449 units. Which of them you can actually raise depends on your faction, your government and the region, exactly as the game files state it.
 
 <details>
-<summary>Show the 446 units</summary>
+<summary>Show the 449 units</summary>
 
 - Achaian Hoplites
 - Achaian Peltasts
@@ -301,6 +299,7 @@ However, access to pure AOR units varies according to administrative structure: 
 - Akarnanian Hoplites
 - Akarnanian Slingers
 - Akontistai
+- Alabandian Aspidophoroi
 - Alanic Horse Archers
 - Albanian Cataphracts
 - Allobrogian Infantry
@@ -501,7 +500,9 @@ However, access to pure AOR units varies according to administrative structure: 
 - Judaean Spearmen
 - Kabylian Lancers
 - Karian Heavy Infantry
+- Karian Hoplites
 - Karian Light Infantry
+- Karian Thureophoroi
 - Kian Archers
 - Kietaian Hillmen
 - Knossian Agelai

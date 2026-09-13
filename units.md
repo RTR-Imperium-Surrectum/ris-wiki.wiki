@@ -2,20 +2,20 @@
 
 [← wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-1,185 distinct units, against vanilla's 261. (The mod defines 1,731 entries; 546 of those are area-of-recruitment or horde variants of a unit already listed, merged here onto one page each.) 1,728 have a
-display name in the text files; 1,609 have a written description.
+1,189 distinct units, against vanilla's 261. (The mod defines 1,737 entries; 548 of those are area-of-recruitment or horde variants of a unit already listed, merged here onto one page each.) 1,736 have a
+display name in the text files; 1,628 have a written description.
 
-> **120 units still carry RIS's placeholder text** ("this unit needs a
+> **111 units still carry RIS's placeholder text** ("this unit needs a
 > description"). Those are shown as having no description rather than printing the
 > placeholder, since text that looks like content but is not is worse than an honest gap.
 
 ## Mercenaries
 
-**325 of these units are mercenaries** — hired from a regional pool on
+**327 of these units are mercenaries** — hired from a regional pool on
 the map, not recruited from a building. Every one of them is named
 "Mercenary …" here so a roster cannot be misread, which groups them together in the table
-below. 212 were already named that way by the mod; the
-prefix was added to the other 113.
+below. 213 were already named that way by the mod; the
+prefix was added to the other 114.
 
 <details>
 <summary>How this wiki tells a mercenary from a regional unit</summary>
@@ -30,10 +30,10 @@ so it labels 770 entries where only 320 are for hire.
 
 | Class | Units | of which mercenary |
 |---|---:|---:|
-| heavy | 377 | 59 |
+| heavy | 379 | 60 |
 | missile | 354 | 126 |
 | spearmen | 293 | 81 |
-| light | 161 | 59 |
+| light | 163 | 60 |
 
 ## Full roster
 
@@ -54,12 +54,12 @@ by rather than the number you will see on the field.
 | [Achaian Slingers](/Tarnholm/ris-wiki/wiki/units-achaian_slingers) | missile | 40 | 8 | 16 | 9 | 1,852 | 678 | 2 |
 | [Achaian Thorakitai](/Tarnholm/ris-wiki/wiki/units-achaian_thorakitai) | heavy | 40 | 14 | 43 | 12 | 1,970 | 721 | 2 |
 | [Achaian Thureophoroi (Late)](/Tarnholm/ris-wiki/wiki/units-achaian_thureophoroi) | spearmen | 40 | 11 | 42 | 12 | 1,879 | 688 |  |
-| [Achaian Xystophoroi](/Tarnholm/ris-wiki/wiki/units-achaian_xystophoroi) | heavy | 30 | 10 | 29 | 10 | 1,738 | 700 | 2 |
-| [Achaian Xystophoroi (Reformed)](/Tarnholm/ris-wiki/wiki/units-late_achaian_xystophoroi) | heavy | 30 | 12 | 32 | 13 | 2,459 | 990 | 2 |
+| [Achaian Xystophoroi](/Tarnholm/ris-wiki/wiki/units-achaian_xystophoroi) | heavy | 30 | 10 | 30 | 10 | 1,748 | 704 | 2 |
+| [Achaian Xystophoroi (Reformed)](/Tarnholm/ris-wiki/wiki/units-late_achaian_xystophoroi) | heavy | 30 | 12 | 33 | 13 | 2,472 | 995 | 2 |
 | [Aeduan Cavalry](/Tarnholm/ris-wiki/wiki/units-venetic_cavalry) | heavy | — | 11 | 45 | 14 | 2,976 | 1,198 | 2 |
 | [Aestian Clubmen](/Tarnholm/ris-wiki/wiki/units-aestian_clubmen) | spearmen | — | 5 | 31 | 7 | 1,521 | 557 | 2 |
 | [African Infantry](/Tarnholm/ris-wiki/wiki/units-african_infantry) | spearmen | 40 | 12 | 54 | 14 | 2,482 | 908 |  |
-| [Agema of the Peltasts](/Tarnholm/ris-wiki/wiki/units-agema_of_the_peltasts) | spearmen | 60 | 22 | 31 | 13 | 2,349 | 860 |  |
+| [Agema of the Peltasts](/Tarnholm/ris-wiki/wiki/units-agema_of_the_peltasts) | spearmen | 60 | 22 | 31 | 13 | 2,450 | 986 |  |
 | [Agema Phalangites](/Tarnholm/ris-wiki/wiki/units-agema_phalangites) | spearmen | 60 | 22 | 31 | 13 | 2,349 | 860 |  |
 | [Agrianian Archers](/Tarnholm/ris-wiki/wiki/units-agrianian_archers) | missile | 40 | 11 | 14 | 8 | 1,622 | 594 | 2 |
 | [Agrianian Infantry](/Tarnholm/ris-wiki/wiki/units-agrianian_infantry) | light | 40 | 13 | 25 | 10 | 1,391 | 509 | 2 |
@@ -93,7 +93,7 @@ by rather than the number you will see on the field.
 | [Ambrakiote Phalangites](/Tarnholm/ris-wiki/wiki/units-ambrakiote_phalangites) | spearmen | 60 | 20 | 27 | 11 | 1,994 | 730 | 2 |
 | [Ankonitan Archers](/Tarnholm/ris-wiki/wiki/units-ankonitan_archers) | missile | 40 | 9 | 17 | 8 | 1,444 | 529 | 2 |
 | [Ankonitan Hoplites](/Tarnholm/ris-wiki/wiki/units-ankonitan_hoplites) | spearmen | 40 | 12 | 41 | 10 | 1,637 | 599 | 2 |
-| [Antigonid General's Bodyguard](/Tarnholm/ris-wiki/wiki/units-antigonid_general) | heavy | 6 | 14 | 40 | 16 | 5,316 | 80 |  |
+| [Antigonid General's Bodyguard](/Tarnholm/ris-wiki/wiki/units-antigonid_general) | heavy | 6 | 14 | 40 | 16 | 5,546 | 92 |  |
 | [Arab Archers](/Tarnholm/ris-wiki/wiki/units-arab_archers) | missile | — | 8 | 11 | 4 | 1,148 | 420 | 2 |
 | [Arab Camel Archers](/Tarnholm/ris-wiki/wiki/units-arab_camel_archers) | missile | — | 7 | 22 | 8 | 1,531 | 616 | 2 |
 | [Arab Camel Warriors](/Tarnholm/ris-wiki/wiki/units-arab_camel_warriors) | light | — | 9 | 33 | 10 | 1,595 | 642 | 2 |
@@ -126,7 +126,7 @@ by rather than the number you will see on the field.
 | [Asian Royal Bodyguards](/Tarnholm/ris-wiki/wiki/units-asian_royal_bodyguards) | heavy | — | 15 | 45 | 15 | 5,146 | 78 |  |
 | [Asian Skirmishers](/Tarnholm/ris-wiki/wiki/units-asian_skirmishers) | missile | — | 9 | 14 | 4 | 809 | 296 | 2 |
 | [Asian Slingers](/Tarnholm/ris-wiki/wiki/units-asian_slingers) | missile | — | 5 | 11 | 5 | 916 | 335 | 2 |
-| [Aspidophoroi](/Tarnholm/ris-wiki/wiki/units-aspidophoroi) | heavy | 30 | 10 | 30 | 12 | 2,063 | 831 | 5 |
+| [Aspidophoroi](/Tarnholm/ris-wiki/wiki/units-aspidophoroi) | heavy | 30 | 10 | 30 | 12 | 2,152 | 953 | 5 |
 | [Athamanian Peltasts](/Tarnholm/ris-wiki/wiki/units-athamanian_peltasts) | missile | 40 | 12 | 29 | 8 | 1,244 | 455 | 2 |
 | [Athenian Epibatai](/Tarnholm/ris-wiki/wiki/units-athenian_epibatai) | light | 40 | 10 | 34 | 11 | 1,711 | 626 | 2 |
 | [Athenian Epilektoi](/Tarnholm/ris-wiki/wiki/units-athenian_epilektoi) | spearmen | 40 | 11 | 51 | 12 | 2,065 | 756 |  |
@@ -147,7 +147,7 @@ by rather than the number you will see on the field.
 | [Bactrian Hoplites](/Tarnholm/ris-wiki/wiki/units-baktrian_hoplites) | spearmen | 40 | 10 | 41 | 11 | 1,733 | 634 | 2 |
 | [Bactrian Thorakitai](/Tarnholm/ris-wiki/wiki/units-baktrian_thorakitai) | heavy | 40 | 14 | 40 | 12 | 1,915 | 701 |  |
 | [Bactrian Thureophoroi](/Tarnholm/ris-wiki/wiki/units-baktrian_thureophoroi) | spearmen | 40 | 13 | 37 | 11 | 1,694 | 620 | 2 |
-| [Bactrian Xystophoroi](/Tarnholm/ris-wiki/wiki/units-bactrian_xystophoroi) | heavy | 30 | 11 | 32 | 12 | 2,098 | 845 |  |
+| [Bactrian Xystophoroi](/Tarnholm/ris-wiki/wiki/units-bactrian_xystophoroi) | heavy | 30 | 11 | 33 | 12 | 2,110 | 849 |  |
 | [Ballistas](/Tarnholm/ris-wiki/wiki/units-ballistas) | missile | 12 | 6 | 16 | 10 | 1,753 | 642 |  |
 | [Bastarnian Infantry](/Tarnholm/ris-wiki/wiki/units-bastarnian_infantry) | spearmen | — | 5 | 31 | 7 | 1,521 | 557 | 3 |
 | [Bastarnian Swordsmen](/Tarnholm/ris-wiki/wiki/units-bastarnian_swordsmen) | light | — | 17 | 21 | 15 | 1,928 | 706 | 3 |
@@ -164,7 +164,7 @@ by rather than the number you will see on the field.
 | [Bithynian Promachoi](/Tarnholm/ris-wiki/wiki/units-bithynian_promachoi) | missile | 40 | 13 | 29 | 10 | 1,472 | 539 |  |
 | [Bithynian Rhomphaiophoroi](/Tarnholm/ris-wiki/wiki/units-bithynian_rhomphaiophoroi) | light | 40 | 13 | 26 | 11 | 1,655 | 606 |  |
 | [Bithynian Royal Peltasts](/Tarnholm/ris-wiki/wiki/units-bithynian_royal_peltasts) | heavy | 40 | 15 | 47 | 14 | 2,293 | 839 |  |
-| [Bithynian Thureophoroi](/Tarnholm/ris-wiki/wiki/units-bithynian_thureophoroi) | spearmen | 60 | 10 | 30 | 7 | 1,550 | 567 |  |
+| [Bithynian Thureophoroi](/Tarnholm/ris-wiki/wiki/units-bithynian_thureophoroi) | spearmen | 40 | 13 | 31 | 11 | 1,618 | 592 |  |
 | [Bithynian Thureophoroi Cavalry](/Tarnholm/ris-wiki/wiki/units-bithynian_thureophoroi_cavalry) | missile | 30 | 9 | 17 | 10 | 1,554 | 626 | 2 |
 | [Boats](/Tarnholm/ris-wiki/wiki/units-naval_boats) | light | — | 6 | 6 | 8 | 540 | 134 | 2 |
 | [Bodyguard (Angons and Swords)](/Tarnholm/ris-wiki/wiki/units-bodyguard_angon_sword) | heavy | — | 15 | 45 | 15 | 4,821 | 73 |  |
@@ -195,7 +195,7 @@ by rather than the number you will see on the field.
 | [Brittonic Spearmen](/Tarnholm/ris-wiki/wiki/units-brittonic_spearmen) | spearmen | — | 5 | 28 | 7 | 1,491 | 546 | 2 |
 | [Brittonic Swordsmen](/Tarnholm/ris-wiki/wiki/units-brittonic_swordsmen) | light | 60 | 10 | 21 | 7 | 1,533 | 561 | 2 |
 | [Byzantine Epibatai](/Tarnholm/ris-wiki/wiki/units-byzantine_epibatai) | missile | 40 | 6 | 36 | 11 | 1,952 | 714 | 2 |
-| [Caetrati Cavalry](/Tarnholm/ris-wiki/wiki/units-caetrati_cavalry) | light | 30 | 9 | 25 | 10 | 1,694 | 682 | 2 |
+| [Caetrati Cavalry](/Tarnholm/ris-wiki/wiki/units-caetrati_cavalry) | light | 32 | 9 | 25 | 10 | 1,696 | 683 | 2 |
 | [Caetrati Infantry](/Tarnholm/ris-wiki/wiki/units-caetrati_swordsmen) | light | 40 | 17 | 28 | 10 | 1,552 | 568 | 2 |
 | [Caledonian Swordsmen](/Tarnholm/ris-wiki/wiki/units-caledonian_swordsman) | light | — | 9 | 27 | 10 | 1,558 | 570 | 2 |
 | [Campanian Cavalry](/Tarnholm/ris-wiki/wiki/units-campanian_cavalry) | heavy | 30 | 10 | 27 | 11 | 2,042 | 822 | 2 |
@@ -204,7 +204,7 @@ by rather than the number you will see on the field.
 | [Campanian Hoplites](/Tarnholm/ris-wiki/wiki/units-campanian_hoplites) | spearmen | 40 | 12 | 40 | 11 | 1,588 | 581 | 2 |
 | [Campanian Javelinmen](/Tarnholm/ris-wiki/wiki/units-campanian_javelinmen) | missile | 40 | 10 | 20 | 6 | 946 | 346 | 2 |
 | [Campanian Thureophoroi](/Tarnholm/ris-wiki/wiki/units-campanian_thureophoroi) | spearmen | 40 | 13 | 36 | 11 | 1,530 | 560 | 2 |
-| [Cantabrian Cavalry](/Tarnholm/ris-wiki/wiki/units-cantabrian_cavalry) | missile | — | 9 | 16 | 8 | 1,317 | 530 | 2 |
+| [Cantabrian Cavalry](/Tarnholm/ris-wiki/wiki/units-cantabrian_cavalry) | missile | — | 9 | 16 | 8 | 1,319 | 531 | 2 |
 | [Cappadocian Archers](/Tarnholm/ris-wiki/wiki/units-cappadocian_archers) | missile | 40 | 8 | 9 | 4 | 1,142 | 418 | 2 |
 | [Cappadocian Cataphracts](/Tarnholm/ris-wiki/wiki/units-cappadocian_cataphracts) | heavy | 30 | 13 | 40 | 14 | 3,072 | 1,237 |  |
 | [Cappadocian Cavalry](/Tarnholm/ris-wiki/wiki/units-cappadocian_cavalry) | heavy | 30 | 10 | 29 | 11 | 1,904 | 767 | 2 |
@@ -240,7 +240,7 @@ by rather than the number you will see on the field.
 | [Celtic Slingers](/Tarnholm/ris-wiki/wiki/units-celtic_slingers) | missile | — | 5 | 11 | 5 | 916 | 335 | 3 |
 | [Celtic Spearmen](/Tarnholm/ris-wiki/wiki/units-bellovacian_infantry) | spearmen | — | 13 | 35 | 10 | 1,554 | 569 | 3 |
 | [Celtic Swordsmen](/Tarnholm/ris-wiki/wiki/units-scordiscian_infantry) | light | — | 13 | 30 | 10 | 1,588 | 581 | 3 |
-| [Chalkaspides](/Tarnholm/ris-wiki/wiki/units-chalkaspides) | spearmen | 60 | 20 | 26 | 11 | 1,987 | 727 |  |
+| [Chalkaspides](/Tarnholm/ris-wiki/wiki/units-chalkaspides) | spearmen | 60 | 20 | 26 | 11 | 2,074 | 835 |  |
 | [Chaonian Agema](/Tarnholm/ris-wiki/wiki/units-chaonian_agema) | spearmen | 40 | 13 | 47 | 14 | 2,225 | 814 |  |
 | [Chattian Freemen](/Tarnholm/ris-wiki/wiki/units-chattian_freemen) | light | — | 12 | 41 | 14 | 1,873 | 686 | 3 |
 | [Chaucian Fardimen](/Tarnholm/ris-wiki/wiki/units-chaucian_fardimen) | light | — | 15 | 32 | 11 | 1,628 | 596 | 3 |
@@ -297,7 +297,7 @@ by rather than the number you will see on the field.
 | [Elian Ephebes](/Tarnholm/ris-wiki/wiki/units-elian_ephebes) | spearmen | 60 | 10 | 27 | 7 | 1,526 | 559 |  |
 | [Elian Hoplites](/Tarnholm/ris-wiki/wiki/units-elian_hoplites) | spearmen | 40 | 11 | 49 | 12 | 2,007 | 735 | 2 |
 | [Emporionite Hoplites](/Tarnholm/ris-wiki/wiki/units-emporionite_hoplites) | spearmen | 40 | 9 | 41 | 10 | 1,607 | 588 | 2 |
-| [Ephebes](/Tarnholm/ris-wiki/wiki/units-ephebes) | missile | 40 | 8 | 23 | 6 | 1,299 | 475 |  |
+| [Ephebes](/Tarnholm/ris-wiki/wiki/units-ephebes) | missile | 40 | 8 | 23 | 6 | 1,355 | 546 |  |
 | [Epirote General's Bodyguard](/Tarnholm/ris-wiki/wiki/units-epirote_general) | heavy | 6 | 14 | 40 | 15 | 5,135 | 78 |  |
 | [Epirote Pezhetairoi](/Tarnholm/ris-wiki/wiki/units-epirote_pezhetairoi) | spearmen | 60 | 22 | 31 | 13 | 2,349 | 860 |  |
 | [Epirote Phalangites](/Tarnholm/ris-wiki/wiki/units-epirote_phalangites) | spearmen | 60 | 19 | 24 | 10 | 1,827 | 669 |  |
@@ -374,7 +374,7 @@ by rather than the number you will see on the field.
 | [Herakleiote Epibatai](/Tarnholm/ris-wiki/wiki/units-herakleiote_epibatai) | missile | 40 | 9 | 39 | 12 | 2,101 | 769 | 2 |
 | [Herakleiote Hoplites](/Tarnholm/ris-wiki/wiki/units-herakleiote_hoplites) | spearmen | 40 | 9 | 41 | 10 | 1,607 | 588 | 2 |
 | [Herakleiote Horophylakes](/Tarnholm/ris-wiki/wiki/units-herakleiote_horophylakes) | missile | 40 | 12 | 31 | 8 | 1,227 | 449 | 2 |
-| [Hetairoi](/Tarnholm/ris-wiki/wiki/units-hetairoi) | heavy | 30 | 14 | 36 | 15 | 3,030 | 1,220 |  |
+| [Hetairoi](/Tarnholm/ris-wiki/wiki/units-hetairoi) | heavy | 30 | 14 | 36 | 15 | 3,161 | 1,400 |  |
 | [Histri Axe Cavalry](/Tarnholm/ris-wiki/wiki/units-histri_axe_cavalry) | light | 30 | 9 | 18 | 9 | 1,488 | 599 | 2 |
 | [Histri Swordsmen](/Tarnholm/ris-wiki/wiki/units-histri_swordsmen) | light | 40 | 14 | 34 | 12 | 1,829 | 669 | 2 |
 | [Hypaspists](/Tarnholm/ris-wiki/wiki/units-hypaspists) | spearmen | 40 | 13 | 47 | 14 | 2,223 | 814 |  |
@@ -389,11 +389,11 @@ by rather than the number you will see on the field.
 | [Iapodian Elite Spearmen](/Tarnholm/ris-wiki/wiki/units-iapodian_elite_spearmen) | spearmen | 40 | 12 | 48 | 14 | 2,174 | 796 | 2 |
 | [Iapodian Swordsmen](/Tarnholm/ris-wiki/wiki/units-iapodian_swordsmen) | light | 40 | 14 | 38 | 12 | 1,854 | 679 | 2 |
 | [Iberian Elite Infantry](/Tarnholm/ris-wiki/wiki/units-gallaecian_elite_infantry) | heavy | 40 | 19 | 45 | 14 | 2,374 | 869 |  |
-| [Iberian General's Bodyguard](/Tarnholm/ris-wiki/wiki/units-celtiberian_noble_bodyguards) | heavy | — | 13 | 43 | 15 | 4,840 | 73 |  |
+| [Iberian General's Bodyguard](/Tarnholm/ris-wiki/wiki/units-celtiberian_noble_bodyguards) | heavy | — | 13 | 43 | 15 | 4,544 | 69 |  |
 | [Iberian Heavy Infantry](/Tarnholm/ris-wiki/wiki/units-iberian_chosen_infantry) | heavy | 40 | 19 | 40 | 13 | 2,096 | 767 | 2 |
 | [Iberian Heavy Spearmen](/Tarnholm/ris-wiki/wiki/units-celtiberian_spearmen) | spearmen | 40 | 13 | 50 | 13 | 2,261 | 828 |  |
 | [Iberian Noble Cavalry](/Tarnholm/ris-wiki/wiki/units-iberian_noble_cavalry) | missile | — | 11 | 30 | 14 | 2,881 | 1,160 | 2 |
-| [Iberian Skirmishers](/Tarnholm/ris-wiki/wiki/units-iberian_skirmishers) | missile | 40 | 12 | 23 | 8 | 1,192 | 436 | 2 |
+| [Iberian Skirmishers](/Tarnholm/ris-wiki/wiki/units-iberian_skirmishers) | missile | 40 | 10 | 19 | 6 | 1,035 | 379 | 2 |
 | [Iberian Slingers](/Tarnholm/ris-wiki/wiki/units-iberian_slingers) | missile | — | 6 | 14 | 7 | 1,291 | 473 | 2 |
 | [Iberian Spearmen](/Tarnholm/ris-wiki/wiki/units-lusitanian_spearmen) | spearmen | 60 | 5 | 26 | 7 | 1,479 | 541 |  |
 | [Iberian Tribesmen](/Tarnholm/ris-wiki/wiki/units-caetrati) | spearmen | 60 | 7 | 24 | 7 | 1,504 | 550 | 2 |
@@ -452,7 +452,7 @@ by rather than the number you will see on the field.
 | [Karian Light Infantry](/Tarnholm/ris-wiki/wiki/units-karian_light_infantry) | light | 40 | 10 | 26 | 11 | 1,616 | 591 | 2 |
 | [Karian Thureophoroi](/Tarnholm/ris-wiki/wiki/units-karian_thureophoroi) | light | 40 | 13 | 30 | 11 | 1,644 | 602 | 2 |
 | [Kasai Cataphracts](/Tarnholm/ris-wiki/wiki/units-kasai_cataphracts) | heavy | 30 | 13 | 32 | 13 | 2,341 | 942 |  |
-| [Kestros Slingers](/Tarnholm/ris-wiki/wiki/units-kestros_slingers) | missile | 40 | 14 | 14 | 9 | 1,482 | 542 |  |
+| [Kestros Slingers](/Tarnholm/ris-wiki/wiki/units-kestros_slingers) | missile | 40 | 14 | 14 | 9 | 1,546 | 622 |  |
 | [Kian Archers](/Tarnholm/ris-wiki/wiki/units-kian_archers) | missile | 40 | 10 | 20 | 8 | 1,550 | 567 | 2 |
 | [Kietaian Hillmen](/Tarnholm/ris-wiki/wiki/units-kietaian_hillmen) | missile | 40 | 6 | 14 | 7 | 1,287 | 471 | 2 |
 | [Knossian Agelai](/Tarnholm/ris-wiki/wiki/units-knossian_erastai) | missile | 40 | 9 | 25 | 6 | 1,379 | 505 | 2 |
@@ -503,8 +503,8 @@ by rather than the number you will see on the field.
 | [Legio V Alaudae 1st Cohort](/Tarnholm/ris-wiki/wiki/units-legio_v_alaudae_early_first) | heavy | 60 | 14 | 41 | 14 | 2,594 | 949 |  |
 | [Legio VI Ferrata](/Tarnholm/ris-wiki/wiki/units-legio_vi_ferrata_early) | heavy | 40 | 14 | 40 | 13 | 1,621 | 593 |  |
 | [Legio VI Ferrata 1st Cohort](/Tarnholm/ris-wiki/wiki/units-legio_vi_ferrata_early_first) | heavy | 60 | 14 | 41 | 14 | 2,594 | 949 |  |
-| [legio vii paterna macedonica early](/Tarnholm/ris-wiki/wiki/units-legio_vii_paterna_macedonica_early) | heavy | 40 | 14 | 40 | 13 | 1,621 | 593 |  |
-| [legio vii paterna macedonica early first](/Tarnholm/ris-wiki/wiki/units-legio_vii_paterna_macedonica_early_first) | heavy | 60 | 14 | 41 | 14 | 2,594 | 949 |  |
+| [Legio VII Paterna Macedonica](/Tarnholm/ris-wiki/wiki/units-legio_vii_paterna_macedonica_early) | heavy | 40 | 14 | 40 | 13 | 1,621 | 593 |  |
+| [Legio VII Paterna Macedonica 1st Cohort](/Tarnholm/ris-wiki/wiki/units-legio_vii_paterna_macedonica_early_first) | heavy | 60 | 14 | 41 | 14 | 2,594 | 949 |  |
 | [Legio VIII Gallica](/Tarnholm/ris-wiki/wiki/units-legio_viii_gallica_early) | heavy | 40 | 14 | 42 | 13 | 1,665 | 609 |  |
 | [Legio VIII Gallica 1st Cohort](/Tarnholm/ris-wiki/wiki/units-legio_viii_gallica_early_first) | heavy | 60 | 14 | 44 | 14 | 2,690 | 985 |  |
 | [Legio VIIII Hispaniensis](/Tarnholm/ris-wiki/wiki/units-legio_viiii_hispaniensis_early) | heavy | 40 | 14 | 42 | 13 | 1,665 | 609 |  |
@@ -515,7 +515,7 @@ by rather than the number you will see on the field.
 | [Legio XIII Gemina 1st Cohort](/Tarnholm/ris-wiki/wiki/units-legio_xiii_gemina_early_first) | heavy | 60 | 14 | 44 | 14 | 2,690 | 985 |  |
 | [Legionary Cohort](/Tarnholm/ris-wiki/wiki/units-legionary_cohort) | heavy | 40 | 14 | 42 | 13 | 1,665 | 609 |  |
 | [legionary cohort legacy](/Tarnholm/ris-wiki/wiki/units-legionary_cohort_legacy) | heavy | — | 18 | 44 | 13 | 1,691 | 619 |  |
-| [Leukaspides](/Tarnholm/ris-wiki/wiki/units-leukaspides) | spearmen | 60 | 19 | 24 | 10 | 1,827 | 669 |  |
+| [Leukaspides](/Tarnholm/ris-wiki/wiki/units-leukaspides) | spearmen | 60 | 19 | 24 | 10 | 1,906 | 767 |  |
 | [Leves](/Tarnholm/ris-wiki/wiki/units-roman_leves) | missile | 40 | 9 | 18 | 4 | 634 | 232 | 2 |
 | [Leves Armaturae](/Tarnholm/ris-wiki/wiki/units-roman_leves_armaturae) | missile | 40 | 10 | 24 | 8 | 882 | 323 |  |
 | [Liburnian Marines](/Tarnholm/ris-wiki/wiki/units-liburnian_marines) | light | 40 | 11 | 32 | 12 | 1,779 | 651 | 2 |
@@ -604,7 +604,7 @@ by rather than the number you will see on the field.
 | [Mercenary Bactrian Hoplites](/Tarnholm/ris-wiki/wiki/units-merc_baktrian_hoplites) | spearmen | 40 | 10 | 41 | 11 | 2,600 | 634 |  |
 | [Mercenary Bactrian Thorakitai](/Tarnholm/ris-wiki/wiki/units-merc_baktrian_thorakitai) | heavy | 40 | 14 | 40 | 12 | 2,872 | 701 |  |
 | [Mercenary Bactrian Thureophoroi](/Tarnholm/ris-wiki/wiki/units-merc_baktrian_thureophoroi) | spearmen | 40 | 13 | 37 | 11 | 2,541 | 620 |  |
-| [Mercenary Bactrian Xystophoroi](/Tarnholm/ris-wiki/wiki/units-merc_bactrian_xystophoroi) | heavy | 30 | 11 | 32 | 12 | 3,147 | 845 |  |
+| [Mercenary Bactrian Xystophoroi](/Tarnholm/ris-wiki/wiki/units-merc_bactrian_xystophoroi) | heavy | 30 | 11 | 33 | 12 | 3,165 | 849 |  |
 | [Mercenary Balearic Slingers](/Tarnholm/ris-wiki/wiki/units-balearic_slingers) | missile | — | 7 | 16 | 9 | 1,796 | 657 |  |
 | [Mercenary Balearic Slingers](/Tarnholm/ris-wiki/wiki/units-merc_balearic_slingers) | missile | — | 7 | 16 | 9 | 2,694 | 657 |  |
 | [Mercenary Bastarnian Infantry](/Tarnholm/ris-wiki/wiki/units-merc_bastarnian_infantry) | spearmen | — | 5 | 31 | 7 | 2,282 | 557 |  |
@@ -614,7 +614,7 @@ by rather than the number you will see on the field.
 | [Mercenary Bithynian Hippakontistai](/Tarnholm/ris-wiki/wiki/units-merc_bithynian_hippakontistai) | missile | 30 | 9 | 18 | 8 | 2,020 | 542 |  |
 | [Mercenary Bithynian Hoplites](/Tarnholm/ris-wiki/wiki/units-merc_bithynian_hoplites) | spearmen | 40 | 10 | 43 | 11 | 2,626 | 641 |  |
 | [Mercenary Bithynian Rhomphaiophoroi](/Tarnholm/ris-wiki/wiki/units-merc_bithynian_rhomphaiophoroi) | light | 40 | 13 | 26 | 11 | 2,482 | 606 |  |
-| [Mercenary Bithynian Thureophoroi](/Tarnholm/ris-wiki/wiki/units-merc_bithynian_thureophoroi) | spearmen | 60 | 10 | 30 | 7 | 2,325 | 567 |  |
+| [Mercenary Bithynian Thureophoroi](/Tarnholm/ris-wiki/wiki/units-merc_bithynian_thureophoroi) | spearmen | 40 | 13 | 31 | 11 | 2,427 | 592 |  |
 | [Mercenary Bithynian Thureophoroi Cavalry](/Tarnholm/ris-wiki/wiki/units-merc_bithynian_thureophoroi_cavalry) | missile | 30 | 9 | 17 | 10 | 2,331 | 626 |  |
 | [Mercenary Boiotian Hoplites](/Tarnholm/ris-wiki/wiki/units-merc_boiotian_hoplites) | spearmen | 40 | 10 | 45 | 11 | 2,704 | 660 |  |
 | [Mercenary Boiotian Thureophoroi](/Tarnholm/ris-wiki/wiki/units-merc_boiotian_thureophoroi) | spearmen | 40 | 11 | 42 | 11 | 2,620 | 639 |  |
@@ -625,13 +625,13 @@ by rather than the number you will see on the field.
 | [Mercenary Brittonic Skirmishers](/Tarnholm/ris-wiki/wiki/units-merc_brittonic_skirmishers) | missile | — | 10 | 20 | 6 | 1,556 | 380 |  |
 | [Mercenary Brittonic Spearmen](/Tarnholm/ris-wiki/wiki/units-merc_brittonic_spearmen) | spearmen | — | 5 | 28 | 7 | 2,236 | 546 |  |
 | [Mercenary Brittonic Swordsmen](/Tarnholm/ris-wiki/wiki/units-merc_brittonic_swordsmen) | light | 60 | 10 | 21 | 7 | 2,300 | 561 |  |
-| [Mercenary Caetrati Cavalry](/Tarnholm/ris-wiki/wiki/units-merc_caetrati_cavalry) | light | 30 | 9 | 25 | 10 | 2,541 | 682 |  |
+| [Mercenary Caetrati Cavalry](/Tarnholm/ris-wiki/wiki/units-merc_caetrati_cavalry) | light | 32 | 9 | 25 | 10 | 2,544 | 683 |  |
 | [Mercenary Caetrati Infantry](/Tarnholm/ris-wiki/wiki/units-merc_caetrati_swordsmen) | light | 40 | 17 | 28 | 10 | 2,328 | 568 |  |
 | [Mercenary Caledonian Swordsmen](/Tarnholm/ris-wiki/wiki/units-merc_caledonian_swordsman) | light | — | 9 | 27 | 10 | 2,337 | 570 |  |
 | [Mercenary Campanian Cavalry](/Tarnholm/ris-wiki/wiki/units-merc_campanian_cavalry) | heavy | 30 | 10 | 27 | 11 | 3,063 | 822 |  |
 | [Mercenary Campanian Hoplites](/Tarnholm/ris-wiki/wiki/units-merc_campanian_hoplites) | spearmen | 40 | 12 | 40 | 11 | 2,382 | 581 |  |
 | [Mercenary Campanian Thureophoroi](/Tarnholm/ris-wiki/wiki/units-merc_campanian_thureophoroi) | spearmen | 40 | 13 | 36 | 11 | 2,295 | 560 |  |
-| [Mercenary Cantabrian Cavalry](/Tarnholm/ris-wiki/wiki/units-merc_cantabrian_cavalry) | missile | — | 9 | 16 | 8 | 1,976 | 530 |  |
+| [Mercenary Cantabrian Cavalry](/Tarnholm/ris-wiki/wiki/units-merc_cantabrian_cavalry) | missile | — | 9 | 16 | 8 | 1,978 | 531 |  |
 | [Mercenary Cappadocian Archers](/Tarnholm/ris-wiki/wiki/units-merc_cappadocian_archers) | missile | 40 | 8 | 9 | 4 | 1,713 | 418 |  |
 | [Mercenary Cappadocian Cavalry](/Tarnholm/ris-wiki/wiki/units-merc_cappadocian_cavalry) | heavy | 30 | 10 | 29 | 11 | 2,856 | 767 |  |
 | [Mercenary Cappadocian Javelinmen](/Tarnholm/ris-wiki/wiki/units-merc_cappadocian_javelinmen) | missile | 40 | 9 | 18 | 4 | 1,224 | 299 |  |
@@ -706,7 +706,7 @@ by rather than the number you will see on the field.
 | [Mercenary Iapodian Swordsmen](/Tarnholm/ris-wiki/wiki/units-merc_iapodian_swordsmen) | light | 40 | 14 | 38 | 12 | 2,781 | 679 |  |
 | [Mercenary Iberian Falarica Infantry](/Tarnholm/ris-wiki/wiki/units-merc_falarica_infantry) | light | 40 | 19 | 28 | 10 | 2,655 | 648 |  |
 | [Mercenary Iberian Noble Cavalry](/Tarnholm/ris-wiki/wiki/units-merc_iberian_noble_cavalry) | missile | — | 11 | 30 | 14 | 4,322 | 1,160 |  |
-| [Mercenary Iberian Skirmishers](/Tarnholm/ris-wiki/wiki/units-merc_iberian_skirmishers) | missile | 40 | 12 | 23 | 8 | 1,788 | 436 |  |
+| [Mercenary Iberian Skirmishers](/Tarnholm/ris-wiki/wiki/units-merc_iberian_skirmishers) | missile | 40 | 10 | 19 | 6 | 1,552 | 379 |  |
 | [Mercenary Illyrian Cavalry](/Tarnholm/ris-wiki/wiki/units-merc_illyrian_cavalry) | missile | 30 | 9 | 16 | 7 | 1,936 | 520 |  |
 | [Mercenary Illyrian Epilektoi](/Tarnholm/ris-wiki/wiki/units-merc_illyrian_spearmen) | heavy | 40 | 15 | 47 | 14 | 3,440 | 839 |  |
 | [Mercenary Illyrian Thureophoroi Cavalry](/Tarnholm/ris-wiki/wiki/units-merc_illyrian_thureophoroi_cavalry) | missile | 30 | 9 | 20 | 9 | 2,234 | 599 |  |
@@ -815,7 +815,9 @@ by rather than the number you will see on the field.
 | [Mercenary Phrygian Javelinmen](/Tarnholm/ris-wiki/wiki/units-merc_phrygian_javelinmen) | missile | 40 | 9 | 18 | 4 | 1,224 | 299 |  |
 | [Mercenary Phrygian Slingers](/Tarnholm/ris-wiki/wiki/units-merc_phrygian_slingers) | missile | 40 | 5 | 11 | 5 | 1,376 | 336 |  |
 | [Mercenary Phrygian Spearmen](/Tarnholm/ris-wiki/wiki/units-merc_phrygian_spearmen) | spearmen | 60 | 5 | 26 | 7 | 2,223 | 542 |  |
-| [Mercenary Pisidian Javelinmen](/Tarnholm/ris-wiki/wiki/units-merc_pisidian_javelinmen) | missile | 40 | 10 | 16 | 6 | 1,539 | 376 |  |
+| [Mercenary Pisidian Brigands](/Tarnholm/ris-wiki/wiki/units-merc_pisidian_brigands) | light | 60 | 7 | 20 | 7 | 2,256 | 550 |  |
+| [Mercenary Pisidian Cavalry](/Tarnholm/ris-wiki/wiki/units-merc_pisidian_cavalry) | heavy | 30 | 10 | 33 | 11 | 2,916 | 783 |  |
+| [Mercenary Pisidian Javelinmen](/Tarnholm/ris-wiki/wiki/units-merc_pisidian_javelinmen) | missile | 40 | 10 | 16 | 6 | 1,566 | 382 |  |
 | [Mercenary Pisidian Slingers](/Tarnholm/ris-wiki/wiki/units-merc_pisidian_slingers) | missile | 40 | 6 | 11 | 7 | 1,904 | 464 |  |
 | [Mercenary Pisidian Spearmen](/Tarnholm/ris-wiki/wiki/units-merc_pisidian_spearmen) | spearmen | 60 | 7 | 29 | 7 | 2,301 | 561 |  |
 | [Mercenary Pisidian Thureophoroi](/Tarnholm/ris-wiki/wiki/units-merc_pisidian_thureophoroi) | light | 40 | 13 | 27 | 11 | 2,398 | 585 |  |
@@ -834,7 +836,7 @@ by rather than the number you will see on the field.
 | [Mercenary Sardinian Archers](/Tarnholm/ris-wiki/wiki/units-merc_sardinian_archers) | missile | — | 8 | 34 | 9 | 2,180 | 532 |  |
 | [Mercenary Sarmatian Horse Archers](/Tarnholm/ris-wiki/wiki/units-merc_sarmatian_horse_archers) | missile | — | 10 | 16 | 9 | 2,620 | 703 |  |
 | [Mercenary Sarmatian Noble Cavalry](/Tarnholm/ris-wiki/wiki/units-merc_scythian_noble_archers) | missile | — | 12 | 25 | 13 | 3,964 | 1,064 |  |
-| [Mercenary Scutarii Cavalry](/Tarnholm/ris-wiki/wiki/units-merc_iberian_heavy_cavalry) | heavy | 30 | 10 | 29 | 12 | 3,374 | 905 |  |
+| [Mercenary Scutarii Cavalry](/Tarnholm/ris-wiki/wiki/units-merc_iberian_heavy_cavalry) | heavy | 32 | 10 | 29 | 12 | 3,378 | 907 |  |
 | [Mercenary Scutarii Spearmen](/Tarnholm/ris-wiki/wiki/units-merc_iberian_heavy_swordsmen) | spearmen | 40 | 18 | 33 | 11 | 2,504 | 611 |  |
 | [Mercenary Scythian Archers](/Tarnholm/ris-wiki/wiki/units-merc_scythian_archers) | missile | — | 11 | 15 | 8 | 2,448 | 597 |  |
 | [Mercenary Scythian Cataphracts](/Tarnholm/ris-wiki/wiki/units-merc_scythian_heavy_cavalry) | heavy | — | 14 | 36 | 15 | 4,557 | 1,223 |  |
@@ -890,7 +892,7 @@ by rather than the number you will see on the field.
 | [Mercenary Umbrian Heavy Spearmen](/Tarnholm/ris-wiki/wiki/units-merc_umbrian_heavy_spearmen) | spearmen | 40 | 13 | 35 | 11 | 2,295 | 560 |  |
 | [Mercenary Umbrian Swordsmen](/Tarnholm/ris-wiki/wiki/units-merc_umbrian_swordsmen) | light | 40 | 10 | 27 | 11 | 2,211 | 539 |  |
 | [Mercenary Vestini Axemen](/Tarnholm/ris-wiki/wiki/units-merc_vestini_axemen) | light | 40 | 14 | 32 | 12 | 2,469 | 602 |  |
-| [Mercenary Xystophoroi](/Tarnholm/ris-wiki/wiki/units-merc_xystophoroi) | heavy | 30 | 11 | 31 | 12 | 3,098 | 831 |  |
+| [Mercenary Xystophoroi](/Tarnholm/ris-wiki/wiki/units-merc_xystophoroi) | heavy | 30 | 11 | 32 | 12 | 3,114 | 836 |  |
 | [Mercenary Yuezhi Cataphracts](/Tarnholm/ris-wiki/wiki/units-merc_kushan_cataphracts) | missile | — | 12 | 35 | 14 | 6,022 | 1,616 |  |
 | [Mesembrian Hoplites](/Tarnholm/ris-wiki/wiki/units-mesembrian_hoplites) | spearmen | 40 | 12 | 53 | 13 | 2,216 | 811 | 2 |
 | [Messapian General's Bodyguard](/Tarnholm/ris-wiki/wiki/units-messapian_general) | heavy | 6 | 12 | 37 | 15 | 4,780 | 72 |  |
@@ -981,7 +983,7 @@ by rather than the number you will see on the field.
 | [Pergamene Hoplites](/Tarnholm/ris-wiki/wiki/units-pergamene_hoplites) | spearmen | 40 | 10 | 46 | 11 | 1,831 | 670 | 2 |
 | [Pergamene Katoikoi Phalangites](/Tarnholm/ris-wiki/wiki/units-pergamene_katoikoi_phalangites) | spearmen | 60 | 19 | 24 | 10 | 1,827 | 669 |  |
 | [Pergamene Thorakitai](/Tarnholm/ris-wiki/wiki/units-pergamene_thorakitai_hoplite_epikletoi) | heavy | 40 | 14 | 43 | 12 | 1,970 | 721 |  |
-| [Pergamene Xystophoroi](/Tarnholm/ris-wiki/wiki/units-pergamene_xystophoroi) | heavy | 30 | 11 | 31 | 12 | 2,079 | 837 |  |
+| [Pergamene Xystophoroi](/Tarnholm/ris-wiki/wiki/units-pergamene_xystophoroi) | heavy | 30 | 11 | 32 | 12 | 2,090 | 841 |  |
 | [Perioikoi Hoplites](/Tarnholm/ris-wiki/wiki/units-perioikoi_hoplites) | spearmen | 40 | 10 | 44 | 11 | 1,775 | 650 |  |
 | [Perioikoi Phalangites](/Tarnholm/ris-wiki/wiki/units-perioikoi_phalangites) | spearmen | 60 | 20 | 27 | 11 | 1,994 | 730 |  |
 | [Perrhaibian Cavalry](/Tarnholm/ris-wiki/wiki/units-perrhaibian_cavalry) | missile | 30 | 9 | 18 | 10 | 1,569 | 632 | 2 |
@@ -1002,7 +1004,9 @@ by rather than the number you will see on the field.
 | [Picentine Skirmishers](/Tarnholm/ris-wiki/wiki/units-picentine_skirmishers) | missile | 40 | 9 | 11 | 4 | 731 | 268 | 2 |
 | [Picentine Swordsmen](/Tarnholm/ris-wiki/wiki/units-picentine_swordsmen) | light | 40 | 10 | 27 | 11 | 1,474 | 539 | 2 |
 | [Pirate Ships](/Tarnholm/ris-wiki/wiki/units-naval_pirates) | light | — | 7 | 7 | 8 | 864 | 215 |  |
-| [Pisidian Javelinmen](/Tarnholm/ris-wiki/wiki/units-pisidian_javelinmen) | missile | 40 | 10 | 16 | 6 | 1,026 | 376 | 2 |
+| [Pisidian Brigands](/Tarnholm/ris-wiki/wiki/units-pisidian_brigands) | light | 60 | 7 | 20 | 7 | 1,504 | 550 | 2 |
+| [Pisidian Cavalry](/Tarnholm/ris-wiki/wiki/units-pisidian_cavalry) | heavy | 30 | 10 | 33 | 11 | 1,944 | 783 | 2 |
+| [Pisidian Javelinmen](/Tarnholm/ris-wiki/wiki/units-pisidian_javelinmen) | missile | 40 | 10 | 16 | 6 | 1,044 | 382 | 2 |
 | [Pisidian Slingers](/Tarnholm/ris-wiki/wiki/units-pisidian_slingers) | missile | 40 | 6 | 11 | 7 | 1,269 | 464 | 2 |
 | [Pisidian Spearmen](/Tarnholm/ris-wiki/wiki/units-pisidian_spearmen) | spearmen | 60 | 7 | 29 | 7 | 1,534 | 561 | 2 |
 | [Pisidian Thureophoroi](/Tarnholm/ris-wiki/wiki/units-pisidian_thureophoroi) | light | 40 | 13 | 27 | 11 | 1,599 | 585 | 2 |
@@ -1032,7 +1036,7 @@ by rather than the number you will see on the field.
 | [Ptolemaic Machairophoroi](/Tarnholm/ris-wiki/wiki/units-machairaphoroi) | heavy | 60 | 6 | 33 | 7 | 1,542 | 564 | 2 |
 | [Ptolemaic Peltophoroi](/Tarnholm/ris-wiki/wiki/units-ptolemaic_peltasts) | spearmen | 60 | 15 | 35 | 13 | 2,201 | 806 |  |
 | [Ptolemaic Thorakitai](/Tarnholm/ris-wiki/wiki/units-ptolemaic_thorakitai) | heavy | 40 | 14 | 41 | 12 | 1,937 | 709 |  |
-| [Ptolemaic Xystophoroi](/Tarnholm/ris-wiki/wiki/units-ptolemaic_xystophoroi_katoikoi) | heavy | 30 | 11 | 31 | 12 | 2,079 | 837 |  |
+| [Ptolemaic Xystophoroi](/Tarnholm/ris-wiki/wiki/units-ptolemaic_xystophoroi_katoikoi) | heavy | 30 | 11 | 32 | 12 | 2,090 | 841 |  |
 | [Quinquiremes](/Tarnholm/ris-wiki/wiki/units-naval_quinquireme) | heavy | — | 10 | 10 | 8 | 972 | 242 | 2 |
 | [Rebel Legionary](/Tarnholm/ris-wiki/wiki/units-deserter_rebel) | heavy | — | 18 | 44 | 13 | 1,691 | 619 |  |
 | [Rhodian Epibatai](/Tarnholm/ris-wiki/wiki/units-rhodian_epibates) | light | 40 | 11 | 37 | 12 | 1,874 | 686 | 2 |
@@ -1044,8 +1048,8 @@ by rather than the number you will see on the field.
 | [Roman Late Republican General's Bodyguard](/Tarnholm/ris-wiki/wiki/units-roman_late_republican_general) | heavy | 6 | 12 | 36 | 15 | 5,424 | 82 |  |
 | [Roman Praetorian Cavalry](/Tarnholm/ris-wiki/wiki/units-roman_praetorian_cavalry) | heavy | — | 12 | 43 | 14 | 3,626 | 1,460 |  |
 | [Rorarii](/Tarnholm/ris-wiki/wiki/units-roman_rorarii) | missile | 40 | 10 | 21 | 6 | 804 | 294 | 2 |
-| [Royal Peltasts (Assault Infantry)](/Tarnholm/ris-wiki/wiki/units-royal_peltasts_assault) | heavy | 40 | 15 | 46 | 15 | 2,408 | 881 |  |
-| [Royal Peltasts (Spearmen)](/Tarnholm/ris-wiki/wiki/units-royal_peltasts_spearmen) | spearmen | 40 | 14 | 51 | 15 | 2,450 | 897 |  |
+| [Royal Peltasts (Assault Infantry)](/Tarnholm/ris-wiki/wiki/units-royal_peltasts_assault) | heavy | 40 | 15 | 46 | 15 | 2,512 | 1,011 |  |
+| [Royal Peltasts (Spearmen)](/Tarnholm/ris-wiki/wiki/units-royal_peltasts_spearmen) | spearmen | 40 | 14 | 51 | 15 | 2,557 | 1,029 |  |
 | [Sabaean Cavalry](/Tarnholm/ris-wiki/wiki/units-sabaean_cavalry) | heavy | — | 8 | 33 | 10 | 1,586 | 639 |  |
 | [Sabaean General's Bodyguard](/Tarnholm/ris-wiki/wiki/units-sabaean_general) | heavy | — | 14 | 32 | 15 | 3,884 | 59 |  |
 | [Sabaean Infantry](/Tarnholm/ris-wiki/wiki/units-sabaean_infantry) | light | — | 9 | 32 | 12 | 1,770 | 648 |  |
@@ -1075,7 +1079,7 @@ by rather than the number you will see on the field.
 | [Scordisci Skirmishers](/Tarnholm/ris-wiki/wiki/units-venetic_skirmishers) | missile | — | 10 | 20 | 6 | 1,037 | 380 | 2 |
 | [Scordisci Swordsmen](/Tarnholm/ris-wiki/wiki/units-dian_swordsmen) | heavy | — | 13 | 35 | 10 | 1,635 | 598 | 2 |
 | [Scordiscian Noble Cavalry](/Tarnholm/ris-wiki/wiki/units-scordiscian_noble_cavalry) | light | — | 10 | 31 | 11 | 1,878 | 756 | 2 |
-| [Scutarii Cavalry](/Tarnholm/ris-wiki/wiki/units-iberian_heavy_cavalry) | heavy | 30 | 10 | 29 | 12 | 2,249 | 905 | 2 |
+| [Scutarii Cavalry](/Tarnholm/ris-wiki/wiki/units-iberian_heavy_cavalry) | heavy | 32 | 10 | 29 | 12 | 2,252 | 907 | 2 |
 | [Scutarii Spearmen](/Tarnholm/ris-wiki/wiki/units-iberian_heavy_swordsmen) | spearmen | 40 | 18 | 33 | 11 | 1,669 | 611 | 2 |
 | [Scythian Archers](/Tarnholm/ris-wiki/wiki/units-scythian_archers) | missile | — | 11 | 15 | 8 | 1,632 | 597 | 3 |
 | [Scythian Cataphracts](/Tarnholm/ris-wiki/wiki/units-scythian_heavy_cavalry) | heavy | — | 14 | 36 | 15 | 3,038 | 1,223 | 3 |
@@ -1098,7 +1102,7 @@ by rather than the number you will see on the field.
 | [Seleucid Indian War Elephants (Heavy)](/Tarnholm/ris-wiki/wiki/units-seleucid_armoured_elephants) | heavy | 24 | 6 | 10 | 13 | 5,632 | 2,061 |  |
 | [Seleucid Scythed Chariots](/Tarnholm/ris-wiki/wiki/units-seleucid_scythed_chariot) | heavy | 18 | 8 | 35 | 16 | 5,118 | 1,873 |  |
 | [Seleucid Thorakitai](/Tarnholm/ris-wiki/wiki/units-seleucid_thorakitai) | heavy | 40 | 14 | 43 | 12 | 1,970 | 721 |  |
-| [Seleucid Xystophoroi](/Tarnholm/ris-wiki/wiki/units-seleucid_xystophoroi) | heavy | 30 | 11 | 31 | 12 | 2,079 | 837 |  |
+| [Seleucid Xystophoroi](/Tarnholm/ris-wiki/wiki/units-seleucid_xystophoroi) | heavy | 30 | 11 | 32 | 12 | 2,090 | 841 |  |
 | [Selgian Slingers](/Tarnholm/ris-wiki/wiki/units-selgian_slingers) | missile | 40 | 8 | 13 | 9 | 1,844 | 675 | 2 |
 | [Sicel Peltophoroi](/Tarnholm/ris-wiki/wiki/units-sicel_peltophoroi) | missile | 40 | 10 | 16 | 6 | 936 | 343 | 2 |
 | [Sicel Thureophoroi](/Tarnholm/ris-wiki/wiki/units-sicel_thureophoroi) | spearmen | 40 | 10 | 40 | 11 | 1,598 | 585 | 2 |
@@ -1227,7 +1231,7 @@ by rather than the number you will see on the field.
 | [XXII Deiotariana 1st](/Tarnholm/ris-wiki/wiki/units-legio_xxii_deiotariana_first) | heavy | — | 18 | 52 | 14 | 2,962 | 1,084 |  |
 | [XXII Primigenia](/Tarnholm/ris-wiki/wiki/units-legio_xxii_primigenia) | heavy | — | 18 | 50 | 13 | 1,817 | 665 |  |
 | [XXII Primigenia 1st](/Tarnholm/ris-wiki/wiki/units-legio_xxii_primigenia_first) | heavy | — | 18 | 52 | 14 | 2,962 | 1,084 |  |
-| [Xystophoroi](/Tarnholm/ris-wiki/wiki/units-xystophoroi) | heavy | 30 | 11 | 31 | 12 | 2,065 | 831 | 2 |
+| [Xystophoroi](/Tarnholm/ris-wiki/wiki/units-xystophoroi) | heavy | 30 | 11 | 32 | 12 | 2,076 | 836 | 2 |
 | [Yuezhi Cataphracts](/Tarnholm/ris-wiki/wiki/units-kushan_cataphracts) | missile | — | 12 | 35 | 14 | 4,015 | 1,616 | 3 |
 
 ## A note on the numbers

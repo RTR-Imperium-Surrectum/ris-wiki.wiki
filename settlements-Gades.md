@@ -31,7 +31,7 @@ The settlement of the region of **[Agadir](/Tarnholm/ris-wiki/wiki/regions-Agadi
 
 | | Unit | Raised at | Cost | Upkeep |
 |:-:|---|---|---:|---:|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/caetrati_cavalry.png" alt="" width="41" height="56"> | [**Caetrati Cavalry**](/Tarnholm/ris-wiki/wiki/units-caetrati_cavalry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,694 | 682 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/caetrati_cavalry.png" alt="" width="41" height="56"> | [**Caetrati Cavalry**](/Tarnholm/ris-wiki/wiki/units-caetrati_cavalry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,696 | 683 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/caetrati_swordsmen.png" alt="" width="41" height="56"> | [**Caetrati Infantry**](/Tarnholm/ris-wiki/wiki/units-caetrati_swordsmen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,552 | 568 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/carthaginian_generals_bodyguard.png" alt="" width="41" height="56"> | [**Carthaginian General's Bodyguard**](/Tarnholm/ris-wiki/wiki/units-carthaginian_generals_bodyguard) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 4,427 | 67 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/libyan_light_infantry.png" alt="" width="41" height="56"> | [**Libyan Light Infantry**](/Tarnholm/ris-wiki/wiki/units-libyan_light_infantry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,617 | 592 |

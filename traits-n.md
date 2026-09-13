@@ -2,7 +2,7 @@
 
 [← all traits](/Tarnholm/ris-wiki/wiki/traits) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-**43** traits whose display name begins with **N**.
+**46** traits whose display name begins with **N**.
 [A](/Tarnholm/ris-wiki/wiki/traits-a) · [B](/Tarnholm/ris-wiki/wiki/traits-b) · [C](/Tarnholm/ris-wiki/wiki/traits-c) · [D](/Tarnholm/ris-wiki/wiki/traits-d) · [E](/Tarnholm/ris-wiki/wiki/traits-e) · [F](/Tarnholm/ris-wiki/wiki/traits-f) · [G](/Tarnholm/ris-wiki/wiki/traits-g) · [H](/Tarnholm/ris-wiki/wiki/traits-h) · [I](/Tarnholm/ris-wiki/wiki/traits-i) · [J](/Tarnholm/ris-wiki/wiki/traits-j) · [K](/Tarnholm/ris-wiki/wiki/traits-k) · [L](/Tarnholm/ris-wiki/wiki/traits-l) · [M](/Tarnholm/ris-wiki/wiki/traits-m) · **N** · [O](/Tarnholm/ris-wiki/wiki/traits-o) · [P](/Tarnholm/ris-wiki/wiki/traits-p) · [Q](/Tarnholm/ris-wiki/wiki/traits-q) · [R](/Tarnholm/ris-wiki/wiki/traits-r) · [S](/Tarnholm/ris-wiki/wiki/traits-s) · [T](/Tarnholm/ris-wiki/wiki/traits-t) · [U](/Tarnholm/ris-wiki/wiki/traits-u) · [V](/Tarnholm/ris-wiki/wiki/traits-v) · [W](/Tarnholm/ris-wiki/wiki/traits-w) · [Y](/Tarnholm/ris-wiki/wiki/traits-y) · [Z](/Tarnholm/ris-wiki/wiki/traits-z)
 
 ### Narensioi
@@ -59,6 +59,59 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 | when offered for marriage | +1 | 100% | `FactionType antigonid and Trait GreekCityAssigned < 1 and I_SettlementOwner Narona = antigonid and RandomPercent < 3` |
 | when offered for adoption | +1 | 100% | `FactionType antigonid and Trait GreekCityAssigned < 1 and I_SettlementOwner Narona = antigonid and RandomPercent < 3` |
 | lesser general offered for adoption | +1 | 100% | `FactionType antigonid and Trait GreekCityAssigned < 1 and I_SettlementOwner Narona = antigonid and RandomPercent < 3` |
+
+</details>
+
+---
+
+### Nasica
+
+Appears on family members — generals, governors, leaders · at most **1** character may hold it · never on 21 of the cultures.
+
+**Effects:** no stat effects · grants the epithet _Nasica_
+
+> To better distinguish him from another influential Roman under the same name, this man has been nicknamed Nasica for his pointed nose.
+
+<details>
+<summary>Cultures that never receive it (21)</summary>
+
+[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) · [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian) · [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) · [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) · [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) · [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) · [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) · [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) · [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) · [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian) · [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic) · [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) · [Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian) · [Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian)
+
+</details>
+
+<details>
+<summary>How it is gained — 1 trigger, at the end of the character's turn</summary>
+
+| When | Points | Chance | Conditions |
+|---|---|---:|---|
+| at the end of the character's turn | +1 | 10% | `Trait Ugly > 0 and ( FactionType romans_julii or FactionType roman_rebels_1 ) and Trait Nasica_Dynasty < 1 and I_TurnNumber >=  50 and I_TurnNumber <  280` |
+
+</details>
+
+---
+
+### Nasica (Nasica Dynasty)
+
+Appears on family members — generals, governors, leaders · sons inherit it 1% of the time · never on 21 of the cultures.
+
+**Effects:** no stat effects · grants the epithet _Nasica_
+
+> This man is descended from an influential Roman who was nicknamed Nasica for his pointed nose. Now the name is part of the family's name.
+
+<details>
+<summary>Cultures that never receive it (21)</summary>
+
+[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) · [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian) · [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) · [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) · [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) · [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) · [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) · [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) · [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) · [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian) · [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic) · [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) · [Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian) · [Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian)
+
+</details>
+
+<details>
+<summary>How it is gained — 2 triggers, on coming of age</summary>
+
+| When | Points | Chance | Conditions |
+|---|---|---:|---|
+| on coming of age | +1 | 100% | `FatherTrait Nasica > 0 and Trait Nasica_Dynasty < 1` |
+| on coming of age | +1 | 100% | `FatherTrait Nasica_Dynasty > 0 and Trait Nasica_Dynasty < 1` |
 
 </details>
 
@@ -187,10 +240,10 @@ Retinue whose arrival is tied to this trait: [Comedian](/Tarnholm/ris-wiki/wiki/
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| ending a turn in a settlement | +1 | 1% | `RemainingMPPercentage = 100 and SettlementBuildingExists >= stone_amphitheatre` |
-| ending a turn in a settlement | +1 | 1% | `RemainingMPPercentage = 100 and SettlementBuildingExists >= odeon` |
-| ending a turn in a settlement | +1 | 1% | `RemainingMPPercentage = 100 and SettlementBuildingExists >= tavern` |
-| ending a turn in a settlement | +1 | 1% | `RemainingMPPercentage = 100 and Trait Prim < 1 and Trait Duty < 2 and Trait Upright < 2 and RandomPercent < 10` |
+| ending a turn in a settlement | +1 | 1% | `RemainingMPPercentage > 90 and SettlementBuildingExists >= stone_amphitheatre` |
+| ending a turn in a settlement | +1 | 1% | `RemainingMPPercentage > 90 and SettlementBuildingExists >= odeon` |
+| ending a turn in a settlement | +1 | 1% | `RemainingMPPercentage > 90 and SettlementBuildingExists >= tavern` |
+| ending a turn in a settlement | +1 | 1% | `RemainingMPPercentage > 90 and Trait Prim < 1 and Trait Duty < 2 and Trait Upright < 2 and RandomPercent < 10` |
 | on coming of age | +1 | 1% | always |
 | on coming of age | +1 | 4% | `CultureType greek` |
 | brother adopted | +1 | 1% | always |
@@ -1347,6 +1400,26 @@ Appears on family members — generals, governors, leaders · pulls against [Fir
 | at the end of the character's turn | +1 | 1% | `IsGeneral and Attribute Influence >= 5 and Trait Upright < 2 and Trait Prim < 1 and Trait NaturalCharisma > 3 and Trait Selflessness < 3 and Trait Cronyism < 1 and Trait Favoritism < 1 and Trait Nepotism < 1` |
 | at the end of the character's turn | +1 | 1% | `Attribute Command >= 5 and Trait Upright < 2 and Trait Prim < 1 and Trait NaturalCharisma > 3 and Trait Selflessness < 4 and Trait Cronyism < 1 and Trait Favoritism < 1 and Trait Nepotism < 1` |
 | at the end of the character's turn | +1 | 1% | `IsGeneral and Attribute Influence >= 5 and Trait Upright < 2 and Trait Prim < 1 and Trait Corrupt > 0 and Trait Selflessness < 4 and Trait Cronyism < 1 and Trait Favoritism < 1 and Trait Nepotism < 1` |
+
+</details>
+
+---
+
+### Numidian Princes Ransomed
+
+Appears on family members — generals, governors, leaders.
+
+**Effects:** no stat effects
+
+> Our conquest of a Numidian stronghold allowed us to capture high-born princes of the Massylii tribe. Anxious to preserve their royal line, the Numidian chieftains dispatched a train of their finest steeds, ivory and gold to purchase their freedom.
+
+<details>
+<summary>How it is gained — 2 triggers, enslave population, character selected (1 remove points)</summary>
+
+| When | Points | Chance | Conditions |
+|---|---|---:|---|
+| enslave population | +1 | 15% | `TargetFactionType massylii and Trait Numidian_Hostages < 1` |
+| character selected | loses1 | 100% | `Trait Numidian_Hostages = 1` |
 
 </details>
 
