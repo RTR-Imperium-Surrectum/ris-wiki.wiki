@@ -13,16 +13,16 @@
 | | | Rank in roster |
 |---|---:|---|
 | Attack | 17 | `█████████·` 90% |
-| Charge bonus | 31 | `█████████·` 92% |
-| Defence | 21 | `██········` 22% |
-| &nbsp;&nbsp;· armour | 1 | `█·········` 0% |
+| Charge bonus | 30 | `█████████·` 91% |
+| Defence | 20 | `██········` 20% |
+| &nbsp;&nbsp;· armour | 0 | `█·········` 0% |
 | &nbsp;&nbsp;· defence skill | 20 | `█████·····` 49% |
 | &nbsp;&nbsp;· shield | 0 | `█·········` 0% |
 | Morale | 15 | `█████████·` 91% |
 | Discipline | normal | |
 | Training | untrained | |
-| Recruitment cost | 2,892 dn | `████████··` 82% |
-| Upkeep per turn | 706 dn | `███████···` 68% |
+| Recruitment cost | 2,874 dn | `████████··` 81% |
+| Upkeep per turn | 701 dn | `███████···` 66% |
 | Turns to recruit | 3 |  |
 
 ### Weapons
@@ -30,7 +30,7 @@
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 17 | — |
-| Charge bonus | 31 | — |
+| Charge bonus | 30 | — |
 | Type | melee · blade | — |
 | Damage | slashing | — |
 | Attributes | ap | — |
@@ -40,11 +40,11 @@
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 21 | — |
-| Armour | 1 | — |
+| Total | 20 | — |
+| Armour | 0 | — |
 | Defence skill | 20 | — |
 | Shield | 0 | — |
-| Material | flesh | — |
+| Material | metal | — |
 
 ### Condition, terrain and upkeep
 

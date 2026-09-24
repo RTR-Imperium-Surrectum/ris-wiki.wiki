@@ -11,13 +11,13 @@ its size, its population, what is built there and what it can raise. This one is
 
 | | Trade good | Amount |
 |:-:|---|---:|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/dyes.png" alt="" width="24"> | [**Dyes**](/Tarnholm/ris-wiki/wiki/goods-dyes) | 3 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/horses.png" alt="" width="24"> | [**Horses**](/Tarnholm/ris-wiki/wiki/goods-horses) | 3 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/livestock.png" alt="" width="24"> | [**Livestock**](/Tarnholm/ris-wiki/wiki/goods-livestock) | 3 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/stone.png" alt="" width="24"> | [**Stone**](/Tarnholm/ris-wiki/wiki/goods-stone) | 3 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/pitch.png" alt="" width="24"> | [**Pitch, Bitumen & Tars**](/Tarnholm/ris-wiki/wiki/goods-pitch) | 2 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/silk.png" alt="" width="24"> | [**Silk**](/Tarnholm/ris-wiki/wiki/goods-silk) | 1 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/timber.png" alt="" width="24"> | [**Timber**](/Tarnholm/ris-wiki/wiki/goods-timber) | 1 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/dyes.png" alt="" width="48"> | [**Dyes**](/Tarnholm/ris-wiki/wiki/goods-dyes) | 3 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/horses.png" alt="" width="48"> | [**Horses**](/Tarnholm/ris-wiki/wiki/goods-horses) | 3 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/livestock.png" alt="" width="48"> | [**Livestock**](/Tarnholm/ris-wiki/wiki/goods-livestock) | 3 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/stone.png" alt="" width="48"> | [**Stone**](/Tarnholm/ris-wiki/wiki/goods-stone) | 3 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/pitch.png" alt="" width="48"> | [**Pitch, Bitumen & Tars**](/Tarnholm/ris-wiki/wiki/goods-pitch) | 2 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/silk.png" alt="" width="48"> | [**Silk**](/Tarnholm/ris-wiki/wiki/goods-silk) | 1 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/timber.png" alt="" width="48"> | [**Timber**](/Tarnholm/ris-wiki/wiki/goods-timber) | 1 |
 
 See the [trade goods reference](/Tarnholm/ris-wiki/wiki/trade-goods) for what each is worth and what it unlocks.
 

@@ -15,13 +15,13 @@
 | Charge bonus | 16 | `███████···` 69% |
 | Defence | 25 | `███·······` 29% |
 | &nbsp;&nbsp;· armour | 3 | `██········` 22% |
-| &nbsp;&nbsp;· defence skill | 18 | `████······` 39% |
+| &nbsp;&nbsp;· defence skill | 18 | `████······` 38% |
 | &nbsp;&nbsp;· shield | 4 | `█████·····` 49% |
 | Morale | 10 | `███·······` 30% |
 | Discipline | normal | |
 | Training | untrained | |
-| Recruitment cost | 1,814 dn | `████······` 41% |
-| Upkeep per turn | 664 dn | `██████····` 60% |
+| Recruitment cost | 1,819 dn | `████······` 39% |
+| Upkeep per turn | 666 dn | `██████····` 57% |
 | Turns to recruit | 3 |  |
 
 ### Weapons
@@ -88,9 +88,9 @@ A core roster unit for one faction, which can raise it anywhere it holds the rig
 
 | Building | Also requires |
 |---|---|
-| Indirect Rule | Trade Port · Pontus reforms 1 · Tier 1 Colony |
-| Direct Rule | Trade Port · Pontus reforms 1 · Tier 1 Colony |
-| Homeland | Trade Port · Pontus reforms 1 |
+| Indirect Rule | Trade Port · Pontus reforms 1 · Tier 1 Colony · Garrison Building or Tier 1 Military Industrial Complex |
+| Direct Rule | Trade Port · Garrison Building or Tier 1 Military Industrial Complex · Pontus reforms 1 · Tier 1 Colony |
+| Homeland | Trade Port · Garrison Building or Tier 1 Military Industrial Complex · Pontus reforms 1 |
 
 </details>
 

@@ -12,15 +12,15 @@
 |---|---:|---|
 | Attack | 18 | `█████████·` 91% |
 | Charge bonus | 15 | `██████····` 64% |
-| Defence | 43 | `████████··` 82% |
+| Defence | 43 | `████████··` 83% |
 | &nbsp;&nbsp;· armour | 12 | `███████···` 71% |
 | &nbsp;&nbsp;· defence skill | 26 | `████████··` 78% |
 | &nbsp;&nbsp;· shield | 5 | `██████····` 58% |
 | Morale | 14 | `████████··` 80% |
 | Discipline | normal | |
 | Training | trained | |
-| Recruitment cost | 2,307 dn | `██████····` 63% |
-| Upkeep per turn | 844 dn | `████████··` 83% |
+| Recruitment cost | 2,377 dn | `██████····` 64% |
+| Upkeep per turn | 870 dn | `████████··` 83% |
 | Turns to recruit | 3 |  |
 
 ### Weapons
@@ -84,7 +84,7 @@ A core roster unit for 13 factions, each able to raise it anywhere they hold the
 
 | Building | Also requires |
 |---|---|
-| Direct Rule | Tier 3 Military Industrial Complex · Suebi reforms 2 · Tier 2 Colony |
+| Direct Rule | Tier 2 Military Industrial Complex · Suebi reforms 2 · Tier 2 Colony |
 | Homeland | Tier 2 Military Industrial Complex · Suebi reforms 2 |
 
 </details>

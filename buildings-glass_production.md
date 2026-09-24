@@ -13,10 +13,10 @@ Pictures are the game's own building art. Where a culture ships none of its own,
 
 | | Level | Cost | Build time | Minimum settlement | Upgrades to |
 |:-:|---|---:|---:|---|---|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__glass_production_1.png" alt="" width="28"> | Small Glass Reworking Shop (Urban) | 1,000 | 2 | large town | Large Glass Reworking Shop (Urban) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__glass_production_2.png" alt="" width="28"> | Large Glass Reworking Shop (Urban) | 2,500 | 4 | city | Glassware Workshop (Urban) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__glass_production_3.png" alt="" width="28"> | Glassware Workshop (Urban) | 5,000 | 6 | large city | Fine Glassware Artisans (Urban) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__glass_production_4.png" alt="" width="28"> | Fine Glassware Artisans (Urban) | 7,500 | 8 | huge city | — |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__glass_production_1.png" alt="" width="56"> | Small Glass Reworking Shop (Urban) | 1,000 | 2 | large town | Large Glass Reworking Shop (Urban) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__glass_production_2.png" alt="" width="56"> | Large Glass Reworking Shop (Urban) | 2,500 | 4 | city | Glassware Workshop (Urban) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__glass_production_3.png" alt="" width="56"> | Glassware Workshop (Urban) | 5,000 | 6 | large city | Fine Glassware Artisans (Urban) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__glass_production_4.png" alt="" width="56"> | Fine Glassware Artisans (Urban) | 7,500 | 8 | huge city | — |
 
 Costs in denarii, build time in turns.
 
@@ -40,6 +40,22 @@ The work is risky, but for the artisan, each glass is a small victory against th
 | Build time | 2 turns |
 | Minimum settlement | large town |
 | Upgrades to | Large Glass Reworking Shop (Urban) |
+
+**Requirements** — all of these must hold before this level can be built.
+
+- any faction
+- Local Market at Local Barter or above is built here
+- the region does not have the hidden resource `nobuild` (`nobuilding`)
+- the region has the glass resource
+- no building tagged `urban_exploits` is built or queued here (`no_other_urban_exploits`)
+- Government Building
+
+<details>
+<summary>Show the condition as the game files write it</summary>
+
+- `factions { all, } and building_present_min_level market trader and nobuilding and resource glass and no_other_urban_exploits and requires_gov`
+
+</details>
 
 **What it does**
 
@@ -67,6 +83,21 @@ Soon, nobles and merchants alike will clamour to toast in glasses so fine, they 
 | Build time | 4 turns |
 | Minimum settlement | city |
 | Upgrades to | Glassware Workshop (Urban) |
+
+**Requirements** — all of these must hold before this level can be built.
+
+- any faction
+- Local Market at Local Market or above is built here
+- the region does not have the hidden resource `nobuild` (`nobuilding`)
+- the region has the glass resource
+- Government Building
+
+<details>
+<summary>Show the condition as the game files write it</summary>
+
+- `factions { all, } and building_present_min_level market market and nobuilding and resource glass and requires_gov`
+
+</details>
 
 **What it does**
 
@@ -97,6 +128,21 @@ This region is now famed for its glassware, known throughout the world for its c
 | Minimum settlement | large city |
 | Upgrades to | Fine Glassware Artisans (Urban) |
 
+**Requirements** — all of these must hold before this level can be built.
+
+- your faction is one of 14 factions, listed in the condition below (`advanced_crafts_factions`)
+- Local Market at Forum or above is built here
+- the region does not have the hidden resource `nobuild` (`nobuilding`)
+- the region has the glass resource
+- Government Building
+
+<details>
+<summary>Show the condition as the game files write it</summary>
+
+- `advanced_crafts_factions and building_present_min_level market forum and nobuilding and resource glass and requires_gov`
+
+</details>
+
 **What it does**
 
 - +4 trade income
@@ -123,8 +169,38 @@ This region may be humble, but its glass is priceless, attracting a price as mag
 | Build time | 8 turns |
 | Minimum settlement | huge city |
 
+**Requirements** — all of these must hold before this level can be built.
+
+- your faction is one of 14 factions, listed in the condition below (`advanced_crafts_factions`)
+- Local Market at Large Forum or above is built here
+- the region does not have the hidden resource `nobuild` (`nobuilding`)
+- the region has the glass resource
+- Government Building
+
+<details>
+<summary>Show the condition as the game files write it</summary>
+
+- `advanced_crafts_factions and building_present_min_level market great_forum and nobuilding and resource glass and requires_gov`
+
+</details>
+
 **What it does**
 
 - +6 trade income
+
+
+<details>
+<summary>What the shorthands in those conditions stand for (4)</summary>
+
+These are the mod's own, quoted from the game files unchanged.
+
+| Shorthand | Stands for |
+|---|---|
+| `advanced_crafts_factions` | `factions { carthaginian, eastern, anatolian, egyptian, iranian, indian, greek, w_hellenistic, e_hellenistic, roman, ethiopian, arab, libyan, iberian, }` |
+| `no_other_urban_exploits` | `no_building_tagged urban_exploits queued` |
+| `nobuilding` | `not hidden_resource nobuild` |
+| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD or not is_player` |
+
+</details>
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

@@ -11,17 +11,17 @@
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 28% |
-| Attack | 12 | `██████····` 55% |
+| Attack | 12 | `█████·····` 53% |
 | Charge bonus | 12 | `████······` 43% |
 | Defence | 29 | `████······` 41% |
 | &nbsp;&nbsp;· armour | 6 | `████······` 39% |
-| &nbsp;&nbsp;· defence skill | 18 | `████······` 39% |
+| &nbsp;&nbsp;· defence skill | 18 | `████······` 38% |
 | &nbsp;&nbsp;· shield | 5 | `██████····` 58% |
 | Morale | 11 | `████······` 40% |
 | Discipline | impetuous | |
 | Training | highly_trained | |
-| Recruitment cost | 1,347 dn | `█·········` 12% |
-| Upkeep per turn | 493 dn | `██········` 20% |
+| Recruitment cost | 1,359 dn | `█·········` 12% |
+| Upkeep per turn | 497 dn | `██········` 20% |
 | Turns to recruit | 2 |  |
 
 ### Weapons
@@ -86,7 +86,7 @@ Any faction holding one of the provinces below can field it.
 
 | Building | Also requires |
 |---|---|
-| Region Information Scroll | Tier 2 Military Industrial Complex · Latin area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built · not Polybian reforms · not Marian reforms |
+| Region Information Scroll | Garrison Building or Tier 1 Military Industrial Complex · Latin area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built · not Polybian reforms · not Marian reforms |
 
 </details>
 

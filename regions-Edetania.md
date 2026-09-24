@@ -11,9 +11,9 @@ its size, its population, what is built there and what it can raise. This one is
 
 | | Trade good | Amount |
 |:-:|---|---:|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/honey.png" alt="" width="24"> | [**Honey**](/Tarnholm/ris-wiki/wiki/goods-honey) | 3 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/horses.png" alt="" width="24"> | [**Horses**](/Tarnholm/ris-wiki/wiki/goods-horses) | 1 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/wine.png" alt="" width="24"> | [**Grapes**](/Tarnholm/ris-wiki/wiki/goods-wine) | 1 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/honey.png" alt="" width="48"> | [**Honey**](/Tarnholm/ris-wiki/wiki/goods-honey) | 3 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/horses.png" alt="" width="48"> | [**Horses**](/Tarnholm/ris-wiki/wiki/goods-horses) | 1 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/wine.png" alt="" width="48"> | [**Grapes**](/Tarnholm/ris-wiki/wiki/goods-wine) | 1 |
 
 See the [trade goods reference](/Tarnholm/ris-wiki/wiki/trade-goods) for what each is worth and what it unlocks.
 

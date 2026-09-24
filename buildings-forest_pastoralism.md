@@ -13,9 +13,9 @@ Pictures are the game's own building art. Where a culture ships none of its own,
 
 | | Level | Cost | Build time | Minimum settlement | Upgrades to |
 |:-:|---|---:|---:|---|---|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__farms.png" alt="" width="28"> | Mast Pasturing (Adaptive husbandry) | 800 | 1 | town | Forest Gardening (Adaptive husbandry) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__farms_1.png" alt="" width="28"> | Forest Gardening (Adaptive husbandry) | 1,600 | 3 | large town | Managed Woodland Pastures (Adaptive husbandry) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__farms_2.png" alt="" width="28"> | Managed Woodland Pastures (Adaptive husbandry) | 2,400 | 4 | city | — |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__farms.png" alt="" width="56"> | Mast Pasturing (Adaptive husbandry) | 800 | 2 | town | Forest Gardening (Adaptive husbandry) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__farms_1.png" alt="" width="56"> | Forest Gardening (Adaptive husbandry) | 1,600 | 3 | large town | Managed Woodland Pastures (Adaptive husbandry) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__farms_2.png" alt="" width="56"> | Managed Woodland Pastures (Adaptive husbandry) | 2,400 | 4 | city | — |
 
 Costs in denarii, build time in turns.
 
@@ -40,21 +40,38 @@ Tip: put any building in the building queue (and only that one) and look at the 
 | | |
 |---|---|
 | Cost | 800 denarii |
-| Build time | 1 turn |
+| Build time | 2 turns |
 | Minimum settlement | town |
 | Upgrades to | Forest Gardening (Adaptive husbandry) |
+
+**Requirements** — all of these must hold before this level can be built.
+
+- the region does not have the hidden resource `nobuild` (`nobuilding`)
+- Government Building
+- no building tagged `food` is built or queued here (`no_other_farm`)
+- the region has the hidden resource `forest`
+
+<details>
+<summary>Show the condition as the game files write it</summary>
+
+- `nobuilding and requires_gov and no_other_farm and hidden_resource forest`
+
+</details>
 
 **What it does**
 
 - -1 population growth _(player only)_
 
 <details>
-<summary>Show 4 effects that apply only in the circumstances shown</summary>
+<summary>Show 7 effects that apply only in the circumstances shown</summary>
 
 - +2 farming level — only when `not resource livestock and not resource elephants`
 - +3 farming level — only when `resource livestock or resource elephants`
 - -1 population growth — only when `not is_player and building_present_min_level forest_pastoralism forest_grazing`
 - +1 trade income — only when `forest_trade_animals`
+- Additional +1 farming due to resources: livestock, elephants — only when `resource livestock or resource elephants`
+- Trade bonus 10% due to resources: livestock, sheep, honey, wild animals — only when `forest_trade_animals`
+- From tier 2 onwards this line will gain trade bonus 10% due to resource: salt — only when `salt_building_supply`
 
 </details>
 
@@ -83,12 +100,26 @@ Tip: put any building in the building queue (and only that one) and look at the 
 | Minimum settlement | large town |
 | Upgrades to | Managed Woodland Pastures (Adaptive husbandry) |
 
+**Requirements** — all of these must hold before this level can be built.
+
+- the region does not have the hidden resource `nobuild` (`nobuilding`)
+- Government Building
+- no building tagged `food` is built or queued here (`no_other_farm`)
+- the region has the hidden resource `forest`
+
+<details>
+<summary>Show the condition as the game files write it</summary>
+
+- `nobuilding and requires_gov and no_other_farm and hidden_resource forest`
+
+</details>
+
 **What it does**
 
 - -1 population growth _(player only)_
 
 <details>
-<summary>Show 6 effects that apply only in the circumstances shown</summary>
+<summary>Show 9 effects that apply only in the circumstances shown</summary>
 
 - +3 farming level — only when `not resource livestock and not resource elephants`
 - +4 farming level — only when `resource livestock or resource elephants`
@@ -96,6 +127,9 @@ Tip: put any building in the building queue (and only that one) and look at the 
 - +1 trade income — only when `salt_building_supply and not forest_trade_animals`
 - +1 trade income — only when `not salt_building_supply and forest_trade_animals`
 - +2 trade income — only when `salt_building_supply and forest_trade_animals`
+- Additional +1 farming due to resources: livestock, elephants — only when `resource livestock or resource elephants`
+- Trade bonus 10% due to resources: livestock, sheep, honey, wild animals — only when `forest_trade_animals`
+- Trade bonus 10% due to resource: salt — only when `salt_building_supply`
 
 </details>
 
@@ -123,12 +157,27 @@ Tip: put any building in the building queue (and only that one) and look at the 
 | Build time | 4 turns |
 | Minimum settlement | city |
 
+**Requirements** — all of these must hold before this level can be built.
+
+- the region does not have the hidden resource `nobuild` (`nobuilding`)
+- Government Building
+- no building tagged `food` is built or queued here (`no_other_farm`)
+- the region has the hidden resource `forest`
+- `faction_forest_adapt_farming`
+
+<details>
+<summary>Show the condition as the game files write it</summary>
+
+- `nobuilding and requires_gov and no_other_farm and hidden_resource forest and faction_forest_adapt_farming`
+
+</details>
+
 **What it does**
 
 - -4 population growth _(player only)_
 
 <details>
-<summary>Show 6 effects that apply only in the circumstances shown</summary>
+<summary>Show 9 effects that apply only in the circumstances shown</summary>
 
 - +6 farming level — only when `not resource livestock and not resource elephants`
 - +7 farming level — only when `resource livestock or resource elephants`
@@ -136,18 +185,25 @@ Tip: put any building in the building queue (and only that one) and look at the 
 - +1 trade income — only when `salt_building_supply and not forest_trade_animals`
 - +1 trade income — only when `not salt_building_supply and forest_trade_animals`
 - +2 trade income — only when `salt_building_supply and forest_trade_animals`
+- Additional +1 farming due to resources: livestock, elephants — only when `resource livestock or resource elephants`
+- Trade bonus 10% due to resources: livestock, sheep, honey, wild animals — only when `forest_trade_animals`
+- Trade bonus 10% due to resource: salt — only when `salt_building_supply`
 
 </details>
 
 
 <details>
-<summary>What the shorthands in those conditions stand for (2)</summary>
+<summary>What the shorthands in those conditions stand for (6)</summary>
 
 These are the mod's own, quoted from the game files unchanged.
 
 | Shorthand | Stands for |
 |---|---|
+| `faction_forest_adapt_farming` | `factions { caledonii, brigantes, iverni, anartes, costoboci, buri, teurisci, aedui, belgae, boii, insubres, scordisci, tylis, volcae, apuani, ingauni, veneti_gallia, bituriges, osismii, senones, sequani, sotiates, aulerci, nervii, cadurci, volcae_gallia, arverni, chatti, cimbri, lugii, suebi, helvetii, vindelici, frisii, ubii, usipetes, tencteri, eburones, treveri, sugambri, chauci, cherusci, gauts, bastarnae, langobardi, marcomanni, quadi, hermunduri, venedae, ambrones, lusitani, astures, basti, arevaci, vaccaei, vettones, cantabri, celtici, gallaeci, ilergetes, lacetani, vascones, iapodes, delmatae, daesitiates, dardania, mauryan, indians, picentes, samnites, lucanians, corsi, sardinians, siraces, }` |
 | `forest_trade_animals` | `resource livestock or resource sheep or resource honey or resource wild_animals` |
+| `no_other_farm` | `no_building_tagged food queued` |
+| `nobuilding` | `not hidden_resource nobuild` |
+| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD or not is_player` |
 | `salt_building_supply` | `resource salt or hidden_resource salt_supply_built factionwide` |
 
 </details>

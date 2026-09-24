@@ -11,13 +11,13 @@ its size, its population, what is built there and what it can raise. This one is
 
 | | Trade good | Amount |
 |:-:|---|---:|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/flax.png" alt="" width="24"> | [**Flax**](/Tarnholm/ris-wiki/wiki/goods-flax) | 4 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/glass.png" alt="" width="24"> | [**Glass**](/Tarnholm/ris-wiki/wiki/goods-glass) | 2 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/grain.png" alt="" width="24"> | [**Grain**](/Tarnholm/ris-wiki/wiki/goods-grain) | 2 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/livestock.png" alt="" width="24"> | [**Livestock**](/Tarnholm/ris-wiki/wiki/goods-livestock) | 1 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/pitch.png" alt="" width="24"> | [**Pitch, Bitumen & Tars**](/Tarnholm/ris-wiki/wiki/goods-pitch) | 1 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/pottery.png" alt="" width="24"> | [**Pottery**](/Tarnholm/ris-wiki/wiki/goods-pottery) | 1 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/silver.png" alt="" width="24"> | [**Silver**](/Tarnholm/ris-wiki/wiki/goods-silver) | 1 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/flax.png" alt="" width="48"> | [**Flax**](/Tarnholm/ris-wiki/wiki/goods-flax) | 4 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/glass.png" alt="" width="48"> | [**Glass**](/Tarnholm/ris-wiki/wiki/goods-glass) | 2 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/grain.png" alt="" width="48"> | [**Grain**](/Tarnholm/ris-wiki/wiki/goods-grain) | 2 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/livestock.png" alt="" width="48"> | [**Livestock**](/Tarnholm/ris-wiki/wiki/goods-livestock) | 1 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/pitch.png" alt="" width="48"> | [**Pitch, Bitumen & Tars**](/Tarnholm/ris-wiki/wiki/goods-pitch) | 1 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/pottery.png" alt="" width="48"> | [**Pottery**](/Tarnholm/ris-wiki/wiki/goods-pottery) | 1 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/silver.png" alt="" width="48"> | [**Silver**](/Tarnholm/ris-wiki/wiki/goods-silver) | 1 |
 
 See the [trade goods reference](/Tarnholm/ris-wiki/wiki/trade-goods) for what each is worth and what it unlocks.
 

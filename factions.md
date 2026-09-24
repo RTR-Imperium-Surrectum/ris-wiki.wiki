@@ -162,7 +162,7 @@ those, so the number tells you nothing about the faction. Each faction's page li
 
 | Faction | Provinces | Characters | Units |
 |---|---:|---:|---:|
-| [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/romans_julii.png" alt="" width="24" height="24" style="vertical-align:middle"> Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii) | 26 | 30 | 25 |
+| [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/romans_julii.png" alt="" width="24" height="24" style="vertical-align:middle"> Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii) | 26 | 30 | 26 |
 | [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/bruttians.png" alt="" width="24" height="24" style="vertical-align:middle"> Bruttians](/Tarnholm/ris-wiki/wiki/factions-bruttians) | 2 | 2 | 12 |
 | [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/lucanians.png" alt="" width="24" height="24" style="vertical-align:middle"> Lucanians](/Tarnholm/ris-wiki/wiki/factions-lucanians) | 2 | 2 | 13 |
 | [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/messapians.png" alt="" width="24" height="24" style="vertical-align:middle"> Messapians](/Tarnholm/ris-wiki/wiki/factions-messapians) | 2 | 2 | 12 |
@@ -394,8 +394,8 @@ those, so the number tells you nothing about the faction. Each faction's page li
 
 | Faction | Provinces | Characters | Units |
 |---|---:|---:|---:|
-| [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/indians.png" alt="" width="24" height="24" style="vertical-align:middle"> Indians](/Tarnholm/ris-wiki/wiki/factions-indians) | 15 | 1 | 16 |
-| [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/mauryan.png" alt="" width="24" height="24" style="vertical-align:middle"> Maurya Empire](/Tarnholm/ris-wiki/wiki/factions-mauryan) | 6 | 1 | 16 |
+| [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/indians.png" alt="" width="24" height="24" style="vertical-align:middle"> Indians](/Tarnholm/ris-wiki/wiki/factions-indians) | 15 | 1 | 17 |
+| [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/mauryan.png" alt="" width="24" height="24" style="vertical-align:middle"> Maurya Empire](/Tarnholm/ris-wiki/wiki/factions-mauryan) | 6 | 1 | 17 |
 
 ### Egyptian · 1 faction · 0 hold territory at the start
 

@@ -15,17 +15,9 @@
 
 ## What it does
 
-<details>
-<summary>Where these answers come from, and what an unestablished effect means</summary>
-
-What a good **does** is read off the clauses the mod conditions on it — a requirement on a building level, on a numeric effect, or on a recruitment line, including the ones reached through the building file's own aliases. Negated clauses count: withholding something is an effect. Where nothing in the mod conditions on a good, the page says **no effect established** rather than describing what the word suggests.
-
-The mod calls this good `horses` internally; that is the word the conditions on this page are written against.
-
-</details>
 
 - **Lets you build** — 4 building levels: [Horse Trainer (Rural)](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer), [Horse Breeder (Rural)](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer), [Fine Horses Exports (Rural)](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer), [Hippodrome (Leisure)](/Tarnholm/ris-wiki/wiki/buildings-racing_stadium)
-- **Numeric effects where it is present** — trade income +1 (Open Field Pasturing (Husbandry)); trade income +1 to +2 (Enclosures (Husbandry)); trade income +1 to +2 (Breeding Farms (Husbandry)); trade income +1 to +2 (Great Droveways (Husbandry)); trade income +2 to +3 (Livestock Estates (Husbandry)); farming level +3 (Nomad Communal Herding (Husbandry)); trade income +1 (Nomad Communal Herding (Husbandry)); farming level +4 to +5 (Water Covenants (Husbandry)); trade income +1 to +2 (Water Covenants (Husbandry)); farming level +6 to +7 (Breeding Stock Exchanges (Husbandry)); trade income +1 to +2 (Breeding Stock Exchanges (Husbandry)); may stage races (+1) (Racing Course (Leisure)); may stage races (+1) (Stadion (Leisure)); may stage races (+1) (Hippodrome (Leisure)); may stage races (+1) (Huge Hippodrome (Leisure))
+- **Numeric effects where it is present** — trade income +1 (Open Field Pasturing (Husbandry)); trade income +1 to +2 (Enclosures (Husbandry)); trade income +1 to +2 (Breeding Farms (Husbandry)); trade income +1 to +2 (Great Droveways (Husbandry)); trade income +2 to +3 (Livestock Estates (Husbandry)); farming level +3 (Nomad Communal Herding (Husbandry)); trade income +1 (Nomad Communal Herding (Husbandry)); farming level +4 to +5 (Water Covenants (Husbandry)); trade income +1 to +2 (Water Covenants (Husbandry)); farming level +6 to +7 (Breeding Stock Exchanges (Husbandry)); trade income +2 to +3 (Breeding Stock Exchanges (Husbandry)); may stage races (+1) (Racing Course (Leisure)); may stage races (+1) (Stadion (Leisure)); may stage races (+1) (Hippodrome (Leisure)); may stage races (+1) (Huge Hippodrome (Leisure))
 - **Numeric effects it withholds** — these are granted only where it is absent: trade income +1 (Enclosures (Husbandry)); trade income +1 (Breeding Farms (Husbandry)); trade income +1 (Great Droveways (Husbandry)); trade income +1 (Livestock Estates (Husbandry)); farming level +2 to +3 (Nomad Communal Herding (Husbandry)); farming level +3 to +5 (Water Covenants (Husbandry)); trade income +1 (Water Covenants (Husbandry)); farming level +5 to +7 (Breeding Stock Exchanges (Husbandry)); trade income +1 (Breeding Stock Exchanges (Husbandry)); may stage races (+1) (Racing Course (Leisure)); may stage races (+1) (Stadion (Leisure))
 
 ## What it lets you raise
@@ -56,7 +48,7 @@ The mod calls this good `horses` internally; that is the word the conditions on 
 | [**Brittonic Chariots**](/Tarnholm/ris-wiki/wiki/units-brittonic_chariots) | [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) |
 | [**Campanian Heavy Cavalry**](/Tarnholm/ris-wiki/wiki/units-campanian_heavy_cavalry) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc), [Barracks and Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Barracks and Foundry Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) |
 | [**Cappadocian Cataphracts**](/Tarnholm/ris-wiki/wiki/units-cappadocian_cataphracts) | [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) |
-| [**Cappadocian Chariots**](/Tarnholm/ris-wiki/wiki/units-cappadocian_chariots) | [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) |
+| [**Cappadocian Chariots**](/Tarnholm/ris-wiki/wiki/units-cappadocian_chariots) | [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) |
 | [**Cappadocian Heavy Skirmisher Cavalry**](/Tarnholm/ris-wiki/wiki/units-cappadocian_heavy_skirmisher_cavalry) | [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) |
 | [**Cappadocian Noble Cavalry**](/Tarnholm/ris-wiki/wiki/units-cappadocian_noble_cavalry) | [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) |
 | [**Celtic Cavalry**](/Tarnholm/ris-wiki/wiki/units-treverian_noble_cavalry) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) |

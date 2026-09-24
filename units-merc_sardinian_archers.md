@@ -21,8 +21,8 @@
 | Morale | 9 | `███·······` 27% |
 | Discipline | normal | |
 | Training | highly_trained | |
-| Recruitment cost | 2,180 dn | `██████····` 57% |
-| Upkeep per turn | 532 dn | `██········` 24% |
+| Recruitment cost | 2,196 dn | `██████····` 56% |
+| Upkeep per turn | 536 dn | `██········` 24% |
 | Turns to recruit | 3 |  |
 
 ### Weapons
@@ -38,7 +38,7 @@
 | Projectile | arrow | — |
 | Range | 120 | — |
 | Ammunition | 25 | — |
-| Attributes | prec | — |
+| Attributes | — | — |
 | Min delay between blows | 25 | 25 |
 
 ### Defence

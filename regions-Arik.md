@@ -11,8 +11,8 @@ its size, its population, what is built there and what it can raise. This one is
 
 | | Trade good | Amount |
 |:-:|---|---:|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/dyes.png" alt="" width="24"> | [**Dyes**](/Tarnholm/ris-wiki/wiki/goods-dyes) | 1 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/purple_dye.png" alt="" width="24"> | [**Purple Dye**](/Tarnholm/ris-wiki/wiki/goods-purple_dye) | 1 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/dyes.png" alt="" width="48"> | [**Dyes**](/Tarnholm/ris-wiki/wiki/goods-dyes) | 1 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/purple_dye.png" alt="" width="48"> | [**Purple Dye**](/Tarnholm/ris-wiki/wiki/goods-purple_dye) | 1 |
 
 See the [trade goods reference](/Tarnholm/ris-wiki/wiki/trade-goods) for what each is worth and what it unlocks.
 

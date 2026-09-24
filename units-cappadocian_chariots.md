@@ -11,8 +11,8 @@
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 18 | `█·········` 6% |
-| Attack | 13 | `██████····` 64% |
-| Charge bonus | 11 | `████······` 40% |
+| Attack | 13 | `██████····` 62% |
+| Charge bonus | 11 | `████······` 39% |
 | Defence | 24 | `███·······` 27% |
 | &nbsp;&nbsp;· armour | 5 | `████······` 36% |
 | &nbsp;&nbsp;· defence skill | 19 | `█████·····` 45% |
@@ -20,8 +20,8 @@
 | Morale | 15 | `█████████·` 91% |
 | Discipline | normal | |
 | Training | highly_trained | |
-| Recruitment cost | 3,761 dn | `█████████·` 91% |
-| Upkeep per turn | 1,377 dn | `██████████` 98% |
+| Recruitment cost | 3,870 dn | `█████████·` 91% |
+| Upkeep per turn | 1,416 dn | `██████████` 98% |
 | Turns to recruit | 3 |  |
 
 ### Weapons
@@ -86,12 +86,11 @@ A core roster unit for one faction, which can raise it anywhere it holds the rig
 [Cappadocia](/Tarnholm/ris-wiki/wiki/factions-cappadocia)
 
 <details>
-<summary>Exactly what a settlement must have, route by route (3)</summary>
+<summary>Exactly what a settlement must have, route by route (2)</summary>
 
 | Building | Also requires |
 |---|---|
 | Indirect Rule | Tier 3 Military Industrial Complex · Tier 1 Colony · Requires horses resource, if not available locally you can build Fine Horse Exports to supply it |
-| Direct Rule | Tier 3 Military Industrial Complex · Tier 1 Colony · Requires horses resource, if not available locally you can build Fine Horse Exports to supply it |
 | Homeland | Tier 2 Military Industrial Complex |
 
 </details>

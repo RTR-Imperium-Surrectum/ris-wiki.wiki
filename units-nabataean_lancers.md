@@ -10,17 +10,17 @@
 
 | | | Rank in roster |
 |---|---:|---|
-| Attack | 13 | `██████····` 64% |
+| Attack | 13 | `██████····` 62% |
 | Charge bonus | 29 | `█████████·` 88% |
 | Defence | 29 | `████······` 41% |
-| &nbsp;&nbsp;· armour | 7 | `████······` 42% |
+| &nbsp;&nbsp;· armour | 7 | `████······` 43% |
 | &nbsp;&nbsp;· defence skill | 19 | `█████·····` 45% |
 | &nbsp;&nbsp;· shield | 3 | `████······` 38% |
 | Morale | 12 | `██████····` 58% |
 | Discipline | normal | |
 | Training | highly_trained | |
-| Recruitment cost | 2,186 dn | `██████····` 58% |
-| Upkeep per turn | 880 dn | `█████████·` 85% |
+| Recruitment cost | 2,204 dn | `██████····` 57% |
+| Upkeep per turn | 887 dn | `████████··` 84% |
 | Turns to recruit | 4 |  |
 
 ### Weapons
@@ -78,10 +78,11 @@ A core roster unit for 4 factions, each able to raise it anywhere they hold the 
 [Lihyan](/Tarnholm/ris-wiki/wiki/factions-lihyan) · [Nabataea](/Tarnholm/ris-wiki/wiki/factions-nabataea) · [Palmyra](/Tarnholm/ris-wiki/wiki/factions-palmyra) · [Thamud](/Tarnholm/ris-wiki/wiki/factions-thamud)
 
 <details>
-<summary>Exactly what a settlement must have, route by route (2)</summary>
+<summary>Exactly what a settlement must have, route by route (3)</summary>
 
 | Building | Also requires |
 |---|---|
+| Direct Rule | Tier 2 Military Industrial Complex · Tier 2 Colony · Requires horses resource, if not available locally you can build Fine Horse Exports to supply it |
 | Direct Rule | Tier 3 Military Industrial Complex · Tier 2 Colony · Requires horses resource, if not available locally you can build Fine Horse Exports to supply it |
 | Homeland | Tier 2 Military Industrial Complex |
 

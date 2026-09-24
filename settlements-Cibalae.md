@@ -10,10 +10,10 @@ The settlement of the region of **[Breucia](/Tarnholm/ris-wiki/wiki/regions-Breu
 
 | | Building chain | Level |
 |:-:|---|---|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/eastern__governors_house.png" alt="" width="32"> | [Government (governor)](/Tarnholm/ris-wiki/wiki/buildings-core_building) | [**Governor's House**](/Tarnholm/ris-wiki/wiki/buildings-core_building) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/libyan__region_base.png" alt="" width="32"> | [Region Information](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [**Region Information Scroll**](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/eastern__farms.png" alt="" width="32"> | [Wetland Pastoralism (adaptive husbandry)](/Tarnholm/ris-wiki/wiki/buildings-wetland_pastoralism) | [**Reedland Pasturing (Adaptive husbandry)**](/Tarnholm/ris-wiki/wiki/buildings-wetland_pastoralism) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__agroforestry_1.png" alt="" width="32"> | [Agroforestry](/Tarnholm/ris-wiki/wiki/buildings-agroforestry) | [**Orchards (Rural)**](/Tarnholm/ris-wiki/wiki/buildings-agroforestry) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/eastern__governors_house.png" alt="" width="64"> | [Government (governor)](/Tarnholm/ris-wiki/wiki/buildings-core_building) | [**Governor's House**](/Tarnholm/ris-wiki/wiki/buildings-core_building) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/libyan__region_base.png" alt="" width="64"> | [Region Information](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [**Region Information Scroll**](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/eastern__farms.png" alt="" width="64"> | [Wetland Pastoralism (adaptive husbandry)](/Tarnholm/ris-wiki/wiki/buildings-wetland_pastoralism) | [**Reedland Pasturing (Adaptive husbandry)**](/Tarnholm/ris-wiki/wiki/buildings-wetland_pastoralism) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__agroforestry_1.png" alt="" width="64"> | [Agroforestry](/Tarnholm/ris-wiki/wiki/buildings-agroforestry) | [**Orchards (Rural)**](/Tarnholm/ris-wiki/wiki/buildings-agroforestry) |
 
 ## What can be recruited here
 

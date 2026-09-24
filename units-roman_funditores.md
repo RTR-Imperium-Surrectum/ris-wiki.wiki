@@ -13,14 +13,14 @@
 | Men per unit | 40 | `███·······` 28% |
 | Attack | 5 | `█·········` 0% |
 | Charge bonus | 0 | `█·········` 0% |
-| Defence | 11 | `█·········` 2% |
+| Defence | 10 | `█·········` 1% |
 | &nbsp;&nbsp;· armour | 1 | `█·········` 0% |
-| &nbsp;&nbsp;· defence skill | 10 | `█·········` 5% |
+| &nbsp;&nbsp;· defence skill | 9 | `█·········` 3% |
 | &nbsp;&nbsp;· shield | 0 | `█·········` 0% |
 | Morale | 5 | `█·········` 4% |
 | Discipline | low | |
 | Training | untrained | |
-| Recruitment cost | 713 dn | `█·········` 0% |
+| Recruitment cost | 712 dn | `█·········` 0% |
 | Upkeep per turn | 261 dn | `█·········` 7% |
 | Turns to recruit | 2 |  |
 
@@ -42,9 +42,9 @@
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 11 | — |
+| Total | 10 | — |
 | Armour | 1 | — |
-| Defence skill | 10 | — |
+| Defence skill | 9 | — |
 | Shield | 0 | — |
 | Material | flesh | — |
 
@@ -81,24 +81,16 @@ A core roster unit for 5 factions, each able to raise it anywhere they hold the 
 
 [Italics](/Tarnholm/ris-wiki/wiki/factions-italics) · [Roman Rebels `roman_rebels_1`](/Tarnholm/ris-wiki/wiki/factions-non-playable) _(not playable)_ · [Roman Rebels `roman_rebels_2`](/Tarnholm/ris-wiki/wiki/factions-non-playable) _(not playable)_ · [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii) · [The Roman Senate](/Tarnholm/ris-wiki/wiki/factions-non-playable) _(not playable)_
 
-A further 5 factions can raise it in the provinces below.
-
 <details>
 <summary>Exactly what a settlement must have, route by route (3)</summary>
 
 | Building | Also requires |
 |---|---|
-| Indirect Rule | Garrison Building or Tier 1 Military Industrial Complex · Tier 1 Colony · Camillan area of recruitment |
-| Direct Rule | Garrison Building or Tier 1 Military Industrial Complex · Tier 1 Colony · Camillan area of recruitment |
-| Homeland | Garrison Building or Tier 1 Military Industrial Complex · Camillan area of recruitment |
+| Indirect Rule | Garrison Building or Tier 1 Military Industrial Complex · Tier 1 Colony |
+| Direct Rule | Garrison Building or Tier 1 Military Industrial Complex · Tier 1 Colony |
+| Homeland | Garrison Building or Tier 1 Military Industrial Complex |
 
 </details>
-
-### Areas of recruitment
-
-| Zone | Provinces |
-|---|---:|
-| [Camillan](/Tarnholm/ris-wiki/wiki/tags-specialty-recruitment#camillan) | 41 |
 
 ## Description
 

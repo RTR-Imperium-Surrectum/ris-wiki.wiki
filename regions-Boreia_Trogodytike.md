@@ -11,13 +11,13 @@ its size, its population, what is built there and what it can raise. This one is
 
 | | Trade good | Amount |
 |:-:|---|---:|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/gemstones.png" alt="" width="24"> | [**Gemstones**](/Tarnholm/ris-wiki/wiki/goods-gemstones) | 4 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/copper.png" alt="" width="24"> | [**Copper**](/Tarnholm/ris-wiki/wiki/goods-copper) | 2 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/incense.png" alt="" width="24"> | [**Incense**](/Tarnholm/ris-wiki/wiki/goods-incense) | 2 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/spices.png" alt="" width="24"> | [**Spices**](/Tarnholm/ris-wiki/wiki/goods-spices) | 2 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/dyes.png" alt="" width="24"> | [**Dyes**](/Tarnholm/ris-wiki/wiki/goods-dyes) | 1 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/glass.png" alt="" width="24"> | [**Glass**](/Tarnholm/ris-wiki/wiki/goods-glass) | 1 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/lead.png" alt="" width="24"> | [**Lead**](/Tarnholm/ris-wiki/wiki/goods-lead) | 1 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/gemstones.png" alt="" width="48"> | [**Gemstones**](/Tarnholm/ris-wiki/wiki/goods-gemstones) | 4 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/copper.png" alt="" width="48"> | [**Copper**](/Tarnholm/ris-wiki/wiki/goods-copper) | 2 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/incense.png" alt="" width="48"> | [**Incense**](/Tarnholm/ris-wiki/wiki/goods-incense) | 2 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/spices.png" alt="" width="48"> | [**Spices**](/Tarnholm/ris-wiki/wiki/goods-spices) | 2 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/dyes.png" alt="" width="48"> | [**Dyes**](/Tarnholm/ris-wiki/wiki/goods-dyes) | 1 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/glass.png" alt="" width="48"> | [**Glass**](/Tarnholm/ris-wiki/wiki/goods-glass) | 1 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/lead.png" alt="" width="48"> | [**Lead**](/Tarnholm/ris-wiki/wiki/goods-lead) | 1 |
 
 See the [trade goods reference](/Tarnholm/ris-wiki/wiki/trade-goods) for what each is worth and what it unlocks.
 

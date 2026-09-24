@@ -22,6 +22,21 @@ _Wording varies by culture: 2 versions of this description exist in the game fil
 | Build time | 1 turn |
 | Minimum settlement | town |
 
+**Requirements** — all of these must hold before this level can be built.
+
+- any faction
+- `homeland`
+- the settlement is yours
+- the region does not have the hidden resource `nobuild` (`nobuilding`)
+- Building this item requires the destruction of an existing government building
+
+<details>
+<summary>Show the condition as the game files write it</summary>
+
+- `factions { all, } and homeland and is_player and nobuilding and no_other_government`
+
+</details>
+
 **What it does**
 
 - extra construction points 1
@@ -85,10 +100,10 @@ _Wording varies by culture: 2 versions of this description exist in the game fil
 
 </details>
 
-**Recruitment** — unlocks 689 units. Which of them you can actually raise depends on your faction, your government and the region, exactly as the game files state it.
+**Recruitment** — unlocks 690 units. Which of them you can actually raise depends on your faction, your government and the region, exactly as the game files state it.
 
 <details>
-<summary>Show the 689 units</summary>
+<summary>Show the 690 units</summary>
 
 - Achaian Epilektoi
 - Achaian Epilektoi Phalangites
@@ -269,10 +284,10 @@ _Wording varies by culture: 2 versions of this description exist in the game fil
 - Chaucian Fardimen
 - Chersonesian Hoplites
 - Chian Horophylakes
-- Cilician Archers
 - Cilician Brigands
 - Cilician Cavalry
 - Cilician General's Bodyguard
+- Cilician Neocretan Archers
 - Cilician Pirates
 - Cilician Renowned Pirates
 - Cilician Spearmen
@@ -408,6 +423,7 @@ _Wording varies by culture: 2 versions of this description exist in the game fil
 - Indian Peltasts
 - Indian Spearmen
 - Indian Swordsmen
+- Indian War Elephants
 - Insubrian Infantry
 - Ionian Epibatai
 - Issaian Epibatai
@@ -705,7 +721,6 @@ _Wording varies by culture: 2 versions of this description exist in the game fil
 - Siracenian Cavalry
 - Slave Javelinmen
 - Slave Slingers
-- Slavic Infantry
 - Socii Cavalry Extraordinarii
 - Socii Cohort
 - Socii Extraordinarii
@@ -775,6 +790,7 @@ _Wording varies by culture: 2 versions of this description exist in the game fil
 - Umbrian Skirmishers
 - Umbrian Swordsmen
 - Velites
+- Venedic Infantry
 - Volcaean Axemen
 - Warband (Angons and Swords)
 - Warband (Frameae)
@@ -784,12 +800,15 @@ _Wording varies by culture: 2 versions of this description exist in the game fil
 
 
 <details>
-<summary>What the shorthands in those conditions stand for (1)</summary>
+<summary>What the shorthands in those conditions stand for (4)</summary>
 
 These are the mod's own, quoted from the game files unchanged.
 
 | Shorthand | Stands for |
 |---|---|
+| `homeland` | any one of 221 alternatives — too long to quote here |
+| `no_other_government` | `no_building_tagged government queued` |
+| `nobuilding` | `not hidden_resource nobuild` |
 | `not_slave_supply_built` | `not hidden_resource slave_supply_built factionwide` |
 
 </details>

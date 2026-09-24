@@ -15,17 +15,9 @@
 
 ## What it does
 
-<details>
-<summary>Where these answers come from, and what an unestablished effect means</summary>
-
-What a good **does** is read off the clauses the mod conditions on it — a requirement on a building level, on a numeric effect, or on a recruitment line, including the ones reached through the building file's own aliases. Negated clauses count: withholding something is an effect. Where nothing in the mod conditions on a good, the page says **no effect established** rather than describing what the word suggests.
-
-The mod calls this good `wild_animals` internally; that is the word the conditions on this page are written against.
-
-</details>
 
 - **Lets you build** — 3 building levels: [Hunting Grounds (Rural)](/Tarnholm/ris-wiki/wiki/buildings-hunters), [Fur Market (Rural)](/Tarnholm/ris-wiki/wiki/buildings-hunters), [Wild Animals Supply (Rural)](/Tarnholm/ris-wiki/wiki/buildings-hunters)
-- **Numeric effects where it is present** — trade income +1 (Nomad Communal Herding (Husbandry)); trade income +1 to +2 (Water Covenants (Husbandry)); trade income +1 to +2 (Breeding Stock Exchanges (Husbandry)); trade income +1 (Mast Pasturing (Adaptive husbandry)); trade income +1 to +2 (Forest Gardening (Adaptive husbandry)); trade income +1 to +2 (Managed Woodland Pastures (Adaptive husbandry)); trade income +1 (Reedland Pasturing (Adaptive husbandry)); trade income +1 to +2 (Seasonal Pasture Rotation (Adaptive husbandry)); trade income +1 to +2 (Managed Wetland Pastures (Adaptive husbandry)); public order (happiness) +4 to +6 (Amphitheatre (Leisure)); public order (happiness) +6 to +9 (Colosseum (Leisure))
+- **Numeric effects where it is present** — trade income +1 (Nomad Communal Herding (Husbandry)); trade income +1 to +2 (Water Covenants (Husbandry)); trade income +2 to +3 (Breeding Stock Exchanges (Husbandry)); trade income +1 (Mast Pasturing (Adaptive husbandry)); trade income +1 to +2 (Forest Gardening (Adaptive husbandry)); trade income +1 to +2 (Managed Woodland Pastures (Adaptive husbandry)); trade income +1 (Reedland Pasturing (Adaptive husbandry)); trade income +1 to +2 (Seasonal Pasture Rotation (Adaptive husbandry)); trade income +1 to +2 (Managed Wetland Pastures (Adaptive husbandry)); public order (happiness) +4 to +6 (Amphitheatre (Leisure)); public order (happiness) +6 to +9 (Colosseum (Leisure))
 - **Numeric effects it withholds** — these are granted only where it is absent: trade income +1 (Water Covenants (Husbandry)); trade income +1 (Breeding Stock Exchanges (Husbandry)); trade income +1 (Forest Gardening (Adaptive husbandry)); trade income +1 (Managed Woodland Pastures (Adaptive husbandry)); trade income +1 (Seasonal Pasture Rotation (Adaptive husbandry)); trade income +1 (Managed Wetland Pastures (Adaptive husbandry)); public order (happiness) +3 to +5 (Amphitheatre (Leisure)); public order (happiness) +4 to +7 (Colosseum (Leisure))
 
 ## Where it is found

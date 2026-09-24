@@ -7,13 +7,6 @@ Fertility row on a region page shows. Note what it does and does not do: the eng
 +0.5% population growth per fertility point, and the region-information building subtracts
 exactly that back again, so fertility describes the land without changing how fast it grows.
 
-<details>
-<summary>Where these answers come from, and what an unestablished effect means</summary>
-
-What each value **does** is read off the clauses the mod conditions on it — a requirement on a building level, on a recruitment line, or on a numeric effect, including the ones reached through the building file's own aliases. Negated clauses count: blocking something is an effect. Where nothing in the mod conditions on a value, the entry says **no effect established** rather than describing what the word suggests.
-
-</details>
-
 **14** values. 14 have an effect established in the files; 0 do not.
 
 | Fertility | Regions | Builds | Blocks | Effects | Units |

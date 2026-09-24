@@ -11,11 +11,11 @@ its size, its population, what is built there and what it can raise. This one is
 
 | | Trade good | Amount |
 |:-:|---|---:|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/honey.png" alt="" width="24"> | [**Honey**](/Tarnholm/ris-wiki/wiki/goods-honey) | 3 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/sheep.png" alt="" width="24"> | [**Sheep**](/Tarnholm/ris-wiki/wiki/goods-sheep) | 3 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/fish.png" alt="" width="24"> | [**Fish**](/Tarnholm/ris-wiki/wiki/goods-fish) | 2 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/pottery.png" alt="" width="24"> | [**Pottery**](/Tarnholm/ris-wiki/wiki/goods-pottery) | 2 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/slave_trade.png" alt="" width="24"> | [**Slave Trade**](/Tarnholm/ris-wiki/wiki/goods-slave_trade) | 1 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/honey.png" alt="" width="48"> | [**Honey**](/Tarnholm/ris-wiki/wiki/goods-honey) | 3 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/sheep.png" alt="" width="48"> | [**Sheep**](/Tarnholm/ris-wiki/wiki/goods-sheep) | 3 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/fish.png" alt="" width="48"> | [**Fish**](/Tarnholm/ris-wiki/wiki/goods-fish) | 2 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/pottery.png" alt="" width="48"> | [**Pottery**](/Tarnholm/ris-wiki/wiki/goods-pottery) | 2 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/slave_trade.png" alt="" width="48"> | [**Slave Trade**](/Tarnholm/ris-wiki/wiki/goods-slave_trade) | 1 |
 
 See the [trade goods reference](/Tarnholm/ris-wiki/wiki/trade-goods) for what each is worth and what it unlocks.
 

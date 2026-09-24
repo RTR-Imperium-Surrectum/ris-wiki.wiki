@@ -13,9 +13,9 @@ Pictures are the game's own building art. Where a culture ships none of its own,
 
 | | Level | Cost | Build time | Minimum settlement | Upgrades to |
 |:-:|---|---:|---:|---|---|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__hemp_1.png" alt="" width="28"> | Hemp Farm (Rural) | 600 | 2 | town | Hemp Plantation and Ropemaker (Rural) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__hemp_2.png" alt="" width="28"> | Hemp Plantation and Ropemaker (Rural) | 1,800 | 3 | large town | Cordage Exports (Rural) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__hemp_supply.png" alt="" width="28"> | Cordage Exports (Rural) | 5,400 | 5 | city | — |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__hemp_1.png" alt="" width="56"> | Hemp Farm (Rural) | 600 | 2 | town | Hemp Plantation and Ropemaker (Rural) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__hemp_2.png" alt="" width="56"> | Hemp Plantation and Ropemaker (Rural) | 1,800 | 3 | large town | Cordage Exports (Rural) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__hemp_supply.png" alt="" width="56"> | Cordage Exports (Rural) | 5,400 | 5 | city | — |
 
 Costs in denarii, build time in turns.
 
@@ -35,6 +35,21 @@ In Iberia and northern Africa meanwhile the hemp plant has not yet appeared, how
 | Build time | 2 turns |
 | Minimum settlement | town |
 | Upgrades to | Hemp Plantation and Ropemaker (Rural) |
+
+**Requirements** — all of these must hold before this level can be built.
+
+- any faction
+- the region does not have the hidden resource `nobuild` (`nobuilding`)
+- the region has the hemp resource
+- no building tagged `rural_exploits` is built or queued here (`no_other_rural_exploits`)
+- Government Building
+
+<details>
+<summary>Show the condition as the game files write it</summary>
+
+- `factions { all, } and nobuilding and resource hemp and no_other_rural_exploits and requires_gov`
+
+</details>
 
 **What it does**
 
@@ -57,15 +72,31 @@ In Iberia and northern Africa meanwhile the hemp plant has not yet appeared, how
 | Minimum settlement | large town |
 | Upgrades to | Cordage Exports (Rural) |
 
+**Requirements** — all of these must hold before this level can be built.
+
+- any faction
+- the region does not have the hidden resource `nobuild` (`nobuilding`)
+- the region has the hemp resource
+- Government Building
+
+<details>
+<summary>Show the condition as the game files write it</summary>
+
+- `factions { all, } and nobuilding and resource hemp and requires_gov`
+
+</details>
+
 **What it does**
 
 - +12 taxable income
 
 <details>
-<summary>Show 2 effects that apply only in the circumstances shown</summary>
+<summary>Show 4 effects that apply only in the circumstances shown</summary>
 
 - +1 public order (happiness) — only when `not hidden_resource aor_iberian and not hidden_resource aor_libyan and not hidden_resource aor_numidian and factions { indian, scythian, }`
+- Additional happiness as people of your culture enjoy using hemp for intoxication — only when `not hidden_resource aor_iberian and not hidden_resource aor_libyan and not hidden_resource aor_numidian and factions { indian, scythian, }`
 - +1 trade income — only when `hidden_resource aor_iberian or hidden_resource aor_libyan or hidden_resource aor_numidian`
+- Additional trade bonus due to esparto grass instead of hemp in Iberia, Mauretania and Libya — only when `hidden_resource aor_iberian or hidden_resource aor_libyan or hidden_resource aor_numidian`
 
 </details>
 
@@ -85,16 +116,51 @@ In Iberia and northern Africa meanwhile the hemp plant has not yet appeared, how
 | Build time | 5 turns |
 | Minimum settlement | city |
 
+**Requirements** — all of these must hold before this level can be built.
+
+- any faction
+- Local Market at Local Market or above is built here
+- the region does not have the hidden resource `nobuild` (`nobuilding`)
+- the region has the hemp resource
+- anywhere in your empire does not have the hidden resource `hemp_supply_built` (`not_hemp_supply_built`)
+- Direct Rule or Homeland
+
+<details>
+<summary>Show the condition as the game files write it</summary>
+
+- `factions { all, } and building_present_min_level market market and nobuilding and resource hemp and not_hemp_supply_built and direct_govs`
+
+</details>
+
 **What it does**
 
 - +16 taxable income
+- (Faction) Ports gain +1 special attack for ships and slingers (does not stack with local hemp, but can stack with pitch and timber on higher level ports)
 
 <details>
-<summary>Show 3 effects that apply only in the circumstances shown</summary>
+<summary>Show 5 effects that apply only in the circumstances shown</summary>
 
 - +2 public order (happiness) — only when `not hidden_resource aor_iberian and not hidden_resource aor_libyan and not hidden_resource aor_numidian and factions { indian, scythian, }`
+- Additional happiness as people of your culture enjoy using hemp for intoxication — only when `not hidden_resource aor_iberian and not hidden_resource aor_libyan and not hidden_resource aor_numidian and factions { indian, scythian, }`
 - +1 trade income — only when `not hidden_resource aor_iberian and not hidden_resource aor_libyan and not hidden_resource aor_numidian`
 - +2 trade income — only when `hidden_resource aor_iberian or hidden_resource aor_libyan or hidden_resource aor_numidian`
+- Additional trade bonus due to esparto grass instead of hemp in Iberia, Mauretania and Libya — only when `hidden_resource aor_iberian or hidden_resource aor_libyan or hidden_resource aor_numidian`
+
+</details>
+
+
+<details>
+<summary>What the shorthands in those conditions stand for (5)</summary>
+
+These are the mod's own, quoted from the game files unchanged.
+
+| Shorthand | Stands for |
+|---|---|
+| `direct_govs` | `building_present governmentC or building_present governmentD` |
+| `no_other_rural_exploits` | `no_building_tagged rural_exploits queued` |
+| `nobuilding` | `not hidden_resource nobuild` |
+| `not_hemp_supply_built` | `not hidden_resource hemp_supply_built factionwide` |
+| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD or not is_player` |
 
 </details>
 

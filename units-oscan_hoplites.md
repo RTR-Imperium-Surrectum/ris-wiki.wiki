@@ -11,17 +11,17 @@
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 28% |
-| Attack | 14 | `███████···` 73% |
+| Attack | 14 | `███████···` 72% |
 | Charge bonus | 13 | `█████·····` 53% |
-| Defence | 44 | `████████··` 84% |
+| Defence | 44 | `█████████·` 85% |
 | &nbsp;&nbsp;· armour | 9 | `█████·····` 51% |
-| &nbsp;&nbsp;· defence skill | 30 | `█████████·` 94% |
+| &nbsp;&nbsp;· defence skill | 30 | `█████████·` 93% |
 | &nbsp;&nbsp;· shield | 5 | `██████····` 58% |
 | Morale | 12 | `██████····` 58% |
 | Discipline | normal | |
 | Training | highly_trained | |
-| Recruitment cost | 1,762 dn | `████······` 37% |
-| Upkeep per turn | 645 dn | `█████·····` 54% |
+| Recruitment cost | 1,802 dn | `████······` 37% |
+| Upkeep per turn | 660 dn | `██████····` 56% |
 | Turns to recruit | 3 |  |
 
 ### Weapons
@@ -88,9 +88,9 @@ Any faction holding one of the provinces below can field it.
 
 | Building | Also requires |
 |---|---|
-| Direct Rule | Tier 3 Military Industrial Complex · Tier 2 Colony |
+| Direct Rule | Tier 2 Military Industrial Complex · Tier 2 Colony |
 | Homeland | Tier 2 Military Industrial Complex |
-| Region Information Scroll | Tier 3 Military Industrial Complex · Oscan area of recruitment · not Samnite area of recruitment · not Campanian area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built |
+| Region Information Scroll | Tier 2 Military Industrial Complex · Oscan area of recruitment · not Samnite area of recruitment · not Campanian area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built |
 
 </details>
 

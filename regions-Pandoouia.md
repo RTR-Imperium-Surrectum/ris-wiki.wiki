@@ -11,12 +11,12 @@ its size, its population, what is built there and what it can raise. This one is
 
 | | Trade good | Amount |
 |:-:|---|---:|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/salt.png" alt="" width="24"> | [**Salt**](/Tarnholm/ris-wiki/wiki/goods-salt) | 5 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/elephants.png" alt="" width="24"> | [**Elephants**](/Tarnholm/ris-wiki/wiki/goods-elephants) | 2 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/sulphur.png" alt="" width="24"> | [**Sulphur**](/Tarnholm/ris-wiki/wiki/goods-sulphur) | 2 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/wild_animals.png" alt="" width="24"> | [**Wild Animals**](/Tarnholm/ris-wiki/wiki/goods-wild_animals) | 2 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/gold.png" alt="" width="24"> | [**Gold**](/Tarnholm/ris-wiki/wiki/goods-gold) | 1 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/honey.png" alt="" width="24"> | [**Honey**](/Tarnholm/ris-wiki/wiki/goods-honey) | 1 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/salt.png" alt="" width="48"> | [**Salt**](/Tarnholm/ris-wiki/wiki/goods-salt) | 5 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/elephants.png" alt="" width="48"> | [**Elephants**](/Tarnholm/ris-wiki/wiki/goods-elephants) | 2 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/sulphur.png" alt="" width="48"> | [**Sulphur**](/Tarnholm/ris-wiki/wiki/goods-sulphur) | 2 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/wild_animals.png" alt="" width="48"> | [**Wild Animals**](/Tarnholm/ris-wiki/wiki/goods-wild_animals) | 2 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/gold.png" alt="" width="48"> | [**Gold**](/Tarnholm/ris-wiki/wiki/goods-gold) | 1 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/honey.png" alt="" width="48"> | [**Honey**](/Tarnholm/ris-wiki/wiki/goods-honey) | 1 |
 
 See the [trade goods reference](/Tarnholm/ris-wiki/wiki/trade-goods) for what each is worth and what it unlocks.
 

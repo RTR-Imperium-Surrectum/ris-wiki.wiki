@@ -10,18 +10,18 @@
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 30 | `█·········` 7% |
-| Attack | 13 | `██████····` 64% |
+| Men per unit | 30 | `█·········` 8% |
+| Attack | 13 | `██████····` 62% |
 | Charge bonus | 29 | `█████████·` 88% |
-| Defence | 35 | `██████····` 58% |
+| Defence | 35 | `██████····` 59% |
 | &nbsp;&nbsp;· armour | 13 | `████████··` 77% |
-| &nbsp;&nbsp;· defence skill | 18 | `████······` 39% |
+| &nbsp;&nbsp;· defence skill | 18 | `████······` 38% |
 | &nbsp;&nbsp;· shield | 4 | `█████·····` 49% |
 | Morale | 12 | `██████····` 58% |
 | Discipline | normal | |
 | Training | trained | |
-| Recruitment cost | 2,523 dn | `███████···` 73% |
-| Upkeep per turn | 1,016 dn | `█████████·` 91% |
+| Recruitment cost | 2,559 dn | `███████···` 73% |
+| Upkeep per turn | 1,030 dn | `█████████·` 90% |
 | Turns to recruit | 4 |  |
 
 ### Weapons
@@ -88,7 +88,7 @@ Any faction holding one of the provinces below can field it.
 |---|---|
 | Direct Rule | Tier 3 Military Industrial Complex · Tier 2 Colony · Requires horses resource, if not available locally you can build Fine Horse Exports to supply it |
 | Homeland | Tier 2 Military Industrial Complex |
-| Region Information Scroll | Tier 3 Military Industrial Complex · Requires horses resource, if not available locally you can build Fine Horse Exports to supply it · Campanian area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built |
+| Region Information Scroll | Tier 2 Military Industrial Complex · Requires horses resource, if not available locally you can build Fine Horse Exports to supply it · Campanian area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built |
 
 </details>
 

@@ -13,15 +13,15 @@
 | Men per unit | 40 | `███·······` 28% |
 | Attack | 9 | `█·········` 14% |
 | Charge bonus | 8 | `███·······` 31% |
-| Defence | 39 | `███████···` 70% |
-| &nbsp;&nbsp;· armour | 7 | `████······` 42% |
-| &nbsp;&nbsp;· defence skill | 27 | `█████████·` 86% |
+| Defence | 39 | `███████···` 72% |
+| &nbsp;&nbsp;· armour | 7 | `████······` 43% |
+| &nbsp;&nbsp;· defence skill | 27 | `████████··` 84% |
 | &nbsp;&nbsp;· shield | 5 | `██████····` 58% |
 | Morale | 12 | `██████····` 58% |
 | Discipline | normal | |
 | Training | highly_trained | |
-| Recruitment cost | 2,101 dn | `██████····` 55% |
-| Upkeep per turn | 769 dn | `████████··` 75% |
+| Recruitment cost | 2,127 dn | `██████····` 55% |
+| Upkeep per turn | 778 dn | `████████··` 75% |
 | Turns to recruit | 3 |  |
 
 ### Weapons
@@ -91,11 +91,11 @@ Any faction holding one of the provinces below can field it.
 
 | Building | Also requires |
 |---|---|
-| Region Information Scroll | Trade Port · Herakleiote area of recruitment · Any Government \| Tier 2 Colony not built |
-| Indirect Rule | Trade Port · Tier 1 Colony |
-| Direct Rule | Trade Port · Tier 1 Colony |
-| Homeland | Trade Port |
-| Region Information Scroll | Trade Port · Herakleiote area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built |
+| Region Information Scroll | Trade Port · Garrison Building or Tier 1 Military Industrial Complex · Herakleiote area of recruitment · Any Government \| Tier 2 Colony not built |
+| Indirect Rule | Trade Port · Garrison Building or Tier 1 Military Industrial Complex · Tier 1 Colony |
+| Direct Rule | Trade Port · Garrison Building or Tier 1 Military Industrial Complex · Tier 1 Colony |
+| Homeland | Trade Port · Garrison Building or Tier 1 Military Industrial Complex |
+| Region Information Scroll | Trade Port · Garrison Building or Tier 1 Military Industrial Complex · Herakleiote area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built |
 
 </details>
 

@@ -646,7 +646,7 @@ Acquisition is tied to the trait: [Wealthy](/Tarnholm/ris-wiki/wiki/traits-w#wea
 
 > "I don’t mind if they fight and die for us. Just don’t allow the foreigners a vote" A true Roman who wishes to keep the citizenship exclusive.
 
-Acquisition is tied to the trait: [Roman Culture](/Tarnholm/ris-wiki/wiki/traits-r#roman-culture).
+Acquisition is tied to the trait: [Italic Culture](/Tarnholm/ris-wiki/wiki/traits-i#italic-culture).
 
 <details>
 <summary>Cultures that never receive it (19)</summary>

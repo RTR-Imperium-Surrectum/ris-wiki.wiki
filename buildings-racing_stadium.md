@@ -13,10 +13,10 @@ Pictures are the game's own building art. Where a culture ships none of its own,
 
 | | Level | Cost | Build time | Minimum settlement | Upgrades to |
 |:-:|---|---:|---:|---|---|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__small_stadium.png" alt="" width="28"> | Racing Course (Leisure) | 3,500 | 4 | large town | Stadion (Leisure) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__stadium.png" alt="" width="28"> | Stadion (Leisure) | 7,000 | 6 | city | Hippodrome (Leisure) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__large_stadium.png" alt="" width="28"> | Hippodrome (Leisure) | 10,500 | 8 | large city | Huge Hippodrome (Leisure) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__huge_stadium.png" alt="" width="28"> | Huge Hippodrome (Leisure) | 17,500 | 9 | huge city | — |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__small_stadium.png" alt="" width="56"> | Racing Course (Leisure) | 3,500 | 4 | large town | Stadion (Leisure) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__stadium.png" alt="" width="56"> | Stadion (Leisure) | 7,000 | 6 | city | Hippodrome (Leisure) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__large_stadium.png" alt="" width="56"> | Hippodrome (Leisure) | 10,500 | 8 | large city | Huge Hippodrome (Leisure) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__huge_stadium.png" alt="" width="56"> | Huge Hippodrome (Leisure) | 17,500 | 9 | huge city | — |
 
 Costs in denarii, build time in turns.
 
@@ -37,6 +37,21 @@ _Wording varies by culture: 10 versions of this description exist in the game fi
 | Minimum settlement | large town |
 | Upgrades to | Stadion (Leisure) |
 
+**Requirements** — all of these must hold before this level can be built.
+
+- any faction
+- the region does not have the hidden resource `nobuild` (`nobuilding`)
+- Government Building
+- no building tagged `entertainment` is built or queued here (`no_other_entertainment`)
+- Local Market at Local Market or above is built here — or — Any Temple
+
+<details>
+<summary>Show the condition as the game files write it</summary>
+
+- `factions { all, } and nobuilding and requires_gov and no_other_entertainment and building_present_min_level market market or temple`
+
+</details>
+
 **What it does**
 
 - +1 public order (happiness)
@@ -44,11 +59,14 @@ _Wording varies by culture: 10 versions of this description exist in the game fi
 - taxable income -8 to -2, scaling with settlement size _(player only)_
 
 <details>
-<summary>Show 13 effects that apply only in the circumstances shown</summary>
+<summary>Show 16 effects that apply only in the circumstances shown</summary>
 
 - can stage races — only when `equestrian_factions and not horse_supply and camel_supply`
 - can stage races — only when `equestrian_factions and horse_supply and not camel_supply`
 - can stage races — only when `equestrian_factions and horse_supply and camel_supply`
+- Races enabled due to racing resource: horses, camels (local or supplied) — only when `equestrian_factions and horse_supply and not camel_supply`
+- Races enabled due to racing resource: horses, camels (local or supplied) — only when `equestrian_factions and not horse_supply and camel_supply`
+- Races enabled due to racing resource: horses, camels (local or supplied) — only when `equestrian_factions and horse_supply and camel_supply`
 - -2 taxable income — only when `size1 and building_present_min_level racing_stadium small_stadium and not is_player`
 - -3 taxable income — only when `size2 and building_present_min_level racing_stadium small_stadium and not is_player`
 - -3 taxable income — only when `size3 and building_present_min_level racing_stadium small_stadium and not is_player`
@@ -129,6 +147,21 @@ _Wording varies by culture: 11 versions of this description exist in the game fi
 | Minimum settlement | city |
 | Upgrades to | Hippodrome (Leisure) |
 
+**Requirements** — all of these must hold before this level can be built.
+
+- your faction is not one of `germanic`
+- Local Market at Forum or above is built here
+- the region does not have the hidden resource `nobuild` (`nobuilding`)
+- Government Building
+- no building tagged `entertainment` is built or queued here (`no_other_entertainment`)
+
+<details>
+<summary>Show the condition as the game files write it</summary>
+
+- `not factions { germanic, } and building_present_min_level market forum and nobuilding and requires_gov and no_other_entertainment`
+
+</details>
+
 **What it does**
 
 - +3 public order (happiness)
@@ -136,11 +169,14 @@ _Wording varies by culture: 11 versions of this description exist in the game fi
 - taxable income -9 to -5, scaling with settlement size _(player only)_
 
 <details>
-<summary>Show 13 effects that apply only in the circumstances shown</summary>
+<summary>Show 16 effects that apply only in the circumstances shown</summary>
 
 - can stage races — only when `not horse_supply and camel_supply`
 - can stage races — only when `horse_supply and not camel_supply`
 - can stage races — only when `horse_supply and camel_supply`
+- Races enabled due to racing resource: horses, camels (local or supplied) — only when `horse_supply and not camel_supply`
+- Races enabled due to racing resource: horses, camels (local or supplied) — only when `not horse_supply and camel_supply`
+- Races enabled due to racing resource: horses, camels (local or supplied) — only when `horse_supply and camel_supply`
 - -5 taxable income — only when `size1 and building_present_min_level racing_stadium stadium and not is_player`
 - -5 taxable income — only when `size2 and building_present_min_level racing_stadium stadium and not is_player`
 - -6 taxable income — only when `size3 and building_present_min_level racing_stadium stadium and not is_player`
@@ -220,6 +256,22 @@ _Wording varies by culture: 3 versions of this description exist in the game fil
 | Minimum settlement | large city |
 | Upgrades to | Huge Hippodrome (Leisure) |
 
+**Requirements** — all of these must hold before this level can be built.
+
+- your faction is one of `anatolian, e_hellenistic, w_hellenistic, egyptian, greek, carthaginian, roman`
+- Local Market at Forum or above is built here
+- the region does not have the hidden resource `nobuild` (`nobuilding`)
+- Government Building
+- no building tagged `entertainment` is built or queued here (`no_other_entertainment`)
+- Requires horses resource, if not available locally you can build Fine Horse Exports to supply it
+
+<details>
+<summary>Show the condition as the game files write it</summary>
+
+- `factions { anatolian, e_hellenistic, w_hellenistic, egyptian, greek, carthaginian, roman, } and building_present_min_level market forum and nobuilding and requires_gov and no_other_entertainment and horse_supply`
+
+</details>
+
 **What it does**
 
 - +5 public order (happiness)
@@ -227,9 +279,10 @@ _Wording varies by culture: 3 versions of this description exist in the game fil
 - taxable income -12 to -8, scaling with settlement size _(player only)_
 
 <details>
-<summary>Show 11 effects that apply only in the circumstances shown</summary>
+<summary>Show 12 effects that apply only in the circumstances shown</summary>
 
 - can stage races — only when `horse_supply`
+- Races enabled due to racing resource: horses (local or supplied) — only when `horse_supply`
 - -8 taxable income — only when `size1 and building_present_min_level racing_stadium large_stadium and not is_player`
 - -8 taxable income — only when `size2 and building_present_min_level racing_stadium large_stadium and not is_player`
 - -9 taxable income — only when `size3 and building_present_min_level racing_stadium large_stadium and not is_player`
@@ -309,6 +362,21 @@ _Wording varies by culture: 3 versions of this description exist in the game fil
 | Build time | 9 turns |
 | Minimum settlement | huge city |
 
+**Requirements** — all of these must hold before this level can be built.
+
+- your faction is one of `e_hellenistic, w_hellenistic, greek, roman`
+- Local Market at Large Forum or above is built here
+- the region does not have the hidden resource `nobuild` (`nobuilding`)
+- Government Building
+- no building tagged `entertainment` is built or queued here (`no_other_entertainment`)
+
+<details>
+<summary>Show the condition as the game files write it</summary>
+
+- `factions { e_hellenistic, w_hellenistic, greek, roman, } and building_present_min_level market great_forum and nobuilding and requires_gov and no_other_entertainment`
+
+</details>
+
 **What it does**
 
 - +8 public order (happiness)
@@ -316,9 +384,10 @@ _Wording varies by culture: 3 versions of this description exist in the game fil
 - taxable income -16 to -12, scaling with settlement size _(player only)_
 
 <details>
-<summary>Show 11 effects that apply only in the circumstances shown</summary>
+<summary>Show 12 effects that apply only in the circumstances shown</summary>
 
 - can stage races — only when `horse_supply`
+- Races enabled due to racing resource: horses (local or supplied) — only when `horse_supply`
 - -12 taxable income — only when `size1 and building_present_min_level racing_stadium huge_stadium and not is_player`
 - -12 taxable income — only when `size2 and building_present_min_level racing_stadium huge_stadium and not is_player`
 - -13 taxable income — only when `size3 and building_present_min_level racing_stadium huge_stadium and not is_player`
@@ -384,7 +453,7 @@ _Wording varies by culture: 3 versions of this description exist in the game fil
 
 
 <details>
-<summary>What the shorthands in those conditions stand for (13)</summary>
+<summary>What the shorthands in those conditions stand for (17)</summary>
 
 These are the mod's own, quoted from the game files unchanged.
 
@@ -393,6 +462,9 @@ These are the mod's own, quoted from the game files unchanged.
 | `camel_supply` | `resource camels or hidden_resource camel_supply_built factionwide` |
 | `equestrian_factions` | `factions { arab, iranian, libyan, eastern, scythian, }` |
 | `horse_supply` | `resource horses or hidden_resource horse_supply_built factionwide` |
+| `no_other_entertainment` | `no_building_tagged entertainment queued` |
+| `nobuilding` | `not hidden_resource nobuild` |
+| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD or not is_player` |
 | `size1` | `major_event "empire_size1"` |
 | `size10` | `major_event "empire_size10"` |
 | `size2` | `major_event "empire_size2"` |
@@ -403,6 +475,7 @@ These are the mod's own, quoted from the game files unchanged.
 | `size7` | `major_event "empire_size7"` |
 | `size8` | `major_event "empire_size8"` |
 | `size9` | `major_event "empire_size9"` |
+| `temple` | `building_present_min_level temples_standard temple` |
 
 </details>
 

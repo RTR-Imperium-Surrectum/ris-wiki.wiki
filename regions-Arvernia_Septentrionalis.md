@@ -11,9 +11,9 @@ its size, its population, what is built there and what it can raise. This one is
 
 | | Trade good | Amount |
 |:-:|---|---:|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/flax.png" alt="" width="24"> | [**Flax**](/Tarnholm/ris-wiki/wiki/goods-flax) | 1 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/grain.png" alt="" width="24"> | [**Grain**](/Tarnholm/ris-wiki/wiki/goods-grain) | 1 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/tin.png" alt="" width="24"> | [**Tin**](/Tarnholm/ris-wiki/wiki/goods-tin) | 1 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/flax.png" alt="" width="48"> | [**Flax**](/Tarnholm/ris-wiki/wiki/goods-flax) | 1 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/grain.png" alt="" width="48"> | [**Grain**](/Tarnholm/ris-wiki/wiki/goods-grain) | 1 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/tin.png" alt="" width="48"> | [**Tin**](/Tarnholm/ris-wiki/wiki/goods-tin) | 1 |
 
 See the [trade goods reference](/Tarnholm/ris-wiki/wiki/trade-goods) for what each is worth and what it unlocks.
 

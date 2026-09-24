@@ -10,17 +10,17 @@ The settlement of the region of **[Mallotis](/Tarnholm/ris-wiki/wiki/regions-Mal
 
 | | Building chain | Level |
 |:-:|---|---|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__governors_villa.png" alt="" width="32"> | [Government (governor)](/Tarnholm/ris-wiki/wiki/buildings-core_building) | [**Governor's Villa**](/Tarnholm/ris-wiki/wiki/buildings-core_building) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/e_hellenistic__wooden_pallisade.png" alt="" width="32"> | [Walls](/Tarnholm/ris-wiki/wiki/buildings-defenses) | [**Wooden Palisade**](/Tarnholm/ris-wiki/wiki/buildings-defenses) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/e_hellenistic__gov2.png" alt="" width="32"> | [Government (indirect rule)](/Tarnholm/ris-wiki/wiki/buildings-governmentb) | [**Indirect Rule**](/Tarnholm/ris-wiki/wiki/buildings-governmentb) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__cisterns.png" alt="" width="32"> | [Sanitation](/Tarnholm/ris-wiki/wiki/buildings-health) | [**Cisterns (Sanitation)**](/Tarnholm/ris-wiki/wiki/buildings-health) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/e_hellenistic__region_base.png" alt="" width="32"> | [Region Information](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [**Region Information Scroll**](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/e_hellenistic__market.png" alt="" width="32"> | [Traders](/Tarnholm/ris-wiki/wiki/buildings-market) | [**Local Market**](/Tarnholm/ris-wiki/wiki/buildings-market) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/e_hellenistic__port.png" alt="" width="32"> | [Ports](/Tarnholm/ris-wiki/wiki/buildings-port_buildings) | [**Trade Port**](/Tarnholm/ris-wiki/wiki/buildings-port_buildings) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__temple.png" alt="" width="32"> | [Temples](/Tarnholm/ris-wiki/wiki/buildings-temples_standard) | [**Temple**](/Tarnholm/ris-wiki/wiki/buildings-temples_standard) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/e_hellenistic__farms_1.png" alt="" width="32"> | [Wetland Pastoralism (adaptive husbandry)](/Tarnholm/ris-wiki/wiki/buildings-wetland_pastoralism) | [**Seasonal Pasture Rotation (Adaptive husbandry)**](/Tarnholm/ris-wiki/wiki/buildings-wetland_pastoralism) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__hides_1.png" alt="" width="32"> | [Hides Industry](/Tarnholm/ris-wiki/wiki/buildings-hides_industry) | [**Tannery (Urban)**](/Tarnholm/ris-wiki/wiki/buildings-hides_industry) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__hemp_1.png" alt="" width="32"> | [Hemp Production](/Tarnholm/ris-wiki/wiki/buildings-hemp_cultivation) | [**Hemp Farm (Rural)**](/Tarnholm/ris-wiki/wiki/buildings-hemp_cultivation) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__governors_villa.png" alt="" width="64"> | [Government (governor)](/Tarnholm/ris-wiki/wiki/buildings-core_building) | [**Governor's Villa**](/Tarnholm/ris-wiki/wiki/buildings-core_building) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/e_hellenistic__wooden_pallisade.png" alt="" width="64"> | [Walls](/Tarnholm/ris-wiki/wiki/buildings-defenses) | [**Wooden Palisade**](/Tarnholm/ris-wiki/wiki/buildings-defenses) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/e_hellenistic__gov2.png" alt="" width="64"> | [Government (indirect rule)](/Tarnholm/ris-wiki/wiki/buildings-governmentb) | [**Indirect Rule**](/Tarnholm/ris-wiki/wiki/buildings-governmentb) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__cisterns.png" alt="" width="64"> | [Sanitation](/Tarnholm/ris-wiki/wiki/buildings-health) | [**Cisterns (Sanitation)**](/Tarnholm/ris-wiki/wiki/buildings-health) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/e_hellenistic__region_base.png" alt="" width="64"> | [Region Information](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [**Region Information Scroll**](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/e_hellenistic__market.png" alt="" width="64"> | [Traders](/Tarnholm/ris-wiki/wiki/buildings-market) | [**Local Market**](/Tarnholm/ris-wiki/wiki/buildings-market) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/e_hellenistic__port.png" alt="" width="64"> | [Ports](/Tarnholm/ris-wiki/wiki/buildings-port_buildings) | [**Trade Port**](/Tarnholm/ris-wiki/wiki/buildings-port_buildings) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__temple.png" alt="" width="64"> | [Temples](/Tarnholm/ris-wiki/wiki/buildings-temples_standard) | [**Temple**](/Tarnholm/ris-wiki/wiki/buildings-temples_standard) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/e_hellenistic__farms_1.png" alt="" width="64"> | [Wetland Pastoralism (adaptive husbandry)](/Tarnholm/ris-wiki/wiki/buildings-wetland_pastoralism) | [**Seasonal Pasture Rotation (Adaptive husbandry)**](/Tarnholm/ris-wiki/wiki/buildings-wetland_pastoralism) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__hides_1.png" alt="" width="64"> | [Hides Industry](/Tarnholm/ris-wiki/wiki/buildings-hides_industry) | [**Tannery (Urban)**](/Tarnholm/ris-wiki/wiki/buildings-hides_industry) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__hemp_1.png" alt="" width="64"> | [Hemp Production](/Tarnholm/ris-wiki/wiki/buildings-hemp_cultivation) | [**Hemp Farm (Rural)**](/Tarnholm/ris-wiki/wiki/buildings-hemp_cultivation) |
 
 ## What can be recruited here
 
@@ -30,11 +30,11 @@ _Nothing can be raised here at the campaign start._
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|
-| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/ballistas.png" alt="" width="41" height="56"> | [**Ballistas**](/Tarnholm/ris-wiki/wiki/units-ballistas) | [Armourer (Industry)](/Tarnholm/ris-wiki/wiki/buildings-smith), [Foundry (Industry)](/Tarnholm/ris-wiki/wiki/buildings-smith) | 1,753 | 642 |
-| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/lithoboloi.png" alt="" width="41" height="56"> | [**Lithoboloi**](/Tarnholm/ris-wiki/wiki/units-lithoboloi) | [Armourer (Industry)](/Tarnholm/ris-wiki/wiki/buildings-smith), [Foundry (Industry)](/Tarnholm/ris-wiki/wiki/buildings-smith) | 2,533 | 927 |
+| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/ballistas.png" alt="" width="41" height="56"> | [**Ballistas**](/Tarnholm/ris-wiki/wiki/units-ballistas) | [Armourer (Industry)](/Tarnholm/ris-wiki/wiki/buildings-smith), [Foundry (Industry)](/Tarnholm/ris-wiki/wiki/buildings-smith) | 1,797 | 658 |
+| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/lithoboloi.png" alt="" width="41" height="56"> | [**Lithoboloi**](/Tarnholm/ris-wiki/wiki/units-lithoboloi) | [Armourer (Industry)](/Tarnholm/ris-wiki/wiki/buildings-smith), [Foundry (Industry)](/Tarnholm/ris-wiki/wiki/buildings-smith) | 2,592 | 949 |
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|
-| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/large_lithoboloi.png" alt="" width="41" height="56"> | [**Large Lithoboloi**](/Tarnholm/ris-wiki/wiki/units-large_lithoboloi) | [Foundry (Industry)](/Tarnholm/ris-wiki/wiki/buildings-smith) | 3,073 | 1,125 |
+| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/large_lithoboloi.png" alt="" width="41" height="56"> | [**Large Lithoboloi**](/Tarnholm/ris-wiki/wiki/units-large_lithoboloi) | [Foundry (Industry)](/Tarnholm/ris-wiki/wiki/buildings-smith) | 3,132 | 1,146 |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

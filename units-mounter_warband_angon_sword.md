@@ -12,15 +12,15 @@
 |---|---:|---|
 | Attack | 15 | `████████··` 84% |
 | Charge bonus | 31 | `█████████·` 92% |
-| Defence | 43 | `████████··` 82% |
+| Defence | 43 | `████████··` 83% |
 | &nbsp;&nbsp;· armour | 14 | `████████··` 80% |
-| &nbsp;&nbsp;· defence skill | 24 | `███████···` 70% |
+| &nbsp;&nbsp;· defence skill | 24 | `███████···` 68% |
 | &nbsp;&nbsp;· shield | 5 | `██████····` 58% |
 | Morale | 14 | `████████··` 80% |
 | Discipline | normal | |
 | Training | trained | |
-| Recruitment cost | 2,937 dn | `████████··` 84% |
-| Upkeep per turn | 1,182 dn | `██████████` 96% |
+| Recruitment cost | 3,021 dn | `████████··` 84% |
+| Upkeep per turn | 1,216 dn | `██████████` 96% |
 | Turns to recruit | 4 |  |
 
 ### Weapons
@@ -88,7 +88,7 @@ A core roster unit for 13 factions, each able to raise it anywhere they hold the
 
 | Building | Also requires |
 |---|---|
-| Direct Rule | Tier 3 Military Industrial Complex · Suebi reforms 2 · Tier 2 Colony · Requires horses resource, if not available locally you can build Fine Horse Exports to supply it |
+| Direct Rule | Tier 2 Military Industrial Complex · Suebi reforms 2 · Tier 2 Colony · Requires horses resource, if not available locally you can build Fine Horse Exports to supply it |
 | Homeland | Tier 2 Military Industrial Complex · Suebi reforms 2 |
 
 </details>

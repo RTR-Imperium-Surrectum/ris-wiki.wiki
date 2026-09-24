@@ -11,11 +11,11 @@ its size, its population, what is built there and what it can raise. This one is
 
 | | Trade good | Amount |
 |:-:|---|---:|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/camels.png" alt="" width="24"> | [**Camels**](/Tarnholm/ris-wiki/wiki/goods-camels) | 2 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/gemstones.png" alt="" width="24"> | [**Gemstones**](/Tarnholm/ris-wiki/wiki/goods-gemstones) | 2 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/iron.png" alt="" width="24"> | [**Iron**](/Tarnholm/ris-wiki/wiki/goods-iron) | 2 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/spices.png" alt="" width="24"> | [**Spices**](/Tarnholm/ris-wiki/wiki/goods-spices) | 2 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/cotton.png" alt="" width="24"> | [**Cotton**](/Tarnholm/ris-wiki/wiki/goods-cotton) | 1 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/camels.png" alt="" width="48"> | [**Camels**](/Tarnholm/ris-wiki/wiki/goods-camels) | 2 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/gemstones.png" alt="" width="48"> | [**Gemstones**](/Tarnholm/ris-wiki/wiki/goods-gemstones) | 2 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/iron.png" alt="" width="48"> | [**Iron**](/Tarnholm/ris-wiki/wiki/goods-iron) | 2 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/spices.png" alt="" width="48"> | [**Spices**](/Tarnholm/ris-wiki/wiki/goods-spices) | 2 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/cotton.png" alt="" width="48"> | [**Cotton**](/Tarnholm/ris-wiki/wiki/goods-cotton) | 1 |
 
 See the [trade goods reference](/Tarnholm/ris-wiki/wiki/trade-goods) for what each is worth and what it unlocks.
 

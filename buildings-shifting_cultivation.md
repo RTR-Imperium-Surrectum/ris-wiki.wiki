@@ -13,11 +13,11 @@ Pictures are the game's own building art. Where a culture ships none of its own,
 
 | | Level | Cost | Build time | Minimum settlement | Upgrades to |
 |:-:|---|---:|---:|---|---|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__shifting_cultivation_fields.png" alt="" width="28"> | Slash and Burn (Crops) | 1,000 | 1 | town | Assart Clearings (Crops) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__slash_and_burn.png" alt="" width="28"> | Assart Clearings (Crops) | 2,000 | 2 | large town | Rotational Grove Fields (Crops) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__rotational_grove_fields.png" alt="" width="28"> | Rotational Grove Fields (Crops) | 3,000 | 3 | city | Lowland Deforestation (Crops) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__deforestation_efforts.png" alt="" width="28"> | Lowland Deforestation (Crops) | 6,800 | 10 | large city | Reclaimed Woodland Estates (Crops) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__reclaimed_estates.png" alt="" width="28"> | Reclaimed Woodland Estates (Crops) | 9,200 | 12 | huge city | — |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__shifting_cultivation_fields.png" alt="" width="56"> | Slash and Burn (Crops) | 1,000 | 2 | town | Assart Clearings (Crops) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__slash_and_burn.png" alt="" width="56"> | Assart Clearings (Crops) | 2,000 | 3 | large town | Rotational Grove Fields (Crops) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__rotational_grove_fields.png" alt="" width="56"> | Rotational Grove Fields (Crops) | 3,000 | 4 | city | Lowland Deforestation (Crops) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__deforestation_efforts.png" alt="" width="56"> | Lowland Deforestation (Crops) | 6,800 | 10 | large city | Reclaimed Woodland Estates (Crops) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__reclaimed_estates.png" alt="" width="56"> | Reclaimed Woodland Estates (Crops) | 9,200 | 12 | huge city | — |
 
 Costs in denarii, build time in turns.
 
@@ -44,9 +44,24 @@ Limited to: Tier 5: forest
 | | |
 |---|---|
 | Cost | 1,000 denarii |
-| Build time | 1 turn |
+| Build time | 2 turns |
 | Minimum settlement | town |
 | Upgrades to | Assart Clearings (Crops) |
+
+**Requirements** — all of these must hold before this level can be built.
+
+- the region does not have the hidden resource `nobuild` (`nobuilding`)
+- Government Building
+- no building tagged `food` is built or queued here (`no_other_farm`)
+- the region has the hidden resource `forest`
+- the region does not have the hidden resource `sub_artic` and the region does not have the hidden resource `alpine` (`not_extreme_cold`)
+
+<details>
+<summary>Show the condition as the game files write it</summary>
+
+- `nobuilding and requires_gov and no_other_farm and hidden_resource forest and not_extreme_cold`
+
+</details>
 
 **What it does**
 
@@ -54,9 +69,12 @@ Limited to: Tier 5: forest
 - +1 population growth
 
 <details>
-<summary>Show 1 effect that apply only in the circumstances shown</summary>
+<summary>Show 4 effects that apply only in the circumstances shown</summary>
 
 - +1 trade income — only when `resource fruits or resource honey or resource hemp or resource perfumes`
+- From tier 2 onwards this line will gain +1 farming due to resources: grain, elephants — only when `resource grain or resource elephants`
+- From tier 3 onwards this line will gain +1 farming due to resource: sulphur — only when `sulphur_building_supply and not resource grain and not resource elephants`
+- Trade bonus due to resources: fruits, honey, hemp, medicinal herbs&perfumes — only when `resource fruits or resource honey or resource hemp or resource perfumes`
 
 </details>
 
@@ -83,18 +101,36 @@ Limited to: Tier 5: forest
 | | |
 |---|---|
 | Cost | 2,000 denarii |
-| Build time | 2 turns |
+| Build time | 3 turns |
 | Minimum settlement | large town |
 | Upgrades to | Rotational Grove Fields (Crops) |
+
+**Requirements** — all of these must hold before this level can be built.
+
+- the region does not have the hidden resource `nobuild` (`nobuilding`)
+- Government Building
+- no building tagged `food` is built or queued here (`no_other_farm`)
+- the region has the hidden resource `forest`
+- the region does not have the hidden resource `sub_artic` and the region does not have the hidden resource `alpine` (`not_extreme_cold`)
+
+<details>
+<summary>Show the condition as the game files write it</summary>
+
+- `nobuilding and requires_gov and no_other_farm and hidden_resource forest and not_extreme_cold`
+
+</details>
 
 **What it does**
 
 <details>
-<summary>Show 3 effects that apply only in the circumstances shown</summary>
+<summary>Show 6 effects that apply only in the circumstances shown</summary>
 
 - +2 farming level — only when `not resource grain and not resource elephants`
 - +3 farming level — only when `resource grain or resource elephants`
 - +1 trade income — only when `resource fruits or resource honey or resource hemp or resource perfumes`
+- Additional +1 farming due to resources: grain, elephants — only when `resource grain or resource elephants`
+- From tier 3 onwards this line will gain +1 farming due to resource: sulphur — only when `sulphur_building_supply and not resource grain and not resource elephants`
+- Trade bonus due to resources: fruits, honey, hemp, medicinal herbs&perfumes — only when `resource fruits or resource honey or resource hemp or resource perfumes`
 
 </details>
 
@@ -121,21 +157,39 @@ Limited to: Tier 5: forest
 | | |
 |---|---|
 | Cost | 3,000 denarii |
-| Build time | 3 turns |
+| Build time | 4 turns |
 | Minimum settlement | city |
 | Upgrades to | Lowland Deforestation (Crops) |
+
+**Requirements** — all of these must hold before this level can be built.
+
+- the region does not have the hidden resource `nobuild` (`nobuilding`)
+- Government Building
+- no building tagged `food` is built or queued here (`no_other_farm`)
+- the region has the hidden resource `forest`
+- the region does not have the hidden resource `sub_artic` and the region does not have the hidden resource `alpine` (`not_extreme_cold`)
+- `faction_forest_adaptanddeforest_farming`
+
+<details>
+<summary>Show the condition as the game files write it</summary>
+
+- `nobuilding and requires_gov and no_other_farm and hidden_resource forest and not_extreme_cold and faction_forest_adaptanddeforest_farming`
+
+</details>
 
 **What it does**
 
 - -1 population growth _(player only)_
 
 <details>
-<summary>Show 4 effects that apply only in the circumstances shown</summary>
+<summary>Show 6 effects that apply only in the circumstances shown</summary>
 
 - +3 farming level — only when `not resource grain and not sulphur_building_supply and not resource elephants`
 - +4 farming level — only when `resource grain or sulphur_building_supply or resource elephants`
 - -1 population growth — only when `building_present_min_level shifting_cultivation rotational_grove_fields and not is_player`
 - +1 trade income — only when `resource fruits or resource honey or resource hemp or resource perfumes`
+- Additional +1 farming due to resources: grain, elephants, sulphur — only when `resource grain or sulphur_building_supply or resource elephants`
+- Trade bonus due to resources: fruits, honey, hemp, medicinal herbs&perfumes — only when `resource fruits or resource honey or resource hemp or resource perfumes`
 
 </details>
 
@@ -166,15 +220,34 @@ Limited to: Tier 5: forest
 | Minimum settlement | large city |
 | Upgrades to | Reclaimed Woodland Estates (Crops) |
 
+**Requirements** — all of these must hold before this level can be built.
+
+- the region does not have the hidden resource `nobuild` (`nobuilding`)
+- Government Building
+- no building tagged `food` is built or queued here (`no_other_farm`)
+- the region has the hidden resource `forest`
+- the region does not have the hidden resource `sub_artic` and the region does not have the hidden resource `alpine` (`not_extreme_cold`)
+- `faction_deforest_farming`
+
+<details>
+<summary>Show the condition as the game files write it</summary>
+
+- `nobuilding and requires_gov and no_other_farm and hidden_resource forest and not_extreme_cold and faction_deforest_farming`
+
+</details>
+
 **What it does**
 
 <details>
-<summary>Show 4 effects that apply only in the circumstances shown</summary>
+<summary>Show 7 effects that apply only in the circumstances shown</summary>
 
 - +5 farming level — only when `not resource grain and not sulphur_building_supply or resource elephants`
 - +6 farming level — only when `resource grain or sulphur_building_supply or resource elephants`
 - +1 trade income — only when `resource fruits or resource honey or resource wine or resource hemp or resource olive_oil or resource flax`
 - +5 taxable income — only when `slave_trade_building_supply`
+- Additional +1 farming due to resources: grain, elephants, sulphur — only when `resource grain or sulphur_building_supply or resource elephants`
+- Trade bonus due to resources: fruits, honey, hemp, grapes, olives, flax — only when `resource fruits or resource honey or resource wine or resource olive_oil or resource flax`
+- Tax bonus is due to local slave trade or factionwide supply — only when `slave_trade_building_supply`
 
 </details>
 
@@ -206,13 +279,29 @@ _Wording varies by culture: 2 versions of this description exist in the game fil
 | Build time | 12 turns |
 | Minimum settlement | huge city |
 
+**Requirements** — all of these must hold before this level can be built.
+
+- the region does not have the hidden resource `nobuild` (`nobuilding`)
+- Government Building
+- no building tagged `food` is built or queued here (`no_other_farm`)
+- the region has the hidden resource `forest`
+- the region does not have the hidden resource `sub_artic` and the region does not have the hidden resource `alpine` (`not_extreme_cold`)
+- `faction_deforest_farming`
+
+<details>
+<summary>Show the condition as the game files write it</summary>
+
+- `nobuilding and requires_gov and no_other_farm and hidden_resource forest and not_extreme_cold and faction_deforest_farming`
+
+</details>
+
 **What it does**
 
 - -1 population growth _(player only)_
 - -2 public order (happiness) _(player only)_
 
 <details>
-<summary>Show 6 effects that apply only in the circumstances shown</summary>
+<summary>Show 9 effects that apply only in the circumstances shown</summary>
 
 - +7 farming level — only when `not resource grain and not sulphur_building_supply or resource elephants`
 - +8 farming level — only when `resource grain or sulphur_building_supply or resource elephants`
@@ -220,17 +309,26 @@ _Wording varies by culture: 2 versions of this description exist in the game fil
 - +2 trade income — only when `resource fruits or resource honey or resource wine or resource hemp or resource olive_oil or resource flax`
 - +10 taxable income — only when `slave_trade_building_supply`
 - -2 public order (happiness) — only when `not is_player and building_present_min_level shifting_cultivation reclaimed_estates`
+- Additional +1 farming due to resources: grain, elephants, sulphur — only when `resource grain or sulphur_building_supply or resource elephants`
+- Trade bonus due to resources: fruits, honey, hemp, grapes, olives, flax — only when `resource fruits or resource honey or resource wine or resource hemp or resource olive_oil or resource flax`
+- Tax bonus is due to local slave trade or factionwide supply — only when `slave_trade_building_supply`
 
 </details>
 
 
 <details>
-<summary>What the shorthands in those conditions stand for (2)</summary>
+<summary>What the shorthands in those conditions stand for (8)</summary>
 
 These are the mod's own, quoted from the game files unchanged.
 
 | Shorthand | Stands for |
 |---|---|
+| `faction_deforest_farming` | `factions { armenia, colchians, iberians, sophene, commagene, acarnania, achaea, acragas, aetolia, argos, athens, boeotia, bosporan, byzantium, chersonesus, chios, cius, elis, emporion, gortyn, heraclea_pontica, issa, knossos, kydonia, lyttos, massalia, messene, miletus, olbia, pentapolis, priene, rhodes, selge, sinope, sparta, syracuse, taras, thessaly, sarsinates, trapezus, histria, cyzicus, antigonid, bactria, cyrene, epirus, lysiad, megalopolis, pergamon, ptolemaic, seleucid, ptolemaic_rebels, seleucid_rebels, seleucid_rebels2, arse, volsinii, capua, arados, tyre, sidon, chorasmia, carthage, gades, roman, romans_julii, roman_rebels_1, roman_rebels_2, roman_senate, }` |
+| `faction_forest_adaptanddeforest_farming` | `factions { caledonii, brigantes, iverni, anartes, costoboci, buri, teurisci, aedui, belgae, boii, insubres, scordisci, tylis, volcae, apuani, ingauni, veneti_gallia, bituriges, osismii, senones, sequani, sotiates, aulerci, nervii, cadurci, volcae_gallia, arverni, chatti, cimbri, lugii, suebi, helvetii, vindelici, frisii, ubii, usipetes, tencteri, eburones, treveri, sugambri, chauci, cherusci, gauts, bastarnae, langobardi, marcomanni, quadi, hermunduri, venedae, ambrones, lusitani, astures, basti, arevaci, vaccaei, vettones, cantabri, celtici, gallaeci, ilergetes, lacetani, vascones, iapodes, delmatae, daesitiates, dardania, mauryan, indians, picentes, samnites, lucanians, corsi, sardinians, siraces, armenia, colchians, iberians, sophene, commagene, acarnania, achaea, acragas, aetolia, argos, athens, boeotia, bosporan, byzantium, chersonesus, chios, cius, elis, emporion, gortyn, heraclea_pontica, issa, knossos, kydonia, lyttos, massalia, messene, miletus, olbia, pentapolis, priene, rhodes, selge, sinope, sparta, syracuse, taras, thessaly, trapezus, sarsinates, histria, cyzicus, antigonid, bactria, cyrene, epirus, lysiad, megalopolis, pergamon, ptolemaic, seleucid, ptolemaic_rebels, seleucid_rebels, seleucid_rebels2, arse, volsinii, capua, arados, tyre, sidon, chorasmia, carthage, gades, roman, romans_julii, roman_rebels_1, roman_rebels_2, roman_senate, }` |
+| `no_other_farm` | `no_building_tagged food queued` |
+| `nobuilding` | `not hidden_resource nobuild` |
+| `not_extreme_cold` | `not hidden_resource sub_artic and not hidden_resource alpine` |
+| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD or not is_player` |
 | `slave_trade_building_supply` | `resource slave_trade or hidden_resource slave_supply_built factionwide` |
 | `sulphur_building_supply` | `hidden_resource sulphur_supply_built factionwide` |
 

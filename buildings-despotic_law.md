@@ -13,9 +13,9 @@ Pictures are the game's own building art. Where a culture ships none of its own,
 
 | | Level | Cost | Build time | Minimum settlement | Upgrades to |
 |:-:|---|---:|---:|---|---|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/eastern__execution_square.png" alt="" width="28"> | [Execution Square](#execution-square) | 4,000 | 4 | city | Secret Police HQ |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/eastern__secret_police_hq.png" alt="" width="28"> | [Secret Police HQ](#secret-police-hq) | 8,000 | 6 | large city | Secret Police Network |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/eastern__secret_police_network.png" alt="" width="28"> | [Secret Police Network](#secret-police-network) | 14,000 | 8 | huge city | — |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/eastern__execution_square.png" alt="" width="56"> | [Execution Square](#execution-square) | 4,000 | 4 | city | Secret Police HQ |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/eastern__secret_police_hq.png" alt="" width="56"> | [Secret Police HQ](#secret-police-hq) | 8,000 | 6 | large city | Secret Police Network |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/eastern__secret_police_network.png" alt="" width="56"> | [Secret Police Network](#secret-police-network) | 14,000 | 8 | huge city | — |
 
 Costs in denarii, build time in turns.
 
@@ -33,6 +33,20 @@ removed
 | Build time | 4 turns |
 | Minimum settlement | city |
 | Upgrades to | Secret Police HQ |
+
+**Requirements** — all of these must hold before this level can be built.
+
+- your faction is one of `dummies`
+- the region does not have the hidden resource `nobuild` (`nobuilding`)
+- Government Building
+- no building tagged `civic` is built or queued here (`no_other_civic`)
+
+<details>
+<summary>Show the condition as the game files write it</summary>
+
+- `factions { dummies, } and nobuilding and requires_gov and no_other_civic`
+
+</details>
 
 **What it does**
 
@@ -58,6 +72,20 @@ removed
 | Minimum settlement | large city |
 | Upgrades to | Secret Police Network |
 
+**Requirements** — all of these must hold before this level can be built.
+
+- your faction is one of `dummies`
+- the region does not have the hidden resource `nobuild` (`nobuilding`)
+- Government Building
+- no building tagged `civic` is built or queued here (`no_other_civic`)
+
+<details>
+<summary>Show the condition as the game files write it</summary>
+
+- `factions { dummies, } and nobuilding and requires_gov and no_other_civic`
+
+</details>
+
 **What it does**
 
 <details>
@@ -81,12 +109,40 @@ removed
 | Build time | 8 turns |
 | Minimum settlement | huge city |
 
+**Requirements** — all of these must hold before this level can be built.
+
+- your faction is one of `dummies`
+- the region does not have the hidden resource `nobuild` (`nobuilding`)
+- Government Building
+- no building tagged `civic` is built or queued here (`no_other_civic`)
+
+<details>
+<summary>Show the condition as the game files write it</summary>
+
+- `factions { dummies, } and nobuilding and requires_gov and no_other_civic`
+
+</details>
+
 **What it does**
 
 <details>
 <summary>Show 1 effect that apply only in the circumstances shown</summary>
 
 - +4 public order (law) — only when `factions { eastern, iranian, carthaginian, egyptian, libyan, arab, ethiopian, indian, }`
+
+</details>
+
+
+<details>
+<summary>What the shorthands in those conditions stand for (3)</summary>
+
+These are the mod's own, quoted from the game files unchanged.
+
+| Shorthand | Stands for |
+|---|---|
+| `no_other_civic` | `no_building_tagged civic queued` |
+| `nobuilding` | `not hidden_resource nobuild` |
+| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD or not is_player` |
 
 </details>
 

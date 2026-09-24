@@ -11,11 +11,11 @@ its size, its population, what is built there and what it can raise. This one is
 
 | | Trade good | Amount |
 |:-:|---|---:|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/lead.png" alt="" width="24"> | [**Lead**](/Tarnholm/ris-wiki/wiki/goods-lead) | 2 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/livestock.png" alt="" width="24"> | [**Livestock**](/Tarnholm/ris-wiki/wiki/goods-livestock) | 2 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/slave_trade.png" alt="" width="24"> | [**Slave Trade**](/Tarnholm/ris-wiki/wiki/goods-slave_trade) | 2 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/honey.png" alt="" width="24"> | [**Honey**](/Tarnholm/ris-wiki/wiki/goods-honey) | 1 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/iron.png" alt="" width="24"> | [**Iron**](/Tarnholm/ris-wiki/wiki/goods-iron) | 1 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/lead.png" alt="" width="48"> | [**Lead**](/Tarnholm/ris-wiki/wiki/goods-lead) | 2 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/livestock.png" alt="" width="48"> | [**Livestock**](/Tarnholm/ris-wiki/wiki/goods-livestock) | 2 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/slave_trade.png" alt="" width="48"> | [**Slave Trade**](/Tarnholm/ris-wiki/wiki/goods-slave_trade) | 2 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/honey.png" alt="" width="48"> | [**Honey**](/Tarnholm/ris-wiki/wiki/goods-honey) | 1 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/iron.png" alt="" width="48"> | [**Iron**](/Tarnholm/ris-wiki/wiki/goods-iron) | 1 |
 
 See the [trade goods reference](/Tarnholm/ris-wiki/wiki/trade-goods) for what each is worth and what it unlocks.
 

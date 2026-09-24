@@ -10,17 +10,17 @@
 
 | | | Rank in roster |
 |---|---:|---|
-| Attack | 11 | `█████·····` 45% |
+| Attack | 11 | `████······` 44% |
 | Charge bonus | 22 | `████████··` 77% |
-| Defence | 35 | `██████····` 58% |
-| &nbsp;&nbsp;· armour | 8 | `█████·····` 47% |
-| &nbsp;&nbsp;· defence skill | 24 | `███████···` 70% |
+| Defence | 35 | `██████····` 59% |
+| &nbsp;&nbsp;· armour | 8 | `█████·····` 48% |
+| &nbsp;&nbsp;· defence skill | 24 | `███████···` 68% |
 | &nbsp;&nbsp;· shield | 3 | `████······` 38% |
 | Morale | 12 | `██████····` 58% |
 | Discipline | normal | |
 | Training | untrained | |
-| Recruitment cost | 1,924 dn | `█████·····` 47% |
-| Upkeep per turn | 775 dn | `████████··` 76% |
+| Recruitment cost | 1,949 dn | `█████·····` 47% |
+| Upkeep per turn | 785 dn | `████████··` 76% |
 | Turns to recruit | 4 |  |
 
 ### Weapons
@@ -82,7 +82,7 @@ A core roster unit for 6 factions, each able to raise it anywhere they hold the 
 
 | Building | Also requires |
 |---|---|
-| Direct Rule | Tier 3 Military Industrial Complex · Tier 2 Colony · Outside homelands, your factional camel units requires resource camels present or Camels Supply building to be recruitable |
+| Direct Rule | Tier 2 Military Industrial Complex · Tier 2 Colony · Outside homelands, your factional camel units requires resource camels present or Camels Supply building to be recruitable |
 | Homeland | Tier 2 Military Industrial Complex |
 
 </details>

@@ -11,10 +11,10 @@ its size, its population, what is built there and what it can raise. This one is
 
 | | Trade good | Amount |
 |:-:|---|---:|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/perfumes.png" alt="" width="24"> | [**Perfumes & Medicinal Herbs**](/Tarnholm/ris-wiki/wiki/goods-perfumes) | 4 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/fish.png" alt="" width="24"> | [**Fish**](/Tarnholm/ris-wiki/wiki/goods-fish) | 2 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/livestock.png" alt="" width="24"> | [**Livestock**](/Tarnholm/ris-wiki/wiki/goods-livestock) | 2 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/wine.png" alt="" width="24"> | [**Grapes**](/Tarnholm/ris-wiki/wiki/goods-wine) | 2 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/perfumes.png" alt="" width="48"> | [**Perfumes & Medicinal Herbs**](/Tarnholm/ris-wiki/wiki/goods-perfumes) | 4 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/fish.png" alt="" width="48"> | [**Fish**](/Tarnholm/ris-wiki/wiki/goods-fish) | 2 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/livestock.png" alt="" width="48"> | [**Livestock**](/Tarnholm/ris-wiki/wiki/goods-livestock) | 2 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/wine.png" alt="" width="48"> | [**Grapes**](/Tarnholm/ris-wiki/wiki/goods-wine) | 2 |
 
 See the [trade goods reference](/Tarnholm/ris-wiki/wiki/trade-goods) for what each is worth and what it unlocks.
 

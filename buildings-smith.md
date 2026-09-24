@@ -13,9 +13,9 @@ Pictures are the game's own building art. Where a culture ships none of its own,
 
 | | Level | Cost | Build time | Minimum settlement | Upgrades to |
 |:-:|---|---:|---:|---|---|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__blacksmith.png" alt="" width="28"> | Blacksmith (Industry) | 2,500 | 4 | large town | Armourer (Industry) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__smiths_workshop.png" alt="" width="28"> | Armourer (Industry) | 4,500 | 8 | city | Foundry (Industry) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__foundry.png" alt="" width="28"> | Foundry (Industry) | 9,000 | 10 | large city | — |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__blacksmith.png" alt="" width="56"> | Blacksmith (Industry) | 2,500 | 4 | large town | Armourer (Industry) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__smiths_workshop.png" alt="" width="56"> | Armourer (Industry) | 4,500 | 8 | city | Foundry (Industry) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__foundry.png" alt="" width="56"> | Foundry (Industry) | 9,000 | 10 | large city | — |
 
 Costs in denarii, build time in turns.
 
@@ -42,18 +42,36 @@ _Wording varies by culture: 2 versions of this description exist in the game fil
 | Minimum settlement | large town |
 | Upgrades to | Armourer (Industry) |
 
+**Requirements** — all of these must hold before this level can be built.
+
+- any faction
+- Local Market at Local Barter or above is built here
+- the region does not have the hidden resource `nobuild` (`nobuilding`)
+- no building tagged `heavy_ind` is built or queued here (`no_other_heavy_ind`)
+- Government Building
+- the region has the iron resource — or — anywhere in your empire has the hidden resource `iron_supply_built` — or — the region has the copper resource — or — the region has the coal resource — or — the region has the flax resource — or — the region has the livestock resource (`blacksmith_requirements`)
+
+<details>
+<summary>Show the condition as the game files write it</summary>
+
+- `factions { all, } and building_present_min_level market trader and nobuilding and no_other_heavy_ind and requires_gov and blacksmith_requirements`
+
+</details>
+
 **What it does**
 
 - -1 population growth _(player only)_
 - -2 public order (happiness) _(player only)_
 
 <details>
-<summary>Show 6 effects that apply only in the circumstances shown</summary>
+<summary>Show 8 effects that apply only in the circumstances shown</summary>
 
 - improves simple weapons (1) — only when `iron_building_supply or resource coal`
 - improves bladed weapons (1) — only when `iron_building_supply or resource coal`
 - improves missile weapons (1) — only when `iron_building_supply or resource coal`
 - improves armour (1) — only when `resource flax or resource livestock or copper_building_supply`
+- Weapon bonusses due to resources: coal, iron — only when `iron_building_supply or resource coal`
+- Armour bonus due to resources: livestock (leather), flax (linothorax), copper — only when `resource flax or resource livestock or copper_building_supply`
 - -1 population growth — only when `building_present_min_level smith blacksmith and not is_player`
 - -2 public order (happiness) — only when `building_present_min_level smith blacksmith and not is_player`
 
@@ -86,18 +104,36 @@ _Wording varies by culture: 8 versions of this description exist in the game fil
 | Minimum settlement | city |
 | Upgrades to | Foundry (Industry) |
 
+**Requirements** — all of these must hold before this level can be built.
+
+- any faction
+- Local Market at Local Market or above is built here
+- the region does not have the hidden resource `nobuild` (`nobuilding`)
+- no building tagged `heavy_ind` is built or queued here (`no_other_heavy_ind`)
+- Government Building
+- the region has the iron resource — or — anywhere in your empire has the hidden resource `iron_supply_built` — or — the region has the copper resource — or — the region has the coal resource — or — the region has the flax resource — or — the region has the livestock resource (`blacksmith_requirements`)
+
+<details>
+<summary>Show the condition as the game files write it</summary>
+
+- `factions { all, } and building_present_min_level market market and nobuilding and no_other_heavy_ind and requires_gov and blacksmith_requirements`
+
+</details>
+
 **What it does**
 
 - -1 population growth _(player only)_
 - -3 public order (happiness) _(player only)_
 
 <details>
-<summary>Show 6 effects that apply only in the circumstances shown</summary>
+<summary>Show 8 effects that apply only in the circumstances shown</summary>
 
 - improves simple weapons (1) — only when `iron_building_supply or resource coal`
 - improves bladed weapons (1) — only when `iron_building_supply or resource coal`
 - improves missile weapons (1) — only when `iron_building_supply or resource coal`
 - improves armour (1) — only when `resource flax or resource livestock or copper_building_supply or iron_building_supply`
+- Weapon bonusses due to resources: coal, iron — only when `iron_building_supply or resource coal`
+- Armour bonus due to resources: livestock (leather), flax (linothorax), iron, copper — only when `resource flax or resource livestock or copper_building_supply or iron_building_supply`
 - -1 population growth — only when `building_present_min_level smith smiths_workshop and not is_player`
 - -3 public order (happiness) — only when `building_present_min_level smith smiths_workshop and not is_player`
 
@@ -130,6 +166,22 @@ _Wording varies by culture: 3 versions of this description exist in the game fil
 | Build time | 10 turns |
 | Minimum settlement | large city |
 
+**Requirements** — all of these must hold before this level can be built.
+
+- any faction
+- Local Market at Forum or above is built here
+- the region does not have the hidden resource `nobuild` (`nobuilding`)
+- no building tagged `heavy_ind` is built or queued here (`no_other_heavy_ind`)
+- Government Building
+- the region has the iron resource — or — anywhere in your empire has the hidden resource `iron_supply_built` — or — the region has the copper resource — or — the region has the coal resource — or — the region has the flax resource — or — the region has the livestock resource (`blacksmith_requirements`)
+
+<details>
+<summary>Show the condition as the game files write it</summary>
+
+- `factions { all, } and building_present_min_level market forum and nobuilding and no_other_heavy_ind and requires_gov and blacksmith_requirements`
+
+</details>
+
 **What it does**
 
 - +2 trade income
@@ -137,7 +189,7 @@ _Wording varies by culture: 3 versions of this description exist in the game fil
 - -4 public order (happiness) _(player only)_
 
 <details>
-<summary>Show 10 effects that apply only in the circumstances shown</summary>
+<summary>Show 14 effects that apply only in the circumstances shown</summary>
 
 - improves simple weapons (1) — only when `iron_building_supply and not resource coal`
 - improves simple weapons (1) — only when `not iron_building_supply and resource coal`
@@ -147,6 +199,10 @@ _Wording varies by culture: 3 versions of this description exist in the game fil
 - improves bladed weapons (2) — only when `iron_building_supply and resource coal`
 - improves missile weapons (1) — only when `iron_building_supply or resource coal`
 - improves armour (1) — only when `resource flax or resource livestock or copper_building_supply or iron_building_supply`
+- Weapon bonusses due to resources: coal, iron — only when `iron_building_supply and not resource coal`
+- Weapon bonusses due to resources: coal, iron — only when `not iron_building_supply and resource coal`
+- Weapon bonusses due to both resources: coal and iron (having both gives melee weapon attacks +2) — only when `iron_building_supply and resource coal`
+- Armour bonus due to resources: livestock (leather), flax (linothorax), iron, copper — only when `resource flax or resource livestock or copper_building_supply or iron_building_supply`
 - -2 population growth — only when `building_present_min_level smith foundry and not is_player`
 - -4 public order (happiness) — only when `building_present_min_level smith foundry and not is_player`
 
@@ -160,14 +216,18 @@ _Wording varies by culture: 3 versions of this description exist in the game fil
 
 
 <details>
-<summary>What the shorthands in those conditions stand for (2)</summary>
+<summary>What the shorthands in those conditions stand for (6)</summary>
 
 These are the mod's own, quoted from the game files unchanged.
 
 | Shorthand | Stands for |
 |---|---|
+| `blacksmith_requirements` | `resource iron or hidden_resource iron_supply_built factionwide or resource copper or resource coal or resource flax or resource livestock` |
 | `copper_building_supply` | `resource copper or hidden_resource copper_supply_built factionwide` |
 | `iron_building_supply` | `resource iron or hidden_resource iron_supply_built factionwide` |
+| `no_other_heavy_ind` | `no_building_tagged heavy_ind queued` |
+| `nobuilding` | `not hidden_resource nobuild` |
+| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD or not is_player` |
 
 </details>
 

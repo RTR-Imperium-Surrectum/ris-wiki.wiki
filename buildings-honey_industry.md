@@ -13,10 +13,10 @@ Pictures are the game's own building art. Where a culture ships none of its own,
 
 | | Level | Cost | Build time | Minimum settlement | Upgrades to |
 |:-:|---|---:|---:|---|---|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__honey_1.png" alt="" width="28"> | Beekepers (Rural) | 1,100 | 2 | town | Mead Brewer (Rural) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__honey_2.png" alt="" width="28"> | Mead Brewer (Rural) | 2,200 | 3 | large town | Wax Workshop (Rural) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__honey_3.png" alt="" width="28"> | Wax Workshop (Rural) | 4,400 | 4 | city | Honey and Wax Exports (Rural) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__honey_supply.png" alt="" width="28"> | Honey and Wax Exports (Rural) | 9,900 | 6 | large city | — |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__honey_1.png" alt="" width="56"> | Beekepers (Rural) | 1,100 | 2 | town | Mead Brewer (Rural) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__honey_2.png" alt="" width="56"> | Mead Brewer (Rural) | 2,200 | 3 | large town | Wax Workshop (Rural) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__honey_3.png" alt="" width="56"> | Wax Workshop (Rural) | 4,400 | 4 | city | Honey and Wax Exports (Rural) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__honey_supply.png" alt="" width="56"> | Honey and Wax Exports (Rural) | 9,900 | 6 | large city | — |
 
 Costs in denarii, build time in turns.
 
@@ -43,6 +43,21 @@ A small price to pay for such sweetness!
 | Minimum settlement | town |
 | Upgrades to | Mead Brewer (Rural) |
 
+**Requirements** — all of these must hold before this level can be built.
+
+- any faction
+- the region does not have the hidden resource `nobuild` (`nobuilding`)
+- the region has the honey resource
+- no building tagged `rural_exploits` is built or queued here (`no_other_rural_exploits`)
+- Government Building
+
+<details>
+<summary>Show the condition as the game files write it</summary>
+
+- `factions { all, } and nobuilding and resource honey and no_other_rural_exploits and requires_gov`
+
+</details>
+
 **What it does**
 
 - +1 population health
@@ -67,6 +82,20 @@ So, as you sip your mead, remember: someone had to wrestle a few hundred bees fo
 | Build time | 3 turns |
 | Minimum settlement | large town |
 | Upgrades to | Wax Workshop (Rural) |
+
+**Requirements** — all of these must hold before this level can be built.
+
+- any faction
+- the region does not have the hidden resource `nobuild` (`nobuilding`)
+- the region has the honey resource
+- Government Building
+
+<details>
+<summary>Show the condition as the game files write it</summary>
+
+- `factions { all, } and nobuilding and resource honey and requires_gov`
+
+</details>
 
 **What it does**
 
@@ -94,6 +123,20 @@ This has truly become a sweet empire of hives producing liquid gold that even th
 | Build time | 4 turns |
 | Minimum settlement | city |
 | Upgrades to | Honey and Wax Exports (Rural) |
+
+**Requirements** — all of these must hold before this level can be built.
+
+- any faction
+- the region does not have the hidden resource `nobuild` (`nobuilding`)
+- the region has the honey resource
+- Government Building
+
+<details>
+<summary>Show the condition as the game files write it</summary>
+
+- `factions { all, } and nobuilding and resource honey and requires_gov`
+
+</details>
 
 **What it does**
 
@@ -124,11 +167,44 @@ The bees may be small, but their impact is mighty, they’ve made this region fa
 | Build time | 6 turns |
 | Minimum settlement | large city |
 
+**Requirements** — all of these must hold before this level can be built.
+
+- any faction
+- Local Market at Forum or above is built here
+- the region does not have the hidden resource `nobuild` (`nobuilding`)
+- the region has the honey resource
+- anywhere in your empire does not have the hidden resource `honey_supply_built` (`not_honey_supply_built`)
+- Direct Rule or Homeland
+
+<details>
+<summary>Show the condition as the game files write it</summary>
+
+- `factions { all, } and building_present_min_level market forum and nobuilding and resource honey and not_honey_supply_built and direct_govs`
+
+</details>
+
 **What it does**
 
 - +1 population health
 - +1 public order (happiness)
 - +2 trade income
 - +10 taxable income
+- (Capital) Population growth bonus per turn (1%) and public order (10%) due to health
+
+
+<details>
+<summary>What the shorthands in those conditions stand for (5)</summary>
+
+These are the mod's own, quoted from the game files unchanged.
+
+| Shorthand | Stands for |
+|---|---|
+| `direct_govs` | `building_present governmentC or building_present governmentD` |
+| `no_other_rural_exploits` | `no_building_tagged rural_exploits queued` |
+| `nobuilding` | `not hidden_resource nobuild` |
+| `not_honey_supply_built` | `not hidden_resource honey_supply_built factionwide` |
+| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD or not is_player` |
+
+</details>
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

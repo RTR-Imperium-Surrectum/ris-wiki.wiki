@@ -11,11 +11,11 @@ its size, its population, what is built there and what it can raise. This one is
 
 | | Trade good | Amount |
 |:-:|---|---:|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/gemstones.png" alt="" width="24"> | [**Gemstones**](/Tarnholm/ris-wiki/wiki/goods-gemstones) | 4 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/silk.png" alt="" width="24"> | [**Silk**](/Tarnholm/ris-wiki/wiki/goods-silk) | 3 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/cotton.png" alt="" width="24"> | [**Cotton**](/Tarnholm/ris-wiki/wiki/goods-cotton) | 2 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/fruits.png" alt="" width="24"> | [**Fruits**](/Tarnholm/ris-wiki/wiki/goods-fruits) | 1 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/hemp.png" alt="" width="24"> | [**Hemp**](/Tarnholm/ris-wiki/wiki/goods-hemp) | 1 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/gemstones.png" alt="" width="48"> | [**Gemstones**](/Tarnholm/ris-wiki/wiki/goods-gemstones) | 4 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/silk.png" alt="" width="48"> | [**Silk**](/Tarnholm/ris-wiki/wiki/goods-silk) | 3 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/cotton.png" alt="" width="48"> | [**Cotton**](/Tarnholm/ris-wiki/wiki/goods-cotton) | 2 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/fruits.png" alt="" width="48"> | [**Fruits**](/Tarnholm/ris-wiki/wiki/goods-fruits) | 1 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/hemp.png" alt="" width="48"> | [**Hemp**](/Tarnholm/ris-wiki/wiki/goods-hemp) | 1 |
 
 See the [trade goods reference](/Tarnholm/ris-wiki/wiki/trade-goods) for what each is worth and what it unlocks.
 

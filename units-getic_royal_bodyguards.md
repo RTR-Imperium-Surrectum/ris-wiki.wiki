@@ -10,17 +10,17 @@
 
 | | | Rank in roster |
 |---|---:|---|
-| Attack | 13 | `██████····` 64% |
-| Charge bonus | 35 | `██████████` 96% |
-| Defence | 42 | `████████··` 80% |
-| &nbsp;&nbsp;· armour | 20 | `██████████` 98% |
-| &nbsp;&nbsp;· defence skill | 19 | `█████·····` 45% |
-| &nbsp;&nbsp;· shield | 3 | `████······` 38% |
+| Attack | 13 | `██████····` 62% |
+| Charge bonus | 36 | `██████████` 97% |
+| Defence | 41 | `████████··` 78% |
+| &nbsp;&nbsp;· armour | 18 | `██████████` 98% |
+| &nbsp;&nbsp;· defence skill | 18 | `████······` 38% |
+| &nbsp;&nbsp;· shield | 5 | `██████····` 58% |
 | Morale | 15 | `█████████·` 91% |
 | Discipline | normal | |
 | Training | trained | |
-| Recruitment cost | 4,959 dn | `██████████` 97% |
-| Upkeep per turn | 75 dn | `█·········` 4% |
+| Recruitment cost | 5,105 dn | `██████████` 97% |
+| Upkeep per turn | 77 dn | `█·········` 4% |
 | Turns to recruit | 4 |  |
 
 ### Weapons
@@ -28,7 +28,7 @@
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 13 | 10 |
-| Charge bonus | 35 | 31 |
+| Charge bonus | 36 | 32 |
 | Type | melee · blade | melee · blade |
 | Damage | piercing | slashing |
 | Attributes | — | ap |
@@ -38,10 +38,10 @@
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 42 | — |
-| Armour | 20 | — |
-| Defence skill | 19 | — |
-| Shield | 3 | — |
+| Total | 41 | — |
+| Armour | 18 | — |
+| Defence skill | 18 | — |
+| Shield | 5 | — |
 | Material | metal | — |
 
 ### Condition, terrain and upkeep
@@ -50,7 +50,7 @@
 |---|---|
 | Hit points | 1 · mount 13 |
 | Mount | generals armoured horse |
-| Ground: scrub / sand / forest / snow | -6 / -1 / -8 / -1 |
+| Ground: scrub / sand / forest / snow | -6 / -2 / -8 / -2 |
 | Heat penalty | 5 |
 | Charge distance | 40 |
 | Fire delay | 0 |

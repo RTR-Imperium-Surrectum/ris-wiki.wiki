@@ -11,25 +11,25 @@
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 28% |
-| Attack | 5 | `█·········` 0% |
-| Charge bonus | 0 | `█·········` 0% |
-| Defence | 10 | `█·········` 1% |
+| Attack | 6 | `█·········` 5% |
+| Charge bonus | 1 | `█·········` 4% |
+| Defence | 12 | `█·········` 4% |
 | &nbsp;&nbsp;· armour | 1 | `█·········` 0% |
-| &nbsp;&nbsp;· defence skill | 9 | `█·········` 3% |
+| &nbsp;&nbsp;· defence skill | 11 | `█·········` 6% |
 | &nbsp;&nbsp;· shield | 0 | `█·········` 0% |
-| Morale | 5 | `█·········` 4% |
+| Morale | 7 | `█·········` 11% |
 | Discipline | low | |
 | Training | untrained | |
-| Recruitment cost | 834 dn | `█·········` 3% |
-| Upkeep per turn | 305 dn | `█·········` 10% |
+| Recruitment cost | 1,160 dn | `█·········` 7% |
+| Upkeep per turn | 425 dn | `██········` 16% |
 | Turns to recruit | 2 |  |
 
 ### Weapons
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 5 | 2 |
-| Charge bonus | 0 | 0 |
+| Attack | 6 | 3 |
+| Charge bonus | 1 | 1 |
 | Type | missile · archery | melee · simple |
 | Damage | blunt | piercing |
 | Projectile | stone | — |
@@ -42,9 +42,9 @@
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 10 | — |
+| Total | 12 | — |
 | Armour | 1 | — |
-| Defence skill | 9 | — |
+| Defence skill | 11 | — |
 | Shield | 0 | — |
 | Material | flesh | — |
 

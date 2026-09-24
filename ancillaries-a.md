@@ -417,7 +417,7 @@ Acquisition is tied to the trait: [Attuned Governor](/Tarnholm/ris-wiki/wiki/tra
 </details>
 
 <details>
-<summary>How it is gained — 12 triggers, ending a turn in a settlement</summary>
+<summary>How it is gained — 13 triggers, ending a turn in a settlement</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
@@ -433,6 +433,7 @@ Acquisition is tied to the trait: [Attuned Governor](/Tarnholm/ris-wiki/wiki/tra
 | ending a turn in a settlement | 2% | `RemainingMPPercentage > 90 and SettlementBuildingExists >= academy and SettlementBuildingExists >= irrigation_ditches and RandomPercent < 10 and IsGeneral` |
 | ending a turn in a settlement | 2% | `RemainingMPPercentage > 90 and SettlementBuildingExists >= academy and SettlementBuildingExists >= slash_and_burn and RandomPercent < 10 and IsGeneral` |
 | ending a turn in a settlement | 2% | `RemainingMPPercentage > 90 and SettlementBuildingExists >= academy and SettlementBuildingExists >= drainage_canals and RandomPercent < 10 and IsGeneral` |
+| ending a turn in a settlement | 2% | `RemainingMPPercentage > 90 and SettlementBuildingExists >= academy and SettlementBuildingExists >= land_clearance and RandomPercent < 10 and IsGeneral` |
 
 </details>
 

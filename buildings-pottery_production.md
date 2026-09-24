@@ -13,9 +13,9 @@ Pictures are the game's own building art. Where a culture ships none of its own,
 
 | | Level | Cost | Build time | Minimum settlement | Upgrades to |
 |:-:|---|---:|---:|---|---|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__amphora_maker.png" alt="" width="28"> | Pottery Kiln (Urban) | 1,500 | 2 | large town | Amphora Maker (Urban) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__pottery_factory.png" alt="" width="28"> | Amphora Maker (Urban) | 4,500 | 5 | city | Fine Pottery Factory (Urban) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__fine_pottery_factory.png" alt="" width="28"> | Fine Pottery Factory (Urban) | 7,500 | 9 | large city | — |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__amphora_maker.png" alt="" width="56"> | Pottery Kiln (Urban) | 1,500 | 2 | large town | Amphora Maker (Urban) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__pottery_factory.png" alt="" width="56"> | Amphora Maker (Urban) | 4,500 | 5 | city | Fine Pottery Factory (Urban) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__fine_pottery_factory.png" alt="" width="56"> | Fine Pottery Factory (Urban) | 7,500 | 9 | large city | — |
 
 Costs in denarii, build time in turns.
 
@@ -42,6 +42,22 @@ In this region, pottery is in its infancy. The small workshop bustles, producing
 | Minimum settlement | large town |
 | Upgrades to | Amphora Maker (Urban) |
 
+**Requirements** — all of these must hold before this level can be built.
+
+- any faction
+- Local Market at Local Barter or above is built here
+- the region does not have the hidden resource `nobuild` (`nobuilding`)
+- the region has the pottery resource
+- no building tagged `urban_exploits` is built or queued here (`no_other_urban_exploits`)
+- Government Building
+
+<details>
+<summary>Show the condition as the game files write it</summary>
+
+- `factions { all, } and building_present_min_level market trader and nobuilding and resource pottery and no_other_urban_exploits and requires_gov`
+
+</details>
+
 **What it does**
 
 - +10 taxable income
@@ -66,6 +82,21 @@ Now, with expanded workshops and larger kilns, pottery production is booming. Th
 | Build time | 5 turns |
 | Minimum settlement | city |
 | Upgrades to | Fine Pottery Factory (Urban) |
+
+**Requirements** — all of these must hold before this level can be built.
+
+- any faction
+- Local Market at Local Market or above is built here
+- the region does not have the hidden resource `nobuild` (`nobuilding`)
+- the region has the pottery resource
+- Government Building
+
+<details>
+<summary>Show the condition as the game files write it</summary>
+
+- `factions { all, } and building_present_min_level market market and nobuilding and resource pottery and requires_gov`
+
+</details>
 
 **What it does**
 
@@ -92,9 +123,38 @@ If it's clay, we certainly make it.
 | Build time | 9 turns |
 | Minimum settlement | large city |
 
+**Requirements** — all of these must hold before this level can be built.
+
+- any faction
+- Local Market at Forum or above is built here
+- the region does not have the hidden resource `nobuild` (`nobuilding`)
+- the region has the pottery resource
+- Government Building
+
+<details>
+<summary>Show the condition as the game files write it</summary>
+
+- `factions { all, } and building_present_min_level market forum and nobuilding and resource pottery and requires_gov`
+
+</details>
+
 **What it does**
 
 - +3 trade income
 - +15 taxable income
+
+
+<details>
+<summary>What the shorthands in those conditions stand for (3)</summary>
+
+These are the mod's own, quoted from the game files unchanged.
+
+| Shorthand | Stands for |
+|---|---|
+| `no_other_urban_exploits` | `no_building_tagged urban_exploits queued` |
+| `nobuilding` | `not hidden_resource nobuild` |
+| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD or not is_player` |
+
+</details>
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

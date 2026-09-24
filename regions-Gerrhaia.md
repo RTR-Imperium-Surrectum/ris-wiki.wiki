@@ -11,12 +11,12 @@ its size, its population, what is built there and what it can raise. This one is
 
 | | Trade good | Amount |
 |:-:|---|---:|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/dates.png" alt="" width="24"> | [**Dates**](/Tarnholm/ris-wiki/wiki/goods-dates) | 3 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/incense.png" alt="" width="24"> | [**Incense**](/Tarnholm/ris-wiki/wiki/goods-incense) | 3 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/salt.png" alt="" width="24"> | [**Salt**](/Tarnholm/ris-wiki/wiki/goods-salt) | 3 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/pitch.png" alt="" width="24"> | [**Pitch, Bitumen & Tars**](/Tarnholm/ris-wiki/wiki/goods-pitch) | 2 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/silk.png" alt="" width="24"> | [**Silk**](/Tarnholm/ris-wiki/wiki/goods-silk) | 2 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/spices.png" alt="" width="24"> | [**Spices**](/Tarnholm/ris-wiki/wiki/goods-spices) | 1 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/dates.png" alt="" width="48"> | [**Dates**](/Tarnholm/ris-wiki/wiki/goods-dates) | 3 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/incense.png" alt="" width="48"> | [**Incense**](/Tarnholm/ris-wiki/wiki/goods-incense) | 3 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/salt.png" alt="" width="48"> | [**Salt**](/Tarnholm/ris-wiki/wiki/goods-salt) | 3 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/pitch.png" alt="" width="48"> | [**Pitch, Bitumen & Tars**](/Tarnholm/ris-wiki/wiki/goods-pitch) | 2 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/silk.png" alt="" width="48"> | [**Silk**](/Tarnholm/ris-wiki/wiki/goods-silk) | 2 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/spices.png" alt="" width="48"> | [**Spices**](/Tarnholm/ris-wiki/wiki/goods-spices) | 1 |
 
 See the [trade goods reference](/Tarnholm/ris-wiki/wiki/trade-goods) for what each is worth and what it unlocks.
 
@@ -32,7 +32,7 @@ See the [trade goods reference](/Tarnholm/ris-wiki/wiki/trade-goods) for what ea
 | Port | [Port level 2](/Tarnholm/ris-wiki/wiki/tags-ports#port-level-2) |
 
 <details>
-<summary>Which recruitment zones and homelands this region counts as (2)</summary>
+<summary>Which recruitment zones and homelands this region counts as (3)</summary>
 
 These are the tags the building and recruitment files test on this region. Each one is a
 condition somewhere else — a unit that can only be raised in these provinces, a building level
@@ -42,6 +42,7 @@ a homeland unlocks, a mineral the mines chain needs.
 |---|---|
 | Recruitment zones | [Arab](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#arab) |
 | Cultural homeland | [Gerrhaean](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#gerrhaean) |
+| Geography and gating | Inland trade centre |
 
 </details>
 

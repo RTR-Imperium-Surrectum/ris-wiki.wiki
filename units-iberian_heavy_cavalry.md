@@ -11,33 +11,31 @@
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 32 | `███·······` 26% |
-| Attack | 10 | `███·······` 28% |
+| Attack | 18 | `█████████·` 91% |
 | Charge bonus | 24 | `████████··` 81% |
 | Defence | 29 | `████······` 41% |
-| &nbsp;&nbsp;· armour | 7 | `████······` 42% |
-| &nbsp;&nbsp;· defence skill | 17 | `████······` 35% |
+| &nbsp;&nbsp;· armour | 7 | `████······` 43% |
+| &nbsp;&nbsp;· defence skill | 17 | `████······` 36% |
 | &nbsp;&nbsp;· shield | 5 | `██████····` 58% |
 | Morale | 12 | `██████····` 58% |
 | Discipline | normal | |
 | Training | highly_trained | |
-| Recruitment cost | 2,252 dn | `██████····` 60% |
-| Upkeep per turn | 907 dn | `█████████·` 86% |
+| Recruitment cost | 2,270 dn | `██████····` 59% |
+| Upkeep per turn | 914 dn | `█████████·` 85% |
 | Turns to recruit | 3 |  |
 
 ### Weapons
 
-> Its **secondary** attack is the stronger one — 12 against 10.
-
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 10 | 12 |
+| Attack | 18 | 12 |
 | Charge bonus | 24 | 31 |
-| Type | thrown · archery | melee · blade |
+| Type | thrown · blade | melee · blade |
 | Damage | piercing | piercing |
 | Projectile | javelin | — |
-| Range | 60 | — |
-| Ammunition | 7 | — |
-| Attributes | prec · thrown | — |
+| Range | 40 | — |
+| Ammunition | 1 | — |
+| Attributes | ap · prec · thrown | — |
 | Min delay between blows | 25 | 25 |
 
 ### Defence

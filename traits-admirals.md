@@ -2,7 +2,7 @@
 
 [← all traits](/Tarnholm/ris-wiki/wiki/traits) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-**55** traits that appear only on admirals: sea-sense, victory experience, the state of
+**56** traits that appear only on admirals: sea-sense, victory experience, the state of
 the fleet's supplies and pay. A fleet's character is its admiral — ships carry no
 traits of their own.
 
@@ -188,6 +188,26 @@ Appears on admirals · pulls against [Lover of Luxury](/Tarnholm/ris-wiki/wiki/t
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
 | new admiral created | +1 | 1% | `AgentType = admiral` |
+
+</details>
+
+---
+
+### Emergency Repairs Needed
+
+Appears on admirals.
+
+**Effects:** -1 Troop Morale
+
+> Many ships under this fleet were found unfit for sea, left too long without inspection or care. Emergency repairs are now needed to be carried out at the port or the nearby coast.
+
+<details>
+<summary>How it is gained — 2 triggers, at the start of the character's turn, character selected</summary>
+
+| When | Points | Chance | Conditions |
+|---|---|---:|---|
+| at the start of the character's turn | +1 | 20% | `AgentType = admiral and Trait NavalSupplies = 1 and Trait Navy_Death < 1` |
+| character selected | +1 | 100% | `AgentType = admiral and Trait Navy_Death = 1` |
 
 </details>
 

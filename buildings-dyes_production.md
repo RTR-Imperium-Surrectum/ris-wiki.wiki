@@ -13,9 +13,9 @@ Pictures are the game's own building art. Where a culture ships none of its own,
 
 | | Level | Cost | Build time | Minimum settlement | Upgrades to |
 |:-:|---|---:|---:|---|---|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__dyes_1.png" alt="" width="28"> | Dyes Collectors (Urban) | 1,000 | 2 | large town | Dye Works (Urban) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__dyes_2.png" alt="" width="28"> | Dye Works (Urban) | 2,500 | 3 | city | Dye Exports (Urban) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__dyes_supply.png" alt="" width="28"> | Dye Exports (Urban) | 8,000 | 6 | large city | — |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__dyes_1.png" alt="" width="56"> | Dyes Collectors (Urban) | 1,000 | 2 | large town | Dye Works (Urban) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__dyes_2.png" alt="" width="56"> | Dye Works (Urban) | 2,500 | 3 | city | Dye Exports (Urban) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__dyes_supply.png" alt="" width="56"> | Dye Exports (Urban) | 8,000 | 6 | large city | — |
 
 Costs in denarii, build time in turns.
 
@@ -39,6 +39,22 @@ Every hue tells a tale: madder red for the battle-tested, saffron yellow for the
 | Build time | 2 turns |
 | Minimum settlement | large town |
 | Upgrades to | Dye Works (Urban) |
+
+**Requirements** — all of these must hold before this level can be built.
+
+- any faction
+- Local Market at Local Barter or above is built here
+- the region does not have the hidden resource `nobuild` (`nobuilding`)
+- the region has the dyes resource
+- no building tagged `urban_exploits` is built or queued here (`no_other_urban_exploits`)
+- Government Building
+
+<details>
+<summary>Show the condition as the game files write it</summary>
+
+- `factions { all, } and building_present_min_level market trader and nobuilding and resource dyes and no_other_urban_exploits and requires_gov`
+
+</details>
 
 **What it does**
 
@@ -66,6 +82,21 @@ Even the gods might envy the colours created within these walls, a vivid testame
 | Minimum settlement | city |
 | Upgrades to | Dye Exports (Urban) |
 
+**Requirements** — all of these must hold before this level can be built.
+
+- any faction
+- Local Market at Local Market or above is built here
+- the region does not have the hidden resource `nobuild` (`nobuilding`)
+- the region has the dyes resource
+- Government Building
+
+<details>
+<summary>Show the condition as the game files write it</summary>
+
+- `factions { all, } and building_present_min_level market market and nobuilding and resource dyes and requires_gov`
+
+</details>
+
 **What it does**
 
 - +2 trade income
@@ -87,9 +118,42 @@ In the extensive Dyeworks, skilled artisans practice their secrets of hue and sa
 | Build time | 6 turns |
 | Minimum settlement | large city |
 
+**Requirements** — all of these must hold before this level can be built.
+
+- any faction
+- Local Market at Forum or above is built here
+- the region does not have the hidden resource `nobuild` (`nobuilding`)
+- the region has the dyes resource
+- Direct Rule or Homeland
+- anywhere in your empire does not have the hidden resource `dyes_supply_built` (`not_dyes_supply_built`)
+
+<details>
+<summary>Show the condition as the game files write it</summary>
+
+- `factions { all, } and building_present_min_level market forum and nobuilding and resource dyes and direct_govs and not_dyes_supply_built`
+
+</details>
+
 **What it does**
 
 - +3 trade income
 - +6 taxable income
+- (Faction) Textile industries (tier 2-3) gain +10% trade, on tier 3 textiles 'regular' dyes can stack with purple dye
+
+
+<details>
+<summary>What the shorthands in those conditions stand for (5)</summary>
+
+These are the mod's own, quoted from the game files unchanged.
+
+| Shorthand | Stands for |
+|---|---|
+| `direct_govs` | `building_present governmentC or building_present governmentD` |
+| `no_other_urban_exploits` | `no_building_tagged urban_exploits queued` |
+| `nobuilding` | `not hidden_resource nobuild` |
+| `not_dyes_supply_built` | `not hidden_resource dyes_supply_built factionwide` |
+| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD or not is_player` |
+
+</details>
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

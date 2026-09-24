@@ -736,7 +736,7 @@ per-city flavour text, read in game rather than reprinted 1,419 times here.
 | **Archon of Lykon Polis** | +1 Management | 1 |
 | **Archon of Lyktos** | +1 Management | 1 |
 | **Archon of Lysimacheia** | +1 Management | 1 |
-| **Archon of Lysimachia** | +1 Management | 1 |
+| **Archon of Lysimachia** | +1 Management | — |
 | **Archon of Mactaris** | +1 Management | 1 |
 | **Archon of Madaba** | +1 Management | 1 |
 | **Archon of Madouatenopolis** | +1 Management | — |

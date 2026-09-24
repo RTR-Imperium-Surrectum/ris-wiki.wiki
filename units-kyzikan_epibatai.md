@@ -11,17 +11,17 @@
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 28% |
-| Attack | 11 | `█████·····` 45% |
+| Attack | 11 | `████······` 44% |
 | Charge bonus | 12 | `████······` 43% |
-| Defence | 39 | `███████···` 70% |
+| Defence | 39 | `███████···` 72% |
 | &nbsp;&nbsp;· armour | 10 | `██████····` 55% |
-| &nbsp;&nbsp;· defence skill | 24 | `███████···` 70% |
+| &nbsp;&nbsp;· defence skill | 24 | `███████···` 68% |
 | &nbsp;&nbsp;· shield | 5 | `██████····` 58% |
 | Morale | 12 | `██████····` 58% |
 | Discipline | normal | |
 | Training | highly_trained | |
-| Recruitment cost | 1,897 dn | `█████·····` 46% |
-| Upkeep per turn | 694 dn | `███████···` 66% |
+| Recruitment cost | 1,939 dn | `█████·····` 47% |
+| Upkeep per turn | 710 dn | `███████···` 67% |
 | Turns to recruit | 3 |  |
 
 ### Weapons
@@ -88,11 +88,11 @@ Any faction holding one of the provinces below can field it.
 
 | Building | Also requires |
 |---|---|
-| Region Information Scroll | Trade Port · Kyzikan area of recruitment · Any Government \| Tier 2 Colony not built |
-| Indirect Rule | Trade Port · Tier 1 Colony |
-| Direct Rule | Trade Port · Tier 1 Colony |
-| Homeland | Trade Port |
-| Region Information Scroll | Trade Port · Kyzikan area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built |
+| Region Information Scroll | Trade Port · Garrison Building or Tier 1 Military Industrial Complex · Kyzikan area of recruitment · Any Government \| Tier 2 Colony not built |
+| Indirect Rule | Trade Port · Garrison Building or Tier 1 Military Industrial Complex · Tier 1 Colony |
+| Direct Rule | Trade Port · Garrison Building or Tier 1 Military Industrial Complex · Tier 1 Colony |
+| Homeland | Trade Port · Garrison Building or Tier 1 Military Industrial Complex |
+| Region Information Scroll | Trade Port · Garrison Building or Tier 1 Military Industrial Complex · Kyzikan area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built |
 
 </details>
 

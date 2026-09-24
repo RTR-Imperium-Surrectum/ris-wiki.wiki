@@ -11,10 +11,10 @@ its size, its population, what is built there and what it can raise. This one is
 
 | | Trade good | Amount |
 |:-:|---|---:|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/timber.png" alt="" width="24"> | [**Timber**](/Tarnholm/ris-wiki/wiki/goods-timber) | 3 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/wild_animals.png" alt="" width="24"> | [**Wild Animals**](/Tarnholm/ris-wiki/wiki/goods-wild_animals) | 2 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/pitch.png" alt="" width="24"> | [**Pitch, Bitumen & Tars**](/Tarnholm/ris-wiki/wiki/goods-pitch) | 1 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/wine.png" alt="" width="24"> | [**Grapes**](/Tarnholm/ris-wiki/wiki/goods-wine) | 1 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/timber.png" alt="" width="48"> | [**Timber**](/Tarnholm/ris-wiki/wiki/goods-timber) | 3 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/wild_animals.png" alt="" width="48"> | [**Wild Animals**](/Tarnholm/ris-wiki/wiki/goods-wild_animals) | 2 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/pitch.png" alt="" width="48"> | [**Pitch, Bitumen & Tars**](/Tarnholm/ris-wiki/wiki/goods-pitch) | 1 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/wine.png" alt="" width="48"> | [**Grapes**](/Tarnholm/ris-wiki/wiki/goods-wine) | 1 |
 
 See the [trade goods reference](/Tarnholm/ris-wiki/wiki/trade-goods) for what each is worth and what it unlocks.
 

@@ -4,12 +4,6 @@
 
 Internal token `cappadocian`, in the Anatolian group. **20** of 1,312 regions · named as a people in **23** · **0** factions default to it
 
-<details>
-<summary>Where these answers come from</summary>
-
-descr_beliefs.txt declares the belief, its pip and its localised name. **Where it is** is the `rel_<belief>_<tier>` tag on a region's tag line in descr_regions.txt — the trailing digit is a 1-4 strength tier and never a percentage. **Who the people are** is that same file's ancestry field, whose shares do sum to 100. **Who follows it** is stated twice, by descr_sm_factions.txt's `default religion` and by export_descr_buildings.txt's `faction_religion_<belief>` alias, and where the two disagree both are shown. **What the mod does with it** is read off export_descr_buildings.txt, with the clauses that GENERATE the belief kept apart from the clauses the belief GATES.
-
-</details>
 
 ## Where it is on the map
 
@@ -36,7 +30,7 @@ descr_beliefs.txt declares the belief, its pip and its localised name. **Where i
 
 ## The people it belongs to
 
-descr_regions.txt names **Cappadocian** as a people living in **23** regions, 16 of them as the majority. Those shares come from the region's own ancestry field, which sums to 100 — they are a different measurement from the strength tier above and are not comparable with it.
+**Cappadocian** is named as a people living in **23** regions, 16 of them as the majority. Those shares sum to 100 and are a different measurement from the strength tier above; the two are not comparable.
 
 <details>
 <summary>Where its people live (23)</summary>
@@ -73,9 +67,9 @@ The two vocabularies do not line up exactly. **3** regions name this people but 
 
 ## Who follows it
 
-_No faction states this as its default religion. All 239 faction blocks were read and 239 `default religion` lines found._
+_No faction states this as its default religion._
 
-export_descr_buildings.txt answers the same question separately, with `alias faction_religion_cappadocian`, and that alias is what the temples and government levels actually test. It names **2** entries.
+The temples and government levels test a separate list, `faction_religion_cappadocian`. It names **2** entries.
 
 **The two files disagree, and this page does not resolve it.** The alias names [Cappadocia](/Tarnholm/ris-wiki/wiki/factions-cappadocia), [Pontus](/Tarnholm/ris-wiki/wiki/factions-pontus), whose faction blocks give a different default religion.
 
@@ -118,10 +112,8 @@ Beyond the tier table, **33** further `religious_belief cappadocian` lines grant
 
 ## What it gates
 
-_**Nothing.** No building level and no recruitment line in the mod is conditioned on a belief:
-all 272 building level blocks and all 29,797 `recruit` lines were checked against every
-`rel_<belief>_<tier>` token, and **0** levels and **0** recruit lines came back. A belief is a
-number a settlement carries, not a key that opens anything._
+_**Nothing.** No building level and no recruitment line in the mod is conditioned on a belief. A
+belief is a number a settlement carries, not a key that opens anything._
 
 ## Unrest and identity
 
@@ -140,6 +132,6 @@ Every one of the 53 beliefs RIS declares sets both multipliers to **0**. No beli
 
 The **Anatolian** group (`anatolian`) holds **13** beliefs. The others are <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/anatolian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Anatolian](/Tarnholm/ris-wiki/wiki/religions-anatolian), <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/carian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Carian](/Tarnholm/ris-wiki/wiki/religions-carian), <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/cilician.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Cilician](/Tarnholm/ris-wiki/wiki/religions-cilician), <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/isaurian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Isaurian](/Tarnholm/ris-wiki/wiki/religions-isaurian), <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/lycaonian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Lycaonian](/Tarnholm/ris-wiki/wiki/religions-lycaonian), <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/lycian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Lycian](/Tarnholm/ris-wiki/wiki/religions-lycian), <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/lydian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Lydian](/Tarnholm/ris-wiki/wiki/religions-lydian), <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/mysian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Mysian](/Tarnholm/ris-wiki/wiki/religions-mysian), <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/pamphylian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Pamphylian](/Tarnholm/ris-wiki/wiki/religions-pamphylian), <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/paphlagonian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Paphlagonian](/Tarnholm/ris-wiki/wiki/religions-paphlagonian), <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/phrygian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Phrygian](/Tarnholm/ris-wiki/wiki/religions-phrygian), <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/pisidian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Pisidian](/Tarnholm/ris-wiki/wiki/religions-pisidian).
 
-A group has no name of its own in the mod — descr_beliefs.txt declares the token `anatolian` and no text file localises it. The name above is the belief of that same token, which is the mod's own.
+A group has no name of its own in the mod — the token `anatolian` is all there is. The name above is the belief of that same token, which is the mod's own.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

@@ -10,7 +10,7 @@
 
 | | | Rank in roster |
 |---|---:|---|
-| Attack | 12 | `██████····` 55% |
+| Attack | 12 | `█████·····` 53% |
 | Charge bonus | 23 | `████████··` 79% |
 | Defence | 28 | `████······` 39% |
 | &nbsp;&nbsp;· armour | 14 | `████████··` 80% |
@@ -19,8 +19,8 @@
 | Morale | 14 | `████████··` 80% |
 | Discipline | normal | |
 | Training | highly_trained | |
-| Recruitment cost | 2,886 dn | `████████··` 82% |
-| Upkeep per turn | 1,162 dn | `██████████` 96% |
+| Recruitment cost | 3,125 dn | `█████████·` 87% |
+| Upkeep per turn | 1,258 dn | `██████████` 97% |
 | Turns to recruit | 4 |  |
 
 ### Weapons

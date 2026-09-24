@@ -10,17 +10,17 @@
 
 | | | Rank in roster |
 |---|---:|---|
-| Attack | 11 | `█████·····` 45% |
+| Attack | 11 | `████······` 44% |
 | Charge bonus | 23 | `████████··` 79% |
 | Defence | 28 | `████······` 39% |
-| &nbsp;&nbsp;· armour | 7 | `████······` 42% |
-| &nbsp;&nbsp;· defence skill | 18 | `████······` 39% |
+| &nbsp;&nbsp;· armour | 7 | `████······` 43% |
+| &nbsp;&nbsp;· defence skill | 18 | `████······` 38% |
 | &nbsp;&nbsp;· shield | 3 | `████······` 38% |
 | Morale | 11 | `████······` 40% |
 | Discipline | normal | |
 | Training | trained | |
-| Recruitment cost | 1,841 dn | `████······` 43% |
-| Upkeep per turn | 741 dn | `███████···` 73% |
+| Recruitment cost | 1,856 dn | `████······` 42% |
+| Upkeep per turn | 747 dn | `███████···` 73% |
 | Turns to recruit | 4 |  |
 
 ### Weapons
@@ -36,7 +36,7 @@
 | Projectile | javelin | — |
 | Range | 50 | — |
 | Ammunition | 6 | — |
-| Attributes | prec · thrown | — |
+| Attributes | thrown | — |
 | Min delay between blows | 25 | 25 |
 
 ### Defence
@@ -83,10 +83,11 @@ A core roster unit for 4 factions, each able to raise it anywhere they hold the 
 [Lihyan](/Tarnholm/ris-wiki/wiki/factions-lihyan) · [Nabataea](/Tarnholm/ris-wiki/wiki/factions-nabataea) · [Palmyra](/Tarnholm/ris-wiki/wiki/factions-palmyra) · [Thamud](/Tarnholm/ris-wiki/wiki/factions-thamud)
 
 <details>
-<summary>Exactly what a settlement must have, route by route (2)</summary>
+<summary>Exactly what a settlement must have, route by route (3)</summary>
 
 | Building | Also requires |
 |---|---|
+| Direct Rule | Tier 2 Military Industrial Complex · Tier 2 Colony · Requires horses resource, if not available locally you can build Fine Horse Exports to supply it |
 | Direct Rule | Tier 3 Military Industrial Complex · Tier 2 Colony · Requires horses resource, if not available locally you can build Fine Horse Exports to supply it |
 | Homeland | Tier 2 Military Industrial Complex |
 

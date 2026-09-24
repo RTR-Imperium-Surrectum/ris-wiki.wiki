@@ -11,12 +11,12 @@ its size, its population, what is built there and what it can raise. This one is
 
 | | Trade good | Amount |
 |:-:|---|---:|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/elephants.png" alt="" width="24"> | [**Elephants**](/Tarnholm/ris-wiki/wiki/goods-elephants) | 2 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/hemp.png" alt="" width="24"> | [**Hemp**](/Tarnholm/ris-wiki/wiki/goods-hemp) | 2 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/pottery.png" alt="" width="24"> | [**Pottery**](/Tarnholm/ris-wiki/wiki/goods-pottery) | 1 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/silk.png" alt="" width="24"> | [**Silk**](/Tarnholm/ris-wiki/wiki/goods-silk) | 1 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/silver.png" alt="" width="24"> | [**Silver**](/Tarnholm/ris-wiki/wiki/goods-silver) | 1 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/tin.png" alt="" width="24"> | [**Tin**](/Tarnholm/ris-wiki/wiki/goods-tin) | 1 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/elephants.png" alt="" width="48"> | [**Elephants**](/Tarnholm/ris-wiki/wiki/goods-elephants) | 2 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/hemp.png" alt="" width="48"> | [**Hemp**](/Tarnholm/ris-wiki/wiki/goods-hemp) | 2 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/pottery.png" alt="" width="48"> | [**Pottery**](/Tarnholm/ris-wiki/wiki/goods-pottery) | 1 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/silk.png" alt="" width="48"> | [**Silk**](/Tarnholm/ris-wiki/wiki/goods-silk) | 1 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/silver.png" alt="" width="48"> | [**Silver**](/Tarnholm/ris-wiki/wiki/goods-silver) | 1 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/tin.png" alt="" width="48"> | [**Tin**](/Tarnholm/ris-wiki/wiki/goods-tin) | 1 |
 
 See the [trade goods reference](/Tarnholm/ris-wiki/wiki/trade-goods) for what each is worth and what it unlocks.
 

@@ -4,7 +4,7 @@
 
 4 levels, each replacing the one before it — you upgrade in place rather than building alongside.
 
-**Small Granary (Food trade) → Grain Silos (Food trade) → Huge Granary (Food trade) → Grain Export Port (Food trade)**
+**Small Granary (Food trade) → Grain Export Silos (Food trade) → Huge Granary (Food trade) → Grain Export Port (Food trade)**
 
 Pictures are the game's own building art. Where a culture ships none of its own, the game falls back to another culture's, and that is what is shown here.
 
@@ -13,10 +13,10 @@ Pictures are the game's own building art. Where a culture ships none of its own,
 
 | | Level | Cost | Build time | Minimum settlement | Upgrades to | Excludes |
 |:-:|---|---:|---:|---|---|---|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__granary.png" alt="" width="28"> | Small Granary (Food trade) | 1,500 | 2 | town | Grain Silos (Food trade) | Grain Imports (Food trade) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__granary_1.png" alt="" width="28"> | Grain Silos (Food trade) | 3,000 | 4 | large town | Huge Granary (Food trade) | Grain Imports (Food trade) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__granary_2.png" alt="" width="28"> | Huge Granary (Food trade) | 4,500 | 6 | city | Grain Export Port (Food trade) | Grain Imports (Food trade) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__grain_supply.png" alt="" width="28"> | Grain Export Port (Food trade) | 6,000 | 8 | large city | — | Grain Imports (Food trade) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__granary.png" alt="" width="56"> | Small Granary (Food trade) | 1,500 | 2 | town | Grain Export Silos (Food trade) | Grain Imports (Food trade) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__granary_1.png" alt="" width="56"> | Grain Export Silos (Food trade) | 3,000 | 4 | large town | Huge Granary (Food trade) | Grain Imports (Food trade) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__granary_2.png" alt="" width="56"> | Huge Granary (Food trade) | 4,500 | 6 | city | Grain Export Port (Food trade) | Grain Imports (Food trade) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__grain_supply.png" alt="" width="56"> | Grain Export Port (Food trade) | 6,000 | 8 | large city | — | Grain Imports (Food trade) |
 
 Costs in denarii, build time in turns.
 
@@ -37,7 +37,23 @@ _Wording varies by culture: 2 versions of this description exist in the game fil
 | Cost | 1,500 denarii |
 | Build time | 2 turns |
 | Minimum settlement | town |
-| Upgrades to | Grain Silos (Food trade) |
+| Upgrades to | Grain Export Silos (Food trade) |
+
+**Requirements** — all of these must hold before this level can be built.
+
+- the region does not have the hidden resource `nobuild` (`nobuilding`)
+- the region has the grain resource
+- any faction
+- Government Building
+- Grain Imports (Food trade) is not built here and not `building_present grain_imports queued` (`not_grain_imports`)
+- Level 1 of any cropfarming building
+
+<details>
+<summary>Show the condition as the game files write it</summary>
+
+- `nobuilding and resource grain and factions { all, } and requires_gov and not_grain_imports and cropfarming_level_1`
+
+</details>
 
 **What it does**
 
@@ -45,9 +61,9 @@ _Wording varies by culture: 2 versions of this description exist in the game fil
 
 > **Excludes:** building this rules out Grain Imports (Food trade). Choose deliberately — this is not reversible by demolition in every case.
 
-## Grain Silos (Food trade)
+## Grain Export Silos (Food trade)
 
-![Grain Silos (Food trade)](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/art/roman__granary_1.png)
+![Grain Export Silos (Food trade)](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/art/roman__granary_1.png)
 
 **Large grain silos ensure the masses might be fed, at least for now.**
 
@@ -74,10 +90,27 @@ _Wording varies by culture: 2 versions of this description exist in the game fil
 | Minimum settlement | large town |
 | Upgrades to | Huge Granary (Food trade) |
 
+**Requirements** — all of these must hold before this level can be built.
+
+- the region does not have the hidden resource `nobuild` (`nobuilding`)
+- the region has the grain resource
+- any faction
+- Government Building
+- Grain Imports (Food trade) is not built here and not `building_present grain_imports queued` (`not_grain_imports`)
+- Level 2 of any cropfarming building
+
+<details>
+<summary>Show the condition as the game files write it</summary>
+
+- `nobuilding and resource grain and factions { all, } and requires_gov and not_grain_imports and cropfarming_level_2`
+
+</details>
+
 **What it does**
 
 - +1 trade income
 - -1 population growth
+- Adds 1 grain supply points to your faction. \nMax grain supply points allowed per faction = 16
 
 > **Excludes:** building this rules out Grain Imports (Food trade). Choose deliberately — this is not reversible by demolition in every case.
 
@@ -106,10 +139,28 @@ _Wording varies by culture: 2 versions of this description exist in the game fil
 | Minimum settlement | city |
 | Upgrades to | Grain Export Port (Food trade) |
 
+**Requirements** — all of these must hold before this level can be built.
+
+- the region does not have the hidden resource `nobuild` (`nobuilding`)
+- the region has the grain resource
+- any faction
+- Government Building
+- Grain Imports (Food trade) is not built here and not `building_present grain_imports queued` (`not_grain_imports`)
+- Level 3 of any cropfarming building
+- Trading Port or River Port or above
+
+<details>
+<summary>Show the condition as the game files write it</summary>
+
+- `nobuilding and resource grain and factions { all, } and requires_gov and not_grain_imports and cropfarming_level_3 and water_transport`
+
+</details>
+
 **What it does**
 
 - +2 trade income
 - -2 population growth
+- Adds 2 grain supply points to your faction. \nMax grain supply points allowed per faction = 16
 
 > **Excludes:** building this rules out Grain Imports (Food trade). Choose deliberately — this is not reversible by demolition in every case.
 
@@ -117,15 +168,13 @@ _Wording varies by culture: 2 versions of this description exist in the game fil
 
 ![Grain Export Port (Food trade)](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/art/greek__grain_supply.png)
 
-**This region is supplying your faction's capital with grain, giving a 1% growth boost.**
+**This region is exporting enormous amounts of grain, enough for a massive city or for several smaller ones.**
 
 The fields may be far, but their bounty feeds all.
 
-In this well-cultivated region, the granaries are filled to the top with golden grain destined for every corner of the empire. Here, farmers and slaves work under sun and storm alike, knowing that their labour nourishes not just local mouths, but those in the nation’s bustling capital.
+In this well-cultivated region, the granaries are filled to the top with grain destined for every corner of the empire. With the sheer amount of produce bound for far destinations a dedicated grain port was needed to handle the many ships eagerly waiting for their golden coloured cargo.
 
-Grain caravans wind through valleys, across rivers, and over mountains, ensuring the prosperity of far-off cities. With each sack loaded, our lifeblood flows stronger, helping people and profit grow alike. Though the road is long, each grain delivered keeps the our future ripe and full.
-
-This region now supplies your empire with grain, improving growth in all your regions and giving a 1% growth boost to your capital.
+_Wording varies by culture: 2 versions of this description exist in the game files._
 
 | | |
 |---|---|
@@ -133,11 +182,49 @@ This region now supplies your empire with grain, improving growth in all your re
 | Build time | 8 turns |
 | Minimum settlement | large city |
 
+**Requirements** — all of these must hold before this level can be built.
+
+- the region does not have the hidden resource `nobuild` (`nobuilding`)
+- the region has the grain resource
+- any faction
+- Government Building
+- Grain Imports (Food trade) is not built here and not `building_present grain_imports queued` (`not_grain_imports`)
+- Level 4 of any cropfarming building
+- Shipwright or above or Inland Trade Centre
+
+<details>
+<summary>Show the condition as the game files write it</summary>
+
+- `nobuilding and resource grain and factions { all, } and requires_gov and not_grain_imports and cropfarming_level_4 and water_transport_2`
+
+</details>
+
 **What it does**
 
 - +3 trade income
 - -3 population growth
+- Adds 3 grain supply points to your faction. \nMax grain supply points allowed per faction = 16
 
 > **Excludes:** building this rules out Grain Imports (Food trade). Choose deliberately — this is not reversible by demolition in every case.
+
+
+<details>
+<summary>What the shorthands in those conditions stand for (9)</summary>
+
+These are the mod's own, quoted from the game files unchanged.
+
+| Shorthand | Stands for |
+|---|---|
+| `cropfarming_level_1` | any one of 5 alternatives — too long to quote here |
+| `cropfarming_level_2` | any one of 5 alternatives — too long to quote here |
+| `cropfarming_level_3` | any one of 5 alternatives — too long to quote here |
+| `cropfarming_level_4` | any one of 4 alternatives — too long to quote here |
+| `nobuilding` | `not hidden_resource nobuild` |
+| `not_grain_imports` | `not building_present grain_imports and not building_present grain_imports queued` |
+| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD or not is_player` |
+| `water_transport` | `building_present_min_level river_port river_port1 or building_present_min_level port_buildings port` |
+| `water_transport_2` | `building_present_min_level river_port river_port2 or building_present_min_level port_buildings shipwright` |
+
+</details>
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

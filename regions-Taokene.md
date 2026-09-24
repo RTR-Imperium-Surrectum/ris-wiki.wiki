@@ -11,9 +11,9 @@ its size, its population, what is built there and what it can raise. This one is
 
 | | Trade good | Amount |
 |:-:|---|---:|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/dates.png" alt="" width="24"> | [**Dates**](/Tarnholm/ris-wiki/wiki/goods-dates) | 3 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/fish.png" alt="" width="24"> | [**Fish**](/Tarnholm/ris-wiki/wiki/goods-fish) | 2 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/timber.png" alt="" width="24"> | [**Timber**](/Tarnholm/ris-wiki/wiki/goods-timber) | 1 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/dates.png" alt="" width="48"> | [**Dates**](/Tarnholm/ris-wiki/wiki/goods-dates) | 3 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/fish.png" alt="" width="48"> | [**Fish**](/Tarnholm/ris-wiki/wiki/goods-fish) | 2 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/timber.png" alt="" width="48"> | [**Timber**](/Tarnholm/ris-wiki/wiki/goods-timber) | 1 |
 
 See the [trade goods reference](/Tarnholm/ris-wiki/wiki/trade-goods) for what each is worth and what it unlocks.
 

@@ -11,12 +11,12 @@ its size, its population, what is built there and what it can raise. This one is
 
 | | Trade good | Amount |
 |:-:|---|---:|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/stone.png" alt="" width="24"> | [**Stone**](/Tarnholm/ris-wiki/wiki/goods-stone) | 4 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/glass.png" alt="" width="24"> | [**Glass**](/Tarnholm/ris-wiki/wiki/goods-glass) | 3 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/wine.png" alt="" width="24"> | [**Grapes**](/Tarnholm/ris-wiki/wiki/goods-wine) | 3 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/pottery.png" alt="" width="24"> | [**Pottery**](/Tarnholm/ris-wiki/wiki/goods-pottery) | 2 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/sulphur.png" alt="" width="24"> | [**Sulphur**](/Tarnholm/ris-wiki/wiki/goods-sulphur) | 2 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/fish.png" alt="" width="24"> | [**Fish**](/Tarnholm/ris-wiki/wiki/goods-fish) | 1 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/stone.png" alt="" width="48"> | [**Stone**](/Tarnholm/ris-wiki/wiki/goods-stone) | 4 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/glass.png" alt="" width="48"> | [**Glass**](/Tarnholm/ris-wiki/wiki/goods-glass) | 3 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/wine.png" alt="" width="48"> | [**Grapes**](/Tarnholm/ris-wiki/wiki/goods-wine) | 3 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/pottery.png" alt="" width="48"> | [**Pottery**](/Tarnholm/ris-wiki/wiki/goods-pottery) | 2 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/sulphur.png" alt="" width="48"> | [**Sulphur**](/Tarnholm/ris-wiki/wiki/goods-sulphur) | 2 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/fish.png" alt="" width="48"> | [**Fish**](/Tarnholm/ris-wiki/wiki/goods-fish) | 1 |
 
 See the [trade goods reference](/Tarnholm/ris-wiki/wiki/trade-goods) for what each is worth and what it unlocks.
 

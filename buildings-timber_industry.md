@@ -13,9 +13,9 @@ Pictures are the game's own building art. Where a culture ships none of its own,
 
 | | Level | Cost | Build time | Minimum settlement | Upgrades to |
 |:-:|---|---:|---:|---|---|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__loggers.png" alt="" width="28"> | Lumber Camp (Rural) | 700 | 2 | town | Sawmill (Rural) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__lumber_camp.png" alt="" width="28"> | Sawmill (Rural) | 2,100 | 3 | large town | Timber Exports (Rural) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__sawmill.png" alt="" width="28"> | Timber Exports (Rural) | 8,400 | 5 | city | — |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__loggers.png" alt="" width="56"> | Lumber Camp (Rural) | 700 | 2 | town | Sawmill (Rural) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__lumber_camp.png" alt="" width="56"> | Sawmill (Rural) | 2,100 | 3 | large town | Timber Exports (Rural) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__sawmill.png" alt="" width="56"> | Timber Exports (Rural) | 8,400 | 5 | city | — |
 
 Costs in denarii, build time in turns.
 
@@ -43,6 +43,21 @@ The construction bonus to walls only applies to tier 1 wooden pallisades.
 | Build time | 2 turns |
 | Minimum settlement | town |
 | Upgrades to | Sawmill (Rural) |
+
+**Requirements** — all of these must hold before this level can be built.
+
+- any faction
+- the region does not have the hidden resource `nobuild` (`nobuilding`)
+- the region has the timber resource
+- no building tagged `rural_exploits` is built or queued here (`no_other_rural_exploits`)
+- Government Building
+
+<details>
+<summary>Show the condition as the game files write it</summary>
+
+- `factions { all, } and nobuilding and resource timber and no_other_rural_exploits and requires_gov`
+
+</details>
 
 **What it does**
 
@@ -83,6 +98,20 @@ The construction bonus to walls only applies to tier 1 wooden pallisades.
 | Minimum settlement | large town |
 | Upgrades to | Timber Exports (Rural) |
 
+**Requirements** — all of these must hold before this level can be built.
+
+- any faction
+- the region does not have the hidden resource `nobuild` (`nobuilding`)
+- the region has the timber resource
+- Government Building
+
+<details>
+<summary>Show the condition as the game files write it</summary>
+
+- `factions { all, } and nobuilding and resource timber and requires_gov`
+
+</details>
+
 **What it does**
 
 - construction cost bonus military +20
@@ -120,18 +149,53 @@ The construction bonus to walls only applies to tier 1 wooden pallisades.
 | Build time | 5 turns |
 | Minimum settlement | city |
 
+**Requirements** — all of these must hold before this level can be built.
+
+- any faction
+- the region does not have the hidden resource `nobuild` (`nobuilding`)
+- the region has the timber resource
+- Local Market at Local Market or above is built here
+- Trading Port or River Port or above
+- anywhere in your empire does not have the hidden resource `timber_supply_built` (`not_timber_supply_built`)
+- Direct Rule or Homeland
+
+<details>
+<summary>Show the condition as the game files write it</summary>
+
+- `factions { all, } and nobuilding and resource timber and building_present_min_level market market and water_transport and not_timber_supply_built and direct_govs`
+
+</details>
+
 **What it does**
 
 - construction cost bonus military +20
 - construction cost bonus other +20
 - +5 taxable income
 - +3 trade income
+- (Faction) Ports gain +1 special attack for ships and slingers (does not stack with local timber, but can stack with pitch and hemp on higher level ports)
 
 <details>
 <summary>Show 2 effects that apply only in the circumstances shown</summary>
 
 - construction cost bonus religious +10 — only when `factions { barbarian, germanic, brittonic, celtiberian, dacian, thracian, illyrian, }`
 - construction cost bonus defensive +20 — only when `not building_present_min_level defenses wooden_pallisade`
+
+</details>
+
+
+<details>
+<summary>What the shorthands in those conditions stand for (6)</summary>
+
+These are the mod's own, quoted from the game files unchanged.
+
+| Shorthand | Stands for |
+|---|---|
+| `direct_govs` | `building_present governmentC or building_present governmentD` |
+| `no_other_rural_exploits` | `no_building_tagged rural_exploits queued` |
+| `nobuilding` | `not hidden_resource nobuild` |
+| `not_timber_supply_built` | `not hidden_resource timber_supply_built factionwide` |
+| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD or not is_player` |
+| `water_transport` | `building_present_min_level river_port river_port1 or building_present_min_level port_buildings port` |
 
 </details>
 

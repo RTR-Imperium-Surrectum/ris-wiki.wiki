@@ -19,8 +19,8 @@
 | Morale | 9 | `███·······` 27% |
 | Discipline | normal | |
 | Training | highly_trained | |
-| Recruitment cost | 1,453 dn | `██········` 15% |
-| Upkeep per turn | 532 dn | `██········` 24% |
+| Recruitment cost | 1,464 dn | `██········` 15% |
+| Upkeep per turn | 536 dn | `██········` 24% |
 | Turns to recruit | 3 |  |
 
 ### Weapons
@@ -36,7 +36,7 @@
 | Projectile | arrow | — |
 | Range | 120 | — |
 | Ammunition | 25 | — |
-| Attributes | prec | — |
+| Attributes | — | — |
 | Min delay between blows | 25 | 25 |
 
 ### Defence
@@ -89,8 +89,8 @@ Any faction holding one of the provinces below can field it.
 
 | Building | Also requires |
 |---|---|
-| Region Information Scroll | Tier 3 Military Industrial Complex · Sardinian area of recruitment · Any Government \| Tier 2 Colony not built |
-| Direct Rule | Tier 3 Military Industrial Complex · Tier 2 Colony |
+| Region Information Scroll | Tier 2 Military Industrial Complex · Sardinian area of recruitment · Any Government \| Tier 2 Colony not built |
+| Direct Rule | Tier 2 Military Industrial Complex · Tier 2 Colony |
 | Homeland | Tier 2 Military Industrial Complex |
 | Region Information Scroll | Tier 2 Military Industrial Complex · Sardinian area of recruitment · Dependency only \| Tier 1 Colony not built |
 

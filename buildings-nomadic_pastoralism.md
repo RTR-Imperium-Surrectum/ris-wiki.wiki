@@ -13,9 +13,9 @@ Pictures are the game's own building art. Where a culture ships none of its own,
 
 | | Level | Cost | Build time | Minimum settlement | Upgrades to |
 |:-:|---|---:|---:|---|---|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__nomadic_herding.png" alt="" width="28"> | Nomad Communal Herding (Husbandry) | 750 | 1 | town | Water Covenants (Husbandry) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__collective_draw_rights.png" alt="" width="28"> | Water Covenants (Husbandry) | 1,500 | 2 | large town | Breeding Stock Exchanges (Husbandry) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__communal_grazing_zones.png" alt="" width="28"> | Breeding Stock Exchanges (Husbandry) | 2,500 | 3 | city | — |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__nomadic_herding.png" alt="" width="56"> | Nomad Communal Herding (Husbandry) | 750 | 2 | town | Water Covenants (Husbandry) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__collective_draw_rights.png" alt="" width="56"> | Water Covenants (Husbandry) | 1,500 | 3 | large town | Breeding Stock Exchanges (Husbandry) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__communal_grazing_zones.png" alt="" width="56"> | Breeding Stock Exchanges (Husbandry) | 2,500 | 4 | city | — |
 
 Costs in denarii, build time in turns.
 
@@ -38,16 +38,30 @@ Tip: put any building in the building queue (and only that one) and look at the 
 | | |
 |---|---|
 | Cost | 750 denarii |
-| Build time | 1 turn |
+| Build time | 2 turns |
 | Minimum settlement | town |
 | Upgrades to | Water Covenants (Husbandry) |
+
+**Requirements** — all of these must hold before this level can be built.
+
+- the region does not have the hidden resource `nobuild` (`nobuilding`)
+- Government Building
+- no building tagged `food` is built or queued here (`no_other_farm`)
+- `nomadic_pastoralism_chain`
+
+<details>
+<summary>Show the condition as the game files write it</summary>
+
+- `nobuilding and requires_gov and no_other_farm and nomadic_pastoralism_chain`
+
+</details>
 
 **What it does**
 
 - -1 population growth _(player only)_
 
 <details>
-<summary>Show 11 effects that apply only in the circumstances shown</summary>
+<summary>Show 20 effects that apply only in the circumstances shown</summary>
 
 - +2 farming level — only when `faction_nomad_farming and not resource horses and not resource livestock and not resource camels`
 - +2 farming level — only when `not faction_nomad_farming`
@@ -60,6 +74,15 @@ Tip: put any building in the building queue (and only that one) and look at the 
 - +3 farming level — only when `faction_nomad_farming and resource horses and resource livestock and resource camels`
 - -1 population growth — only when `not is_player and building_present_min_level nomadic_pastoralism nomadic_herding`
 - +1 trade income — only when `nomad_trade_animals`
+- Additional +1 farming due to resources: livestock, horses, camels — only when `faction_nomad_farming and resource horses and not resource livestock and not resource camels`
+- Additional +1 farming due to resources: livestock, horses, camels — only when `faction_nomad_farming and not resource horses and resource livestock and not resource camels`
+- Additional +1 farming due to resources: livestock, horses, camels — only when `faction_nomad_farming and not resource horses and not resource livestock and resource camels`
+- Additional +1 farming due to resources: livestock, horses, camels — only when `faction_nomad_farming and resource horses and resource livestock and not resource camels`
+- Additional +1 farming due to resources: livestock, horses, camels — only when `faction_nomad_farming and not resource horses and resource livestock and resource camels`
+- Additional +1 farming due to resources: livestock, horses, camels — only when `faction_nomad_farming and resource horses and not resource livestock and resource camels`
+- Additional +1 farming due to resources: livestock, horses, camels — only when `faction_nomad_farming and resource horses and resource livestock and resource camels`
+- Trade bonus 10% due to resources: horses, camels, livestock, sheep, wild animals — only when `nomad_trade_animals`
+- From tier 2 onwards this line will gain trade bonus 10% due to resource: salt — only when `salt_building_supply`
 
 </details>
 
@@ -82,16 +105,30 @@ Tip: put any building in the building queue (and only that one) and look at the 
 | | |
 |---|---|
 | Cost | 1,500 denarii |
-| Build time | 2 turns |
+| Build time | 3 turns |
 | Minimum settlement | large town |
 | Upgrades to | Breeding Stock Exchanges (Husbandry) |
+
+**Requirements** — all of these must hold before this level can be built.
+
+- the region does not have the hidden resource `nobuild` (`nobuilding`)
+- Government Building
+- no building tagged `food` is built or queued here (`no_other_farm`)
+- `nomadic_pastoralism_chain`
+
+<details>
+<summary>Show the condition as the game files write it</summary>
+
+- `nobuilding and requires_gov and no_other_farm and nomadic_pastoralism_chain`
+
+</details>
 
 **What it does**
 
 - -2 population growth _(player only)_
 
 <details>
-<summary>Show 19 effects that apply only in the circumstances shown</summary>
+<summary>Show 22 effects that apply only in the circumstances shown</summary>
 
 - +3 farming level — only when `not faction_nomad_farming and not resource horses and not resource livestock and not resource camels`
 - +4 farming level — only when `not faction_nomad_farming and resource horses and not resource livestock and not resource camels`
@@ -112,6 +149,9 @@ Tip: put any building in the building queue (and only that one) and look at the 
 - +1 trade income — only when `salt_building_supply and not nomad_trade_animals`
 - +1 trade income — only when `not salt_building_supply and nomad_trade_animals`
 - +2 trade income — only when `salt_building_supply and nomad_trade_animals`
+- Additional +1 farming due to resources: livestock, horses, camels — only when `resource horses or resource livestock or resource camels`
+- Trade bonus 10% due to resources: horses, camels, livestock, sheep, wild animals — only when `nomad_trade_animals`
+- Trade bonus 10% due to resource: salt — only when `salt_building_supply`
 
 </details>
 
@@ -134,15 +174,30 @@ Tip: put any building in the building queue (and only that one) and look at the 
 | | |
 |---|---|
 | Cost | 2,500 denarii |
-| Build time | 3 turns |
+| Build time | 4 turns |
 | Minimum settlement | city |
+
+**Requirements** — all of these must hold before this level can be built.
+
+- the region does not have the hidden resource `nobuild` (`nobuilding`)
+- Government Building
+- no building tagged `food` is built or queued here (`no_other_farm`)
+- `nomadic_pastoralism_chain`
+- `faction_nomad_farming`
+
+<details>
+<summary>Show the condition as the game files write it</summary>
+
+- `nobuilding and requires_gov and no_other_farm and nomadic_pastoralism_chain and faction_nomad_farming`
+
+</details>
 
 **What it does**
 
 - -3 population growth _(player only)_
 
 <details>
-<summary>Show 19 effects that apply only in the circumstances shown</summary>
+<summary>Show 22 effects that apply only in the circumstances shown</summary>
 
 - +5 farming level — only when `not faction_nomad_farming and not resource horses and not resource livestock and not resource camels`
 - +6 farming level — only when `not faction_nomad_farming and resource horses and not resource livestock and not resource camels`
@@ -161,21 +216,28 @@ Tip: put any building in the building queue (and only that one) and look at the 
 - +7 farming level — only when `faction_nomad_farming and resource horses and resource livestock and resource camels`
 - -3 population growth — only when `not is_player and building_present_min_level nomadic_pastoralism nomadic_herding`
 - +1 trade income — only when `salt_building_supply and not nomad_trade_animals`
-- +1 trade income — only when `not salt_building_supply and nomad_trade_animals`
-- +2 trade income — only when `salt_building_supply and nomad_trade_animals`
+- +2 trade income — only when `not salt_building_supply and nomad_trade_animals`
+- +3 trade income — only when `salt_building_supply and nomad_trade_animals`
+- Additional +1 farming due to resources: livestock, horses, camels — only when `resource horses or resource livestock or resource camels`
+- Trade bonus 20% due to resources: horses, camels, livestock, sheep, wild animals — only when `nomad_trade_animals`
+- Trade bonus 10% due to resource: salt — only when `salt_building_supply`
 
 </details>
 
 
 <details>
-<summary>What the shorthands in those conditions stand for (3)</summary>
+<summary>What the shorthands in those conditions stand for (7)</summary>
 
 These are the mod's own, quoted from the game files unchanged.
 
 | Shorthand | Stands for |
 |---|---|
-| `faction_nomad_farming` | any one of 1 alternatives — too long to quote here |
+| `faction_nomad_farming` | `factions { kush, libyans, timbuktu, nabataea, thamud, lihyan, gerrha, palmyra, tyragetae, olbia, musulamii, garamantes, nasamones, parni, minaeans, hadhramaut, saka, siraces, royal_scythians, royal_sarmatians, aorsi, iazyges, rhoxolani, arshi, kucha, }` |
+| `no_other_farm` | `no_building_tagged food queued` |
+| `nobuilding` | `not hidden_resource nobuild` |
 | `nomad_trade_animals` | `resource camels or resource livestock or resource horses or resource sheep or resource wild_animals` |
+| `nomadic_pastoralism_chain` | any one of 3 alternatives — too long to quote here |
+| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD or not is_player` |
 | `salt_building_supply` | `resource salt or hidden_resource salt_supply_built factionwide` |
 
 </details>

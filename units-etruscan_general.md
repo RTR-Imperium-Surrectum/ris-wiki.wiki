@@ -11,17 +11,17 @@
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 6 | `█·········` 0% |
-| Attack | 12 | `██████····` 55% |
+| Attack | 12 | `█████·····` 53% |
 | Charge bonus | 29 | `█████████·` 88% |
-| Defence | 38 | `███████···` 68% |
+| Defence | 38 | `███████···` 70% |
 | &nbsp;&nbsp;· armour | 14 | `████████··` 80% |
 | &nbsp;&nbsp;· defence skill | 20 | `█████·····` 49% |
 | &nbsp;&nbsp;· shield | 4 | `█████·····` 49% |
 | Morale | 15 | `█████████·` 91% |
 | Discipline | normal | |
 | Training | highly_trained | |
-| Recruitment cost | 4,742 dn | `██████████` 96% |
-| Upkeep per turn | 72 dn | `█·········` 3% |
+| Recruitment cost | 4,826 dn | `██████████` 96% |
+| Upkeep per turn | 73 dn | `█·········` 3% |
 | Turns to recruit | 4 |  |
 
 ### Weapons
@@ -84,7 +84,7 @@ A core roster unit for one faction, which can raise it anywhere it holds the rig
 
 | Building | Also requires |
 |---|---|
-| Direct Rule | Tier 4 Military Industrial Complex · Tier 2 Colony |
+| Direct Rule | Tier 3 Military Industrial Complex · Tier 2 Colony |
 | Homeland | Tier 2 Military Industrial Complex |
 
 </details>

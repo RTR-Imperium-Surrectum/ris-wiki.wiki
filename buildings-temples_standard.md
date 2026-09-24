@@ -13,11 +13,11 @@ Pictures are the game's own building art. Where a culture ships none of its own,
 
 | | Level | Cost | Build time | Minimum settlement | Upgrades to |
 |:-:|---|---:|---:|---|---|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__shrine.png" alt="" width="28"> | [Shrine](#shrine) | 1,000 | 2 | town | Temple, requires, no_other_temple |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__temple.png" alt="" width="28"> | [Temple](#temple) | 2,000 | 4 | large town | Large Temple, requires, no_other_large_temple |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__large_temple.png" alt="" width="28"> | [Large Temple](#large-temple) | 6,000 | 6 | city | Awesome Temple, requires, no_other_awesome_temple |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__awesome_temple.png" alt="" width="28"> | [Awesome Temple](#awesome-temple) | 9,000 | 9 | large city | Pantheion, requires, no_other_pantheon |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__pantheon.png" alt="" width="28"> | [Pantheion](#pantheion) | 12,000 | 12 | huge city | — |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__shrine.png" alt="" width="56"> | [Shrine](#shrine) | 1,000 | 2 | town | Temple, requires, no_other_temple |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__temple.png" alt="" width="56"> | [Temple](#temple) | 2,000 | 4 | large town | Large Temple, requires, no_other_large_temple |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__large_temple.png" alt="" width="56"> | [Large Temple](#large-temple) | 6,000 | 6 | city | Awesome Temple, requires, no_other_awesome_temple |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__awesome_temple.png" alt="" width="56"> | [Awesome Temple](#awesome-temple) | 9,000 | 9 | large city | Pantheion, requires, no_other_pantheon |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__pantheon.png" alt="" width="56"> | [Pantheion](#pantheion) | 12,000 | 12 | huge city | — |
 
 Costs in denarii, build time in turns.
 
@@ -33,6 +33,20 @@ Religion also makes a people feel happy and content to know that the Gods are ho
 | Build time | 2 turns |
 | Minimum settlement | town |
 | Upgrades to | Temple, requires, no_other_temple |
+
+**Requirements** — all of these must hold before this level can be built.
+
+- any faction
+- Building this item requires the destruction of an existing temple
+- the region does not have the hidden resource `nobuild` (`nobuilding`)
+- Government Building
+
+<details>
+<summary>Show the condition as the game files write it</summary>
+
+- `factions { all, } and no_other_temple and nobuilding and requires_gov`
+
+</details>
 
 **What it does**
 
@@ -160,6 +174,19 @@ Religion also makes a people feel happy and content to know that the Gods are ho
 | Minimum settlement | large town |
 | Upgrades to | Large Temple, requires, no_other_large_temple |
 
+**Requirements** — all of these must hold before this level can be built.
+
+- any faction
+- the region does not have the hidden resource `nobuild` (`nobuilding`)
+- Government Building
+
+<details>
+<summary>Show the condition as the game files write it</summary>
+
+- `factions { all, } and nobuilding and requires_gov`
+
+</details>
+
 **What it does**
 
 - +3 public order (happiness)
@@ -285,6 +312,19 @@ Religion also makes a people feel happy and content to know that the Gods are ho
 | Build time | 6 turns |
 | Minimum settlement | city |
 | Upgrades to | Awesome Temple, requires, no_other_awesome_temple |
+
+**Requirements** — all of these must hold before this level can be built.
+
+- any faction
+- the region does not have the hidden resource `nobuild` (`nobuilding`)
+- Government Building
+
+<details>
+<summary>Show the condition as the game files write it</summary>
+
+- `factions { all, } and nobuilding and requires_gov`
+
+</details>
 
 **What it does**
 
@@ -413,6 +453,19 @@ Religion also makes a people feel happy and content to know that the Gods are ho
 | Minimum settlement | large city |
 | Upgrades to | Pantheion, requires, no_other_pantheon |
 
+**Requirements** — all of these must hold before this level can be built.
+
+- any faction
+- the region does not have the hidden resource `nobuild` (`nobuilding`)
+- Government Building
+
+<details>
+<summary>Show the condition as the game files write it</summary>
+
+- `factions { all, } and nobuilding and requires_gov`
+
+</details>
+
 **What it does**
 
 - +6 public order (happiness)
@@ -539,6 +592,19 @@ Religion also makes a people feel happy and content to know that the Gods are ho
 | Build time | 12 turns |
 | Minimum settlement | huge city |
 
+**Requirements** — all of these must hold before this level can be built.
+
+- any faction
+- the region does not have the hidden resource `nobuild` (`nobuilding`)
+- Government Building
+
+<details>
+<summary>Show the condition as the game files write it</summary>
+
+- `factions { all, } and nobuilding and requires_gov`
+
+</details>
+
 **What it does**
 
 - +8 public order (happiness)
@@ -655,7 +721,7 @@ Religion also makes a people feel happy and content to know that the Gods are ho
 
 
 <details>
-<summary>What the shorthands in those conditions stand for (55)</summary>
+<summary>What the shorthands in those conditions stand for (58)</summary>
 
 These are the mod's own, quoted from the game files unchanged.
 
@@ -672,7 +738,7 @@ These are the mod's own, quoted from the game files unchanged.
 | `faction_religion_cappadocian` | `factions { cappadocia, pontus, }` |
 | `faction_religion_carian` | `factions { chrysaoria, }` |
 | `faction_religion_caucasian` | `factions { heniochi, mossynoeci, colchians, iberians, albanians, }` |
-| `faction_religion_celtic` | any one of 1 alternatives — too long to quote here |
+| `faction_religion_celtic` | `factions { aedui, allobroges, arevaci, arverni, belgae, boii, galatians, insubres, lusitani, scordisci, trinovantes, tylis, volcae, astures, cantabri, carpetani, celtici, gallaeci, vaccaei, vascones, vettones, anartes, apuani, ingauni, helvetii, cenomani, vindelici, veneti_gallia, bituriges, norici, salassi, eravisci, osismii, salluvii, senones, sequani, sotiates, taurisci, aulerci, ubii, usipetes, tencteri, eburones, treveri, nervii, ordovices, dumnonii, silures, durotriges, catuvellauni, caledonii, brigantes, belli, corsi, cadurci, breuni, teurisci, ambrones, volcae_gallia, cisalpine_boii, iverni, cantiaci, }` |
 | `faction_religion_cilician` | `factions { cilicians, }` |
 | `faction_religion_dardanian` | `factions { dardania, }` |
 | `faction_religion_delmato_pannonian` | `factions { iapodes, delmatae, daesitiates, }` |
@@ -704,6 +770,9 @@ These are the mod's own, quoted from the game files unchanged.
 | `faction_religion_triballian` | `factions { triballi, }` |
 | `faction_religion_venetic` | `factions { histri, veneti, }` |
 | `large_temple` | `building_present_min_level temples_standard large_temple` |
+| `no_other_temple` | `no_building_tagged temple queued` |
+| `nobuilding` | `not hidden_resource nobuild` |
+| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD or not is_player` |
 | `shrine` | `building_present_min_level temples_standard shrine` |
 | `size1` | `major_event "empire_size1"` |
 | `size10` | `major_event "empire_size10"` |

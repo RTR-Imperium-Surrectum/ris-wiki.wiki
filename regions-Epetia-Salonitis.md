@@ -11,10 +11,10 @@ its size, its population, what is built there and what it can raise. This one is
 
 | | Trade good | Amount |
 |:-:|---|---:|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/olive_oil.png" alt="" width="24"> | [**Olives**](/Tarnholm/ris-wiki/wiki/goods-olive_oil) | 2 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/purple_dye.png" alt="" width="24"> | [**Purple Dye**](/Tarnholm/ris-wiki/wiki/goods-purple_dye) | 1 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/slave_trade.png" alt="" width="24"> | [**Slave Trade**](/Tarnholm/ris-wiki/wiki/goods-slave_trade) | 1 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/stone.png" alt="" width="24"> | [**Stone**](/Tarnholm/ris-wiki/wiki/goods-stone) | 1 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/olive_oil.png" alt="" width="48"> | [**Olives**](/Tarnholm/ris-wiki/wiki/goods-olive_oil) | 2 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/purple_dye.png" alt="" width="48"> | [**Purple Dye**](/Tarnholm/ris-wiki/wiki/goods-purple_dye) | 1 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/slave_trade.png" alt="" width="48"> | [**Slave Trade**](/Tarnholm/ris-wiki/wiki/goods-slave_trade) | 1 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/stone.png" alt="" width="48"> | [**Stone**](/Tarnholm/ris-wiki/wiki/goods-stone) | 1 |
 
 See the [trade goods reference](/Tarnholm/ris-wiki/wiki/trade-goods) for what each is worth and what it unlocks.
 

@@ -13,9 +13,9 @@ Pictures are the game's own building art. Where a culture ships none of its own,
 
 | | Level | Cost | Build time | Minimum settlement | Upgrades to |
 |:-:|---|---:|---:|---|---|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__salted_fish_1.png" alt="" width="28"> | Fish Salter (Urban) | 1,800 | 2 | large town | Salted Fish Market (Urban) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__salted_fish_2.png" alt="" width="28"> | Salted Fish Market (Urban) | 4,200 | 4 | city | Garum Factory (Urban) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__salted_fish_3.png" alt="" width="28"> | Garum Factory (Urban) | 8,400 | 6 | large city | — |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__salted_fish_1.png" alt="" width="56"> | Fish Salter (Urban) | 1,800 | 2 | large town | Salted Fish Market (Urban) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__salted_fish_2.png" alt="" width="56"> | Salted Fish Market (Urban) | 4,200 | 4 | city | Garum Factory (Urban) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__salted_fish_3.png" alt="" width="56"> | Garum Factory (Urban) | 8,400 | 6 | large city | — |
 
 Costs in denarii, build time in turns.
 
@@ -38,14 +38,30 @@ _Wording varies by culture: 2 versions of this description exist in the game fil
 | Minimum settlement | large town |
 | Upgrades to | Salted Fish Market (Urban) |
 
+**Requirements** — all of these must hold before this level can be built.
+
+- the region does not have the hidden resource `nobuild` (`nobuilding`)
+- the region has the fish resource
+- Local Market at Local Barter or above is built here
+- no building tagged `urban_exploits` is built or queued here (`no_other_urban_exploits`)
+- Government Building
+
+<details>
+<summary>Show the condition as the game files write it</summary>
+
+- `nobuilding and resource fish and building_present_min_level market trader and no_other_urban_exploits and requires_gov`
+
+</details>
+
 **What it does**
 
 - +1 population health
 
 <details>
-<summary>Show 1 effect that apply only in the circumstances shown</summary>
+<summary>Show 2 effects that apply only in the circumstances shown</summary>
 
 - +1 trade income — only when `salt_building_supply`
+- Trade bonus 10% due to resource: salt — only when `salt_building_supply`
 
 </details>
 
@@ -70,15 +86,30 @@ _Wording varies by culture: 2 versions of this description exist in the game fil
 | Minimum settlement | city |
 | Upgrades to | Garum Factory (Urban) |
 
+**Requirements** — all of these must hold before this level can be built.
+
+- the region does not have the hidden resource `nobuild` (`nobuilding`)
+- the region has the fish resource
+- Local Market at Local Market or above is built here
+- Government Building
+
+<details>
+<summary>Show the condition as the game files write it</summary>
+
+- `nobuilding and resource fish and building_present_min_level market market and requires_gov`
+
+</details>
+
 **What it does**
 
 - +2 population health
 
 <details>
-<summary>Show 2 effects that apply only in the circumstances shown</summary>
+<summary>Show 3 effects that apply only in the circumstances shown</summary>
 
 - +1 trade income — only when `not salt_building_supply`
 - +2 trade income — only when `salt_building_supply`
+- Trade bonus 10% due to resource: salt — only when `salt_building_supply`
 
 </details>
 
@@ -104,6 +135,23 @@ _Wording varies by culture: 2 versions of this description exist in the game fil
 | Build time | 6 turns |
 | Minimum settlement | large city |
 
+**Requirements** — all of these must hold before this level can be built.
+
+- your faction is one of `roman, greek, carthaginian, pontus, anatolian, iberian, libyans, e_hellenistic, w_hellenistic`
+- the region does not have the hidden resource `nobuild` (`nobuilding`)
+- the region has the fish resource
+- the region has the salt resource — or — anywhere in your empire has the hidden resource `salt_supply_built` (`salt_building_supply`)
+- Local Market at Forum or above is built here
+- Government Building
+- Trade Port is built here
+
+<details>
+<summary>Show the condition as the game files write it</summary>
+
+- `factions { roman, greek, carthaginian, pontus, anatolian, iberian, libyans, e_hellenistic, w_hellenistic, } and nobuilding and resource fish and salt_building_supply and building_present_min_level market forum and requires_gov and building_present port_buildings`
+
+</details>
+
 **What it does**
 
 - +4 trade income
@@ -119,12 +167,15 @@ _Wording varies by culture: 2 versions of this description exist in the game fil
 
 
 <details>
-<summary>What the shorthands in those conditions stand for (1)</summary>
+<summary>What the shorthands in those conditions stand for (4)</summary>
 
 These are the mod's own, quoted from the game files unchanged.
 
 | Shorthand | Stands for |
 |---|---|
+| `no_other_urban_exploits` | `no_building_tagged urban_exploits queued` |
+| `nobuilding` | `not hidden_resource nobuild` |
+| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD or not is_player` |
 | `salt_building_supply` | `resource salt or hidden_resource salt_supply_built factionwide` |
 
 </details>

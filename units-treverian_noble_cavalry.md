@@ -10,7 +10,7 @@
 
 | | | Rank in roster |
 |---|---:|---|
-| Attack | 11 | `█████·····` 45% |
+| Attack | 11 | `████······` 44% |
 | Charge bonus | 22 | `████████··` 77% |
 | Defence | 31 | `█████·····` 47% |
 | &nbsp;&nbsp;· armour | 6 | `████······` 39% |
@@ -19,8 +19,8 @@
 | Morale | 11 | `████······` 40% |
 | Discipline | normal | |
 | Training | untrained | |
-| Recruitment cost | 1,874 dn | `█████·····` 45% |
-| Upkeep per turn | 754 dn | `███████···` 74% |
+| Recruitment cost | 1,888 dn | `████······` 43% |
+| Upkeep per turn | 760 dn | `███████···` 73% |
 | Turns to recruit | 3 |  |
 
 ### Weapons
@@ -34,7 +34,7 @@
 | Projectile | javelin | — |
 | Range | 50 | — |
 | Ammunition | 6 | — |
-| Attributes | prec · thrown | — |
+| Attributes | thrown | — |
 | Min delay between blows | 25 | 25 |
 
 ### Defence

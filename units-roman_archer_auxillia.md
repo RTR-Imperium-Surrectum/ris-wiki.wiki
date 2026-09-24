@@ -19,8 +19,8 @@
 | Morale | 6 | `█·········` 6% |
 | Discipline | low | |
 | Training | untrained | |
-| Recruitment cost | 1,048 dn | `█·········` 6% |
-| Upkeep per turn | 384 dn | `█·········` 14% |
+| Recruitment cost | 1,068 dn | `█·········` 6% |
+| Upkeep per turn | 391 dn | `█·········` 14% |
 | Turns to recruit | 2 |  |
 
 ### Weapons

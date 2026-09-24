@@ -10,7 +10,7 @@
 
 | | | Rank in roster |
 |---|---:|---|
-| Attack | 11 | `█████·····` 45% |
+| Attack | 11 | `████······` 44% |
 | Charge bonus | 3 | `██········` 16% |
 | Defence | 15 | `█·········` 8% |
 | &nbsp;&nbsp;· armour | 3 | `██········` 22% |
@@ -19,8 +19,8 @@
 | Morale | 8 | `██········` 19% |
 | Discipline | normal | |
 | Training | untrained | |
-| Recruitment cost | 1,632 dn | `███·······` 29% |
-| Upkeep per turn | 597 dn | `████······` 42% |
+| Recruitment cost | 1,635 dn | `███·······` 27% |
+| Upkeep per turn | 598 dn | `████······` 40% |
 | Turns to recruit | 3 |  |
 
 ### Weapons
@@ -87,7 +87,7 @@ Any faction holding one of the provinces below can field it.
 
 | Building | Also requires |
 |---|---|
-| Direct Rule | Tier 3 Military Industrial Complex · Tier 2 Colony |
+| Direct Rule | Tier 2 Military Industrial Complex · Tier 2 Colony |
 | Homeland | Tier 2 Military Industrial Complex |
 | Region Information Scroll | Tier 2 Military Industrial Complex · Scythian area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built |
 

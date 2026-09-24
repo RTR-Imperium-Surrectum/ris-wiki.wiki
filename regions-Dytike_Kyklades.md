@@ -11,13 +11,13 @@ its size, its population, what is built there and what it can raise. This one is
 
 | | Trade good | Amount |
 |:-:|---|---:|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/slave_trade.png" alt="" width="24"> | [**Slave Trade**](/Tarnholm/ris-wiki/wiki/goods-slave_trade) | 5 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/sulphur.png" alt="" width="24"> | [**Sulphur**](/Tarnholm/ris-wiki/wiki/goods-sulphur) | 3 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/copper.png" alt="" width="24"> | [**Copper**](/Tarnholm/ris-wiki/wiki/goods-copper) | 2 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/dyes.png" alt="" width="24"> | [**Dyes**](/Tarnholm/ris-wiki/wiki/goods-dyes) | 2 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/iron.png" alt="" width="24"> | [**Iron**](/Tarnholm/ris-wiki/wiki/goods-iron) | 2 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/silver.png" alt="" width="24"> | [**Silver**](/Tarnholm/ris-wiki/wiki/goods-silver) | 2 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/fish.png" alt="" width="24"> | [**Fish**](/Tarnholm/ris-wiki/wiki/goods-fish) | 1 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/slave_trade.png" alt="" width="48"> | [**Slave Trade**](/Tarnholm/ris-wiki/wiki/goods-slave_trade) | 5 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/sulphur.png" alt="" width="48"> | [**Sulphur**](/Tarnholm/ris-wiki/wiki/goods-sulphur) | 3 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/copper.png" alt="" width="48"> | [**Copper**](/Tarnholm/ris-wiki/wiki/goods-copper) | 2 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/dyes.png" alt="" width="48"> | [**Dyes**](/Tarnholm/ris-wiki/wiki/goods-dyes) | 2 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/iron.png" alt="" width="48"> | [**Iron**](/Tarnholm/ris-wiki/wiki/goods-iron) | 2 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/silver.png" alt="" width="48"> | [**Silver**](/Tarnholm/ris-wiki/wiki/goods-silver) | 2 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/fish.png" alt="" width="48"> | [**Fish**](/Tarnholm/ris-wiki/wiki/goods-fish) | 1 |
 
 See the [trade goods reference](/Tarnholm/ris-wiki/wiki/trade-goods) for what each is worth and what it unlocks.
 

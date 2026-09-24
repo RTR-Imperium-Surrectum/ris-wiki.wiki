@@ -10,27 +10,25 @@
 
 | | | Rank in roster |
 |---|---:|---|
-| Attack | 11 | `█████·····` 45% |
-| Charge bonus | 28 | `█████████·` 86% |
-| Defence | 30 | `████······` 44% |
+| Attack | 11 | `████······` 44% |
+| Charge bonus | 23 | `████████··` 79% |
+| Defence | 27 | `████······` 35% |
 | &nbsp;&nbsp;· armour | 12 | `███████···` 71% |
-| &nbsp;&nbsp;· defence skill | 18 | `████······` 39% |
+| &nbsp;&nbsp;· defence skill | 15 | `██········` 24% |
 | &nbsp;&nbsp;· shield | 0 | `█·········` 0% |
-| Morale | 14 | `████████··` 80% |
+| Morale | 12 | `██████····` 58% |
 | Discipline | normal | |
-| Training | highly_trained | |
-| Recruitment cost | 2,881 dn | `████████··` 82% |
-| Upkeep per turn | 1,160 dn | `██████████` 95% |
+| Training | trained | |
+| Recruitment cost | 2,646 dn | `████████··` 75% |
+| Upkeep per turn | 1,065 dn | `█████████·` 92% |
 | Turns to recruit | 4 |  |
 
 ### Weapons
 
-> Its **secondary** attack is the stronger one — 13 against 11.
-
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 11 | 13 |
-| Charge bonus | 28 | 35 |
+| Attack | 11 | 11 |
+| Charge bonus | 23 | 30 |
 | Type | missile · archery | melee · blade |
 | Damage | piercing | piercing |
 | Projectile | arrow | — |
@@ -43,9 +41,9 @@
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 30 | — |
+| Total | 27 | — |
 | Armour | 12 | — |
-| Defence skill | 18 | — |
+| Defence skill | 15 | — |
 | Shield | 0 | — |
 | Material | metal | — |
 
@@ -65,12 +63,12 @@
 | Men per unit | — as the unit file states — the game multiplies this by your unit size |
 
 
-**In battle:** Can form Cantabrian circle · Very good stamina · Powerful charge
+**In battle:** Can form Cantabrian circle · Very good stamina
 
 <details>
-<summary>The full attribute list, as the unit file writes it (5)</summary>
+<summary>The full attribute list, as the unit file writes it (4)</summary>
 
-`sea_faring`, `hide_forest`, `cantabrian_circle`, `very_hardy`, `power_charge`
+`sea_faring`, `hide_forest`, `cantabrian_circle`, `very_hardy`
 
 The names above are the game's own wording for these flags. A flag the mod's text never
 puts into words is left as the file writes it rather than given a meaning it never states.

@@ -24,28 +24,77 @@ This place is where iron gets beaten into submission, shaped into anything from 
 | Build time | 10 turns |
 | Minimum settlement | city |
 
+**Requirements** — all of these must hold before this level can be built.
+
+- any faction
+- Local Market at Local Market or above is built here
+- the region does not have the hidden resource `nobuild` (`nobuilding`)
+- Direct Rule or Homeland
+- no building tagged `metals` is built or queued here (`no_other_metals`)
+- anywhere in your empire does not have the hidden resource `iron_supply_built` (`not_iron_supply_built`)
+- the region has the iron resource and Mines (Industry) at Deep Mining Complex (Industry) or above is built here (`iron_exports_mine`) — or — the region has the hidden resource `iron_trade_centre` and Trade Port at Trade Port or above is built here (`iron_exports_locations`)
+
+<details>
+<summary>Show the condition as the game files write it</summary>
+
+- `factions { all, } and building_present_min_level market market and nobuilding and direct_govs and no_other_metals and not_iron_supply_built and iron_exports_mine or iron_exports_locations`
+
+</details>
+
 **What it does**
 
 - +2 trade income
-- -2 public order (happiness)
-- -1 population growth
+- (Faction) You can now build Weaponsmiths in all regions
+- (Faction) You can now build Metalworkers in all regions
+- (Faction) Weaponsmiths gain +1 melee attack (can stack with coal on Tier 3) and +1 missile attack. Tier 2 Weaponsmiths also gain +1 armour (does not stack with local iron, copper, flax, livestock)
+- (Faction) Metalworkers gain a tax bonus (does not stack with local iron, lead or lead supply)
 
 <details>
-<summary>Show 1 effect that apply only in the circumstances shown</summary>
+<summary>Show 25 effects that apply only in the circumstances shown</summary>
 
-- mine resource +2 — only when `not no_other_government and is_player`
+- -2 public order (happiness) — only when `not hidden_resource iron_trade_centre`
+- -1 population growth — only when `not hidden_resource iron_trade_centre`
+- mine resource +3 — only when `not no_other_government and is_player and not hidden_resource iron_trade_centre`
+- Mining income from coal: +15 per turn — only when `resource coal and hidden_resource qty_coal_1 and not no_other_government and is_player and not hidden_resource iron_trade_centre`
+- Mining income from coal: +30 per turn — only when `resource coal and hidden_resource qty_coal_2 and not no_other_government and is_player and not hidden_resource iron_trade_centre`
+- Mining income from copper: +30 per turn — only when `resource copper and hidden_resource qty_copper_1 and not no_other_government and is_player and not hidden_resource iron_trade_centre`
+- Mining income from copper: +60 per turn — only when `resource copper and hidden_resource qty_copper_2 and not no_other_government and is_player and not hidden_resource iron_trade_centre`
+- Mining income from copper: +90 per turn — only when `resource copper and hidden_resource qty_copper_3 and not no_other_government and is_player and not hidden_resource iron_trade_centre`
+- Mining income from copper: +120 per turn — only when `resource copper and hidden_resource qty_copper_4 and not no_other_government and is_player and not hidden_resource iron_trade_centre`
+- Mining income from gold: +45 per turn — only when `resource gold and hidden_resource qty_gold_1 and not no_other_government and is_player and not hidden_resource iron_trade_centre`
+- Mining income from gold: +90 per turn — only when `resource gold and hidden_resource qty_gold_2 and not no_other_government and is_player and not hidden_resource iron_trade_centre`
+- Mining income from gold: +135 per turn — only when `resource gold and hidden_resource qty_gold_3 and not no_other_government and is_player and not hidden_resource iron_trade_centre`
+- Mining income from iron: +15 per turn — only when `resource iron and hidden_resource qty_iron_1 and not no_other_government and is_player and not hidden_resource iron_trade_centre`
+- Mining income from iron: +30 per turn — only when `resource iron and hidden_resource qty_iron_2 and not no_other_government and is_player and not hidden_resource iron_trade_centre`
+- Mining income from iron: +45 per turn — only when `resource iron and hidden_resource qty_iron_3 and not no_other_government and is_player and not hidden_resource iron_trade_centre`
+- Mining income from iron: +60 per turn — only when `resource iron and hidden_resource qty_iron_4 and not no_other_government and is_player and not hidden_resource iron_trade_centre`
+- Mining income from iron: +75 per turn — only when `resource iron and hidden_resource qty_iron_5 and not no_other_government and is_player and not hidden_resource iron_trade_centre`
+- Mining income from lead: +15 per turn — only when `resource lead and hidden_resource qty_lead_1 and not no_other_government and is_player and not hidden_resource iron_trade_centre`
+- Mining income from lead: +30 per turn — only when `resource lead and hidden_resource qty_lead_2 and not no_other_government and is_player and not hidden_resource iron_trade_centre`
+- Mining income from lead: +45 per turn — only when `resource lead and hidden_resource qty_lead_3 and not no_other_government and is_player and not hidden_resource iron_trade_centre`
+- Mining income from silver: +45 per turn — only when `resource silver and hidden_resource qty_silver_1 and not no_other_government and is_player and not hidden_resource iron_trade_centre`
+- Mining income from silver: +90 per turn — only when `resource silver and hidden_resource qty_silver_2 and not no_other_government and is_player and not hidden_resource iron_trade_centre`
+- Mining income from silver: +135 per turn — only when `resource silver and hidden_resource qty_silver_3 and not no_other_government and is_player and not hidden_resource iron_trade_centre`
+- Mining income from tin: +30 per turn — only when `resource tin and hidden_resource qty_tin_1 and not no_other_government and is_player and not hidden_resource iron_trade_centre`
+- Mining income from tin: +60 per turn — only when `resource tin and hidden_resource qty_tin_2 and not no_other_government and is_player and not hidden_resource iron_trade_centre`
 
 </details>
 
 
 <details>
-<summary>What the shorthands in those conditions stand for (1)</summary>
+<summary>What the shorthands in those conditions stand for (7)</summary>
 
 These are the mod's own, quoted from the game files unchanged.
 
 | Shorthand | Stands for |
 |---|---|
+| `direct_govs` | `building_present governmentC or building_present governmentD` |
+| `iron_exports_locations` | `hidden_resource iron_trade_centre and building_present_min_level port_buildings port` |
+| `iron_exports_mine` | `resource iron and building_present_min_level mines mines+1` |
 | `no_other_government` | `no_building_tagged government queued` |
+| `no_other_metals` | `no_building_tagged metals queued` |
+| `nobuilding` | `not hidden_resource nobuild` |
+| `not_iron_supply_built` | `not hidden_resource iron_supply_built factionwide` |
 
 </details>
 

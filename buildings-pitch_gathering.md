@@ -13,9 +13,9 @@ Pictures are the game's own building art. Where a culture ships none of its own,
 
 | | Level | Cost | Build time | Minimum settlement | Upgrades to |
 |:-:|---|---:|---:|---|---|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__trader.png" alt="" width="28"> | Tar Gatherer (Industry) | 1,000 | 2 | town | Pitch Rendering Kilns (Industry) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__market.png" alt="" width="28"> | Pitch Rendering Kilns (Industry) | 2,000 | 4 | large town | Pitch Exports (Industry) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__forum.png" alt="" width="28"> | Pitch Exports (Industry) | 6,000 | 6 | city | — |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__trader.png" alt="" width="56"> | Tar Gatherer (Industry) | 1,000 | 2 | town | Pitch Rendering Kilns (Industry) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__market.png" alt="" width="56"> | Pitch Rendering Kilns (Industry) | 2,000 | 4 | large town | Pitch Exports (Industry) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__forum.png" alt="" width="56"> | Pitch Exports (Industry) | 6,000 | 6 | city | — |
 
 Costs in denarii, build time in turns.
 
@@ -35,6 +35,21 @@ At this remote site workers gather the mysterious and usefull substances that ca
 | Build time | 2 turns |
 | Minimum settlement | town |
 | Upgrades to | Pitch Rendering Kilns (Industry) |
+
+**Requirements** — all of these must hold before this level can be built.
+
+- any faction
+- the region does not have the hidden resource `nobuild` (`nobuilding`)
+- the region has the pitch resource
+- no building tagged `heavy_ind` is built or queued here (`no_other_heavy_ind`)
+- Government Building
+
+<details>
+<summary>Show the condition as the game files write it</summary>
+
+- `factions { all, } and nobuilding and resource pitch and no_other_heavy_ind and requires_gov`
+
+</details>
 
 **What it does**
 
@@ -57,6 +72,21 @@ The pitch that is gathered here was previously directly brought to town, but now
 | Minimum settlement | large town |
 | Upgrades to | Pitch Exports (Industry) |
 
+**Requirements** — all of these must hold before this level can be built.
+
+- any faction
+- Local Market at Local Barter or above is built here
+- the region does not have the hidden resource `nobuild` (`nobuilding`)
+- the region has the pitch resource
+- Government Building
+
+<details>
+<summary>Show the condition as the game files write it</summary>
+
+- `factions { all, } and building_present_min_level market trader and nobuilding and resource pitch and requires_gov`
+
+</details>
+
 **What it does**
 
 - +10 taxable income
@@ -65,11 +95,12 @@ The pitch that is gathered here was previously directly brought to town, but now
 - -1 public order (happiness) _(player only)_
 
 <details>
-<summary>Show 3 effects that apply only in the circumstances shown</summary>
+<summary>Show 4 effects that apply only in the circumstances shown</summary>
 
 - construction cost bonus defensive +10 — only when `hidden_resource aor_babylonian or hidden_resource assyrian`
 - -1 population growth — only when `building_present_min_level pitch_gathering pitch_2 and not is_player`
 - -1 public order (happiness) — only when `building_present_min_level pitch_gathering pitch_2 and not is_player`
+- Additional cost reduction for walls in Mesopotamia as pitch is used as a mortar for their fortifications — only when `hidden_resource aor_babylonian or hidden_resource assyrian`
 
 </details>
 
@@ -89,19 +120,53 @@ All over the coasts great shipyards turn out and maintain numerous warships and 
 | Build time | 6 turns |
 | Minimum settlement | city |
 
+**Requirements** — all of these must hold before this level can be built.
+
+- any faction
+- Local Market at Local Market or above is built here
+- the region does not have the hidden resource `nobuild` (`nobuilding`)
+- the region has the pitch resource
+- anywhere in your empire does not have the hidden resource `pitch_supply_built` (`not_pitch_supply_built`)
+- Direct Rule or Homeland
+
+<details>
+<summary>Show the condition as the game files write it</summary>
+
+- `factions { all, } and building_present_min_level market market and nobuilding and resource pitch and not_pitch_supply_built and direct_govs`
+
+</details>
+
 **What it does**
 
 - +12 taxable income
 - +2 trade income
 - -1 population growth _(player only)_
 - -1 public order (happiness) _(player only)_
+- (Faction) Ports gain +1 special attack for ships and slingers (does not stack with local pitch, but can stack with hemp and timber on higher level ports)
 
 <details>
-<summary>Show 3 effects that apply only in the circumstances shown</summary>
+<summary>Show 4 effects that apply only in the circumstances shown</summary>
 
 - construction cost bonus defensive +15 — only when `hidden_resource aor_babylonian or hidden_resource assyrian`
 - -1 population growth — only when `building_present_min_level pitch_gathering pitch_supply and not is_player`
 - -1 public order (happiness) — only when `building_present_min_level pitch_gathering pitch_supply and not is_player`
+- Additional cost reduction for walls in Mesopotamia as pitch is used as a mortar for their fortifications — only when `hidden_resource aor_babylonian or hidden_resource assyrian`
+
+</details>
+
+
+<details>
+<summary>What the shorthands in those conditions stand for (5)</summary>
+
+These are the mod's own, quoted from the game files unchanged.
+
+| Shorthand | Stands for |
+|---|---|
+| `direct_govs` | `building_present governmentC or building_present governmentD` |
+| `no_other_heavy_ind` | `no_building_tagged heavy_ind queued` |
+| `nobuilding` | `not hidden_resource nobuild` |
+| `not_pitch_supply_built` | `not hidden_resource pitch_supply_built factionwide` |
+| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD or not is_player` |
 
 </details>
 

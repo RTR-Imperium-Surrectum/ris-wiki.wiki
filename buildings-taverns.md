@@ -13,8 +13,8 @@ Pictures are the game's own building art. Where a culture ships none of its own,
 
 | | Level | Cost | Build time | Minimum settlement | Upgrades to |
 |:-:|---|---:|---:|---|---|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__tavern.png" alt="" width="28"> | Tavern (Leisure) | 3,000 | 3 | large town | Feasting Hall (Leisure) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/greek__bardic_circle.png" alt="" width="28"> | Feasting Hall (Leisure) | 6,000 | 6 | city | — |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__tavern.png" alt="" width="56"> | Tavern (Leisure) | 3,000 | 3 | large town | Feasting Hall (Leisure) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/greek__bardic_circle.png" alt="" width="56"> | Feasting Hall (Leisure) | 6,000 | 6 | city | — |
 
 Costs in denarii, build time in turns.
 
@@ -32,6 +32,20 @@ _Wording varies by culture: 2 versions of this description exist in the game fil
 | Build time | 3 turns |
 | Minimum settlement | large town |
 | Upgrades to | Feasting Hall (Leisure) |
+
+**Requirements** — all of these must hold before this level can be built.
+
+- your faction is one of `barbarian, germanic, dacian, celtiberian, brittonic, thracian, illyrian, scythian`
+- the region does not have the hidden resource `nobuild` (`nobuilding`)
+- Government Building
+- no building tagged `entertainment` is built or queued here (`no_other_entertainment`)
+
+<details>
+<summary>Show the condition as the game files write it</summary>
+
+- `factions { barbarian, germanic, dacian, celtiberian, brittonic, thracian, illyrian, scythian, } and nobuilding and requires_gov and no_other_entertainment`
+
+</details>
 
 **What it does**
 
@@ -90,6 +104,20 @@ A noble warlord should always be generous to his men and reward their loyal serv
 | Build time | 6 turns |
 | Minimum settlement | city |
 
+**Requirements** — all of these must hold before this level can be built.
+
+- your faction is one of `barbarian, germanic, dacian, celtiberian, brittonic, thracian, illyrian, scythian`
+- the region does not have the hidden resource `nobuild` (`nobuilding`)
+- Government Building
+- no building tagged `entertainment` is built or queued here (`no_other_entertainment`)
+
+<details>
+<summary>Show the condition as the game files write it</summary>
+
+- `factions { barbarian, germanic, dacian, celtiberian, brittonic, thracian, illyrian, scythian, } and nobuilding and requires_gov and no_other_entertainment`
+
+</details>
+
 **What it does**
 
 - +2 public order (happiness)
@@ -136,12 +164,15 @@ A noble warlord should always be generous to his men and reward their loyal serv
 
 
 <details>
-<summary>What the shorthands in those conditions stand for (10)</summary>
+<summary>What the shorthands in those conditions stand for (13)</summary>
 
 These are the mod's own, quoted from the game files unchanged.
 
 | Shorthand | Stands for |
 |---|---|
+| `no_other_entertainment` | `no_building_tagged entertainment queued` |
+| `nobuilding` | `not hidden_resource nobuild` |
+| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD or not is_player` |
 | `size1` | `major_event "empire_size1"` |
 | `size10` | `major_event "empire_size10"` |
 | `size2` | `major_event "empire_size2"` |

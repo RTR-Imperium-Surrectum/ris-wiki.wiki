@@ -13,11 +13,11 @@ Pictures are the game's own building art. Where a culture ships none of its own,
 
 | | Level | Cost | Build time | Minimum settlement | Upgrades to |
 |:-:|---|---:|---:|---|---|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__irrigation_ditches.png" alt="" width="28"> | Irrigation Ditches (Crops) | 1,500 | 3 | town | Basin Irrigation (Crops) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__basin_irrigation.png" alt="" width="28"> | Basin Irrigation (Crops) | 3,000 | 5 | large town | Canal Network (Crops) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__canal_network.png" alt="" width="28"> | Canal Network (Crops) | 5,000 | 7 | city | Irrigation Aqueducts (Crops) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__irrigation_aquaducts.png" alt="" width="28"> | Irrigation Aqueducts (Crops) | 7,500 | 9 | large city | Irrigated Great Estates (Crops) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__great_estates.png" alt="" width="28"> | Irrigated Great Estates (Crops) | 10,000 | 11 | huge city | — |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__irrigation_ditches.png" alt="" width="56"> | Irrigation Ditches (Crops) | 1,500 | 4 | town | Basin Irrigation (Crops) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__basin_irrigation.png" alt="" width="56"> | Basin Irrigation (Crops) | 3,000 | 5 | large town | Canal Network (Crops) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__canal_network.png" alt="" width="56"> | Canal Network (Crops) | 5,000 | 7 | city | Irrigation Aqueducts (Crops) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__irrigation_aquaducts.png" alt="" width="56"> | Irrigation Aqueducts (Crops) | 7,500 | 9 | large city | Irrigated Great Estates (Crops) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__great_estates.png" alt="" width="56"> | Irrigated Great Estates (Crops) | 10,000 | 11 | huge city | — |
 
 Costs in denarii, build time in turns.
 
@@ -54,9 +54,23 @@ Tier 1: mountains, karst terrain
 | | |
 |---|---|
 | Cost | 1,500 denarii |
-| Build time | 3 turns |
+| Build time | 4 turns |
 | Minimum settlement | town |
 | Upgrades to | Basin Irrigation (Crops) |
+
+**Requirements** — all of these must hold before this level can be built.
+
+- the region does not have the hidden resource `nobuild` (`nobuilding`)
+- Government Building
+- no building tagged `food` is built or queued here (`no_other_farm`)
+- `irrigation_chain`
+
+<details>
+<summary>Show the condition as the game files write it</summary>
+
+- `nobuilding and requires_gov and no_other_farm and irrigation_chain`
+
+</details>
 
 **What it does**
 
@@ -64,10 +78,13 @@ Tier 1: mountains, karst terrain
 - -1 taxable income _(player only)_
 
 <details>
-<summary>Show 2 effects that apply only in the circumstances shown</summary>
+<summary>Show 5 effects that apply only in the circumstances shown</summary>
 
 - +1 trade income — only when `resource fruits or resource olive_oil or resource wine or resource papyrus or resource cotton or resource flax or resource dates`
 - -1 taxable income — only when `building_present_min_level irrigated_farming irrigation_ditches and not is_player`
+- From tier 2 onwards this line will gain +1 farming due to resource: grain — only when `resource grain`
+- From tier 3 onwards this line will gain +1 farming due to resource: sulphur — only when `sulphur_building_supply and not resource grain`
+- Trade bonus due to resources: fruits, olives, grapes, papyrus, cotton, flax, dates — only when `resource fruits or resource olive_oil or resource wine or resource papyrus or resource cotton or resource flax or resource dates`
 
 </details>
 
@@ -108,17 +125,35 @@ Tier 1: mountains, karst terrain
 | Minimum settlement | large town |
 | Upgrades to | Canal Network (Crops) |
 
+**Requirements** — all of these must hold before this level can be built.
+
+- the region does not have the hidden resource `nobuild` (`nobuilding`)
+- Government Building
+- no building tagged `food` is built or queued here (`no_other_farm`)
+- `irrigation_chain`
+- the region does not have the hidden resource `mountains` and the region does not have the hidden resource `karst_terrain` (`irrigation_tier_2`)
+
+<details>
+<summary>Show the condition as the game files write it</summary>
+
+- `nobuilding and requires_gov and no_other_farm and irrigation_chain and irrigation_tier_2`
+
+</details>
+
 **What it does**
 
 - -2 taxable income _(player only)_
 
 <details>
-<summary>Show 4 effects that apply only in the circumstances shown</summary>
+<summary>Show 7 effects that apply only in the circumstances shown</summary>
 
 - +3 farming level — only when `not resource grain`
 - +4 farming level — only when `resource grain`
 - +1 trade income — only when `resource fruits or resource olive_oil or resource wine or resource papyrus or resource cotton or resource flax or resource dates`
 - -2 taxable income — only when `building_present_min_level irrigated_farming basin_irrigation and not is_player`
+- Additional +1 farming due to resource: grain — only when `resource grain`
+- From tier 3 onwards this line will gain +1 farming due to resource: sulphur — only when `sulphur_building_supply and not resource grain`
+- Trade bonus due to resources: fruits, olives, grapes, papyrus, cotton, flax, dates — only when `resource fruits or resource olive_oil or resource wine or resource papyrus or resource cotton or resource flax or resource dates`
 
 </details>
 
@@ -159,17 +194,34 @@ Tier 1: mountains, karst terrain
 | Minimum settlement | city |
 | Upgrades to | Irrigation Aqueducts (Crops) |
 
+**Requirements** — all of these must hold before this level can be built.
+
+- the region does not have the hidden resource `nobuild` (`nobuilding`)
+- Government Building
+- no building tagged `food` is built or queued here (`no_other_farm`)
+- `irrigation_chain`
+- `irrigation_tier_3`
+
+<details>
+<summary>Show the condition as the game files write it</summary>
+
+- `nobuilding and requires_gov and no_other_farm and irrigation_chain and irrigation_tier_3`
+
+</details>
+
 **What it does**
 
 - -3 taxable income _(player only)_
 
 <details>
-<summary>Show 4 effects that apply only in the circumstances shown</summary>
+<summary>Show 6 effects that apply only in the circumstances shown</summary>
 
 - +5 farming level — only when `not resource grain and not sulphur_building_supply`
 - +6 farming level — only when `resource grain or sulphur_building_supply`
 - +1 trade income — only when `resource fruits or resource olive_oil or resource wine or resource papyrus or resource cotton or resource flax or resource dates`
 - -3 taxable income — only when `building_present_min_level irrigated_farming canal_network and not is_player`
+- Additional +1 farming due to resources: grain, sulphur — only when `resource grain or sulphur_building_supply`
+- Trade bonus due to resources: fruits, olives, grapes, papyrus, cotton, flax, dates — only when `resource fruits or resource olive_oil or resource wine or resource papyrus or resource cotton or resource flax or resource dates`
 
 </details>
 
@@ -210,18 +262,37 @@ Tier 1: mountains, karst terrain
 | Minimum settlement | large city |
 | Upgrades to | Irrigated Great Estates (Crops) |
 
+**Requirements** — all of these must hold before this level can be built.
+
+- the region does not have the hidden resource `nobuild` (`nobuilding`)
+- Government Building
+- no building tagged `food` is built or queued here (`no_other_farm`)
+- `irrigation_chain`
+- `irrigation_tier_4`
+- `faction_sed_estate_farming`
+
+<details>
+<summary>Show the condition as the game files write it</summary>
+
+- `nobuilding and requires_gov and no_other_farm and irrigation_chain and irrigation_tier_4 and faction_sed_estate_farming`
+
+</details>
+
 **What it does**
 
 - -4 taxable income _(player only)_
 
 <details>
-<summary>Show 5 effects that apply only in the circumstances shown</summary>
+<summary>Show 8 effects that apply only in the circumstances shown</summary>
 
 - +7 farming level — only when `not resource grain and not sulphur_building_supply`
 - +8 farming level — only when `resource grain or sulphur_building_supply`
 - +1 trade income — only when `resource fruits or resource olive_oil or resource wine or resource papyrus or resource cotton or resource flax or resource dates`
 - +5 taxable income — only when `slave_trade_building_supply`
 - -4 taxable income — only when `building_present_min_level irrigated_farming irrigation_aquaducts and not is_player`
+- Additional +1 farming due to resources: grain, sulphur — only when `resource grain or sulphur_building_supply`
+- Trade bonus due to resources: fruits, olives, grapes, papyrus, cotton, flax, dates — only when `resource fruits or resource olive_oil or resource wine or resource papyrus or resource cotton or resource flax or resource dates`
+- Tax bonus is due to local slave trade or factionwide supply — only when `slave_trade_building_supply`
 
 </details>
 
@@ -263,13 +334,29 @@ _Wording varies by culture: 2 versions of this description exist in the game fil
 | Build time | 11 turns |
 | Minimum settlement | huge city |
 
+**Requirements** — all of these must hold before this level can be built.
+
+- the region does not have the hidden resource `nobuild` (`nobuilding`)
+- Government Building
+- no building tagged `food` is built or queued here (`no_other_farm`)
+- `irrigation_chain`
+- `irrigation_tier_5`
+- `faction_sed_estate_farming`
+
+<details>
+<summary>Show the condition as the game files write it</summary>
+
+- `nobuilding and requires_gov and no_other_farm and irrigation_chain and irrigation_tier_5 and faction_sed_estate_farming`
+
+</details>
+
 **What it does**
 
 - -1 population growth _(player only)_
 - -2 public order (happiness) _(player only)_
 
 <details>
-<summary>Show 8 effects that apply only in the circumstances shown</summary>
+<summary>Show 11 effects that apply only in the circumstances shown</summary>
 
 - +9 farming level — only when `not resource grain and not sulphur_building_supply`
 - +10 farming level — only when `resource grain or sulphur_building_supply`
@@ -279,19 +366,38 @@ _Wording varies by culture: 2 versions of this description exist in the game fil
 - -1 population growth — only when `building_present_min_level irrigated_farming great_estates and not is_player`
 - -5 taxable income — only when `not slave_trade_building_supply and building_present_min_level irrigated_farming great_estates and not is_player`
 - -2 public order (happiness) — only when `building_present_min_level irrigated_farming great_estates and not is_player`
+- Additional +1 farming due to resources: grain, sulphur — only when `resource grain or sulphur_building_supply`
+- Trade bonus due to resources: fruits, olives, grapes, papyrus, cotton, flax, dates — only when `resource fruits or resource olive_oil or resource wine or resource papyrus or resource cotton or resource flax or resource dates`
+- Tax bonus is due to local slave trade or factionwide supply — only when `slave_trade_building_supply`
 
 </details>
 
 
 <details>
-<summary>What the shorthands in those conditions stand for (2)</summary>
+<summary>What the shorthands in those conditions stand for (18)</summary>
 
 These are the mod's own, quoted from the game files unchanged.
 
 | Shorthand | Stands for |
 |---|---|
+| `faction_sed_estate_farming` | `factions { paeonia, kush, timbuktu, cappadocia, chrysaoria, cilicians, lycia, pontus, armenia, armenia_minor, colchians, iberians, sophene, commagene, egypt, acarnania, achaea, acragas, aetolia, argos, athens, boeotia, bosporan, byzantium, chersonesus, chios, cius, elis, emporion, gortyn, heraclea_pontica, issa, knossos, kydonia, lyttos, massalia, messene, miletus, olbia, pentapolis, priene, rhodes, selge, sinope, sparta, syracuse, taras, thessaly, trapezus, sarsinates, cyzicus, antigonid, bactria, cyrene, histria, epirus, lysiad, megalopolis, carmo, asta, arse, pergamon, ptolemaic, seleucid, ptolemaic_rebels, seleucid_rebels, seleucid_rebels2, mauryan, indians, volsinii, picentes, sarsinates, bruttians, lucanians, mamertines, messapians, capua, italics, arados, tyre, hasmonean, osrhoene, sidon, characene, atropatene, chorasmia, persis, parni, carthage, gades, roman, romans_julii, roman_rebels_1, roman_rebels_2, roman_senate, bithynia, cabyle, odrysians, }` |
+| `irrigation_chain` | `not hidden_resource forest and not hidden_resource wetlands and not_extreme_cold and not hidden_resource oceanic and not hidden_resource temperate and not hidden_resource continental and water` |
+| `irrigation_tier_2` | `not_mountains and not_karst_terrain` |
+| `irrigation_tier_3` | `not_mountains and not_karst_terrain and not hidden_resource steppe and not_desert and not_small_islands` |
+| `irrigation_tier_4` | `not_mountains and not_karst_terrain and not hidden_resource steppe and not_desert and not_small_islands and not_hills` |
+| `irrigation_tier_5` | `not_mountains and not_karst_terrain and not hidden_resource steppe and not_desert and not_small_islands and not_hills and not hidden_resource mountain_valley and not hidden_resource plateau` |
+| `no_other_farm` | `no_building_tagged food queued` |
+| `nobuilding` | `not hidden_resource nobuild` |
+| `not_desert` | `not hidden_resource desert` |
+| `not_extreme_cold` | `not hidden_resource sub_artic and not hidden_resource alpine` |
+| `not_hills` | `not hidden_resource hills` |
+| `not_karst_terrain` | `not hidden_resource karst_terrain` |
+| `not_mountains` | `not hidden_resource mountains` |
+| `not_small_islands` | `not hidden_resource small_islands_and_rocky_coast` |
+| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD or not is_player` |
 | `slave_trade_building_supply` | `resource slave_trade or hidden_resource slave_supply_built factionwide` |
 | `sulphur_building_supply` | `hidden_resource sulphur_supply_built factionwide` |
+| `water` | `hidden_resource irrigation_river or hidden_resource irrigation_springs or hidden_resource irrigation_lake or hidden_resource irrigation_oasis` |
 
 </details>
 

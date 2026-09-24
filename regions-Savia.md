@@ -11,10 +11,10 @@ its size, its population, what is built there and what it can raise. This one is
 
 | | Trade good | Amount |
 |:-:|---|---:|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/hemp.png" alt="" width="24"> | [**Hemp**](/Tarnholm/ris-wiki/wiki/goods-hemp) | 2 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/livestock.png" alt="" width="24"> | [**Livestock**](/Tarnholm/ris-wiki/wiki/goods-livestock) | 2 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/grain.png" alt="" width="24"> | [**Grain**](/Tarnholm/ris-wiki/wiki/goods-grain) | 1 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/pottery.png" alt="" width="24"> | [**Pottery**](/Tarnholm/ris-wiki/wiki/goods-pottery) | 1 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/hemp.png" alt="" width="48"> | [**Hemp**](/Tarnholm/ris-wiki/wiki/goods-hemp) | 2 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/livestock.png" alt="" width="48"> | [**Livestock**](/Tarnholm/ris-wiki/wiki/goods-livestock) | 2 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/grain.png" alt="" width="48"> | [**Grain**](/Tarnholm/ris-wiki/wiki/goods-grain) | 1 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/pottery.png" alt="" width="48"> | [**Pottery**](/Tarnholm/ris-wiki/wiki/goods-pottery) | 1 |
 
 See the [trade goods reference](/Tarnholm/ris-wiki/wiki/trade-goods) for what each is worth and what it unlocks.
 

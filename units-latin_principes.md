@@ -11,7 +11,7 @@
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 28% |
-| Attack | 12 | `██████····` 55% |
+| Attack | 12 | `█████·····` 53% |
 | Charge bonus | 9 | `███·······` 33% |
 | Defence | 36 | `██████····` 62% |
 | &nbsp;&nbsp;· armour | 9 | `█████·····` 51% |
@@ -20,8 +20,8 @@
 | Morale | 11 | `████······` 40% |
 | Discipline | normal | |
 | Training | highly_trained | |
-| Recruitment cost | 1,561 dn | `██········` 22% |
-| Upkeep per turn | 571 dn | `███·······` 34% |
+| Recruitment cost | 1,589 dn | `██········` 23% |
+| Upkeep per turn | 582 dn | `████······` 35% |
 | Turns to recruit | 3 |  |
 
 ### Weapons
@@ -86,7 +86,7 @@ Any faction holding one of the provinces below can field it.
 
 | Building | Also requires |
 |---|---|
-| Region Information Scroll | Tier 3 Military Industrial Complex · Latin area of recruitment · Dependency only \| Tier 1 Colony not built · not Polybian reforms · not Marian reforms |
+| Region Information Scroll | Tier 2 Military Industrial Complex · Latin area of recruitment · Dependency only \| Tier 1 Colony not built · not Polybian reforms · not Marian reforms |
 
 </details>
 

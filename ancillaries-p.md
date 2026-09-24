@@ -599,11 +599,11 @@ Acquisition is tied to the trait: NaturalIntelligence.
 Acquisition is tied to the trait: [Engineer](/Tarnholm/ris-wiki/wiki/traits-e#engineer).
 
 <details>
-<summary>How it is gained — 1 trigger, at the end of the character's turn</summary>
+<summary>How it is gained — 1 trigger, ending a turn in a settlement</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
-| at the end of the character's turn | 40% | `EndedInSettlement and RemainingMPPercentage > 90 and SettlementBuildingExists >= scriptorium and not CultureType barbarian and not CultureType celtiberian and not CultureType brittonic and not CultureType germanic and no…` |
+| ending a turn in a settlement | 40% | `RemainingMPPercentage > 90 and SettlementBuildingExists >= scriptorium and not CultureType barbarian and not CultureType celtiberian and not CultureType brittonic and not CultureType germanic and not CultureType dacian a…` |
 
 </details>
 
@@ -670,12 +670,13 @@ Acquisition is tied to traits: [Philosophically Inclined](/Tarnholm/ris-wiki/wik
 </details>
 
 <details>
-<summary>How it is gained — 2 triggers, ending a turn in a settlement</summary>
+<summary>How it is gained — 3 triggers, ending a turn in a settlement</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
 | ending a turn in a settlement | 3% | `Trait PhilosophySkill >= 1 and RemainingMPPercentage > 90 and SettlementBuildingExists >= scriptorium` |
 | ending a turn in a settlement | 3% | `Trait Scholarly >= 2 and RemainingMPPercentage > 90 and SettlementBuildingExists >= scriptorium` |
+| ending a turn in a settlement | 3% | `Trait Scholarly >= 1 and RemainingMPPercentage > 90 and ( SettlementName Syracuse or SettlementName Athens or SettlementName Corinth or SettlementName Alexandria or SettlementName Antioch or SettlementName Massalia or Se…` |
 
 </details>
 
@@ -1066,7 +1067,7 @@ Acquisition is tied to traits: [Fond of Ribald Rhymes](/Tarnholm/ris-wiki/wiki/t
 | When | Chance | Conditions |
 |---|---:|---|
 | ending a turn in a settlement | 2% | `Trait PoeticSkill >= 1 and RemainingMPPercentage > 90 and SettlementBuildingExists >= odeon` |
-| ending a turn in a settlement | 2% | `Trait Scholarly >= 3 and RemainingMPPercentage > 90 and SettlementBuildingExists >= odeon` |
+| ending a turn in a settlement | 2% | `Trait Scholarly >= 1 and RemainingMPPercentage > 90 and SettlementBuildingExists >= odeon and ( SettlementName Syracuse or SettlementName Athens or SettlementName Corinth or SettlementName Alexandria or SettlementName An…` |
 | ending a turn in a settlement | 2% | `Trait PoeticSkill >= 1 and RemainingMPPercentage > 90 and SettlementBuildingExists >= stone_amphitheatre` |
 | ending a turn in a settlement | 2% | `RemainingMPPercentage > 90 and SettlementBuildingExists >= scriptorium_sp1 and Trait PoeticSkill >= 1 and IsGeneral` |
 | ending a turn in a settlement | 2% | `RemainingMPPercentage > 90 and SettlementBuildingExists >= academy and Trait PoeticSkill >= 1` |

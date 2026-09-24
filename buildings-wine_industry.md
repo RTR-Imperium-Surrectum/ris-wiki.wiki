@@ -13,10 +13,10 @@ Pictures are the game's own building art. Where a culture ships none of its own,
 
 | | Level | Cost | Build time | Minimum settlement | Upgrades to |
 |:-:|---|---:|---:|---|---|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__wine_1.png" alt="" width="28"> | Grape Orchards (Rural) | 1,200 | 2 | town | Vineyard (Rural) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__wine_2.png" alt="" width="28"> | Vineyard (Rural) | 2,400 | 3 | large town | Winery (Rural) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__wine_3.png" alt="" width="28"> | Winery (Rural) | 3,600 | 5 | city | Wine Exports (Rural) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__wine_supply.png" alt="" width="28"> | Wine Exports (Rural) | 12,000 | 8 | large city | — |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__wine_1.png" alt="" width="56"> | Grape Orchards (Rural) | 1,200 | 2 | town | Vineyard (Rural) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__wine_2.png" alt="" width="56"> | Vineyard (Rural) | 2,400 | 3 | large town | Winery (Rural) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__wine_3.png" alt="" width="56"> | Winery (Rural) | 3,600 | 5 | city | Wine Exports (Rural) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__wine_supply.png" alt="" width="56"> | Wine Exports (Rural) | 12,000 | 8 | large city | — |
 
 Costs in denarii, build time in turns.
 
@@ -45,6 +45,21 @@ The wine produced here may not win awards, but at least it won’t make you blin
 | Minimum settlement | town |
 | Upgrades to | Vineyard (Rural) |
 
+**Requirements** — all of these must hold before this level can be built.
+
+- any faction
+- the region does not have the hidden resource `nobuild` (`nobuilding`)
+- the region has the wine resource
+- no building tagged `rural_exploits` is built or queued here (`no_other_rural_exploits`)
+- Government Building
+
+<details>
+<summary>Show the condition as the game files write it</summary>
+
+- `factions { all, } and nobuilding and resource wine and no_other_rural_exploits and requires_gov`
+
+</details>
+
 **What it does**
 
 - +1 farming level
@@ -69,6 +84,20 @@ The vineyard may be humble, but the wine… it’s almost heroic.
 | Build time | 3 turns |
 | Minimum settlement | large town |
 | Upgrades to | Winery (Rural) |
+
+**Requirements** — all of these must hold before this level can be built.
+
+- any faction
+- the region does not have the hidden resource `nobuild` (`nobuilding`)
+- the region has the wine resource
+- Government Building
+
+<details>
+<summary>Show the condition as the game files write it</summary>
+
+- `factions { all, } and nobuilding and resource wine and requires_gov`
+
+</details>
 
 **What it does**
 
@@ -97,6 +126,20 @@ This city’s fame for wine has grown faster than the vines themselves, drawing 
 | Minimum settlement | city |
 | Upgrades to | Wine Exports (Rural) |
 
+**Requirements** — all of these must hold before this level can be built.
+
+- any faction
+- the region does not have the hidden resource `nobuild` (`nobuilding`)
+- the region has the wine resource
+- Government Building
+
+<details>
+<summary>Show the condition as the game files write it</summary>
+
+- `factions { all, } and nobuilding and resource wine and requires_gov`
+
+</details>
+
 **What it does**
 
 - +1 farming level
@@ -121,10 +164,42 @@ The wine may go, but the prosperity stays, and that’s a trade the locals are m
 | Build time | 8 turns |
 | Minimum settlement | large city |
 
+**Requirements** — all of these must hold before this level can be built.
+
+- any faction
+- Local Market at Forum or above is built here
+- the region does not have the hidden resource `nobuild` (`nobuilding`)
+- the region has the wine resource
+- anywhere in your empire does not have the hidden resource `wine_supply_built` (`not_wine_supply_built`)
+- Direct Rule or Homeland
+
+<details>
+<summary>Show the condition as the game files write it</summary>
+
+- `factions { all, } and building_present_min_level market forum and nobuilding and resource wine and not_wine_supply_built and direct_govs`
+
+</details>
+
 **What it does**
 
 - +1 farming level
 - +3 trade income
 - +1 public order (happiness)
+
+
+<details>
+<summary>What the shorthands in those conditions stand for (5)</summary>
+
+These are the mod's own, quoted from the game files unchanged.
+
+| Shorthand | Stands for |
+|---|---|
+| `direct_govs` | `building_present governmentC or building_present governmentD` |
+| `no_other_rural_exploits` | `no_building_tagged rural_exploits queued` |
+| `nobuilding` | `not hidden_resource nobuild` |
+| `not_wine_supply_built` | `not hidden_resource wine_supply_built factionwide` |
+| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD or not is_player` |
+
+</details>
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

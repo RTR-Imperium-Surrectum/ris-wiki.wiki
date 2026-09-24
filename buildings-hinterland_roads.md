@@ -13,9 +13,9 @@ Pictures are the game's own building art. Where a culture ships none of its own,
 
 | | Level | Cost | Build time | Minimum settlement | Upgrades to |
 |:-:|---|---:|---:|---|---|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__roads.png" alt="" width="28"> | [Roads](#roads) | 2,500 | 3 | town | Paved Roads |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__paved_roads.png" alt="" width="28"> | [Paved Roads](#paved-roads) | 5,000 | 5 | city | Highways |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__highways.png" alt="" width="28"> | [Highways](#highways) | 7,500 | 8 | large city | — |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__roads.png" alt="" width="56"> | [Roads](#roads) | 2,500 | 3 | town | Paved Roads |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__paved_roads.png" alt="" width="56"> | [Paved Roads](#paved-roads) | 5,000 | 5 | city | Highways |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__highways.png" alt="" width="56"> | [Highways](#highways) | 7,500 | 8 | large city | — |
 
 Costs in denarii, build time in turns.
 
@@ -38,14 +38,28 @@ _Wording varies by culture: 3 versions of this description exist in the game fil
 | Minimum settlement | town |
 | Upgrades to | Paved Roads |
 
+**Requirements** — all of these must hold before this level can be built.
+
+- any faction
+- the region does not have the hidden resource `nobuild` (`nobuilding`)
+- Government Building
+
+<details>
+<summary>Show the condition as the game files write it</summary>
+
+- `factions { all, } and nobuilding and requires_gov`
+
+</details>
+
 **What it does**
 
 - roads at level 0
 - taxable income -5 to -1, scaling with settlement size _(player only)_
 
 <details>
-<summary>Show 10 effects that apply only in the circumstances shown</summary>
+<summary>Show 11 effects that apply only in the circumstances shown</summary>
 
+- Due to extreme climate this building's effects are disabled during winter — only when `not disabling_in_winter and is_player`
 - -1 taxable income — only when `size1 and building_present_min_level hinterland_roads roads and not is_player`
 - -1 taxable income — only when `size2 and building_present_min_level hinterland_roads roads and not is_player`
 - -2 taxable income — only when `size3 and building_present_min_level hinterland_roads roads and not is_player`
@@ -74,14 +88,28 @@ _Wording varies by culture: 2 versions of this description exist in the game fil
 | Minimum settlement | city |
 | Upgrades to | Highways |
 
+**Requirements** — all of these must hold before this level can be built.
+
+- your faction is not one of `scythian, germanic, brittonic, libyan`
+- the region does not have the hidden resource `nobuild` (`nobuilding`)
+- Government Building
+
+<details>
+<summary>Show the condition as the game files write it</summary>
+
+- `not factions { scythian, germanic, brittonic, libyan, } and nobuilding and requires_gov`
+
+</details>
+
 **What it does**
 
 - roads at level 1
 - taxable income -10 to -5, scaling with settlement size _(player only)_
 
 <details>
-<summary>Show 10 effects that apply only in the circumstances shown</summary>
+<summary>Show 11 effects that apply only in the circumstances shown</summary>
 
+- Due to extreme climate this building's effects are disabled during winter — only when `not disabling_in_winter and is_player`
 - -5 taxable income — only when `size1 and building_present_min_level hinterland_roads paved_roads and not is_player`
 - -5 taxable income — only when `size2 and building_present_min_level hinterland_roads paved_roads and not is_player`
 - -6 taxable income — only when `size3 and building_present_min_level hinterland_roads paved_roads and not is_player`
@@ -113,14 +141,28 @@ _Wording varies by culture: 3 versions of this description exist in the game fil
 | Build time | 8 turns |
 | Minimum settlement | large city |
 
+**Requirements** — all of these must hold before this level can be built.
+
+- your faction is one of `roman, greek, w_hellenistic, e_hellenistic, anatolian, eastern, iranian, carthaginian`
+- the region does not have the hidden resource `nobuild` (`nobuilding`)
+- Government Building
+
+<details>
+<summary>Show the condition as the game files write it</summary>
+
+- `factions { roman, greek, w_hellenistic, e_hellenistic, anatolian, eastern, iranian, carthaginian, } and nobuilding and requires_gov`
+
+</details>
+
 **What it does**
 
 - roads at level 2
 - taxable income -12 to -8, scaling with settlement size _(player only)_
 
 <details>
-<summary>Show 10 effects that apply only in the circumstances shown</summary>
+<summary>Show 11 effects that apply only in the circumstances shown</summary>
 
+- Due to extreme climate this building's effects are disabled during winter — only when `not disabling_in_winter and is_player`
 - -8 taxable income — only when `size1 and building_present_min_level hinterland_roads highways and not is_player`
 - -8 taxable income — only when `size2 and building_present_min_level hinterland_roads highways and not is_player`
 - -9 taxable income — only when `size3 and building_present_min_level hinterland_roads highways and not is_player`
@@ -136,12 +178,16 @@ _Wording varies by culture: 3 versions of this description exist in the game fil
 
 
 <details>
-<summary>What the shorthands in those conditions stand for (10)</summary>
+<summary>What the shorthands in those conditions stand for (14)</summary>
 
 These are the mod's own, quoted from the game files unchanged.
 
 | Shorthand | Stands for |
 |---|---|
+| `disabling_in_winter` | `not_extreme_cold or not major_event "winter"` |
+| `nobuilding` | `not hidden_resource nobuild` |
+| `not_extreme_cold` | `not hidden_resource sub_artic and not hidden_resource alpine` |
+| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD or not is_player` |
 | `size1` | `major_event "empire_size1"` |
 | `size10` | `major_event "empire_size10"` |
 | `size2` | `major_event "empire_size2"` |

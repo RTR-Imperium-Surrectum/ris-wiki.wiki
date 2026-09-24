@@ -22,6 +22,21 @@ _Wording varies by culture: 4 versions of this description exist in the game fil
 | Build time | 1 turn |
 | Minimum settlement | town |
 
+**Requirements** — all of these must hold before this level can be built.
+
+- any faction
+- the settlement is yours
+- the region does not have the hidden resource `nobuild` (`nobuilding`)
+- Building this item requires the destruction of an existing government building
+- Not Homeland region
+
+<details>
+<summary>Show the condition as the game files write it</summary>
+
+- `factions { all, } and is_player and nobuilding and no_other_government and not_homeland`
+
+</details>
+
 **What it does**
 
 - +1 public order (law)
@@ -241,7 +256,6 @@ _Wording varies by culture: 4 versions of this description exist in the game fil
 - Cappadocian Archers
 - Cappadocian Cataphracts
 - Cappadocian Cavalry
-- Cappadocian Chariots
 - Cappadocian General's Bodyguard
 - Cappadocian General's Bodyguard (Late)
 - Cappadocian Heavy Skirmisher Cavalry
@@ -278,10 +292,10 @@ _Wording varies by culture: 4 versions of this description exist in the game fil
 - Chaucian Fardimen
 - Chersonesian Hoplites
 - Chian Horophylakes
-- Cilician Archers
 - Cilician Brigands
 - Cilician Cavalry
 - Cilician General's Bodyguard
+- Cilician Neocretan Archers
 - Cilician Pirates
 - Cilician Renowned Pirates
 - Cilician Spearmen
@@ -417,6 +431,7 @@ _Wording varies by culture: 4 versions of this description exist in the game fil
 - Indian Peltasts
 - Indian Spearmen
 - Indian Swordsmen
+- Indian War Elephants
 - Insubrian Infantry
 - Ionian Epibatai
 - Issaian Epibatai
@@ -714,7 +729,6 @@ _Wording varies by culture: 4 versions of this description exist in the game fil
 - Siracenian Cavalry
 - Slave Javelinmen
 - Slave Slingers
-- Slavic Infantry
 - Socii Cavalry Extraordinarii
 - Socii Cohort
 - Socii Extraordinarii
@@ -784,6 +798,7 @@ _Wording varies by culture: 4 versions of this description exist in the game fil
 - Umbrian Skirmishers
 - Umbrian Swordsmen
 - Velites
+- Venedic Infantry
 - Volcaean Axemen
 - Warband (Angons and Swords)
 - Warband (Frameae)
@@ -792,5 +807,20 @@ _Wording varies by culture: 4 versions of this description exist in the game fil
 </details>
 
 > **Excludes:** building this rules out Homeland at Homeland or above. Choose deliberately — this is not reversible by demolition in every case.
+
+
+<details>
+<summary>What the shorthands in those conditions stand for (4)</summary>
+
+These are the mod's own, quoted from the game files unchanged.
+
+| Shorthand | Stands for |
+|---|---|
+| `homeland` | any one of 221 alternatives — too long to quote here |
+| `no_other_government` | `no_building_tagged government queued` |
+| `nobuilding` | `not hidden_resource nobuild` |
+| `not_homeland` | `not homeland and not building_present_min_level governmentD gov4` |
+
+</details>
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

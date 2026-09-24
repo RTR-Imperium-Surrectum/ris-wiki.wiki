@@ -11,13 +11,13 @@ its size, its population, what is built there and what it can raise. This one is
 
 | | Trade good | Amount |
 |:-:|---|---:|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/glass.png" alt="" width="24"> | [**Glass**](/Tarnholm/ris-wiki/wiki/goods-glass) | 2 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/gold.png" alt="" width="24"> | [**Gold**](/Tarnholm/ris-wiki/wiki/goods-gold) | 2 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/grain.png" alt="" width="24"> | [**Grain**](/Tarnholm/ris-wiki/wiki/goods-grain) | 2 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/honey.png" alt="" width="24"> | [**Honey**](/Tarnholm/ris-wiki/wiki/goods-honey) | 2 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/silk.png" alt="" width="24"> | [**Silk**](/Tarnholm/ris-wiki/wiki/goods-silk) | 2 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/elephants.png" alt="" width="24"> | [**Elephants**](/Tarnholm/ris-wiki/wiki/goods-elephants) | 1 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/iron.png" alt="" width="24"> | [**Iron**](/Tarnholm/ris-wiki/wiki/goods-iron) | 1 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/glass.png" alt="" width="48"> | [**Glass**](/Tarnholm/ris-wiki/wiki/goods-glass) | 2 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/gold.png" alt="" width="48"> | [**Gold**](/Tarnholm/ris-wiki/wiki/goods-gold) | 2 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/grain.png" alt="" width="48"> | [**Grain**](/Tarnholm/ris-wiki/wiki/goods-grain) | 2 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/honey.png" alt="" width="48"> | [**Honey**](/Tarnholm/ris-wiki/wiki/goods-honey) | 2 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/silk.png" alt="" width="48"> | [**Silk**](/Tarnholm/ris-wiki/wiki/goods-silk) | 2 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/elephants.png" alt="" width="48"> | [**Elephants**](/Tarnholm/ris-wiki/wiki/goods-elephants) | 1 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/iron.png" alt="" width="48"> | [**Iron**](/Tarnholm/ris-wiki/wiki/goods-iron) | 1 |
 
 See the [trade goods reference](/Tarnholm/ris-wiki/wiki/trade-goods) for what each is worth and what it unlocks.
 

@@ -10,18 +10,18 @@
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 30 | `█·········` 7% |
-| Attack | 11 | `█████·····` 45% |
+| Men per unit | 30 | `█·········` 8% |
+| Attack | 11 | `████······` 44% |
 | Charge bonus | 29 | `█████████·` 88% |
 | Defence | 34 | `██████····` 56% |
 | &nbsp;&nbsp;· armour | 12 | `███████···` 71% |
-| &nbsp;&nbsp;· defence skill | 18 | `████······` 39% |
+| &nbsp;&nbsp;· defence skill | 18 | `████······` 38% |
 | &nbsp;&nbsp;· shield | 4 | `█████·····` 49% |
 | Morale | 12 | `██████····` 58% |
 | Discipline | normal | |
 | Training | trained | |
-| Recruitment cost | 2,458 dn | `███████···` 70% |
-| Upkeep per turn | 990 dn | `█████████·` 89% |
+| Recruitment cost | 2,489 dn | `███████···` 70% |
+| Upkeep per turn | 1,002 dn | `█████████·` 88% |
 | Turns to recruit | 3 |  |
 
 ### Weapons
@@ -90,7 +90,7 @@ Any faction holding one of the provinces below can field it.
 |---|---|
 | Direct Rule | Tier 3 Military Industrial Complex · Tier 2 Colony · Requires horses resource, if not available locally you can build Fine Horse Exports to supply it |
 | Homeland | Tier 2 Military Industrial Complex |
-| Region Information Scroll | Tier 3 Military Industrial Complex · Umbrian area of recruitment · Requires horses resource, if not available locally you can build Fine Horse Exports to supply it · Dependency only \| Tier 1 Colony not built |
+| Region Information Scroll | Tier 2 Military Industrial Complex · Umbrian area of recruitment · Requires horses resource, if not available locally you can build Fine Horse Exports to supply it · Dependency only \| Tier 1 Colony not built |
 
 </details>
 

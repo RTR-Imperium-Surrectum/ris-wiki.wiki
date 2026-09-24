@@ -13,10 +13,10 @@ Pictures are the game's own building art. Where a culture ships none of its own,
 
 | | Level | Cost | Build time | Minimum settlement | Upgrades to | Excludes |
 |:-:|---|---:|---:|---|---|---|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__mic_1.png" alt="" width="28"> | [Training Grounds](#training-grounds) | 3,000 | 4 | town | Basic Armoury | Local Garrisons |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__mic_2.png" alt="" width="28"> | [Basic Armoury](#basic-armoury) | 6,000 | 6 | large town | Barracks and Armoury | Local Garrisons |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__mic_3.png" alt="" width="28"> | [Barracks and Armoury](#barracks-and-armoury) | 10,000 | 7 | city | Barracks and Foundry Complex | Local Garrisons |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__mic_4.png" alt="" width="28"> | [Barracks and Foundry Complex](#barracks-and-foundry-complex) | 13,000 | 10 | large city | — | Local Garrisons |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__mic_1.png" alt="" width="56"> | [Training Grounds](#training-grounds) | 3,000 | 4 | town | Basic Armoury | Local Garrisons |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__mic_2.png" alt="" width="56"> | [Basic Armoury](#basic-armoury) | 6,000 | 6 | large town | Barracks and Armoury | Local Garrisons |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__mic_3.png" alt="" width="56"> | [Barracks and Armoury](#barracks-and-armoury) | 10,000 | 7 | city | Barracks and Foundry Complex | Local Garrisons |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__mic_4.png" alt="" width="56"> | [Barracks and Foundry Complex](#barracks-and-foundry-complex) | 13,000 | 10 | large city | — | Local Garrisons |
 
 Costs in denarii, build time in turns.
 
@@ -44,6 +44,21 @@ _Wording varies by culture: 6 versions of this description exist in the game fil
 | Build time | 4 turns |
 | Minimum settlement | town |
 | Upgrades to | Basic Armoury |
+
+**Requirements** — all of these must hold before this level can be built.
+
+- any faction
+- the region does not have the hidden resource `nobuild` (`nobuilding`)
+- Government Building
+- not `building_present garrison queued` (`not_garrison`)
+- the settlement is yours — or — the region does not have the hidden resource `ai_cant_recruit` and the region does not have the hidden resource `island_settlement` — or — the region has the hidden resource `island_settlement` and the region has the hidden resource `capital` (`noisland`)
+
+<details>
+<summary>Show the condition as the game files write it</summary>
+
+- `factions { all, } and nobuilding and requires_gov and not_garrison and is_player or noisland`
+
+</details>
 
 **What it does**
 
@@ -236,9 +251,9 @@ _Wording varies by culture: 6 versions of this description exist in the game fil
 - Chaucian Fardimen
 - Chersonesian Hoplites
 - Chian Horophylakes
-- Cilician Archers
 - Cilician Brigands
 - Cilician Cavalry
+- Cilician Neocretan Archers
 - Cilician Pirates
 - Cilician Renowned Pirates
 - Cilician Spearmen
@@ -636,7 +651,6 @@ _Wording varies by culture: 6 versions of this description exist in the game fil
 - Siracenian Cavalry
 - Slave Javelinmen
 - Slave Slingers
-- Slavic Infantry
 - Smyrnaian Ephebes
 - Socii Cohort
 - Sogdian Heavy Horse Archers
@@ -696,6 +710,7 @@ _Wording varies by culture: 6 versions of this description exist in the game fil
 - Umbrian Skirmishers
 - Umbrian Swordsmen
 - Velites
+- Venedic Infantry
 - Volcaean Axemen
 - Warband (Angons and Swords)
 - Warband (Frameae)
@@ -730,6 +745,21 @@ _Wording varies by culture: 6 versions of this description exist in the game fil
 | Build time | 6 turns |
 | Minimum settlement | large town |
 | Upgrades to | Barracks and Armoury |
+
+**Requirements** — all of these must hold before this level can be built.
+
+- any faction
+- the region does not have the hidden resource `nobuild` (`nobuilding`)
+- Government Building
+- not `building_present garrison queued` (`not_garrison`)
+- the settlement is yours — or — the region does not have the hidden resource `ai_cant_recruit` and the region does not have the hidden resource `island_settlement` — or — the region has the hidden resource `island_settlement` and the region has the hidden resource `capital` (`noisland`)
+
+<details>
+<summary>Show the condition as the game files write it</summary>
+
+- `factions { all, } and nobuilding and requires_gov and not_garrison and is_player or noisland`
+
+</details>
 
 **What it does**
 
@@ -925,9 +955,9 @@ _Wording varies by culture: 6 versions of this description exist in the game fil
 - Chaucian Fardimen
 - Chersonesian Hoplites
 - Chian Horophylakes
-- Cilician Archers
 - Cilician Brigands
 - Cilician Cavalry
+- Cilician Neocretan Archers
 - Cilician Pirates
 - Cilician Renowned Pirates
 - Cilician Spearmen
@@ -1349,7 +1379,6 @@ _Wording varies by culture: 6 versions of this description exist in the game fil
 - Siracenian Cavalry
 - Slave Javelinmen
 - Slave Slingers
-- Slavic Infantry
 - Smyrnaian Ephebes
 - Socii Cavalry Extraordinarii
 - Socii Cohort
@@ -1414,6 +1443,7 @@ _Wording varies by culture: 6 versions of this description exist in the game fil
 - Umbrian Skirmishers
 - Umbrian Swordsmen
 - Velites
+- Venedic Infantry
 - Vestini Axemen
 - Volcaean Axemen
 - Warband (Angons and Swords)
@@ -1449,6 +1479,21 @@ _Wording varies by culture: 6 versions of this description exist in the game fil
 | Build time | 7 turns |
 | Minimum settlement | city |
 | Upgrades to | Barracks and Foundry Complex |
+
+**Requirements** — all of these must hold before this level can be built.
+
+- any faction
+- the region does not have the hidden resource `nobuild` (`nobuilding`)
+- Government Building
+- not `building_present garrison queued` (`not_garrison`)
+- the settlement is yours — or — the region does not have the hidden resource `ai_cant_recruit` and the region does not have the hidden resource `island_settlement` — or — the region has the hidden resource `island_settlement` and the region has the hidden resource `capital` (`noisland`)
+
+<details>
+<summary>Show the condition as the game files write it</summary>
+
+- `factions { all, } and nobuilding and requires_gov and not_garrison and is_player or noisland`
+
+</details>
 
 **What it does**
 
@@ -1646,9 +1691,9 @@ _Wording varies by culture: 6 versions of this description exist in the game fil
 - Chaucian Fardimen
 - Chersonesian Hoplites
 - Chian Horophylakes
-- Cilician Archers
 - Cilician Brigands
 - Cilician Cavalry
+- Cilician Neocretan Archers
 - Cilician Pirates
 - Cilician Renowned Pirates
 - Cilician Spearmen
@@ -2080,7 +2125,6 @@ _Wording varies by culture: 6 versions of this description exist in the game fil
 - Siracenian Cavalry
 - Slave Javelinmen
 - Slave Slingers
-- Slavic Infantry
 - Smyrnaian Ephebes
 - Socii Cavalry Extraordinarii
 - Socii Cohort
@@ -2147,6 +2191,7 @@ _Wording varies by culture: 6 versions of this description exist in the game fil
 - Umbrian Skirmishers
 - Umbrian Swordsmen
 - Velites
+- Venedic Infantry
 - Vestini Axemen
 - Volcaean Axemen
 - Warband (Angons and Swords)
@@ -2182,6 +2227,21 @@ _Wording varies by culture: 6 versions of this description exist in the game fil
 | Build time | 10 turns |
 | Minimum settlement | large city |
 
+**Requirements** — all of these must hold before this level can be built.
+
+- any faction
+- the region does not have the hidden resource `nobuild` (`nobuilding`)
+- Government Building
+- not `building_present garrison queued` (`not_garrison`)
+- the settlement is yours — or — the region does not have the hidden resource `ai_cant_recruit` and the region does not have the hidden resource `island_settlement` — or — the region has the hidden resource `island_settlement` and the region has the hidden resource `capital` (`noisland`)
+
+<details>
+<summary>Show the condition as the game files write it</summary>
+
+- `factions { all, } and nobuilding and requires_gov and not_garrison and is_player or noisland`
+
+</details>
+
 **What it does**
 
 - taxable income -14 to -10, scaling with settlement size _(player only)_
@@ -2189,7 +2249,7 @@ _Wording varies by culture: 6 versions of this description exist in the game fil
 - extra recruitment points +4 _(AI only — does not apply to you)_
 
 <details>
-<summary>Show 15 effects that apply only in the circumstances shown</summary>
+<summary>Show 16 effects that apply only in the circumstances shown</summary>
 
 - +10 public order (law) — only when `not is_player and not building_present_min_level military_industrial_complex mic_4`
 - +10 public order (happiness) — only when `not is_player and not building_present_min_level military_industrial_complex mic_4`
@@ -2206,6 +2266,7 @@ _Wording varies by culture: 6 versions of this description exist in the game fil
 - -11 taxable income — only when `size10 and building_present_min_level military_industrial_complex mic_4 and not is_player`
 - extra recruitment points +1 — only when `is_player and not building_present_min_level smith foundry`
 - extra recruitment points +2 — only when `is_player and building_present_min_level smith foundry`
+- 1 additional recruitment point due to having a foundry in this city — only when `is_player and building_present_min_level smith foundry`
 
 </details>
 
@@ -2380,9 +2441,9 @@ _Wording varies by culture: 6 versions of this description exist in the game fil
 - Chaucian Fardimen (1 experience)
 - Chersonesian Hoplites (1 experience)
 - Chian Horophylakes (1 experience)
-- Cilician Archers (1 experience)
 - Cilician Brigands (1 experience)
 - Cilician Cavalry (1 experience)
+- Cilician Neocretan Archers (1 experience)
 - Cilician Pirates (1 experience)
 - Cilician Renowned Pirates (1 experience)
 - Cilician Spearmen (1 experience)
@@ -2813,7 +2874,6 @@ _Wording varies by culture: 6 versions of this description exist in the game fil
 - Siracenian Cavalry (1 experience)
 - Slave Javelinmen (1 experience)
 - Slave Slingers (1 experience)
-- Slavic Infantry (1 experience)
 - Smyrnaian Ephebes (1 experience)
 - Socii Cavalry Extraordinarii (1 experience)
 - Socii Cohort (1 experience)
@@ -2879,6 +2939,7 @@ _Wording varies by culture: 6 versions of this description exist in the game fil
 - Umbrian Skirmishers (1 experience)
 - Umbrian Swordsmen (1 experience)
 - Velites (1 experience)
+- Venedic Infantry (1 experience)
 - Vestini Axemen (1 experience)
 - Volcaean Axemen (1 experience)
 - Warband (Angons and Swords) (1 experience)
@@ -2892,12 +2953,18 @@ _Wording varies by culture: 6 versions of this description exist in the game fil
 
 
 <details>
-<summary>What the shorthands in those conditions stand for (10)</summary>
+<summary>What the shorthands in those conditions stand for (16)</summary>
 
 These are the mod's own, quoted from the game files unchanged.
 
 | Shorthand | Stands for |
 |---|---|
+| `island_capital` | `hidden_resource island_settlement and hidden_resource capital` |
+| `land_recruitment` | `not hidden_resource ai_cant_recruit and not hidden_resource island_settlement` |
+| `nobuilding` | `not hidden_resource nobuild` |
+| `noisland` | `land_recruitment or island_capital` |
+| `not_garrison` | `not building_present garrison queued` |
+| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD or not is_player` |
 | `size1` | `major_event "empire_size1"` |
 | `size10` | `major_event "empire_size10"` |
 | `size2` | `major_event "empire_size2"` |

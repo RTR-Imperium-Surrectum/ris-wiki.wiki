@@ -13,10 +13,10 @@ Pictures are the game's own building art. Where a culture ships none of its own,
 
 | | Level | Cost | Build time | Minimum settlement | Upgrades to |
 |:-:|---|---:|---:|---|---|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__olive_1.png" alt="" width="28"> | Olive Grove (Rural) | 1,000 | 3 | town | Olive Press (Rural) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__olive_2.png" alt="" width="28"> | Olive Press (Rural) | 2,000 | 4 | large town | Olive Oil Mill (Rural) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__olive_3.png" alt="" width="28"> | Olive Oil Mill (Rural) | 3,000 | 5 | city | Olive Oil Exports (Rural) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__olive_supply.png" alt="" width="28"> | Olive Oil Exports (Rural) | 8,000 | 8 | large city | — |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__olive_1.png" alt="" width="56"> | Olive Grove (Rural) | 1,000 | 3 | town | Olive Press (Rural) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__olive_2.png" alt="" width="56"> | Olive Press (Rural) | 2,000 | 4 | large town | Olive Oil Mill (Rural) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__olive_3.png" alt="" width="56"> | Olive Oil Mill (Rural) | 3,000 | 5 | city | Olive Oil Exports (Rural) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__olive_supply.png" alt="" width="56"> | Olive Oil Exports (Rural) | 8,000 | 8 | large city | — |
 
 Costs in denarii, build time in turns.
 
@@ -41,6 +41,21 @@ Olive oil was common in ancient Greek, Punic and Roman cuisine. According to Her
 | Minimum settlement | town |
 | Upgrades to | Olive Press (Rural) |
 
+**Requirements** — all of these must hold before this level can be built.
+
+- any faction
+- the region does not have the hidden resource `nobuild` (`nobuilding`)
+- the region has the olive oil resource
+- no building tagged `rural_exploits` is built or queued here (`no_other_rural_exploits`)
+- Government Building
+
+<details>
+<summary>Show the condition as the game files write it</summary>
+
+- `factions { all, } and nobuilding and resource olive_oil and no_other_rural_exploits and requires_gov`
+
+</details>
+
 **What it does**
 
 - +1 farming level
@@ -61,6 +76,20 @@ Once the realm of lone craftsmen and their families, oil production here has swe
 | Build time | 4 turns |
 | Minimum settlement | large town |
 | Upgrades to | Olive Oil Mill (Rural) |
+
+**Requirements** — all of these must hold before this level can be built.
+
+- any faction
+- the region does not have the hidden resource `nobuild` (`nobuilding`)
+- the region has the olive oil resource
+- Government Building
+
+<details>
+<summary>Show the condition as the game files write it</summary>
+
+- `factions { all, } and nobuilding and resource olive_oil and requires_gov`
+
+</details>
 
 **What it does**
 
@@ -87,6 +116,20 @@ Now, the demand from foreign lands, noble households, and the finest kitchens ke
 | Build time | 5 turns |
 | Minimum settlement | city |
 | Upgrades to | Olive Oil Exports (Rural) |
+
+**Requirements** — all of these must hold before this level can be built.
+
+- any faction
+- the region does not have the hidden resource `nobuild` (`nobuilding`)
+- the region has the olive oil resource
+- Government Building
+
+<details>
+<summary>Show the condition as the game files write it</summary>
+
+- `factions { all, } and nobuilding and resource olive_oil and requires_gov`
+
+</details>
 
 **What it does**
 
@@ -115,10 +158,43 @@ _Wording varies by culture: 2 versions of this description exist in the game fil
 | Build time | 8 turns |
 | Minimum settlement | large city |
 
+**Requirements** — all of these must hold before this level can be built.
+
+- any faction
+- Local Market at Forum or above is built here
+- the region does not have the hidden resource `nobuild` (`nobuilding`)
+- the region has the olive oil resource
+- anywhere in your empire does not have the hidden resource `olive_supply_built` (`not_olive_supply_built`)
+- Direct Rule or Homeland
+
+<details>
+<summary>Show the condition as the game files write it</summary>
+
+- `factions { all, } and building_present_min_level market forum and nobuilding and resource olive_oil and not_olive_supply_built and direct_govs`
+
+</details>
+
 **What it does**
 
 - +2 farming level
 - +2 trade income
 - +4 taxable income
+- (Capital) Population growth bonus per turn: 1%
+
+
+<details>
+<summary>What the shorthands in those conditions stand for (5)</summary>
+
+These are the mod's own, quoted from the game files unchanged.
+
+| Shorthand | Stands for |
+|---|---|
+| `direct_govs` | `building_present governmentC or building_present governmentD` |
+| `no_other_rural_exploits` | `no_building_tagged rural_exploits queued` |
+| `nobuilding` | `not hidden_resource nobuild` |
+| `not_olive_supply_built` | `not hidden_resource olive_supply_built factionwide` |
+| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD or not is_player` |
+
+</details>
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

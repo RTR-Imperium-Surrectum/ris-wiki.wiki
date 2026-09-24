@@ -13,9 +13,9 @@ Pictures are the game's own building art. Where a culture ships none of its own,
 
 | | Level | Cost | Build time | Minimum settlement | Upgrades to |
 |:-:|---|---:|---:|---|---|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__hospital_1.png" alt="" width="28"> | Local Healer (Healing) | 2,000 | 2 | town | Physician's Clinics (Healing) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__hospital_2.png" alt="" width="28"> | Physician's Clinics (Healing) | 4,000 | 4 | large town | Healing Sanctuary (Healing) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__hospital_3.png" alt="" width="28"> | Healing Sanctuary (Healing) | 6,800 | 6 | city | — |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__hospital_1.png" alt="" width="56"> | Local Healer (Healing) | 2,000 | 2 | town | Physician's Clinics (Healing) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__hospital_2.png" alt="" width="56"> | Physician's Clinics (Healing) | 4,000 | 4 | large town | Healing Sanctuary (Healing) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__hospital_3.png" alt="" width="56"> | Healing Sanctuary (Healing) | 6,800 | 6 | city | — |
 
 Costs in denarii, build time in turns.
 
@@ -38,14 +38,32 @@ _Wording varies by culture: 6 versions of this description exist in the game fil
 | Minimum settlement | town |
 | Upgrades to | Physician's Clinics (Healing) |
 
+**Requirements** — all of these must hold before this level can be built.
+
+- the region does not have the hidden resource `nobuild` (`nobuilding`)
+- no building tagged `sanitation` is built or queued here (`no_other_sanitation`)
+- Government Building
+- the region does not have the hidden resource `nobuild` (`nobuilding`)
+- no building tagged `sanitation` is built or queued here (`no_other_sanitation`)
+- Government Building
+- Local Market at Local Barter or above is built here — or — Any Shrine
+
+<details>
+<summary>Show the condition as the game files write it</summary>
+
+- `nobuilding and no_other_sanitation and requires_gov and nobuilding and no_other_sanitation and requires_gov and building_present_min_level market trader or shrine`
+
+</details>
+
 **What it does**
 
 - +1 population health
 - taxable income -5 to -1, scaling with settlement size _(player only)_
 
 <details>
-<summary>Show 10 effects that apply only in the circumstances shown</summary>
+<summary>Show 11 effects that apply only in the circumstances shown</summary>
 
+- From tier 2 onwards this line will gain bonus health from medicinal herbs, fruits, honey, pitch, or sulphur — only when `perfumes_building_supply or hospital_secondary_resource`
 - -1 taxable income — only when `size1 and building_present_min_level health sewers and not is_player`
 - -1 taxable income — only when `size2 and building_present_min_level health sewers and not is_player`
 - -2 taxable income — only when `size3 and building_present_min_level health sewers and not is_player`
@@ -78,15 +96,30 @@ _Wording varies by culture: 6 versions of this description exist in the game fil
 | Minimum settlement | large town |
 | Upgrades to | Healing Sanctuary (Healing) |
 
+**Requirements** — all of these must hold before this level can be built.
+
+- your faction is not one of `brittonic, germanic, libyan, scythian, arab, parni` (`tier2_healer_factions`)
+- the region does not have the hidden resource `nobuild` (`nobuilding`)
+- Government Building
+- Local Market at Local Market or above is built here — or — Any Temple
+
+<details>
+<summary>Show the condition as the game files write it</summary>
+
+- `tier2_healer_factions and nobuilding and requires_gov and building_present_min_level market market or temple`
+
+</details>
+
 **What it does**
 
 - taxable income -5 to -1, scaling with settlement size _(player only)_
 
 <details>
-<summary>Show 12 effects that apply only in the circumstances shown</summary>
+<summary>Show 13 effects that apply only in the circumstances shown</summary>
 
 - +2 population health — only when `not perfumes_building_supply and not hospital_secondary_resource`
 - +3 population health — only when `perfumes_building_supply or hospital_secondary_resource`
+- Additional +1 health (0.5 growth & 5 public order) from medicinal herbs or local fruits, honey, pitch, or sulphur — only when `perfumes_building_supply or hospital_secondary_resource`
 - -1 taxable income — only when `size1 and building_present_min_level health sewers and not is_player`
 - -1 taxable income — only when `size2 and building_present_min_level health sewers and not is_player`
 - -2 taxable income — only when `size3 and building_present_min_level health sewers and not is_player`
@@ -118,17 +151,35 @@ _Wording varies by culture: 5 versions of this description exist in the game fil
 | Build time | 6 turns |
 | Minimum settlement | city |
 
+**Requirements** — all of these must hold before this level can be built.
+
+- your faction is not one of `brittonic, germanic, libyan, scythian, arab, parni, barbarian, iberian, thracian, dacian, illyrian` (`tier3_healer_factions`)
+- Local Market at Local Market or above is built here
+- the region does not have the hidden resource `nobuild` (`nobuilding`)
+- Government Building
+- Any Large Temple
+
+<details>
+<summary>Show the condition as the game files write it</summary>
+
+- `tier3_healer_factions and building_present_min_level market market and nobuilding and requires_gov and large_temple`
+
+</details>
+
 **What it does**
 
 - taxable income -6 to -2, scaling with settlement size _(player only)_
 
 <details>
-<summary>Show 14 effects that apply only in the circumstances shown</summary>
+<summary>Show 17 effects that apply only in the circumstances shown</summary>
 
 - +3 population health — only when `not perfumes_building_supply and not hospital_secondary_resource`
 - +4 population health — only when `perfumes_building_supply and not hospital_secondary_resource`
 - +4 population health — only when `not perfumes_building_supply and hospital_secondary_resource`
 - +5 population health — only when `perfumes_building_supply and hospital_secondary_resource`
+- Additional +1 health (0.5 growth & 5 public order) from medicinal herbs or local fruits, honey, pitch, or sulphur — only when `perfumes_building_supply and not hospital_secondary_resource`
+- Additional +1 health (0.5 growth & 5 public order) from medicinal herbs or local fruits, honey, pitch, or sulphur — only when `not perfumes_building_supply and hospital_secondary_resource`
+- Additional +2 health (1 growth & 10 public order) from medicinal herbs and a secondary local resource, fruits, honey, pitch, or sulphur — only when `perfumes_building_supply and hospital_secondary_resource`
 - -2 taxable income — only when `size1 and building_present_min_level health sewers and not is_player`
 - -2 taxable income — only when `size2 and building_present_min_level health sewers and not is_player`
 - -3 taxable income — only when `size3 and building_present_min_level health sewers and not is_player`
@@ -144,14 +195,19 @@ _Wording varies by culture: 5 versions of this description exist in the game fil
 
 
 <details>
-<summary>What the shorthands in those conditions stand for (12)</summary>
+<summary>What the shorthands in those conditions stand for (20)</summary>
 
 These are the mod's own, quoted from the game files unchanged.
 
 | Shorthand | Stands for |
 |---|---|
 | `hospital_secondary_resource` | `resource fruits or resource honey or resource pitch or resource sulphur` |
+| `large_temple` | `building_present_min_level temples_standard large_temple` |
+| `no_other_sanitation` | `no_building_tagged sanitation queued` |
+| `nobuilding` | `not hidden_resource nobuild` |
 | `perfumes_building_supply` | `resource perfumes or hidden_resource perfumes_supply_built factionwide` |
+| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD or not is_player` |
+| `shrine` | `building_present_min_level temples_standard shrine` |
 | `size1` | `major_event "empire_size1"` |
 | `size10` | `major_event "empire_size10"` |
 | `size2` | `major_event "empire_size2"` |
@@ -162,6 +218,9 @@ These are the mod's own, quoted from the game files unchanged.
 | `size7` | `major_event "empire_size7"` |
 | `size8` | `major_event "empire_size8"` |
 | `size9` | `major_event "empire_size9"` |
+| `temple` | `building_present_min_level temples_standard temple` |
+| `tier2_healer_factions` | `not factions { brittonic, germanic, libyan, scythian, arab, parni, }` |
+| `tier3_healer_factions` | `not factions { brittonic, germanic, libyan, scythian, arab, parni, barbarian, iberian, thracian, dacian, illyrian, }` |
 
 </details>
 

@@ -11,9 +11,9 @@ its size, its population, what is built there and what it can raise. This one is
 
 | | Trade good | Amount |
 |:-:|---|---:|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/gold.png" alt="" width="24"> | [**Gold**](/Tarnholm/ris-wiki/wiki/goods-gold) | 4 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/copper.png" alt="" width="24"> | [**Copper**](/Tarnholm/ris-wiki/wiki/goods-copper) | 2 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/sheep.png" alt="" width="24"> | [**Sheep**](/Tarnholm/ris-wiki/wiki/goods-sheep) | 2 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/gold.png" alt="" width="48"> | [**Gold**](/Tarnholm/ris-wiki/wiki/goods-gold) | 4 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/copper.png" alt="" width="48"> | [**Copper**](/Tarnholm/ris-wiki/wiki/goods-copper) | 2 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/sheep.png" alt="" width="48"> | [**Sheep**](/Tarnholm/ris-wiki/wiki/goods-sheep) | 2 |
 
 See the [trade goods reference](/Tarnholm/ris-wiki/wiki/trade-goods) for what each is worth and what it unlocks.
 
@@ -38,7 +38,7 @@ a homeland unlocks, a mineral the mines chain needs.
 |---|---|
 | Recruitment zones | [Iberian](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#iberian), [Hispana early](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#hispana-early) |
 | Cultural homeland | [Asturian](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#asturian) |
-| Geography and gating | Has mine deposits, Qty copper 1, Qty gold 4 |
+| Geography and gating | Has mine deposits, Qty gold 4, Qty copper 2 |
 
 </details>
 

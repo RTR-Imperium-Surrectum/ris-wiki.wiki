@@ -10,16 +10,16 @@
 
 | | | Rank in roster |
 |---|---:|---|
-| Attack | 13 | `██████····` 64% |
+| Attack | 13 | `██████····` 62% |
 | Charge bonus | 32 | `█████████·` 94% |
-| Defence | 43 | `████████··` 82% |
-| &nbsp;&nbsp;· armour | 19 | `██████████` 97% |
+| Defence | 41 | `████████··` 78% |
+| &nbsp;&nbsp;· armour | 17 | `██████████` 97% |
 | &nbsp;&nbsp;· defence skill | 22 | `██████····` 60% |
 | &nbsp;&nbsp;· shield | 2 | `███·······` 26% |
 | Morale | 15 | `█████████·` 91% |
 | Discipline | normal | |
 | Training | highly_trained | |
-| Recruitment cost | 4,544 dn | `██████████` 95% |
+| Recruitment cost | 4,583 dn | `█████████·` 94% |
 | Upkeep per turn | 69 dn | `█·········` 2% |
 | Turns to recruit | 4 |  |
 
@@ -40,8 +40,8 @@
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 43 | — |
-| Armour | 19 | — |
+| Total | 41 | — |
+| Armour | 17 | — |
 | Defence skill | 22 | — |
 | Shield | 2 | — |
 | Material | metal | — |

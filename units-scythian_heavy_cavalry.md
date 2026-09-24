@@ -10,17 +10,17 @@
 
 | | | Rank in roster |
 |---|---:|---|
-| Attack | 14 | `███████···` 73% |
+| Attack | 14 | `███████···` 72% |
 | Charge bonus | 32 | `█████████·` 94% |
-| Defence | 36 | `██████····` 62% |
-| &nbsp;&nbsp;· armour | 17 | `█████████·` 92% |
+| Defence | 35 | `██████····` 59% |
+| &nbsp;&nbsp;· armour | 16 | `█████████·` 91% |
 | &nbsp;&nbsp;· defence skill | 15 | `██········` 24% |
 | &nbsp;&nbsp;· shield | 4 | `█████·····` 49% |
 | Morale | 15 | `█████████·` 91% |
 | Discipline | normal | |
 | Training | highly_trained | |
-| Recruitment cost | 3,038 dn | `█████████·` 87% |
-| Upkeep per turn | 1,223 dn | `██████████` 97% |
+| Recruitment cost | 3,073 dn | `█████████·` 86% |
+| Upkeep per turn | 1,237 dn | `██████████` 97% |
 | Turns to recruit | 4 |  |
 
 ### Weapons
@@ -38,8 +38,8 @@
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 36 | — |
-| Armour | 17 | — |
+| Total | 35 | — |
+| Armour | 16 | — |
 | Defence skill | 15 | — |
 | Shield | 4 | — |
 | Material | metal | — |
@@ -83,7 +83,7 @@ Any faction holding one of the provinces below can field it.
 | Building | Also requires |
 |---|---|
 | Region Information Scroll | Tier 2 Military Industrial Complex · Scythian area of recruitment · not Dahae area of recruitment · Dependency only \| Tier 1 Colony not built |
-| Region Information Scroll | Tier 3 Military Industrial Complex · Scythian area of recruitment · not Dahae area of recruitment · Any Government \| Tier 2 Colony not built · Requires horses resource, if not available locally you can build Fine Horse Exports to supply it |
+| Region Information Scroll | Tier 2 Military Industrial Complex · Scythian area of recruitment · not Dahae area of recruitment · Any Government \| Tier 2 Colony not built · Requires horses resource, if not available locally you can build Fine Horse Exports to supply it |
 
 </details>
 

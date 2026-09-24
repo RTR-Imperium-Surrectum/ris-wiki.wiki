@@ -13,10 +13,10 @@ Pictures are the game's own building art. Where a culture ships none of its own,
 
 | | Level | Cost | Build time | Minimum settlement | Upgrades to |
 |:-:|---|---:|---:|---|---|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/greek__town_theatre.png" alt="" width="28"> | Town Theatre (Leisure) | 2,000 | 2 | large town | Odeon (Leisure) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/greek__odeon.png" alt="" width="28"> | Odeon (Leisure) | 4,000 | 4 | city | Theatre (Leisure) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/greek__lyceum.png" alt="" width="28"> | Theatre (Leisure) | 6,000 | 5 | large city | Great Theatre (Leisure) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__theatre.png" alt="" width="28"> | Great Theatre (Leisure) | 9,000 | 7 | huge city | — |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/greek__town_theatre.png" alt="" width="56"> | Town Theatre (Leisure) | 2,000 | 2 | large town | Odeon (Leisure) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/greek__odeon.png" alt="" width="56"> | Odeon (Leisure) | 4,000 | 4 | city | Theatre (Leisure) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/greek__lyceum.png" alt="" width="56"> | Theatre (Leisure) | 6,000 | 5 | large city | Great Theatre (Leisure) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__theatre.png" alt="" width="56"> | Great Theatre (Leisure) | 9,000 | 7 | huge city | — |
 
 Costs in denarii, build time in turns.
 
@@ -36,6 +36,21 @@ _Wording varies by culture: 10 versions of this description exist in the game fi
 | Build time | 2 turns |
 | Minimum settlement | large town |
 | Upgrades to | Odeon (Leisure) |
+
+**Requirements** — all of these must hold before this level can be built.
+
+- any faction
+- the region does not have the hidden resource `nobuild` (`nobuilding`)
+- Government Building
+- no building tagged `entertainment` is built or queued here (`no_other_entertainment`)
+- Local Market at Local Market or above is built here — or — Any Temple
+
+<details>
+<summary>Show the condition as the game files write it</summary>
+
+- `factions { all, } and nobuilding and requires_gov and no_other_entertainment and building_present_min_level market market or temple`
+
+</details>
 
 **What it does**
 
@@ -127,6 +142,21 @@ _Wording varies by culture: 11 versions of this description exist in the game fi
 | Minimum settlement | city |
 | Upgrades to | Theatre (Leisure) |
 
+**Requirements** — all of these must hold before this level can be built.
+
+- any faction
+- the region does not have the hidden resource `nobuild` (`nobuilding`)
+- Government Building
+- no building tagged `entertainment` is built or queued here (`no_other_entertainment`)
+- Local Market at Local Market or above is built here — or — Any Temple
+
+<details>
+<summary>Show the condition as the game files write it</summary>
+
+- `factions { all, } and nobuilding and requires_gov and no_other_entertainment and building_present_min_level market market or temple`
+
+</details>
+
 **What it does**
 
 - +4 public order (happiness)
@@ -215,6 +245,21 @@ _Wording varies by culture: 7 versions of this description exist in the game fil
 | Minimum settlement | large city |
 | Upgrades to | Great Theatre (Leisure) |
 
+**Requirements** — all of these must hold before this level can be built.
+
+- your faction is one of `greek, w_hellenistic, e_hellenistic, roman, indian, anatolian, eastern, iranian, carthaginian`
+- the region does not have the hidden resource `nobuild` (`nobuilding`)
+- Government Building
+- no building tagged `entertainment` is built or queued here (`no_other_entertainment`)
+- Local Market at Forum or above is built here — or — Any Large Temple
+
+<details>
+<summary>Show the condition as the game files write it</summary>
+
+- `factions { greek, w_hellenistic, e_hellenistic, roman, indian, anatolian, eastern, iranian, carthaginian, } and nobuilding and requires_gov and no_other_entertainment and building_present_min_level market forum or large_temple`
+
+</details>
+
 **What it does**
 
 - taxable income -12 to -8, scaling with settlement size _(player only)_
@@ -222,7 +267,7 @@ _Wording varies by culture: 7 versions of this description exist in the game fil
 <details>
 <summary>Show 12 effects that apply only in the circumstances shown</summary>
 
-- +4 public order (happiness) — only when `not factions { greek, w_hellenistic, e_hellenistic, roman, indian, anatolian, eastern, carthaginian, }`
+- +5 public order (happiness) — only when `not factions { greek, w_hellenistic, e_hellenistic, roman, indian, anatolian, eastern, carthaginian, }`
 - +6 public order (happiness) — only when `factions { greek, w_hellenistic, e_hellenistic, roman, indian, anatolian, eastern, carthaginian, }`
 - -8 taxable income — only when `size1 and building_present_min_level theatres theatre and not is_player`
 - -8 taxable income — only when `size2 and building_present_min_level theatres theatre and not is_player`
@@ -303,6 +348,22 @@ _Wording varies by culture: 4 versions of this description exist in the game fil
 | Build time | 7 turns |
 | Minimum settlement | huge city |
 
+**Requirements** — all of these must hold before this level can be built.
+
+- your faction is one of `greek, w_hellenistic, e_hellenistic, roman, indian`
+- the region does not have the hidden resource `nobuild` (`nobuilding`)
+- Government Building
+- no building tagged `entertainment` is built or queued here (`no_other_entertainment`)
+- Local Market at Large Forum or above is built here
+- Any Large Temple
+
+<details>
+<summary>Show the condition as the game files write it</summary>
+
+- `factions { greek, w_hellenistic, e_hellenistic, roman, indian, } and nobuilding and requires_gov and no_other_entertainment and building_present_min_level market great_forum and large_temple`
+
+</details>
+
 **What it does**
 
 - taxable income -13 to -9, scaling with settlement size _(player only)_
@@ -310,7 +371,7 @@ _Wording varies by culture: 4 versions of this description exist in the game fil
 <details>
 <summary>Show 12 effects that apply only in the circumstances shown</summary>
 
-- +4 public order (happiness) — only when `not factions { greek, w_hellenistic, e_hellenistic, roman, indian, }`
+- +6 public order (happiness) — only when `not factions { greek, w_hellenistic, e_hellenistic, roman, indian, }`
 - +7 public order (happiness) — only when `factions { greek, w_hellenistic, e_hellenistic, roman, indian, }`
 - -9 taxable income — only when `size1 and building_present_min_level theatres theatre and not is_player`
 - -9 taxable income — only when `size2 and building_present_min_level theatres theatre and not is_player`
@@ -377,12 +438,16 @@ _Wording varies by culture: 4 versions of this description exist in the game fil
 
 
 <details>
-<summary>What the shorthands in those conditions stand for (10)</summary>
+<summary>What the shorthands in those conditions stand for (15)</summary>
 
 These are the mod's own, quoted from the game files unchanged.
 
 | Shorthand | Stands for |
 |---|---|
+| `large_temple` | `building_present_min_level temples_standard large_temple` |
+| `no_other_entertainment` | `no_building_tagged entertainment queued` |
+| `nobuilding` | `not hidden_resource nobuild` |
+| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD or not is_player` |
 | `size1` | `major_event "empire_size1"` |
 | `size10` | `major_event "empire_size10"` |
 | `size2` | `major_event "empire_size2"` |
@@ -393,6 +458,7 @@ These are the mod's own, quoted from the game files unchanged.
 | `size7` | `major_event "empire_size7"` |
 | `size8` | `major_event "empire_size8"` |
 | `size9` | `major_event "empire_size9"` |
+| `temple` | `building_present_min_level temples_standard temple` |
 
 </details>
 

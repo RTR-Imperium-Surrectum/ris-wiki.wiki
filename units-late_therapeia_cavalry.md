@@ -11,10 +11,10 @@
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 6 | `█·········` 0% |
-| Attack | 13 | `██████····` 64% |
+| Attack | 13 | `██████····` 62% |
 | Charge bonus | 35 | `██████████` 96% |
-| Defence | 41 | `████████··` 76% |
-| &nbsp;&nbsp;· armour | 20 | `██████████` 98% |
+| Defence | 38 | `███████···` 70% |
+| &nbsp;&nbsp;· armour | 17 | `██████████` 97% |
 | &nbsp;&nbsp;· defence skill | 21 | `█████·····` 54% |
 | &nbsp;&nbsp;· shield | 0 | `█·········` 0% |
 | Morale | 16 | `██████████` 97% |
@@ -41,11 +41,11 @@
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 41 | — |
-| Armour | 20 | — |
+| Total | 38 | — |
+| Armour | 17 | — |
 | Defence skill | 21 | — |
 | Shield | 0 | — |
-| Material | flesh | — |
+| Material | metal | — |
 
 ### Condition, terrain and upkeep
 
@@ -58,7 +58,7 @@
 | Charge distance | 40 |
 | Fire delay | 0 |
 | Food consumed (low / high) | 60 / 300 |
-| Mass per man | 3.85 |
+| Mass per man | 3.83 |
 | Formation: close / loose | 2 x 4.8 / 3 x 7.2 · 5 ranks · square |
 | Men per unit | 6 as the unit file states — the game multiplies this by your unit size |
 

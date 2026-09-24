@@ -13,15 +13,15 @@
 | Men per unit | 60 | `█████████·` 89% |
 | Attack | 7 | `█·········` 9% |
 | Charge bonus | 2 | `█·········` 11% |
-| Defence | 26 | `███·······` 32% |
+| Defence | 26 | `███·······` 33% |
 | &nbsp;&nbsp;· armour | 2 | `█·········` 13% |
-| &nbsp;&nbsp;· defence skill | 20 | `█████·····` 49% |
-| &nbsp;&nbsp;· shield | 4 | `█████·····` 49% |
+| &nbsp;&nbsp;· defence skill | 19 | `█████·····` 45% |
+| &nbsp;&nbsp;· shield | 5 | `██████····` 58% |
 | Morale | 7 | `█·········` 11% |
 | Discipline | impetuous | |
 | Training | highly_trained | |
-| Recruitment cost | 1,389 dn | `█·········` 13% |
-| Upkeep per turn | 508 dn | `██········` 21% |
+| Recruitment cost | 1,393 dn | `█·········` 13% |
+| Upkeep per turn | 510 dn | `██········` 21% |
 | Turns to recruit | 2 |  |
 
 ### Weapons
@@ -44,8 +44,8 @@
 |---|---|---|
 | Total | 26 | — |
 | Armour | 2 | — |
-| Defence skill | 20 | — |
-| Shield | 4 | — |
+| Defence skill | 19 | — |
+| Shield | 5 | — |
 | Material | flesh | — |
 
 ### Condition, terrain and upkeep
@@ -58,7 +58,7 @@
 | Charge distance | 30 |
 | Fire delay | 0 |
 | Food consumed (low / high) | 60 / 300 |
-| Mass per man | 0.91 |
+| Mass per man | 0.95 |
 | Formation: close / loose | 1 x 1.2 / 2 x 2.4 · 5 ranks · square |
 | Men per unit | 60 as the unit file states — the game multiplies this by your unit size |
 

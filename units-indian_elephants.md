@@ -20,8 +20,8 @@
 | Morale | 12 | `██████····` 58% |
 | Discipline | normal | |
 | Training | untrained | |
-| Recruitment cost | 4,474 dn | `█████████·` 94% |
-| Upkeep per turn | 1,637 dn | `██████████` 99% |
+| Recruitment cost | 4,579 dn | `█████████·` 94% |
+| Upkeep per turn | 1,676 dn | `██████████` 99% |
 | Turns to recruit | 4 |  |
 
 ### Weapons
@@ -81,17 +81,21 @@ puts into words is left as the file writes it rather than given a meaning it nev
 
 ## Who can recruit it
 
-No faction has this on its core roster: it can be raised only in the provinces below.
+A core roster unit for 2 factions, each able to raise it anywhere they hold the right building:
+
+[Indians](/Tarnholm/ris-wiki/wiki/factions-indians) · [Maurya Empire](/Tarnholm/ris-wiki/wiki/factions-mauryan)
 
 Any faction holding one of the provinces below can field it.
 
 <details>
-<summary>Exactly what a settlement must have, route by route (2)</summary>
+<summary>Exactly what a settlement must have, route by route (4)</summary>
 
 | Building | Also requires |
 |---|---|
 | Region Information Scroll | Tier 2 Military Industrial Complex · Elephants · not Libyan area of recruitment · not Egyptian area of recruitment · not Numidian area of recruitment · not Ptolemaic · not Ethiopian area of recruitment · not Arab area of recruitment · Dependency only \| Tier 1 Colony not built |
-| Region Information Scroll | Tier 3 Military Industrial Complex · Elephants · not Libyan area of recruitment · not Egyptian area of recruitment · not Numidian area of recruitment · not Ptolemaic · not Ethiopian area of recruitment · not Arab area of recruitment · Any Government \| Tier 2 Colony not built |
+| Region Information Scroll | Tier 2 Military Industrial Complex · Elephants · not Libyan area of recruitment · not Egyptian area of recruitment · not Numidian area of recruitment · not Ptolemaic · not Ethiopian area of recruitment · not Arab area of recruitment · Any Government \| Tier 2 Colony not built |
+| Direct Rule | Tier 3 Military Industrial Complex · Elephants · Tier 2 Colony |
+| Homeland | Tier 2 Military Industrial Complex · Elephants |
 
 </details>
 

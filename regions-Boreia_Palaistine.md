@@ -11,10 +11,10 @@ its size, its population, what is built there and what it can raise. This one is
 
 | | Trade good | Amount |
 |:-:|---|---:|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/olive_oil.png" alt="" width="24"> | [**Olives**](/Tarnholm/ris-wiki/wiki/goods-olive_oil) | 2 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/purple_dye.png" alt="" width="24"> | [**Purple Dye**](/Tarnholm/ris-wiki/wiki/goods-purple_dye) | 2 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/honey.png" alt="" width="24"> | [**Honey**](/Tarnholm/ris-wiki/wiki/goods-honey) | 1 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/horses.png" alt="" width="24"> | [**Horses**](/Tarnholm/ris-wiki/wiki/goods-horses) | 1 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/olive_oil.png" alt="" width="48"> | [**Olives**](/Tarnholm/ris-wiki/wiki/goods-olive_oil) | 2 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/purple_dye.png" alt="" width="48"> | [**Purple Dye**](/Tarnholm/ris-wiki/wiki/goods-purple_dye) | 2 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/honey.png" alt="" width="48"> | [**Honey**](/Tarnholm/ris-wiki/wiki/goods-honey) | 1 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/horses.png" alt="" width="48"> | [**Horses**](/Tarnholm/ris-wiki/wiki/goods-horses) | 1 |
 
 See the [trade goods reference](/Tarnholm/ris-wiki/wiki/trade-goods) for what each is worth and what it unlocks.
 

@@ -10,17 +10,17 @@
 
 | | | Rank in roster |
 |---|---:|---|
-| Attack | 13 | `██████····` 64% |
+| Attack | 13 | `██████····` 62% |
 | Charge bonus | 16 | `███████···` 69% |
-| Defence | 30 | `████······` 44% |
+| Defence | 30 | `█████·····` 45% |
 | &nbsp;&nbsp;· armour | 6 | `████······` 39% |
 | &nbsp;&nbsp;· defence skill | 19 | `█████·····` 45% |
 | &nbsp;&nbsp;· shield | 5 | `██████····` 58% |
 | Morale | 10 | `███·······` 30% |
 | Discipline | normal | |
 | Training | untrained | |
-| Recruitment cost | 1,588 dn | `███·······` 25% |
-| Upkeep per turn | 581 dn | `████······` 37% |
+| Recruitment cost | 1,602 dn | `██········` 24% |
+| Upkeep per turn | 586 dn | `████······` 37% |
 | Turns to recruit | 3 |  |
 
 ### Weapons
@@ -86,15 +86,19 @@ _…and 2 more._
 Any faction holding one of the provinces below can field it.
 
 <details>
-<summary>Exactly what a settlement must have, route by route (5)</summary>
+<summary>Exactly what a settlement must have, route by route (9)</summary>
 
 | Building | Also requires |
 |---|---|
-| Region Information Scroll | Tier 2 Military Industrial Complex · Gallic area of recruitment or Galatian area of recruitment or Belgic area of recruitment · not Scordiscian area of recruitment · Any Government \| Tier 2 Colony not built |
+| Region Information Scroll | Tier 2 Military Industrial Complex · Gallic area of recruitment · not Scordiscian area of recruitment · Any Government \| Tier 2 Colony not built |
+| Region Information Scroll | Tier 2 Military Industrial Complex · Galatian area of recruitment · not Scordiscian area of recruitment · Any Government \| Tier 2 Colony not built |
+| Region Information Scroll | Tier 2 Military Industrial Complex · Belgic area of recruitment · not Scordiscian area of recruitment · Any Government \| Tier 2 Colony not built |
 | Indirect Rule | Tier 2 Military Industrial Complex · Tier 1 Colony |
 | Direct Rule | Tier 2 Military Industrial Complex · Tier 1 Colony |
 | Homeland | Tier 2 Military Industrial Complex |
-| Region Information Scroll | Tier 2 Military Industrial Complex · Gallic area of recruitment or Galatian area of recruitment or Belgic area of recruitment · not Scordiscian area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built |
+| Region Information Scroll | Tier 2 Military Industrial Complex · Gallic area of recruitment · not Scordiscian area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built |
+| Region Information Scroll | Tier 2 Military Industrial Complex · Galatian area of recruitment · not Scordiscian area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built |
+| Region Information Scroll | Tier 2 Military Industrial Complex · Belgic area of recruitment · not Scordiscian area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built |
 
 </details>
 

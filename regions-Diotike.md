@@ -11,10 +11,10 @@ its size, its population, what is built there and what it can raise. This one is
 
 | | Trade good | Amount |
 |:-:|---|---:|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/sheep.png" alt="" width="24"> | [**Sheep**](/Tarnholm/ris-wiki/wiki/goods-sheep) | 3 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/gemstones.png" alt="" width="24"> | [**Gemstones**](/Tarnholm/ris-wiki/wiki/goods-gemstones) | 2 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/gold.png" alt="" width="24"> | [**Gold**](/Tarnholm/ris-wiki/wiki/goods-gold) | 2 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/lead.png" alt="" width="24"> | [**Lead**](/Tarnholm/ris-wiki/wiki/goods-lead) | 1 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/sheep.png" alt="" width="48"> | [**Sheep**](/Tarnholm/ris-wiki/wiki/goods-sheep) | 3 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/gemstones.png" alt="" width="48"> | [**Gemstones**](/Tarnholm/ris-wiki/wiki/goods-gemstones) | 2 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/gold.png" alt="" width="48"> | [**Gold**](/Tarnholm/ris-wiki/wiki/goods-gold) | 2 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/lead.png" alt="" width="48"> | [**Lead**](/Tarnholm/ris-wiki/wiki/goods-lead) | 1 |
 
 See the [trade goods reference](/Tarnholm/ris-wiki/wiki/trade-goods) for what each is worth and what it unlocks.
 

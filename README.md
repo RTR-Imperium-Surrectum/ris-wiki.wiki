@@ -14,7 +14,7 @@ that could not be established says **not determined** rather than a guess.
 | Factions in the game | 21 | 239 | +218 | 11.4x |
 | Regions on the map | 103 | 1,312 | +1,209 | 12.7x |
 | Settlements at campaign start | 96 | 1,306 | +1,210 | 13.6x |
-| Unit types in the roster | 261 | 1,737 | +1,476 | 6.7x |
+| Unit types in the roster | 261 | 1,742 | +1,481 | 6.7x |
 | Cultures | 6 | 22 | +16 | 3.7x |
 | Building chains | 39 | 82 | +43 | 2.1x |
 | Building levels (total) | 157 | 155 | -2 | 0.99x |
@@ -59,7 +59,7 @@ For anything you want to sort or search rather than read:
 
 | | Pages | What is on them |
 |---|---:|---|
-| [**All units**](/Tarnholm/ris-wiki/wiki/units) <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_bithynian_rhomphaiophoroi.png" alt="" width="34"> | 1,189 | Stats, cards, who can recruit each one and what they need to build first |
+| [**All units**](/Tarnholm/ris-wiki/wiki/units) <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_bithynian_thureophoroi_info.png" alt="" width="34"> | 1,193 | Stats, cards, who can recruit each one and what they need to build first |
 | [**All buildings**](/Tarnholm/ris-wiki/wiki/buildings) <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__brewery.png" alt="" width="26"> | 82 | Every chain: what each level does, what it costs, what it upgrades into |
 | [Units overview](/Tarnholm/ris-wiki/wiki/units-overview) | — | How the roster compares with vanilla |
 | [Buildings and economy](/Tarnholm/ris-wiki/wiki/buildings-and-economy) | — | A wider, shallower tree than vanilla's |

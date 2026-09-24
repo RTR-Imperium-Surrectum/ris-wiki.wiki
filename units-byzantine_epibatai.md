@@ -20,8 +20,8 @@
 | Morale | 11 | `████······` 40% |
 | Discipline | normal | |
 | Training | trained | |
-| Recruitment cost | 1,952 dn | `█████·····` 49% |
-| Upkeep per turn | 714 dn | `███████···` 69% |
+| Recruitment cost | 1,986 dn | `█████·····` 49% |
+| Upkeep per turn | 727 dn | `███████···` 69% |
 | Turns to recruit | 3 |  |
 
 ### Weapons
@@ -90,11 +90,11 @@ Any faction holding one of the provinces below can field it.
 
 | Building | Also requires |
 |---|---|
-| Region Information Scroll | Trade Port · Byzantine area of recruitment · Any Government \| Tier 2 Colony not built |
-| Indirect Rule | Trade Port · Tier 1 Colony |
-| Direct Rule | Trade Port · Tier 1 Colony |
-| Homeland | Trade Port |
-| Region Information Scroll | Trade Port · Byzantine area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built |
+| Region Information Scroll | Trade Port · Garrison Building or Tier 1 Military Industrial Complex · Byzantine area of recruitment · Any Government \| Tier 2 Colony not built |
+| Indirect Rule | Trade Port · Garrison Building or Tier 1 Military Industrial Complex · Tier 1 Colony |
+| Direct Rule | Trade Port · Garrison Building or Tier 1 Military Industrial Complex · Tier 1 Colony |
+| Homeland | Trade Port · Garrison Building or Tier 1 Military Industrial Complex |
+| Region Information Scroll | Trade Port · Garrison Building or Tier 1 Military Industrial Complex · Byzantine area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built |
 
 </details>
 

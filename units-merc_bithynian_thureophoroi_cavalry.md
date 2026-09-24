@@ -12,32 +12,32 @@
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 30 | `█·········` 7% |
-| Attack | 9 | `█·········` 14% |
+| Men per unit | 30 | `█·········` 8% |
+| Attack | 13 | `██████····` 62% |
 | Charge bonus | 21 | `████████··` 75% |
 | Defence | 17 | `█·········` 13% |
 | &nbsp;&nbsp;· armour | 1 | `█·········` 0% |
-| &nbsp;&nbsp;· defence skill | 11 | `█·········` 7% |
+| &nbsp;&nbsp;· defence skill | 11 | `█·········` 6% |
 | &nbsp;&nbsp;· shield | 5 | `██████····` 58% |
 | Morale | 10 | `███·······` 30% |
 | Discipline | normal | |
 | Training | untrained | |
-| Recruitment cost | 2,331 dn | `██████····` 63% |
-| Upkeep per turn | 626 dn | `█████·····` 51% |
+| Recruitment cost | 2,286 dn | `██████····` 60% |
+| Upkeep per turn | 614 dn | `█████·····` 47% |
 | Turns to recruit | 2 |  |
 
 ### Weapons
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 9 | 9 |
+| Attack | 13 | 9 |
 | Charge bonus | 21 | 26 |
-| Type | thrown · archery | melee · blade |
+| Type | thrown · blade | melee · blade |
 | Damage | piercing | piercing |
 | Projectile | javelin | — |
-| Range | 60 | — |
-| Ammunition | 7 | — |
-| Attributes | thrown | — |
+| Range | 50 | — |
+| Ammunition | 2 | — |
+| Attributes | prec | — |
 | Min delay between blows | 25 | 25 |
 
 ### Defence
@@ -54,7 +54,7 @@
 
 | | |
 |---|---|
-| Hit points | 1 · mount 8 |
+| Hit points | 1 · mount 9 |
 | Mount | light horse |
 | Ground: scrub / sand / forest / snow | 0 / 0 / -4 / 0 |
 | Heat penalty | 0 |

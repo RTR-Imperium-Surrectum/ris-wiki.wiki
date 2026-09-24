@@ -13,10 +13,10 @@ Pictures are the game's own building art. Where a culture ships none of its own,
 
 | | Level | Cost | Build time | Minimum settlement | Upgrades to |
 |:-:|---|---:|---:|---|---|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__slope_herding.png" alt="" width="28"> | Slope Pasturing (Husbandry) | 800 | 1 | town | Highland Pasturing (Husbandry) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__highland_pasturing.png" alt="" width="28"> | Highland Pasturing (Husbandry) | 1,600 | 2 | large town | Transhumance (Husbandry) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__transhumance.png" alt="" width="28"> | Transhumance (Husbandry) | 3,200 | 3 | city | Great Transhumance Roads (Husbandry) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__great_droveways.png" alt="" width="28"> | Great Transhumance Roads (Husbandry) | 4,800 | 4 | large city | — |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__slope_herding.png" alt="" width="56"> | Slope Pasturing (Husbandry) | 800 | 2 | town | Highland Pasturing (Husbandry) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__highland_pasturing.png" alt="" width="56"> | Highland Pasturing (Husbandry) | 1,600 | 3 | large town | Transhumance (Husbandry) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__transhumance.png" alt="" width="56"> | Transhumance (Husbandry) | 3,200 | 4 | city | Great Transhumance Roads (Husbandry) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__great_droveways.png" alt="" width="56"> | Great Transhumance Roads (Husbandry) | 4,800 | 6 | large city | — |
 
 Costs in denarii, build time in turns.
 
@@ -39,21 +39,38 @@ Tip: put any building in the building queue (and only that one) and look at the 
 | | |
 |---|---|
 | Cost | 800 denarii |
-| Build time | 1 turn |
+| Build time | 2 turns |
 | Minimum settlement | town |
 | Upgrades to | Highland Pasturing (Husbandry) |
+
+**Requirements** — all of these must hold before this level can be built.
+
+- the region does not have the hidden resource `nobuild` (`nobuilding`)
+- Government Building
+- no building tagged `food` is built or queued here (`no_other_farm`)
+- the region has the hidden resource `mountains` — or — the region has the hidden resource `mountain_valley` — or — the region has the hidden resource `hills` — or — the region has the hidden resource `plateau` — or — the region has the hidden resource `karst_terrain` (`highland_pastoralism_chain`)
+
+<details>
+<summary>Show the condition as the game files write it</summary>
+
+- `nobuilding and requires_gov and no_other_farm and highland_pastoralism_chain`
+
+</details>
 
 **What it does**
 
 - -1 population growth _(player only)_
 
 <details>
-<summary>Show 4 effects that apply only in the circumstances shown</summary>
+<summary>Show 7 effects that apply only in the circumstances shown</summary>
 
 - +2 farming level — only when `not resource sheep and not resource livestock`
 - +3 farming level — only when `resource sheep or resource livestock`
 - -1 population growth — only when `not is_player and building_present_min_level highland_pastoralism slope_herding`
 - +1 trade income — only when `highland_trade_animals`
+- Additional +1 farming due to resources: livestock, sheep — only when `resource sheep or resource livestock`
+- Trade bonus 10% due to resources: livestock, sheep, honey, medicinal herbs&perfumes — only when `highland_trade_animals`
+- From tier 2 onwards this line will gain trade bonus 10% due to resource: salt — only when `salt_building_supply`
 
 </details>
 
@@ -76,16 +93,30 @@ Tip: put any building in the building queue (and only that one) and look at the 
 | | |
 |---|---|
 | Cost | 1,600 denarii |
-| Build time | 2 turns |
+| Build time | 3 turns |
 | Minimum settlement | large town |
 | Upgrades to | Transhumance (Husbandry) |
+
+**Requirements** — all of these must hold before this level can be built.
+
+- the region does not have the hidden resource `nobuild` (`nobuilding`)
+- Government Building
+- no building tagged `food` is built or queued here (`no_other_farm`)
+- the region has the hidden resource `mountains` — or — the region has the hidden resource `mountain_valley` — or — the region has the hidden resource `hills` — or — the region has the hidden resource `plateau` — or — the region has the hidden resource `karst_terrain` (`highland_pastoralism_chain`)
+
+<details>
+<summary>Show the condition as the game files write it</summary>
+
+- `nobuilding and requires_gov and no_other_farm and highland_pastoralism_chain`
+
+</details>
 
 **What it does**
 
 - -1 population growth _(player only)_
 
 <details>
-<summary>Show 6 effects that apply only in the circumstances shown</summary>
+<summary>Show 9 effects that apply only in the circumstances shown</summary>
 
 - +3 farming level — only when `not resource sheep and not resource livestock`
 - +4 farming level — only when `resource sheep or resource livestock`
@@ -93,6 +124,9 @@ Tip: put any building in the building queue (and only that one) and look at the 
 - +1 trade income — only when `salt_building_supply and not highland_trade_animals`
 - +1 trade income — only when `not salt_building_supply and highland_trade_animals`
 - +2 trade income — only when `salt_building_supply and highland_trade_animals`
+- Additional +1 farming due to resources: livestock, sheep — only when `resource sheep or resource livestock`
+- Trade bonus 10% due to resources: livestock, sheep, honey, medicinal herbs&perfumes — only when `highland_trade_animals`
+- Trade bonus 10% due to resource: salt — only when `salt_building_supply`
 
 </details>
 
@@ -115,16 +149,30 @@ Tip: put any building in the building queue (and only that one) and look at the 
 | | |
 |---|---|
 | Cost | 3,200 denarii |
-| Build time | 3 turns |
+| Build time | 4 turns |
 | Minimum settlement | city |
 | Upgrades to | Great Transhumance Roads (Husbandry) |
+
+**Requirements** — all of these must hold before this level can be built.
+
+- the region does not have the hidden resource `nobuild` (`nobuilding`)
+- Government Building
+- no building tagged `food` is built or queued here (`no_other_farm`)
+- the region has the hidden resource `mountains` — or — the region has the hidden resource `mountain_valley` — or — the region has the hidden resource `hills` — or — the region has the hidden resource `plateau` — or — the region has the hidden resource `karst_terrain` (`highland_pastoralism_chain`)
+
+<details>
+<summary>Show the condition as the game files write it</summary>
+
+- `nobuilding and requires_gov and no_other_farm and highland_pastoralism_chain`
+
+</details>
 
 **What it does**
 
 - -2 population growth _(player only)_
 
 <details>
-<summary>Show 6 effects that apply only in the circumstances shown</summary>
+<summary>Show 9 effects that apply only in the circumstances shown</summary>
 
 - +5 farming level — only when `not resource sheep and not resource livestock`
 - +6 farming level — only when `resource sheep or resource livestock`
@@ -132,6 +180,9 @@ Tip: put any building in the building queue (and only that one) and look at the 
 - +1 trade income — only when `salt_building_supply and not highland_trade_animals`
 - +1 trade income — only when `not salt_building_supply and highland_trade_animals`
 - +2 trade income — only when `salt_building_supply and highland_trade_animals`
+- Additional +1 farming due to resources: livestock, sheep — only when `resource sheep or resource livestock`
+- Trade bonus 10% due to resources: livestock, sheep, honey, medicinal herbs&perfumes — only when `highland_trade_animals`
+- Trade bonus 10% due to resource: salt — only when `salt_building_supply`
 
 </details>
 
@@ -154,34 +205,61 @@ Tip: put any building in the building queue (and only that one) and look at the 
 | | |
 |---|---|
 | Cost | 4,800 denarii |
-| Build time | 4 turns |
+| Build time | 6 turns |
 | Minimum settlement | large city |
+
+**Requirements** — all of these must hold before this level can be built.
+
+- the region does not have the hidden resource `nobuild` (`nobuilding`)
+- Government Building
+- no building tagged `food` is built or queued here (`no_other_farm`)
+- the region has the hidden resource `mountains` — or — the region has the hidden resource `mountain_valley` — or — the region has the hidden resource `hills` — or — the region has the hidden resource `plateau` — or — the region has the hidden resource `karst_terrain` (`highland_pastoralism_chain`)
+- the region does not have the hidden resource `karst_terrain` (`not_karst_terrain`)
+- the region does not have the hidden resource `plateau` (`not_plateau`)
+- `faction_highland_farming`
+
+<details>
+<summary>Show the condition as the game files write it</summary>
+
+- `nobuilding and requires_gov and no_other_farm and highland_pastoralism_chain and not_karst_terrain and not_plateau and faction_highland_farming`
+
+</details>
 
 **What it does**
 
-- -3 population growth _(player only)_
+- -4 population growth _(player only)_
 
 <details>
-<summary>Show 6 effects that apply only in the circumstances shown</summary>
+<summary>Show 9 effects that apply only in the circumstances shown</summary>
 
 - +7 farming level — only when `not resource sheep and not resource livestock`
 - +8 farming level — only when `resource sheep or resource livestock`
-- -3 population growth — only when `not is_player and building_present_min_level highland_pastoralism great_droveways`
+- -4 population growth — only when `not is_player and building_present_min_level highland_pastoralism great_droveways`
 - +1 trade income — only when `salt_building_supply and not highland_trade_animals`
-- +1 trade income — only when `not salt_building_supply and highland_trade_animals`
-- +2 trade income — only when `salt_building_supply and highland_trade_animals`
+- +2 trade income — only when `not salt_building_supply and highland_trade_animals`
+- +3 trade income — only when `salt_building_supply and highland_trade_animals`
+- Additional +1 farming due to resources: livestock, sheep — only when `resource sheep or resource livestock`
+- Trade bonus 20% due to resources: livestock, sheep, honey, medicinal herbs&perfumes — only when `highland_trade_animals`
+- Trade bonus 10% due to resource: salt — only when `salt_building_supply`
 
 </details>
 
 
 <details>
-<summary>What the shorthands in those conditions stand for (2)</summary>
+<summary>What the shorthands in those conditions stand for (9)</summary>
 
 These are the mod's own, quoted from the game files unchanged.
 
 | Shorthand | Stands for |
 |---|---|
+| `faction_highland_farming` | `factions { paeonia, bessi, axum, cappadocia, cilicians, lycia, paphlagonia, nabataea, thamud, lihyan, ordovices, silures, caledonii, armenia, armenia_minor, colchians, iberians, sophene, commagene, heniochi, mossynoeci, anartes, taurisci, buri, crobyzi, teurisci, allobroges, boii, galatians, tylis, volcae, apuani, ingauni, salassi, cenomani, cadurci, volcae_gallia, arverni, helvetii, vindelici, norici, breuni, ambrones, acarnania, achaea, aetolia, argos, kydonia, lyttos, selge, thessaly, trapezus, sarsinates, antigonid, bactria, epirus, lysiad, megalopolis, arevaci, edeta, lusitani, astures, basti, cantabri, carpetani, celtici, gallaeci, ilergetes, lacetani, oretani, vaccaei, vascones, vettones, belli, ardiaei, histri, liburni, iapodes, delmatae, daesitiates, labeatae, dardania, illyrian_kingdom, picentes, sarsinates, samnites, lucanians, corsi, bruttians, mamertines, sardinians, osrhoene, masaesyli, massylii, mauri, atropatene, persis, saba, qataban, himyar, saka, asti, dentheletae, maedi, }` |
+| `highland_pastoralism_chain` | `hidden_resource mountains or hidden_resource mountain_valley or hidden_resource hills or hidden_resource plateau or hidden_resource karst_terrain` |
 | `highland_trade_animals` | `resource sheep or resource livestock or resource perfumes or resource honey` |
+| `no_other_farm` | `no_building_tagged food queued` |
+| `nobuilding` | `not hidden_resource nobuild` |
+| `not_karst_terrain` | `not hidden_resource karst_terrain` |
+| `not_plateau` | `not hidden_resource plateau` |
+| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD or not is_player` |
 | `salt_building_supply` | `resource salt or hidden_resource salt_supply_built factionwide` |
 
 </details>

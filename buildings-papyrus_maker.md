@@ -13,10 +13,10 @@ Pictures are the game's own building art. Where a culture ships none of its own,
 
 | | Level | Cost | Build time | Minimum settlement | Upgrades to |
 |:-:|---|---:|---:|---|---|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__papyrus_1.png" alt="" width="28"> | Small Papyrus Plantation (Rural) | 1,500 | 2 | town | Papyrus Maker (Rural) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__papyrus_2.png" alt="" width="28"> | Papyrus Maker (Rural) | 2,500 | 3 | large town | Papyrus Press (Rural) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__papyrus_3.png" alt="" width="28"> | Papyrus Press (Rural) | 4,000 | 5 | city | Papyrus Supply (Rural) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__papyrus_supply.png" alt="" width="28"> | Papyrus Supply (Rural) | 15,000 | 10 | large city | — |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__papyrus_1.png" alt="" width="56"> | Small Papyrus Plantation (Rural) | 1,500 | 2 | town | Papyrus Maker (Rural) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__papyrus_2.png" alt="" width="56"> | Papyrus Maker (Rural) | 2,500 | 3 | large town | Papyrus Press (Rural) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__papyrus_3.png" alt="" width="56"> | Papyrus Press (Rural) | 4,000 | 5 | city | Papyrus Supply (Rural) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__papyrus_supply.png" alt="" width="56"> | Papyrus Supply (Rural) | 15,000 | 10 | large city | — |
 
 Costs in denarii, build time in turns.
 
@@ -41,6 +41,21 @@ A humble place, yet essential for writing all those complaints and declarations.
 | Minimum settlement | town |
 | Upgrades to | Papyrus Maker (Rural) |
 
+**Requirements** — all of these must hold before this level can be built.
+
+- any faction
+- the region does not have the hidden resource `nobuild` (`nobuilding`)
+- the region has the papyrus resource
+- no building tagged `rural_exploits` is built or queued here (`no_other_rural_exploits`)
+- Government Building
+
+<details>
+<summary>Show the condition as the game files write it</summary>
+
+- `factions { all, } and nobuilding and resource papyrus and no_other_rural_exploits and requires_gov`
+
+</details>
+
 **What it does**
 
 - +1 trade income
@@ -63,6 +78,20 @@ With so much papyrus flowing, knowledge, and bureaucracy, spread faster than eve
 | Build time | 3 turns |
 | Minimum settlement | large town |
 | Upgrades to | Papyrus Press (Rural) |
+
+**Requirements** — all of these must hold before this level can be built.
+
+- any faction
+- the region does not have the hidden resource `nobuild` (`nobuilding`)
+- the region has the papyrus resource
+- Government Building
+
+<details>
+<summary>Show the condition as the game files write it</summary>
+
+- `factions { all, } and nobuilding and resource papyrus and requires_gov`
+
+</details>
 
 **What it does**
 
@@ -90,6 +119,20 @@ Civilization marches forward on rolls of papyrus! Surely, this is where papyrus 
 | Minimum settlement | city |
 | Upgrades to | Papyrus Supply (Rural) |
 
+**Requirements** — all of these must hold before this level can be built.
+
+- any faction
+- the region does not have the hidden resource `nobuild` (`nobuilding`)
+- the region has the papyrus resource
+- Government Building
+
+<details>
+<summary>Show the condition as the game files write it</summary>
+
+- `factions { all, } and nobuilding and resource papyrus and requires_gov`
+
+</details>
+
 **What it does**
 
 - +2 trade income
@@ -113,9 +156,42 @@ In every scroll, there’s a bit of your empire, and with every shipment, wealth
 | Build time | 10 turns |
 | Minimum settlement | large city |
 
+**Requirements** — all of these must hold before this level can be built.
+
+- any faction
+- Local Market at Forum or above is built here
+- the region does not have the hidden resource `nobuild` (`nobuilding`)
+- the region has the papyrus resource
+- anywhere in your empire does not have the hidden resource `papyrus_supply_built` (`not_papyrus_supply_built`)
+- Direct Rule or Homeland
+
+<details>
+<summary>Show the condition as the game files write it</summary>
+
+- `factions { all, } and building_present_min_level market forum and nobuilding and resource papyrus and not_papyrus_supply_built and direct_govs`
+
+</details>
+
 **What it does**
 
 - +3 trade income
 - +2 public order (law)
+- (Faction) Additional law bonus for law courts (tier 2-3) and Academies (tier 2-3)(does not stack with parchment bonus)
+
+
+<details>
+<summary>What the shorthands in those conditions stand for (5)</summary>
+
+These are the mod's own, quoted from the game files unchanged.
+
+| Shorthand | Stands for |
+|---|---|
+| `direct_govs` | `building_present governmentC or building_present governmentD` |
+| `no_other_rural_exploits` | `no_building_tagged rural_exploits queued` |
+| `nobuilding` | `not hidden_resource nobuild` |
+| `not_papyrus_supply_built` | `not hidden_resource papyrus_supply_built factionwide` |
+| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD or not is_player` |
+
+</details>
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

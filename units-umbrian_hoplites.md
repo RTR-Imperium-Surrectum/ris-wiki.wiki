@@ -11,17 +11,17 @@
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 28% |
-| Attack | 14 | `███████···` 73% |
+| Attack | 14 | `███████···` 72% |
 | Charge bonus | 14 | `██████····` 60% |
 | Defence | 45 | `█████████·` 87% |
 | &nbsp;&nbsp;· armour | 10 | `██████····` 55% |
-| &nbsp;&nbsp;· defence skill | 30 | `█████████·` 94% |
+| &nbsp;&nbsp;· defence skill | 30 | `█████████·` 93% |
 | &nbsp;&nbsp;· shield | 5 | `██████····` 58% |
 | Morale | 12 | `██████····` 58% |
 | Discipline | normal | |
 | Training | highly_trained | |
-| Recruitment cost | 1,787 dn | `████······` 39% |
-| Upkeep per turn | 654 dn | `██████····` 58% |
+| Recruitment cost | 1,835 dn | `████······` 40% |
+| Upkeep per turn | 672 dn | `██████····` 59% |
 | Turns to recruit | 3 |  |
 
 ### Weapons
@@ -88,9 +88,9 @@ Any faction holding one of the provinces below can field it.
 
 | Building | Also requires |
 |---|---|
-| Direct Rule | Tier 3 Military Industrial Complex · Tier 2 Colony |
+| Direct Rule | Tier 2 Military Industrial Complex · Tier 2 Colony |
 | Homeland | Tier 2 Military Industrial Complex |
-| Region Information Scroll | Tier 3 Military Industrial Complex · Umbrian area of recruitment · Dependency only \| Tier 1 Colony not built |
+| Region Information Scroll | Tier 2 Military Industrial Complex · Umbrian area of recruitment · Dependency only \| Tier 1 Colony not built |
 
 </details>
 

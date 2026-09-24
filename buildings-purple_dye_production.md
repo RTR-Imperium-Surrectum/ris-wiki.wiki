@@ -13,10 +13,10 @@ Pictures are the game's own building art. Where a culture ships none of its own,
 
 | | Level | Cost | Build time | Minimum settlement | Upgrades to |
 |:-:|---|---:|---:|---|---|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__trader.png" alt="" width="28"> | Murex Snail Collectors (Industry) | 2,500 | 2 | large town | Purple Dye Works (Industry) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__market.png" alt="" width="28"> | Purple Dye Works (Industry) | 5,000 | 4 | city | Purple Dye Factory (Industry) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__forum.png" alt="" width="28"> | Purple Dye Factory (Industry) | 7,500 | 6 | large city | Purple Dye Exports (Industry) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__great_forum.png" alt="" width="28"> | Purple Dye Exports (Industry) | 15,000 | 8 | huge city | — |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__trader.png" alt="" width="56"> | Murex Snail Collectors (Industry) | 2,500 | 2 | large town | Purple Dye Works (Industry) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__market.png" alt="" width="56"> | Purple Dye Works (Industry) | 5,000 | 4 | city | Purple Dye Factory (Industry) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__forum.png" alt="" width="56"> | Purple Dye Factory (Industry) | 7,500 | 6 | large city | Purple Dye Exports (Industry) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__great_forum.png" alt="" width="56"> | Purple Dye Exports (Industry) | 15,000 | 8 | huge city | — |
 
 Costs in denarii, build time in turns.
 
@@ -44,6 +44,22 @@ _Wording varies by culture: 2 versions of this description exist in the game fil
 | Build time | 2 turns |
 | Minimum settlement | large town |
 | Upgrades to | Purple Dye Works (Industry) |
+
+**Requirements** — all of these must hold before this level can be built.
+
+- your faction is one of 14 factions, listed in the condition below (`advanced_crafts_factions`)
+- Local Market at Local Barter or above is built here
+- the region does not have the hidden resource `nobuild` (`nobuilding`)
+- the region has the purple dye resource
+- no building tagged `heavy_ind` is built or queued here (`no_other_heavy_ind`)
+- Government Building
+
+<details>
+<summary>Show the condition as the game files write it</summary>
+
+- `advanced_crafts_factions and building_present_min_level market trader and nobuilding and resource purple_dye and no_other_heavy_ind and requires_gov`
+
+</details>
 
 **What it does**
 
@@ -83,6 +99,21 @@ _Wording varies by culture: 3 versions of this description exist in the game fil
 | Build time | 4 turns |
 | Minimum settlement | city |
 | Upgrades to | Purple Dye Factory (Industry) |
+
+**Requirements** — all of these must hold before this level can be built.
+
+- your faction is one of 14 factions, listed in the condition below (`advanced_crafts_factions`)
+- Local Market at Local Market or above is built here
+- the region does not have the hidden resource `nobuild` (`nobuilding`)
+- the region has the purple dye resource
+- Government Building
+
+<details>
+<summary>Show the condition as the game files write it</summary>
+
+- `advanced_crafts_factions and building_present_min_level market market and nobuilding and resource purple_dye and requires_gov`
+
+</details>
 
 **What it does**
 
@@ -126,6 +157,21 @@ _Wording varies by culture: 3 versions of this description exist in the game fil
 | Minimum settlement | large city |
 | Upgrades to | Purple Dye Exports (Industry) |
 
+**Requirements** — all of these must hold before this level can be built.
+
+- your faction is one of 14 factions, listed in the condition below (`advanced_crafts_factions`)
+- Local Market at Forum or above is built here
+- the region does not have the hidden resource `nobuild` (`nobuilding`)
+- the region has the purple dye resource
+- Government Building
+
+<details>
+<summary>Show the condition as the game files write it</summary>
+
+- `advanced_crafts_factions and building_present_min_level market forum and nobuilding and resource purple_dye and requires_gov`
+
+</details>
+
 **What it does**
 
 - +6 trade income
@@ -167,15 +213,50 @@ _Wording varies by culture: 7 versions of this description exist in the game fil
 | Build time | 8 turns |
 | Minimum settlement | huge city |
 
+**Requirements** — all of these must hold before this level can be built.
+
+- your faction is one of 14 factions, listed in the condition below (`advanced_crafts_factions`)
+- Local Market at Large Forum or above is built here
+- the region does not have the hidden resource `nobuild` (`nobuilding`)
+- the region has the purple dye resource
+- anywhere in your empire does not have the hidden resource `purple_dye_supply_built` (`not_purple_dye_supply_built`)
+- Direct Rule or Homeland
+
+<details>
+<summary>Show the condition as the game files write it</summary>
+
+- `advanced_crafts_factions and building_present_min_level market great_forum and nobuilding and resource purple_dye and not_purple_dye_supply_built and direct_govs`
+
+</details>
+
 **What it does**
 
 - +7 trade income
 - -4 public order (happiness) _(player only)_
+- (Faction) Minor, large and huge cities gain +5% law
+- (Faction) Textile industries (tier 2-3) gain +10% trade, on tier 3 textiles purple dye can stack with 'regular' dyes
 
 <details>
 <summary>Show 1 effect that apply only in the circumstances shown</summary>
 
 - -4 public order (happiness) — only when `not is_player and building_present_min_level purple_dye_production purple_dye_3`
+
+</details>
+
+
+<details>
+<summary>What the shorthands in those conditions stand for (6)</summary>
+
+These are the mod's own, quoted from the game files unchanged.
+
+| Shorthand | Stands for |
+|---|---|
+| `advanced_crafts_factions` | `factions { carthaginian, eastern, anatolian, egyptian, iranian, indian, greek, w_hellenistic, e_hellenistic, roman, ethiopian, arab, libyan, iberian, }` |
+| `direct_govs` | `building_present governmentC or building_present governmentD` |
+| `no_other_heavy_ind` | `no_building_tagged heavy_ind queued` |
+| `nobuilding` | `not hidden_resource nobuild` |
+| `not_purple_dye_supply_built` | `not hidden_resource purple_dye_supply_built factionwide` |
+| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD or not is_player` |
 
 </details>
 

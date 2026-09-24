@@ -13,9 +13,9 @@ Pictures are the game's own building art. Where a culture ships none of its own,
 
 | | Level | Cost | Build time | Minimum settlement | Upgrades to |
 |:-:|---|---:|---:|---|---|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__ivory_1.png" alt="" width="28"> | Elephant Hunters (Rural) | 2,500 | 3 | town | Ivory Workshop (Rural) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__ivory_2.png" alt="" width="28"> | Ivory Workshop (Rural) | 4,000 | 4 | large town | Ivory Trader (Rural) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__ivory_3.png" alt="" width="28"> | Ivory Trader (Rural) | 6,000 | 6 | city | — |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__ivory_1.png" alt="" width="56"> | Elephant Hunters (Rural) | 2,500 | 3 | town | Ivory Workshop (Rural) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__ivory_2.png" alt="" width="56"> | Ivory Workshop (Rural) | 4,000 | 4 | large town | Ivory Trader (Rural) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__ivory_3.png" alt="" width="56"> | Ivory Trader (Rural) | 6,000 | 6 | city | — |
 
 Costs in denarii, build time in turns.
 
@@ -40,6 +40,22 @@ Ivory is the symbol of wealth and status; every gleaming tusk whispers of audaci
 | Minimum settlement | town |
 | Upgrades to | Ivory Workshop (Rural) |
 
+**Requirements** — all of these must hold before this level can be built.
+
+- any faction
+- Local Market at Local Barter or above is built here
+- the region does not have the hidden resource `nobuild` (`nobuilding`)
+- the region has the elephants resource
+- no building tagged `rural_exploits` is built or queued here (`no_other_rural_exploits`)
+- Government Building
+
+<details>
+<summary>Show the condition as the game files write it</summary>
+
+- `factions { all, } and building_present_min_level market trader and nobuilding and resource elephants and no_other_rural_exploits and requires_gov`
+
+</details>
+
 **What it does**
 
 - +1 trade income
@@ -63,6 +79,21 @@ Sculptures of mythic heroes, divine figures, and luxurious ornaments emerge from
 | Minimum settlement | large town |
 | Upgrades to | Ivory Trader (Rural) |
 
+**Requirements** — all of these must hold before this level can be built.
+
+- any faction
+- Local Market at Local Market or above is built here
+- the region does not have the hidden resource `nobuild` (`nobuilding`)
+- the region has the elephants resource
+- Government Building
+
+<details>
+<summary>Show the condition as the game files write it</summary>
+
+- `factions { all, } and building_present_min_level market market and nobuilding and resource elephants and requires_gov`
+
+</details>
+
 **What it does**
 
 - +3 trade income
@@ -85,8 +116,37 @@ Ivory has a way of proclaiming status, and the more a patron spends, the more th
 | Build time | 6 turns |
 | Minimum settlement | city |
 
+**Requirements** — all of these must hold before this level can be built.
+
+- any faction
+- Local Market at Forum or above is built here
+- the region does not have the hidden resource `nobuild` (`nobuilding`)
+- the region has the elephants resource
+- Government Building
+
+<details>
+<summary>Show the condition as the game files write it</summary>
+
+- `factions { all, } and building_present_min_level market forum and nobuilding and resource elephants and requires_gov`
+
+</details>
+
 **What it does**
 
 - +5 trade income
+
+
+<details>
+<summary>What the shorthands in those conditions stand for (3)</summary>
+
+These are the mod's own, quoted from the game files unchanged.
+
+| Shorthand | Stands for |
+|---|---|
+| `no_other_rural_exploits` | `no_building_tagged rural_exploits queued` |
+| `nobuilding` | `not hidden_resource nobuild` |
+| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD or not is_player` |
+
+</details>
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

@@ -321,7 +321,7 @@ Acquisition is tied to the trait: [Strict](/Tarnholm/ris-wiki/wiki/traits-s#stri
 Acquisition is tied to traits: [Strict Governor](/Tarnholm/ris-wiki/wiki/traits-s#strict-governor), [Insensitive Ruler](/Tarnholm/ris-wiki/wiki/traits-i#insensitive-ruler).
 
 <details>
-<summary>How it is gained — 5 triggers, ending a turn in a settlement</summary>
+<summary>How it is gained — 7 triggers, ending a turn in a settlement</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
@@ -330,6 +330,8 @@ Acquisition is tied to traits: [Strict Governor](/Tarnholm/ris-wiki/wiki/traits-
 | ending a turn in a settlement | 2% | `Trait Authoritarian >= 1 and RemainingMPPercentage > 90 and SettlementBuildingExists >= irrigation_ditches` |
 | ending a turn in a settlement | 2% | `Trait Authoritarian >= 1 and RemainingMPPercentage > 90 and SettlementBuildingExists >= contour_furrows` |
 | ending a turn in a settlement | 2% | `Trait Authoritarian >= 1 and RemainingMPPercentage > 90 and SettlementBuildingExists >= drainage_canals` |
+| ending a turn in a settlement | 2% | `Trait Authoritarian >= 1 and RemainingMPPercentage > 90 and SettlementBuildingExists >= land_clearance` |
+| ending a turn in a settlement | 2% | `Trait HarshRuler >= 1 and RemainingMPPercentage > 90 and SettlementBuildingExists >= land_clearance` |
 
 </details>
 

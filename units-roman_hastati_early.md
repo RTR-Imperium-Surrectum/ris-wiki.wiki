@@ -11,17 +11,17 @@
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 28% |
-| Attack | 12 | `██████····` 55% |
+| Attack | 12 | `█████·····` 53% |
 | Charge bonus | 14 | `██████····` 60% |
-| Defence | 31 | `█████·····` 47% |
+| Defence | 30 | `█████·····` 45% |
 | &nbsp;&nbsp;· armour | 6 | `████······` 39% |
-| &nbsp;&nbsp;· defence skill | 20 | `█████·····` 49% |
+| &nbsp;&nbsp;· defence skill | 19 | `█████·····` 45% |
 | &nbsp;&nbsp;· shield | 5 | `██████····` 58% |
 | Morale | 11 | `████······` 40% |
 | Discipline | impetuous | |
 | Training | highly_trained | |
-| Recruitment cost | 1,169 dn | `█·········` 7% |
-| Upkeep per turn | 428 dn | `██········` 16% |
+| Recruitment cost | 1,174 dn | `█·········` 7% |
+| Upkeep per turn | 430 dn | `██········` 16% |
 | Turns to recruit | 2 |  |
 
 ### Weapons
@@ -42,9 +42,9 @@
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 31 | — |
+| Total | 30 | — |
 | Armour | 6 | — |
-| Defence skill | 20 | — |
+| Defence skill | 19 | — |
 | Shield | 5 | — |
 | Material | metal | — |
 
@@ -81,23 +81,15 @@ A core roster unit for 4 factions, each able to raise it anywhere they hold the 
 
 [Roman Rebels `roman_rebels_1`](/Tarnholm/ris-wiki/wiki/factions-non-playable) _(not playable)_ · [Roman Rebels `roman_rebels_2`](/Tarnholm/ris-wiki/wiki/factions-non-playable) _(not playable)_ · [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii) · [The Roman Senate](/Tarnholm/ris-wiki/wiki/factions-non-playable) _(not playable)_
 
-A further 4 factions can raise it in the provinces below.
-
 <details>
 <summary>Exactly what a settlement must have, route by route (2)</summary>
 
 | Building | Also requires |
 |---|---|
-| Direct Rule | Tier 2 Military Industrial Complex · Tier 1 Colony · Camillan area of recruitment · not Marian reforms · not Polybian reforms |
-| Homeland | Garrison Building or Tier 1 Military Industrial Complex · Camillan area of recruitment · not Marian reforms · not Polybian reforms |
+| Direct Rule | Tier 2 Military Industrial Complex · Tier 1 Colony · not Marian reforms · not Polybian reforms |
+| Homeland | Garrison Building or Tier 1 Military Industrial Complex · not Marian reforms · not Polybian reforms |
 
 </details>
-
-### Areas of recruitment
-
-| Zone | Provinces |
-|---|---:|
-| [Camillan](/Tarnholm/ris-wiki/wiki/tags-specialty-recruitment#camillan) | 41 |
 
 ## Description
 

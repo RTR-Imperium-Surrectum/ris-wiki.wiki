@@ -13,9 +13,9 @@ Pictures are the game's own building art. Where a culture ships none of its own,
 
 | | Level | Cost | Build time | Minimum settlement | Upgrades to |
 |:-:|---|---:|---:|---|---|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__sulphur_1.png" alt="" width="28"> | Sulphur Mine (Industry) | 1,200 | 2 | large town | Extensive Sulphur Mine (Industry) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__market.png" alt="" width="28"> | Extensive Sulphur Mine (Industry) | 3,000 | 3 | city | Sulphur Fumigant Exports (Industry) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__forum.png" alt="" width="28"> | Sulphur Fumigant Exports (Industry) | 13,000 | 6 | large city | — |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__sulphur_1.png" alt="" width="56"> | Sulphur Mine (Industry) | 1,200 | 2 | large town | Extensive Sulphur Mine (Industry) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__market.png" alt="" width="56"> | Extensive Sulphur Mine (Industry) | 3,000 | 3 | city | Sulphur Fumigant Exports (Industry) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__forum.png" alt="" width="56"> | Sulphur Fumigant Exports (Industry) | 13,000 | 6 | large city | — |
 
 Costs in denarii, build time in turns.
 
@@ -36,6 +36,22 @@ Miners brave toxic fumes and volcanic lava (the worst job, really) to harvest th
 | Minimum settlement | large town |
 | Upgrades to | Extensive Sulphur Mine (Industry) |
 
+**Requirements** — all of these must hold before this level can be built.
+
+- any faction
+- Local Market at Local Barter or above is built here
+- the region does not have the hidden resource `nobuild` (`nobuilding`)
+- the region has the sulphur resource
+- no building tagged `heavy_ind` is built or queued here (`no_other_heavy_ind`)
+- Government Building
+
+<details>
+<summary>Show the condition as the game files write it</summary>
+
+- `factions { all, } and building_present_min_level market trader and nobuilding and resource sulphur and no_other_heavy_ind and requires_gov`
+
+</details>
+
 **What it does**
 
 - +1 trade income
@@ -44,9 +60,10 @@ Miners brave toxic fumes and volcanic lava (the worst job, really) to harvest th
 - -1 public order (happiness) _(player only)_
 
 <details>
-<summary>Show 3 effects that apply only in the circumstances shown</summary>
+<summary>Show 4 effects that apply only in the circumstances shown</summary>
 
 - +3 taxable income — only when `slave_trade_building_supply`
+- Tax bonus is due to local slave trade or factionwide supply — only when `slave_trade_building_supply`
 - -1 population growth — only when `not is_player and building_present_min_level sulphur_industry sulphur_1`
 - -1 public order (happiness) — only when `not is_player and building_present_min_level sulphur_industry sulphur_1`
 
@@ -71,6 +88,21 @@ Scrapping the volcanic vents has long since exhausted all the surface deposits a
 | Minimum settlement | city |
 | Upgrades to | Sulphur Fumigant Exports (Industry) |
 
+**Requirements** — all of these must hold before this level can be built.
+
+- your faction is one of 14 factions, listed in the condition below (`advanced_crafts_factions`)
+- Local Market at Local Market or above is built here
+- the region does not have the hidden resource `nobuild` (`nobuilding`)
+- the region has the sulphur resource
+- Government Building
+
+<details>
+<summary>Show the condition as the game files write it</summary>
+
+- `advanced_crafts_factions and building_present_min_level market market and nobuilding and resource sulphur and requires_gov`
+
+</details>
+
 **What it does**
 
 - +1 trade income
@@ -79,9 +111,10 @@ Scrapping the volcanic vents has long since exhausted all the surface deposits a
 - -1 public order (happiness) _(player only)_
 
 <details>
-<summary>Show 3 effects that apply only in the circumstances shown</summary>
+<summary>Show 4 effects that apply only in the circumstances shown</summary>
 
 - +8 taxable income — only when `slave_trade_building_supply`
+- Tax bonus is due to local slave trade or factionwide supply — only when `slave_trade_building_supply`
 - -1 population growth — only when `not is_player and building_present_min_level sulphur_industry sulphur_1`
 - -1 public order (happiness) — only when `not is_player and building_present_min_level sulphur_industry sulphur_1`
 
@@ -105,17 +138,35 @@ Meanwhile the miners here, many of them children and the enslaved, breathe poiso
 | Build time | 6 turns |
 | Minimum settlement | large city |
 
+**Requirements** — all of these must hold before this level can be built.
+
+- your faction is one of 14 factions, listed in the condition below (`advanced_crafts_factions`)
+- Local Market at Forum or above is built here
+- the region does not have the hidden resource `nobuild` (`nobuilding`)
+- the region has the sulphur resource
+- anywhere in your empire does not have the hidden resource `sulphur_supply_built` (`not_sulphur_supply_built`)
+- Direct Rule or Homeland
+
+<details>
+<summary>Show the condition as the game files write it</summary>
+
+- `advanced_crafts_factions and building_present_min_level market forum and nobuilding and resource sulphur and not_sulphur_supply_built and direct_govs`
+
+</details>
+
 **What it does**
 
 - +2 trade income
 - +2 farming level
 - -2 population growth _(player only)_
 - -2 public order (happiness) _(player only)_
+- (Faction) Crop farms (tier 3-5) gain +1 farming (income & growth) (does not stack with local grain or sulphur)
 
 <details>
-<summary>Show 3 effects that apply only in the circumstances shown</summary>
+<summary>Show 4 effects that apply only in the circumstances shown</summary>
 
 - +10 taxable income — only when `slave_trade_building_supply`
+- Tax bonus is due to local slave trade or factionwide supply — only when `slave_trade_building_supply`
 - -2 population growth — only when `not is_player and building_present_min_level sulphur_industry sulphur_1`
 - -1 public order (happiness) — only when `not is_player and building_present_min_level sulphur_industry sulphur_1`
 
@@ -123,12 +174,18 @@ Meanwhile the miners here, many of them children and the enslaved, breathe poiso
 
 
 <details>
-<summary>What the shorthands in those conditions stand for (1)</summary>
+<summary>What the shorthands in those conditions stand for (7)</summary>
 
 These are the mod's own, quoted from the game files unchanged.
 
 | Shorthand | Stands for |
 |---|---|
+| `advanced_crafts_factions` | `factions { carthaginian, eastern, anatolian, egyptian, iranian, indian, greek, w_hellenistic, e_hellenistic, roman, ethiopian, arab, libyan, iberian, }` |
+| `direct_govs` | `building_present governmentC or building_present governmentD` |
+| `no_other_heavy_ind` | `no_building_tagged heavy_ind queued` |
+| `nobuilding` | `not hidden_resource nobuild` |
+| `not_sulphur_supply_built` | `not hidden_resource sulphur_supply_built factionwide` |
+| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD or not is_player` |
 | `slave_trade_building_supply` | `resource slave_trade or hidden_resource slave_supply_built factionwide` |
 
 </details>

@@ -30,8 +30,40 @@ _Wording varies by culture: 7 versions of this description exist in the game fil
 | Build time | 1 turn |
 | Minimum settlement | town |
 
+**Requirements** — all of these must hold before this level can be built.
+
+- any faction
+- the settlement is yours
+- Building this item requires the destruction of an existing government building
+- the region does not have the hidden resource `nobuild` (`nobuilding`)
+- the region does not have the hidden resource `capital` (`not_capital`)
+- Not Homeland region
+
+<details>
+<summary>Show the condition as the game files write it</summary>
+
+- `factions { all, } and is_player and no_other_government and nobuilding and not_capital and not_homeland`
+
+</details>
+
 _No effects are declared for this level._
 
 > **Excludes:** building this rules out Homeland at Homeland or above. Choose deliberately — this is not reversible by demolition in every case.
+
+
+<details>
+<summary>What the shorthands in those conditions stand for (5)</summary>
+
+These are the mod's own, quoted from the game files unchanged.
+
+| Shorthand | Stands for |
+|---|---|
+| `homeland` | any one of 221 alternatives — too long to quote here |
+| `no_other_government` | `no_building_tagged government queued` |
+| `nobuilding` | `not hidden_resource nobuild` |
+| `not_capital` | `not hidden_resource capital` |
+| `not_homeland` | `not homeland and not building_present_min_level governmentD gov4` |
+
+</details>
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

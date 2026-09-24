@@ -11,11 +11,11 @@ its size, its population, what is built there and what it can raise. This one is
 
 | | Trade good | Amount |
 |:-:|---|---:|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/fish.png" alt="" width="24"> | [**Fish**](/Tarnholm/ris-wiki/wiki/goods-fish) | 5 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/flax.png" alt="" width="24"> | [**Flax**](/Tarnholm/ris-wiki/wiki/goods-flax) | 3 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/pottery.png" alt="" width="24"> | [**Pottery**](/Tarnholm/ris-wiki/wiki/goods-pottery) | 3 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/purple_dye.png" alt="" width="24"> | [**Purple Dye**](/Tarnholm/ris-wiki/wiki/goods-purple_dye) | 2 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/salt.png" alt="" width="24"> | [**Salt**](/Tarnholm/ris-wiki/wiki/goods-salt) | 2 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/fish.png" alt="" width="48"> | [**Fish**](/Tarnholm/ris-wiki/wiki/goods-fish) | 5 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/flax.png" alt="" width="48"> | [**Flax**](/Tarnholm/ris-wiki/wiki/goods-flax) | 3 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/pottery.png" alt="" width="48"> | [**Pottery**](/Tarnholm/ris-wiki/wiki/goods-pottery) | 3 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/purple_dye.png" alt="" width="48"> | [**Purple Dye**](/Tarnholm/ris-wiki/wiki/goods-purple_dye) | 2 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/salt.png" alt="" width="48"> | [**Salt**](/Tarnholm/ris-wiki/wiki/goods-salt) | 2 |
 
 See the [trade goods reference](/Tarnholm/ris-wiki/wiki/trade-goods) for what each is worth and what it unlocks.
 
@@ -31,7 +31,7 @@ See the [trade goods reference](/Tarnholm/ris-wiki/wiki/trade-goods) for what ea
 | Port | [Port level 3](/Tarnholm/ris-wiki/wiki/tags-ports#port-level-3) |
 
 <details>
-<summary>Which recruitment zones and homelands this region counts as (2)</summary>
+<summary>Which recruitment zones and homelands this region counts as (3)</summary>
 
 These are the tags the building and recruitment files test on this region. Each one is a
 condition somewhere else — a unit that can only be raised in these provinces, a building level
@@ -41,6 +41,7 @@ a homeland unlocks, a mineral the mines chain needs.
 |---|---|
 | Recruitment zones | [Iberian](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#iberian), [Hispana early](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#hispana-early) |
 | Cultural homeland | [Gaditanian](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#gaditanian) |
+| Geography and gating | Tin trade centre |
 
 </details>
 

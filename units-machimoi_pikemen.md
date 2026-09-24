@@ -15,13 +15,13 @@
 | Charge bonus | 0 | `█·········` 0% |
 | Defence | 23 | `███·······` 26% |
 | &nbsp;&nbsp;· armour | 9 | `█████·····` 51% |
-| &nbsp;&nbsp;· defence skill | 11 | `█·········` 7% |
+| &nbsp;&nbsp;· defence skill | 11 | `█·········` 6% |
 | &nbsp;&nbsp;· shield | 3 | `████······` 38% |
 | Morale | 9 | `███·······` 27% |
 | Discipline | low | |
 | Training | highly_trained | |
-| Recruitment cost | 1,563 dn | `██········` 23% |
-| Upkeep per turn | 572 dn | `████······` 35% |
+| Recruitment cost | 1,575 dn | `██········` 22% |
+| Upkeep per turn | 576 dn | `███·······` 34% |
 | Turns to recruit | 2 |  |
 
 ### Weapons

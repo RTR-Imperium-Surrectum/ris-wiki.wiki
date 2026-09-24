@@ -6,13 +6,6 @@ A region's water source. Four of the five satisfy the mod's `water` condition, w
 the irrigated farming chain and the larger colony need; the aquifer is the exception and feeds
 the qanat chain instead. Having any of them also rules the rainfed farming chain out.
 
-<details>
-<summary>Where these answers come from, and what an unestablished effect means</summary>
-
-What each value **does** is read off the clauses the mod conditions on it — a requirement on a building level, on a recruitment line, or on a numeric effect, including the ones reached through the building file's own aliases. Negated clauses count: blocking something is an effect. Where nothing in the mod conditions on a value, the entry says **no effect established** rather than describing what the word suggests.
-
-</details>
-
 **5** values. 5 have an effect established in the files; 0 do not.
 
 | Water source | Regions | Builds | Blocks | Effects | Units |

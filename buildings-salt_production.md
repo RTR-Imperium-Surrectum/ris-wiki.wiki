@@ -13,9 +13,9 @@ Pictures are the game's own building art. Where a culture ships none of its own,
 
 | | Level | Cost | Build time | Minimum settlement | Upgrades to |
 |:-:|---|---:|---:|---|---|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__salt_1.png" alt="" width="28"> | Saltworks (Industry) | 1,600 | 3 | town | Salt Refiner (Industry) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__salt_2.png" alt="" width="28"> | Salt Refiner (Industry) | 4,000 | 5 | large town | Salt Exports (Industry) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__salt_supply.png" alt="" width="28"> | Salt Exports (Industry) | 14,400 | 8 | city | — |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__salt_1.png" alt="" width="56"> | Saltworks (Industry) | 1,600 | 3 | town | Salt Refiner (Industry) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__salt_2.png" alt="" width="56"> | Salt Refiner (Industry) | 4,000 | 5 | large town | Salt Exports (Industry) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__salt_supply.png" alt="" width="56"> | Salt Exports (Industry) | 14,400 | 8 | city | — |
 
 Costs in denarii, build time in turns.
 
@@ -42,15 +42,31 @@ _Wording varies by culture: 6 versions of this description exist in the game fil
 | Minimum settlement | town |
 | Upgrades to | Salt Refiner (Industry) |
 
+**Requirements** — all of these must hold before this level can be built.
+
+- any faction
+- the region does not have the hidden resource `nobuild` (`nobuilding`)
+- the region has the salt resource
+- no building tagged `heavy_ind` is built or queued here (`no_other_heavy_ind`)
+- Government Building
+
+<details>
+<summary>Show the condition as the game files write it</summary>
+
+- `factions { all, } and nobuilding and resource salt and no_other_heavy_ind and requires_gov`
+
+</details>
+
 **What it does**
 
 - +1 trade income
 
 <details>
-<summary>Show 2 effects that apply only in the circumstances shown</summary>
+<summary>Show 3 effects that apply only in the circumstances shown</summary>
 
-- +2 taxable income — only when `not slave_trade_building_supply`
+- +3 taxable income — only when `not slave_trade_building_supply`
 - +5 taxable income — only when `slave_trade_building_supply`
+- Tax bonus is due to local slave trade or factionwide supply — only when `slave_trade_building_supply`
 
 </details>
 
@@ -79,6 +95,21 @@ _Wording varies by culture: 3 versions of this description exist in the game fil
 | Minimum settlement | large town |
 | Upgrades to | Salt Exports (Industry) |
 
+**Requirements** — all of these must hold before this level can be built.
+
+- any faction
+- Local Market at Local Barter or above is built here
+- the region does not have the hidden resource `nobuild` (`nobuilding`)
+- the region has the salt resource
+- Government Building
+
+<details>
+<summary>Show the condition as the game files write it</summary>
+
+- `factions { all, } and building_present_min_level market trader and nobuilding and resource salt and requires_gov`
+
+</details>
+
 **What it does**
 
 - +2 trade income
@@ -86,11 +117,12 @@ _Wording varies by culture: 3 versions of this description exist in the game fil
 - -1 public order (happiness) _(player only)_
 
 <details>
-<summary>Show 3 effects that apply only in the circumstances shown</summary>
+<summary>Show 4 effects that apply only in the circumstances shown</summary>
 
 - +4 taxable income — only when `not slave_trade_building_supply`
 - +8 taxable income — only when `slave_trade_building_supply`
 - -1 public order (happiness) — only when `not is_player and building_present_min_level salt_production salt_2`
+- Tax bonus is due to local slave trade or factionwide supply — only when `slave_trade_building_supply`
 
 </details>
 
@@ -114,29 +146,53 @@ _Wording varies by culture: 4 versions of this description exist in the game fil
 | Build time | 8 turns |
 | Minimum settlement | city |
 
+**Requirements** — all of these must hold before this level can be built.
+
+- any faction
+- Local Market at Local Market or above is built here
+- the region does not have the hidden resource `nobuild` (`nobuilding`)
+- the region has the salt resource
+- anywhere in your empire does not have the hidden resource `salt_supply_built` (`not_salt_supply_built`)
+- Direct Rule or Homeland
+
+<details>
+<summary>Show the condition as the game files write it</summary>
+
+- `factions { all, } and building_present_min_level market market and nobuilding and resource salt and not_salt_supply_built and direct_govs`
+
+</details>
+
 **What it does**
 
 - +3 trade income
 - +1 population growth
 - -2 public order (happiness) _(player only)_
+- (Faction) Husbandry farms (tier 2-5) gain +10% trade bonus (does not stack with local salt)
+- (Faction) Fish salting industries gain +10% trade bonus (does not stack with local salt)
 
 <details>
-<summary>Show 3 effects that apply only in the circumstances shown</summary>
+<summary>Show 4 effects that apply only in the circumstances shown</summary>
 
 - +6 taxable income — only when `not slave_trade_building_supply`
 - +10 taxable income — only when `slave_trade_building_supply`
 - -2 public order (happiness) — only when `not is_player and building_present_min_level salt_production salt_supply`
+- Tax bonus is due to local slave trade or factionwide supply — only when `slave_trade_building_supply`
 
 </details>
 
 
 <details>
-<summary>What the shorthands in those conditions stand for (1)</summary>
+<summary>What the shorthands in those conditions stand for (6)</summary>
 
 These are the mod's own, quoted from the game files unchanged.
 
 | Shorthand | Stands for |
 |---|---|
+| `direct_govs` | `building_present governmentC or building_present governmentD` |
+| `no_other_heavy_ind` | `no_building_tagged heavy_ind queued` |
+| `nobuilding` | `not hidden_resource nobuild` |
+| `not_salt_supply_built` | `not hidden_resource salt_supply_built factionwide` |
+| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD or not is_player` |
 | `slave_trade_building_supply` | `resource slave_trade or hidden_resource slave_supply_built factionwide` |
 
 </details>

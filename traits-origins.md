@@ -2,7 +2,7 @@
 
 [← all traits](/Tarnholm/ris-wiki/wiki/traits) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-**578** birthplace stamps: "From" a city for family members, "Native of" a city for
+**579** birthplace stamps: "From" a city for family members, "Native of" a city for
 agents. Most carry no stat effects at all — they exist so a character's biography names
 a home — and the handful that do are border-city stamps with a loyalty edge.
 
@@ -10,7 +10,7 @@ a home — and the handful that do are border-city stamps with a loyalty edge.
 
 **Triggers** is how many rules in the file grant or remove the trait's points; a — means the
 campaign script or an office grants it directly. Each title's in-game description is its own
-per-city flavour text, read in game rather than reprinted 578 times here.
+per-city flavour text, read in game rather than reprinted 579 times here.
 
 
 | Trait | Effects | Triggers |
@@ -572,6 +572,7 @@ per-city flavour text, read in game rather than reprinted 578 times here.
 | **Native of Serota** | no stat effects | — |
 | **Native of Sesarethos** | no stat effects | — |
 | **Native of Setovia** | no stat effects | — |
+| **Native of Seuthopolis** | no stat effects | 1 |
 | **Native of Side** | no stat effects | 1 |
 | **Native of Sinope** | no stat effects | 1 |
 | **Native of Skodra** | no stat effects | — |

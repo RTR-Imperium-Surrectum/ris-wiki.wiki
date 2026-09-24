@@ -15,14 +15,6 @@
 
 ## What it does
 
-<details>
-<summary>Where these answers come from, and what an unestablished effect means</summary>
-
-What a good **does** is read off the clauses the mod conditions on it — a requirement on a building level, on a numeric effect, or on a recruitment line, including the ones reached through the building file's own aliases. Negated clauses count: withholding something is an effect. Where nothing in the mod conditions on a good, the page says **no effect established** rather than describing what the word suggests.
-
-The mod calls this good `stone` internally; that is the word the conditions on this page are written against.
-
-</details>
 
 - **Lets you build** — 3 building levels: [Stone Quarry (Industry)](/Tarnholm/ris-wiki/wiki/buildings-stone_quarry), [Stone Cutter (Industry)](/Tarnholm/ris-wiki/wiki/buildings-stone_quarry), [Stone Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-stone_quarry)
 - **Numeric effects where it is present** — trade income +1 (River Ports); trade income +1 (Inland Trade centre)

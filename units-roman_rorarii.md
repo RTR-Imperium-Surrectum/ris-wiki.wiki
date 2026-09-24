@@ -11,17 +11,17 @@
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 28% |
-| Attack | 10 | `███·······` 28% |
+| Attack | 10 | `███·······` 27% |
 | Charge bonus | 3 | `██········` 16% |
 | Defence | 21 | `██········` 22% |
 | &nbsp;&nbsp;· armour | 1 | `█·········` 0% |
-| &nbsp;&nbsp;· defence skill | 18 | `████······` 39% |
+| &nbsp;&nbsp;· defence skill | 18 | `████······` 38% |
 | &nbsp;&nbsp;· shield | 2 | `███·······` 26% |
 | Morale | 6 | `█·········` 6% |
 | Discipline | low | |
 | Training | untrained | |
 | Recruitment cost | 804 dn | `█·········` 1% |
-| Upkeep per turn | 294 dn | `█·········` 7% |
+| Upkeep per turn | 294 dn | `█·········` 8% |
 | Turns to recruit | 2 |  |
 
 ### Weapons
@@ -88,8 +88,8 @@ Any faction holding one of the provinces below can field it.
 
 | Building | Also requires |
 |---|---|
-| Direct Rule | Garrison Building or Tier 1 Military Industrial Complex · Tier 1 Colony · Camillan area of recruitment · not Marian reforms · not Polybian reforms |
-| Homeland | Garrison Building or Tier 1 Military Industrial Complex · Camillan area of recruitment · not Marian reforms · not Polybian reforms |
+| Direct Rule | Garrison Building or Tier 1 Military Industrial Complex · Tier 1 Colony · not Marian reforms · not Polybian reforms |
+| Homeland | Garrison Building or Tier 1 Military Industrial Complex · not Marian reforms · not Polybian reforms |
 | Region Information Scroll | Garrison Building or Tier 1 Military Industrial Complex · Latin area of recruitment · Any Government · not Tier 2 Colony |
 
 </details>
@@ -98,7 +98,6 @@ Any faction holding one of the provinces below can field it.
 
 | Zone | Provinces |
 |---|---:|
-| [Camillan](/Tarnholm/ris-wiki/wiki/tags-specialty-recruitment#camillan) | 41 |
 | [Latin](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#latin) | 3 |
 
 ## Description

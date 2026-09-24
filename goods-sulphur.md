@@ -15,14 +15,6 @@
 
 ## What it does
 
-<details>
-<summary>Where these answers come from, and what an unestablished effect means</summary>
-
-What a good **does** is read off the clauses the mod conditions on it — a requirement on a building level, on a numeric effect, or on a recruitment line, including the ones reached through the building file's own aliases. Negated clauses count: withholding something is an effect. Where nothing in the mod conditions on a good, the page says **no effect established** rather than describing what the word suggests.
-
-The mod calls this good `sulphur` internally; that is the word the conditions on this page are written against.
-
-</details>
 
 - **Lets you build** — 3 building levels: [Sulphur Mine (Industry)](/Tarnholm/ris-wiki/wiki/buildings-sulphur_industry), [Extensive Sulphur Mine (Industry)](/Tarnholm/ris-wiki/wiki/buildings-sulphur_industry), [Sulphur Fumigant Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-sulphur_industry)
 - **Numeric effects where it is present** — farming level +2 (Farms); farming level +3 (Farms+1); farming level +4 (Farms+2); farming level +5 (Farms+3); farming level +6 (Farms+4); population health +3 (Physician's Clinics (Healing)); population health +4 to +5 (Healing Sanctuary (Healing))

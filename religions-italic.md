@@ -4,12 +4,6 @@
 
 Internal token `italic`, in the Italic group. **59** of 1,312 regions · named as a people in **61** · **14** factions default to it
 
-<details>
-<summary>Where these answers come from</summary>
-
-descr_beliefs.txt declares the belief, its pip and its localised name. **Where it is** is the `rel_<belief>_<tier>` tag on a region's tag line in descr_regions.txt — the trailing digit is a 1-4 strength tier and never a percentage. **Who the people are** is that same file's ancestry field, whose shares do sum to 100. **Who follows it** is stated twice, by descr_sm_factions.txt's `default religion` and by export_descr_buildings.txt's `faction_religion_<belief>` alias, and where the two disagree both are shown. **What the mod does with it** is read off export_descr_buildings.txt, with the clauses that GENERATE the belief kept apart from the clauses the belief GATES.
-
-</details>
 
 ## Where it is on the map
 
@@ -36,7 +30,7 @@ descr_beliefs.txt declares the belief, its pip and its localised name. **Where i
 
 ## The people it belongs to
 
-descr_regions.txt names **Italic** as a people living in **61** regions, 39 of them as the majority. Those shares come from the region's own ancestry field, which sums to 100 — they are a different measurement from the strength tier above and are not comparable with it.
+**Italic** is named as a people living in **61** regions, 39 of them as the majority. Those shares sum to 100 and are a different measurement from the strength tier above; the two are not comparable.
 
 <details>
 <summary>Where its people live (61)</summary>
@@ -111,7 +105,7 @@ The two vocabularies do not line up exactly. **2** regions name this people but 
 
 ## Who follows it
 
-**14** of the 239 factions in descr_sm_factions.txt carry `"default religion": "italic"`. Between them they hold **41** of the 1,306 settlements the campaign file places.
+**14** of the 239 factions hold this as their state belief. Between them they hold **41** of the 1,306 settlements the campaign file places.
 
 <details>
 <summary>The 14 factions</summary>
@@ -135,7 +129,7 @@ The two vocabularies do not line up exactly. **2** regions name this people but 
 
 </details>
 
-export_descr_buildings.txt answers the same question separately, with `alias faction_religion_italic`, and that alias is what the temples and government levels actually test. It names **16** entries, 1 of which is a culture rather than a faction ([Roman](/Tarnholm/ris-wiki/wiki/cultures-roman)).
+The temples and government levels test a separate list, `faction_religion_italic`. It names **16** entries, 1 of which is a culture rather than a faction ([Roman](/Tarnholm/ris-wiki/wiki/cultures-roman)).
 
 **The two files disagree, and this page does not resolve it.** The alias names [Sardinians](/Tarnholm/ris-wiki/wiki/factions-sardinians), whose faction block gives a different default religion.
 
@@ -180,10 +174,8 @@ Beyond the tier table, **41** further `religious_belief italic` lines grant it o
 
 ## What it gates
 
-_**Nothing.** No building level and no recruitment line in the mod is conditioned on a belief:
-all 272 building level blocks and all 29,797 `recruit` lines were checked against every
-`rel_<belief>_<tier>` token, and **0** levels and **0** recruit lines came back. A belief is a
-number a settlement carries, not a key that opens anything._
+_**Nothing.** No building level and no recruitment line in the mod is conditioned on a belief. A
+belief is a number a settlement carries, not a key that opens anything._
 
 ## Unrest and identity
 
@@ -200,6 +192,6 @@ Every one of the 53 beliefs RIS declares sets both multipliers to **0**. No beli
 
 ## Its group
 
-The **Italic** group (`italic`) holds this belief alone — no other belief in descr_beliefs.txt names it.
+The **Italic** group (`italic`) holds this belief alone — no other belief names it.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

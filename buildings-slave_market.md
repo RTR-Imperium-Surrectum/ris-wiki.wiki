@@ -13,9 +13,9 @@ Pictures are the game's own building art. Where a culture ships none of its own,
 
 | | Level | Cost | Build time | Minimum settlement | Upgrades to |
 |:-:|---|---:|---:|---|---|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__slave_trader.png" alt="" width="28"> | Slave Trader (Urban) | 3,500 | 3 | large town | Slave Auction (Urban) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__slave_market.png" alt="" width="28"> | Slave Auction (Urban) | 7,000 | 5 | city | Slave Trading Hub (Urban) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__forum.png" alt="" width="28"> | Slave Trading Hub (Urban) | 15,000 | 8 | large city | — |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__slave_trader.png" alt="" width="56"> | Slave Trader (Urban) | 3,500 | 3 | large town | Slave Auction (Urban) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__slave_market.png" alt="" width="56"> | Slave Auction (Urban) | 7,000 | 5 | city | Slave Trading Hub (Urban) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__forum.png" alt="" width="56"> | Slave Trading Hub (Urban) | 15,000 | 8 | large city | — |
 
 Costs in denarii, build time in turns.
 
@@ -35,6 +35,22 @@ This trader mostly catters to the farms, mines and quarries in the wider area bu
 | Build time | 3 turns |
 | Minimum settlement | large town |
 | Upgrades to | Slave Auction (Urban) |
+
+**Requirements** — all of these must hold before this level can be built.
+
+- any faction
+- Local Market at Local Barter or above is built here
+- the region does not have the hidden resource `nobuild` (`nobuilding`)
+- the region has the slave trade resource
+- no building tagged `urban_exploits` is built or queued here (`no_other_urban_exploits`)
+- Government Building
+
+<details>
+<summary>Show the condition as the game files write it</summary>
+
+- `factions { all, } and building_present_min_level market trader and nobuilding and resource slave_trade and no_other_urban_exploits and requires_gov`
+
+</details>
 
 **What it does**
 
@@ -72,6 +88,22 @@ Rowing required skill, not just a strong back. And only the most desperate of ma
 | Build time | 5 turns |
 | Minimum settlement | city |
 | Upgrades to | Slave Trading Hub (Urban) |
+
+**Requirements** — all of these must hold before this level can be built.
+
+- any faction
+- Local Market at Local Market or above is built here
+- the region does not have the hidden resource `nobuild` (`nobuilding`)
+- the region has the slave trade resource
+- no building tagged `urban_exploits` is built or queued here (`no_other_urban_exploits`)
+- Government Building
+
+<details>
+<summary>Show the condition as the game files write it</summary>
+
+- `factions { all, } and building_present_min_level market market and nobuilding and resource slave_trade and no_other_urban_exploits and requires_gov`
+
+</details>
 
 **What it does**
 
@@ -111,9 +143,51 @@ Slavery was a huge business and criminals, POWs and those simply abducted from t
 | Build time | 8 turns |
 | Minimum settlement | large city |
 
+**Requirements** — all of these must hold before this level can be built.
+
+- any faction
+- Local Market at Forum or above is built here
+- the region does not have the hidden resource `nobuild` (`nobuilding`)
+- the region has the slave trade resource
+- anywhere in your empire does not have the hidden resource `slave_supply_built` (`not_slave_supply_built`)
+- Direct Rule or Homeland
+
+<details>
+<summary>Show the condition as the game files write it</summary>
+
+- `factions { all, } and building_present_min_level market forum and nobuilding and resource slave_trade and not_slave_supply_built and direct_govs`
+
+</details>
+
 **What it does**
 
 - +6 trade income
 - -6 public order (happiness)
+- (Faction) Mines, stone, marble, sulphur and salt industries gain tax income bonus
+- (Faction) Crop farms (tier 4-5 and tier 3 for Qanat farms) gain tax income bonus
+- (Faction) Homelands gain population growth bonus +0.5%
+
+<details>
+<summary>Show 1 effect that apply only in the circumstances shown</summary>
+
+- (Faction) Additional happiness bonus for arena's (tier 2-4)(can stack with wild animals bonus) — only when `factions { roman, }`
+
+</details>
+
+
+<details>
+<summary>What the shorthands in those conditions stand for (5)</summary>
+
+These are the mod's own, quoted from the game files unchanged.
+
+| Shorthand | Stands for |
+|---|---|
+| `direct_govs` | `building_present governmentC or building_present governmentD` |
+| `no_other_urban_exploits` | `no_building_tagged urban_exploits queued` |
+| `nobuilding` | `not hidden_resource nobuild` |
+| `not_slave_supply_built` | `not hidden_resource slave_supply_built factionwide` |
+| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD or not is_player` |
+
+</details>
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

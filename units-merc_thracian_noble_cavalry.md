@@ -12,18 +12,18 @@
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 30 | `█·········` 7% |
+| Men per unit | 30 | `█·········` 8% |
 | Attack | 15 | `████████··` 84% |
-| Charge bonus | 30 | `█████████·` 91% |
-| Defence | 42 | `████████··` 80% |
-| &nbsp;&nbsp;· armour | 19 | `██████████` 97% |
+| Charge bonus | 29 | `█████████·` 88% |
+| Defence | 39 | `███████···` 72% |
+| &nbsp;&nbsp;· armour | 16 | `█████████·` 91% |
 | &nbsp;&nbsp;· defence skill | 19 | `█████·····` 45% |
 | &nbsp;&nbsp;· shield | 4 | `█████·····` 49% |
 | Morale | 14 | `████████··` 80% |
 | Discipline | normal | |
 | Training | trained | |
-| Recruitment cost | 4,430 dn | `█████████·` 94% |
-| Upkeep per turn | 1,189 dn | `██████████` 96% |
+| Recruitment cost | 4,419 dn | `█████████·` 93% |
+| Upkeep per turn | 1,186 dn | `██████████` 96% |
 | Turns to recruit | 4 |  |
 
 ### Weapons
@@ -31,24 +31,24 @@
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 15 | 13 |
-| Charge bonus | 30 | 34 |
+| Charge bonus | 29 | 34 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | piercing |
 | Projectile | javelin | — |
 | Range | 50 | — |
 | Ammunition | 2 | — |
-| Attributes | prec | — |
+| Attributes | — | — |
 | Min delay between blows | 25 | 25 |
 
 ### Defence
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 42 | — |
-| Armour | 19 | — |
+| Total | 39 | — |
+| Armour | 16 | — |
 | Defence skill | 19 | — |
 | Shield | 4 | — |
-| Material | leather | — |
+| Material | metal | — |
 
 ### Condition, terrain and upkeep
 
@@ -56,12 +56,12 @@
 |---|---|
 | Hit points | 1 · mount 8 |
 | Mount | heavy horse |
-| Ground: scrub / sand / forest / snow | -2 / -2 / -6 / -2 |
+| Ground: scrub / sand / forest / snow | -2 / -1 / -6 / -1 |
 | Heat penalty | 5 |
 | Charge distance | 40 |
 | Fire delay | 0 |
 | Food consumed (low / high) | 60 / 300 |
-| Mass per man | 3.33 |
+| Mass per man | 3.29 |
 | Formation: close / loose | 2 x 4.8 / 3 x 7.2 · 5 ranks · square |
 | Men per unit | 30 as the unit file states — the game multiplies this by your unit size |
 

@@ -13,11 +13,11 @@ Pictures are the game's own building art. Where a culture ships none of its own,
 
 | | Level | Cost | Build time | Minimum settlement | Upgrades to |
 |:-:|---|---:|---:|---|---|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__wooden_pallisade.png" alt="" width="28"> | [Wooden Palisade](#wooden-palisade) | 1,800 | 4 | town | Small Stone Wall |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__wooden_wall.png" alt="" width="28"> | [Small Stone Wall](#small-stone-wall) | 3,000 | 6 | large town | Stone Wall |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__stone_wall.png" alt="" width="28"> | [Stone Wall](#stone-wall) | 8,000 | 8 | city | Large Stone Wall |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__large_stone_wall.png" alt="" width="28"> | [Large Stone Wall](#large-stone-wall) | 12,000 | 10 | large city | Epic Stone Wall |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__epic_stone_wall.png" alt="" width="28"> | [Epic Stone Wall](#epic-stone-wall) | 18,000 | 12 | huge city | — |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__wooden_pallisade.png" alt="" width="56"> | [Wooden Palisade](#wooden-palisade) | 1,800 | 4 | town | Small Stone Wall |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__wooden_wall.png" alt="" width="56"> | [Small Stone Wall](#small-stone-wall) | 3,000 | 6 | large town | Stone Wall |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__stone_wall.png" alt="" width="56"> | [Stone Wall](#stone-wall) | 8,000 | 8 | city | Large Stone Wall |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__large_stone_wall.png" alt="" width="56"> | [Large Stone Wall](#large-stone-wall) | 12,000 | 10 | large city | Epic Stone Wall |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__epic_stone_wall.png" alt="" width="56"> | [Epic Stone Wall](#epic-stone-wall) | 18,000 | 12 | huge city | — |
 
 Costs in denarii, build time in turns.
 
@@ -35,6 +35,19 @@ _Wording varies by culture: 4 versions of this description exist in the game fil
 | Build time | 4 turns |
 | Minimum settlement | town |
 | Upgrades to | Small Stone Wall |
+
+**Requirements** — all of these must hold before this level can be built.
+
+- any faction
+- the region does not have the hidden resource `nobuild` (`nobuilding`)
+- Government Building
+
+<details>
+<summary>Show the condition as the game files write it</summary>
+
+- `factions { all, } and nobuilding and requires_gov`
+
+</details>
 
 **What it does**
 
@@ -67,6 +80,19 @@ _Wording varies by culture: 4 versions of this description exist in the game fil
 | Build time | 6 turns |
 | Minimum settlement | large town |
 | Upgrades to | Stone Wall |
+
+**Requirements** — all of these must hold before this level can be built.
+
+- any faction
+- the region does not have the hidden resource `nobuild` (`nobuilding`)
+- Government Building
+
+<details>
+<summary>Show the condition as the game files write it</summary>
+
+- `factions { all, } and nobuilding and requires_gov`
+
+</details>
 
 **What it does**
 
@@ -102,6 +128,19 @@ _Wording varies by culture: 5 versions of this description exist in the game fil
 | Minimum settlement | city |
 | Upgrades to | Large Stone Wall |
 
+**Requirements** — all of these must hold before this level can be built.
+
+- any faction
+- the region does not have the hidden resource `nobuild` (`nobuilding`)
+- Government Building
+
+<details>
+<summary>Show the condition as the game files write it</summary>
+
+- `factions { all, } and nobuilding and requires_gov`
+
+</details>
+
 **What it does**
 
 - walls at level 2
@@ -135,6 +174,19 @@ Improving the walls also adds grain stores to extend the time a settlement can r
 | Minimum settlement | large city |
 | Upgrades to | Epic Stone Wall |
 
+**Requirements** — all of these must hold before this level can be built.
+
+- your faction is one of 15 factions, listed in the condition below
+- the region does not have the hidden resource `nobuild` (`nobuilding`)
+- Government Building
+
+<details>
+<summary>Show the condition as the game files write it</summary>
+
+- `factions { carthaginian, iberian, libyan, eastern, anatolian, iranian, arab, ethiopian, indian, parni, egyptian, greek, w_hellenistic, e_hellenistic, roman, } and nobuilding and requires_gov`
+
+</details>
+
 **What it does**
 
 - walls at level 3
@@ -167,6 +219,19 @@ Improving the walls also adds grain stores to extend the time a settlement can r
 | Build time | 12 turns |
 | Minimum settlement | huge city |
 
+**Requirements** — all of these must hold before this level can be built.
+
+- your faction is one of 15 factions, listed in the condition below
+- the region does not have the hidden resource `nobuild` (`nobuilding`)
+- Government Building
+
+<details>
+<summary>Show the condition as the game files write it</summary>
+
+- `factions { carthaginian, iberian, libyan, eastern, anatolian, iranian, arab, ethiopian, indian, parni, egyptian, greek, w_hellenistic, e_hellenistic, roman, } and nobuilding and requires_gov`
+
+</details>
+
 **What it does**
 
 - walls at level 4
@@ -180,6 +245,19 @@ Improving the walls also adds grain stores to extend the time a settlement can r
 
 - +2 public order (law) — only when `is_toggled "settlement condition"`
 - -18 taxable income — only when `building_present_min_level defenses epic_stone_wall and not is_player`
+
+</details>
+
+
+<details>
+<summary>What the shorthands in those conditions stand for (2)</summary>
+
+These are the mod's own, quoted from the game files unchanged.
+
+| Shorthand | Stands for |
+|---|---|
+| `nobuilding` | `not hidden_resource nobuild` |
+| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD or not is_player` |
 
 </details>
 

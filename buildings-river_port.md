@@ -13,8 +13,8 @@ Pictures are the game's own building art. Where a culture ships none of its own,
 
 | | Level | Cost | Build time | Minimum settlement | Upgrades to |
 |:-:|---|---:|---:|---|---|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__river_port1.png" alt="" width="28"> | [River Ports](#river-ports) | 5,000 | 4 | large town | Inland Trade centre |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__river_port2.png" alt="" width="28"> | [Inland Trade centre](#inland-trade-centre) | 7,500 | 6 | city | — |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__river_port1.png" alt="" width="56"> | [River Ports](#river-ports) | 5,000 | 4 | large town | Inland Trade centre |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__river_port2.png" alt="" width="56"> | [Inland Trade centre](#inland-trade-centre) | 7,500 | 6 | city | — |
 
 Costs in denarii, build time in turns.
 
@@ -35,15 +35,32 @@ _Wording varies by culture: 2 versions of this description exist in the game fil
 | Minimum settlement | large town |
 | Upgrades to | Inland Trade centre |
 
+**Requirements** — all of these must hold before this level can be built.
+
+- any faction
+- the region has the hidden resource `rivertrade`
+- the region does not have the hidden resource `nobuild` (`nobuilding`)
+- Government Building
+- no building tagged `port` is built or queued here (`no_other_port`)
+
+<details>
+<summary>Show the condition as the game files write it</summary>
+
+- `factions { all, } and hidden_resource rivertrade and nobuilding and requires_gov and no_other_port`
+
+</details>
+
 **What it does**
 
 - taxable income -10 to -2, scaling with settlement size _(player only)_
 
 <details>
-<summary>Show 12 effects that apply only in the circumstances shown</summary>
+<summary>Show 14 effects that apply only in the circumstances shown</summary>
 
 - trade level +1 — only when `disabling_in_winter`
 - +1 trade income — only when `disabling_in_winter and river_bulk_resource`
+- Additional trade bonus due to bulk resources: grain, timber, stone, marble — only when `river_bulk_resource`
+- Due to extreme climate this building's effects are disabled during winter — only when `not disabling_in_winter and is_player`
 - -2 taxable income — only when `size1 and building_present_min_level river_port river_port1 and not is_player`
 - -3 taxable income — only when `size2 and building_present_min_level river_port river_port1 and not is_player`
 - -4 taxable income — only when `size3 and building_present_min_level river_port river_port1 and not is_player`
@@ -73,16 +90,33 @@ _Wording varies by culture: 6 versions of this description exist in the game fil
 | Build time | 6 turns |
 | Minimum settlement | city |
 
+**Requirements** — all of these must hold before this level can be built.
+
+- any faction
+- the region has the hidden resource `rivertrade`
+- the region does not have the hidden resource `nobuild` (`nobuilding`)
+- Government Building
+- no building tagged `port` is built or queued here (`no_other_port`)
+
+<details>
+<summary>Show the condition as the game files write it</summary>
+
+- `factions { all, } and hidden_resource rivertrade and nobuilding and requires_gov and no_other_port`
+
+</details>
+
 **What it does**
 
 - taxable income -12 to -4, scaling with settlement size _(player only)_
 
 <details>
-<summary>Show 13 effects that apply only in the circumstances shown</summary>
+<summary>Show 15 effects that apply only in the circumstances shown</summary>
 
 - trade level +2 — only when `disabling_in_winter`
 - +1 trade income — only when `disabling_in_winter and river_bulk_resource`
 - +1 population growth — only when `disabling_in_winter`
+- Additional trade bonus due to bulk resources: grain, timber, stone, marble — only when `river_bulk_resource`
+- Due to extreme climate this building's effects are disabled during winter — only when `not disabling_in_winter and is_player`
 - -4 taxable income — only when `size1 and building_present_min_level river_port river_port2 and not is_player`
 - -5 taxable income — only when `size2 and building_present_min_level river_port river_port2 and not is_player`
 - -6 taxable income — only when `size3 and building_present_min_level river_port river_port2 and not is_player`
@@ -98,14 +132,17 @@ _Wording varies by culture: 6 versions of this description exist in the game fil
 
 
 <details>
-<summary>What the shorthands in those conditions stand for (13)</summary>
+<summary>What the shorthands in those conditions stand for (16)</summary>
 
 These are the mod's own, quoted from the game files unchanged.
 
 | Shorthand | Stands for |
 |---|---|
 | `disabling_in_winter` | `not_extreme_cold or not major_event "winter"` |
+| `no_other_port` | `no_building_tagged port queued` |
+| `nobuilding` | `not hidden_resource nobuild` |
 | `not_extreme_cold` | `not hidden_resource sub_artic and not hidden_resource alpine` |
+| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD or not is_player` |
 | `river_bulk_resource` | `resource grain or resource timber or resource stone or resource marble` |
 | `size1` | `major_event "empire_size1"` |
 | `size10` | `major_event "empire_size10"` |

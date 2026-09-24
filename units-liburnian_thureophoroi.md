@@ -13,15 +13,15 @@
 | Men per unit | 40 | `███·······` 28% |
 | Attack | 15 | `████████··` 84% |
 | Charge bonus | 14 | `██████····` 60% |
-| Defence | 51 | `██████████` 96% |
-| &nbsp;&nbsp;· armour | 9 | `█████·····` 51% |
+| Defence | 49 | `█████████·` 93% |
+| &nbsp;&nbsp;· armour | 7 | `████······` 43% |
 | &nbsp;&nbsp;· defence skill | 37 | `██████████` 99% |
 | &nbsp;&nbsp;· shield | 5 | `██████····` 58% |
 | Morale | 14 | `████████··` 80% |
 | Discipline | normal | |
 | Training | untrained | |
-| Recruitment cost | 2,333 dn | `██████····` 64% |
-| Upkeep per turn | 854 dn | `████████··` 84% |
+| Recruitment cost | 2,302 dn | `██████····` 61% |
+| Upkeep per turn | 843 dn | `████████··` 81% |
 | Turns to recruit | 4 |  |
 
 ### Weapons
@@ -29,7 +29,7 @@
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 15 | 13 |
-| Charge bonus | 14 | 17 |
+| Charge bonus | 14 | 16 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | piercing |
 | Projectile | javelin | — |
@@ -42,8 +42,8 @@
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 51 | — |
-| Armour | 9 | — |
+| Total | 49 | — |
+| Armour | 7 | — |
 | Defence skill | 37 | — |
 | Shield | 5 | — |
 | Material | leather | — |
@@ -58,7 +58,7 @@
 | Charge distance | 30 |
 | Fire delay | 0 |
 | Food consumed (low / high) | 60 / 300 |
-| Mass per man | 1.15 |
+| Mass per man | 1.09 |
 | Formation: close / loose | 1 x 1.2 / 2 x 2.4 · 5 ranks · square |
 | Men per unit | 40 as the unit file states — the game multiplies this by your unit size |
 
@@ -89,7 +89,7 @@ Any faction holding one of the provinces below can field it.
 | Building | Also requires |
 |---|---|
 | Region Information Scroll | Tier 3 Military Industrial Complex · Reforms 2 · Liburnian area of recruitment · Any Government \| Tier 2 Colony not built |
-| Direct Rule | Tier 3 Military Industrial Complex · Liburnian reform · Tier 2 Colony |
+| Direct Rule | Tier 2 Military Industrial Complex · Liburnian reform · Tier 2 Colony |
 | Homeland | Tier 2 Military Industrial Complex · Liburnian reform |
 | Region Information Scroll | Tier 2 Military Industrial Complex · Reforms 2 · Liburnian area of recruitment · Dependency only \| Tier 1 Colony not built |
 

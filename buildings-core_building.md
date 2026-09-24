@@ -13,11 +13,11 @@ Pictures are the game's own building art. Where a culture ships none of its own,
 
 | | Level | Cost | Build time | Minimum settlement | Upgrades to |
 |:-:|---|---:|---:|---|---|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__governors_house.png" alt="" width="28"> | Governor's House | 1,600 | 2 | village | Governor's Villa |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__governors_villa.png" alt="" width="28"> | Governor's Villa | 3,200 | 4 | town | Governor's Palace |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__governors_palace.png" alt="" width="28"> | Governor's Palace | 6,400 | 6 | large town | Pro-Consul's Palace |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__proconsuls_palace.png" alt="" width="28"> | Pro-Consul's Palace | 12,800 | 8 | city | Imperial Palace |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__imperial_palace.png" alt="" width="28"> | [Imperial Palace](#imperial-palace) | 19,000 | 10 | large city | — |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__governors_house.png" alt="" width="56"> | Governor's House | 1,600 | 2 | village | Governor's Villa |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__governors_villa.png" alt="" width="56"> | Governor's Villa | 3,200 | 4 | town | Governor's Palace |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__governors_palace.png" alt="" width="56"> | Governor's Palace | 6,400 | 6 | large town | Pro-Consul's Palace |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__proconsuls_palace.png" alt="" width="56"> | Pro-Consul's Palace | 12,800 | 8 | city | Imperial Palace |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__imperial_palace.png" alt="" width="56"> | [Imperial Palace](#imperial-palace) | 19,000 | 10 | large city | — |
 
 Costs in denarii, build time in turns.
 
@@ -42,6 +42,17 @@ _Wording varies by culture: 7 versions of this description exist in the game fil
 | Minimum settlement | village |
 | Upgrades to | Governor's Villa |
 
+**Requirements** — all of these must hold before this level can be built.
+
+- any faction
+
+<details>
+<summary>Show the condition as the game files write it</summary>
+
+- `factions { all, }`
+
+</details>
+
 **What it does**
 
 <details>
@@ -51,7 +62,7 @@ _Wording varies by culture: 7 versions of this description exist in the game fil
 - up to 3 Diplomats can be recruited in this settlement — only when `is_player and hidden_resource capital`
 - allows recruiting Diplomats — only when `factions { all, } and hidden_resource capital and not is_player`
 - up to 1 Diplomat can be recruited in this settlement — only when `hidden_resource capital and not is_player`
-- +99 public order (happiness) — only when `hidden_resource cg_antibonus`
+- +199 public order (happiness) — only when `hidden_resource cg_antibonus`
 - -50 population growth — only when `hidden_resource cg_antibonus`
 - -50 taxable income — only when `hidden_resource cg_antibonus`
 
@@ -75,6 +86,18 @@ _Wording varies by culture: 7 versions of this description exist in the game fil
 | Build time | 4 turns |
 | Minimum settlement | town |
 | Upgrades to | Governor's Palace |
+
+**Requirements** — all of these must hold before this level can be built.
+
+- any faction
+- Government Building
+
+<details>
+<summary>Show the condition as the game files write it</summary>
+
+- `factions { all, } and requires_gov`
+
+</details>
 
 **What it does**
 
@@ -106,6 +129,18 @@ _Wording varies by culture: 7 versions of this description exist in the game fil
 | Build time | 6 turns |
 | Minimum settlement | large town |
 | Upgrades to | Pro-Consul's Palace |
+
+**Requirements** — all of these must hold before this level can be built.
+
+- any faction
+- Government Building
+
+<details>
+<summary>Show the condition as the game files write it</summary>
+
+- `factions { all, } and requires_gov`
+
+</details>
 
 **What it does**
 
@@ -139,6 +174,18 @@ _Wording varies by culture: 6 versions of this description exist in the game fil
 | Minimum settlement | city |
 | Upgrades to | Imperial Palace |
 
+**Requirements** — all of these must hold before this level can be built.
+
+- any faction
+- Government Building
+
+<details>
+<summary>Show the condition as the game files write it</summary>
+
+- `factions { all, } and requires_gov`
+
+</details>
+
 **What it does**
 
 <details>
@@ -169,6 +216,18 @@ _Wording varies by culture: 5 versions of this description exist in the game fil
 | Cost | 19,000 denarii |
 | Build time | 10 turns |
 | Minimum settlement | large city |
+
+**Requirements** — all of these must hold before this level can be built.
+
+- any faction
+- Government Building
+
+<details>
+<summary>Show the condition as the game files write it</summary>
+
+- `factions { all, } and requires_gov`
+
+</details>
 
 **What it does**
 

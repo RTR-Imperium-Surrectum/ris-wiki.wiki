@@ -10,8 +10,8 @@
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 30 | `█·········` 7% |
-| Attack | 10 | `███·······` 28% |
+| Men per unit | 30 | `█·········` 8% |
+| Attack | 14 | `███████···` 72% |
 | Charge bonus | 22 | `████████··` 77% |
 | Defence | 31 | `█████·····` 47% |
 | &nbsp;&nbsp;· armour | 11 | `███████···` 66% |
@@ -20,22 +20,22 @@
 | Morale | 11 | `████······` 40% |
 | Discipline | normal | |
 | Training | highly_trained | |
-| Recruitment cost | 1,887 dn | `█████·····` 46% |
-| Upkeep per turn | 760 dn | `████████··` 75% |
+| Recruitment cost | 1,914 dn | `█████·····` 46% |
+| Upkeep per turn | 771 dn | `███████···` 74% |
 | Turns to recruit | 3 |  |
 
 ### Weapons
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 10 | 10 |
+| Attack | 14 | 10 |
 | Charge bonus | 22 | 27 |
-| Type | thrown · archery | melee · blade |
+| Type | thrown · blade | melee · blade |
 | Damage | piercing | piercing |
 | Projectile | javelin | — |
-| Range | 60 | — |
-| Ammunition | 7 | — |
-| Attributes | thrown | — |
+| Range | 50 | — |
+| Ammunition | 2 | — |
+| Attributes | prec | — |
 | Min delay between blows | 25 | 25 |
 
 ### Defence

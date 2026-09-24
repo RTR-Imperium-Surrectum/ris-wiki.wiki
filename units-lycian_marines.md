@@ -11,7 +11,7 @@
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 28% |
-| Attack | 10 | `███·······` 28% |
+| Attack | 10 | `███·······` 27% |
 | Charge bonus | 10 | `████······` 36% |
 | Defence | 29 | `████······` 41% |
 | &nbsp;&nbsp;· armour | 10 | `██████····` 55% |
@@ -20,8 +20,8 @@
 | Morale | 11 | `████······` 40% |
 | Discipline | normal | |
 | Training | trained | |
-| Recruitment cost | 1,666 dn | `███·······` 32% |
-| Upkeep per turn | 610 dn | `█████·····` 48% |
+| Recruitment cost | 1,692 dn | `███·······` 32% |
+| Upkeep per turn | 619 dn | `█████·····` 48% |
 | Turns to recruit | 2 |  |
 
 ### Weapons
@@ -88,10 +88,10 @@ Any faction holding one of the provinces below can field it.
 
 | Building | Also requires |
 |---|---|
-| Region Information Scroll | Trade Port · Lycian area of recruitment · Any Government \| Tier 2 Colony not built |
-| Indirect Rule | Trade Port · Tier 1 Colony |
-| Direct Rule | Trade Port · Tier 1 Colony |
-| Homeland | Trade Port |
+| Region Information Scroll | Trade Port · Garrison Building or Tier 1 Military Industrial Complex · Lycian area of recruitment · Any Government \| Tier 2 Colony not built |
+| Indirect Rule | Trade Port · Garrison Building or Tier 1 Military Industrial Complex · Tier 1 Colony |
+| Direct Rule | Trade Port · Garrison Building or Tier 1 Military Industrial Complex · Tier 1 Colony |
+| Homeland | Trade Port · Garrison Building or Tier 1 Military Industrial Complex |
 
 </details>
 

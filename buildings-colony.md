@@ -13,8 +13,8 @@ Pictures are the game's own building art. Where a culture ships none of its own,
 
 | | Level | Cost | Build time | Minimum settlement | Upgrades to | Excludes |
 |:-:|---|---:|---:|---|---|---|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__colony_1.png" alt="" width="28"> | [Small Colony](#small-colony) | 6,000 | 6 | town | Large Colony | Homeland at Homeland or above |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__colony_2.png" alt="" width="28"> | [Large Colony](#large-colony) | 12,000 | 10 | large town | — | Homeland at Homeland or above |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__colony_1.png" alt="" width="56"> | [Small Colony](#small-colony) | 6,000 | 6 | town | Large Colony | Homeland at Homeland or above |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__colony_2.png" alt="" width="56"> | [Large Colony](#large-colony) | 12,000 | 10 | large town | — | Homeland at Homeland or above |
 
 Costs in denarii, build time in turns.
 
@@ -42,6 +42,23 @@ _Wording varies by culture: 3 versions of this description exist in the game fil
 | Build time | 6 turns |
 | Minimum settlement | town |
 | Upgrades to | Large Colony |
+
+**Requirements** — all of these must hold before this level can be built.
+
+- any faction
+- Indirect Rule
+- the region does not have the hidden resource `nobuild` (`nobuilding`)
+- Not Homeland region
+- the region does not have the hidden resource `sub_artic` and the region does not have the hidden resource `alpine` (`not_extreme_cold`)
+- the region has the hidden resource `irrigation_river` — or — the region has the hidden resource `irrigation_springs` — or — the region has the hidden resource `irrigation_lake` — or — the region has the hidden resource `irrigation_oasis` (`water`) — or — the region has the hidden resource `irrigation_aquifer` — or — the region does not have the hidden resource `desert` (`not_desert`)
+- the region does not have the hidden resource `arid` (`not_arid`)
+
+<details>
+<summary>Show the condition as the game files write it</summary>
+
+- `factions { all, } and gov_tier_2 and nobuilding and not_homeland and not_extreme_cold and water or hidden_resource irrigation_aquifer or not_desert and not_arid`
+
+</details>
 
 **What it does**
 
@@ -121,6 +138,25 @@ _Wording varies by culture: 4 versions of this description exist in the game fil
 | Build time | 10 turns |
 | Minimum settlement | large town |
 
+**Requirements** — all of these must hold before this level can be built.
+
+- any faction
+- Indirect Rule
+- the region does not have the hidden resource `nobuild` (`nobuilding`)
+- Not Homeland region
+- the region does not have the hidden resource `desert` (`not_desert`)
+- the region does not have the hidden resource `mountains` (`not_mountains`)
+- the region does not have the hidden resource `karst_terrain` (`not_karst_terrain`)
+- the region does not have the hidden resource `sub_artic` and the region does not have the hidden resource `alpine` (`not_extreme_cold`)
+- the region does not have the hidden resource `arid` (`not_arid`) — or — the region has the hidden resource `irrigation_river` — or — the region has the hidden resource `irrigation_springs` — or — the region has the hidden resource `irrigation_lake` — or — the region has the hidden resource `irrigation_oasis` (`water`)
+
+<details>
+<summary>Show the condition as the game files write it</summary>
+
+- `factions { all, } and gov_tier_2 and nobuilding and not_homeland and not_desert and not_mountains and not_karst_terrain and not_extreme_cold and not_arid or water`
+
+</details>
+
 **What it does**
 
 - +2 trade income
@@ -176,5 +212,26 @@ _Wording varies by culture: 4 versions of this description exist in the game fil
 </details>
 
 > **Excludes:** building this rules out Homeland at Homeland or above. Choose deliberately — this is not reversible by demolition in every case.
+
+
+<details>
+<summary>What the shorthands in those conditions stand for (10)</summary>
+
+These are the mod's own, quoted from the game files unchanged.
+
+| Shorthand | Stands for |
+|---|---|
+| `gov_tier_2` | `building_present_min_level governmentB gov2 or building_present_min_level governmentC gov3` |
+| `homeland` | any one of 221 alternatives — too long to quote here |
+| `nobuilding` | `not hidden_resource nobuild` |
+| `not_arid` | `not hidden_resource arid` |
+| `not_desert` | `not hidden_resource desert` |
+| `not_extreme_cold` | `not hidden_resource sub_artic and not hidden_resource alpine` |
+| `not_homeland` | `not homeland and not building_present_min_level governmentD gov4` |
+| `not_karst_terrain` | `not hidden_resource karst_terrain` |
+| `not_mountains` | `not hidden_resource mountains` |
+| `water` | `hidden_resource irrigation_river or hidden_resource irrigation_springs or hidden_resource irrigation_lake or hidden_resource irrigation_oasis` |
+
+</details>
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

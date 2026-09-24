@@ -624,7 +624,7 @@ _No trigger in the file grants this — it comes from the campaign script or an 
 
 > This scholar is well versed in the history of Rome and warns us of the dangers of avarice and complacency. He may have a point.
 
-Acquisition is tied to traits: [Roman Culture](/Tarnholm/ris-wiki/wiki/traits-r#roman-culture), [Open-handed](/Tarnholm/ris-wiki/wiki/traits-o#open-handed).
+Acquisition is tied to traits: [Italic Culture](/Tarnholm/ris-wiki/wiki/traits-i#italic-culture), [Open-handed](/Tarnholm/ris-wiki/wiki/traits-o#open-handed).
 
 <details>
 <summary>Cultures that never receive it (19)</summary>

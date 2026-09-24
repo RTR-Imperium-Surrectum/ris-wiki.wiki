@@ -84,7 +84,7 @@ Acquisition is tied to traits: [Mildly Extravagant](/Tarnholm/ris-wiki/wiki/trai
 |---|---:|---|
 | ending a turn in a settlement | 1% | `Trait Gregarious >= 1 and RemainingMPPercentage > 90 and Trait Selflessness >= 3 and Trait NaturalEnergy >= 3 and HasResource greece` |
 | ending a turn in a settlement | 1% | `Trait Selflessness >= 3 and RemainingMPPercentage > 90 and Trait HighPersonalSecurity >= 1 and Trait NaturalEnergy >= 3 and HasResource greece` |
-| ending a turn in a settlement | 1% | `Trait Wealthy >= 2 and RemainingMPPercentage > 90 and Trait ExpensiveTastes >= 1 and Trait NaturalEnergy >= 3 and HasResource greece` |
+| ending a turn in a settlement | 1% | `Trait Wealthy >= 1 and RemainingMPPercentage > 90 and Trait ExpensiveTastes >= 1 and Trait NaturalEnergy >= 3 and HasResource greece` |
 
 </details>
 

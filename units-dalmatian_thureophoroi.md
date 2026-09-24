@@ -14,14 +14,14 @@
 | Attack | 15 | `████████··` 84% |
 | Charge bonus | 14 | `██████····` 60% |
 | Defence | 49 | `█████████·` 93% |
-| &nbsp;&nbsp;· armour | 7 | `████······` 42% |
+| &nbsp;&nbsp;· armour | 7 | `████······` 43% |
 | &nbsp;&nbsp;· defence skill | 37 | `██████████` 99% |
 | &nbsp;&nbsp;· shield | 5 | `██████····` 58% |
 | Morale | 14 | `████████··` 80% |
 | Discipline | normal | |
 | Training | untrained | |
-| Recruitment cost | 2,259 dn | `██████····` 61% |
-| Upkeep per turn | 827 dn | `████████··` 81% |
+| Recruitment cost | 2,302 dn | `██████····` 61% |
+| Upkeep per turn | 843 dn | `████████··` 81% |
 | Turns to recruit | 4 |  |
 
 ### Weapons
@@ -88,8 +88,8 @@ Any faction holding one of the provinces below can field it.
 
 | Building | Also requires |
 |---|---|
-| Region Information Scroll | Tier 3 Military Industrial Complex · Reforms 2 · Dalmatian area of recruitment · Any Government \| Tier 2 Colony not built |
-| Direct Rule | Tier 3 Military Industrial Complex · Dalmatian reform · Tier 2 Colony |
+| Region Information Scroll | Tier 2 Military Industrial Complex · Reforms 2 · Dalmatian area of recruitment · Any Government \| Tier 2 Colony not built |
+| Direct Rule | Tier 2 Military Industrial Complex · Dalmatian reform · Tier 2 Colony |
 | Homeland | Tier 2 Military Industrial Complex · Dalmatian reform |
 | Region Information Scroll | Tier 2 Military Industrial Complex · Reforms 2 · Dalmatian area of recruitment · Dependency only \| Tier 1 Colony not built |
 

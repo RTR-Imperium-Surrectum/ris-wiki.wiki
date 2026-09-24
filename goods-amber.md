@@ -15,14 +15,6 @@
 
 ## What it does
 
-<details>
-<summary>Where these answers come from, and what an unestablished effect means</summary>
-
-What a good **does** is read off the clauses the mod conditions on it — a requirement on a building level, on a numeric effect, or on a recruitment line, including the ones reached through the building file's own aliases. Negated clauses count: withholding something is an effect. Where nothing in the mod conditions on a good, the page says **no effect established** rather than describing what the word suggests.
-
-The mod calls this good `amber` internally; that is the word the conditions on this page are written against.
-
-</details>
 
 - **Lets you build** — 3 building levels: [Amber Collectors (Urban)](/Tarnholm/ris-wiki/wiki/buildings-amber_trader), [Amber Merchants' Exchange (Urban)](/Tarnholm/ris-wiki/wiki/buildings-amber_trader), [Amber Exports (Urban)](/Tarnholm/ris-wiki/wiki/buildings-amber_trader)
 - **Numeric effects where it is present** — trade income +1 to +2 (Jewellery Crafter (Industry)); trade income +3 to +4 (Artisan Jeweller (Industry)); trade income +4 to +5 (Jewellers Quarter (Industry)); trade income +5 to +7 (Jewellery Exports (Industry))

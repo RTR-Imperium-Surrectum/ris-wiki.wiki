@@ -9,26 +9,10 @@ has its own page: where it is, who its people are, who follows it, and what the 
 **51** of the 53 are on the map at the campaign start, carried between them by 1,923
 region tags across 1,312 regions. The other 2 — **Anatolian** and **Greek** — are declared but on no region: they are the umbrella entries the finer-grained beliefs sit under.
 
-<details>
-<summary>Where these answers come from, and the trap in reading the file</summary>
-
-descr_beliefs.txt declares all 53, but not at the same indent: twelve of them, the Anatolian set,
-are written one tab deeper than the rest. A pattern anchored on a single tab finds 41 — and
-every one of the twelve it misses is a people the map uses, so the loss would have fallen
-exactly where it matters. A block is recognised here by the `"religion icon"` line it carries
-instead, which gives 53, and a flat pattern over the file text finds 53 of those lines and
-53 `"name"` lines. All three numbers are printed on every run.
-
-Where a belief is comes from the `rel_<belief>_<tier>` tags in descr_regions.txt — **the digit
-is a 1-4 strength tier, not a percentage**. Who follows it is stated by two files that do not
-always agree, and both are shown.
-
-</details>
-
 ## What a belief does, and what it does not
 
 - **It is a number, not a key.** No building level and no recruitment line in the mod is
-  conditioned on a belief. All 272 building level blocks and all 29,797 `recruit` lines were
+  conditioned on a belief. All 274 building level blocks and all 29,841 `recruit` lines were
   checked against every `rel_<belief>_<tier>` token: **0** levels and **0** recruit lines
   came back. Nothing is unlocked by what a province believes.
 - **No belief creates unrest against another.** All 53 declare a heretic multiplier of
@@ -46,8 +30,7 @@ ones where it is held alongside a larger one. Together they are every province t
 **Factions** is not a count of provinces — it is how many factions have this as their state
 belief, so a faction with forty provinces counts once.
 
-A group has no name of its own in the mod: descr_beliefs.txt declares a token and no text file
-localises it. 21 of the 22 group tokens are also belief tokens and take that belief's own
+A group has no name of its own in the mod: there is only a token. 21 of the 22 group tokens are also belief tokens and take that belief's own
 declared name; the one that is not — `hellenic` — is printed as it stands, in lower case, rather than
 given a name this wiki made up.
 
@@ -216,6 +199,6 @@ given a name this wiki made up.
 
 ## Beliefs no faction defaults to
 
-**13** of the 53 are the default religion of no faction in descr_sm_factions.txt: <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/baltic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Baltic](/Tarnholm/ris-wiki/wiki/religions-baltic), <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/anatolian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Anatolian](/Tarnholm/ris-wiki/wiki/religions-anatolian), <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/mysian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Mysian](/Tarnholm/ris-wiki/wiki/religions-mysian), <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/lydian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Lydian](/Tarnholm/ris-wiki/wiki/religions-lydian), <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/pamphylian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Pamphylian](/Tarnholm/ris-wiki/wiki/religions-pamphylian), <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/phrygian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Phrygian](/Tarnholm/ris-wiki/wiki/religions-phrygian), <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/lycaonian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Lycaonian](/Tarnholm/ris-wiki/wiki/religions-lycaonian), <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/isaurian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Isaurian](/Tarnholm/ris-wiki/wiki/religions-isaurian), <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/cappadocian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Cappadocian](/Tarnholm/ris-wiki/wiki/religions-cappadocian), <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/greek.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Greek](/Tarnholm/ris-wiki/wiki/religions-greek), <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/indo_greek.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Indo-Greek](/Tarnholm/ris-wiki/wiki/religions-indo_greek), <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/cypriot_greek.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Cypriot Greek](/Tarnholm/ris-wiki/wiki/religions-cypriot_greek), <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/pamphylian_greek.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Pamphylian Greek](/Tarnholm/ris-wiki/wiki/religions-pamphylian_greek). 11 of those are still on the map, held by provinces rather than by a state.
+**13** of the 53 are the state belief of no faction: <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/baltic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Baltic](/Tarnholm/ris-wiki/wiki/religions-baltic), <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/anatolian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Anatolian](/Tarnholm/ris-wiki/wiki/religions-anatolian), <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/mysian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Mysian](/Tarnholm/ris-wiki/wiki/religions-mysian), <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/lydian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Lydian](/Tarnholm/ris-wiki/wiki/religions-lydian), <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/pamphylian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Pamphylian](/Tarnholm/ris-wiki/wiki/religions-pamphylian), <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/phrygian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Phrygian](/Tarnholm/ris-wiki/wiki/religions-phrygian), <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/lycaonian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Lycaonian](/Tarnholm/ris-wiki/wiki/religions-lycaonian), <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/isaurian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Isaurian](/Tarnholm/ris-wiki/wiki/religions-isaurian), <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/cappadocian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Cappadocian](/Tarnholm/ris-wiki/wiki/religions-cappadocian), <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/greek.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Greek](/Tarnholm/ris-wiki/wiki/religions-greek), <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/indo_greek.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Indo-Greek](/Tarnholm/ris-wiki/wiki/religions-indo_greek), <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/cypriot_greek.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Cypriot Greek](/Tarnholm/ris-wiki/wiki/religions-cypriot_greek), <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/pamphylian_greek.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Pamphylian Greek](/Tarnholm/ris-wiki/wiki/religions-pamphylian_greek). 11 of those are still on the map, held by provinces rather than by a state.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

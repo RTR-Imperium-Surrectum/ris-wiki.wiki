@@ -13,10 +13,10 @@ Pictures are the game's own building art. Where a culture ships none of its own,
 
 | | Level | Cost | Build time | Minimum settlement | Upgrades to |
 |:-:|---|---:|---:|---|---|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__hides_1.png" alt="" width="28"> | Tannery (Urban) | 800 | 2 | large town | Leatherworker (Urban) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__hides_2.png" alt="" width="28"> | Leatherworker (Urban) | 2,000 | 3 | city | Parchment Maker (Urban) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__hides_3.png" alt="" width="28"> | Parchment Maker (Urban) | 7,500 | 6 | large city | Parchment Exports (Urban) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__hides_supply.png" alt="" width="28"> | Parchment Exports (Urban) | 12,500 | 10 | huge city | — |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__hides_1.png" alt="" width="56"> | Tannery (Urban) | 800 | 2 | large town | Leatherworker (Urban) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__hides_2.png" alt="" width="56"> | Leatherworker (Urban) | 2,000 | 3 | city | Parchment Maker (Urban) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__hides_3.png" alt="" width="56"> | Parchment Maker (Urban) | 7,500 | 6 | large city | Parchment Exports (Urban) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__hides_supply.png" alt="" width="56"> | Parchment Exports (Urban) | 12,500 | 10 | huge city | — |
 
 Costs in denarii, build time in turns.
 
@@ -38,6 +38,22 @@ This is where hides lose their former life and gain new purpose.
 | Build time | 2 turns |
 | Minimum settlement | large town |
 | Upgrades to | Leatherworker (Urban) |
+
+**Requirements** — all of these must hold before this level can be built.
+
+- any faction
+- Local Market at Local Barter or above is built here
+- the region does not have the hidden resource `nobuild` (`nobuilding`)
+- the region has the livestock resource
+- no building tagged `urban_exploits` is built or queued here (`no_other_urban_exploits`)
+- Government Building
+
+<details>
+<summary>Show the condition as the game files write it</summary>
+
+- `factions { all, } and building_present_min_level market trader and nobuilding and resource livestock and no_other_urban_exploits and requires_gov`
+
+</details>
 
 **What it does**
 
@@ -69,6 +85,21 @@ Every suit of leather armour is a testament to craftsmanship and the notion that
 | Build time | 3 turns |
 | Minimum settlement | city |
 | Upgrades to | Parchment Maker (Urban) |
+
+**Requirements** — all of these must hold before this level can be built.
+
+- any faction
+- Local Market at Local Market or above is built here
+- the region does not have the hidden resource `nobuild` (`nobuilding`)
+- the region has the livestock resource
+- Government Building
+
+<details>
+<summary>Show the condition as the game files write it</summary>
+
+- `factions { all, } and building_present_min_level market market and nobuilding and resource livestock and requires_gov`
+
+</details>
 
 **What it does**
 
@@ -102,6 +133,22 @@ The process may be laborious, but the results endure far beyond leather sandals 
 | Minimum settlement | large city |
 | Upgrades to | Parchment Exports (Urban) |
 
+**Requirements** — all of these must hold before this level can be built.
+
+- your faction is one of 14 factions, listed in the condition below (`advanced_crafts_factions`)
+- Local Market at Forum or above is built here
+- the region does not have the hidden resource `nobuild` (`nobuilding`)
+- the region has the livestock resource
+- Small School (Civic) at Small School (Civic) or above is built here
+- Government Building
+
+<details>
+<summary>Show the condition as the game files write it</summary>
+
+- `advanced_crafts_factions and building_present_min_level market forum and nobuilding and resource livestock and building_present_min_level academic academy and requires_gov`
+
+</details>
+
 **What it does**
 
 - +18 taxable income
@@ -125,11 +172,46 @@ Scrolls crafted here hold the decrees of kings, the philosophies of sages, and s
 | Build time | 10 turns |
 | Minimum settlement | huge city |
 
+**Requirements** — all of these must hold before this level can be built.
+
+- your faction is one of 14 factions, listed in the condition below (`advanced_crafts_factions`)
+- Local Market at Large Forum or above is built here
+- the region does not have the hidden resource `nobuild` (`nobuilding`)
+- the region has the livestock resource
+- Small School (Civic) at Academy (Civic) or above is built here
+- Direct Rule or Homeland
+- anywhere in your empire does not have the hidden resource `hides_supply_built` (`not_hides_supply_built`)
+
+<details>
+<summary>Show the condition as the game files write it</summary>
+
+- `advanced_crafts_factions and building_present_min_level market great_forum and nobuilding and resource livestock and building_present_min_level academic scriptorium and direct_govs and not_hides_supply_built`
+
+</details>
+
 **What it does**
 
 - +20 taxable income
 - +3 trade income
 - +1 public order (law)
 - -1 public order (happiness) _(player only)_
+- (Faction) Law courts (tier 2-3) and Academies (tier 2-3) gain bonus law (local livestock does not give this bonus) (does not stack with papyrus bonus)
+
+
+<details>
+<summary>What the shorthands in those conditions stand for (6)</summary>
+
+These are the mod's own, quoted from the game files unchanged.
+
+| Shorthand | Stands for |
+|---|---|
+| `advanced_crafts_factions` | `factions { carthaginian, eastern, anatolian, egyptian, iranian, indian, greek, w_hellenistic, e_hellenistic, roman, ethiopian, arab, libyan, iberian, }` |
+| `direct_govs` | `building_present governmentC or building_present governmentD` |
+| `no_other_urban_exploits` | `no_building_tagged urban_exploits queued` |
+| `nobuilding` | `not hidden_resource nobuild` |
+| `not_hides_supply_built` | `not hidden_resource hides_supply_built factionwide` |
+| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD or not is_player` |
+
+</details>
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

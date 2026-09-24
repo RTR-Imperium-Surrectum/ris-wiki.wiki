@@ -15,14 +15,6 @@
 
 ## What it does
 
-<details>
-<summary>Where these answers come from, and what an unestablished effect means</summary>
-
-What a good **does** is read off the clauses the mod conditions on it — a requirement on a building level, on a numeric effect, or on a recruitment line, including the ones reached through the building file's own aliases. Negated clauses count: withholding something is an effect. Where nothing in the mod conditions on a good, the page says **no effect established** rather than describing what the word suggests.
-
-The mod calls this good `textiles` internally; that is the word the conditions on this page are written against.
-
-</details>
 
 **No effect established in the mod files.** Nothing in the mod requires it, excludes it, or keys a number off it. Nothing else that could read a resource — the campaign script, the mercenary pools, the rebel-faction blocks, the spawn scripts — names it either.
 

@@ -11,7 +11,7 @@
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 28% |
-| Attack | 10 | `███·······` 28% |
+| Attack | 10 | `███·······` 27% |
 | Charge bonus | 12 | `████······` 43% |
 | Defence | 34 | `██████····` 56% |
 | &nbsp;&nbsp;· armour | 3 | `██········` 22% |
@@ -20,8 +20,8 @@
 | Morale | 11 | `████······` 40% |
 | Discipline | normal | |
 | Training | untrained | |
-| Recruitment cost | 1,671 dn | `███·······` 32% |
-| Upkeep per turn | 612 dn | `█████·····` 48% |
+| Recruitment cost | 1,679 dn | `███·······` 31% |
+| Upkeep per turn | 615 dn | `█████·····` 47% |
 | Turns to recruit | 2 |  |
 
 ### Weapons
@@ -58,7 +58,7 @@
 | Charge distance | 30 |
 | Fire delay | 0 |
 | Food consumed (low / high) | 60 / 300 |
-| Mass per man | 0.84 |
+| Mass per man | 0.83 |
 | Formation: close / loose | 1 x 1.2 / 2 x 2.4 · 5 ranks · square |
 | Men per unit | 40 as the unit file states — the game multiplies this by your unit size |
 

@@ -11,17 +11,17 @@
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 28% |
-| Attack | 11 | `█████·····` 45% |
+| Attack | 11 | `████······` 44% |
 | Charge bonus | 14 | `██████····` 60% |
-| Defence | 32 | `█████·····` 50% |
+| Defence | 32 | `█████·····` 51% |
 | &nbsp;&nbsp;· armour | 3 | `██········` 22% |
 | &nbsp;&nbsp;· defence skill | 25 | `███████···` 74% |
 | &nbsp;&nbsp;· shield | 4 | `█████·····` 49% |
 | Morale | 12 | `██████····` 58% |
 | Discipline | normal | |
 | Training | untrained | |
-| Recruitment cost | 1,779 dn | `████······` 38% |
-| Upkeep per turn | 651 dn | `██████····` 57% |
+| Recruitment cost | 1,787 dn | `████······` 35% |
+| Upkeep per turn | 654 dn | `█████·····` 53% |
 | Turns to recruit | 3 |  |
 
 ### Weapons
@@ -88,11 +88,11 @@ Any faction holding one of the provinces below can field it.
 
 | Building | Also requires |
 |---|---|
-| Region Information Scroll | Tier 2 Military Industrial Complex · Liburnian area of recruitment · Any Government \| Tier 2 Colony not built |
-| Indirect Rule | Tier 2 Military Industrial Complex · Tier 1 Colony |
-| Direct Rule | Tier 2 Military Industrial Complex · Tier 1 Colony |
-| Homeland | Tier 2 Military Industrial Complex |
-| Region Information Scroll | Tier 2 Military Industrial Complex · Liburnian area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built |
+| Region Information Scroll | Garrison Building or Tier 1 Military Industrial Complex · Liburnian area of recruitment · Any Government \| Tier 2 Colony not built · Trade Port |
+| Indirect Rule | Garrison Building or Tier 1 Military Industrial Complex · Tier 1 Colony · Trade Port |
+| Direct Rule | Garrison Building or Tier 1 Military Industrial Complex · Tier 1 Colony · Trade Port |
+| Homeland | Garrison Building or Tier 1 Military Industrial Complex · Trade Port |
+| Region Information Scroll | Garrison Building or Tier 1 Military Industrial Complex · Liburnian area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built |
 
 </details>
 

@@ -11,7 +11,7 @@
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 28% |
-| Attack | 10 | `███·······` 28% |
+| Attack | 10 | `███·······` 27% |
 | Charge bonus | 10 | `████······` 36% |
 | Defence | 34 | `██████····` 56% |
 | &nbsp;&nbsp;· armour | 9 | `█████·····` 51% |
@@ -20,8 +20,8 @@
 | Morale | 11 | `████······` 40% |
 | Discipline | normal | |
 | Training | trained | |
-| Recruitment cost | 1,711 dn | `███·······` 34% |
-| Upkeep per turn | 626 dn | `█████·····` 51% |
+| Recruitment cost | 1,739 dn | `███·······` 33% |
+| Upkeep per turn | 636 dn | `█████·····` 50% |
 | Turns to recruit | 3 |  |
 
 ### Weapons
@@ -90,11 +90,11 @@ Any faction holding one of the provinces below can field it.
 
 | Building | Also requires |
 |---|---|
-| Region Information Scroll | Trade Port · Athenian area of recruitment · Any Government \| Tier 2 Colony not built |
-| Indirect Rule | Trade Port · Tier 1 Colony |
-| Direct Rule | Trade Port · Tier 1 Colony |
-| Homeland | Trade Port |
-| Region Information Scroll | Trade Port · Athenian area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built |
+| Region Information Scroll | Trade Port · Garrison Building or Tier 1 Military Industrial Complex · Athenian area of recruitment · Any Government \| Tier 2 Colony not built |
+| Indirect Rule | Trade Port · Garrison Building or Tier 1 Military Industrial Complex · Tier 1 Colony |
+| Direct Rule | Trade Port · Garrison Building or Tier 1 Military Industrial Complex · Tier 1 Colony |
+| Homeland | Trade Port · Garrison Building or Tier 1 Military Industrial Complex |
+| Region Information Scroll | Trade Port · Garrison Building or Tier 1 Military Industrial Complex · Athenian area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built |
 
 </details>
 

@@ -6,19 +6,12 @@ A homeland tag marks the region a faction comes from. **222** of them exist, one
 faction with a homeland, and between them they cover **555** of the
 1,312 regions on the map.
 
-<details>
-<summary>Where these answers come from, and what an unestablished effect means</summary>
-
-What each value **does** is read off the clauses the mod conditions on it — a requirement on a building level, on a recruitment line, or on a numeric effect, including the ones reached through the building file's own aliases. Negated clauses count: blocking something is an effect. Where nothing in the mod conditions on a value, the entry says **no effect established** rather than describing what the word suggests.
-
-</details>
-
 **They all do the same thing, and the effect is not per-tag.** Each one exists so the mod can
 write a paired condition — `requires factions { massalia, } and hidden_resource
 homeland_massaliote` — and all 222 of those pairs are or-ed together into one
 `homeland` condition. That condition is what has consequences:
 
-- **It is required by [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd).** A faction can only install that government in its own homeland, and that level carries 2,925 recruit lines of its own.
+- **It is required by [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd).** A faction can only install that government in its own homeland, and that level carries 2,926 recruit lines of its own.
 - **It blocks 7 other levels**: [Abandon Settlement](/Tarnholm/ris-wiki/wiki/buildings-liberation), [Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc), [Small Colony](/Tarnholm/ris-wiki/wiki/buildings-colony), [Large Colony](/Tarnholm/ris-wiki/wiki/buildings-colony), [Local Mint (Civic)](/Tarnholm/ris-wiki/wiki/buildings-autonomous_mint). Your own homeland cannot be given a lesser government, made a colony, or given a local mint.
 - The tag only counts **for the faction it belongs to**. Anyone else holding the region gets nothing from it — the condition tests the owner as well as the tag.
 

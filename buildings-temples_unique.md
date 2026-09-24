@@ -2,9 +2,9 @@
 
 [← all buildings](/Tarnholm/ris-wiki/wiki/buildings) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-16 levels, each replacing the one before it — you upgrade in place rather than building alongside.
+17 levels, each replacing the one before it — you upgrade in place rather than building alongside.
 
-**Acropolis of Athens → Capitoline Temple of Jupiter Optimus Maximus → Stonehenge → The Carnac Stones → The Oracle of Delphi → The Oracle of Dodona → Sanctuary of Asklepios → Karahunj → The Temple of Anahita at Ecbatana → Kogaionon → Persepolis → Paradise of Daphne → Pillars of Herakles → The Second Temple of Yahweh at Jerusalem → The Tophet of Carthage → The Oracle of Amon at Siwa**
+**Acropolis of Athens → Capitoline Temple of Jupiter Optimus Maximus → Stonehenge → The Carnac Stones → The Oracle of Delphi → The Oracle of Dodona → Sanctuary of Asklepios → Karahunj → The Temple of Anahita at Ecbatana → Kogaionon → Persepolis → Paradise of Daphne → Pillars of Herakles → The Second Temple of Yahweh at Jerusalem → The Tophet of Carthage → The Oracle of Amon at Siwa → Temple of Herakles-Melqart at Gades**
 
 Pictures are the game's own building art. Where a culture ships none of its own, the game falls back to another culture's, and that is what is shown here.
 
@@ -13,22 +13,23 @@ Pictures are the game's own building art. Where a culture ships none of its own,
 
 | | Level | Cost | Build time | Minimum settlement | Upgrades to |
 |:-:|---|---:|---:|---|---|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/greek__temple_unique_sp1.png" alt="" width="28"> | [Acropolis of Athens](#acropolis-of-athens) | 12,000 | 2 | large town | Capitoline Temple of Jupiter Optimus Maximus, Stonehenge, The Carnac Stones, The Oracle of Delphi, The Oracle of Dodona, Sanctuary of Asklepios |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__temple_unique_sp2.png" alt="" width="28"> | [Capitoline Temple of Jupiter Optimus Maximus](#capitoline-temple-of-jupiter-optimus-maximus) | 10,000 | 2 | large town | — |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__awesome_temple.png" alt="" width="28"> | [Stonehenge](#stonehenge) | 800 | 2 | large town | — |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__temple.png" alt="" width="28"> | [The Carnac Stones](#the-carnac-stones) | 800 | 2 | large town | — |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__shrine.png" alt="" width="28"> | [The Oracle of Delphi](#the-oracle-of-delphi) | 11,000 | 2 | large town | — |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__shrine.png" alt="" width="28"> | [The Oracle of Dodona](#the-oracle-of-dodona) | 8,000 | 2 | large town | — |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__temple.png" alt="" width="28"> | [Sanctuary of Asklepios](#sanctuary-of-asklepios) | 200 | 2 | large town | — |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__temple.png" alt="" width="28"> | [Karahunj](#karahunj) | 3,000 | 2 | large town | — |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__temple.png" alt="" width="28"> | [The Temple of Anahita at Ecbatana](#the-temple-of-anahita-at-ecbatana) | 6,000 | 2 | large town | — |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__shrine.png" alt="" width="28"> | [Kogaionon](#kogaionon) | 7,500 | 2 | large town | — |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__temple.png" alt="" width="28"> | [Persepolis](#persepolis) | 9,000 | 2 | large town | — |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__awesome_temple.png" alt="" width="28"> | [Paradise of Daphne](#paradise-of-daphne) | 800 | 2 | large town | — |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__shrine.png" alt="" width="28"> | [Pillars of Herakles](#pillars-of-herakles) | 800 | 2 | large town | — |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__awesome_temple.png" alt="" width="28"> | [The Second Temple of Yahweh at Jerusalem](#the-second-temple-of-yahweh-at-jerusalem) | 9,000 | 2 | large town | — |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/carthaginian__temple_unique_sp15.png" alt="" width="28"> | [The Tophet of Carthage](#the-tophet-of-carthage) | 10,000 | 2 | large town | — |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__shrine.png" alt="" width="28"> | [The Oracle of Amon at Siwa](#the-oracle-of-amon-at-siwa) | 800 | 2 | large town | — |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/greek__temple_unique_sp1.png" alt="" width="56"> | [Acropolis of Athens](#acropolis-of-athens) | 12,000 | 2 | large town | Capitoline Temple of Jupiter Optimus Maximus, Stonehenge, The Carnac Stones, The Oracle of Delphi, The Oracle of Dodona, Sanctuary of Asklepios |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__temple_unique_sp2.png" alt="" width="56"> | [Capitoline Temple of Jupiter Optimus Maximus](#capitoline-temple-of-jupiter-optimus-maximus) | 10,000 | 2 | large town | — |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__awesome_temple.png" alt="" width="56"> | [Stonehenge](#stonehenge) | 800 | 2 | large town | — |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__temple.png" alt="" width="56"> | [The Carnac Stones](#the-carnac-stones) | 800 | 2 | large town | — |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__shrine.png" alt="" width="56"> | [The Oracle of Delphi](#the-oracle-of-delphi) | 11,000 | 2 | large town | — |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__shrine.png" alt="" width="56"> | [The Oracle of Dodona](#the-oracle-of-dodona) | 8,000 | 2 | large town | — |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__temple.png" alt="" width="56"> | [Sanctuary of Asklepios](#sanctuary-of-asklepios) | 200 | 2 | large town | — |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__temple.png" alt="" width="56"> | [Karahunj](#karahunj) | 3,000 | 2 | large town | — |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__temple.png" alt="" width="56"> | [The Temple of Anahita at Ecbatana](#the-temple-of-anahita-at-ecbatana) | 6,000 | 2 | large town | — |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__shrine.png" alt="" width="56"> | [Kogaionon](#kogaionon) | 7,500 | 2 | large town | — |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__temple.png" alt="" width="56"> | [Persepolis](#persepolis) | 9,000 | 2 | large town | — |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__awesome_temple.png" alt="" width="56"> | [Paradise of Daphne](#paradise-of-daphne) | 800 | 2 | large town | — |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__shrine.png" alt="" width="56"> | [Pillars of Herakles](#pillars-of-herakles) | 800 | 2 | large town | — |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__awesome_temple.png" alt="" width="56"> | [The Second Temple of Yahweh at Jerusalem](#the-second-temple-of-yahweh-at-jerusalem) | 9,000 | 2 | large town | — |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/carthaginian__temple_unique_sp15.png" alt="" width="56"> | [The Tophet of Carthage](#the-tophet-of-carthage) | 13,000 | 2 | large town | — |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__shrine.png" alt="" width="56"> | [The Oracle of Amon at Siwa](#the-oracle-of-amon-at-siwa) | 800 | 2 | large town | — |
+|  | Temple of Herakles-Melqart at Gades | 11,000 | 9 | city | — |
 
 Costs in denarii, build time in turns.
 
@@ -48,6 +49,20 @@ The city of Athens was without doubt the most important cultural centre of the C
 | Build time | 2 turns |
 | Minimum settlement | large town |
 | Upgrades to | Capitoline Temple of Jupiter Optimus Maximus, Stonehenge, The Carnac Stones, The Oracle of Delphi, The Oracle of Dodona, Sanctuary of Asklepios |
+
+**Requirements** — all of these must hold before this level can be built.
+
+- your faction is one of 22 factions, listed in the condition below
+- the region has the hidden resource `unbuildable`
+- the region does not have the hidden resource `nobuild` (`nobuilding`)
+- Government Building
+
+<details>
+<summary>Show the condition as the game files write it</summary>
+
+- `factions { barbarian, germanic, dacian, celtiberian, brittonic, thracian, illyrian, scythian, carthaginian, iberian, libyan, eastern, anatolian, iranian, arab, ethiopian, indian, libyan, greek, w_hellenistic, e_hellenistic, roman, } and hidden_resource unbuildable and nobuilding and requires_gov`
+
+</details>
 
 **What it does**
 
@@ -79,6 +94,20 @@ Temple of Jupiter Optimus Maximus was the great temple on the Capitoline Hill in
 | Cost | 10,000 denarii |
 | Build time | 2 turns |
 | Minimum settlement | large town |
+
+**Requirements** — all of these must hold before this level can be built.
+
+- your faction is one of 22 factions, listed in the condition below
+- the region has the hidden resource `unbuildable`
+- the region does not have the hidden resource `nobuild` (`nobuilding`)
+- Government Building
+
+<details>
+<summary>Show the condition as the game files write it</summary>
+
+- `factions { barbarian, germanic, dacian, celtiberian, brittonic, thracian, illyrian, scythian, carthaginian, iberian, libyan, eastern, anatolian, iranian, arab, ethiopian, indian, libyan, greek, w_hellenistic, e_hellenistic, roman, } and hidden_resource unbuildable and nobuilding and requires_gov`
+
+</details>
 
 **What it does**
 
@@ -116,6 +145,20 @@ Although the British know very little about Stonehenge, it is the pride of Brito
 | Build time | 2 turns |
 | Minimum settlement | large town |
 
+**Requirements** — all of these must hold before this level can be built.
+
+- your faction is one of 22 factions, listed in the condition below
+- the region has the hidden resource `unbuildable`
+- the region does not have the hidden resource `nobuild` (`nobuilding`)
+- Government Building
+
+<details>
+<summary>Show the condition as the game files write it</summary>
+
+- `factions { barbarian, germanic, dacian, celtiberian, brittonic, thracian, illyrian, scythian, carthaginian, iberian, libyan, eastern, anatolian, iranian, arab, ethiopian, indian, libyan, greek, w_hellenistic, e_hellenistic, roman, } and hidden_resource unbuildable and nobuilding and requires_gov`
+
+</details>
+
 _No effects are declared for this level._
 
 ## The Carnac Stones
@@ -136,6 +179,20 @@ Some megaliths, dolmen (stone passages) and tumuli (dolmen covered by large moun
 | Build time | 2 turns |
 | Minimum settlement | large town |
 
+**Requirements** — all of these must hold before this level can be built.
+
+- your faction is one of 22 factions, listed in the condition below
+- the region has the hidden resource `unbuildable`
+- the region does not have the hidden resource `nobuild` (`nobuilding`)
+- Government Building
+
+<details>
+<summary>Show the condition as the game files write it</summary>
+
+- `factions { barbarian, germanic, dacian, celtiberian, brittonic, thracian, illyrian, scythian, carthaginian, iberian, libyan, eastern, anatolian, iranian, arab, ethiopian, indian, libyan, greek, w_hellenistic, e_hellenistic, roman, } and hidden_resource unbuildable and nobuilding and requires_gov`
+
+</details>
+
 _No effects are declared for this level._
 
 ## The Oracle of Delphi
@@ -151,6 +208,20 @@ Delphi was the site of the Delphic oracle, whose priestess was known as the Pyth
 | Cost | 11,000 denarii |
 | Build time | 2 turns |
 | Minimum settlement | large town |
+
+**Requirements** — all of these must hold before this level can be built.
+
+- your faction is one of 22 factions, listed in the condition below
+- the region has the hidden resource `unbuildable`
+- the region does not have the hidden resource `nobuild` (`nobuilding`)
+- Government Building
+
+<details>
+<summary>Show the condition as the game files write it</summary>
+
+- `factions { barbarian, germanic, dacian, celtiberian, brittonic, thracian, illyrian, scythian, carthaginian, iberian, libyan, eastern, anatolian, iranian, arab, ethiopian, indian, libyan, greek, w_hellenistic, e_hellenistic, roman, } and hidden_resource unbuildable and nobuilding and requires_gov`
+
+</details>
 
 **What it does**
 
@@ -182,6 +253,20 @@ Dodona in Epirus, was a prehistoric oracle devoted to the Greek god Zeus and to 
 | Cost | 8,000 denarii |
 | Build time | 2 turns |
 | Minimum settlement | large town |
+
+**Requirements** — all of these must hold before this level can be built.
+
+- your faction is one of 22 factions, listed in the condition below
+- the region has the hidden resource `unbuildable`
+- the region does not have the hidden resource `nobuild` (`nobuilding`)
+- Government Building
+
+<details>
+<summary>Show the condition as the game files write it</summary>
+
+- `factions { barbarian, germanic, dacian, celtiberian, brittonic, thracian, illyrian, scythian, carthaginian, iberian, libyan, eastern, anatolian, iranian, arab, ethiopian, indian, libyan, greek, w_hellenistic, e_hellenistic, roman, } and hidden_resource unbuildable and nobuilding and requires_gov`
+
+</details>
 
 **What it does**
 
@@ -220,6 +305,20 @@ Therapy was based on the belief that, since sickness had a psychosomatic origin,
 | Build time | 2 turns |
 | Minimum settlement | large town |
 
+**Requirements** — all of these must hold before this level can be built.
+
+- your faction is one of 22 factions, listed in the condition below
+- the region has the hidden resource `unbuildable`
+- the region does not have the hidden resource `nobuild` (`nobuilding`)
+- Government Building
+
+<details>
+<summary>Show the condition as the game files write it</summary>
+
+- `factions { barbarian, germanic, dacian, celtiberian, brittonic, thracian, illyrian, scythian, carthaginian, iberian, libyan, eastern, anatolian, iranian, arab, ethiopian, indian, libyan, greek, w_hellenistic, e_hellenistic, roman, } and hidden_resource unbuildable and nobuilding and requires_gov`
+
+</details>
+
 _No effects are declared for this level._
 
 ## Karahunj
@@ -237,6 +336,20 @@ The standing stones of Karahunj (also called Zorats Karer, the most likely trans
 | Cost | 3,000 denarii |
 | Build time | 2 turns |
 | Minimum settlement | large town |
+
+**Requirements** — all of these must hold before this level can be built.
+
+- your faction is one of 22 factions, listed in the condition below
+- the region has the hidden resource `unbuildable`
+- the region does not have the hidden resource `nobuild` (`nobuilding`)
+- Government Building
+
+<details>
+<summary>Show the condition as the game files write it</summary>
+
+- `factions { barbarian, germanic, dacian, celtiberian, brittonic, thracian, illyrian, scythian, carthaginian, iberian, libyan, eastern, anatolian, iranian, arab, ethiopian, indian, libyan, greek, w_hellenistic, e_hellenistic, roman, } and hidden_resource unbuildable and nobuilding and requires_gov`
+
+</details>
 
 **What it does**
 
@@ -270,6 +383,20 @@ Anahita was an ancient Iranian cosmological figure venerated as the female guard
 | Build time | 2 turns |
 | Minimum settlement | large town |
 
+**Requirements** — all of these must hold before this level can be built.
+
+- your faction is one of 22 factions, listed in the condition below
+- the region has the hidden resource `unbuildable`
+- the region does not have the hidden resource `nobuild` (`nobuilding`)
+- Government Building
+
+<details>
+<summary>Show the condition as the game files write it</summary>
+
+- `factions { barbarian, germanic, dacian, celtiberian, brittonic, thracian, illyrian, scythian, carthaginian, iberian, libyan, eastern, anatolian, iranian, arab, ethiopian, indian, libyan, greek, w_hellenistic, e_hellenistic, roman, } and hidden_resource unbuildable and nobuilding and requires_gov`
+
+</details>
+
 **What it does**
 
 - +1 population health
@@ -302,6 +429,20 @@ The mythical "secret place" of the Gods and of the High Priesthood, the sancto s
 | Cost | 7,500 denarii |
 | Build time | 2 turns |
 | Minimum settlement | large town |
+
+**Requirements** — all of these must hold before this level can be built.
+
+- your faction is one of 22 factions, listed in the condition below
+- the region has the hidden resource `unbuildable`
+- the region does not have the hidden resource `nobuild` (`nobuilding`)
+- Government Building
+
+<details>
+<summary>Show the condition as the game files write it</summary>
+
+- `factions { barbarian, germanic, dacian, celtiberian, brittonic, thracian, illyrian, scythian, carthaginian, iberian, libyan, eastern, anatolian, iranian, arab, ethiopian, indian, libyan, greek, w_hellenistic, e_hellenistic, roman, } and hidden_resource unbuildable and nobuilding and requires_gov`
+
+</details>
 
 **What it does**
 
@@ -343,6 +484,20 @@ The city gradually declined over time, but the ruins remained as witness to its 
 | Build time | 2 turns |
 | Minimum settlement | large town |
 
+**Requirements** — all of these must hold before this level can be built.
+
+- your faction is one of 22 factions, listed in the condition below
+- the region has the hidden resource `unbuildable`
+- the region does not have the hidden resource `nobuild` (`nobuilding`)
+- Government Building
+
+<details>
+<summary>Show the condition as the game files write it</summary>
+
+- `factions { barbarian, germanic, dacian, celtiberian, brittonic, thracian, illyrian, scythian, carthaginian, iberian, libyan, eastern, anatolian, iranian, arab, ethiopian, indian, libyan, greek, w_hellenistic, e_hellenistic, roman, } and hidden_resource unbuildable and nobuilding and requires_gov`
+
+</details>
+
 **What it does**
 
 - +2 public order (law)
@@ -374,6 +529,20 @@ Over 6 kilometres west and beyond the suburb, Heraclea, lay the paradise of Daph
 | Cost | 800 denarii |
 | Build time | 2 turns |
 | Minimum settlement | large town |
+
+**Requirements** — all of these must hold before this level can be built.
+
+- your faction is one of 22 factions, listed in the condition below
+- the region has the hidden resource `unbuildable`
+- the region does not have the hidden resource `nobuild` (`nobuilding`)
+- Government Building
+
+<details>
+<summary>Show the condition as the game files write it</summary>
+
+- `factions { barbarian, germanic, dacian, celtiberian, brittonic, thracian, illyrian, scythian, carthaginian, iberian, libyan, eastern, anatolian, iranian, arab, ethiopian, indian, libyan, greek, w_hellenistic, e_hellenistic, roman, } and hidden_resource unbuildable and nobuilding and requires_gov`
+
+</details>
 
 **What it does**
 
@@ -412,7 +581,24 @@ This building complex can be improved as the settlement grows in size and import
 | Build time | 2 turns |
 | Minimum settlement | large town |
 
-_No effects are declared for this level._
+**Requirements** — all of these must hold before this level can be built.
+
+- your faction is one of 22 factions, listed in the condition below
+- the region has the hidden resource `unbuildable`
+- the region does not have the hidden resource `nobuild` (`nobuilding`)
+- Government Building
+
+<details>
+<summary>Show the condition as the game files write it</summary>
+
+- `factions { barbarian, germanic, dacian, celtiberian, brittonic, thracian, illyrian, scythian, carthaginian, iberian, libyan, eastern, anatolian, iranian, arab, ethiopian, indian, libyan, greek, w_hellenistic, e_hellenistic, roman, } and hidden_resource unbuildable and nobuilding and requires_gov`
+
+</details>
+
+**What it does**
+
+- +1 public order (law)
+- +1 trade income
 
 ## The Second Temple of Yahweh at Jerusalem
 
@@ -427,6 +613,20 @@ The Second Temple was the reconstructed Solomon's Temple in Jerusalem, and it wa
 | Cost | 9,000 denarii |
 | Build time | 2 turns |
 | Minimum settlement | large town |
+
+**Requirements** — all of these must hold before this level can be built.
+
+- your faction is one of 22 factions, listed in the condition below
+- the region has the hidden resource `unbuildable`
+- the region does not have the hidden resource `nobuild` (`nobuilding`)
+- Government Building
+
+<details>
+<summary>Show the condition as the game files write it</summary>
+
+- `factions { barbarian, germanic, dacian, celtiberian, brittonic, thracian, illyrian, scythian, carthaginian, iberian, libyan, eastern, anatolian, iranian, arab, ethiopian, indian, libyan, greek, w_hellenistic, e_hellenistic, roman, } and hidden_resource unbuildable and nobuilding and requires_gov`
+
+</details>
 
 **What it does**
 
@@ -458,9 +658,23 @@ Punic children who died young possessed a special status. They were incinerated 
 
 | | |
 |---|---|
-| Cost | 10,000 denarii |
+| Cost | 13,000 denarii |
 | Build time | 2 turns |
 | Minimum settlement | large town |
+
+**Requirements** — all of these must hold before this level can be built.
+
+- your faction is one of 22 factions, listed in the condition below
+- the region has the hidden resource `unbuildable`
+- the region does not have the hidden resource `nobuild` (`nobuilding`)
+- Government Building
+
+<details>
+<summary>Show the condition as the game files write it</summary>
+
+- `factions { barbarian, germanic, dacian, celtiberian, brittonic, thracian, illyrian, scythian, carthaginian, iberian, libyan, eastern, anatolian, iranian, arab, ethiopian, indian, libyan, greek, w_hellenistic, e_hellenistic, roman, } and hidden_resource unbuildable and nobuilding and requires_gov`
+
+</details>
 
 **What it does**
 
@@ -469,15 +683,15 @@ Punic children who died young possessed a special status. They were incinerated 
 <details>
 <summary>Show 3 effects that apply only in the circumstances shown</summary>
 
-- +6 public order (happiness) — only when `faction_religion_phoenician`
-- +2 public order (happiness) — only when `not faction_religion_phoenician`
+- +8 public order (happiness) — only when `faction_religion_phoenician`
+- +3 public order (happiness) — only when `not faction_religion_phoenician`
 - +10 taxable income — only when `faction_religion_phoenician`
 
 </details>
 
 **Religious belief** — spreads 1 belief, by how much depending on what the region already believes.
 
-- Phoenician +6
+- Phoenician +10
 
 ## The Oracle of Amon at Siwa
 
@@ -495,23 +709,87 @@ This building complex can be improved as the settlement grows in size and import
 | Build time | 2 turns |
 | Minimum settlement | large town |
 
+**Requirements** — all of these must hold before this level can be built.
+
+- your faction is one of 22 factions, listed in the condition below
+- the region has the hidden resource `unbuildable`
+- the region does not have the hidden resource `nobuild` (`nobuilding`)
+- Government Building
+
+<details>
+<summary>Show the condition as the game files write it</summary>
+
+- `factions { barbarian, germanic, dacian, celtiberian, brittonic, thracian, illyrian, scythian, carthaginian, iberian, libyan, eastern, anatolian, iranian, arab, ethiopian, indian, libyan, greek, w_hellenistic, e_hellenistic, roman, } and hidden_resource unbuildable and nobuilding and requires_gov`
+
+</details>
+
 _No effects are declared for this level._
+
+## Temple of Herakles-Melqart at Gades
+
+**The great temple at the end of the world, honored by all.**
+
+Here in the far west, on the southern end of the island of the city of Agadir, stands a great sanctuary to Melqart. Melqart was the patron deity of Tyre, mother city to both Gades and Carthage. He represents the annual cycle of death and rebirth and as such was often honored in Phoenician colonies. As he is the protector of both the living and the dead he holds both the flower of life and the axe of death.
+
+The Greeks and Romans insist on calling Lord Melqart ‘Herakles’ or ‘Tyrian Hercules’, and calling this place the Heracleum they are mistaken but as long as they pay tribute to our wealthy temple they are free to visit. At the entrance to the complex stand 2 mighty pillars thought by Greeks and Romans to be the original pillars of Herakles left here after his 10th labour, though others dispute this. We Phoenicians know however that the temple of Melqart at Tyre too boasts 2 such beautiful pillars and thus there is likely no connection to the adventures of their hero.
+
+| | |
+|---|---|
+| Cost | 11,000 denarii |
+| Build time | 9 turns |
+| Minimum settlement | city |
+
+**Requirements** — all of these must hold before this level can be built.
+
+- your faction is one of 22 factions, listed in the condition below
+- the region has the hidden resource `unbuildable`
+- the region does not have the hidden resource `nobuild` (`nobuilding`)
+- Government Building
+
+<details>
+<summary>Show the condition as the game files write it</summary>
+
+- `factions { barbarian, germanic, dacian, celtiberian, brittonic, thracian, illyrian, scythian, carthaginian, iberian, libyan, eastern, anatolian, iranian, arab, ethiopian, indian, libyan, greek, w_hellenistic, e_hellenistic, roman, } and hidden_resource unbuildable and nobuilding and requires_gov`
+
+</details>
+
+**What it does**
+
+<details>
+<summary>Show 7 effects that apply only in the circumstances shown</summary>
+
+- +6 public order (happiness) — only when `faction_religion_phoenician and not building_present_min_level core_building proconsuls_palace`
+- +8 public order (happiness) — only when `faction_religion_phoenician and building_present_min_level core_building proconsuls_palace`
+- +5 public order (happiness) — only when `faction_religion_group_hellenic or faction_religion_italic or faction_religion_iberian`
+- +3 public order (happiness) — only when `not faction_religion_phoenician`
+- +1 public order (law) — only when `faction_religion_phoenician or faction_religion_group_hellenic or faction_religion_italic or faction_religion_iberian`
+- +4 taxable income — only when `faction_religion_phoenician`
+- can stage games — only when `faction_religion_phoenician`
+
+</details>
+
+**Religious belief** — spreads 1 belief, by how much depending on what the region already believes.
+
+- Phoenician +3 to +5
 
 
 <details>
-<summary>What the shorthands in those conditions stand for (7)</summary>
+<summary>What the shorthands in those conditions stand for (10)</summary>
 
 These are the mod's own, quoted from the game files unchanged.
 
 | Shorthand | Stands for |
 |---|---|
 | `faction_religion_armenian` | `factions { armenia, armenia_minor, sophene, commagene, }` |
-| `faction_religion_group_hellenic` | any one of 1 alternatives — too long to quote here |
+| `faction_religion_group_hellenic` | `factions { pontus, boeotia, thessaly, megalopolis, bosporan, acarnania, achaea, acragas, argos, byzantium, chersonesus, gortyn, heraclea_pontica, issa, knossos, kydonia, lyttos, messene, rhodes, sparta, syracuse, taras, epirus, bactria, athens, chios, cius, cyzicus, emporion, histria, massalia, miletus, olbia, pentapolis, priene, sinope, trapezus, antigonid, cyrene, lysiad, pergamon, ptolemaic, ptolemaic_rebels, seleucid, seleucid_rebels, seleucid_rebels2, aetolia, elis, }` |
 | `faction_religion_group_thracian` | `factions { bithynia, paeonia, asti, dentheletae, getae, cabyle, maedi, odrysians, bessi, costoboci, buri, crobyzi, tyragetae, triballi, }` |
+| `faction_religion_iberian` | `factions { edeta, basti, ilici, ilergetes, lacetani, oretani, asta, carmo, arse, }` |
 | `faction_religion_iranian` | `factions { atropatene, parni, osrhoene, persis, }` |
 | `faction_religion_italic` | `factions { roman, volsinii, picentes, sarsinates, capua, samnites, lucanians, messapians, bruttians, italics, mamertines, sardinians, romans_julii, roman_rebels_1, roman_rebels_2, roman_senate, }` |
 | `faction_religion_judaean` | `factions { hasmonean, }` |
 | `faction_religion_phoenician` | `factions { carthage, arados, tyre, gades, sidon, }` |
+| `nobuilding` | `not hidden_resource nobuild` |
+| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD or not is_player` |
 
 </details>
 

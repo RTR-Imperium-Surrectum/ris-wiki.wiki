@@ -13,9 +13,9 @@ Pictures are the game's own building art. Where a culture ships none of its own,
 
 | | Level | Cost | Build time | Minimum settlement | Upgrades to |
 |:-:|---|---:|---:|---|---|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__farms_1.png" alt="" width="28"> | Date Palm Plantation (Rural) | 800 | 3 | town | Palm Wine Maker (Rural) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__farms_2.png" alt="" width="28"> | Palm Wine Maker (Rural) | 2,200 | 4 | large town | Date & Palm Wine Market (Rural) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__farms_3.png" alt="" width="28"> | Date & Palm Wine Market (Rural) | 3,600 | 6 | city | — |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__farms_1.png" alt="" width="56"> | Date Palm Plantation (Rural) | 800 | 3 | town | Palm Wine Maker (Rural) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__farms_2.png" alt="" width="56"> | Palm Wine Maker (Rural) | 2,200 | 4 | large town | Date & Palm Wine Market (Rural) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__farms_3.png" alt="" width="56"> | Date & Palm Wine Market (Rural) | 3,600 | 6 | city | — |
 
 Costs in denarii, build time in turns.
 
@@ -42,6 +42,21 @@ Though modest in size, it keeps both bellies and markets content, ensuring there
 | Minimum settlement | town |
 | Upgrades to | Palm Wine Maker (Rural) |
 
+**Requirements** — all of these must hold before this level can be built.
+
+- any faction
+- the region does not have the hidden resource `nobuild` (`nobuilding`)
+- the region has the dates resource
+- no building tagged `rural_exploits` is built or queued here (`no_other_rural_exploits`)
+- Government Building
+
+<details>
+<summary>Show the condition as the game files write it</summary>
+
+- `factions { all, } and nobuilding and resource dates and no_other_rural_exploits and requires_gov`
+
+</details>
+
 **What it does**
 
 - +1 population growth
@@ -65,16 +80,31 @@ With alcohol now in the offering, expect more caravans to stop by and perhaps li
 | Minimum settlement | large town |
 | Upgrades to | Date & Palm Wine Market (Rural) |
 
+**Requirements** — all of these must hold before this level can be built.
+
+- any faction
+- the region does not have the hidden resource `nobuild` (`nobuilding`)
+- the region has the dates resource
+- Government Building
+
+<details>
+<summary>Show the condition as the game files write it</summary>
+
+- `factions { all, } and nobuilding and resource dates and requires_gov`
+
+</details>
+
 **What it does**
 
 - +1 public order (happiness)
 - +1 trade income
 
 <details>
-<summary>Show 2 effects that apply only in the circumstances shown</summary>
+<summary>Show 3 effects that apply only in the circumstances shown</summary>
 
 - +1 population growth — only when `not hidden_resource irrigation_oasis`
 - +2 population growth — only when `hidden_resource irrigation_oasis`
+- Additional growth bonus 0.5% due to this being an oasis region — only when `hidden_resource irrigation_oasis`
 
 </details>
 
@@ -100,16 +130,45 @@ The workers toil, the palms sway, and the wealth flows in. Just don’t let the 
 | Build time | 6 turns |
 | Minimum settlement | city |
 
+**Requirements** — all of these must hold before this level can be built.
+
+- any faction
+- the region does not have the hidden resource `nobuild` (`nobuilding`)
+- the region has the dates resource
+- Government Building
+
+<details>
+<summary>Show the condition as the game files write it</summary>
+
+- `factions { all, } and nobuilding and resource dates and requires_gov`
+
+</details>
+
 **What it does**
 
 - +1 public order (happiness)
 - +2 trade income
 
 <details>
-<summary>Show 2 effects that apply only in the circumstances shown</summary>
+<summary>Show 3 effects that apply only in the circumstances shown</summary>
 
 - +1 population growth — only when `not hidden_resource irrigation_oasis`
 - +2 population growth — only when `hidden_resource irrigation_oasis`
+- Additional growth bonus 0.5% due to this being an oasis region — only when `hidden_resource irrigation_oasis`
+
+</details>
+
+
+<details>
+<summary>What the shorthands in those conditions stand for (3)</summary>
+
+These are the mod's own, quoted from the game files unchanged.
+
+| Shorthand | Stands for |
+|---|---|
+| `no_other_rural_exploits` | `no_building_tagged rural_exploits queued` |
+| `nobuilding` | `not hidden_resource nobuild` |
+| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD or not is_player` |
 
 </details>
 

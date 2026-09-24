@@ -13,15 +13,15 @@
 | Men per unit | 40 | `███·······` 28% |
 | Attack | 9 | `█·········` 14% |
 | Charge bonus | 1 | `█·········` 4% |
-| Defence | 18 | `██········` 15% |
+| Defence | 17 | `█·········` 13% |
 | &nbsp;&nbsp;· armour | 1 | `█·········` 0% |
-| &nbsp;&nbsp;· defence skill | 17 | `████······` 35% |
+| &nbsp;&nbsp;· defence skill | 16 | `███·······` 28% |
 | &nbsp;&nbsp;· shield | 0 | `█·········` 0% |
 | Morale | 4 | `█·········` 0% |
 | Discipline | low | |
 | Training | untrained | |
-| Recruitment cost | 634 dn | `█·········` 0% |
-| Upkeep per turn | 232 dn | `█·········` 6% |
+| Recruitment cost | 633 dn | `█·········` 0% |
+| Upkeep per turn | 232 dn | `█·········` 7% |
 | Turns to recruit | 2 |  |
 
 ### Weapons
@@ -42,9 +42,9 @@
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 18 | — |
+| Total | 17 | — |
 | Armour | 1 | — |
-| Defence skill | 17 | — |
+| Defence skill | 16 | — |
 | Shield | 0 | — |
 | Material | flesh | — |
 
@@ -88,9 +88,9 @@ Any faction holding one of the provinces below can field it.
 
 | Building | Also requires |
 |---|---|
-| Indirect Rule | Garrison Building or Tier 1 Military Industrial Complex · Tier 1 Colony · Camillan area of recruitment · not Marian reforms · not Polybian reforms |
-| Direct Rule | Garrison Building or Tier 1 Military Industrial Complex · Tier 1 Colony · Camillan area of recruitment · not Marian reforms · not Polybian reforms |
-| Homeland | Garrison Building or Tier 1 Military Industrial Complex · Camillan area of recruitment · not Marian reforms · not Polybian reforms |
+| Indirect Rule | Garrison Building or Tier 1 Military Industrial Complex · Tier 1 Colony · not Marian reforms · not Polybian reforms |
+| Direct Rule | Garrison Building or Tier 1 Military Industrial Complex · Tier 1 Colony · not Marian reforms · not Polybian reforms |
+| Homeland | Garrison Building or Tier 1 Military Industrial Complex · not Marian reforms · not Polybian reforms |
 | Region Information Scroll | Garrison Building or Tier 1 Military Industrial Complex · Latin area of recruitment · Any Government · not Tier 2 Colony |
 
 </details>
@@ -99,7 +99,6 @@ Any faction holding one of the provinces below can field it.
 
 | Zone | Provinces |
 |---|---:|
-| [Camillan](/Tarnholm/ris-wiki/wiki/tags-specialty-recruitment#camillan) | 41 |
 | [Latin](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#latin) | 3 |
 
 ## Description

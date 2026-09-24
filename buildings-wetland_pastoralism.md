@@ -13,9 +13,9 @@ Pictures are the game's own building art. Where a culture ships none of its own,
 
 | | Level | Cost | Build time | Minimum settlement | Upgrades to |
 |:-:|---|---:|---:|---|---|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__farms.png" alt="" width="28"> | Reedland Pasturing (Adaptive husbandry) | 700 | 1 | town | Seasonal Pasture Rotation (Adaptive husbandry) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__farms_1.png" alt="" width="28"> | Seasonal Pasture Rotation (Adaptive husbandry) | 1,400 | 2 | large town | Managed Wetland Pastures (Adaptive husbandry) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__farms_2.png" alt="" width="28"> | Managed Wetland Pastures (Adaptive husbandry) | 2,800 | 4 | city | — |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__farms.png" alt="" width="56"> | Reedland Pasturing (Adaptive husbandry) | 700 | 2 | town | Seasonal Pasture Rotation (Adaptive husbandry) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__farms_1.png" alt="" width="56"> | Seasonal Pasture Rotation (Adaptive husbandry) | 1,400 | 3 | large town | Managed Wetland Pastures (Adaptive husbandry) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__farms_2.png" alt="" width="56"> | Managed Wetland Pastures (Adaptive husbandry) | 2,800 | 4 | city | — |
 
 Costs in denarii, build time in turns.
 
@@ -40,18 +40,35 @@ Tip: put any building in the building queue (and only that one) and look at the 
 | | |
 |---|---|
 | Cost | 700 denarii |
-| Build time | 1 turn |
+| Build time | 2 turns |
 | Minimum settlement | town |
 | Upgrades to | Seasonal Pasture Rotation (Adaptive husbandry) |
+
+**Requirements** — all of these must hold before this level can be built.
+
+- the region does not have the hidden resource `nobuild` (`nobuilding`)
+- Government Building
+- no building tagged `food` is built or queued here (`no_other_farm`)
+- the region has the hidden resource `wetlands`
+
+<details>
+<summary>Show the condition as the game files write it</summary>
+
+- `nobuilding and requires_gov and no_other_farm and hidden_resource wetlands`
+
+</details>
 
 **What it does**
 
 <details>
-<summary>Show 3 effects that apply only in the circumstances shown</summary>
+<summary>Show 6 effects that apply only in the circumstances shown</summary>
 
 - +1 farming level — only when `not resource livestock and not resource fish`
 - +2 farming level — only when `resource livestock or resource fish`
 - +1 trade income — only when `marsh_trade_animals`
+- Additional +1 farming due to resources: livestock, fish — only when `resource livestock or resource fish`
+- Trade bonus 10% due to resources: livestock, medicinal herbs&perfumes, papyrus, honey, wild animals — only when `marsh_trade_animals`
+- From tier 2 onwards this line will gain trade bonus 10% due to resource: salt — only when `salt_building_supply`
 
 </details>
 
@@ -76,16 +93,30 @@ Tip: put any building in the building queue (and only that one) and look at the 
 | | |
 |---|---|
 | Cost | 1,400 denarii |
-| Build time | 2 turns |
+| Build time | 3 turns |
 | Minimum settlement | large town |
 | Upgrades to | Managed Wetland Pastures (Adaptive husbandry) |
+
+**Requirements** — all of these must hold before this level can be built.
+
+- the region does not have the hidden resource `nobuild` (`nobuilding`)
+- Government Building
+- no building tagged `food` is built or queued here (`no_other_farm`)
+- the region has the hidden resource `wetlands`
+
+<details>
+<summary>Show the condition as the game files write it</summary>
+
+- `nobuilding and requires_gov and no_other_farm and hidden_resource wetlands`
+
+</details>
 
 **What it does**
 
 - -1 population growth _(player only)_
 
 <details>
-<summary>Show 6 effects that apply only in the circumstances shown</summary>
+<summary>Show 9 effects that apply only in the circumstances shown</summary>
 
 - +3 farming level — only when `not resource livestock and not resource fish`
 - +4 farming level — only when `resource livestock or resource fish`
@@ -93,6 +124,9 @@ Tip: put any building in the building queue (and only that one) and look at the 
 - +1 trade income — only when `salt_building_supply and not marsh_trade_animals`
 - +1 trade income — only when `not salt_building_supply and marsh_trade_animals`
 - +2 trade income — only when `salt_building_supply and marsh_trade_animals`
+- Additional +1 farming due to resources: livestock, fish — only when `resource livestock or resource fish`
+- Trade bonus 10% due to resources: livestock, medicinal herbs&perfumes, papyrus, honey, wild animals — only when `marsh_trade_animals`
+- Trade bonus 10% due to resource: salt — only when `salt_building_supply`
 
 </details>
 
@@ -120,31 +154,53 @@ Tip: put any building in the building queue (and only that one) and look at the 
 | Build time | 4 turns |
 | Minimum settlement | city |
 
-**What it does**
+**Requirements** — all of these must hold before this level can be built.
 
-- -1 population growth _(player only)_
+- the region does not have the hidden resource `nobuild` (`nobuilding`)
+- Government Building
+- no building tagged `food` is built or queued here (`no_other_farm`)
+- the region has the hidden resource `wetlands`
+- `faction_marsh_adapt_farming`
 
 <details>
-<summary>Show 6 effects that apply only in the circumstances shown</summary>
+<summary>Show the condition as the game files write it</summary>
 
-- +4 farming level — only when `not resource livestock and not resource fish`
-- +5 farming level — only when `resource livestock or resource fish`
-- -1 population growth — only when `not is_player and building_present_min_level wetland_pastoralism managed_marshlands`
+- `nobuilding and requires_gov and no_other_farm and hidden_resource wetlands and faction_marsh_adapt_farming`
+
+</details>
+
+**What it does**
+
+- -2 population growth _(player only)_
+
+<details>
+<summary>Show 9 effects that apply only in the circumstances shown</summary>
+
+- +5 farming level — only when `not resource livestock and not resource fish`
+- +6 farming level — only when `resource livestock or resource fish`
+- -2 population growth — only when `not is_player and building_present_min_level wetland_pastoralism managed_marshlands`
 - +1 trade income — only when `salt_building_supply and not marsh_trade_animals`
 - +1 trade income — only when `not salt_building_supply and marsh_trade_animals`
 - +2 trade income — only when `salt_building_supply and marsh_trade_animals`
+- Additional +1 farming due to resources: livestock, fish — only when `resource livestock or resource fish`
+- Trade bonus 10% due to resources: livestock, medicinal herbs&perfumes, papyrus, honey, wild animals — only when `marsh_trade_animals`
+- Trade bonus 10% due to resource: salt — only when `salt_building_supply`
 
 </details>
 
 
 <details>
-<summary>What the shorthands in those conditions stand for (2)</summary>
+<summary>What the shorthands in those conditions stand for (6)</summary>
 
 These are the mod's own, quoted from the game files unchanged.
 
 | Shorthand | Stands for |
 |---|---|
+| `faction_marsh_adapt_farming` | `factions { trinovantes, dumnonii, durotriges, catuvellauni, brigantes, iverni, cantiaci, getae, eravisci, crobyzi, tyragetae, insubres, scordisci, veneti_gallia, salluvii, sotiates, cisalpine_boii, cimbri, lugii, frisii, chauci, cherusci, bastarnae, langobardi, hermunduri, venedae, ambrones, asta, messapians, veneti, characene, mauri, chorasmia, triballi, suebi, }` |
 | `marsh_trade_animals` | `resource livestock or resource perfumes or resource papyrus or resource honey or resource wild_animals` |
+| `no_other_farm` | `no_building_tagged food queued` |
+| `nobuilding` | `not hidden_resource nobuild` |
+| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD or not is_player` |
 | `salt_building_supply` | `resource salt or hidden_resource salt_supply_built factionwide` |
 
 </details>

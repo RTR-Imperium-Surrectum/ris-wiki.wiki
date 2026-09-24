@@ -10,17 +10,17 @@
 
 | | | Rank in roster |
 |---|---:|---|
-| Attack | 11 | `█████·····` 45% |
+| Attack | 11 | `████······` 44% |
 | Charge bonus | 4 | `██········` 21% |
-| Defence | 18 | `██········` 15% |
+| Defence | 18 | `██········` 16% |
 | &nbsp;&nbsp;· armour | 3 | `██········` 22% |
 | &nbsp;&nbsp;· defence skill | 15 | `██········` 24% |
 | &nbsp;&nbsp;· shield | 0 | `█·········` 0% |
 | Morale | 10 | `███·······` 30% |
 | Discipline | normal | |
 | Training | untrained | |
-| Recruitment cost | 1,523 dn | `██········` 19% |
-| Upkeep per turn | 557 dn | `███·······` 30% |
+| Recruitment cost | 1,526 dn | `██········` 19% |
+| Upkeep per turn | 559 dn | `███·······` 29% |
 | Turns to recruit | 4 |  |
 
 ### Weapons
@@ -87,8 +87,8 @@ Any faction holding one of the provinces below can field it.
 
 | Building | Also requires |
 |---|---|
-| Region Information Scroll | Tier 3 Military Industrial Complex · Indian area of recruitment · Any Government \| Tier 2 Colony not built |
-| Direct Rule | Tier 3 Military Industrial Complex · Tier 2 Colony |
+| Region Information Scroll | Tier 2 Military Industrial Complex · Indian area of recruitment · Any Government \| Tier 2 Colony not built |
+| Direct Rule | Tier 2 Military Industrial Complex · Tier 2 Colony |
 | Homeland | Tier 2 Military Industrial Complex |
 | Region Information Scroll | Tier 2 Military Industrial Complex · Indian area of recruitment · Dependency only \| Tier 1 Colony not built |
 

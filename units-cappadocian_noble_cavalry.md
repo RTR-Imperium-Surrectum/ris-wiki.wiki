@@ -10,18 +10,18 @@
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 30 | `█·········` 7% |
-| Attack | 13 | `██████····` 64% |
-| Charge bonus | 36 | `██████████` 97% |
-| Defence | 32 | `█████·····` 50% |
-| &nbsp;&nbsp;· armour | 11 | `███████···` 66% |
+| Men per unit | 30 | `█·········` 8% |
+| Attack | 13 | `██████····` 62% |
+| Charge bonus | 35 | `██████████` 96% |
+| Defence | 31 | `█████·····` 47% |
+| &nbsp;&nbsp;· armour | 10 | `██████····` 55% |
 | &nbsp;&nbsp;· defence skill | 21 | `█████·····` 54% |
 | &nbsp;&nbsp;· shield | 0 | `█·········` 0% |
 | Morale | 14 | `████████··` 80% |
 | Discipline | normal | |
 | Training | highly_trained | |
-| Recruitment cost | 2,796 dn | `████████··` 81% |
-| Upkeep per turn | 1,126 dn | `██████████` 95% |
+| Recruitment cost | 2,782 dn | `████████··` 79% |
+| Upkeep per turn | 1,120 dn | `██████████` 95% |
 | Turns to recruit | 4 |  |
 
 ### Weapons
@@ -29,7 +29,7 @@
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 13 | 13 |
-| Charge bonus | 36 | 28 |
+| Charge bonus | 35 | 28 |
 | Type | melee · blade | melee · blade |
 | Damage | piercing | slashing |
 | Attributes | — | — |
@@ -39,8 +39,8 @@
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 32 | — |
-| Armour | 11 | — |
+| Total | 31 | — |
+| Armour | 10 | — |
 | Defence skill | 21 | — |
 | Shield | 0 | — |
 | Material | leather | — |
@@ -56,7 +56,7 @@
 | Charge distance | 40 |
 | Fire delay | 0 |
 | Food consumed (low / high) | 60 / 300 |
-| Mass per man | 3.36 |
+| Mass per man | 3.34 |
 | Formation: close / loose | 2 x 4.8 / 3 x 7.2 · 5 ranks · square |
 | Men per unit | 30 as the unit file states — the game multiplies this by your unit size |
 

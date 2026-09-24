@@ -26,13 +26,35 @@ However, access to pure AOR units varies according to administrative structure: 
 | Build time | 1 turn |
 | Minimum settlement | town |
 
+**Requirements** — all of these must hold before this level can be built.
+
+- any faction
+- the region does not have the hidden resource `nobuild` (`nobuilding`)
+
+<details>
+<summary>Show the condition as the game files write it</summary>
+
+- `factions { all, } and nobuilding`
+
+</details>
+
 **What it does**
 
 - +75 taxable income at every settlement size _(player only)_
+- Empire Size I: One settlement
+- Empire Size II: 2 to 4 regions
+- Empire Size III: 5 to 8 regions
+- Empire Size IV: 9 to 15 regions
+- Empire Size V: 16 to 29 regions
+- Empire Size VI: 30 to 50 regions
+- Empire Size VII: 51 to 100 regions
+- Empire Size VIII: 101 to 200 regions
+- Empire Size IX: 201 to 400 regions
+- Empire Size X: 401 or more regions
 - +100 taxable income at every settlement size _(AI only — does not apply to you)_
 
 <details>
-<summary>Show 178 effects that apply only in the circumstances shown</summary>
+<summary>Show 215 effects that apply only in the circumstances shown</summary>
 
 - -5 taxable income — only when `hidden_resource undersiege1`
 - -5 trade income — only when `hidden_resource undersiege1`
@@ -166,6 +188,7 @@ However, access to pure AOR units varies according to administrative structure: 
 - -1 public order (happiness) — only when `not is_player and not homeland`
 - -150 taxable income — only when `no_gov_built and is_player and no_other_government`
 - -15 trade income — only when `no_gov_built and is_player and no_other_government`
+- This region is part of your people's ancestral homeland — only when `homeland`
 - +2 population growth — only when `hidden_resource capital and hidden_resource olive_supply_built factionwide`
 - construction cost bonus other +10 — only when `hidden_resource capital and hidden_resource marble_supply_built factionwide`
 - extra construction points 1 — only when `hidden_resource capital and hidden_resource stone_supply_built factionwide`
@@ -186,6 +209,42 @@ However, access to pure AOR units varies according to administrative structure: 
 - construction time bonus religious -20 — only when `not_extreme_cold and hidden_resource desert or hidden_resource mountains or hidden_resource wetlands`
 - construction time bonus defensive -20 — only when `not_extreme_cold and hidden_resource desert or hidden_resource mountains or hidden_resource wetlands`
 - construction time bonus other -20 — only when `not_extreme_cold and hidden_resource desert or hidden_resource mountains or hidden_resource wetlands`
+- Terrain: Hills (-5% law) — only when `hidden_resource hills`
+- Terrain: Mountain valley (-5% law) — only when `hidden_resource mountain_valley`
+- Terrain: Grassland — only when `hidden_resource grassland`
+- Terrain: River valley — only when `hidden_resource river_valley`
+- Terrain: Mountains (-20% law and +20% constr. time) — only when `hidden_resource mountains`
+- Terrain: Desert (-20% law and +20% constr. time) — only when `hidden_resource desert`
+- Terrain: Plateau — only when `hidden_resource plateau`
+- Terrain: Forest (-5% law) — only when `hidden_resource forest`
+- Terrain: Floodplains — only when `hidden_resource floodplains_delta`
+- Terrain: Small islands/Rocky coast — only when `hidden_resource small_islands_and_rocky_coast`
+- Terrain: Wetlands (-2 health and +20% constr. time) — only when `hidden_resource wetlands`
+- Terrain: Steppe (-10% law) — only when `hidden_resource steppe`
+- Terrain: Karst terrain (-5% law) — only when `hidden_resource karst_terrain`
+- Climate: Mediterranean — only when `hidden_resource mediterranean`
+- Climate: Continental — only when `hidden_resource continental`
+- Climate: Oceanic — only when `hidden_resource oceanic`
+- Climate: Arid — only when `hidden_resource arid`
+- Climate: Cold semi-arid — only when `hidden_resource cold_semi_arid`
+- Climate: Hot semi-arid — only when `hidden_resource hot_semi_arid`
+- Climate: Dry sub-tropical — only when `hidden_resource dry_sub_tropical`
+- Climate: Humid sub-tropical — only when `hidden_resource humid_sub_tropical`
+- Climate: Temperate — only when `hidden_resource temperate`
+- Climate: Monsoon — only when `hidden_resource monsoon`
+- Climate: Alpine (buildings disabled in winter, +20% constr. time) — only when `hidden_resource alpine`
+- Climate: Sub-artic (buildings disabled in winter, +20% constr. time) — only when `hidden_resource sub_artic`
+- Climate: Tropical — only when `hidden_resource tropical`
+- Natural harbour level: Shipwright (tier 2) — only when `hidden_resource base_port_level_2`
+- Natural harbour level: Trade Port (tier 1) — only when `hidden_resource base_port_level_1`
+- Natural harbour level: Dockyard (tier 3) — only when `hidden_resource base_port_level_3`
+- Natural harbour level: No sea port — only when `hidden_resource base_port_level_0`
+- Navigable river: This region can build riverports — only when `hidden_resource rivertrade`
+- Watersource: River(s) — only when `hidden_resource irrigation_river`
+- Watersource: Spring(s) — only when `hidden_resource irrigation_springs`
+- Watersource: Lake(s) — only when `hidden_resource irrigation_lake`
+- Watersource: Aquifer(s) — only when `hidden_resource irrigation_aquifer`
+- Watersource: Oasis — only when `hidden_resource irrigation_oasis`
 - -1 population growth — only when `hidden_resource farm1`
 - -2 population growth — only when `hidden_resource farm2`
 - -3 population growth — only when `hidden_resource farm3`
@@ -392,9 +451,9 @@ However, access to pure AOR units varies according to administrative structure: 
 - Chaucian Fardimen
 - Chersonesian Hoplites
 - Chian Horophylakes
-- Cilician Archers
 - Cilician Brigands
 - Cilician Cavalry
+- Cilician Neocretan Archers
 - Cilician Pirates
 - Cilician Renowned Pirates
 - Cilician Spearmen
@@ -676,7 +735,6 @@ However, access to pure AOR units varies according to administrative structure: 
 - Sinopian Archers
 - Sinopian Epibatai
 - Sinopian Epilektoi
-- Slavic Infantry
 - Smyrnaian Ephebes
 - Sogdian Heavy Horse Archers
 - Southern Illyrian Axemen
@@ -724,6 +782,7 @@ However, access to pure AOR units varies according to administrative structure: 
 - Umbrian Light Spearmen
 - Umbrian Skirmishers
 - Umbrian Swordsmen
+- Venedic Infantry
 - Vestini Axemen
 - Volcaean Axemen
 - Xystophoroi
@@ -733,7 +792,7 @@ However, access to pure AOR units varies according to administrative structure: 
 
 
 <details>
-<summary>What the shorthands in those conditions stand for (15)</summary>
+<summary>What the shorthands in those conditions stand for (16)</summary>
 
 These are the mod's own, quoted from the game files unchanged.
 
@@ -743,6 +802,7 @@ These are the mod's own, quoted from the game files unchanged.
 | `homeland` | any one of 221 alternatives — too long to quote here |
 | `no_gov_built` | `not building_present governmentA and not building_present governmentB and not building_present governmentC and not building_present governmentD` |
 | `no_other_government` | `no_building_tagged government queued` |
+| `nobuilding` | `not hidden_resource nobuild` |
 | `not_extreme_cold` | `not hidden_resource sub_artic and not hidden_resource alpine` |
 | `size1` | `major_event "empire_size1"` |
 | `size10` | `major_event "empire_size10"` |

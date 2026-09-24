@@ -13,15 +13,15 @@
 | Men per unit | 40 | `███·······` 28% |
 | Attack | 6 | `█·········` 5% |
 | Charge bonus | 10 | `████······` 36% |
-| Defence | 35 | `██████····` 58% |
+| Defence | 35 | `██████····` 59% |
 | &nbsp;&nbsp;· armour | 9 | `█████·····` 51% |
 | &nbsp;&nbsp;· defence skill | 22 | `██████····` 60% |
 | &nbsp;&nbsp;· shield | 4 | `█████·····` 49% |
 | Morale | 11 | `████······` 40% |
 | Discipline | normal | |
 | Training | trained | |
-| Recruitment cost | 1,932 dn | `█████·····` 48% |
-| Upkeep per turn | 707 dn | `███████···` 68% |
+| Recruitment cost | 1,960 dn | `█████·····` 48% |
+| Upkeep per turn | 717 dn | `███████···` 68% |
 | Turns to recruit | 2 |  |
 
 ### Weapons
@@ -90,10 +90,10 @@ Any faction holding one of the provinces below can field it.
 
 | Building | Also requires |
 |---|---|
-| Region Information Scroll | Trade Port · Reforms 2 · Bithynian area of recruitment · not Phrygian area of recruitment · Any Government \| Tier 2 Colony not built |
-| Indirect Rule | Trade Port · Bithynia reforms · Tier 1 Colony |
-| Direct Rule | Trade Port · Bithynia reforms · Tier 1 Colony |
-| Homeland | Trade Port · Bithynia reforms |
+| Region Information Scroll | Trade Port · Garrison Building or Tier 1 Military Industrial Complex · Reforms 2 · Bithynian area of recruitment · not Phrygian area of recruitment · Any Government \| Tier 2 Colony not built |
+| Indirect Rule | Trade Port · Garrison Building or Tier 1 Military Industrial Complex · Bithynia reforms · Tier 1 Colony |
+| Direct Rule | Trade Port · Garrison Building or Tier 1 Military Industrial Complex · Bithynia reforms · Tier 1 Colony |
+| Homeland | Trade Port · Garrison Building or Tier 1 Military Industrial Complex · Bithynia reforms |
 
 </details>
 

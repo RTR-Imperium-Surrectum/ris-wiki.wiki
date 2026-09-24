@@ -19,8 +19,8 @@
 | Morale | 10 | `███·······` 30% |
 | Discipline | impetuous | |
 | Training | untrained | |
-| Recruitment cost | 1,568 dn | `██········` 23% |
-| Upkeep per turn | 631 dn | `█████·····` 52% |
+| Recruitment cost | 1,571 dn | `██········` 22% |
+| Upkeep per turn | 632 dn | `█████·····` 50% |
 | Turns to recruit | 2 |  |
 
 ### Weapons
@@ -85,11 +85,13 @@ _…and 3 more._
 Any faction holding one of the provinces below can field it.
 
 <details>
-<summary>Exactly what a settlement must have, route by route (4)</summary>
+<summary>Exactly what a settlement must have, route by route (6)</summary>
 
 | Building | Also requires |
 |---|---|
-| Region Information Scroll | Garrison Building or Tier 1 Military Industrial Complex · Gallic area of recruitment or Galatian area of recruitment or Belgic area of recruitment · not Aeduian area of recruitment · Any Government \| Tier 2 Colony not built |
+| Region Information Scroll | Garrison Building or Tier 1 Military Industrial Complex · Gallic area of recruitment · not Aeduian area of recruitment · Any Government \| Tier 2 Colony not built |
+| Region Information Scroll | Garrison Building or Tier 1 Military Industrial Complex · Galatian area of recruitment · not Aeduian area of recruitment · Any Government \| Tier 2 Colony not built |
+| Region Information Scroll | Garrison Building or Tier 1 Military Industrial Complex · Belgic area of recruitment · not Aeduian area of recruitment · Any Government \| Tier 2 Colony not built |
 | Indirect Rule | Garrison Building or Tier 1 Military Industrial Complex · Tier 1 Colony |
 | Direct Rule | Garrison Building or Tier 1 Military Industrial Complex · Tier 1 Colony |
 | Homeland | Garrison Building or Tier 1 Military Industrial Complex |

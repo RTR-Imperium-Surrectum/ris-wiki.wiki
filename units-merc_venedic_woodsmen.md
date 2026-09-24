@@ -1,8 +1,8 @@
-# Mercenary Slavic Infantry
+# Mercenary Venedic Infantry
 
 [← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_venedic_woodsmen_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_venedic_woodsmen.png" alt="Mercenary Slavic Infantry unit card" width="164" align="right"></a>
+<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_venedic_woodsmen_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_venedic_woodsmen.png" alt="Mercenary Venedic Infantry unit card" width="164" align="right"></a>
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building. The mod already names it as one.
 
@@ -16,13 +16,13 @@
 | Charge bonus | 4 | `██········` 21% |
 | Defence | 31 | `█████·····` 47% |
 | &nbsp;&nbsp;· armour | 3 | `██········` 22% |
-| &nbsp;&nbsp;· defence skill | 23 | `███████···` 66% |
+| &nbsp;&nbsp;· defence skill | 23 | `███████···` 65% |
 | &nbsp;&nbsp;· shield | 5 | `██████····` 58% |
 | Morale | 7 | `█·········` 11% |
 | Discipline | low | |
 | Training | untrained | |
-| Recruitment cost | 2,282 dn | `██████····` 61% |
-| Upkeep per turn | 557 dn | `███·······` 30% |
+| Recruitment cost | 2,292 dn | `██████····` 60% |
+| Upkeep per turn | 559 dn | `███·······` 29% |
 | Turns to recruit | 2 |  |
 
 ### Weapons

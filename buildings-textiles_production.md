@@ -13,9 +13,9 @@ Pictures are the game's own building art. Where a culture ships none of its own,
 
 | | Level | Cost | Build time | Minimum settlement | Upgrades to |
 |:-:|---|---:|---:|---|---|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__textiles_1.png" alt="" width="28"> | Weavery (Urban) | 1,200 | 2 | large town | Textile Factory (Urban) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__textiles_2.png" alt="" width="28"> | Textile Factory (Urban) | 3,200 | 5 | city | Luxury Clothiers Quarter(Urban) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__forum.png" alt="" width="28"> | Luxury Clothiers Quarter(Urban) | 6,400 | 8 | large city | — |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__textiles_1.png" alt="" width="56"> | Weavery (Urban) | 1,200 | 2 | large town | Textile Factory (Urban) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__textiles_2.png" alt="" width="56"> | Textile Factory (Urban) | 3,200 | 5 | city | Luxury Clothiers Quarter(Urban) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__forum.png" alt="" width="56"> | Luxury Clothiers Quarter(Urban) | 6,400 | 8 | large city | — |
 
 Costs in denarii, build time in turns.
 
@@ -39,6 +39,22 @@ Who knows? Someday, these humble weavers may cloth kings!
 | Build time | 2 turns |
 | Minimum settlement | large town |
 | Upgrades to | Textile Factory (Urban) |
+
+**Requirements** — all of these must hold before this level can be built.
+
+- any faction
+- Local Market at Local Barter or above is built here
+- the region does not have the hidden resource `nobuild` (`nobuilding`)
+- no building tagged `urban_exploits` is built or queued here (`no_other_urban_exploits`)
+- Government Building
+- the region has the sheep resource — or — the region has the flax resource — or — the region has the cotton resource
+
+<details>
+<summary>Show the condition as the game files write it</summary>
+
+- `factions { all, } and building_present_min_level market trader and nobuilding and no_other_urban_exploits and requires_gov and resource sheep or resource flax or resource cotton`
+
+</details>
 
 **What it does**
 
@@ -68,15 +84,31 @@ With each bolt of cloth, we gain not only warmth but reputation, and every threa
 | Minimum settlement | city |
 | Upgrades to | Luxury Clothiers Quarter(Urban) |
 
+**Requirements** — all of these must hold before this level can be built.
+
+- any faction
+- Local Market at Local Market or above is built here
+- the region does not have the hidden resource `nobuild` (`nobuilding`)
+- Government Building
+- the region has the sheep resource — or — the region has the flax resource — or — the region has the cotton resource
+
+<details>
+<summary>Show the condition as the game files write it</summary>
+
+- `factions { all, } and building_present_min_level market market and nobuilding and requires_gov and resource sheep or resource flax or resource cotton`
+
+</details>
+
 **What it does**
 
 - +8 taxable income
 
 <details>
-<summary>Show 2 effects that apply only in the circumstances shown</summary>
+<summary>Show 3 effects that apply only in the circumstances shown</summary>
 
 - +2 trade income — only when `not purple_dye_building_supply and not dyes_building_supply`
 - +3 trade income — only when `purple_dye_building_supply or dyes_building_supply`
+- Additional +10% trade bonus due to resources: dyes or purple dye — only when `purple_dye_building_supply or dyes_building_supply`
 
 </details>
 
@@ -102,30 +134,51 @@ As the many looms keep pace with demand, every fine thread spun adds to the allu
 | Build time | 8 turns |
 | Minimum settlement | large city |
 
+**Requirements** — all of these must hold before this level can be built.
+
+- any faction
+- Local Market at Forum or above is built here
+- the region does not have the hidden resource `nobuild` (`nobuilding`)
+- Government Building
+- the region has the sheep resource — or — the region has the flax resource — or — the region has the cotton resource
+
+<details>
+<summary>Show the condition as the game files write it</summary>
+
+- `factions { all, } and building_present_min_level market forum and nobuilding and requires_gov and resource sheep or resource flax or resource cotton`
+
+</details>
+
 **What it does**
 
 - +12 taxable income
 
 <details>
-<summary>Show 4 effects that apply only in the circumstances shown</summary>
+<summary>Show 7 effects that apply only in the circumstances shown</summary>
 
 - +4 trade income — only when `purple_dye_building_supply and dyes_building_supply`
 - +3 trade income — only when `purple_dye_building_supply and not dyes_building_supply`
 - +3 trade income — only when `not purple_dye_building_supply and dyes_building_supply`
 - +2 trade income — only when `not purple_dye_building_supply and not dyes_building_supply`
+- Additional +10% trade bonus due to resources: dyes or purple dye — only when `purple_dye_building_supply and not dyes_building_supply`
+- Additional +10% trade bonus due to resources: dyes or purple dye — only when `not purple_dye_building_supply and dyes_building_supply`
+- Additional +20% trade bonus due to resources: dyes and purple dye — only when `purple_dye_building_supply and dyes_building_supply`
 
 </details>
 
 
 <details>
-<summary>What the shorthands in those conditions stand for (2)</summary>
+<summary>What the shorthands in those conditions stand for (5)</summary>
 
 These are the mod's own, quoted from the game files unchanged.
 
 | Shorthand | Stands for |
 |---|---|
 | `dyes_building_supply` | `resource dyes or hidden_resource dyes_supply_built factionwide` |
+| `no_other_urban_exploits` | `no_building_tagged urban_exploits queued` |
+| `nobuilding` | `not hidden_resource nobuild` |
 | `purple_dye_building_supply` | `resource purple_dye or hidden_resource purple_dye_supply_built factionwide` |
+| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD or not is_player` |
 
 </details>
 

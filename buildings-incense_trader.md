@@ -13,10 +13,10 @@ Pictures are the game's own building art. Where a culture ships none of its own,
 
 | | Level | Cost | Build time | Minimum settlement | Upgrades to |
 |:-:|---|---:|---:|---|---|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__incense_1.png" alt="" width="28"> | Incense Resin Collectors (Urban) | 2,000 | 3 | large town | Incense Trader (Urban) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__incense_2.png" alt="" width="28"> | Incense Trader (Urban) | 5,000 | 5 | city | Incense Caravan (Urban) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__incense_3.png" alt="" width="28"> | Incense Caravan (Urban) | 10,000 | 8 | large city | Incense Exports (Urban) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__incense_supply.png" alt="" width="28"> | Incense Exports (Urban) | 19,000 | 12 | huge city | — |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__incense_1.png" alt="" width="56"> | Incense Resin Collectors (Urban) | 2,000 | 3 | large town | Incense Trader (Urban) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__incense_2.png" alt="" width="56"> | Incense Trader (Urban) | 5,000 | 5 | city | Incense Caravan (Urban) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__incense_3.png" alt="" width="56"> | Incense Caravan (Urban) | 10,000 | 8 | large city | Incense Exports (Urban) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__incense_supply.png" alt="" width="56"> | Incense Exports (Urban) | 19,000 | 12 | huge city | — |
 
 Costs in denarii, build time in turns.
 
@@ -40,6 +40,22 @@ Incense not only perfumes the temples but also lines the pockets of those cunnin
 | Build time | 3 turns |
 | Minimum settlement | large town |
 | Upgrades to | Incense Trader (Urban) |
+
+**Requirements** — all of these must hold before this level can be built.
+
+- any faction
+- Local Market at Local Barter or above is built here
+- the region does not have the hidden resource `nobuild` (`nobuilding`)
+- the region has the incense resource
+- no building tagged `urban_exploits` is built or queued here (`no_other_urban_exploits`)
+- Government Building
+
+<details>
+<summary>Show the condition as the game files write it</summary>
+
+- `factions { all, } and building_present_min_level market trader and nobuilding and resource incense and no_other_urban_exploits and requires_gov`
+
+</details>
 
 **What it does**
 
@@ -67,6 +83,21 @@ The city smells sweeter, and the coin purse heavier, but with great aroma comes 
 | Minimum settlement | city |
 | Upgrades to | Incense Caravan (Urban) |
 
+**Requirements** — all of these must hold before this level can be built.
+
+- any faction
+- Local Market at Local Market or above is built here
+- the region does not have the hidden resource `nobuild` (`nobuilding`)
+- the region has the incense resource
+- Government Building
+
+<details>
+<summary>Show the condition as the game files write it</summary>
+
+- `factions { all, } and building_present_min_level market market and nobuilding and resource incense and requires_gov`
+
+</details>
+
 **What it does**
 
 - +3 trade income
@@ -91,6 +122,21 @@ The sheer scale of this operation may turn heads, just try not to sneeze.
 | Build time | 8 turns |
 | Minimum settlement | large city |
 | Upgrades to | Incense Exports (Urban) |
+
+**Requirements** — all of these must hold before this level can be built.
+
+- any faction
+- Local Market at Forum or above is built here
+- the region does not have the hidden resource `nobuild` (`nobuilding`)
+- the region has the incense resource
+- Government Building
+
+<details>
+<summary>Show the condition as the game files write it</summary>
+
+- `factions { all, } and building_present_min_level market forum and nobuilding and resource incense and requires_gov`
+
+</details>
 
 **What it does**
 
@@ -118,10 +164,42 @@ This has become the land where incense travels far and wide, filling foreign lan
 | Build time | 12 turns |
 | Minimum settlement | huge city |
 
+**Requirements** — all of these must hold before this level can be built.
+
+- any faction
+- Local Market at Large Forum or above is built here
+- the region does not have the hidden resource `nobuild` (`nobuilding`)
+- the region has the incense resource
+- anywhere in your empire does not have the hidden resource `incense_supply_built` (`not_incense_supply_built`)
+- Direct Rule or Homeland
+
+<details>
+<summary>Show the condition as the game files write it</summary>
+
+- `factions { all, } and building_present_min_level market great_forum and nobuilding and resource incense and not_incense_supply_built and direct_govs`
+
+</details>
+
 **What it does**
 
 - +5 trade income
 - +2 population growth
 - +4 public order (happiness)
+
+
+<details>
+<summary>What the shorthands in those conditions stand for (5)</summary>
+
+These are the mod's own, quoted from the game files unchanged.
+
+| Shorthand | Stands for |
+|---|---|
+| `direct_govs` | `building_present governmentC or building_present governmentD` |
+| `no_other_urban_exploits` | `no_building_tagged urban_exploits queued` |
+| `nobuilding` | `not hidden_resource nobuild` |
+| `not_incense_supply_built` | `not hidden_resource incense_supply_built factionwide` |
+| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD or not is_player` |
+
+</details>
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

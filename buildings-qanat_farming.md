@@ -13,9 +13,9 @@ Pictures are the game's own building art. Where a culture ships none of its own,
 
 | | Level | Cost | Build time | Minimum settlement | Upgrades to |
 |:-:|---|---:|---:|---|---|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__qanat_well.png" alt="" width="28"> | Qanat Well (Crops) | 1,800 | 4 | town | Qanat Network (Crops) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__qanat_network.png" alt="" width="28"> | Qanat Network (Crops) | 3,200 | 5 | large town | Subterranean Aquaducts (Crops) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__expanded_qanats.png" alt="" width="28"> | Subterranean Aquaducts (Crops) | 5,400 | 7 | city | — |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__qanat_well.png" alt="" width="56"> | Qanat Well (Crops) | 1,800 | 5 | town | Qanat Network (Crops) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__qanat_network.png" alt="" width="56"> | Qanat Network (Crops) | 3,200 | 7 | large town | Subterranean Aquaducts (Crops) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__expanded_qanats.png" alt="" width="56"> | Subterranean Aquaducts (Crops) | 5,400 | 9 | city | — |
 
 Costs in denarii, build time in turns.
 
@@ -46,9 +46,23 @@ Tier 2: mountains
 | | |
 |---|---|
 | Cost | 1,800 denarii |
-| Build time | 4 turns |
+| Build time | 5 turns |
 | Minimum settlement | town |
 | Upgrades to | Qanat Network (Crops) |
+
+**Requirements** — all of these must hold before this level can be built.
+
+- the region does not have the hidden resource `nobuild` (`nobuilding`)
+- Government Building
+- no building tagged `food` is built or queued here (`no_other_farm`)
+- the region has the hidden resource `irrigation_aquifer`
+
+<details>
+<summary>Show the condition as the game files write it</summary>
+
+- `nobuilding and requires_gov and no_other_farm and hidden_resource irrigation_aquifer`
+
+</details>
 
 **What it does**
 
@@ -56,10 +70,13 @@ Tier 2: mountains
 - -3 taxable income _(player only)_
 
 <details>
-<summary>Show 2 effects that apply only in the circumstances shown</summary>
+<summary>Show 5 effects that apply only in the circumstances shown</summary>
 
 - +1 trade income — only when `resource fruits or resource cotton or resource flax or resource hemp or resource dates`
 - -3 taxable income — only when `not is_player and building_present_min_level qanat_farming qanat_well`
+- From tier 2 onwards this line will gain +1 farming due to resource: grain — only when `resource grain`
+- From tier 3 onwards this line will gain +1 farming due to resource: sulphur — only when `sulphur_building_supply and not resource grain`
+- Trade bonus due to resources: dates, fruits, cotton, flax, or hemp — only when `resource fruits or resource cotton or resource flax or resource hemp or resource dates`
 
 </details>
 
@@ -90,21 +107,38 @@ Tier 2: mountains
 | | |
 |---|---|
 | Cost | 3,200 denarii |
-| Build time | 5 turns |
+| Build time | 7 turns |
 | Minimum settlement | large town |
 | Upgrades to | Subterranean Aquaducts (Crops) |
+
+**Requirements** — all of these must hold before this level can be built.
+
+- the region does not have the hidden resource `nobuild` (`nobuilding`)
+- Government Building
+- no building tagged `food` is built or queued here (`no_other_farm`)
+- the region has the hidden resource `irrigation_aquifer`
+
+<details>
+<summary>Show the condition as the game files write it</summary>
+
+- `nobuilding and requires_gov and no_other_farm and hidden_resource irrigation_aquifer`
+
+</details>
 
 **What it does**
 
 - -4 taxable income _(player only)_
 
 <details>
-<summary>Show 4 effects that apply only in the circumstances shown</summary>
+<summary>Show 7 effects that apply only in the circumstances shown</summary>
 
 - +3 farming level — only when `not resource grain`
 - +4 farming level — only when `resource grain`
 - +1 trade income — only when `resource fruits or resource cotton or resource flax or resource hemp or resource dates`
 - -4 taxable income — only when `not is_player and building_present_min_level qanat_farming qanat_network`
+- Additional +1 farming due to resource: grain — only when `resource grain`
+- From tier 3 onwards this line will gain +1 farming due to resource: sulphur — only when `sulphur_building_supply and not resource grain`
+- Trade bonus due to resources: dates, fruits, cotton, flax, or hemp — only when `resource fruits or resource cotton or resource flax or resource hemp or resource dates`
 
 </details>
 
@@ -135,8 +169,24 @@ Tier 2: mountains
 | | |
 |---|---|
 | Cost | 5,400 denarii |
-| Build time | 7 turns |
+| Build time | 9 turns |
 | Minimum settlement | city |
+
+**Requirements** — all of these must hold before this level can be built.
+
+- the region does not have the hidden resource `nobuild` (`nobuilding`)
+- Government Building
+- no building tagged `food` is built or queued here (`no_other_farm`)
+- the region has the hidden resource `irrigation_aquifer`
+- your faction is one of 24 factions, listed in the condition below (`faction_qanat_farming`)
+- the region has the hidden resource `mountain_valley` — or — the region has the hidden resource `plateau` — or — the region has the hidden resource `desert` — or — the region has the hidden resource `steppe` — or — the region has the hidden resource `hills`
+
+<details>
+<summary>Show the condition as the game files write it</summary>
+
+- `nobuilding and requires_gov and no_other_farm and hidden_resource irrigation_aquifer and faction_qanat_farming and hidden_resource mountain_valley or hidden_resource plateau or hidden_resource desert or hidden_resource steppe or hidden_resource hills`
+
+</details>
 
 **What it does**
 
@@ -144,7 +194,7 @@ Tier 2: mountains
 - -5 taxable income _(player only)_
 
 <details>
-<summary>Show 6 effects that apply only in the circumstances shown</summary>
+<summary>Show 9 effects that apply only in the circumstances shown</summary>
 
 - +5 farming level — only when `not resource grain and not sulphur_building_supply`
 - +6 farming level — only when `resource grain or sulphur_building_supply`
@@ -152,17 +202,24 @@ Tier 2: mountains
 - +2 trade income — only when `resource fruits or resource cotton or resource flax or resource hemp or resource dates`
 - -5 taxable income — only when `not is_player and building_present_min_level qanat_farming qanat_network`
 - +5 taxable income — only when `slave_trade_building_supply`
+- Additional +1 farming due to resources: grain, sulphur — only when `resource grain or sulphur_building_supply`
+- Trade bonus due to resources: dates, fruits, cotton, flax, or hemp — only when `resource fruits or resource cotton or resource flax or resource hemp or resource dates`
+- Tax bonus is due to local slave trade or factionwide supply — only when `slave_trade_building_supply`
 
 </details>
 
 
 <details>
-<summary>What the shorthands in those conditions stand for (2)</summary>
+<summary>What the shorthands in those conditions stand for (6)</summary>
 
 These are the mod's own, quoted from the game files unchanged.
 
 | Shorthand | Stands for |
 |---|---|
+| `faction_qanat_farming` | `factions { cappadocia, nabataea, thamud, lihyan, gerrha, palmyra, ilici, carmo, hasmonean, osrhoene, musulamii, garamantes, nasamones, parni, atropatene, chorasmia, persis, saba, minaeans, qataban, himyar, hadhramaut, arshi, kucha, }` |
+| `no_other_farm` | `no_building_tagged food queued` |
+| `nobuilding` | `not hidden_resource nobuild` |
+| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD or not is_player` |
 | `slave_trade_building_supply` | `resource slave_trade or hidden_resource slave_supply_built factionwide` |
 | `sulphur_building_supply` | `hidden_resource sulphur_supply_built factionwide` |
 

@@ -13,9 +13,9 @@ Pictures are the game's own building art. Where a culture ships none of its own,
 
 | | Level | Cost | Build time | Minimum settlement | Upgrades to |
 |:-:|---|---:|---:|---|---|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__horse_1.png" alt="" width="28"> | Horse Trainer (Rural) | 2,500 | 3 | town | Horse Breeder (Rural) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__horse_2.png" alt="" width="28"> | Horse Breeder (Rural) | 5,000 | 5 | large town | Fine Horses Exports (Rural) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__horse_supply.png" alt="" width="28"> | Fine Horses Exports (Rural) | 15,000 | 8 | city | — |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__horse_1.png" alt="" width="56"> | Horse Trainer (Rural) | 2,500 | 3 | town | Horse Breeder (Rural) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__horse_2.png" alt="" width="56"> | Horse Breeder (Rural) | 5,000 | 5 | large town | Fine Horses Exports (Rural) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__horse_supply.png" alt="" width="56"> | Fine Horses Exports (Rural) | 15,000 | 8 | city | — |
 
 Costs in denarii, build time in turns.
 
@@ -37,6 +37,21 @@ Soon, every soldier and noble dreams of riding a horse bred here, galloping into
 | Build time | 3 turns |
 | Minimum settlement | town |
 | Upgrades to | Horse Breeder (Rural) |
+
+**Requirements** — all of these must hold before this level can be built.
+
+- any faction
+- the region does not have the hidden resource `nobuild` (`nobuilding`)
+- the region has the horses resource
+- no building tagged `rural_exploits` is built or queued here (`no_other_rural_exploits`)
+- Government Building
+
+<details>
+<summary>Show the condition as the game files write it</summary>
+
+- `factions { all, } and nobuilding and resource horses and no_other_rural_exploits and requires_gov`
+
+</details>
 
 **What it does**
 
@@ -62,15 +77,30 @@ _Wording varies by culture: 2 versions of this description exist in the game fil
 | Minimum settlement | large town |
 | Upgrades to | Fine Horses Exports (Rural) |
 
+**Requirements** — all of these must hold before this level can be built.
+
+- any faction
+- the region does not have the hidden resource `nobuild` (`nobuilding`)
+- the region has the horses resource
+- Government Building
+
+<details>
+<summary>Show the condition as the game files write it</summary>
+
+- `factions { all, } and nobuilding and resource horses and requires_gov`
+
+</details>
+
 **What it does**
 
 - +2 trade income
 - +16 taxable income
 
 <details>
-<summary>Show 1 effect that apply only in the circumstances shown</summary>
+<summary>Show 2 effects that apply only in the circumstances shown</summary>
 
 - +2 public order (happiness) — only when `factions { scythian, }`
+- Additional happiness as people of your culture enjoy fermented mare milk — only when `factions { scythian, }`
 
 </details>
 
@@ -96,15 +126,49 @@ For with every hoofbeat, these horses bring prestige, power, and profit to the e
 | Build time | 8 turns |
 | Minimum settlement | city |
 
+**Requirements** — all of these must hold before this level can be built.
+
+- any faction
+- Local Market at Local Market or above is built here
+- the region does not have the hidden resource `nobuild` (`nobuilding`)
+- the region has the horses resource
+- anywhere in your empire does not have the hidden resource `horse_supply_built` (`not_horse_supply_built`)
+- Direct Rule or Homeland
+
+<details>
+<summary>Show the condition as the game files write it</summary>
+
+- `factions { all, } and building_present_min_level market market and nobuilding and resource horses and not_horse_supply_built and direct_govs`
+
+</details>
+
 **What it does**
 
 - +3 trade income
 - +18 taxable income
+- (Faction) Enables recruitment of factional elite cavalry across all your regions
 
 <details>
-<summary>Show 1 effect that apply only in the circumstances shown</summary>
+<summary>Show 2 effects that apply only in the circumstances shown</summary>
 
 - +2 public order (happiness) — only when `factions { scythian, }`
+- Additional happiness as people of your culture enjoy fermented mare milk — only when `factions { scythian, }`
+
+</details>
+
+
+<details>
+<summary>What the shorthands in those conditions stand for (5)</summary>
+
+These are the mod's own, quoted from the game files unchanged.
+
+| Shorthand | Stands for |
+|---|---|
+| `direct_govs` | `building_present governmentC or building_present governmentD` |
+| `no_other_rural_exploits` | `no_building_tagged rural_exploits queued` |
+| `nobuilding` | `not hidden_resource nobuild` |
+| `not_horse_supply_built` | `not hidden_resource horse_supply_built factionwide` |
+| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD or not is_player` |
 
 </details>
 

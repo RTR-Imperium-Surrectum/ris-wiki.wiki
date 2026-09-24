@@ -4,12 +4,6 @@
 
 Internal token `scythian`, in the Scythian group. **88** of 1,312 regions · named as a people in **95** · **11** factions default to it
 
-<details>
-<summary>Where these answers come from</summary>
-
-descr_beliefs.txt declares the belief, its pip and its localised name. **Where it is** is the `rel_<belief>_<tier>` tag on a region's tag line in descr_regions.txt — the trailing digit is a 1-4 strength tier and never a percentage. **Who the people are** is that same file's ancestry field, whose shares do sum to 100. **Who follows it** is stated twice, by descr_sm_factions.txt's `default religion` and by export_descr_buildings.txt's `faction_religion_<belief>` alias, and where the two disagree both are shown. **What the mod does with it** is read off export_descr_buildings.txt, with the clauses that GENERATE the belief kept apart from the clauses the belief GATES.
-
-</details>
 
 ## Where it is on the map
 
@@ -36,7 +30,7 @@ descr_beliefs.txt declares the belief, its pip and its localised name. **Where i
 
 ## The people it belongs to
 
-descr_regions.txt names **Scythian** as a people living in **95** regions, 60 of them as the majority. Those shares come from the region's own ancestry field, which sums to 100 — they are a different measurement from the strength tier above and are not comparable with it.
+**Scythian** is named as a people living in **95** regions, 60 of them as the majority. Those shares sum to 100 and are a different measurement from the strength tier above; the two are not comparable.
 
 <details>
 <summary>Where its people live (95)</summary>
@@ -145,7 +139,7 @@ The two vocabularies do not line up exactly. **7** regions name this people but 
 
 ## Who follows it
 
-**11** of the 239 factions in descr_sm_factions.txt carry `"default religion": "scythian"`. Between them they hold **20** of the 1,306 settlements the campaign file places.
+**11** of the 239 factions hold this as their state belief. Between them they hold **20** of the 1,306 settlements the campaign file places.
 
 | Faction | Culture | Provinces |
 |---|---|---:|
@@ -161,7 +155,7 @@ The two vocabularies do not line up exactly. **7** regions name this people but 
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/rhoxolani.png" alt="" width="24" height="24" style="vertical-align:middle"> [Rhoxolani](/Tarnholm/ris-wiki/wiki/factions-rhoxolani) | [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian) | 1 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/scythians.png" alt="" width="24" height="24" style="vertical-align:middle"> [Scythians](/Tarnholm/ris-wiki/wiki/factions-scythians) | [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian) | — |
 
-export_descr_buildings.txt answers the same question separately, with `alias faction_religion_scythian`, and that alias is what the temples and government levels actually test. It names **10** entries.
+The temples and government levels test a separate list, `faction_religion_scythian`. It names **10** entries.
 
 **The two files disagree, and this page does not resolve it.** [Scythians](/Tarnholm/ris-wiki/wiki/factions-scythians) declares this as its default religion but is not in the alias, so the buildings file will not treat it as Scythian.
 
@@ -203,10 +197,8 @@ Beyond the tier table, **30** further `religious_belief scythian` lines grant it
 
 ## What it gates
 
-_**Nothing.** No building level and no recruitment line in the mod is conditioned on a belief:
-all 272 building level blocks and all 29,797 `recruit` lines were checked against every
-`rel_<belief>_<tier>` token, and **0** levels and **0** recruit lines came back. A belief is a
-number a settlement carries, not a key that opens anything._
+_**Nothing.** No building level and no recruitment line in the mod is conditioned on a belief. A
+belief is a number a settlement carries, not a key that opens anything._
 
 ## Unrest and identity
 
@@ -223,6 +215,6 @@ Every one of the 53 beliefs RIS declares sets both multipliers to **0**. No beli
 
 ## Its group
 
-The **Scythian** group (`scythian`) holds this belief alone — no other belief in descr_beliefs.txt names it.
+The **Scythian** group (`scythian`) holds this belief alone — no other belief names it.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

@@ -11,17 +11,17 @@
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 28% |
-| Attack | 11 | `█████·····` 45% |
-| Charge bonus | 11 | `████······` 40% |
-| Defence | 37 | `███████···` 65% |
+| Attack | 11 | `████······` 44% |
+| Charge bonus | 11 | `████······` 39% |
+| Defence | 37 | `███████···` 66% |
 | &nbsp;&nbsp;· armour | 9 | `█████·····` 51% |
-| &nbsp;&nbsp;· defence skill | 23 | `███████···` 66% |
+| &nbsp;&nbsp;· defence skill | 23 | `███████···` 65% |
 | &nbsp;&nbsp;· shield | 5 | `██████····` 58% |
 | Morale | 12 | `██████····` 58% |
 | Discipline | normal | |
 | Training | highly_trained | |
-| Recruitment cost | 1,874 dn | `█████·····` 45% |
-| Upkeep per turn | 686 dn | `███████···` 65% |
+| Recruitment cost | 1,908 dn | `█████·····` 45% |
+| Upkeep per turn | 698 dn | `██████····` 64% |
 | Turns to recruit | 3 |  |
 
 ### Weapons
@@ -90,11 +90,11 @@ Any faction holding one of the provinces below can field it.
 
 | Building | Also requires |
 |---|---|
-| Region Information Scroll | Trade Port · Rhodian area of recruitment · Any Government \| Tier 2 Colony not built |
-| Indirect Rule | Trade Port · Tier 1 Colony |
-| Direct Rule | Trade Port · Tier 1 Colony |
-| Homeland | Trade Port |
-| Region Information Scroll | Trade Port · Rhodian area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built |
+| Region Information Scroll | Trade Port · Tier 2 Military Industrial Complex · Rhodian area of recruitment · Any Government \| Tier 2 Colony not built |
+| Indirect Rule | Trade Port · Garrison Building or Tier 1 Military Industrial Complex · Tier 1 Colony |
+| Direct Rule | Trade Port · Tier 2 Military Industrial Complex · Tier 1 Colony |
+| Homeland | Trade Port · Garrison Building or Tier 1 Military Industrial Complex |
+| Region Information Scroll | Trade Port · Tier 2 Military Industrial Complex · Rhodian area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built |
 
 </details>
 

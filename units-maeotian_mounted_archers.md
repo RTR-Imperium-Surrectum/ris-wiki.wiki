@@ -11,17 +11,17 @@
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 32 | `███·······` 26% |
-| Attack | 11 | `█████·····` 45% |
+| Attack | 11 | `████······` 44% |
 | Charge bonus | 19 | `███████···` 73% |
-| Defence | 24 | `███·······` 27% |
-| &nbsp;&nbsp;· armour | 10 | `██████····` 55% |
+| Defence | 22 | `██········` 24% |
+| &nbsp;&nbsp;· armour | 8 | `█████·····` 48% |
 | &nbsp;&nbsp;· defence skill | 14 | `██········` 18% |
 | &nbsp;&nbsp;· shield | 0 | `█·········` 0% |
 | Morale | 11 | `████······` 40% |
 | Discipline | normal | |
 | Training | trained | |
-| Recruitment cost | 2,259 dn | `██████····` 61% |
-| Upkeep per turn | 909 dn | `█████████·` 86% |
+| Recruitment cost | 2,234 dn | `██████····` 58% |
+| Upkeep per turn | 899 dn | `█████████·` 85% |
 | Turns to recruit | 2 |  |
 
 ### Weapons
@@ -42,8 +42,8 @@
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 24 | — |
-| Armour | 10 | — |
+| Total | 22 | — |
+| Armour | 8 | — |
 | Defence skill | 14 | — |
 | Shield | 0 | — |
 | Material | leather | — |
@@ -56,11 +56,11 @@
 | Mount | medium horse |
 | Bonus against mounts | elephant -1 |
 | Ground: scrub / sand / forest / snow | -1 / 0 / -4 / 0 |
-| Heat penalty | 2 |
+| Heat penalty | 1 |
 | Charge distance | 40 |
 | Fire delay | 0 |
 | Food consumed (low / high) | 60 / 300 |
-| Mass per man | 2.97 |
+| Mass per man | 2.94 |
 | Formation: close / loose | 2.2 x 5.2 / 3.96 x 7.28 · 5 ranks · square |
 | Men per unit | 32 as the unit file states — the game multiplies this by your unit size |
 

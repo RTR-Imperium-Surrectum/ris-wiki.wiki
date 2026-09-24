@@ -13,10 +13,10 @@ Pictures are the game's own building art. Where a culture ships none of its own,
 
 | | Level | Cost | Build time | Minimum settlement | Upgrades to |
 |:-:|---|---:|---:|---|---|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__treasury.png" alt="" width="28"> | [Small Treasury](#small-treasury) | 5,000 | 2 | town | Treasury |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__large_treasury.png" alt="" width="28"> | [Treasury](#treasury) | 10,000 | 8 | large town | Great Treasury |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__great_treasury.png" alt="" width="28"> | [Great Treasury](#great-treasury) | 15,000 | 12 | city | Imperial Treasury |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__imperial_treasury.png" alt="" width="28"> | [Imperial Treasury](#imperial-treasury) | 19,000 | 14 | large city | — |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__treasury.png" alt="" width="56"> | [Small Treasury](#small-treasury) | 5,000 | 2 | town | Treasury |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__large_treasury.png" alt="" width="56"> | [Treasury](#treasury) | 10,000 | 8 | large town | Great Treasury |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__great_treasury.png" alt="" width="56"> | [Great Treasury](#great-treasury) | 15,000 | 12 | city | Imperial Treasury |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__imperial_treasury.png" alt="" width="56"> | [Imperial Treasury](#imperial-treasury) | 19,000 | 14 | large city | — |
 
 Costs in denarii, build time in turns.
 
@@ -39,14 +39,29 @@ _Wording varies by culture: 5 versions of this description exist in the game fil
 | Minimum settlement | town |
 | Upgrades to | Treasury |
 
+**Requirements** — all of these must hold before this level can be built.
+
+- your faction is one of 13 factions, listed in the condition below
+- the region does not have the hidden resource `nobuild` (`nobuilding`)
+- the region has the hidden resource `capital`
+- Direct Rule or Homeland — or — the settlement is the AI's
+
+<details>
+<summary>Show the condition as the game files write it</summary>
+
+- `factions { carthaginian, iberian, eastern, anatolian, illyrian, thracian, iranian, arab, indian, greek, w_hellenistic, e_hellenistic, roman, } and nobuilding and hidden_resource capital and direct_govs or not is_player`
+
+</details>
+
 **What it does**
 
 <details>
-<summary>Show 3 effects that apply only in the circumstances shown</summary>
+<summary>Show 4 effects that apply only in the circumstances shown</summary>
 
 - +1 trade income — only when `hidden_resource capital`
 - +5 taxable income — only when `hidden_resource capital`
 - +1 public order (law) — only when `hidden_resource capital`
+- Treasury bonuses only apply in your own current capital, if you moved your capital destroy it in the old capital. If you've captured another factions capital this is yours to plunder! — only when `not hidden_resource capital`
 
 </details>
 
@@ -71,14 +86,29 @@ _Wording varies by culture: 5 versions of this description exist in the game fil
 | Minimum settlement | large town |
 | Upgrades to | Great Treasury |
 
+**Requirements** — all of these must hold before this level can be built.
+
+- your faction is one of 13 factions, listed in the condition below
+- the region does not have the hidden resource `nobuild` (`nobuilding`)
+- the region has the hidden resource `capital`
+- Direct Rule or Homeland — or — the settlement is the AI's
+
+<details>
+<summary>Show the condition as the game files write it</summary>
+
+- `factions { carthaginian, iberian, eastern, anatolian, illyrian, thracian, iranian, arab, indian, greek, w_hellenistic, e_hellenistic, roman, } and nobuilding and hidden_resource capital and direct_govs or not is_player`
+
+</details>
+
 **What it does**
 
 <details>
-<summary>Show 3 effects that apply only in the circumstances shown</summary>
+<summary>Show 4 effects that apply only in the circumstances shown</summary>
 
 - +2 trade income — only when `hidden_resource capital`
 - +10 taxable income — only when `hidden_resource capital`
 - +1 public order (law) — only when `hidden_resource capital`
+- Treasury bonuses only apply in your own current capital, if you moved your capital destroy it in the old capital. If you've captured another factions capital this is yours to plunder! — only when `not hidden_resource capital`
 
 </details>
 
@@ -103,14 +133,29 @@ _Wording varies by culture: 6 versions of this description exist in the game fil
 | Minimum settlement | city |
 | Upgrades to | Imperial Treasury |
 
+**Requirements** — all of these must hold before this level can be built.
+
+- your faction is one of 13 factions, listed in the condition below
+- the region does not have the hidden resource `nobuild` (`nobuilding`)
+- the region has the hidden resource `capital`
+- Direct Rule or Homeland — or — the settlement is the AI's
+
+<details>
+<summary>Show the condition as the game files write it</summary>
+
+- `factions { carthaginian, iberian, eastern, anatolian, illyrian, thracian, iranian, arab, indian, greek, w_hellenistic, e_hellenistic, roman, } and nobuilding and hidden_resource capital and direct_govs or not is_player`
+
+</details>
+
 **What it does**
 
 <details>
-<summary>Show 3 effects that apply only in the circumstances shown</summary>
+<summary>Show 4 effects that apply only in the circumstances shown</summary>
 
 - +2 trade income — only when `hidden_resource capital`
 - +15 taxable income — only when `hidden_resource capital`
 - +2 public order (law) — only when `hidden_resource capital`
+- Treasury bonuses only apply in your own current capital, if you moved your capital destroy it in the old capital. If you've captured another factions capital this is yours to plunder! — only when `not hidden_resource capital`
 
 </details>
 
@@ -132,14 +177,42 @@ _Wording varies by culture: 4 versions of this description exist in the game fil
 | Build time | 14 turns |
 | Minimum settlement | large city |
 
+**Requirements** — all of these must hold before this level can be built.
+
+- your faction is one of 13 factions, listed in the condition below
+- the region does not have the hidden resource `nobuild` (`nobuilding`)
+- the region has the hidden resource `capital`
+- Direct Rule or Homeland — or — the settlement is the AI's
+
+<details>
+<summary>Show the condition as the game files write it</summary>
+
+- `factions { carthaginian, iberian, eastern, anatolian, illyrian, thracian, iranian, arab, indian, greek, w_hellenistic, e_hellenistic, roman, } and nobuilding and hidden_resource capital and direct_govs or not is_player`
+
+</details>
+
 **What it does**
 
 <details>
-<summary>Show 3 effects that apply only in the circumstances shown</summary>
+<summary>Show 4 effects that apply only in the circumstances shown</summary>
 
 - +3 trade income — only when `hidden_resource capital`
 - +20 taxable income — only when `hidden_resource capital`
 - +2 public order (law) — only when `hidden_resource capital`
+- Treasury bonuses only apply in your own current capital, if you moved your capital destroy it in the old capital. If you've captured another factions capital this is yours to plunder! — only when `not hidden_resource capital`
+
+</details>
+
+
+<details>
+<summary>What the shorthands in those conditions stand for (2)</summary>
+
+These are the mod's own, quoted from the game files unchanged.
+
+| Shorthand | Stands for |
+|---|---|
+| `direct_govs` | `building_present governmentC or building_present governmentD` |
+| `nobuilding` | `not hidden_resource nobuild` |
 
 </details>
 

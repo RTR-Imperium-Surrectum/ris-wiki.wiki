@@ -2,18 +2,12 @@
 
 [← all cultures](/Tarnholm/ris-wiki/wiki/cultures) · [all factions](/Tarnholm/ris-wiki/wiki/factions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-Internal token `barbarian`, localised from `BARBARIAN`. **43** factions · **103** of 1,306 provinces at the campaign start · **21** building levels · **2** units
+Internal token `barbarian`, localised from `BARBARIAN`. **43** factions · **103** of 1,306 provinces at the campaign start · **22** building levels · **2** units
 
-<details>
-<summary>Where these answers come from</summary>
-
-**Who is in a culture** is descr_sm_factions.txt, the only file that assigns one. **What a culture lets you build and raise** is read off export_descr_buildings.txt: the word `culture` appears in no `requires` expression in that file, but the engine's faction list takes a culture token as readily as a faction token, and the 22 culture tokens are exactly the tokens in those lists that are not factions and are not `all`. Negated clauses count — blocking something is an effect. **What its settlements look like** comes from descr_cultures.txt and descr_sm_settlements.txt, which disagree about how far up the ladder some cultures go; both are stated. Where nothing in the mod conditions on a culture, the section says so with the number of clauses that were examined.
-
-</details>
 
 ## The factions in it
 
-**43** of the 239 factions in descr_sm_factions.txt are Gallic. Between them they hold **103** of the 1,306 settlements the campaign file places — **7.9%** of the map at turn 0.
+**43** of the 239 factions are Gallic. Between them they hold **103** of the 1,306 settlements the campaign file places — **7.9%** of the map at turn 0.
 
 <details>
 <summary>The 43 factions</summary>
@@ -68,7 +62,7 @@ Internal token `barbarian`, localised from `BARBARIAN`. **43** factions · **103
 
 ## What its factions believe
 
-descr_sm_factions.txt gives every faction a `default religion`. The 43 Gallic factions spread across **2** of them. Culture and belief are separate axes in RIS: a culture does not fix a belief.
+Every faction has a default belief. The 43 Gallic factions spread across **2** of them. Culture and belief are separate axes in RIS: a culture does not fix a belief.
 
 | Belief | Factions | Who |
 |---|---:|---|
@@ -77,9 +71,9 @@ descr_sm_factions.txt gives every faction a `default religion`. The 43 Gallic fa
 
 ## What its settlements look like
 
-descr_sm_settlements.txt gives this culture its own strategy-map buildings: **4** of the 6 rungs have a block, with **6** wall models between them, drawn from the `barb` model set.
+This culture has its own strategy-map buildings: **4** of the 6 rungs have a block, with **6** wall models between them, drawn from the `barb` model set.
 
-**The two files disagree about how far this culture's ladder goes, and this page does not pick one.** descr_cultures.txt gives it `max settlement level: huge_city`, which reaches Huge city. descr_sm_settlements.txt declares no block at Large city or Huge city — so there is no model and no card for those rungs. Which of the two the engine obeys is **not determined** from the mod files.
+**How far this culture's ladder goes is stated two ways, and this page does not pick one.** It is given `max settlement level: huge_city`, which reaches Huge city, but there is no strategy-map block at Large city or Huge city — so no model and no card for those rungs. Which of the two the engine obeys is **not determined**.
 
 <details>
 <summary>What is drawn at each size (4)</summary>
@@ -93,13 +87,13 @@ descr_sm_settlements.txt gives this culture its own strategy-map buildings: **4*
 
 </details>
 
-descr_cultures.txt declares a settlement card of its own for **6** sizes, from the `barbarian` UI art family, and none of those files is in the mod folder — they resolve into the base game's packed data, which these pages do not read.
+This culture has a settlement card of its own for **6** sizes, from the `barbarian` UI art family, and none of those files is in the mod folder — they come from the base game's own art.
 
 Its fort and watchtower are drawn from the same `barbarian` art, with the `watchtower_barb.CAS` watchtower model.
 
 ## How far its settlements can grow
 
-descr_cultures.txt gives this culture the ladder [Village](/Tarnholm/ris-wiki/wiki/sizes-village) < [Town](/Tarnholm/ris-wiki/wiki/sizes-town) < [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) < [City](/Tarnholm/ris-wiki/wiki/sizes-city) < [Large city](/Tarnholm/ris-wiki/wiki/sizes-large_city) < [Huge city](/Tarnholm/ris-wiki/wiki/sizes-huge_city), topping out at **Huge city**.
+This culture's ladder is [Village](/Tarnholm/ris-wiki/wiki/sizes-village) < [Town](/Tarnholm/ris-wiki/wiki/sizes-town) < [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) < [City](/Tarnholm/ris-wiki/wiki/sizes-city) < [Large city](/Tarnholm/ris-wiki/wiki/sizes-large_city) < [Huge city](/Tarnholm/ris-wiki/wiki/sizes-huge_city), topping out at **Huge city**.
 Every one of the 22 cultures declares the same six rungs with the same population figures, so this is not something that tells one culture from another. The numbers are on the [settlement size pages](/Tarnholm/ris-wiki/wiki/sizes).
 
 Its unrest factors are squalor rate **2300**, overcrowding rate **500**, capital distance multiplier **0.2**, which is what all 22 cultures declare.
@@ -108,12 +102,12 @@ Its unrest factors are squalor rate **2300**, overcrowding rate **500**, capital
 
 ### Government levels — 0
 
-_No government level names this culture. All 4 levels of the 4 government chains were checked._
+_No government level names this culture._
 
-### Other building levels — 21
+### Other building levels — 22
 
 <details>
-<summary>The 21 levels</summary>
+<summary>The 22 levels</summary>
 
 | | Level | Chain |
 |:-:|---|---|
@@ -131,7 +125,8 @@ _No government level names this culture. All 4 levels of the 4 government chains
 |  | [**State Mint (Civic)**](/Tarnholm/ris-wiki/wiki/buildings-centralized_mint) | [Centralized Mint](/Tarnholm/ris-wiki/wiki/buildings-centralized_mint) |
 |  | [**Stonehenge**](/Tarnholm/ris-wiki/wiki/buildings-temples_unique) | [Unique Buildings](/Tarnholm/ris-wiki/wiki/buildings-temples_unique) |
 |  | [**Tavern (Leisure)**](/Tarnholm/ris-wiki/wiki/buildings-taverns) | [Taverns](/Tarnholm/ris-wiki/wiki/buildings-taverns) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/barbarian__temple.png" alt="" width="32"> | [**The Carnac Stones**](/Tarnholm/ris-wiki/wiki/buildings-temples_unique) | [Unique Buildings](/Tarnholm/ris-wiki/wiki/buildings-temples_unique) |
+|  | [**Temple of Herakles-Melqart at Gades**](/Tarnholm/ris-wiki/wiki/buildings-temples_unique) | [Unique Buildings](/Tarnholm/ris-wiki/wiki/buildings-temples_unique) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/barbarian__temple.png" alt="" width="64"> | [**The Carnac Stones**](/Tarnholm/ris-wiki/wiki/buildings-temples_unique) | [Unique Buildings](/Tarnholm/ris-wiki/wiki/buildings-temples_unique) |
 |  | [**The Oracle of Amon at Siwa**](/Tarnholm/ris-wiki/wiki/buildings-temples_unique) | [Unique Buildings](/Tarnholm/ris-wiki/wiki/buildings-temples_unique) |
 |  | [**The Oracle of Delphi**](/Tarnholm/ris-wiki/wiki/buildings-temples_unique) | [Unique Buildings](/Tarnholm/ris-wiki/wiki/buildings-temples_unique) |
 |  | [**The Oracle of Dodona**](/Tarnholm/ris-wiki/wiki/buildings-temples_unique) | [Unique Buildings](/Tarnholm/ris-wiki/wiki/buildings-temples_unique) |
@@ -147,12 +142,12 @@ _No government level names this culture. All 4 levels of the 4 government chains
 
 ## What it lets you raise
 
-**2** unit types name this culture in a recruitment gate, out of the 749 distinct units the mod's 29,797 `recruit` lines name. These are the ones open to a Gallic faction *because* it is Gallic — a faction's own roster and the regional units it can raise where it holds the right province are on its own page.
+**2** unit types name this culture in a recruitment gate, out of the 749 distinct units the mod's 29,841 `recruit` lines name. These are the ones open to a Gallic faction *because* it is Gallic — a faction's own roster and the regional units it can raise where it holds the right province are on its own page.
 
 | | Unit | Raised at |
 |:-:|---|---|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/naval_boats.png" alt="" width="41" height="56"> | [**Boats**](/Tarnholm/ris-wiki/wiki/units-naval_boats) | [**Trade Port**](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [**Shipwright**](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [**Dockyard**](/Tarnholm/ris-wiki/wiki/buildings-port_buildings) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/naval_large_boats.png" alt="" width="41" height="56"> | [**Large Boats**](/Tarnholm/ris-wiki/wiki/units-naval_large_boats) | [**Trade Port**](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [**Shipwright**](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [**Dockyard**](/Tarnholm/ris-wiki/wiki/buildings-port_buildings) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/naval_boats.png" alt="" width="41" height="56"> | [**Boats**](/Tarnholm/ris-wiki/wiki/units-naval_boats) | [**Trade Port**](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [**Shipwright**](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [**Dockyard**](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [**The Cothon of Carthage**](/Tarnholm/ris-wiki/wiki/buildings-port_buildings) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/naval_large_boats.png" alt="" width="41" height="56"> | [**Large Boats**](/Tarnholm/ris-wiki/wiki/units-naval_large_boats) | [**Trade Port**](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [**Shipwright**](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [**Dockyard**](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [**The Cothon of Carthage**](/Tarnholm/ris-wiki/wiki/buildings-port_buildings) |
 
 
 
@@ -193,7 +188,7 @@ _No government level names this culture. All 4 levels of the 4 government chains
 | | |
 |---|---|
 | Portrait set | `barbarian` |
-| Counted as civilised | **no** — the engine's `InBarbarianLands` and `InUncivilisedLands` script tests are true in its lands, and its soldiers jump less when charging (descr_cultures.txt's own comment) |
+| Counted as civilised | **no** — the engine's `InBarbarianLands` and `InUncivilisedLands` script tests are true in its lands, and its soldiers jump less when charging |
 | AI assist threshold | 0 |
 | Fort cost | 3,000 |
 | Watchtower cost | 1,000 |

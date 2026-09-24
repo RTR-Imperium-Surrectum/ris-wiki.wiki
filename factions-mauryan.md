@@ -10,7 +10,7 @@
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/mauryan.png" alt="Maurya Empire" width="120" height="120" style="vertical-align:middle">
 
-**[Indian](/Tarnholm/ris-wiki/wiki/cultures-indian)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/indian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Indian](/Tarnholm/ris-wiki/wiki/religions-indian) · **6** settlements · capital **The Road to Palibothra** · **35,700** people · **1** character · **16** faction units · **433** regional
+**[Indian](/Tarnholm/ris-wiki/wiki/cultures-indian)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/indian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Indian](/Tarnholm/ris-wiki/wiki/religions-indian) · **6** settlements · capital **The Road to Palibothra** · **35,700** people · **1** character · **17** faction units · **432** regional
 
 </div>
 
@@ -52,7 +52,7 @@ Maurya Empire begins with **6 settlements** and **35,700** people.
 
 **[Audoumbara](/Tarnholm/ris-wiki/wiki/settlements-Audoumbara), in [Audoumbaria](/Tarnholm/ris-wiki/wiki/regions-Audoumbaria)** — [Small Colony](/Tarnholm/ris-wiki/wiki/buildings-colony), [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Direct Rule, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Slash and Burn (Crops)](/Tarnholm/ris-wiki/wiki/buildings-shifting_cultivation), [Elephant Hunters (Rural)](/Tarnholm/ris-wiki/wiki/buildings-ivory_trade)
 
-**[Pimprama](/Tarnholm/ris-wiki/wiki/settlements-Pimprama), in [Adraistaia](/Tarnholm/ris-wiki/wiki/regions-Adraistaia)** — [Large Colony](/Tarnholm/ris-wiki/wiki/buildings-colony), [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Small Stone Wall](/Tarnholm/ris-wiki/wiki/buildings-defenses), Direct Rule, [Sewers (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Paved Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Assart Clearings (Crops)](/Tarnholm/ris-wiki/wiki/buildings-shifting_cultivation), [Temple](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Brewing Quarter (Urban)](/Tarnholm/ris-wiki/wiki/buildings-grain_industry)
+**[Pimprama](/Tarnholm/ris-wiki/wiki/settlements-Pimprama), in [Adraistaia](/Tarnholm/ris-wiki/wiki/regions-Adraistaia)** — [Large Colony](/Tarnholm/ris-wiki/wiki/buildings-colony), [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Small Stone Wall](/Tarnholm/ris-wiki/wiki/buildings-defenses), Direct Rule, [Sewers (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Paved Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Training Grounds](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Assart Clearings (Crops)](/Tarnholm/ris-wiki/wiki/buildings-shifting_cultivation), [Temple](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Brewing Quarter (Urban)](/Tarnholm/ris-wiki/wiki/buildings-grain_industry)
 
 **[Sangala](/Tarnholm/ris-wiki/wiki/settlements-Sangala), in [Kathaia](/Tarnholm/ris-wiki/wiki/regions-Kathaia)** — [Small Colony](/Tarnholm/ris-wiki/wiki/buildings-colony), [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Direct Rule, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Irrigation Ditches (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Orchards (Rural)](/Tarnholm/ris-wiki/wiki/buildings-agroforestry)
 
@@ -69,12 +69,13 @@ Maurya Empire begins with **6 settlements** and **35,700** people.
 
 ## Units you can recruit
 
-449 unit types are available to Maurya Empire: 16 faction units and 433 regional. The requirement column is what the mod states for the easiest route to that unit.
+449 unit types are available to Maurya Empire: 17 faction units and 432 regional. The requirement column is what the mod states for the easiest route to that unit.
 
 ### Faction units
 
 | Unit | Requires |
 |---|---|
+| [Indian War Elephants](/Tarnholm/ris-wiki/wiki/units-indian_elephants) | Tier 2 Military Industrial Complex · Elephants |
 | [Ballistas](/Tarnholm/ris-wiki/wiki/units-ballistas) | Government Building · not [Academies](/Tarnholm/ris-wiki/wiki/buildings-academic) |
 | [Indian Archers](/Tarnholm/ris-wiki/wiki/units-indian_archers) | Garrison Building or Tier 1 Military Industrial Complex |
 | [Indian Cavalry](/Tarnholm/ris-wiki/wiki/units-indian_cavalry) | Tier 2 Military Industrial Complex |
@@ -95,7 +96,7 @@ Maurya Empire begins with **6 settlements** and **35,700** people.
 ### Regional units (AOR)
 
 <details>
-<summary><strong>Show all 433 regional units</strong></summary>
+<summary><strong>Show all 432 regional units</strong></summary>
 
 | Unit | Requires |
 |---|---|
@@ -145,7 +146,7 @@ Maurya Empire begins with **6 settlements** and **35,700** people.
 | [Asian Skirmishers](/Tarnholm/ris-wiki/wiki/units-asian_skirmishers) | Garrison Building or Tier 1 Military Industrial Complex · Asian area of recruitment · not Isaurian area of recruitment · not Persian area of recruitment · not Phrygian area of recruitment · not Greco bactrian area of recruitment · not Greek area of recruitment · not Cilician area of recruitment · not Cappadocian area of recruitment · Any Government \| Tier 2 Colony not built |
 | [Asian Slingers](/Tarnholm/ris-wiki/wiki/units-asian_slingers) | Garrison Building or Tier 1 Military Industrial Complex · Asian area of recruitment · not Caucasian area of recruitment · not Greek area of recruitment · not Galatian area of recruitment · not Phrygian area of recruitment · not Pamphylian area of recruitment · not Cilician area of recruitment · not Cappadocian area of recruitment · Any Government \| Tier 2 Colony not built |
 | [Athamanian Peltasts](/Tarnholm/ris-wiki/wiki/units-athamanian_peltasts) | Tier 2 Military Industrial Complex · Athamanian area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built |
-| [Athenian Epibatai](/Tarnholm/ris-wiki/wiki/units-athenian_epibatai) | Trade Port · Athenian area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built |
+| [Athenian Epibatai](/Tarnholm/ris-wiki/wiki/units-athenian_epibatai) | Trade Port · Garrison Building or Tier 1 Military Industrial Complex · Athenian area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built |
 | [Athenian Hoplites](/Tarnholm/ris-wiki/wiki/units-athenian_hoplites) | Garrison Building or Tier 1 Military Industrial Complex · Athenian area of recruitment · Any Government \| Tier 2 Colony not built |
 | [Athenian Peripoloi](/Tarnholm/ris-wiki/wiki/units-athenian_peripoloi) | Garrison Building or Tier 1 Military Industrial Complex · Athenian area of recruitment · Any Government \| Tier 2 Colony not built |
 | [Athenian Xystophoroi](/Tarnholm/ris-wiki/wiki/units-athenian_xystophoroi) | Tier 2 Military Industrial Complex · Athenian area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built |
@@ -159,10 +160,10 @@ Maurya Empire begins with **6 settlements** and **35,700** people.
 | [Bastarnian Swordsmen](/Tarnholm/ris-wiki/wiki/units-bastarnian_swordsmen) | Tier 2 Military Industrial Complex · Bastarnian area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built |
 | [Belgic Champions](/Tarnholm/ris-wiki/wiki/units-belgic_champions) | Tier 2 Military Industrial Complex · Belgic area of recruitment · Dependency only \| Tier 1 Colony not built |
 | [Belgic Infantry](/Tarnholm/ris-wiki/wiki/units-belgic_infantry) | Garrison Building or Tier 1 Military Industrial Complex · Belgic area of recruitment · Any Government \| Tier 2 Colony not built |
-| [Celtic Spearmen](/Tarnholm/ris-wiki/wiki/units-bellovacian_infantry) | Garrison Building or Tier 1 Military Industrial Complex · Gallic area of recruitment or Galatian area of recruitment or Belgic area of recruitment · Any Government \| Tier 2 Colony not built |
+| [Celtic Spearmen](/Tarnholm/ris-wiki/wiki/units-bellovacian_infantry) | Garrison Building or Tier 1 Military Industrial Complex · Gallic area of recruitment · Any Government \| Tier 2 Colony not built |
 | [Bessian Swordsmen](/Tarnholm/ris-wiki/wiki/units-bessian_swordsmen) | Garrison Building or Tier 1 Military Industrial Complex · Bessian area of recruitment · Any Government \| Tier 2 Colony not built |
 | [Bithynian Cavalry](/Tarnholm/ris-wiki/wiki/units-bithynian_cavalry) | Tier 2 Military Industrial Complex · Bithynian area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built |
-| [Bithynian Epibatai](/Tarnholm/ris-wiki/wiki/units-bithynian_epibatai) | Trade Port · Reforms 2 · Bithynian area of recruitment · not Phrygian area of recruitment · Any Government \| Tier 2 Colony not built |
+| [Bithynian Epibatai](/Tarnholm/ris-wiki/wiki/units-bithynian_epibatai) | Trade Port · Garrison Building or Tier 1 Military Industrial Complex · Reforms 2 · Bithynian area of recruitment · not Phrygian area of recruitment · Any Government \| Tier 2 Colony not built |
 | [Bithynian Hoplites](/Tarnholm/ris-wiki/wiki/units-bithynian_hoplites) | Tier 2 Military Industrial Complex · Bithynian area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built |
 | [Bithynian Noble Cavalry](/Tarnholm/ris-wiki/wiki/units-bithynian_noble_cavalry) | Tier 2 Military Industrial Complex · Bithynian area of recruitment · Dependency only \| Tier 1 Colony not built |
 | [Bithynian Thureophoroi Cavalry](/Tarnholm/ris-wiki/wiki/units-bithynian_thureophoroi_cavalry) | Garrison Building or Tier 1 Military Industrial Complex · Reforms 2 · Bithynian area of recruitment · Any Government \| Tier 2 Colony not built |
@@ -176,13 +177,13 @@ Maurya Empire begins with **6 settlements** and **35,700** people.
 | [Brittonic Slingers](/Tarnholm/ris-wiki/wiki/units-brittonic_slingers) | Garrison Building or Tier 1 Military Industrial Complex · Brittonic area of recruitment · Any Government \| Tier 2 Colony not built |
 | [Brittonic Spearmen](/Tarnholm/ris-wiki/wiki/units-brittonic_spearmen) | Garrison Building or Tier 1 Military Industrial Complex · Brittonic area of recruitment · Any Government \| Tier 2 Colony not built |
 | [Brittonic Swordsmen](/Tarnholm/ris-wiki/wiki/units-brittonic_swordsmen) | Garrison Building or Tier 1 Military Industrial Complex · Brittonic area of recruitment · not Caledonian area of recruitment · Any Government \| Tier 2 Colony not built |
-| [Byzantine Epibatai](/Tarnholm/ris-wiki/wiki/units-byzantine_epibatai) | Trade Port · Byzantine area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built |
+| [Byzantine Epibatai](/Tarnholm/ris-wiki/wiki/units-byzantine_epibatai) | Trade Port · Garrison Building or Tier 1 Military Industrial Complex · Byzantine area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built |
 | [Iberian Tribesmen](/Tarnholm/ris-wiki/wiki/units-caetrati) | Garrison Building or Tier 1 Military Industrial Complex · Iberian area of recruitment · Any Government \| Tier 2 Colony not built |
 | [Caetrati Cavalry](/Tarnholm/ris-wiki/wiki/units-caetrati_cavalry) | Garrison Building or Tier 1 Military Industrial Complex · Iberian area of recruitment · not Cantabrian area of recruitment · Any Government \| Tier 2 Colony not built |
 | [Caetrati Infantry](/Tarnholm/ris-wiki/wiki/units-caetrati_swordsmen) | Garrison Building or Tier 1 Military Industrial Complex · Iberian area of recruitment · Any Government \| Tier 2 Colony not built |
 | [Caledonian Swordsmen](/Tarnholm/ris-wiki/wiki/units-caledonian_swordsman) | Garrison Building or Tier 1 Military Industrial Complex · Caledonian area of recruitment · Any Government \| Tier 2 Colony not built |
 | [Campanian Cavalry](/Tarnholm/ris-wiki/wiki/units-campanian_cavalry) | Garrison Building or Tier 1 Military Industrial Complex · Campanian area of recruitment · Any Government \| Tier 2 Colony not built |
-| [Campanian Heavy Cavalry](/Tarnholm/ris-wiki/wiki/units-campanian_heavy_cavalry) | Tier 3 Military Industrial Complex · Requires horses resource, if not available locally you can build Fine Horse Exports to supply it · Campanian area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built |
+| [Campanian Heavy Cavalry](/Tarnholm/ris-wiki/wiki/units-campanian_heavy_cavalry) | Tier 2 Military Industrial Complex · Requires horses resource, if not available locally you can build Fine Horse Exports to supply it · Campanian area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built |
 | [Campanian Hoplites](/Tarnholm/ris-wiki/wiki/units-campanian_hoplites) | Tier 2 Military Industrial Complex · Campanian area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built |
 | [Campanian Javelinmen](/Tarnholm/ris-wiki/wiki/units-campanian_javelinmen) | Tier 2 Military Industrial Complex · Campanian area of recruitment · Any Government \| Tier 2 Colony not built |
 | [Campanian Thureophoroi](/Tarnholm/ris-wiki/wiki/units-campanian_thureophoroi) | Tier 2 Military Industrial Complex · Campanian area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built |
@@ -237,9 +238,9 @@ Maurya Empire begins with **6 settlements** and **35,700** people.
 | [Elian Hoplites](/Tarnholm/ris-wiki/wiki/units-elian_hoplites) | Tier 2 Military Industrial Complex · Elean area of recruitment · Dependency only \| Tier 1 Colony not built |
 | [Emporionite Hoplites](/Tarnholm/ris-wiki/wiki/units-emporionite_hoplites) | Garrison Building or Tier 1 Military Industrial Complex · Emporitan area of recruitment · Any Government \| Tier 2 Colony not built |
 | [Etennian Hoplites](/Tarnholm/ris-wiki/wiki/units-etennian_hoplites) | Garrison Building or Tier 1 Military Industrial Complex · Etennian area of recruitment · Any Government \| Tier 2 Colony not built |
-| [Etruscan Elite Swordsmen](/Tarnholm/ris-wiki/wiki/units-etruscan_elite_swordsmen) | Tier 3 Military Industrial Complex · Etruscan area of recruitment · Dependency only \| Tier 1 Colony not built |
-| [Etruscan Heavy Cavalry](/Tarnholm/ris-wiki/wiki/units-etruscan_heavy_cavalry) | Tier 3 Military Industrial Complex · Requires horses resource, if not available locally you can build Fine Horse Exports to supply it · Etruscan area of recruitment · Dependency only \| Tier 1 Colony not built |
-| [Etruscan Hoplites](/Tarnholm/ris-wiki/wiki/units-etruscan_hoplite) | Tier 3 Military Industrial Complex · Etruscan area of recruitment · not Faliscan area of recruitment · Dependency only \| Tier 1 Colony not built |
+| [Etruscan Elite Swordsmen](/Tarnholm/ris-wiki/wiki/units-etruscan_elite_swordsmen) | Tier 2 Military Industrial Complex · Etruscan area of recruitment · Dependency only \| Tier 1 Colony not built |
+| [Etruscan Heavy Cavalry](/Tarnholm/ris-wiki/wiki/units-etruscan_heavy_cavalry) | Tier 2 Military Industrial Complex · Requires horses resource, if not available locally you can build Fine Horse Exports to supply it · Etruscan area of recruitment · Dependency only \| Tier 1 Colony not built |
+| [Etruscan Hoplites](/Tarnholm/ris-wiki/wiki/units-etruscan_hoplite) | Tier 2 Military Industrial Complex · Etruscan area of recruitment · not Faliscan area of recruitment · Dependency only \| Tier 1 Colony not built |
 | [Etruscan Javelinmen](/Tarnholm/ris-wiki/wiki/units-etruscan_javelinmen) | Garrison Building or Tier 1 Military Industrial Complex · Etruscan area of recruitment · Any Government \| Tier 2 Colony not built |
 | [Etruscan Lancer Cavalry](/Tarnholm/ris-wiki/wiki/units-etruscan_lancer_cavalry) | Tier 2 Military Industrial Complex · Etruscan area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built |
 | [Etruscan Light Swordsmen](/Tarnholm/ris-wiki/wiki/units-etruscan_light_swordsmen) | Tier 2 Military Industrial Complex · Etruscan area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built |
@@ -258,7 +259,7 @@ Maurya Empire begins with **6 settlements** and **35,700** people.
 | [Galatian Warband](/Tarnholm/ris-wiki/wiki/units-galatian_warbands) | Garrison Building or Tier 1 Military Industrial Complex · Galatian area of recruitment · Any Government \| Tier 2 Colony not built |
 | [Galato-Thracian Warband](/Tarnholm/ris-wiki/wiki/units-galato_thracian_warband) | Garrison Building or Tier 1 Military Industrial Complex · Galato-thracian area of recruitment · Any Government \| Tier 2 Colony not built |
 | [Celtic Heavy Swordsmen](/Tarnholm/ris-wiki/wiki/units-gallic_ambacti) | Tier 2 Military Industrial Complex · Gallic area of recruitment · not Allobrogian area of recruitment · not Belgic area of recruitment · not Salluvian area of recruitment · not Volcaean area of recruitment · Dependency only \| Tier 1 Colony not built |
-| [Celtic Light Cavalry](/Tarnholm/ris-wiki/wiki/units-gallic_light_cavalry) | Garrison Building or Tier 1 Military Industrial Complex · Gallic area of recruitment or Galatian area of recruitment or Belgic area of recruitment · not Aeduian area of recruitment · Any Government \| Tier 2 Colony not built |
+| [Celtic Light Cavalry](/Tarnholm/ris-wiki/wiki/units-gallic_light_cavalry) | Garrison Building or Tier 1 Military Industrial Complex · Gallic area of recruitment · not Aeduian area of recruitment · Any Government \| Tier 2 Colony not built |
 | [Gautic Freemen](/Tarnholm/ris-wiki/wiki/units-gautic_freemen) | Tier 2 Military Industrial Complex · Gothonic area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built |
 | [Getic Archers](/Tarnholm/ris-wiki/wiki/units-getic_archers) | Garrison Building or Tier 1 Military Industrial Complex · Getic area of recruitment · not Galatian area of recruitment · Any Government \| Tier 2 Colony not built |
 | [Getic Heavy Infantry](/Tarnholm/ris-wiki/wiki/units-getic_heavy_infantry) | Tier 2 Military Industrial Complex · Getic area of recruitment · not Tylisian area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built |
@@ -276,7 +277,7 @@ Maurya Empire begins with **6 settlements** and **35,700** people.
 | [Greek Thorakitai](/Tarnholm/ris-wiki/wiki/units-greek_thorakitai) | Tier 2 Military Industrial Complex · Reforms · Greek area of recruitment · not Achaian area of recruitment · not Aitolian area of recruitment · not Massaliote area of recruitment · not Syracusan area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built |
 | [Harian Night Fighters](/Tarnholm/ris-wiki/wiki/units-harian_night_fighters) | Tier 2 Military Industrial Complex · Harian area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built |
 | [Allobrogian Infantry](/Tarnholm/ris-wiki/wiki/units-helvetian_infantry) | Tier 2 Military Industrial Complex · Allobrogian area of recruitment · Dependency only \| Tier 1 Colony not built |
-| [Herakleiote Epibatai](/Tarnholm/ris-wiki/wiki/units-herakleiote_epibatai) | Trade Port · Herakleiote area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built |
+| [Herakleiote Epibatai](/Tarnholm/ris-wiki/wiki/units-herakleiote_epibatai) | Trade Port · Garrison Building or Tier 1 Military Industrial Complex · Herakleiote area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built |
 | [Herakleiote Hoplites](/Tarnholm/ris-wiki/wiki/units-herakleiote_hoplites) | Garrison Building or Tier 1 Military Industrial Complex · Herakleiote area of recruitment · Any Government \| Tier 2 Colony not built |
 | [Herakleiote Horophylakes](/Tarnholm/ris-wiki/wiki/units-herakleiote_horophylakes) | Tier 2 Military Industrial Complex · Herakleiote area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built |
 | [Histri Axe Cavalry](/Tarnholm/ris-wiki/wiki/units-histri_axe_cavalry) | Garrison Building or Tier 1 Military Industrial Complex · Histrian area of recruitment · Any Government \| Tier 2 Colony not built |
@@ -299,16 +300,15 @@ Maurya Empire begins with **6 settlements** and **35,700** people.
 | [Northern Illyrian Axemen](/Tarnholm/ris-wiki/wiki/units-illyrian_thureophoroi) | Garrison Building or Tier 1 Military Industrial Complex · Northern illyrian area of recruitment · Any Government \| Tier 2 Colony not built |
 | [Illyrian Thureophoroi Cavalry](/Tarnholm/ris-wiki/wiki/units-illyrian_thureophoroi_cavalry) | Garrison Building or Tier 1 Military Industrial Complex · Reforms · Southern illyrian area of recruitment · Northern illyrian area of recruitment · not Daesitiate area of recruitment · not Pannonian area of recruitment · Any Government \| Tier 2 Colony not built |
 | [Southern Illyrian Skirmishers](/Tarnholm/ris-wiki/wiki/units-illyrian_warband) | Tier 2 Military Industrial Complex · Southern illyrian area of recruitment · not Labeataean area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built |
-| [Indian War Elephants](/Tarnholm/ris-wiki/wiki/units-indian_elephants) | Tier 2 Military Industrial Complex · Elephants · not Libyan area of recruitment · not Egyptian area of recruitment · not Numidian area of recruitment · not Ptolemaic · not Ethiopian area of recruitment · not Arab area of recruitment · Dependency only \| Tier 1 Colony not built |
 | [Indo-Greek Hoplites](/Tarnholm/ris-wiki/wiki/units-indo_greek_hoplites) | Tier 2 Military Industrial Complex · Indo greek area of recruitment · Dependency only \| Tier 1 Colony not built |
 | [Insubrian Infantry](/Tarnholm/ris-wiki/wiki/units-insubrian_infantry) | Tier 2 Military Industrial Complex · Insubrian area of recruitment · Dependency only \| Tier 1 Colony not built |
-| [Ionian Epibatai](/Tarnholm/ris-wiki/wiki/units-ionian_epibatai) | Trade Port · Ionian area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built |
+| [Ionian Epibatai](/Tarnholm/ris-wiki/wiki/units-ionian_epibatai) | Trade Port · Garrison Building or Tier 1 Military Industrial Complex · Ionian area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built |
 | [Isaurian Marauders](/Tarnholm/ris-wiki/wiki/units-isaurian_marauders) | Garrison Building or Tier 1 Military Industrial Complex · Isaurian area of recruitment · Any Government \| Tier 2 Colony not built |
-| [Issaian Epibatai](/Tarnholm/ris-wiki/wiki/units-issaian_epibatai) | Trade Port · Issaian area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built |
+| [Issaian Epibatai](/Tarnholm/ris-wiki/wiki/units-issaian_epibatai) | Trade Port · Garrison Building or Tier 1 Military Industrial Complex · Issaian area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built |
 | [Issaian Heavy Infantry](/Tarnholm/ris-wiki/wiki/units-issaian_heavy_infantry) | Tier 2 Military Industrial Complex · Issaian area of recruitment · Dependency only \| Tier 1 Colony not built |
 | [Issaian Hoplites](/Tarnholm/ris-wiki/wiki/units-issaian_hoplites) | Garrison Building or Tier 1 Military Industrial Complex · Issaian area of recruitment · Any Government \| Tier 2 Colony not built |
 | [Istrian Archers](/Tarnholm/ris-wiki/wiki/units-istrian_archers) | Tier 2 Military Industrial Complex · Istrian area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built |
-| [Italiote Epibatai](/Tarnholm/ris-wiki/wiki/units-italiote_epibatai) | Trade Port · Italiote area of recruitment · Any Government \| Tier 2 Colony not built |
+| [Italiote Epibatai](/Tarnholm/ris-wiki/wiki/units-italiote_epibatai) | Trade Port · Garrison Building or Tier 1 Military Industrial Complex · Italiote area of recruitment · Any Government \| Tier 2 Colony not built |
 | [Italiote Hoplites](/Tarnholm/ris-wiki/wiki/units-italiote_hoplites) | Garrison Building or Tier 1 Military Industrial Complex · Italiote area of recruitment · Any Government \| Tier 2 Colony not built |
 | [Judaean Spearmen](/Tarnholm/ris-wiki/wiki/units-judaean_spearmen) | Garrison Building or Tier 1 Military Industrial Complex · Judaean area of recruitment · Any Government \| Tier 2 Colony not built |
 | [Kabylian Lancers](/Tarnholm/ris-wiki/wiki/units-kabylian_lancers) | Tier 2 Military Industrial Complex · Kabylean area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built |
@@ -329,17 +329,17 @@ Maurya Empire begins with **6 settlements** and **35,700** people.
 | [Kushite Spearmen](/Tarnholm/ris-wiki/wiki/units-kushite_spearmen) | Garrison Building or Tier 1 Military Industrial Complex · Ethiopian area of recruitment · not Macedonian area of recruitment · Any Government \| Tier 2 Colony not built |
 | [Kyrenaian Hoplites](/Tarnholm/ris-wiki/wiki/units-kyrenaian_hoplites) | Garrison Building or Tier 1 Military Industrial Complex · Kyrenaean area of recruitment · Any Government \| Tier 2 Colony not built |
 | [Kyzikan Aspidophoroi](/Tarnholm/ris-wiki/wiki/units-kyzikan_aspidophoroi) | Tier 2 Military Industrial Complex · Reforms 2 · Kyzikan area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built |
-| [Kyzikan Epibatai](/Tarnholm/ris-wiki/wiki/units-kyzikan_epibatai) | Trade Port · Kyzikan area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built |
+| [Kyzikan Epibatai](/Tarnholm/ris-wiki/wiki/units-kyzikan_epibatai) | Trade Port · Garrison Building or Tier 1 Military Industrial Complex · Kyzikan area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built |
 | [Kyzikan Hoplites](/Tarnholm/ris-wiki/wiki/units-kyzikan_hoplites) | Garrison Building or Tier 1 Military Industrial Complex · Kyzikan area of recruitment · Any Government \| Tier 2 Colony not built |
 | [Labeataean Light Infantry](/Tarnholm/ris-wiki/wiki/units-labeataean_light_infantry) | Garrison Building or Tier 1 Military Industrial Complex · Labeataean area of recruitment · Any Government \| Tier 2 Colony not built |
 | [Labeataean Thureophoroi](/Tarnholm/ris-wiki/wiki/units-labeataean_thureophoroi) | Tier 2 Military Industrial Complex · Reforms · Labeataean area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built |
 | [Achaian Xystophoroi (Reformed)](/Tarnholm/ris-wiki/wiki/units-late_achaian_xystophoroi) | Tier 2 Military Industrial Complex · Reforms 2 · Achaian area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built |
 | [Latin Cohort](/Tarnholm/ris-wiki/wiki/units-latin_cohort) | Tier 2 Military Industrial Complex · Latin area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built · Polybian reforms · not Marian reforms |
-| [Latin Equites](/Tarnholm/ris-wiki/wiki/units-latin_equites) | Tier 3 Military Industrial Complex · Latin area of recruitment · Dependency only \| Tier 1 Colony not built · not Polybian reforms · not Marian reforms |
-| [Latin Hastati](/Tarnholm/ris-wiki/wiki/units-latin_hastati) | Tier 2 Military Industrial Complex · Latin area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built · not Polybian reforms · not Marian reforms |
-| [Latin Principes](/Tarnholm/ris-wiki/wiki/units-latin_principes) | Tier 3 Military Industrial Complex · Latin area of recruitment · Dependency only \| Tier 1 Colony not built · not Polybian reforms · not Marian reforms |
-| [Latin Triarii](/Tarnholm/ris-wiki/wiki/units-latin_triarii) | Tier 3 Military Industrial Complex · Latin area of recruitment · Dependency only \| Tier 1 Colony not built · not Polybian reforms · not Marian reforms |
-| [Liburnian Marines](/Tarnholm/ris-wiki/wiki/units-liburnian_marines) | Tier 2 Military Industrial Complex · Liburnian area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built |
+| [Latin Equites](/Tarnholm/ris-wiki/wiki/units-latin_equites) | Tier 2 Military Industrial Complex · Latin area of recruitment · Dependency only \| Tier 1 Colony not built · not Polybian reforms · not Marian reforms |
+| [Latin Hastati](/Tarnholm/ris-wiki/wiki/units-latin_hastati) | Garrison Building or Tier 1 Military Industrial Complex · Latin area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built · not Polybian reforms · not Marian reforms |
+| [Latin Principes](/Tarnholm/ris-wiki/wiki/units-latin_principes) | Tier 2 Military Industrial Complex · Latin area of recruitment · Dependency only \| Tier 1 Colony not built · not Polybian reforms · not Marian reforms |
+| [Latin Triarii](/Tarnholm/ris-wiki/wiki/units-latin_triarii) | Tier 2 Military Industrial Complex · Latin area of recruitment · Dependency only \| Tier 1 Colony not built · not Polybian reforms · not Marian reforms |
+| [Liburnian Marines](/Tarnholm/ris-wiki/wiki/units-liburnian_marines) | Garrison Building or Tier 1 Military Industrial Complex · Liburnian area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built |
 | [Liburnian Pirates](/Tarnholm/ris-wiki/wiki/units-liburnian_pirates) | Garrison Building or Tier 1 Military Industrial Complex · Liburnian area of recruitment · Any Government \| Tier 2 Colony not built |
 | [Liburnian Thureophoroi](/Tarnholm/ris-wiki/wiki/units-liburnian_thureophoroi) | Tier 2 Military Industrial Complex · Reforms 2 · Liburnian area of recruitment · Dependency only \| Tier 1 Colony not built |
 | [Libyan Light Infantry](/Tarnholm/ris-wiki/wiki/units-libyan_light_infantry) | Garrison Building or Tier 1 Military Industrial Complex · Libyan area of recruitment · not Numidian area of recruitment · Any Government \| Tier 2 Colony not built |
@@ -349,7 +349,7 @@ Maurya Empire begins with **6 settlements** and **35,700** people.
 | [Lycian Archers](/Tarnholm/ris-wiki/wiki/units-lycian_archers) | Garrison Building or Tier 1 Military Industrial Complex · Lycian area of recruitment · Any Government \| Tier 2 Colony not built |
 | [Lycian Drepanophoroi](/Tarnholm/ris-wiki/wiki/units-lycian_drepanophoroi) | Garrison Building or Tier 1 Military Industrial Complex · Lycian area of recruitment · Any Government \| Tier 2 Colony not built |
 | [Lycian Hoplites](/Tarnholm/ris-wiki/wiki/units-lycian_infantry) | Garrison Building or Tier 1 Military Industrial Complex · Lycian area of recruitment · Any Government \| Tier 2 Colony not built |
-| [Lycian Marines](/Tarnholm/ris-wiki/wiki/units-lycian_marines) | Trade Port · Lycian area of recruitment · Any Government \| Tier 2 Colony not built |
+| [Lycian Marines](/Tarnholm/ris-wiki/wiki/units-lycian_marines) | Trade Port · Garrison Building or Tier 1 Military Industrial Complex · Lycian area of recruitment · Any Government \| Tier 2 Colony not built |
 | [Lydian Akontistai](/Tarnholm/ris-wiki/wiki/units-lydian_akontistai) | Garrison Building or Tier 1 Military Industrial Complex · Lydian area of recruitment · Any Government \| Tier 2 Colony not built |
 | [Lydian Hippakontistai](/Tarnholm/ris-wiki/wiki/units-lydian_hippakontistai) | Garrison Building or Tier 1 Military Industrial Complex · Lydian area of recruitment · Any Government \| Tier 2 Colony not built |
 | [Lyttian Hetairoi](/Tarnholm/ris-wiki/wiki/units-lyttian_hetairoi) | Tier 2 Military Industrial Complex · Lyttian area of recruitment · Dependency only \| Tier 1 Colony not built |
@@ -366,11 +366,11 @@ Maurya Empire begins with **6 settlements** and **35,700** people.
 | [Masdyenian Infantry](/Tarnholm/ris-wiki/wiki/units-masdyenian_infantry) | Tier 2 Military Industrial Complex · Paphlagonian area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built |
 | [Maskat Pirates](/Tarnholm/ris-wiki/wiki/units-maskat_pirates) | Tier 2 Military Industrial Complex · Macian area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built |
 | [Massaliote Archers](/Tarnholm/ris-wiki/wiki/units-massaliote_archer) | Tier 2 Military Industrial Complex · Massaliote area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built |
-| [Massaliote Epibatai](/Tarnholm/ris-wiki/wiki/units-massaliote_epibatai) | Trade Port · Massaliote area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built |
+| [Massaliote Epibatai](/Tarnholm/ris-wiki/wiki/units-massaliote_epibatai) | Trade Port · Garrison Building or Tier 1 Military Industrial Complex · Massaliote area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built |
 | [Massaliote Hoplites](/Tarnholm/ris-wiki/wiki/units-massaliote_hoplites) | Garrison Building or Tier 1 Military Industrial Complex · Massaliote area of recruitment · Any Government \| Tier 2 Colony not built |
 | [Massaliote Thorakitai](/Tarnholm/ris-wiki/wiki/units-massaliote_thorakitai) | Tier 2 Military Industrial Complex · Reforms · Massaliote area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built |
 | [Median Spearmen](/Tarnholm/ris-wiki/wiki/units-median_spearmen) | Garrison Building or Tier 1 Military Industrial Complex · Median area of recruitment · Any Government \| Tier 2 Colony not built |
-| [Messapian Heavy Cavalry](/Tarnholm/ris-wiki/wiki/units-messapian_heavy_cavalry) | Tier 3 Military Industrial Complex · Messapian area of recruitment · Requires horses resource, if not available locally you can build Fine Horse Exports to supply it · Dependency only \| Tier 1 Colony not built |
+| [Messapian Heavy Cavalry](/Tarnholm/ris-wiki/wiki/units-messapian_heavy_cavalry) | Tier 2 Military Industrial Complex · Messapian area of recruitment · Requires horses resource, if not available locally you can build Fine Horse Exports to supply it · Dependency only \| Tier 1 Colony not built |
 | [Messapian Hoplite](/Tarnholm/ris-wiki/wiki/units-messapian_hoplite) | Tier 2 Military Industrial Complex · Messapian area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built |
 | [Messapian Javelinmen](/Tarnholm/ris-wiki/wiki/units-messapian_javelinmen) | Garrison Building or Tier 1 Military Industrial Complex · Messapian area of recruitment · Any Government \| Tier 2 Colony not built |
 | [Messapian Lancer Cavalry](/Tarnholm/ris-wiki/wiki/units-messapian_lancer_cavalry) | Tier 2 Military Industrial Complex · Messapian area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built |
@@ -402,7 +402,7 @@ Maurya Empire begins with **6 settlements** and **35,700** people.
 | [Oscan Axemen](/Tarnholm/ris-wiki/wiki/units-oscan_axemen) | Tier 2 Military Industrial Complex · Oscan area of recruitment · not Samnite area of recruitment · Dependency only \| Tier 1 Colony not built |
 | [Oscan Cavalry](/Tarnholm/ris-wiki/wiki/units-oscan_cavalry) | Tier 2 Military Industrial Complex · Oscan area of recruitment · not Campanian area of recruitment · not Frentanian area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built |
 | [Oscan Heavy Skirmishers](/Tarnholm/ris-wiki/wiki/units-oscan_heavy_skirmisher) | Tier 2 Military Industrial Complex · Oscan southern area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built |
-| [Oscan Hoplites](/Tarnholm/ris-wiki/wiki/units-oscan_hoplites) | Tier 3 Military Industrial Complex · Oscan area of recruitment · not Samnite area of recruitment · not Campanian area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built |
+| [Oscan Hoplites](/Tarnholm/ris-wiki/wiki/units-oscan_hoplites) | Tier 2 Military Industrial Complex · Oscan area of recruitment · not Samnite area of recruitment · not Campanian area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built |
 | [Oscan Javelinmen](/Tarnholm/ris-wiki/wiki/units-oscan_javelinmen) | Garrison Building or Tier 1 Military Industrial Complex · Oscan area of recruitment · not Campanian area of recruitment · Any Government \| Tier 2 Colony not built |
 | [Oscan Light Cavalry](/Tarnholm/ris-wiki/wiki/units-oscan_light_cavalry) | Garrison Building or Tier 1 Military Industrial Complex · Oscan area of recruitment · Any Government \| Tier 2 Colony not built |
 | [Oscan Spearmen](/Tarnholm/ris-wiki/wiki/units-oscan_spearmen) | Garrison Building or Tier 1 Military Industrial Complex · Oscan area of recruitment · not Oscan southern area of recruitment · Any Government \| Tier 2 Colony not built |
@@ -435,7 +435,7 @@ Maurya Empire begins with **6 settlements** and **35,700** people.
 | [Phrygian Javelinmen](/Tarnholm/ris-wiki/wiki/units-phrygian_javelinmen) | Garrison Building or Tier 1 Military Industrial Complex · Phrygian area of recruitment · not Mysian area of recruitment · not Paphlagonian area of recruitment · not Galatian area of recruitment · Any Government \| Tier 2 Colony not built |
 | [Phrygian Slingers](/Tarnholm/ris-wiki/wiki/units-phrygian_slingers) | Garrison Building or Tier 1 Military Industrial Complex · Phrygian area of recruitment · not Paphlagonian area of recruitment · Any Government \| Tier 2 Colony not built |
 | [Phrygian Spearmen](/Tarnholm/ris-wiki/wiki/units-phrygian_spearmen) | Garrison Building or Tier 1 Military Industrial Complex · Phrygian area of recruitment · not Paphlagonian area of recruitment · not Galatian area of recruitment · Any Government \| Tier 2 Colony not built |
-| [Picentine Heavy Cavalry](/Tarnholm/ris-wiki/wiki/units-picentine_heavy_cavalry) | Tier 3 Military Industrial Complex · Picentine area of recruitment · Requires horses resource, if not available locally you can build Fine Horse Exports to supply it · Dependency only \| Tier 1 Colony not built |
+| [Picentine Heavy Cavalry](/Tarnholm/ris-wiki/wiki/units-picentine_heavy_cavalry) | Tier 2 Military Industrial Complex · Picentine area of recruitment · Requires horses resource, if not available locally you can build Fine Horse Exports to supply it · Dependency only \| Tier 1 Colony not built |
 | [Picentine Heavy Spearmen](/Tarnholm/ris-wiki/wiki/units-picentine_heavy_spearmen) | Tier 2 Military Industrial Complex · Picentine area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built |
 | [Picentine Light Cavalry](/Tarnholm/ris-wiki/wiki/units-picentine_light_cavalry) | Garrison Building or Tier 1 Military Industrial Complex · Picentine area of recruitment · Any Government \| Tier 2 Colony not built |
 | [Picentine Light Spearmen](/Tarnholm/ris-wiki/wiki/units-picentine_light_spearmen) | Garrison Building or Tier 1 Military Industrial Complex · Picentine area of recruitment · Any Government \| Tier 2 Colony not built |
@@ -449,7 +449,7 @@ Maurya Empire begins with **6 settlements** and **35,700** people.
 | [Prodromoi](/Tarnholm/ris-wiki/wiki/units-prodromoi) | Garrison Building or Tier 1 Military Industrial Complex · Greek area of recruitment · not Phrygian area of recruitment · not Lydian area of recruitment · not Aitolian area of recruitment · Any Government \| Tier 2 Colony not built |
 | [Akontistai](/Tarnholm/ris-wiki/wiki/units-psiloi) | Garrison Building or Tier 1 Military Industrial Complex · Greek area of recruitment · not Pisidian area of recruitment · not Mysian area of recruitment · not Phrygian area of recruitment · not Lydian area of recruitment · not Mariandynian area of recruitment · not Libyan area of recruitment · Any Government \| Tier 2 Colony not built |
 | [Machairophoroi Cavalry](/Tarnholm/ris-wiki/wiki/units-ptolemaic_machairaphoroi_cavalry) | Garrison Building or Tier 1 Military Industrial Complex · Ptolemaic · Any Government \| Tier 2 Colony not built |
-| [Rhodian Epibatai](/Tarnholm/ris-wiki/wiki/units-rhodian_epibates) | Trade Port · Rhodian area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built |
+| [Rhodian Epibatai](/Tarnholm/ris-wiki/wiki/units-rhodian_epibates) | Trade Port · Tier 2 Military Industrial Complex · Rhodian area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built |
 | [Rhodian Hoplites](/Tarnholm/ris-wiki/wiki/units-rhodian_hoplites) | Tier 2 Military Industrial Complex · Rhodian area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built |
 | [Rhodian Slingers](/Tarnholm/ris-wiki/wiki/units-rhodian_slingers) | Tier 2 Military Industrial Complex · Rhodian area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built |
 | [Leves](/Tarnholm/ris-wiki/wiki/units-roman_leves) | Garrison Building or Tier 1 Military Industrial Complex · Latin area of recruitment · Any Government · not Tier 2 Colony |
@@ -464,7 +464,7 @@ Maurya Empire begins with **6 settlements** and **35,700** people.
 | [Samnite Thureophoroi](/Tarnholm/ris-wiki/wiki/units-samnite_thureophoroi) | Tier 2 Military Industrial Complex · Samnite area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built |
 | [Sardinian Archers](/Tarnholm/ris-wiki/wiki/units-sardinian_archers) | Tier 2 Military Industrial Complex · Sardinian area of recruitment · Dependency only \| Tier 1 Colony not built |
 | [Steppe Archers](/Tarnholm/ris-wiki/wiki/units-sarmatian_archers) | Garrison Building or Tier 1 Military Industrial Complex · Scythian area of recruitment · Any Government \| Tier 2 Colony not built |
-| [Celtic Swordsmen](/Tarnholm/ris-wiki/wiki/units-scordiscian_infantry) | Tier 2 Military Industrial Complex · Gallic area of recruitment or Galatian area of recruitment or Belgic area of recruitment · not Scordiscian area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built |
+| [Celtic Swordsmen](/Tarnholm/ris-wiki/wiki/units-scordiscian_infantry) | Tier 2 Military Industrial Complex · Gallic area of recruitment · not Scordiscian area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built |
 | [Scordiscian Noble Cavalry](/Tarnholm/ris-wiki/wiki/units-scordiscian_noble_cavalry) | Tier 2 Military Industrial Complex · Scordiscian area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built |
 | [Scythian Archers](/Tarnholm/ris-wiki/wiki/units-scythian_archers) | Tier 2 Military Industrial Complex · Scythian area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built |
 | [Steppe Axemen](/Tarnholm/ris-wiki/wiki/units-scythian_axemen) | Garrison Building or Tier 1 Military Industrial Complex · Scythian area of recruitment · Any Government \| Tier 2 Colony not built |
@@ -484,7 +484,7 @@ Maurya Empire begins with **6 settlements** and **35,700** people.
 | [Sindian Infantry](/Tarnholm/ris-wiki/wiki/units-sindian_infantry) | Tier 2 Military Industrial Complex · Sindian area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built |
 | [Sindian Mounted Archers](/Tarnholm/ris-wiki/wiki/units-sindian_mounted_archers) | Tier 2 Military Industrial Complex · Sindian area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built |
 | [Sinopian Archers](/Tarnholm/ris-wiki/wiki/units-sinopian_archers) | Tier 2 Military Industrial Complex · Sinopian area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built |
-| [Sinopian Epibatai](/Tarnholm/ris-wiki/wiki/units-sinopian_epibatai) | Trade Port · Sinopian area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built |
+| [Sinopian Epibatai](/Tarnholm/ris-wiki/wiki/units-sinopian_epibatai) | Trade Port · Garrison Building or Tier 1 Military Industrial Complex · Sinopian area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built |
 | [Sinopian Epilektoi](/Tarnholm/ris-wiki/wiki/units-sinopian_epilektoi) | Tier 2 Military Industrial Complex · Sinopian area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built |
 | [Smyrnaian Ephebes](/Tarnholm/ris-wiki/wiki/units-smyrnaian_ephebes) | Garrison Building or Tier 1 Military Industrial Complex · Smyrnaian area of recruitment · Any Government \| Tier 2 Colony not built |
 | [Sogdian Heavy Horse Archers](/Tarnholm/ris-wiki/wiki/units-sogdian_heavy_horse_archers) | Tier 2 Military Industrial Complex · Sogdian area of recruitment · Dependency only \| Tier 1 Colony not built |
@@ -519,9 +519,9 @@ Maurya Empire begins with **6 settlements** and **35,700** people.
 | [Thynoi Clubmen](/Tarnholm/ris-wiki/wiki/units-thynoi_clubmen) | Garrison Building or Tier 1 Military Industrial Complex · Thynian area of recruitment · Any Government \| Tier 2 Colony not built |
 | [Towered Forest Elephants](/Tarnholm/ris-wiki/wiki/units-towered_forest_elephants) | Tier 2 Military Industrial Complex · Elephants · not Indian area of recruitment · not Greco bactrian area of recruitment · not Seleucid · not Babylonian area of recruitment · not Syrian area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built |
 | [Celtic Cavalry](/Tarnholm/ris-wiki/wiki/units-treverian_noble_cavalry) | Tier 2 Military Industrial Complex · Gallic area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built |
-| [Umbrian Heavy Cavalry](/Tarnholm/ris-wiki/wiki/units-umbrian_heavy_cavalry) | Tier 3 Military Industrial Complex · Umbrian area of recruitment · Requires horses resource, if not available locally you can build Fine Horse Exports to supply it · Dependency only \| Tier 1 Colony not built |
+| [Umbrian Heavy Cavalry](/Tarnholm/ris-wiki/wiki/units-umbrian_heavy_cavalry) | Tier 2 Military Industrial Complex · Umbrian area of recruitment · Requires horses resource, if not available locally you can build Fine Horse Exports to supply it · Dependency only \| Tier 1 Colony not built |
 | [Umbrian Heavy Spearmen](/Tarnholm/ris-wiki/wiki/units-umbrian_heavy_spearmen) | Tier 2 Military Industrial Complex · Umbrian area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built |
-| [Umbrian Hoplites](/Tarnholm/ris-wiki/wiki/units-umbrian_hoplites) | Tier 3 Military Industrial Complex · Umbrian area of recruitment · Dependency only \| Tier 1 Colony not built |
+| [Umbrian Hoplites](/Tarnholm/ris-wiki/wiki/units-umbrian_hoplites) | Tier 2 Military Industrial Complex · Umbrian area of recruitment · Dependency only \| Tier 1 Colony not built |
 | [Umbrian Light Cavalry](/Tarnholm/ris-wiki/wiki/units-umbrian_light_cavalry) | Garrison Building or Tier 1 Military Industrial Complex · Umbrian area of recruitment · Any Government \| Tier 2 Colony not built |
 | [Umbrian Light Spearmen](/Tarnholm/ris-wiki/wiki/units-umbrian_light_spearmen) | Garrison Building or Tier 1 Military Industrial Complex · Umbrian area of recruitment · Any Government \| Tier 2 Colony not built |
 | [Umbrian Skirmishers](/Tarnholm/ris-wiki/wiki/units-umbrian_skirmishers) | Garrison Building or Tier 1 Military Industrial Complex · Umbrian area of recruitment · Any Government \| Tier 2 Colony not built |

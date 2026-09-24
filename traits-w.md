@@ -292,7 +292,7 @@ Appears on family members — generals, governors, leaders · **4** levels · pu
 Retinue whose arrival is tied to this trait: [Aristocrat Merchant](/Tarnholm/ris-wiki/wiki/ancillaries-a#aristocrat-merchant), [Aristocrat Merchant](/Tarnholm/ris-wiki/wiki/ancillaries-a#aristocrat-merchant-aristocrat-merchant2), [Aristocrat Merchant](/Tarnholm/ris-wiki/wiki/ancillaries-a#aristocrat-merchant-aristocrat-merchant3), [Barber of the Gods](/Tarnholm/ris-wiki/wiki/ancillaries-b#barber-of-the-gods), [Capuan Lanista](/Tarnholm/ris-wiki/wiki/ancillaries-c#capuan-lanista), [Carthaginian Flautist](/Tarnholm/ris-wiki/wiki/ancillaries-c#carthaginian-flautist), [Carthaginian High Priest](/Tarnholm/ris-wiki/wiki/ancillaries-c#carthaginian-high-priest), [Carthaginian High Priestess](/Tarnholm/ris-wiki/wiki/ancillaries-c#carthaginian-high-priestess), [Carthaginian Priestess](/Tarnholm/ris-wiki/wiki/ancillaries-c#carthaginian-priestess), [Chief of Estimated Costs](/Tarnholm/ris-wiki/wiki/ancillaries-c#chief-of-estimated-costs), [Chief of the Scribes](/Tarnholm/ris-wiki/wiki/ancillaries-c#chief-of-the-scribes), [Chief of the Trade Agents](/Tarnholm/ris-wiki/wiki/ancillaries-c#chief-of-the-trade-agents), and 75 more.
 
 <details>
-<summary>How it is gained — 152 triggers, after a battle, character selected, on coming of age, on capturing a settlement</summary>
+<summary>How it is gained — 153 triggers, after a battle, character selected, on coming of age, on capturing a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -356,7 +356,7 @@ Retinue whose arrival is tied to this trait: [Aristocrat Merchant](/Tarnholm/ris
 | on capturing a settlement | +2 | 100% | `SettlementName Capua and not FactionType carthage and Trait Capua_Taken < 1` |
 | on capturing a settlement | +2 | 100% | `SettlementName Tarentum and FactionType carthage and Trait TarasConqueror < 1` |
 | on capturing a settlement | +2 | 100% | `SettlementName Tarentum and not FactionType carthage and Trait TarasConqueror < 1` |
-| _…and 92 more_ | | | |
+| _…and 93 more_ | | | |
 
 </details>
 
@@ -397,7 +397,7 @@ Appears on family members — generals, governors, leaders · **4** levels · pu
 Retinue whose arrival is tied to this trait: [Gold Torc](/Tarnholm/ris-wiki/wiki/ancillaries-g#gold-torc), [Hispano-Celtic Antennae Sword](/Tarnholm/ris-wiki/wiki/ancillaries-h#hispano-celtic-antennae-sword), [Trader of Emporion](/Tarnholm/ris-wiki/wiki/ancillaries-t#trader-of-emporion), [Turdetanian Noble Wife](/Tarnholm/ris-wiki/wiki/ancillaries-t#turdetanian-noble-wife), [Turdetanian Noble Wife](/Tarnholm/ris-wiki/wiki/ancillaries-t#turdetanian-noble-wife-turdetanian-wife-celt), [Turdetanian Noble Wife](/Tarnholm/ris-wiki/wiki/ancillaries-t#turdetanian-noble-wife-turdetanian-wife-lus).
 
 <details>
-<summary>How it is gained — 27 triggers, on coming of age, on capturing a settlement, ending a turn in a settlement, at the end of the character's turn</summary>
+<summary>How it is gained — 32 triggers, on coming of age, on capturing a settlement, ending a turn in a settlement, at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -428,6 +428,11 @@ Retinue whose arrival is tied to this trait: [Gold Torc](/Tarnholm/ris-wiki/wiki
 | when offered for marriage | +1 | 100% | `Trait WifeFamilyWealth > 4 and ( CultureType barbarian or CultureType dacian or CultureType brittonic or CultureType germanic or CultureType celtiberian )` |
 | when offered for adoption | +1 | 100% | `Trait WifeFamilyWealth > 4 and ( CultureType barbarian or CultureType dacian or CultureType brittonic or CultureType germanic or CultureType celtiberian )` |
 | lesser general offered for adoption | +1 | 100% | `Trait WifeFamilyWealth > 4 and ( CultureType barbarian or CultureType dacian or CultureType brittonic or CultureType germanic or CultureType celtiberian )` |
+| after a battle | +1 | 10% | `WonBattle and PercentageEnemyKilled >= 50 and Trait Berserker < 3 and Trait Insane > 0 and Trait NaturalEnergy > 2 and GeneralFoughtInCombat and ( CultureType barbarian or CultureType dacian or CultureType brittonic or C…` |
+| on capturing a settlement | +2 | 100% | `SettlementName Ankyra and Trait Ankyra_Captured < 1 and CultureType barbarian` |
+| on capturing a settlement | +2 | 100% | `SettlementName Delphoi and Trait Delphoi_Captured_Barb < 1 and CultureType barbarian` |
+| on capturing a settlement | +2 | 100% | `SettlementName Rome and Trait Rome_Captured < 1 and CultureType barbarian` |
+| on capturing a settlement | +2 | 100% | `SettlementName Pergamon and Trait Pergamon_Captured_Galatian < 1 and CultureType barbarian` |
 
 </details>
 
@@ -470,16 +475,15 @@ Appears on family members — generals, governors, leaders · pulls against [Eff
 
 **Effects:** -1 Troop Morale, -1 Line of Sight
 
-> Caught in unexpected, miserable weather, this army is slogging through mud, rain, and worse. Morale has decreased, as the troops curse their luck and wish for sunnier skies.
+> Caught in unexpected, miserable weather, this army is trying to cross through mud, rain, and worse. Morale has decreased, as the troops curse their luck and wish for sunnier skies.
 
 <details>
-<summary>How it is gained — 3 triggers, at the end of the character's turn (1 remove points)</summary>
+<summary>How it is gained — 2 triggers, at the end of the character's turn (1 remove points)</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
 | at the end of the character's turn | loses1 | 100% | `IsGeneral and Trait Weatherbound > 0` |
-| at the end of the character's turn | +1 | 1% | `IsGeneral and InEnemyLands and CharacterIsLocal and Trait Stalled_By_Weather < 1 and Trait Weatherbound < 1` |
-| at the end of the character's turn | +1 | 1% | `IsGeneral and InEnemyLands and CharacterIsLocal and Trait Stalled_By_Weather < 1 and Trait Weatherbound < 1 and Trait Hasty_Commander > 1` |
+| at the end of the character's turn | +1 | 1% | `Trait Stalled_By_Weather < 1 and InEnemyLands and CharacterIsLocal and Trait Weatherbound < 1 and ( Trait BadCommander > 0 or Trait Bad_Scout > 0 or Trait GeneralExperience < 3 or Trait Hasty_Commander > 1 or Trait Unint…` |
 
 </details>
 

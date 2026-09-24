@@ -9,7 +9,7 @@
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 28% |
-| Attack | 11 | `█████·····` 45% |
+| Attack | 11 | `████······` 44% |
 | Charge bonus | 8 | `███·······` 31% |
 | Defence | 27 | `████······` 35% |
 | &nbsp;&nbsp;· armour | 3 | `██········` 22% |
@@ -18,17 +18,15 @@
 | Morale | 10 | `███·······` 30% |
 | Discipline | impetuous | |
 | Training | highly_trained | |
-| Recruitment cost | 1,114 dn | `█·········` 7% |
-| Upkeep per turn | 408 dn | `██········` 15% |
+| Recruitment cost | 1,113 dn | `█·········` 7% |
+| Upkeep per turn | 407 dn | `██········` 15% |
 | Turns to recruit | 4 |  |
 
 ### Weapons
 
-> Its **secondary** attack is the stronger one — 12 against 11.
-
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 11 | 12 |
+| Attack | 11 | 11 |
 | Charge bonus | 8 | 9 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | piercing |

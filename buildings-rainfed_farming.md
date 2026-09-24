@@ -13,11 +13,11 @@ Pictures are the game's own building art. Where a culture ships none of its own,
 
 | | Level | Cost | Build time | Minimum settlement | Upgrades to |
 |:-:|---|---:|---:|---|---|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__land_clearance.png" alt="" width="28"> | Land Clearance (Crops) | 1,200 | 2 | town | Contour Furrows (Crops) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__contour_furrows.png" alt="" width="28"> | Contour Furrows (Crops) | 2,400 | 4 | large town | Runoff Water Collection (Crops) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__terraces.png" alt="" width="28"> | Runoff Water Collection (Crops) | 4,200 | 6 | city | Crop Rotation (Crops) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__runoff_harvesting.png" alt="" width="28"> | Crop Rotation (Crops) | 6,400 | 8 | large city | Great Estates (Crops) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__rainwater_cisterns.png" alt="" width="28"> | Great Estates (Crops) | 8,600 | 10 | huge city | — |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__land_clearance.png" alt="" width="56"> | Land Clearance (Crops) | 1,200 | 3 | town | Contour Furrows (Crops) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__contour_furrows.png" alt="" width="56"> | Contour Furrows (Crops) | 2,400 | 4 | large town | Runoff Water Collection (Crops) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__terraces.png" alt="" width="56"> | Runoff Water Collection (Crops) | 4,200 | 6 | city | Crop Rotation (Crops) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__runoff_harvesting.png" alt="" width="56"> | Crop Rotation (Crops) | 6,400 | 8 | large city | Great Estates (Crops) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__rainwater_cisterns.png" alt="" width="56"> | Great Estates (Crops) | 8,600 | 10 | huge city | — |
 
 Costs in denarii, build time in turns.
 
@@ -54,18 +54,36 @@ Tier 1: mountains
 | | |
 |---|---|
 | Cost | 1,200 denarii |
-| Build time | 2 turns |
+| Build time | 3 turns |
 | Minimum settlement | town |
 | Upgrades to | Contour Furrows (Crops) |
+
+**Requirements** — all of these must hold before this level can be built.
+
+- the region does not have the hidden resource `nobuild` (`nobuilding`)
+- Government Building
+- no building tagged `food` is built or queued here (`no_other_farm`)
+- `rainfed_farming_chain`
+
+<details>
+<summary>Show the condition as the game files write it</summary>
+
+- `nobuilding and requires_gov and no_other_farm and rainfed_farming_chain`
+
+</details>
 
 **What it does**
 
 <details>
-<summary>Show 3 effects that apply only in the circumstances shown</summary>
+<summary>Show 7 effects that apply only in the circumstances shown</summary>
 
 - +1 farming level — only when `not wet_climate`
 - +2 farming level — only when `wet_climate`
 - +1 trade income — only when `resource fruits or resource olive_oil or resource wine or resource flax`
+- Additional +1 farming due to climate with sufficient rainfall — only when `wet_climate`
+- From tier 2 onwards this line will gain +1 farming due to resource: grain — only when `resource grain`
+- From tier 3 onwards this line will gain +1 farming due to resource: sulphur — only when `sulphur_building_supply and not resource grain`
+- Trade bonus due to resources: fruits, olives, grapes, flax — only when `resource fruits or resource olive_oil or resource wine or resource flax`
 
 </details>
 
@@ -106,16 +124,35 @@ Tier 1: mountains
 | Minimum settlement | large town |
 | Upgrades to | Runoff Water Collection (Crops) |
 
+**Requirements** — all of these must hold before this level can be built.
+
+- the region does not have the hidden resource `nobuild` (`nobuilding`)
+- Government Building
+- no building tagged `food` is built or queued here (`no_other_farm`)
+- `rainfed_farming_chain`
+- the region does not have the hidden resource `mountains` (`not_mountains`)
+
+<details>
+<summary>Show the condition as the game files write it</summary>
+
+- `nobuilding and requires_gov and no_other_farm and rainfed_farming_chain and not_mountains`
+
+</details>
+
 **What it does**
 
 <details>
-<summary>Show 5 effects that apply only in the circumstances shown</summary>
+<summary>Show 9 effects that apply only in the circumstances shown</summary>
 
 - +2 farming level — only when `not wet_climate and not resource grain`
 - +3 farming level — only when `wet_climate and not resource grain`
 - +3 farming level — only when `not wet_climate and resource grain`
 - +4 farming level — only when `wet_climate and resource grain`
 - +1 trade income — only when `resource fruits or resource olive_oil or resource wine or resource flax`
+- Additional +1 farming due to climate with sufficient rainfall — only when `wet_climate`
+- Additional +1 farming due to resource: grain — only when `resource grain`
+- From tier 3 onwards this line will gain +1 farming due to resource: sulphur — only when `sulphur_building_supply and not resource grain`
+- Trade bonus due to resources: fruits, olives, grapes, flax — only when `resource fruits or resource olive_oil or resource wine or resource flax`
 
 </details>
 
@@ -156,10 +193,25 @@ Tier 1: mountains
 | Minimum settlement | city |
 | Upgrades to | Crop Rotation (Crops) |
 
+**Requirements** — all of these must hold before this level can be built.
+
+- the region does not have the hidden resource `nobuild` (`nobuilding`)
+- Government Building
+- no building tagged `food` is built or queued here (`no_other_farm`)
+- `rainfed_farming_chain`
+- the region does not have the hidden resource `mountains` and the region does not have the hidden resource `steppe` and the region does not have the hidden resource `karst_terrain` (`rainfed_tier_3`)
+
+<details>
+<summary>Show the condition as the game files write it</summary>
+
+- `nobuilding and requires_gov and no_other_farm and rainfed_farming_chain and rainfed_tier_3`
+
+</details>
+
 **What it does**
 
 <details>
-<summary>Show 9 effects that apply only in the circumstances shown</summary>
+<summary>Show 12 effects that apply only in the circumstances shown</summary>
 
 - +3 farming level — only when `not wet_climate and not resource grain and not sulphur_building_supply`
 - +4 farming level — only when `wet_climate and not resource grain and not sulphur_building_supply`
@@ -170,6 +222,9 @@ Tier 1: mountains
 - +5 farming level — only when `wet_climate and resource grain and not sulphur_building_supply`
 - +5 farming level — only when `wet_climate and resource grain and sulphur_building_supply`
 - +1 trade income — only when `resource fruits or resource olive_oil or resource wine or resource flax`
+- Additional +1 farming due to climate with sufficient rainfall — only when `wet_climate`
+- Additional +1 farming due to resources: grain, sulphur — only when `resource grain or sulphur_building_supply`
+- Trade bonus due to resources: fruits, olives, grapes, flax — only when `resource fruits or resource olive_oil or resource wine or resource flax`
 
 </details>
 
@@ -210,10 +265,26 @@ Tier 1: mountains
 | Minimum settlement | large city |
 | Upgrades to | Great Estates (Crops) |
 
+**Requirements** — all of these must hold before this level can be built.
+
+- the region does not have the hidden resource `nobuild` (`nobuilding`)
+- Government Building
+- no building tagged `food` is built or queued here (`no_other_farm`)
+- `rainfed_farming_chain`
+- `rainfed_tier_4`
+- `faction_sed_estate_farming`
+
+<details>
+<summary>Show the condition as the game files write it</summary>
+
+- `nobuilding and requires_gov and no_other_farm and rainfed_farming_chain and rainfed_tier_4 and faction_sed_estate_farming`
+
+</details>
+
 **What it does**
 
 <details>
-<summary>Show 10 effects that apply only in the circumstances shown</summary>
+<summary>Show 14 effects that apply only in the circumstances shown</summary>
 
 - +5 farming level — only when `not wet_climate and not resource grain and not sulphur_building_supply`
 - +6 farming level — only when `wet_climate and not resource grain and not sulphur_building_supply`
@@ -225,6 +296,10 @@ Tier 1: mountains
 - +7 farming level — only when `wet_climate and resource grain and sulphur_building_supply`
 - +1 trade income — only when `resource fruits or resource olive_oil or resource wine or resource flax`
 - +5 taxable income — only when `slave_trade_building_supply`
+- Additional +1 farming due to climate with sufficient rainfall — only when `wet_climate`
+- Additional +1 farming due to resources: grain, sulphur — only when `resource grain or sulphur_building_supply`
+- Trade bonus due to resources: fruits, olives, grapes, flax — only when `resource fruits or resource olive_oil or resource wine or resource flax`
+- Tax bonus is due to local slave trade or factionwide supply — only when `slave_trade_building_supply`
 
 </details>
 
@@ -266,12 +341,28 @@ _Wording varies by culture: 2 versions of this description exist in the game fil
 | Build time | 10 turns |
 | Minimum settlement | huge city |
 
+**Requirements** — all of these must hold before this level can be built.
+
+- the region does not have the hidden resource `nobuild` (`nobuilding`)
+- Government Building
+- no building tagged `food` is built or queued here (`no_other_farm`)
+- `rainfed_farming_chain`
+- `rainfed_tier_5`
+- `faction_sed_estate_farming`
+
+<details>
+<summary>Show the condition as the game files write it</summary>
+
+- `nobuilding and requires_gov and no_other_farm and rainfed_farming_chain and rainfed_tier_5 and faction_sed_estate_farming`
+
+</details>
+
 **What it does**
 
 - -2 public order (happiness) _(player only)_
 
 <details>
-<summary>Show 11 effects that apply only in the circumstances shown</summary>
+<summary>Show 15 effects that apply only in the circumstances shown</summary>
 
 - +6 farming level — only when `not wet_climate and not resource grain and not sulphur_building_supply`
 - +7 farming level — only when `wet_climate and not resource grain and not sulphur_building_supply`
@@ -284,17 +375,33 @@ _Wording varies by culture: 2 versions of this description exist in the game fil
 - +2 trade income — only when `resource fruits or resource olive_oil or resource wine or resource flax`
 - +10 taxable income — only when `slave_trade_building_supply`
 - -2 public order (happiness) — only when `building_present_min_level rainfed_farming rainwater_cisterns and not is_player`
+- Additional +1 farming due to climate with sufficient rainfall — only when `wet_climate`
+- Additional +1 farming due to resources: grain, sulphur — only when `resource grain or sulphur_building_supply`
+- Trade bonus due to resources: fruits, olives, grapes, flax — only when `resource fruits or resource olive_oil or resource wine or resource flax`
+- Tax bonus is due to local slave trade or factionwide supply — only when `slave_trade_building_supply`
 
 </details>
 
 
 <details>
-<summary>What the shorthands in those conditions stand for (3)</summary>
+<summary>What the shorthands in those conditions stand for (15)</summary>
 
 These are the mod's own, quoted from the game files unchanged.
 
 | Shorthand | Stands for |
 |---|---|
+| `faction_sed_estate_farming` | `factions { paeonia, kush, timbuktu, cappadocia, chrysaoria, cilicians, lycia, pontus, armenia, armenia_minor, colchians, iberians, sophene, commagene, egypt, acarnania, achaea, acragas, aetolia, argos, athens, boeotia, bosporan, byzantium, chersonesus, chios, cius, elis, emporion, gortyn, heraclea_pontica, issa, knossos, kydonia, lyttos, massalia, messene, miletus, olbia, pentapolis, priene, rhodes, selge, sinope, sparta, syracuse, taras, thessaly, trapezus, sarsinates, cyzicus, antigonid, bactria, cyrene, histria, epirus, lysiad, megalopolis, carmo, asta, arse, pergamon, ptolemaic, seleucid, ptolemaic_rebels, seleucid_rebels, seleucid_rebels2, mauryan, indians, volsinii, picentes, sarsinates, bruttians, lucanians, mamertines, messapians, capua, italics, arados, tyre, hasmonean, osrhoene, sidon, characene, atropatene, chorasmia, persis, parni, carthage, gades, roman, romans_julii, roman_rebels_1, roman_rebels_2, roman_senate, bithynia, cabyle, odrysians, }` |
+| `no_other_farm` | `no_building_tagged food queued` |
+| `nobuilding` | `not hidden_resource nobuild` |
+| `not_hills` | `not hidden_resource hills` |
+| `not_karst_terrain` | `not hidden_resource karst_terrain` |
+| `not_mountains` | `not hidden_resource mountains` |
+| `not_small_islands` | `not hidden_resource small_islands_and_rocky_coast` |
+| `rainfed_farming_chain` | any one of 2 alternatives — too long to quote here |
+| `rainfed_tier_3` | `not_mountains and not hidden_resource steppe and not_karst_terrain` |
+| `rainfed_tier_4` | `not_mountains and not hidden_resource steppe and not_karst_terrain and not_small_islands` |
+| `rainfed_tier_5` | `not_mountains and not hidden_resource steppe and not_karst_terrain and not_small_islands and not_hills` |
+| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD or not is_player` |
 | `slave_trade_building_supply` | `resource slave_trade or hidden_resource slave_supply_built factionwide` |
 | `sulphur_building_supply` | `hidden_resource sulphur_supply_built factionwide` |
 | `wet_climate` | `hidden_resource continental or hidden_resource temperate or hidden_resource oceanic or hidden_resource mediterranean or hidden_resource humid_sub_tropical` |

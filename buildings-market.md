@@ -13,11 +13,11 @@ Pictures are the game's own building art. Where a culture ships none of its own,
 
 | | Level | Cost | Build time | Minimum settlement | Upgrades to |
 |:-:|---|---:|---:|---|---|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__trader.png" alt="" width="28"> | [Local Barter](#local-barter) | 750 | 2 | town | Local Market |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__market.png" alt="" width="28"> | [Local Market](#local-market) | 2,500 | 4 | large town | Forum |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__forum.png" alt="" width="28"> | [Forum](#forum) | 4,000 | 6 | city | Large Forum |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__great_forum.png" alt="" width="28"> | [Large Forum](#large-forum) | 7,000 | 8 | large city | Great Forum |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__curia.png" alt="" width="28"> | [Great Forum](#great-forum) | 12,000 | 10 | huge city | — |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__trader.png" alt="" width="56"> | [Local Barter](#local-barter) | 1,000 | 2 | town | Local Market |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__market.png" alt="" width="56"> | [Local Market](#local-market) | 2,500 | 4 | large town | Forum |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__forum.png" alt="" width="56"> | [Forum](#forum) | 4,000 | 6 | city | Large Forum |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__great_forum.png" alt="" width="56"> | [Large Forum](#large-forum) | 7,000 | 8 | large city | Great Forum |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__curia.png" alt="" width="56"> | [Great Forum](#great-forum) | 12,000 | 10 | huge city | — |
 
 Costs in denarii, build time in turns.
 
@@ -37,21 +37,36 @@ _Wording varies by culture: 9 versions of this description exist in the game fil
 
 | | |
 |---|---|
-| Cost | 750 denarii |
+| Cost | 1,000 denarii |
 | Build time | 2 turns |
 | Minimum settlement | town |
 | Upgrades to | Local Market |
 
-**What it does**
+**Requirements** — all of these must hold before this level can be built.
 
-- +3 taxable income
+- any faction
+- the region does not have the hidden resource `nobuild` (`nobuilding`)
+- Government Building
 
 <details>
-<summary>Show 3 effects that apply only in the circumstances shown</summary>
+<summary>Show the condition as the game files write it</summary>
+
+- `factions { all, } and nobuilding and requires_gov`
+
+</details>
+
+**What it does**
+
+- +2 taxable income
+
+<details>
+<summary>Show 5 effects that apply only in the circumstances shown</summary>
 
 - +2 trade income — only when `port`
 - +6 trade income — only when `not port and not hidden_resource inland_trade_centre`
 - +8 trade income — only when `not port and hidden_resource inland_trade_centre`
+- Additonal trade bonus due to this being an inland region — only when `not port`
+- Additonal trade bonus due to this being an important inland trade centre — only when `hidden_resource inland_trade_centre`
 
 </details>
 
@@ -76,6 +91,19 @@ _Wording varies by culture: 3 versions of this description exist in the game fil
 | Minimum settlement | large town |
 | Upgrades to | Forum |
 
+**Requirements** — all of these must hold before this level can be built.
+
+- any faction
+- the region does not have the hidden resource `nobuild` (`nobuilding`)
+- Government Building
+
+<details>
+<summary>Show the condition as the game files write it</summary>
+
+- `factions { all, } and nobuilding and requires_gov`
+
+</details>
+
 **What it does**
 
 - +1 public order (happiness)
@@ -84,12 +112,14 @@ _Wording varies by culture: 3 versions of this description exist in the game fil
 - up to 1 Spy can be recruited in this settlement
 
 <details>
-<summary>Show 4 effects that apply only in the circumstances shown</summary>
+<summary>Show 6 effects that apply only in the circumstances shown</summary>
 
 - +3 trade income — only when `port`
 - +9 trade income — only when `not port and not hidden_resource inland_trade_centre`
 - +12 trade income — only when `not port and hidden_resource inland_trade_centre`
 - allows recruiting Spies — only when `requires_gov`
+- Additonal trade bonus due to this being an inland region — only when `not port`
+- Additonal trade bonus due to this being an important inland trade centre — only when `hidden_resource inland_trade_centre`
 
 </details>
 
@@ -112,6 +142,19 @@ _Wording varies by culture: 6 versions of this description exist in the game fil
 | Minimum settlement | city |
 | Upgrades to | Large Forum |
 
+**Requirements** — all of these must hold before this level can be built.
+
+- any faction
+- the region does not have the hidden resource `nobuild` (`nobuilding`)
+- Government Building
+
+<details>
+<summary>Show the condition as the game files write it</summary>
+
+- `factions { all, } and nobuilding and requires_gov`
+
+</details>
+
 **What it does**
 
 - +1 public order (happiness)
@@ -121,13 +164,15 @@ _Wording varies by culture: 6 versions of this description exist in the game fil
 - up to 2 Spies can be recruited in this settlement
 
 <details>
-<summary>Show 5 effects that apply only in the circumstances shown</summary>
+<summary>Show 7 effects that apply only in the circumstances shown</summary>
 
 - +4 trade income — only when `port`
 - +12 trade income — only when `not port and not hidden_resource inland_trade_centre`
 - +16 trade income — only when `not port and hidden_resource inland_trade_centre`
 - allows recruiting Spies — only when `requires_gov`
 - allows recruiting Assassins — only when `requires_gov`
+- Additonal trade bonus due to this being an inland region — only when `not port`
+- Additonal trade bonus due to this being an important inland trade centre — only when `hidden_resource inland_trade_centre`
 
 </details>
 
@@ -148,6 +193,19 @@ _Wording varies by culture: 5 versions of this description exist in the game fil
 | Minimum settlement | large city |
 | Upgrades to | Great Forum |
 
+**Requirements** — all of these must hold before this level can be built.
+
+- your faction is one of 15 factions, listed in the condition below
+- the region does not have the hidden resource `nobuild` (`nobuilding`)
+- Government Building
+
+<details>
+<summary>Show the condition as the game files write it</summary>
+
+- `factions { carthaginian, iberian, eastern, anatolian, iranian, arab, ethiopian, indian, libyan, parni, egyptian, greek, w_hellenistic, e_hellenistic, roman, } and nobuilding and requires_gov`
+
+</details>
+
 **What it does**
 
 - +2 public order (happiness)
@@ -157,13 +215,15 @@ _Wording varies by culture: 5 versions of this description exist in the game fil
 - up to 2 Spies can be recruited in this settlement
 
 <details>
-<summary>Show 5 effects that apply only in the circumstances shown</summary>
+<summary>Show 7 effects that apply only in the circumstances shown</summary>
 
 - +5 trade income — only when `port`
 - +15 trade income — only when `not port and not hidden_resource inland_trade_centre`
 - +20 trade income — only when `not port and hidden_resource inland_trade_centre`
 - allows recruiting Spies — only when `requires_gov`
 - allows recruiting Assassins — only when `requires_gov`
+- Additonal trade bonus due to this being an inland region — only when `not port`
+- Additonal trade bonus due to this being an important inland trade centre — only when `hidden_resource inland_trade_centre`
 
 </details>
 
@@ -183,6 +243,19 @@ _Wording varies by culture: 4 versions of this description exist in the game fil
 | Build time | 10 turns |
 | Minimum settlement | huge city |
 
+**Requirements** — all of these must hold before this level can be built.
+
+- your faction is one of 13 factions, listed in the condition below
+- the region does not have the hidden resource `nobuild` (`nobuilding`)
+- Government Building
+
+<details>
+<summary>Show the condition as the game files write it</summary>
+
+- `factions { carthaginian, iberian, libyan, eastern, arab, ethiopian, indian, anatolian, iranian, greek, w_hellenistic, e_hellenistic, roman, } and nobuilding and requires_gov`
+
+</details>
+
 **What it does**
 
 - +3 public order (happiness)
@@ -192,24 +265,27 @@ _Wording varies by culture: 4 versions of this description exist in the game fil
 - up to 1 Assassin can be recruited in this settlement
 
 <details>
-<summary>Show 5 effects that apply only in the circumstances shown</summary>
+<summary>Show 7 effects that apply only in the circumstances shown</summary>
 
 - +6 trade income — only when `port`
 - +18 trade income — only when `not port and not hidden_resource inland_trade_centre`
 - +24 trade income — only when `not port and hidden_resource inland_trade_centre`
 - allows recruiting Spies — only when `requires_gov`
 - allows recruiting Assassins — only when `requires_gov`
+- Additonal trade bonus due to this being an inland region — only when `not port`
+- Additonal trade bonus due to this being an important inland trade centre — only when `hidden_resource inland_trade_centre`
 
 </details>
 
 
 <details>
-<summary>What the shorthands in those conditions stand for (1)</summary>
+<summary>What the shorthands in those conditions stand for (2)</summary>
 
 These are the mod's own, quoted from the game files unchanged.
 
 | Shorthand | Stands for |
 |---|---|
+| `nobuilding` | `not hidden_resource nobuild` |
 | `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD or not is_player` |
 
 </details>

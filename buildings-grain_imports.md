@@ -13,9 +13,9 @@ Pictures are the game's own building art. Where a culture ships none of its own,
 
 | | Level | Cost | Build time | Minimum settlement | Upgrades to | Excludes |
 |:-:|---|---:|---:|---|---|---|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__grain.png" alt="" width="28"> | Grain Imports (Food trade) | 2,500 | 1 | town | Large Grain Imports (Food trade) | Small Granary (Food trade) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__grain_1.png" alt="" width="28"> | Large Grain Imports (Food trade) | 5,000 | 1 | large town | Grain Import Network (Food trade) | Small Granary (Food trade) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__grain_2.png" alt="" width="28"> | Grain Import Network (Food trade) | 10,000 | 1 | large city | — | Small Granary (Food trade) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__grain.png" alt="" width="56"> | Grain Imports (Food trade) | 2,500 | 1 | town | Large Grain Imports (Food trade) | Small Granary (Food trade) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__grain_1.png" alt="" width="56"> | Large Grain Imports (Food trade) | 5,000 | 1 | large town | Grain Import Network (Food trade) | Small Granary (Food trade) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__grain_2.png" alt="" width="56"> | Grain Import Network (Food trade) | 10,000 | 1 | large city | — | Small Granary (Food trade) |
 
 Costs in denarii, build time in turns.
 
@@ -40,12 +40,30 @@ For a few extra coins, even the most rebellious citizen is content to wait in li
 | Minimum settlement | town |
 | Upgrades to | Large Grain Imports (Food trade) |
 
+**Requirements** — all of these must hold before this level can be built.
+
+- the region does not have the hidden resource `nobuild` (`nobuilding`)
+- the settlement is yours
+- Direct Rule or Homeland
+- anywhere in your empire has the hidden resource `can_build_grain_imports` (`can_import_grain`)
+- Small Granary (Food trade) is not built here and not `building_present food_storage queued` (`not_granary`)
+- Local Market at Local Barter or above is built here
+- Roads or Trading Port or River Port or above
+
+<details>
+<summary>Show the condition as the game files write it</summary>
+
+- `nobuilding and is_player and direct_govs and can_import_grain and not_granary and building_present_min_level market trader and any_transport`
+
+</details>
+
 **What it does**
 
 - +2 population growth
 - +2 public order (happiness)
 - -10 taxable income
 - -1 trade income
+- Consumes 1 grain supply point from your faction. \nAny faction starts with 1 base grain supply point. \nGrain supply points can be increased by building grain supply chain
 
 > **Excludes:** building this rules out Small Granary (Food trade). Choose deliberately — this is not reversible by demolition in every case.
 
@@ -70,12 +88,30 @@ The people may not notice the rising costs, but the city’s leaders certainly d
 | Minimum settlement | large town |
 | Upgrades to | Grain Import Network (Food trade) |
 
+**Requirements** — all of these must hold before this level can be built.
+
+- the region does not have the hidden resource `nobuild` (`nobuilding`)
+- the settlement is yours
+- Direct Rule or Homeland
+- anywhere in your empire has the hidden resource `can_build_grain_imports` (`can_import_grain`)
+- Small Granary (Food trade) is not built here and not `building_present food_storage queued` (`not_granary`)
+- Local Market at Local Market or above is built here
+- Paved Roads or Trading Port or River Port or above
+
+<details>
+<summary>Show the condition as the game files write it</summary>
+
+- `nobuilding and is_player and direct_govs and can_import_grain and not_granary and building_present_min_level market market and any_transport_2`
+
+</details>
+
 **What it does**
 
 - +4 population growth
 - +4 public order (happiness)
 - -20 taxable income
 - -1 trade income
+- Consumes 2 grain supply points from your faction. \nAny faction starts with 1 base grain supply point. \nGrain supply points can be increased by building grain supply chain
 
 > **Excludes:** building this rules out Small Granary (Food trade). Choose deliberately — this is not reversible by demolition in every case.
 
@@ -97,13 +133,50 @@ It’s almost enough to make one forget the astronomical costs. The coffers may 
 | Build time | 1 turn |
 | Minimum settlement | large city |
 
+**Requirements** — all of these must hold before this level can be built.
+
+- the region does not have the hidden resource `nobuild` (`nobuilding`)
+- the settlement is yours
+- Direct Rule or Homeland
+- anywhere in your empire has the hidden resource `can_build_grain_imports` (`can_import_grain`)
+- Small Granary (Food trade) is not built here and not `building_present food_storage queued` (`not_granary`)
+- Local Market at Local Market or above is built here
+- Trading Port or River Port or above
+
+<details>
+<summary>Show the condition as the game files write it</summary>
+
+- `nobuilding and is_player and direct_govs and can_import_grain and not_granary and building_present_min_level market market and water_transport`
+
+</details>
+
 **What it does**
 
 - population growth +6 to +8
 - happiness +6 to +8
 - -20 taxable income
 - trade base income -3 to -2
+- Consumes 3 grain supply points from your faction. \nAny faction starts with 1 base grain supply point. \nGrain supply points can be increased by building grain supply chain
+- Consumes 4 grain supply points from your faction. \nAny faction starts with 1 base grain supply point. \nGrain supply points can be increased by building grain supply chain
 
 > **Excludes:** building this rules out Small Granary (Food trade). Choose deliberately — this is not reversible by demolition in every case.
+
+
+<details>
+<summary>What the shorthands in those conditions stand for (7)</summary>
+
+These are the mod's own, quoted from the game files unchanged.
+
+| Shorthand | Stands for |
+|---|---|
+| `any_transport` | `building_present_min_level river_port river_port1 or building_present_min_level port_buildings port or building_present_min_level hinterland_roads roads` |
+| `any_transport_2` | `building_present_min_level river_port river_port1 or building_present_min_level port_buildings port or building_present_min_level hinterland_roads paved_roads` |
+| `can_import_grain` | `hidden_resource can_build_grain_imports factionwide` |
+| `direct_govs` | `building_present governmentC or building_present governmentD` |
+| `nobuilding` | `not hidden_resource nobuild` |
+| `not_granary` | `not building_present food_storage and not building_present food_storage queued` |
+| `water_transport` | `building_present_min_level river_port river_port1 or building_present_min_level port_buildings port` |
+
+</details>
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

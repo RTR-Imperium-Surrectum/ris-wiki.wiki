@@ -410,11 +410,11 @@ Acquisition is tied to traits: [Renowned](/Tarnholm/ris-wiki/wiki/traits-r#renow
 Acquisition is tied to the trait: [Gate Breaker](/Tarnholm/ris-wiki/wiki/traits-g#gate-breaker).
 
 <details>
-<summary>How it is gained — 1 trigger, at the end of the character's turn</summary>
+<summary>How it is gained — 1 trigger, ending a turn in a settlement</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
-| at the end of the character's turn | 40% | `EndedInSettlement and RemainingMPPercentage > 90 and SettlementBuildingExists >= academy and not CultureType barbarian and not CultureType celtiberian and not CultureType brittonic and not CultureType germanic and not Cu…` |
+| ending a turn in a settlement | 40% | `RemainingMPPercentage > 90 and SettlementBuildingExists >= academy and not CultureType barbarian and not CultureType celtiberian and not CultureType brittonic and not CultureType germanic and not CultureType dacian and n…` |
 
 </details>
 

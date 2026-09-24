@@ -12,15 +12,15 @@
 |---|---:|---|
 | Attack | 9 | `█·········` 14% |
 | Charge bonus | 19 | `███████···` 73% |
-| Defence | 33 | `█████·····` 53% |
-| &nbsp;&nbsp;· armour | 8 | `█████·····` 47% |
+| Defence | 33 | `█████·····` 54% |
+| &nbsp;&nbsp;· armour | 8 | `█████·····` 48% |
 | &nbsp;&nbsp;· defence skill | 25 | `███████···` 74% |
 | &nbsp;&nbsp;· shield | 0 | `█·········` 0% |
 | Morale | 10 | `███·······` 30% |
 | Discipline | normal | |
 | Training | untrained | |
-| Recruitment cost | 1,595 dn | `███·······` 25% |
-| Upkeep per turn | 642 dn | `█████·····` 54% |
+| Recruitment cost | 1,615 dn | `███·······` 25% |
+| Upkeep per turn | 650 dn | `█████·····` 52% |
 | Turns to recruit | 4 |  |
 
 ### Weapons
@@ -80,12 +80,13 @@ A core roster unit for 10 factions, each able to raise it anywhere they hold the
 Any faction holding one of the provinces below can field it.
 
 <details>
-<summary>Exactly what a settlement must have, route by route (4)</summary>
+<summary>Exactly what a settlement must have, route by route (5)</summary>
 
 | Building | Also requires |
 |---|---|
-| Region Information Scroll | Tier 3 Military Industrial Complex · Arab area of recruitment · Any Government \| Tier 2 Colony not built · Outside homelands, your factional camel units requires resource camels present or Camels Supply building to be recruitable |
+| Region Information Scroll | Tier 2 Military Industrial Complex · Arab area of recruitment · Any Government \| Tier 2 Colony not built · Outside homelands, your factional camel units requires resource camels present or Camels Supply building to be recruitable |
 | Direct Rule | Tier 3 Military Industrial Complex · Tier 2 Colony · Outside homelands, your factional camel units requires resource camels present or Camels Supply building to be recruitable |
+| Direct Rule | Tier 2 Military Industrial Complex · Tier 2 Colony · Outside homelands, your factional camel units requires resource camels present or Camels Supply building to be recruitable |
 | Homeland | Tier 2 Military Industrial Complex |
 | Region Information Scroll | Tier 2 Military Industrial Complex · Arab area of recruitment · Dependency only \| Tier 1 Colony not built |
 

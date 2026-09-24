@@ -18,14 +18,6 @@
 
 ## What it does
 
-<details>
-<summary>Where these answers come from, and what an unestablished effect means</summary>
-
-What a good **does** is read off the clauses the mod conditions on it — a requirement on a building level, on a numeric effect, or on a recruitment line, including the ones reached through the building file's own aliases. Negated clauses count: withholding something is an effect. Where nothing in the mod conditions on a good, the page says **no effect established** rather than describing what the word suggests.
-
-The mod calls this good `iron` internally; that is the word the conditions on this page are written against.
-
-</details>
 
 - **Lets you build** — 9 building levels: [Blacksmith (Industry)](/Tarnholm/ris-wiki/wiki/buildings-smith), [Armourer (Industry)](/Tarnholm/ris-wiki/wiki/buildings-smith), [Foundry (Industry)](/Tarnholm/ris-wiki/wiki/buildings-smith), [Toolmakers' Workshop (Industry)](/Tarnholm/ris-wiki/wiki/buildings-artisans), [Metalwork Artisans (Industry)](/Tarnholm/ris-wiki/wiki/buildings-artisans), [Metalworking District (Industry)](/Tarnholm/ris-wiki/wiki/buildings-artisans), [Mines (Industry)](/Tarnholm/ris-wiki/wiki/buildings-mines), [Deep Mining Complex (Industry)](/Tarnholm/ris-wiki/wiki/buildings-mines), [Iron Exports (Special exports)](/Tarnholm/ris-wiki/wiki/buildings-iron_industry)
 - **Numeric effects where it is present** — simple weapon upgrade +1 (Blacksmith (Industry)); bladed weapon upgrade +1 (Blacksmith (Industry)); missile weapon upgrade +1 (Blacksmith (Industry)); simple weapon upgrade +1 (Armourer (Industry)); bladed weapon upgrade +1 (Armourer (Industry)); missile weapon upgrade +1 (Armourer (Industry)); armour upgrade +1 (Armourer (Industry)); simple weapon upgrade +1 to +2 (Foundry (Industry)); bladed weapon upgrade +1 to +2 (Foundry (Industry)); missile weapon upgrade +1 (Foundry (Industry)); armour upgrade +1 (Foundry (Industry)); taxable income +10 (Toolmakers' Workshop (Industry)); taxable income +16 (Metalwork Artisans (Industry)); taxable income +24 (Metalworking District (Industry))

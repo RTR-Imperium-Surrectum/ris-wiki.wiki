@@ -13,17 +13,17 @@
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 60 | `█████████·` 89% |
-| Attack | 10 | `███·······` 28% |
+| Attack | 10 | `███·······` 27% |
 | Charge bonus | 2 | `█·········` 11% |
-| Defence | 26 | `███·······` 32% |
-| &nbsp;&nbsp;· armour | 7 | `████······` 42% |
+| Defence | 25 | `███·······` 29% |
+| &nbsp;&nbsp;· armour | 6 | `████······` 39% |
 | &nbsp;&nbsp;· defence skill | 14 | `██········` 18% |
 | &nbsp;&nbsp;· shield | 5 | `██████····` 58% |
 | Morale | 7 | `█·········` 11% |
 | Discipline | low | |
 | Training | untrained | |
-| Recruitment cost | 2,342 dn | `██████····` 64% |
-| Upkeep per turn | 571 dn | `███·······` 34% |
+| Recruitment cost | 2,342 dn | `██████····` 63% |
+| Upkeep per turn | 571 dn | `███·······` 33% |
 | Turns to recruit | 2 |  |
 
 ### Weapons
@@ -44,8 +44,8 @@
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 26 | — |
-| Armour | 7 | — |
+| Total | 25 | — |
+| Armour | 6 | — |
 | Defence skill | 14 | — |
 | Shield | 5 | — |
 | Material | leather | — |
@@ -56,11 +56,11 @@
 |---|---|
 | Hit points | 1 · mount 6 |
 | Ground: scrub / sand / forest / snow | 0 / -1 / 0 / -1 |
-| Heat penalty | 1 |
+| Heat penalty | 0 |
 | Charge distance | 30 |
 | Fire delay | 0 |
 | Food consumed (low / high) | 60 / 300 |
-| Mass per man | 1.04 |
+| Mass per man | 1.03 |
 | Formation: close / loose | 1 x 1.2 / 2 x 2.4 · 5 ranks · square |
 | Men per unit | 60 as the unit file states — the game multiplies this by your unit size |
 

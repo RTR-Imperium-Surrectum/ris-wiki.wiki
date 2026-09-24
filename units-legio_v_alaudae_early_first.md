@@ -9,24 +9,24 @@
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 60 | `█████████·` 89% |
-| Attack | 14 | `███████···` 73% |
+| Attack | 14 | `███████···` 72% |
 | Charge bonus | 13 | `█████·····` 53% |
-| Defence | 41 | `████████··` 76% |
+| Defence | 40 | `████████··` 75% |
 | &nbsp;&nbsp;· armour | 13 | `████████··` 77% |
-| &nbsp;&nbsp;· defence skill | 22 | `██████····` 60% |
+| &nbsp;&nbsp;· defence skill | 21 | `█████·····` 54% |
 | &nbsp;&nbsp;· shield | 6 | `█████████·` 91% |
 | Morale | 14 | `████████··` 80% |
 | Discipline | normal | |
 | Training | highly_trained | |
-| Recruitment cost | 2,594 dn | `████████··` 75% |
-| Upkeep per turn | 949 dn | `█████████·` 87% |
+| Recruitment cost | 2,643 dn | `███████···` 74% |
+| Upkeep per turn | 967 dn | `█████████·` 87% |
 | Turns to recruit | 3 |  |
 
 ### Weapons
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 14 | 14 |
+| Attack | 14 | 13 |
 | Charge bonus | 13 | 14 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | piercing |
@@ -40,9 +40,9 @@
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 41 | — |
+| Total | 40 | — |
 | Armour | 13 | — |
-| Defence skill | 22 | — |
+| Defence skill | 21 | — |
 | Shield | 6 | — |
 | Material | metal | — |
 

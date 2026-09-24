@@ -6,12 +6,6 @@
 
 A settlement reaches this size at a population of **17,000**, and all 22 cultures that declare the figure declare the same one. It is rung **5** of 6, above City and below Huge city.
 
-<details>
-<summary>Where these answers come from</summary>
-
-The **ladder** is read from descr_sm_settlements.txt and checked against descr_cultures.txt; both files declare it, per culture, and they agree. The **population figures** come from each culture's `settlement upgrade levels` block in descr_cultures.txt, which is the only place in the mod that puts a number on a settlement size — there is no `descr_settlement_mechanics.txt` in RIS. **What a size unlocks** is read off the `settlement_min` field every building level carries in export_descr_buildings.txt, and units are reached through the levels that can raise them. Where the files establish nothing, the section says so with the number of things that were examined, rather than being left silently empty.
-
-</details>
 
 ## What it takes to reach it, and what holds it there
 
@@ -23,60 +17,60 @@ The **ladder** is read from descr_sm_settlements.txt and checked against descr_c
 | Squalour doubles | **28,000** | above this population, each extra pop counts double for squalour |
 | Base population | **14,000** | the base population of this settlement before squalor kicks in |
 
-Every one of the **22** cultures in descr_cultures.txt gives the same five numbers for every size, so these are the numbers for all of them.
+Every one of the **22** cultures gives the same five numbers for every size, so these are the numbers for all of them.
 
-**What makes a settlement fall out of this size is not determined.** descr_cultures.txt states
-the population needed to reach a size and the floor below which a settlement's population cannot
-go, and nothing in the mod files states a demotion rule. The upgrade threshold of the rung below
+**What makes a settlement fall out of this size is not determined.** The mod states the population
+needed to reach a size and the floor below which a settlement's population cannot go, but no
+demotion rule. The upgrade threshold of the rung below
 is the obvious candidate and it is not what the file says, so it is not published here.
 
 ## Which cultures can reach it
 
-All **22** of the 22 cultures in descr_cultures.txt declare a `max settlement level` that reaches this size.
+All **22** of the 22 cultures declare a `max settlement level` that reaches this size.
 
-But descr_sm_settlements.txt, which is where a culture gets its strategy-map model and card for each size, declares no block at this size for **barbarian, scythian** — those cultures have a shorter ladder in that file. Which of the two the engine obeys is **not determined** from the mod files; both are stated here because they differ.
+But there is no strategy-map model or card at this size for **barbarian, scythian** — those cultures have a shorter ladder. Which of the two the engine obeys is **not determined**; both are stated here because they differ.
 
 ## What it unlocks
 
-### Building levels first buildable here — 46
+### Building levels first buildable here — 47
 
-**46** levels declare `settlement_min large_city`, so they are the buildings a settlement can first put up on reaching this size. Counting everything from the bottom of the ladder up to here, **249** of the 272 building levels in the mod are available at this size.
+**47** levels declare `settlement_min large_city`, so they are the buildings a settlement can first put up on reaching this size. Counting everything from the bottom of the ladder up to here, **251** of the 274 building levels in the mod are available at this size.
 
 <details>
-<summary>The 46 levels</summary>
+<summary>The 47 levels</summary>
 
 | | Level | Chain |
 |:-:|---|---|
 |  | [**Academy (Civic)**](/Tarnholm/ris-wiki/wiki/buildings-academic) | [Academies](/Tarnholm/ris-wiki/wiki/buildings-academic) |
 |  | [**Amber Exports (Urban)**](/Tarnholm/ris-wiki/wiki/buildings-amber_trader) | [Amber Trader](/Tarnholm/ris-wiki/wiki/buildings-amber_trader) |
 |  | [**Amphitheatre (Leisure)**](/Tarnholm/ris-wiki/wiki/buildings-amphitheatres) | [Arena's](/Tarnholm/ris-wiki/wiki/buildings-amphitheatres) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/carthaginian__aqueduct.png" alt="" width="32"> | [**Aqueduct (Sanitation)**](/Tarnholm/ris-wiki/wiki/buildings-health) | [Sanitation](/Tarnholm/ris-wiki/wiki/buildings-health) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/carthaginian__aqueduct.png" alt="" width="64"> | [**Aqueduct (Sanitation)**](/Tarnholm/ris-wiki/wiki/buildings-health) | [Sanitation](/Tarnholm/ris-wiki/wiki/buildings-health) |
 |  | [**Awesome Temple**](/Tarnholm/ris-wiki/wiki/buildings-temples_standard) | [Temples](/Tarnholm/ris-wiki/wiki/buildings-temples_standard) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__bakery.png" alt="" width="32"> | [**Baking Guild (Urban)**](/Tarnholm/ris-wiki/wiki/buildings-grain_industry) | [Grain Industry](/Tarnholm/ris-wiki/wiki/buildings-grain_industry) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__bakery.png" alt="" width="64"> | [**Baking Guild (Urban)**](/Tarnholm/ris-wiki/wiki/buildings-grain_industry) | [Grain Industry](/Tarnholm/ris-wiki/wiki/buildings-grain_industry) |
 |  | [**Barracks and Foundry Complex**](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) | [Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) |
 |  | [**Court of Law (Civic)**](/Tarnholm/ris-wiki/wiki/buildings-justice_court) | [Justice System](/Tarnholm/ris-wiki/wiki/buildings-justice_court) |
 |  | [**Crop Rotation (Crops)**](/Tarnholm/ris-wiki/wiki/buildings-rainfed_farming) | [Rainfed Farming (crops)](/Tarnholm/ris-wiki/wiki/buildings-rainfed_farming) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__dockyard.png" alt="" width="32"> | [**Dockyard**](/Tarnholm/ris-wiki/wiki/buildings-port_buildings) | [Ports](/Tarnholm/ris-wiki/wiki/buildings-port_buildings) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__dockyard.png" alt="" width="64"> | [**Dockyard**](/Tarnholm/ris-wiki/wiki/buildings-port_buildings) | [Ports](/Tarnholm/ris-wiki/wiki/buildings-port_buildings) |
 |  | [**Dye Exports (Urban)**](/Tarnholm/ris-wiki/wiki/buildings-dyes_production) | [Dye Industry](/Tarnholm/ris-wiki/wiki/buildings-dyes_production) |
 |  | [**Farms+3**](/Tarnholm/ris-wiki/wiki/buildings-farms) | [Farms](/Tarnholm/ris-wiki/wiki/buildings-farms) |
 |  | [**Fine Pottery Factory (Urban)**](/Tarnholm/ris-wiki/wiki/buildings-pottery_production) | [Pottery Production](/Tarnholm/ris-wiki/wiki/buildings-pottery_production) |
 |  | [**Foundry (Industry)**](/Tarnholm/ris-wiki/wiki/buildings-smith) | [Weaponsmiths](/Tarnholm/ris-wiki/wiki/buildings-smith) |
 |  | [**Garum Factory (Urban)**](/Tarnholm/ris-wiki/wiki/buildings-salted_fish) | [Fish Salting Industry](/Tarnholm/ris-wiki/wiki/buildings-salted_fish) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__glass_production_3.png" alt="" width="32"> | [**Glassware Workshop (Urban)**](/Tarnholm/ris-wiki/wiki/buildings-glass_production) | [Glass Industry](/Tarnholm/ris-wiki/wiki/buildings-glass_production) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__glass_production_3.png" alt="" width="64"> | [**Glassware Workshop (Urban)**](/Tarnholm/ris-wiki/wiki/buildings-glass_production) | [Glass Industry](/Tarnholm/ris-wiki/wiki/buildings-glass_production) |
 |  | [**Grain Export Port (Food trade)**](/Tarnholm/ris-wiki/wiki/buildings-food_storage) | [Granary](/Tarnholm/ris-wiki/wiki/buildings-food_storage) |
 |  | [**Great Droveways (Husbandry)**](/Tarnholm/ris-wiki/wiki/buildings-sedentary_animal_husbandry) | [Open Field Pasturing (husbandry)](/Tarnholm/ris-wiki/wiki/buildings-sedentary_animal_husbandry) |
 |  | [**Great Transhumance Roads (Husbandry)**](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism) | [Highland Pastoralism (husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__highways.png" alt="" width="32"> | [**Highways**](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads) | [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__highways.png" alt="" width="64"> | [**Highways**](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads) | [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads) |
 |  | [**Hippodrome (Leisure)**](/Tarnholm/ris-wiki/wiki/buildings-racing_stadium) | [Racing & Athletics](/Tarnholm/ris-wiki/wiki/buildings-racing_stadium) |
 |  | [**Honey and Wax Exports (Rural)**](/Tarnholm/ris-wiki/wiki/buildings-honey_industry) | [Beekeepers](/Tarnholm/ris-wiki/wiki/buildings-honey_industry) |
 |  | [**Huge Grain Import Network (Food trade)**](/Tarnholm/ris-wiki/wiki/buildings-grain_imports) | [Grain Imports](/Tarnholm/ris-wiki/wiki/buildings-grain_imports) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/eastern__imperial_palace.png" alt="" width="32"> | [**Imperial Palace**](/Tarnholm/ris-wiki/wiki/buildings-core_building) | [Government (governor)](/Tarnholm/ris-wiki/wiki/buildings-core_building) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/eastern__imperial_palace.png" alt="" width="64"> | [**Imperial Palace**](/Tarnholm/ris-wiki/wiki/buildings-core_building) | [Government (governor)](/Tarnholm/ris-wiki/wiki/buildings-core_building) |
 |  | [**Imperial Treasury**](/Tarnholm/ris-wiki/wiki/buildings-capital_treasury) | [Capital Treasury](/Tarnholm/ris-wiki/wiki/buildings-capital_treasury) |
 |  | [**Incense Caravan (Urban)**](/Tarnholm/ris-wiki/wiki/buildings-incense_trader) | [Incense Trader](/Tarnholm/ris-wiki/wiki/buildings-incense_trader) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__irrigation_aquaducts.png" alt="" width="32"> | [**Irrigation Aqueducts (Crops)**](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming) | [Irrigated Farming (crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__irrigation_aquaducts.png" alt="" width="64"> | [**Irrigation Aqueducts (Crops)**](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming) | [Irrigated Farming (crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming) |
 |  | [**Jewellers Quarter (Industry)**](/Tarnholm/ris-wiki/wiki/buildings-jewelry) | [Jeweller Industry](/Tarnholm/ris-wiki/wiki/buildings-jewelry) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/eastern__great_forum.png" alt="" width="32"> | [**Large Forum**](/Tarnholm/ris-wiki/wiki/buildings-market) | [Traders](/Tarnholm/ris-wiki/wiki/buildings-market) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/greek__large_stone_wall.png" alt="" width="32"> | [**Large Stone Wall**](/Tarnholm/ris-wiki/wiki/buildings-defenses) | [Walls](/Tarnholm/ris-wiki/wiki/buildings-defenses) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/eastern__great_forum.png" alt="" width="64"> | [**Large Forum**](/Tarnholm/ris-wiki/wiki/buildings-market) | [Traders](/Tarnholm/ris-wiki/wiki/buildings-market) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/greek__large_stone_wall.png" alt="" width="64"> | [**Large Stone Wall**](/Tarnholm/ris-wiki/wiki/buildings-defenses) | [Walls](/Tarnholm/ris-wiki/wiki/buildings-defenses) |
 |  | [**Lowland Deforestation (Crops)**](/Tarnholm/ris-wiki/wiki/buildings-shifting_cultivation) | [Forest Clearance Farming (crops)](/Tarnholm/ris-wiki/wiki/buildings-shifting_cultivation) |
 |  | [**Luxury Clothiers Quarter(Urban)**](/Tarnholm/ris-wiki/wiki/buildings-textiles_production) | [Textile Production](/Tarnholm/ris-wiki/wiki/buildings-textiles_production) |
 |  | [**Medicine and Perfume Export (Urban)**](/Tarnholm/ris-wiki/wiki/buildings-perfumes_industry) | [Medicinal Herbs & Perfumes](/Tarnholm/ris-wiki/wiki/buildings-perfumes_industry) |
@@ -91,6 +85,7 @@ But descr_sm_settlements.txt, which is where a culture gets its strategy-map mod
 |  | [**Slave Trading Hub (Urban)**](/Tarnholm/ris-wiki/wiki/buildings-slave_market) | [Slave Market](/Tarnholm/ris-wiki/wiki/buildings-slave_market) |
 |  | [**Spices Exports (Urban)**](/Tarnholm/ris-wiki/wiki/buildings-spices_trading) | [Spices Trader](/Tarnholm/ris-wiki/wiki/buildings-spices_trading) |
 |  | [**Sulphur Fumigant Exports (Industry)**](/Tarnholm/ris-wiki/wiki/buildings-sulphur_industry) | [Sulphur Industry](/Tarnholm/ris-wiki/wiki/buildings-sulphur_industry) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/carthaginian__dockyard_sp1.png" alt="" width="64"> | [**The Cothon of Carthage**](/Tarnholm/ris-wiki/wiki/buildings-port_buildings) | [Ports](/Tarnholm/ris-wiki/wiki/buildings-port_buildings) |
 |  | [**Theatre (Leisure)**](/Tarnholm/ris-wiki/wiki/buildings-theatres) | [Theatre & Music](/Tarnholm/ris-wiki/wiki/buildings-theatres) |
 |  | [**Wine Exports (Rural)**](/Tarnholm/ris-wiki/wiki/buildings-wine_industry) | [Wine Production](/Tarnholm/ris-wiki/wiki/buildings-wine_industry) |
 
@@ -107,11 +102,10 @@ But descr_sm_settlements.txt, which is where a culture gets its strategy-map mod
 ### What it blocks — none
 
 _Nothing in the mod is withheld for a settlement being **this large or larger**. The size clause
-in export_descr_buildings.txt is `settlement_min`, a field on a building level rather than a
-condition, and it appears **272** times with **0** of them negated —
-a field cannot be. There is no `settlement_max_level` in the file (**0** occurrences) and no
-`settlement_min_level` either (**0**), and **0** `requires` expressions in the whole
-file mention a settlement size at all._
+is `settlement_min`, a field on a building level rather than a
+condition, and it appears **274** times with **0** of them negated —
+a field cannot be. There is no `settlement_max_level` (**0** occurrences) and no
+`settlement_min_level` either (**0**), and **0** `requires` expressions mention a settlement size at all._
 
 ## At the campaign start
 
@@ -161,31 +155,31 @@ file mention a settlement size at all._
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/settlement-cards/roman_large_city.png" alt="Large city" width="78" height="62">
 
-Declared for **roman** in descr_cultures.txt, as `data/ui/roman/cities/roman_large_city.tga`.
+Declared for **roman**, as `data/ui/roman/cities/roman_large_city.tga`.
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/settlement-cards/barbarian_large_city.png" alt="Large city" width="78" height="62">
 
-Declared for **barbarian, brittonic, celtiberian, dacian, germanic** in descr_cultures.txt, as `data/ui/barbarian/cities/barbarian_large_city.tga`.
+Declared for **barbarian, brittonic, celtiberian, dacian, germanic**, as `data/ui/barbarian/cities/barbarian_large_city.tga`.
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/settlement-cards/greek_large_city.png" alt="Large city" width="78" height="62">
 
-Declared for **anatolian, e_hellenistic, greek, illyrian, thracian, w_hellenistic** in descr_cultures.txt, as `data/ui/greek/cities/greek_large_city.tga`.
+Declared for **anatolian, e_hellenistic, greek, illyrian, thracian, w_hellenistic**, as `data/ui/greek/cities/greek_large_city.tga`.
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/settlement-cards/nomad_city.png" alt="Large city" width="152" height="152">
 
-Declared for **scythian** in descr_cultures.txt, as `data/ui/scythian/cities/nomad_city.tga`. The same file is the mod's picture for City and Huge city as well, so it is not art of its own.
+Declared for **scythian**, as `data/ui/scythian/cities/nomad_city.tga`. The same picture is used for City and Huge city as well, so it is not art of its own.
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/settlement-cards/carthaginian_large_city.png" alt="Large city" width="78" height="62">
 
-Declared for **carthaginian, iberian, libyan** in descr_cultures.txt, as `data/ui/carthaginian/cities/carthaginian_large_city.tga`.
+Declared for **carthaginian, iberian, libyan**, as `data/ui/carthaginian/cities/carthaginian_large_city.tga`.
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/settlement-cards/egyptian_large_city.png" alt="Large city" width="78" height="62">
 
-Declared for **egyptian, ethiopian** in descr_cultures.txt, as `data/ui/egyptian/cities/egyptian_large_city.tga`.
+Declared for **egyptian, ethiopian**, as `data/ui/egyptian/cities/egyptian_large_city.tga`.
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/settlement-cards/eastern_large_city.png" alt="Large city" width="78" height="62">
 
-Declared for **arab, eastern, indian, iranian** in descr_cultures.txt, as `data/ui/eastern/cities/eastern_large_city.tga`.
+Declared for **arab, eastern, indian, iranian**, as `data/ui/eastern/cities/eastern_large_city.tga`.
 
 The other **6** pictures declared for this size — 6 cultures — point at files the mod folder does not contain.
 

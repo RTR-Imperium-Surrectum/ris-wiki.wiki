@@ -6,37 +6,21 @@ Five zones that mark a kind of soldier or a military era rather than a place. Pr
 region panel keeps them on a separate tab and the region pages give them their own row, so they
 get their own page here too. Mechanically they are ordinary recruitment zones.
 
-<details>
-<summary>Where these answers come from, and what an unestablished effect means</summary>
-
-What each value **does** is read off the clauses the mod conditions on it — a requirement on a building level, on a recruitment line, or on a numeric effect, including the ones reached through the building file's own aliases. Negated clauses count: blocking something is an effect. Where nothing in the mod conditions on a value, the entry says **no effect established** rather than describing what the word suggests.
-
-</details>
-
-**5** zones, covering **13** distinct units. 5 unlock at least one unit; 5 cover at least one region.
+**5** zones, covering **5** distinct units. 4 unlock at least one unit; 5 cover at least one region. **1** unlock nothing: Camillan.
 
 | Zone | Units | Regions |
 |---|---:|---:|
-| [Camillan](#camillan) | 8 | 41 |
 | [Oscan southern](#oscan-southern) | 2 | 5 |
 | [Deuteroi](#deuteroi) | 1 | 7 |
 | [Euzonoi](#euzonoi) | 1 | 60 |
 | [Thracian hillmen](#thracian-hillmen) | 1 | 5 |
+| [Camillan](#camillan) | — | 41 |
 
 ## Camillan
 
-**41** regions · **8** units
+**41** regions · **0** units
 
-| Unit | Raised at |
-|---|---|
-| [**Equites (Early)**](/Tarnholm/ris-wiki/wiki/units-roman_equites_early) | [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc), [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) |
-| [**Funditores**](/Tarnholm/ris-wiki/wiki/units-roman_funditores) | [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc), [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) |
-| [**Hastati (Early)**](/Tarnholm/ris-wiki/wiki/units-roman_hastati_early) | [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc), [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) |
-| [**Leves**](/Tarnholm/ris-wiki/wiki/units-roman_leves) | [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc), [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) |
-| [**Principes (Early)**](/Tarnholm/ris-wiki/wiki/units-roman_principes_early) | [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc), [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) |
-| [**Roman General's Bodyguard**](/Tarnholm/ris-wiki/wiki/units-roman_general) | [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc), [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) |
-| [**Rorarii**](/Tarnholm/ris-wiki/wiki/units-roman_rorarii) | [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc), [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) |
-| [**Triarii (Early)**](/Tarnholm/ris-wiki/wiki/units-roman_triarii_early) | [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc), [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) |
+**No unit is gated on this zone.** 41 regions carry it, but nothing in the mod conditions a recruitment line on it, and the only files that name it at all are RIS_Campaign_Script.txt. So as the mod ships it unlocks nothing.
 
 <details>
 <summary>Regions in this zone (41)</summary>

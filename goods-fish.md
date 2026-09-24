@@ -17,18 +17,10 @@
 
 ## What it does
 
-<details>
-<summary>Where these answers come from, and what an unestablished effect means</summary>
-
-What a good **does** is read off the clauses the mod conditions on it — a requirement on a building level, on a numeric effect, or on a recruitment line, including the ones reached through the building file's own aliases. Negated clauses count: withholding something is an effect. Where nothing in the mod conditions on a good, the page says **no effect established** rather than describing what the word suggests.
-
-The mod calls this good `fish` internally; that is the word the conditions on this page are written against.
-
-</details>
 
 - **Lets you build** — 3 building levels: [Fish Salter (Urban)](/Tarnholm/ris-wiki/wiki/buildings-salted_fish), [Salted Fish Market (Urban)](/Tarnholm/ris-wiki/wiki/buildings-salted_fish), [Garum Factory (Urban)](/Tarnholm/ris-wiki/wiki/buildings-salted_fish)
-- **Numeric effects where it is present** — farming level +2 (Reedland Pasturing (Adaptive husbandry)); farming level +4 (Seasonal Pasture Rotation (Adaptive husbandry)); farming level +5 (Managed Wetland Pastures (Adaptive husbandry)); population growth +1 (Trade Port); population growth +1 (Shipwright); population growth +1 (Dockyard)
-- **Numeric effects it withholds** — these are granted only where it is absent: farming level +1 (Reedland Pasturing (Adaptive husbandry)); farming level +3 (Seasonal Pasture Rotation (Adaptive husbandry)); farming level +4 (Managed Wetland Pastures (Adaptive husbandry))
+- **Numeric effects where it is present** — farming level +2 (Reedland Pasturing (Adaptive husbandry)); farming level +4 (Seasonal Pasture Rotation (Adaptive husbandry)); farming level +6 (Managed Wetland Pastures (Adaptive husbandry)); population growth +1 (Trade Port); population growth +1 (Shipwright); population growth +1 (Dockyard)
+- **Numeric effects it withholds** — these are granted only where it is absent: farming level +1 (Reedland Pasturing (Adaptive husbandry)); farming level +3 (Seasonal Pasture Rotation (Adaptive husbandry)); farming level +5 (Managed Wetland Pastures (Adaptive husbandry))
 
 ## Where it is found
 

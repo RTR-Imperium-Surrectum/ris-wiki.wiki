@@ -10,17 +10,17 @@
 
 | | | Rank in roster |
 |---|---:|---|
-| Attack | 13 | `██████····` 64% |
+| Attack | 13 | `██████····` 62% |
 | Charge bonus | 12 | `████······` 43% |
-| Defence | 35 | `██████····` 58% |
+| Defence | 35 | `██████····` 59% |
 | &nbsp;&nbsp;· armour | 5 | `████······` 36% |
 | &nbsp;&nbsp;· defence skill | 25 | `███████···` 74% |
 | &nbsp;&nbsp;· shield | 5 | `██████····` 58% |
 | Morale | 10 | `███·······` 30% |
 | Discipline | normal | |
 | Training | untrained | |
-| Recruitment cost | 1,554 dn | `██········` 22% |
-| Upkeep per turn | 569 dn | `███·······` 34% |
+| Recruitment cost | 1,567 dn | `██········` 22% |
+| Upkeep per turn | 574 dn | `███·······` 34% |
 | Turns to recruit | 2 |  |
 
 ### Weapons
@@ -82,11 +82,13 @@ A core roster unit for 39 factions, each able to raise it anywhere they hold the
 Any faction holding one of the provinces below can field it.
 
 <details>
-<summary>Exactly what a settlement must have, route by route (4)</summary>
+<summary>Exactly what a settlement must have, route by route (6)</summary>
 
 | Building | Also requires |
 |---|---|
-| Region Information Scroll | Garrison Building or Tier 1 Military Industrial Complex · Gallic area of recruitment or Galatian area of recruitment or Belgic area of recruitment · Any Government \| Tier 2 Colony not built |
+| Region Information Scroll | Garrison Building or Tier 1 Military Industrial Complex · Gallic area of recruitment · Any Government \| Tier 2 Colony not built |
+| Region Information Scroll | Garrison Building or Tier 1 Military Industrial Complex · Galatian area of recruitment · Any Government \| Tier 2 Colony not built |
+| Region Information Scroll | Garrison Building or Tier 1 Military Industrial Complex · Belgic area of recruitment · Any Government \| Tier 2 Colony not built |
 | Indirect Rule | Garrison Building or Tier 1 Military Industrial Complex · Tier 1 Colony |
 | Direct Rule | Garrison Building or Tier 1 Military Industrial Complex · Tier 1 Colony |
 | Homeland | Garrison Building or Tier 1 Military Industrial Complex |

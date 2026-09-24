@@ -13,9 +13,9 @@ Pictures are the game's own building art. Where a culture ships none of its own,
 
 | | Level | Cost | Build time | Minimum settlement | Upgrades to | Excludes |
 |:-:|---|---:|---:|---|---|---|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__garrison.png" alt="" width="28"> | [Local Garrisons](#local-garrisons) | 3,200 | 2 | town | Waystations and Garrisons | Training Grounds |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__garrison_1.png" alt="" width="28"> | [Waystations and Garrisons](#waystations-and-garrisons) | 6,400 | 5 | large town | Permanent Military Garrisons | Training Grounds |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__garrison_2.png" alt="" width="28"> | [Permanent Military Garrisons](#permanent-military-garrisons) | 12,800 | 8 | city | — | Training Grounds |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__garrison.png" alt="" width="56"> | [Local Garrisons](#local-garrisons) | 3,200 | 2 | town | Waystations and Garrisons | Training Grounds |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__garrison_1.png" alt="" width="56"> | [Waystations and Garrisons](#waystations-and-garrisons) | 6,400 | 5 | large town | Permanent Military Garrisons | Training Grounds |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__garrison_2.png" alt="" width="56"> | [Permanent Military Garrisons](#permanent-military-garrisons) | 12,800 | 8 | city | — | Training Grounds |
 
 Costs in denarii, build time in turns.
 
@@ -42,16 +42,31 @@ _Wording varies by culture: 8 versions of this description exist in the game fil
 | Minimum settlement | town |
 | Upgrades to | Waystations and Garrisons |
 
+**Requirements** — all of these must hold before this level can be built.
+
+- any faction
+- the region does not have the hidden resource `nobuild` (`nobuilding`)
+- Government Building
+- not `building_present military_industrial_complex queued` (`not_mic`)
+
+<details>
+<summary>Show the condition as the game files write it</summary>
+
+- `factions { all, } and nobuilding and requires_gov and not_mic`
+
+</details>
+
 **What it does**
 
 - taxable income -12 to -8, scaling with settlement size _(player only)_
 - extra recruitment points +4 _(AI only — does not apply to you)_
 
 <details>
-<summary>Show 15 effects that apply only in the circumstances shown</summary>
+<summary>Show 16 effects that apply only in the circumstances shown</summary>
 
 - +2 public order (law) — only when `is_player and not hidden_resource hills and not hidden_resource mountain_valley and not hidden_resource mountains`
 - +3 public order (law) — only when `is_player and hidden_resource hills or hidden_resource mountain_valley or hidden_resource mountains`
+- Additional law bonus in terrain types: hills, mountain valleys, mountains (these terrains have an inherent law penalty) — only when `is_player and hidden_resource hills or hidden_resource mountain_valley or hidden_resource mountains`
 - +10 public order (law) — only when `not is_player and not building_present_min_level garrison garrison`
 - +10 public order (happiness) — only when `not is_player and not building_present_min_level garrison garrison`
 - +10 population growth — only when `not is_player and not building_present_min_level garrison garrison`
@@ -235,9 +250,9 @@ _Wording varies by culture: 8 versions of this description exist in the game fil
 - Chaucian Fardimen
 - Chersonesian Hoplites
 - Chian Horophylakes
-- Cilician Archers
 - Cilician Brigands
 - Cilician Cavalry
+- Cilician Neocretan Archers
 - Cilician Pirates
 - Cilician Renowned Pirates
 - Cilician Spearmen
@@ -635,7 +650,6 @@ _Wording varies by culture: 8 versions of this description exist in the game fil
 - Siracenian Cavalry
 - Slave Javelinmen
 - Slave Slingers
-- Slavic Infantry
 - Smyrnaian Ephebes
 - Socii Cohort
 - Sogdian Heavy Horse Archers
@@ -695,6 +709,7 @@ _Wording varies by culture: 8 versions of this description exist in the game fil
 - Umbrian Skirmishers
 - Umbrian Swordsmen
 - Velites
+- Venedic Infantry
 - Volcaean Axemen
 - Warband (Angons and Swords)
 - Warband (Frameae)
@@ -726,17 +741,32 @@ _Wording varies by culture: 6 versions of this description exist in the game fil
 | Minimum settlement | large town |
 | Upgrades to | Permanent Military Garrisons |
 
+**Requirements** — all of these must hold before this level can be built.
+
+- any faction
+- the region does not have the hidden resource `nobuild` (`nobuilding`)
+- Indirect Rule
+- not `building_present military_industrial_complex queued` (`not_mic`)
+
+<details>
+<summary>Show the condition as the game files write it</summary>
+
+- `factions { all, } and nobuilding and gov_tier_2 and not_mic`
+
+</details>
+
 **What it does**
 
 - taxable income -22 to -18, scaling with settlement size _(player only)_
 - extra recruitment points +4 _(AI only — does not apply to you)_
 
 <details>
-<summary>Show 16 effects that apply only in the circumstances shown</summary>
+<summary>Show 17 effects that apply only in the circumstances shown</summary>
 
 - +4 public order (law) — only when `is_player and not hidden_resource hills and not hidden_resource mountain_valley and not hidden_resource mountains`
 - +5 public order (law) — only when `is_player and hidden_resource hills or hidden_resource mountain_valley`
 - +6 public order (law) — only when `is_player and hidden_resource mountains`
+- Additional law bonus in terrain types: hills, mountain valleys, mountains (these terrains have an inherent law penalty) — only when `is_player and hidden_resource hills or hidden_resource mountain_valley or hidden_resource mountains`
 - +10 public order (law) — only when `not is_player and not building_present_min_level garrison garrison+1`
 - +10 public order (happiness) — only when `not is_player and not building_present_min_level garrison garrison+1`
 - +10 population growth — only when `not is_player and not building_present_min_level garrison garrison+1`
@@ -920,9 +950,9 @@ _Wording varies by culture: 6 versions of this description exist in the game fil
 - Chaucian Fardimen
 - Chersonesian Hoplites
 - Chian Horophylakes
-- Cilician Archers
 - Cilician Brigands
 - Cilician Cavalry
+- Cilician Neocretan Archers
 - Cilician Pirates
 - Cilician Renowned Pirates
 - Cilician Spearmen
@@ -1320,7 +1350,6 @@ _Wording varies by culture: 6 versions of this description exist in the game fil
 - Siracenian Cavalry
 - Slave Javelinmen
 - Slave Slingers
-- Slavic Infantry
 - Smyrnaian Ephebes
 - Socii Cohort
 - Sogdian Heavy Horse Archers
@@ -1380,6 +1409,7 @@ _Wording varies by culture: 6 versions of this description exist in the game fil
 - Umbrian Skirmishers
 - Umbrian Swordsmen
 - Velites
+- Venedic Infantry
 - Volcaean Axemen
 - Warband (Angons and Swords)
 - Warband (Frameae)
@@ -1410,17 +1440,32 @@ _Wording varies by culture: 5 versions of this description exist in the game fil
 | Build time | 8 turns |
 | Minimum settlement | city |
 
+**Requirements** — all of these must hold before this level can be built.
+
+- any faction
+- the region does not have the hidden resource `nobuild` (`nobuilding`)
+- Direct Rule
+- not `building_present military_industrial_complex queued` (`not_mic`)
+
+<details>
+<summary>Show the condition as the game files write it</summary>
+
+- `factions { all, } and nobuilding and gov_tier_3 and not_mic`
+
+</details>
+
 **What it does**
 
 - taxable income -32 to -28, scaling with settlement size _(player only)_
 - extra recruitment points +4 _(AI only — does not apply to you)_
 
 <details>
-<summary>Show 16 effects that apply only in the circumstances shown</summary>
+<summary>Show 17 effects that apply only in the circumstances shown</summary>
 
 - +6 public order (law) — only when `is_player and not hidden_resource hills and not hidden_resource mountain_valley and not hidden_resource mountains`
 - +7 public order (law) — only when `is_player and hidden_resource hills or hidden_resource mountain_valley`
 - +8 public order (law) — only when `is_player and hidden_resource mountains`
+- Additional law bonus in terrain types: hills, mountain valleys, mountains (these terrains have an inherent law penalty) — only when `is_player and hidden_resource hills or hidden_resource mountain_valley or hidden_resource mountains`
 - +10 public order (law) — only when `not is_player and not building_present_min_level garrison garrison+2`
 - +10 public order (happiness) — only when `not is_player and not building_present_min_level garrison garrison+2`
 - +10 population growth — only when `not is_player and not building_present_min_level garrison garrison+2`
@@ -1604,9 +1649,9 @@ _Wording varies by culture: 5 versions of this description exist in the game fil
 - Chaucian Fardimen (1 experience)
 - Chersonesian Hoplites (1 experience)
 - Chian Horophylakes (1 experience)
-- Cilician Archers (1 experience)
 - Cilician Brigands (1 experience)
 - Cilician Cavalry (1 experience)
+- Cilician Neocretan Archers (1 experience)
 - Cilician Pirates (1 experience)
 - Cilician Renowned Pirates (1 experience)
 - Cilician Spearmen (1 experience)
@@ -2004,7 +2049,6 @@ _Wording varies by culture: 5 versions of this description exist in the game fil
 - Siracenian Cavalry (1 experience)
 - Slave Javelinmen (1 experience)
 - Slave Slingers (1 experience)
-- Slavic Infantry (1 experience)
 - Smyrnaian Ephebes (1 experience)
 - Socii Cohort (1 experience)
 - Sogdian Heavy Horse Archers (1 experience)
@@ -2064,6 +2108,7 @@ _Wording varies by culture: 5 versions of this description exist in the game fil
 - Umbrian Skirmishers (1 experience)
 - Umbrian Swordsmen (1 experience)
 - Velites (1 experience)
+- Venedic Infantry (1 experience)
 - Volcaean Axemen (1 experience)
 - Warband (Angons and Swords) (1 experience)
 - Warband (Frameae) (1 experience)
@@ -2076,12 +2121,17 @@ _Wording varies by culture: 5 versions of this description exist in the game fil
 
 
 <details>
-<summary>What the shorthands in those conditions stand for (10)</summary>
+<summary>What the shorthands in those conditions stand for (15)</summary>
 
 These are the mod's own, quoted from the game files unchanged.
 
 | Shorthand | Stands for |
 |---|---|
+| `gov_tier_2` | `building_present_min_level governmentB gov2 or building_present_min_level governmentC gov3` |
+| `gov_tier_3` | `building_present_min_level governmentC gov3` |
+| `nobuilding` | `not hidden_resource nobuild` |
+| `not_mic` | `not building_present military_industrial_complex queued` |
+| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD or not is_player` |
 | `size1` | `major_event "empire_size1"` |
 | `size10` | `major_event "empire_size10"` |
 | `size2` | `major_event "empire_size2"` |

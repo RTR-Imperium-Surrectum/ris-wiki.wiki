@@ -15,17 +15,9 @@
 
 ## What it does
 
-<details>
-<summary>Where these answers come from, and what an unestablished effect means</summary>
-
-What a good **does** is read off the clauses the mod conditions on it — a requirement on a building level, on a numeric effect, or on a recruitment line, including the ones reached through the building file's own aliases. Negated clauses count: withholding something is an effect. Where nothing in the mod conditions on a good, the page says **no effect established** rather than describing what the word suggests.
-
-The mod calls this good `honey` internally; that is the word the conditions on this page are written against.
-
-</details>
 
 - **Lets you build** — 4 building levels: [Beekepers (Rural)](/Tarnholm/ris-wiki/wiki/buildings-honey_industry), [Mead Brewer (Rural)](/Tarnholm/ris-wiki/wiki/buildings-honey_industry), [Wax Workshop (Rural)](/Tarnholm/ris-wiki/wiki/buildings-honey_industry), [Honey and Wax Exports (Rural)](/Tarnholm/ris-wiki/wiki/buildings-honey_industry)
-- **Numeric effects where it is present** — trade income +1 (Slash and Burn (Crops)); trade income +1 (Assart Clearings (Crops)); trade income +1 (Rotational Grove Fields (Crops)); trade income +1 (Lowland Deforestation (Crops)); trade income +2 (Reclaimed Woodland Estates (Crops)); trade income +1 (Slope Pasturing (Husbandry)); trade income +1 to +2 (Highland Pasturing (Husbandry)); trade income +1 to +2 (Transhumance (Husbandry)); trade income +1 to +2 (Great Transhumance Roads (Husbandry)); trade income +1 (Mast Pasturing (Adaptive husbandry)); trade income +1 to +2 (Forest Gardening (Adaptive husbandry)); trade income +1 to +2 (Managed Woodland Pastures (Adaptive husbandry)); trade income +1 (Reedland Pasturing (Adaptive husbandry)); trade income +1 to +2 (Seasonal Pasture Rotation (Adaptive husbandry)); trade income +1 to +2 (Managed Wetland Pastures (Adaptive husbandry)); population health +3 (Physician's Clinics (Healing)); population health +4 to +5 (Healing Sanctuary (Healing))
+- **Numeric effects where it is present** — trade income +1 (Slash and Burn (Crops)); trade income +1 (Assart Clearings (Crops)); trade income +1 (Rotational Grove Fields (Crops)); trade income +1 (Lowland Deforestation (Crops)); trade income +2 (Reclaimed Woodland Estates (Crops)); trade income +1 (Slope Pasturing (Husbandry)); trade income +1 to +2 (Highland Pasturing (Husbandry)); trade income +1 to +2 (Transhumance (Husbandry)); trade income +2 to +3 (Great Transhumance Roads (Husbandry)); trade income +1 (Mast Pasturing (Adaptive husbandry)); trade income +1 to +2 (Forest Gardening (Adaptive husbandry)); trade income +1 to +2 (Managed Woodland Pastures (Adaptive husbandry)); trade income +1 (Reedland Pasturing (Adaptive husbandry)); trade income +1 to +2 (Seasonal Pasture Rotation (Adaptive husbandry)); trade income +1 to +2 (Managed Wetland Pastures (Adaptive husbandry)); population health +3 (Physician's Clinics (Healing)); population health +4 to +5 (Healing Sanctuary (Healing))
 - **Numeric effects it withholds** — these are granted only where it is absent: trade income +1 (Highland Pasturing (Husbandry)); trade income +1 (Transhumance (Husbandry)); trade income +1 (Great Transhumance Roads (Husbandry)); trade income +1 (Forest Gardening (Adaptive husbandry)); trade income +1 (Managed Woodland Pastures (Adaptive husbandry)); trade income +1 (Seasonal Pasture Rotation (Adaptive husbandry)); trade income +1 (Managed Wetland Pastures (Adaptive husbandry)); population health +2 (Physician's Clinics (Healing)); population health +3 to +4 (Healing Sanctuary (Healing))
 
 ## Where it is found

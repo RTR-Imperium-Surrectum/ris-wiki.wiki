@@ -6,13 +6,6 @@ A region page lists what the region *is* — its terrain, climate, water source,
 zones, homeland and fertility. These pages say what each of those values **does**, with every
 value in every category listed once.
 
-<details>
-<summary>Where these answers come from, and what an unestablished effect means</summary>
-
-What each value **does** is read off the clauses the mod conditions on it — a requirement on a building level, on a recruitment line, or on a numeric effect, including the ones reached through the building file's own aliases. Negated clauses count: blocking something is an effect. Where nothing in the mod conditions on a value, the entry says **no effect established** rather than describing what the word suggests.
-
-</details>
-
 | Reference | Values | What it decides |
 |---|---:|---|
 | [Terrain](/Tarnholm/ris-wiki/wiki/tags-terrain) | 13 | which land-use chains a region allows |

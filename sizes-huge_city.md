@@ -6,12 +6,6 @@
 
 A settlement reaches this size at a population of **27,000**, and all 22 cultures that declare the figure declare the same one. It is rung **6** of 6, above Large city.
 
-<details>
-<summary>Where these answers come from</summary>
-
-The **ladder** is read from descr_sm_settlements.txt and checked against descr_cultures.txt; both files declare it, per culture, and they agree. The **population figures** come from each culture's `settlement upgrade levels` block in descr_cultures.txt, which is the only place in the mod that puts a number on a settlement size — there is no `descr_settlement_mechanics.txt` in RIS. **What a size unlocks** is read off the `settlement_min` field every building level carries in export_descr_buildings.txt, and units are reached through the levels that can raise them. Where the files establish nothing, the section says so with the number of things that were examined, rather than being left silently empty.
-
-</details>
 
 ## What it takes to reach it, and what holds it there
 
@@ -23,24 +17,24 @@ The **ladder** is read from descr_sm_settlements.txt and checked against descr_c
 | Squalour doubles | **40,000** | above this population, each extra pop counts double for squalour |
 | Base population | **18,000** | the base population of this settlement before squalor kicks in |
 
-Every one of the **22** cultures in descr_cultures.txt gives the same five numbers for every size, so these are the numbers for all of them.
+Every one of the **22** cultures gives the same five numbers for every size, so these are the numbers for all of them.
 
-**What makes a settlement fall out of this size is not determined.** descr_cultures.txt states
-the population needed to reach a size and the floor below which a settlement's population cannot
-go, and nothing in the mod files states a demotion rule. The upgrade threshold of the rung below
+**What makes a settlement fall out of this size is not determined.** The mod states the population
+needed to reach a size and the floor below which a settlement's population cannot go, but no
+demotion rule. The upgrade threshold of the rung below
 is the obvious candidate and it is not what the file says, so it is not published here.
 
 ## Which cultures can reach it
 
-All **22** of the 22 cultures in descr_cultures.txt declare a `max settlement level` that reaches this size.
+All **22** of the 22 cultures declare a `max settlement level` that reaches this size.
 
-But descr_sm_settlements.txt, which is where a culture gets its strategy-map model and card for each size, declares no block at this size for **barbarian, scythian** — those cultures have a shorter ladder in that file. Which of the two the engine obeys is **not determined** from the mod files; both are stated here because they differ.
+But there is no strategy-map model or card at this size for **barbarian, scythian** — those cultures have a shorter ladder. Which of the two the engine obeys is **not determined**; both are stated here because they differ.
 
 ## What it unlocks
 
 ### Building levels first buildable here — 23
 
-**23** levels declare `settlement_min huge_city`, so they are the buildings a settlement can first put up on reaching this size. Counting everything from the bottom of the ladder up to here, **272** of the 272 building levels in the mod are available at this size.
+**23** levels declare `settlement_min huge_city`, so they are the buildings a settlement can first put up on reaching this size. Counting everything from the bottom of the ladder up to here, **274** of the 274 building levels in the mod are available at this size.
 
 <details>
 <summary>The 23 levels</summary>
@@ -75,16 +69,15 @@ But descr_sm_settlements.txt, which is where a culture gets its strategy-map mod
 
 ### Units first raisable here — 0
 
-_No unit first becomes raisable at this size. All 29,797 recruit lines in the mod were resolved to the 749 distinct units they name, and each unit's minimum size taken from the smallest level that can raise it. 749 of them are raisable at this size, every one of them from lower down the ladder._
+_No unit first becomes raisable at this size. 749 of them are raisable at this size, every one of them from lower down the ladder._
 
 ### What it blocks — none
 
 _Nothing in the mod is withheld for a settlement being **this large or larger**. The size clause
-in export_descr_buildings.txt is `settlement_min`, a field on a building level rather than a
-condition, and it appears **272** times with **0** of them negated —
-a field cannot be. There is no `settlement_max_level` in the file (**0** occurrences) and no
-`settlement_min_level` either (**0**), and **0** `requires` expressions in the whole
-file mention a settlement size at all._
+is `settlement_min`, a field on a building level rather than a
+condition, and it appears **274** times with **0** of them negated —
+a field cannot be. There is no `settlement_max_level` (**0** occurrences) and no
+`settlement_min_level` either (**0**), and **0** `requires` expressions mention a settlement size at all._
 
 ## At the campaign start
 
@@ -117,31 +110,31 @@ file mention a settlement size at all._
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/settlement-cards/roman_huge_city.png" alt="Huge city" width="78" height="62">
 
-Declared for **roman** in descr_cultures.txt, as `data/ui/roman/cities/roman_huge_city.tga`.
+Declared for **roman**, as `data/ui/roman/cities/roman_huge_city.tga`.
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/settlement-cards/barbarian_huge_city.png" alt="Huge city" width="78" height="62">
 
-Declared for **barbarian, brittonic, celtiberian, dacian, germanic** in descr_cultures.txt, as `data/ui/barbarian/cities/barbarian_huge_city.tga`.
+Declared for **barbarian, brittonic, celtiberian, dacian, germanic**, as `data/ui/barbarian/cities/barbarian_huge_city.tga`.
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/settlement-cards/greek_huge_city.png" alt="Huge city" width="78" height="62">
 
-Declared for **anatolian, e_hellenistic, greek, illyrian, thracian, w_hellenistic** in descr_cultures.txt, as `data/ui/greek/cities/greek_huge_city.tga`.
+Declared for **anatolian, e_hellenistic, greek, illyrian, thracian, w_hellenistic**, as `data/ui/greek/cities/greek_huge_city.tga`.
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/settlement-cards/nomad_city.png" alt="Huge city" width="152" height="152">
 
-Declared for **scythian** in descr_cultures.txt, as `data/ui/scythian/cities/nomad_city.tga`. The same file is the mod's picture for City and Large city as well, so it is not art of its own.
+Declared for **scythian**, as `data/ui/scythian/cities/nomad_city.tga`. The same picture is used for City and Large city as well, so it is not art of its own.
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/settlement-cards/carthaginian_huge_city.png" alt="Huge city" width="78" height="62">
 
-Declared for **carthaginian, iberian, libyan** in descr_cultures.txt, as `data/ui/carthaginian/cities/carthaginian_huge_city.tga`.
+Declared for **carthaginian, iberian, libyan**, as `data/ui/carthaginian/cities/carthaginian_huge_city.tga`.
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/settlement-cards/egyptian_huge_city.png" alt="Huge city" width="78" height="62">
 
-Declared for **egyptian, ethiopian** in descr_cultures.txt, as `data/ui/egyptian/cities/egyptian_huge_city.tga`.
+Declared for **egyptian, ethiopian**, as `data/ui/egyptian/cities/egyptian_huge_city.tga`.
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/settlement-cards/eastern_huge_city.png" alt="Huge city" width="78" height="62">
 
-Declared for **arab, eastern, indian, iranian** in descr_cultures.txt, as `data/ui/eastern/cities/eastern_huge_city.tga`.
+Declared for **arab, eastern, indian, iranian**, as `data/ui/eastern/cities/eastern_huge_city.tga`.
 
 The other **6** pictures declared for this size — 6 cultures — point at files the mod folder does not contain.
 

@@ -18,14 +18,6 @@
 
 ## What it does
 
-<details>
-<summary>Where these answers come from, and what an unestablished effect means</summary>
-
-What a good **does** is read off the clauses the mod conditions on it — a requirement on a building level, on a numeric effect, or on a recruitment line, including the ones reached through the building file's own aliases. Negated clauses count: withholding something is an effect. Where nothing in the mod conditions on a good, the page says **no effect established** rather than describing what the word suggests.
-
-The mod calls this good `slaves` internally; that is the word the conditions on this page are written against.
-
-</details>
 
 **No effect established in the mod files.** Nothing in the mod requires it, excludes it, or keys a number off it. The name is mentioned in slaves.txt, but never as a requirement. Its effect is the engine's, not the mod's: the game creates this resource when a settlement is enslaved, and the depletable, base-turns and population fields declared above are what govern it.
 

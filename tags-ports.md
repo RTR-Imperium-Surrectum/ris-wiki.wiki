@@ -5,21 +5,14 @@
 How good a natural harbour the coast gives, before you build anything. The tag is what the port
 and harbour chains test, so it decides how far up those chains a settlement can go.
 
-<details>
-<summary>Where these answers come from, and what an unestablished effect means</summary>
-
-What each value **does** is read off the clauses the mod conditions on it — a requirement on a building level, on a recruitment line, or on a numeric effect, including the ones reached through the building file's own aliases. Negated clauses count: blocking something is an effect. Where nothing in the mod conditions on a value, the entry says **no effect established** rather than describing what the word suggests.
-
-</details>
-
 **4** values. 4 have an effect established in the files; 0 do not.
 
 | Port level | Regions | Builds | Blocks | Effects | Units |
 |---|---:|---:|---:|---:|---:|
 | [Port level 0](#port-level-0) | 43 | 1 | — | — | — |
 | [Port level 1](#port-level-1) | 173 | 3 | — | — | — |
-| [Port level 2](#port-level-2) | 229 | 4 | — | — | — |
-| [Port level 3](#port-level-3) | 88 | 3 | — | — | — |
+| [Port level 2](#port-level-2) | 229 | 5 | — | — | — |
+| [Port level 3](#port-level-3) | 88 | 4 | — | — | — |
 
 ## Port level 0
 
@@ -51,7 +44,7 @@ On **173** regions.
 
 On **229** regions.
 
-- **Lets you build** — 4 building levels: [Harbour Improvement](/Tarnholm/ris-wiki/wiki/buildings-harbour), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Shipwright](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Dockyard](/Tarnholm/ris-wiki/wiki/buildings-port_buildings)
+- **Lets you build** — 5 building levels: [Harbour Improvement](/Tarnholm/ris-wiki/wiki/buildings-harbour), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Shipwright](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Dockyard](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [The Cothon of Carthage](/Tarnholm/ris-wiki/wiki/buildings-port_buildings)
 
 <details>
 <summary>Regions at this port level (229)</summary>
@@ -64,7 +57,7 @@ On **229** regions.
 
 On **88** regions.
 
-- **Lets you build** — 3 building levels: [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Shipwright](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Dockyard](/Tarnholm/ris-wiki/wiki/buildings-port_buildings)
+- **Lets you build** — 4 building levels: [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Shipwright](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Dockyard](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [The Cothon of Carthage](/Tarnholm/ris-wiki/wiki/buildings-port_buildings)
 
 <details>
 <summary>Regions at this port level (88)</summary>

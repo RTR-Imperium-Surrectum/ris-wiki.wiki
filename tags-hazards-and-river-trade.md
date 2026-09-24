@@ -5,13 +5,6 @@
 The leftovers of the region tag line: a navigable-river flag and the disaster tags. They are
 grouped because that is how a region page groups them, not because they are alike.
 
-<details>
-<summary>Where these answers come from, and what an unestablished effect means</summary>
-
-What each value **does** is read off the clauses the mod conditions on it — a requirement on a building level, on a recruitment line, or on a numeric effect, including the ones reached through the building file's own aliases. Negated clauses count: blocking something is an effect. Where nothing in the mod conditions on a value, the entry says **no effect established** rather than describing what the word suggests.
-
-</details>
-
 **5** values. 1 have an effect established in the files; 4 do not.
 
 | Tag | Regions | Builds | Blocks | Effects | Units |

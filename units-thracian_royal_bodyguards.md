@@ -11,17 +11,17 @@
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 6 | `█·········` 0% |
-| Attack | 11 | `█████·····` 45% |
-| Charge bonus | 27 | `█████████·` 85% |
-| Defence | 42 | `████████··` 80% |
-| &nbsp;&nbsp;· armour | 19 | `██████████` 97% |
+| Attack | 11 | `████······` 44% |
+| Charge bonus | 26 | `████████··` 84% |
+| Defence | 39 | `███████···` 72% |
+| &nbsp;&nbsp;· armour | 16 | `█████████·` 91% |
 | &nbsp;&nbsp;· defence skill | 19 | `█████·····` 45% |
 | &nbsp;&nbsp;· shield | 4 | `█████·····` 49% |
 | Morale | 15 | `█████████·` 91% |
 | Discipline | normal | |
 | Training | trained | |
-| Recruitment cost | 4,580 dn | `██████████` 95% |
-| Upkeep per turn | 69 dn | `█·········` 2% |
+| Recruitment cost | 4,526 dn | `█████████·` 94% |
+| Upkeep per turn | 68 dn | `█·········` 1% |
 | Turns to recruit | 4 |  |
 
 ### Weapons
@@ -29,7 +29,7 @@
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 11 | 10 |
-| Charge bonus | 27 | 28 |
+| Charge bonus | 26 | 27 |
 | Type | thrown · archery | melee · blade |
 | Damage | piercing | slashing |
 | Projectile | javelin | — |
@@ -42,11 +42,11 @@
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 42 | — |
-| Armour | 19 | — |
+| Total | 39 | — |
+| Armour | 16 | — |
 | Defence skill | 19 | — |
 | Shield | 4 | — |
-| Material | leather | — |
+| Material | metal | — |
 
 ### Condition, terrain and upkeep
 
@@ -54,12 +54,12 @@
 |---|---|
 | Hit points | 1 · mount 11 |
 | Mount | heavy horse |
-| Ground: scrub / sand / forest / snow | -2 / -2 / -5 / -2 |
+| Ground: scrub / sand / forest / snow | -2 / -1 / -5 / -1 |
 | Heat penalty | 5 |
 | Charge distance | 40 |
 | Fire delay | 0 |
 | Food consumed (low / high) | 60 / 300 |
-| Mass per man | 3.33 |
+| Mass per man | 3.29 |
 | Formation: close / loose | 2 x 4.8 / 3 x 7.2 · 5 ranks · square |
 | Men per unit | 6 as the unit file states — the game multiplies this by your unit size |
 

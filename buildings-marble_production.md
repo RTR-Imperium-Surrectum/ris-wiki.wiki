@@ -13,9 +13,9 @@ Pictures are the game's own building art. Where a culture ships none of its own,
 
 | | Level | Cost | Build time | Minimum settlement | Upgrades to |
 |:-:|---|---:|---:|---|---|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__marble_1.png" alt="" width="28"> | Marble Pit (Industry) | 2,400 | 3 | town | Marble Quarry (Industry) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__marble_2.png" alt="" width="28"> | Marble Quarry (Industry) | 4,800 | 5 | large town | Marble Exports (Industry) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__marble_supply.png" alt="" width="28"> | Marble Exports (Industry) | 14,400 | 12 | city | — |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__marble_1.png" alt="" width="56"> | Marble Pit (Industry) | 2,400 | 3 | town | Marble Quarry (Industry) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__marble_2.png" alt="" width="56"> | Marble Quarry (Industry) | 4,800 | 5 | large town | Marble Exports (Industry) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__marble_supply.png" alt="" width="56"> | Marble Exports (Industry) | 14,400 | 12 | city | — |
 
 Costs in denarii, build time in turns.
 
@@ -40,6 +40,21 @@ It may not be glamorous, but those columns won’t build themselves.
 | Minimum settlement | town |
 | Upgrades to | Marble Quarry (Industry) |
 
+**Requirements** — all of these must hold before this level can be built.
+
+- any faction
+- the region does not have the hidden resource `nobuild` (`nobuilding`)
+- the region has the marble resource
+- no building tagged `heavy_ind` is built or queued here (`no_other_heavy_ind`)
+- Government Building
+
+<details>
+<summary>Show the condition as the game files write it</summary>
+
+- `factions { all, } and nobuilding and resource marble and no_other_heavy_ind and requires_gov`
+
+</details>
+
 **What it does**
 
 - +1 trade income
@@ -50,10 +65,11 @@ It may not be glamorous, but those columns won’t build themselves.
 - -1 public order (happiness) _(player only)_
 
 <details>
-<summary>Show 2 effects that apply only in the circumstances shown</summary>
+<summary>Show 3 effects that apply only in the circumstances shown</summary>
 
 - +3 taxable income — only when `slave_trade_building_supply`
 - -1 public order (happiness) — only when `not is_player and building_present_min_level marble_production marble_1`
+- Tax bonus is due to local slave trade or factionwide supply — only when `slave_trade_building_supply`
 
 </details>
 
@@ -78,6 +94,21 @@ This quarry may look rugged, but it produces a beauty rivaled only by the gods.
 | Minimum settlement | large town |
 | Upgrades to | Marble Exports (Industry) |
 
+**Requirements** — all of these must hold before this level can be built.
+
+- any faction
+- your faction is one of 14 factions, listed in the condition below (`advanced_crafts_factions`)
+- the region does not have the hidden resource `nobuild` (`nobuilding`)
+- the region has the marble resource
+- Government Building
+
+<details>
+<summary>Show the condition as the game files write it</summary>
+
+- `factions { all, } and advanced_crafts_factions and nobuilding and resource marble and requires_gov`
+
+</details>
+
 **What it does**
 
 - +2 trade income
@@ -88,10 +119,11 @@ This quarry may look rugged, but it produces a beauty rivaled only by the gods.
 - -2 public order (happiness) _(player only)_
 
 <details>
-<summary>Show 2 effects that apply only in the circumstances shown</summary>
+<summary>Show 3 effects that apply only in the circumstances shown</summary>
 
 - +6 taxable income — only when `slave_trade_building_supply`
 - -2 public order (happiness) — only when `not is_player and building_present_min_level marble_production marble_2`
+- Tax bonus is due to local slave trade or factionwide supply — only when `slave_trade_building_supply`
 
 </details>
 
@@ -117,6 +149,24 @@ And the capital? It stands taller, its halls clad in marble that reflects the gl
 | Build time | 12 turns |
 | Minimum settlement | city |
 
+**Requirements** — all of these must hold before this level can be built.
+
+- any faction
+- your faction is one of 14 factions, listed in the condition below (`advanced_crafts_factions`)
+- Local Market at Local Market or above is built here
+- Trading Port or River Port or above
+- the region does not have the hidden resource `nobuild` (`nobuilding`)
+- the region has the marble resource
+- anywhere in your empire does not have the hidden resource `marble_supply_built` (`not_marble_supply_built`)
+- Direct Rule or Homeland
+
+<details>
+<summary>Show the condition as the game files write it</summary>
+
+- `factions { all, } and advanced_crafts_factions and building_present_min_level market market and water_transport and nobuilding and resource marble and not_marble_supply_built and direct_govs`
+
+</details>
+
 **What it does**
 
 - +3 trade income
@@ -125,24 +175,33 @@ And the capital? It stands taller, its halls clad in marble that reflects the gl
 - construction time bonus other +20
 - construction cost bonus other +15
 - -3 public order (happiness) _(player only)_
+- (Capital) Civic buildings constr. cost reduction: -10%
 
 <details>
-<summary>Show 2 effects that apply only in the circumstances shown</summary>
+<summary>Show 3 effects that apply only in the circumstances shown</summary>
 
 - +10 taxable income — only when `slave_trade_building_supply`
 - -3 public order (happiness) — only when `not is_player and building_present_min_level marble_production marble_supply`
+- Tax bonus is due to local slave trade or factionwide supply — only when `slave_trade_building_supply`
 
 </details>
 
 
 <details>
-<summary>What the shorthands in those conditions stand for (1)</summary>
+<summary>What the shorthands in those conditions stand for (8)</summary>
 
 These are the mod's own, quoted from the game files unchanged.
 
 | Shorthand | Stands for |
 |---|---|
+| `advanced_crafts_factions` | `factions { carthaginian, eastern, anatolian, egyptian, iranian, indian, greek, w_hellenistic, e_hellenistic, roman, ethiopian, arab, libyan, iberian, }` |
+| `direct_govs` | `building_present governmentC or building_present governmentD` |
+| `no_other_heavy_ind` | `no_building_tagged heavy_ind queued` |
+| `nobuilding` | `not hidden_resource nobuild` |
+| `not_marble_supply_built` | `not hidden_resource marble_supply_built factionwide` |
+| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD or not is_player` |
 | `slave_trade_building_supply` | `resource slave_trade or hidden_resource slave_supply_built factionwide` |
+| `water_transport` | `building_present_min_level river_port river_port1 or building_present_min_level port_buildings port` |
 
 </details>
 

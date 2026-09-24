@@ -13,9 +13,9 @@ Pictures are the game's own building art. Where a culture ships none of its own,
 
 | | Level | Cost | Build time | Minimum settlement | Upgrades to |
 |:-:|---|---:|---:|---|---|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__stone_1.png" alt="" width="28"> | Stone Quarry (Industry) | 800 | 2 | town | Stone Cutter (Industry) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__stone_2.png" alt="" width="28"> | Stone Cutter (Industry) | 1,600 | 4 | large town | Stone Exports (Industry) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__stone_supply.png" alt="" width="28"> | Stone Exports (Industry) | 9,600 | 8 | city | — |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__stone_1.png" alt="" width="56"> | Stone Quarry (Industry) | 800 | 2 | town | Stone Cutter (Industry) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__stone_2.png" alt="" width="56"> | Stone Cutter (Industry) | 1,600 | 4 | large town | Stone Exports (Industry) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__stone_supply.png" alt="" width="56"> | Stone Exports (Industry) | 9,600 | 8 | city | — |
 
 Costs in denarii, build time in turns.
 
@@ -42,6 +42,21 @@ The construction bonus to walls only applies to tier 2 minor (stone) walls and a
 | Minimum settlement | town |
 | Upgrades to | Stone Cutter (Industry) |
 
+**Requirements** — all of these must hold before this level can be built.
+
+- any faction
+- the region does not have the hidden resource `nobuild` (`nobuilding`)
+- the region has the stone resource
+- no building tagged `heavy_ind` is built or queued here (`no_other_heavy_ind`)
+- Government Building
+
+<details>
+<summary>Show the condition as the game files write it</summary>
+
+- `factions { all, } and nobuilding and resource stone and no_other_heavy_ind and requires_gov`
+
+</details>
+
 **What it does**
 
 - construction cost bonus military +5
@@ -50,13 +65,14 @@ The construction bonus to walls only applies to tier 2 minor (stone) walls and a
 - -1 public order (happiness) _(player only)_
 
 <details>
-<summary>Show 5 effects that apply only in the circumstances shown</summary>
+<summary>Show 6 effects that apply only in the circumstances shown</summary>
 
 - construction time bonus defensive +15 — only when `building_present_min_level defenses wooden_pallisade`
 - construction cost bonus defensive +10 — only when `building_present_min_level defenses wooden_pallisade`
 - +2 taxable income — only when `not slave_trade_building_supply`
 - +4 taxable income — only when `slave_trade_building_supply`
 - -1 public order (happiness) — only when `not is_player and building_present_min_level stone_quarry stone_1`
+- Tax bonus is due to local slave trade or factionwide supply — only when `slave_trade_building_supply`
 
 </details>
 
@@ -85,6 +101,20 @@ The construction bonus to walls only applies to tier 2 minor (stone) walls and a
 | Minimum settlement | large town |
 | Upgrades to | Stone Exports (Industry) |
 
+**Requirements** — all of these must hold before this level can be built.
+
+- any faction
+- the region does not have the hidden resource `nobuild` (`nobuilding`)
+- the region has the stone resource
+- Government Building
+
+<details>
+<summary>Show the condition as the game files write it</summary>
+
+- `factions { all, } and nobuilding and resource stone and requires_gov`
+
+</details>
+
 **What it does**
 
 - construction cost bonus military +10
@@ -93,13 +123,14 @@ The construction bonus to walls only applies to tier 2 minor (stone) walls and a
 - -2 public order (happiness) _(player only)_
 
 <details>
-<summary>Show 5 effects that apply only in the circumstances shown</summary>
+<summary>Show 6 effects that apply only in the circumstances shown</summary>
 
 - construction time bonus defensive +25 — only when `building_present_min_level defenses wooden_pallisade`
 - construction cost bonus defensive +15 — only when `building_present_min_level defenses wooden_pallisade`
 - +4 taxable income — only when `not slave_trade_building_supply`
 - +8 taxable income — only when `slave_trade_building_supply`
 - -2 public order (happiness) — only when `not is_player and building_present_min_level stone_quarry stone_2`
+- Tax bonus is due to local slave trade or factionwide supply — only when `slave_trade_building_supply`
 
 </details>
 
@@ -127,6 +158,23 @@ The construction bonus to walls only applies to tier 2 minor (stone) walls and a
 | Build time | 8 turns |
 | Minimum settlement | city |
 
+**Requirements** — all of these must hold before this level can be built.
+
+- any faction
+- Local Market at Local Market or above is built here
+- Trading Port or River Port or above
+- the region does not have the hidden resource `nobuild` (`nobuilding`)
+- the region has the stone resource
+- anywhere in your empire does not have the hidden resource `stone_supply_built` (`not_stone_supply_built`)
+- Direct Rule or Homeland
+
+<details>
+<summary>Show the condition as the game files write it</summary>
+
+- `factions { all, } and building_present_min_level market market and water_transport and nobuilding and resource stone and not_stone_supply_built and direct_govs`
+
+</details>
+
 **What it does**
 
 - construction cost bonus military +10
@@ -134,27 +182,35 @@ The construction bonus to walls only applies to tier 2 minor (stone) walls and a
 - construction cost bonus other +15
 - +1 trade income
 - -3 public order (happiness) _(player only)_
+- (Capital) +1 construction point (faster construction) at the cost of a 10% tax penalty
 
 <details>
-<summary>Show 5 effects that apply only in the circumstances shown</summary>
+<summary>Show 6 effects that apply only in the circumstances shown</summary>
 
 - construction time bonus defensive +35 — only when `building_present_min_level defenses wooden_pallisade`
 - construction cost bonus defensive +20 — only when `building_present_min_level defenses wooden_pallisade`
 - +5 taxable income — only when `not slave_trade_building_supply`
 - +10 taxable income — only when `slave_trade_building_supply`
 - -3 public order (happiness) — only when `not is_player and building_present_min_level stone_quarry stone_supply`
+- Tax bonus is due to local slave trade or factionwide supply — only when `slave_trade_building_supply`
 
 </details>
 
 
 <details>
-<summary>What the shorthands in those conditions stand for (1)</summary>
+<summary>What the shorthands in those conditions stand for (7)</summary>
 
 These are the mod's own, quoted from the game files unchanged.
 
 | Shorthand | Stands for |
 |---|---|
+| `direct_govs` | `building_present governmentC or building_present governmentD` |
+| `no_other_heavy_ind` | `no_building_tagged heavy_ind queued` |
+| `nobuilding` | `not hidden_resource nobuild` |
+| `not_stone_supply_built` | `not hidden_resource stone_supply_built factionwide` |
+| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD or not is_player` |
 | `slave_trade_building_supply` | `resource slave_trade or hidden_resource slave_supply_built factionwide` |
+| `water_transport` | `building_present_min_level river_port river_port1 or building_present_min_level port_buildings port` |
 
 </details>
 

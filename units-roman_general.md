@@ -11,17 +11,17 @@
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 6 | `█·········` 0% |
-| Attack | 12 | `██████····` 55% |
+| Attack | 12 | `█████·····` 53% |
 | Charge bonus | 28 | `█████████·` 86% |
-| Defence | 35 | `██████····` 58% |
+| Defence | 35 | `██████····` 59% |
 | &nbsp;&nbsp;· armour | 12 | `███████···` 71% |
 | &nbsp;&nbsp;· defence skill | 19 | `█████·····` 45% |
 | &nbsp;&nbsp;· shield | 4 | `█████·····` 49% |
 | Morale | 15 | `█████████·` 91% |
 | Discipline | normal | |
 | Training | highly_trained | |
-| Recruitment cost | 5,393 dn | `██████████` 98% |
-| Upkeep per turn | 81 dn | `█·········` 5% |
+| Recruitment cost | 5,462 dn | `██████████` 98% |
+| Upkeep per turn | 82 dn | `█·········` 5% |
 | Turns to recruit | 4 |  |
 
 ### Weapons
@@ -77,25 +77,19 @@ puts into words is left as the file writes it rather than given a meaning it nev
 
 ## Who can recruit it
 
-No faction has this on its core roster: it can be raised only in the provinces below.
+A core roster unit for 4 factions, each able to raise it anywhere they hold the right building:
 
-A further 4 factions can raise it in the provinces below.
+[Roman Rebels `roman_rebels_1`](/Tarnholm/ris-wiki/wiki/factions-non-playable) _(not playable)_ · [Roman Rebels `roman_rebels_2`](/Tarnholm/ris-wiki/wiki/factions-non-playable) _(not playable)_ · [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii) · [The Roman Senate](/Tarnholm/ris-wiki/wiki/factions-non-playable) _(not playable)_
 
 <details>
 <summary>Exactly what a settlement must have, route by route (2)</summary>
 
 | Building | Also requires |
 |---|---|
-| Direct Rule | Tier 4 Military Industrial Complex · Tier 2 Colony · Camillan area of recruitment · not Marian reforms |
-| Homeland | Tier 2 Military Industrial Complex · Camillan area of recruitment · not Marian reforms |
+| Direct Rule | Tier 3 Military Industrial Complex · Tier 2 Colony · not Marian reforms |
+| Homeland | Tier 2 Military Industrial Complex · not Marian reforms |
 
 </details>
-
-### Areas of recruitment
-
-| Zone | Provinces |
-|---|---:|
-| [Camillan](/Tarnholm/ris-wiki/wiki/tags-specialty-recruitment#camillan) | 41 |
 
 ## Description
 

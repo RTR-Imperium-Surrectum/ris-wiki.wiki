@@ -13,9 +13,9 @@ Pictures are the game's own building art. Where a culture ships none of its own,
 
 | | Level | Cost | Build time | Minimum settlement | Upgrades to |
 |:-:|---|---:|---:|---|---|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__mill.png" alt="" width="28"> | Milling District (Urban) | 1,500 | 3 | large town | Brewing Quarter (Urban) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__brewery.png" alt="" width="28"> | Brewing Quarter (Urban) | 3,000 | 4 | city | Baking Guild (Urban) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__bakery.png" alt="" width="28"> | Baking Guild (Urban) | 6,000 | 5 | large city | — |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__mill.png" alt="" width="56"> | Milling District (Urban) | 1,500 | 3 | large town | Brewing Quarter (Urban) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__brewery.png" alt="" width="56"> | Brewing Quarter (Urban) | 3,000 | 4 | city | Baking Guild (Urban) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__bakery.png" alt="" width="56"> | Baking Guild (Urban) | 6,000 | 5 | large city | — |
 
 Costs in denarii, build time in turns.
 
@@ -36,15 +36,32 @@ In a world fueled by grain, the mill is a quiet hero, ensuring every crumb is sa
 | Minimum settlement | large town |
 | Upgrades to | Brewing Quarter (Urban) |
 
+**Requirements** — all of these must hold before this level can be built.
+
+- any faction
+- Local Market at Local Barter or above is built here
+- the region does not have the hidden resource `nobuild` (`nobuilding`)
+- the region has the grain resource
+- no building tagged `urban_exploits` is built or queued here (`no_other_urban_exploits`)
+- Government Building
+
+<details>
+<summary>Show the condition as the game files write it</summary>
+
+- `factions { all, } and building_present_min_level market trader and nobuilding and resource grain and no_other_urban_exploits and requires_gov`
+
+</details>
+
 **What it does**
 
 - +1 population growth
 
 <details>
-<summary>Show 2 effects that apply only in the circumstances shown</summary>
+<summary>Show 3 effects that apply only in the circumstances shown</summary>
 
 - +3 taxable income — only when `not hidden_resource irrigation_river`
 - +6 taxable income — only when `hidden_resource irrigation_river`
+- Additional tax bonus due to a river allowing for a watermill — only when `hidden_resource irrigation_river`
 
 </details>
 
@@ -67,10 +84,25 @@ _Wording varies by culture: 2 versions of this description exist in the game fil
 | Minimum settlement | city |
 | Upgrades to | Baking Guild (Urban) |
 
+**Requirements** — all of these must hold before this level can be built.
+
+- any faction
+- Local Market at Local Market or above is built here
+- the region does not have the hidden resource `nobuild` (`nobuilding`)
+- the region has the grain resource
+- Government Building
+
+<details>
+<summary>Show the condition as the game files write it</summary>
+
+- `factions { all, } and building_present_min_level market market and nobuilding and resource grain and requires_gov`
+
+</details>
+
 **What it does**
 
 <details>
-<summary>Show 8 effects that apply only in the circumstances shown</summary>
+<summary>Show 10 effects that apply only in the circumstances shown</summary>
 
 - +1 population growth — only when `beer_factions`
 - +2 population growth — only when `not beer_factions`
@@ -80,6 +112,8 @@ _Wording varies by culture: 2 versions of this description exist in the game fil
 - +10 taxable income — only when `hidden_resource irrigation_river and not beer_factions`
 - +2 public order (happiness) — only when `beer_factions`
 - +1 trade income — only when `beer_factions`
+- Additional tax bonus due to a river allowing for a watermill — only when `hidden_resource irrigation_river and not beer_factions`
+- Additional happiness and trade bonus, as people of your culture enjoy beer. But no watermilling tax bonus — only when `beer_factions`
 
 </details>
 
@@ -105,12 +139,27 @@ _Wording varies by culture: 3 versions of this description exist in the game fil
 | Build time | 5 turns |
 | Minimum settlement | large city |
 
+**Requirements** — all of these must hold before this level can be built.
+
+- any faction
+- Local Market at Forum or above is built here
+- the region does not have the hidden resource `nobuild` (`nobuilding`)
+- the region has the grain resource
+- Government Building
+
+<details>
+<summary>Show the condition as the game files write it</summary>
+
+- `factions { all, } and building_present_min_level market forum and nobuilding and resource grain and requires_gov`
+
+</details>
+
 **What it does**
 
 - +2 population growth
 
 <details>
-<summary>Show 6 effects that apply only in the circumstances shown</summary>
+<summary>Show 8 effects that apply only in the circumstances shown</summary>
 
 - +10 taxable income — only when `not hidden_resource irrigation_river and not beer_factions`
 - +10 taxable income — only when `not hidden_resource irrigation_river and beer_factions`
@@ -118,18 +167,23 @@ _Wording varies by culture: 3 versions of this description exist in the game fil
 - +15 taxable income — only when `hidden_resource irrigation_river and not beer_factions`
 - +2 public order (happiness) — only when `beer_factions`
 - +1 trade income — only when `beer_factions`
+- Additional tax bonus due to a river allowing for a watermill — only when `hidden_resource irrigation_river and not beer_factions`
+- Additional happiness and trade bonus, as people of your culture enjoy beer. But no watermilling tax bonus — only when `beer_factions`
 
 </details>
 
 
 <details>
-<summary>What the shorthands in those conditions stand for (1)</summary>
+<summary>What the shorthands in those conditions stand for (4)</summary>
 
 These are the mod's own, quoted from the game files unchanged.
 
 | Shorthand | Stands for |
 |---|---|
 | `beer_factions` | `not factions { greek, roman, w_hellenistic, }` |
+| `no_other_urban_exploits` | `no_building_tagged urban_exploits queued` |
+| `nobuilding` | `not hidden_resource nobuild` |
+| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD or not is_player` |
 
 </details>
 
