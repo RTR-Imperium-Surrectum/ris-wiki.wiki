@@ -1,6 +1,10 @@
 # Milesian Reforms
 
+<div class="reform-banner">
+
 ![Milesian Reforms](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/reform-images/miletus_reform.png)
+
+</div>
 
 **Who gets it:** [Miletus](/Tarnholm/ris-wiki/wiki/factions-miletus)
 

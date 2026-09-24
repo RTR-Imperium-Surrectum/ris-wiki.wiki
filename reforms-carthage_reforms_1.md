@@ -1,6 +1,10 @@
 # Xanthippos Reforms
 
+<div class="reform-banner">
+
 ![Xanthippos Reforms](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/reform-images/player_faction_strongest_carthaginian.png)
+
+</div>
 
 **Who gets it:** [Carthage](/Tarnholm/ris-wiki/wiki/factions-carthage) and [Gades](/Tarnholm/ris-wiki/wiki/factions-gades)
 

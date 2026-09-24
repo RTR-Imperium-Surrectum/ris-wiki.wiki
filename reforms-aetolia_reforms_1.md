@@ -1,6 +1,10 @@
 # Aitolian Military Reforms
 
+<div class="reform-banner">
+
 ![Aitolian Military Reforms](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/reform-images/aetolia_reform_1.png)
+
+</div>
 
 **Who gets it:** [Aetolian League](/Tarnholm/ris-wiki/wiki/factions-aetolia)
 

@@ -1,6 +1,10 @@
 # Massalia Thorakitai Reform
 
+<div class="reform-banner">
+
 ![Massalia Thorakitai Reform](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/reform-images/massalia_reform_2.png)
+
+</div>
 
 **Who gets it:** [Massalia](/Tarnholm/ris-wiki/wiki/factions-massalia)
 

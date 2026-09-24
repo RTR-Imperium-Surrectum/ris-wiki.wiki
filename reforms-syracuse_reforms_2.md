@@ -1,6 +1,10 @@
 # Syracusan Military Reforms
 
+<div class="reform-banner">
+
 ![Syracusan Military Reforms](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/reform-images/syracuse_reform.png)
+
+</div>
 
 **Who gets it:** [Syracuse](/Tarnholm/ris-wiki/wiki/factions-syracuse)
 

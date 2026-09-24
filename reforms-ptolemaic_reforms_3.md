@@ -1,6 +1,10 @@
 # Ptolemaic Military Reforms
 
+<div class="reform-banner">
+
 ![Ptolemaic Military Reforms](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/reform-images/ptolemaic_reforms_3.png)
+
+</div>
 
 **Who gets it:** [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) and [Ptolemaic Rebels](/Tarnholm/ris-wiki/wiki/factions-non-playable)
 

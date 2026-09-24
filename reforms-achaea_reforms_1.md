@@ -1,6 +1,10 @@
 # The Decree of Aratos
 
+<div class="reform-banner">
+
 ![The Decree of Aratos](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/reform-images/achaea_reform_1.png)
+
+</div>
 
 **Who gets it:** [Achaean League](/Tarnholm/ris-wiki/wiki/factions-achaea)
 

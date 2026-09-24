@@ -1,6 +1,10 @@
 # Illyrian Thureophoroi Reform
 
+<div class="reform-banner">
+
 ![Illyrian Thureophoroi Reform](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/reform-images/delmatae_thureophoroi_reform.png)
+
+</div>
 
 **Who gets it:** [Delmatae](/Tarnholm/ris-wiki/wiki/factions-delmatae)
 

@@ -1,6 +1,10 @@
 # Kyzikan Aspidophoroi Reforms
 
+<div class="reform-banner">
+
 ![Kyzikan Aspidophoroi Reforms](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/reform-images/cyzicus_reform.png)
+
+</div>
 
 **Who gets it:** [Cyzicus](/Tarnholm/ris-wiki/wiki/factions-cyzicus)
 

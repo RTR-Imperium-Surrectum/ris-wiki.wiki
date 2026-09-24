@@ -1,6 +1,10 @@
 # Pan-Hellenic Military Innovations
 
+<div class="reform-banner">
+
 ![Pan-Hellenic Military Innovations](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/reform-images/player_faction_strongest_greek.png)
+
+</div>
 
 **Who gets it:** [Emporion](/Tarnholm/ris-wiki/wiki/factions-emporion), [Acragas](/Tarnholm/ris-wiki/wiki/factions-acragas), [Taras](/Tarnholm/ris-wiki/wiki/factions-taras), [Acarnanian League](/Tarnholm/ris-wiki/wiki/factions-acarnania), [Elis](/Tarnholm/ris-wiki/wiki/factions-elis), [Messene](/Tarnholm/ris-wiki/wiki/factions-messene), [Megalopolis](/Tarnholm/ris-wiki/wiki/factions-megalopolis), [Argos](/Tarnholm/ris-wiki/wiki/factions-argos), [Thessalian League](/Tarnholm/ris-wiki/wiki/factions-thessaly), [Kydonia](/Tarnholm/ris-wiki/wiki/factions-kydonia), [Knossos](/Tarnholm/ris-wiki/wiki/factions-knossos), [Gortyn](/Tarnholm/ris-wiki/wiki/factions-gortyn), [Lyttos](/Tarnholm/ris-wiki/wiki/factions-lyttos), [Byzantium](/Tarnholm/ris-wiki/wiki/factions-byzantium), [Histria](/Tarnholm/ris-wiki/wiki/factions-histria), [Olbia](/Tarnholm/ris-wiki/wiki/factions-olbia), [Chersonesus](/Tarnholm/ris-wiki/wiki/factions-chersonesus), [Chios](/Tarnholm/ris-wiki/wiki/factions-chios), [Priene](/Tarnholm/ris-wiki/wiki/factions-priene), [Cyzicus](/Tarnholm/ris-wiki/wiki/factions-cyzicus), [Cius](/Tarnholm/ris-wiki/wiki/factions-cius), [Heraclea Pontica](/Tarnholm/ris-wiki/wiki/factions-heraclea_pontica), [Sinope](/Tarnholm/ris-wiki/wiki/factions-sinope), [Trapezus](/Tarnholm/ris-wiki/wiki/factions-trapezus), [Miletus](/Tarnholm/ris-wiki/wiki/factions-miletus) and [Pontic Pentapolis](/Tarnholm/ris-wiki/wiki/factions-pentapolis)
 

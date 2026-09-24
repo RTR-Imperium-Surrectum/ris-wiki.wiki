@@ -1,6 +1,10 @@
 # Epirote Reforms
 
+<div class="reform-banner">
+
 ![Epirote Reforms](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/reform-images/epirus_reform.png)
+
+</div>
 
 **Who gets it:** [Epirus](/Tarnholm/ris-wiki/wiki/factions-epirus)
 

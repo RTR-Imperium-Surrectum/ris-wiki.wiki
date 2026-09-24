@@ -1,6 +1,10 @@
 # Galatian Military Reforms
 
+<div class="reform-banner">
+
 ![Galatian Military Reforms](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/reform-images/player_faction_strongest_barbarian.png)
+
+</div>
 
 **Who gets it:** [Galatians](/Tarnholm/ris-wiki/wiki/factions-galatians)
 

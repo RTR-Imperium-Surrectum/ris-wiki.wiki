@@ -1,6 +1,10 @@
 # Getic Military Reforms
 
+<div class="reform-banner">
+
 ![Getic Military Reforms](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/reform-images/player_faction_strongest_dacian.png)
+
+</div>
 
 **Who gets it:** [Getae](/Tarnholm/ris-wiki/wiki/factions-getae)
 

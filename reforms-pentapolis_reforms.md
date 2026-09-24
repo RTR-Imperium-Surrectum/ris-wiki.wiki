@@ -1,6 +1,10 @@
 # Pentapolitan Reforms
 
+<div class="reform-banner">
+
 ![Pentapolitan Reforms](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/reform-images/pentapolis_reform.png)
+
+</div>
 
 **Who gets it:** [Pontic Pentapolis](/Tarnholm/ris-wiki/wiki/factions-pentapolis)
 

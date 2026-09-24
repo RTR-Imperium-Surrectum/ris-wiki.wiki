@@ -1,6 +1,10 @@
 # The Late Republican Reforms
 
+<div class="reform-banner">
+
 ![The Late Republican Reforms](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/reform-images/marian_reform.png)
+
+</div>
 
 **Who gets it:** [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii), [Roman Rebels (`roman_rebels_1`)](/Tarnholm/ris-wiki/wiki/factions-non-playable#roman-rebels-roman-rebels-1), [Roman Rebels (`roman_rebels_2`)](/Tarnholm/ris-wiki/wiki/factions-non-playable#roman-rebels-roman-rebels-2) and [The Roman Senate](/Tarnholm/ris-wiki/wiki/factions-non-playable) — once it fires it applies to all of them at once
 

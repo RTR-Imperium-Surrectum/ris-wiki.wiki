@@ -1,6 +1,10 @@
 # Gortynian Reforms
 
+<div class="reform-banner">
+
 ![Gortynian Reforms](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/reform-images/gortyn_reform.png)
+
+</div>
 
 **Who gets it:** [Gortyn](/Tarnholm/ris-wiki/wiki/factions-gortyn)
 

@@ -1,6 +1,10 @@
 # Boiotian Military Reforms
 
+<div class="reform-banner">
+
 ![Boiotian Military Reforms](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/reform-images/boeotia_reform_2.png)
+
+</div>
 
 **Who gets it:** [Boeotians](/Tarnholm/ris-wiki/wiki/factions-boeotia)
 

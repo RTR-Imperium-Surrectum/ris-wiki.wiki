@@ -1,6 +1,10 @@
 # Mobilization of the Machimoi
 
+<div class="reform-banner">
+
 ![Mobilization of the Machimoi](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/reform-images/ptolemaic_reforms_1.png)
+
+</div>
 
 **Who gets it:** [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic), [Ptolemaic Rebels](/Tarnholm/ris-wiki/wiki/factions-non-playable) and [Egyptians](/Tarnholm/ris-wiki/wiki/factions-egypt)
 

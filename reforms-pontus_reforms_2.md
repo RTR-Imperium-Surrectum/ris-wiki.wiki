@@ -1,6 +1,10 @@
 # Pontic Hellenistic Reforms
 
+<div class="reform-banner">
+
 ![Pontic Hellenistic Reforms](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/reform-images/player_faction_strongest_iranian.png)
+
+</div>
 
 **Who gets it:** [Pontus](/Tarnholm/ris-wiki/wiki/factions-pontus)
 

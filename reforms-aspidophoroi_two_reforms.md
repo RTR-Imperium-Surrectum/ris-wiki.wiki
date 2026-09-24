@@ -1,6 +1,10 @@
 # Greek Reforms: Aspidophoroi
 
+<div class="reform-banner">
+
 ![Greek Reforms: Aspidophoroi](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/reform-images/greeks2_reform.png)
+
+</div>
 
 **Who gets it:** [Byzantium](/Tarnholm/ris-wiki/wiki/factions-byzantium), [Chios](/Tarnholm/ris-wiki/wiki/factions-chios), [Chrysaorian League](/Tarnholm/ris-wiki/wiki/factions-chrysaoria), [Cius](/Tarnholm/ris-wiki/wiki/factions-cius), [Heraclea Pontica](/Tarnholm/ris-wiki/wiki/factions-heraclea_pontica), [Lycian League](/Tarnholm/ris-wiki/wiki/factions-lycia), [Miletus](/Tarnholm/ris-wiki/wiki/factions-miletus), [Priene](/Tarnholm/ris-wiki/wiki/factions-priene) and [Sinope](/Tarnholm/ris-wiki/wiki/factions-sinope)
 

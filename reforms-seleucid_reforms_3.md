@@ -1,6 +1,10 @@
 # The Daphne Reforms
 
+<div class="reform-banner">
+
 ![The Daphne Reforms](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/reform-images/player_faction_strongest_e_hellenistic.png)
+
+</div>
 
 **Who gets it:** [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid), [Seleucid Rebels (`seleucid_rebels`)](/Tarnholm/ris-wiki/wiki/factions-non-playable#seleucid-rebels-seleucid-rebels) and [Seleucid Rebels (`seleucid_rebels2`)](/Tarnholm/ris-wiki/wiki/factions-non-playable#seleucid-rebels-seleucid-rebels2)
 

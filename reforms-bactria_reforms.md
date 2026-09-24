@@ -1,6 +1,10 @@
 # Baktrian Reforms
 
+<div class="reform-banner">
+
 ![Baktrian Reforms](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/reform-images/bactria_reform.png)
+
+</div>
 
 **Who gets it:** [Bactria](/Tarnholm/ris-wiki/wiki/factions-bactria)
 

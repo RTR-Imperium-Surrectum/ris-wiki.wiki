@@ -1,6 +1,10 @@
 # Macedonian Military Reforms
 
+<div class="reform-banner">
+
 ![Macedonian Military Reforms](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/reform-images/antigonid_reform_2.png)
+
+</div>
 
 **Who gets it:** [Antigonid Kingdom](/Tarnholm/ris-wiki/wiki/factions-antigonid)
 

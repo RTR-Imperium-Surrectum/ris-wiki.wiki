@@ -1,6 +1,10 @@
 # Bosporan Military Reform
 
+<div class="reform-banner">
+
 ![Bosporan Military Reform](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/reform-images/player_faction_strongest_w_hellenistic.png)
+
+</div>
 
 **Who gets it:** [Bosporans](/Tarnholm/ris-wiki/wiki/factions-bosporan)
 

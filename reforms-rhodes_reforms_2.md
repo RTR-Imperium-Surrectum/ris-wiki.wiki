@@ -1,6 +1,10 @@
 # The Cavalry Decree
 
+<div class="reform-banner">
+
 ![The Cavalry Decree](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/reform-images/rhodos_reform_2.png)
+
+</div>
 
 **Who gets it:** [Rhodes](/Tarnholm/ris-wiki/wiki/factions-rhodes)
 

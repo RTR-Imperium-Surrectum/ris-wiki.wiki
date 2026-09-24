@@ -1,6 +1,10 @@
 # Kyrenean Reforms
 
+<div class="reform-banner">
+
 ![Kyrenean Reforms](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/reform-images/cyrene_reform_1.png)
+
+</div>
 
 **Who gets it:** [Cyrene](/Tarnholm/ris-wiki/wiki/factions-cyrene)
 

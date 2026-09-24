@@ -1,6 +1,10 @@
 # Kabylean Reforms
 
+<div class="reform-banner">
+
 ![Kabylean Reforms](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/reform-images/cabyle_reform.png)
+
+</div>
 
 **Who gets it:** [Cabyle](/Tarnholm/ris-wiki/wiki/factions-cabyle)
 

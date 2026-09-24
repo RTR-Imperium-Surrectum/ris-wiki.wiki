@@ -1,6 +1,10 @@
 # Illyrian Epilektoi Reform
 
+<div class="reform-banner">
+
 ![Illyrian Epilektoi Reform](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/reform-images/illyrian_kingdom_reform.png)
+
+</div>
 
 **Who gets it:** [Illyrian Kingdom](/Tarnholm/ris-wiki/wiki/factions-illyrian_kingdom), [Ardiaei](/Tarnholm/ris-wiki/wiki/factions-ardiaei) and [Labeatae](/Tarnholm/ris-wiki/wiki/factions-labeatae)
 

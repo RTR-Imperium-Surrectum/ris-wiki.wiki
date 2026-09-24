@@ -1,6 +1,10 @@
 # Selgian Military Reforms
 
+<div class="reform-banner">
+
 ![Selgian Military Reforms](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/reform-images/player_faction_strongest_anatolian.png)
+
+</div>
 
 **Who gets it:** [Selge](/Tarnholm/ris-wiki/wiki/factions-selge)
 

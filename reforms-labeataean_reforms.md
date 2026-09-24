@@ -1,6 +1,10 @@
 # Labeataean Thureophoroi Reform
 
+<div class="reform-banner">
+
 ![Labeataean Thureophoroi Reform](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/reform-images/labeatae_thureophoroi_reform.png)
+
+</div>
 
 **Who gets it:** [Labeatae](/Tarnholm/ris-wiki/wiki/factions-labeatae)
 

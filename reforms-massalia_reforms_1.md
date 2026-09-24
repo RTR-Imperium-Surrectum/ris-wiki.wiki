@@ -1,6 +1,10 @@
 # Adoption of the Thureos
 
+<div class="reform-banner">
+
 ![Adoption of the Thureos](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/reform-images/massalia_reform_1.png)
+
+</div>
 
 **Who gets it:** [Massalia](/Tarnholm/ris-wiki/wiki/factions-massalia)
 

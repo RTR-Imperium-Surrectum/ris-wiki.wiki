@@ -1,6 +1,10 @@
 # Spoils of War
 
+<div class="reform-banner">
+
 ![Spoils of War](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/reform-images/player_faction_strongest_germanic.png)
+
+</div>
 
 **Who gets it:** [Semnones](/Tarnholm/ris-wiki/wiki/factions-suebi), [Sugambri](/Tarnholm/ris-wiki/wiki/factions-sugambri), [Frisii](/Tarnholm/ris-wiki/wiki/factions-frisii), [Chauci](/Tarnholm/ris-wiki/wiki/factions-chauci), [Cherusci](/Tarnholm/ris-wiki/wiki/factions-cherusci), [Gauts](/Tarnholm/ris-wiki/wiki/factions-gauts), [Bastarnae](/Tarnholm/ris-wiki/wiki/factions-bastarnae), [Langobardi](/Tarnholm/ris-wiki/wiki/factions-langobardi), [Marcomanni](/Tarnholm/ris-wiki/wiki/factions-marcomanni), [Quadi](/Tarnholm/ris-wiki/wiki/factions-quadi) and [Hermunduri](/Tarnholm/ris-wiki/wiki/factions-hermunduri)
 

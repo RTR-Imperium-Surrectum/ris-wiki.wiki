@@ -1,6 +1,10 @@
 # Greek Reforms: Aspidophoroi
 
+<div class="reform-banner">
+
 ![Greek Reforms: Aspidophoroi](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/reform-images/greeks3_reform.png)
+
+</div>
 
 **Who gets it:** [Acarnanian League](/Tarnholm/ris-wiki/wiki/factions-acarnania), [Taras](/Tarnholm/ris-wiki/wiki/factions-taras) and [Thessalian League](/Tarnholm/ris-wiki/wiki/factions-thessaly)
 

@@ -1,6 +1,10 @@
 # Boiotian Macedonian Reform
 
+<div class="reform-banner">
+
 ![Boiotian Macedonian Reform](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/reform-images/boeotia_reform_2.png)
+
+</div>
 
 **Who gets it:** [Boeotians](/Tarnholm/ris-wiki/wiki/factions-boeotia)
 

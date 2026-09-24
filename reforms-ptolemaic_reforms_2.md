@@ -1,6 +1,10 @@
 # Amnesty & Restructuring of the Machimoi
 
+<div class="reform-banner">
+
 ![Amnesty & Restructuring of the Machimoi](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/reform-images/ptolemaic_reforms_2.png)
+
+</div>
 
 **Who gets it:** [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) and [Ptolemaic Rebels](/Tarnholm/ris-wiki/wiki/factions-non-playable)
 

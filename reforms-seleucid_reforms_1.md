@@ -1,6 +1,10 @@
 # Adoption of the Thorakitai
 
+<div class="reform-banner">
+
 ![Adoption of the Thorakitai](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/reform-images/player_faction_strongest_e_hellenistic.png)
+
+</div>
 
 **Who gets it:** [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid), [Seleucid Rebels (`seleucid_rebels`)](/Tarnholm/ris-wiki/wiki/factions-non-playable#seleucid-rebels-seleucid-rebels), [Seleucid Rebels (`seleucid_rebels2`)](/Tarnholm/ris-wiki/wiki/factions-non-playable#seleucid-rebels-seleucid-rebels2) and [Lysiad Kingdom](/Tarnholm/ris-wiki/wiki/factions-lysiad)
 

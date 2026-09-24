@@ -1,6 +1,10 @@
 # Thracian Peltasts Reforms
 
+<div class="reform-banner">
+
 ![Thracian Peltasts Reforms](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/reform-images/thracian_peltasts_reform.png)
+
+</div>
 
 **Who gets it:** [Odrysian Kingdom](/Tarnholm/ris-wiki/wiki/factions-odrysians), [Cabyle](/Tarnholm/ris-wiki/wiki/factions-cabyle), [Paeonia](/Tarnholm/ris-wiki/wiki/factions-paeonia) and [Asti](/Tarnholm/ris-wiki/wiki/factions-asti)
 

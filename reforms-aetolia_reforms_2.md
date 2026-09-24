@@ -1,6 +1,10 @@
 # The Knossian Treaty
 
+<div class="reform-banner">
+
 ![The Knossian Treaty](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/reform-images/aetolia_reform_2.png)
+
+</div>
 
 **Who gets it:** [Aetolian League](/Tarnholm/ris-wiki/wiki/factions-aetolia)
 

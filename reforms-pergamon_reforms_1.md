@@ -1,6 +1,10 @@
 # Integration of the Mysians
 
+<div class="reform-banner">
+
 ![Integration of the Mysians](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/reform-images/pergamon_reform_1.png)
+
+</div>
 
 **Who gets it:** [Pergamon](/Tarnholm/ris-wiki/wiki/factions-pergamon)
 

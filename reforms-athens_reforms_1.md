@@ -1,6 +1,10 @@
 # Adoption of the Thureos
 
+<div class="reform-banner">
+
 ![Adoption of the Thureos](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/reform-images/player_faction_strongest_greek.png)
+
+</div>
 
 **Who gets it:** [Athens](/Tarnholm/ris-wiki/wiki/factions-athens)
 

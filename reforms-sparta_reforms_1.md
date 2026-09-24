@@ -1,6 +1,10 @@
 # The Kleomenean Reforms
 
+<div class="reform-banner">
+
 ![The Kleomenean Reforms](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/reform-images/player_faction_strongest_greek.png)
+
+</div>
 
 **Who gets it:** [Sparta](/Tarnholm/ris-wiki/wiki/factions-sparta)
 

@@ -1,6 +1,10 @@
 # Iapodian Swordsmen Reform
 
+<div class="reform-banner">
+
 ![Iapodian Swordsmen Reform](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/reform-images/iapodes_swordsmen_reform.png)
+
+</div>
 
 **Who gets it:** [Iapodes](/Tarnholm/ris-wiki/wiki/factions-iapodes)
 

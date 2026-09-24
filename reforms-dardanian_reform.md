@@ -1,6 +1,10 @@
 # Dardanian Pikemen Reform
 
+<div class="reform-banner">
+
 ![Dardanian Pikemen Reform](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/reform-images/dardania_pikemen_reform.png)
+
+</div>
 
 **Who gets it:** [Dardania](/Tarnholm/ris-wiki/wiki/factions-dardania)
 

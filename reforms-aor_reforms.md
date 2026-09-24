@@ -1,6 +1,10 @@
 # Military innovations have arrived!
 
+<div class="reform-banner">
+
 ![Military innovations have arrived!](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/reform-images/player_faction_strongest_anatolian.png)
+
+</div>
 
 **Who gets it:** every faction — once it fires it applies to all of them at once
 

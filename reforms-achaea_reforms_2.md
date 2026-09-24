@@ -1,6 +1,10 @@
 # The Great Reforms of Philopoimen
 
+<div class="reform-banner">
+
 ![The Great Reforms of Philopoimen](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/reform-images/player_faction_strongest_greek.png)
+
+</div>
 
 **Who gets it:** [Achaean League](/Tarnholm/ris-wiki/wiki/factions-achaea)
 

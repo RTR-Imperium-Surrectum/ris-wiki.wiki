@@ -1,6 +1,10 @@
 # Greek Reforms: Thorakitai
 
+<div class="reform-banner">
+
 ![Greek Reforms: Thorakitai](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/reform-images/greeks2_reform.png)
+
+</div>
 
 **Who gets it:** [Heraclea Pontica](/Tarnholm/ris-wiki/wiki/factions-heraclea_pontica), [Histria](/Tarnholm/ris-wiki/wiki/factions-histria) and [Olbia](/Tarnholm/ris-wiki/wiki/factions-olbia)
 

@@ -1,6 +1,10 @@
 # Cilician Thureophoroi Reforms
 
+<div class="reform-banner">
+
 ![Cilician Thureophoroi Reforms](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/reform-images/cilician_thureophoroi_reform.png)
+
+</div>
 
 **Who gets it:** [Cilician Pirates](/Tarnholm/ris-wiki/wiki/factions-cilicians)
 

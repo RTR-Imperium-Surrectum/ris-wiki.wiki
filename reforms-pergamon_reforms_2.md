@@ -1,6 +1,10 @@
 # Pergamene Military Reforms
 
+<div class="reform-banner">
+
 ![Pergamene Military Reforms](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/reform-images/pergamon_reform_2.png)
+
+</div>
 
 **Who gets it:** [Pergamon](/Tarnholm/ris-wiki/wiki/factions-pergamon)
 

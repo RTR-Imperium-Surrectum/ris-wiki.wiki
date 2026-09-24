@@ -1,6 +1,10 @@
 # Bithynian Reforms I
 
+<div class="reform-banner">
+
 ![Bithynian Reforms I](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/reform-images/player_faction_strongest_thracian.png)
+
+</div>
 
 **Who gets it:** [Bithynia](/Tarnholm/ris-wiki/wiki/factions-bithynia)
 

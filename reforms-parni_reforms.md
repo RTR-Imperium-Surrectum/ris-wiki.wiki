@@ -1,6 +1,10 @@
 # Parthian Reforms
 
+<div class="reform-banner">
+
 ![Parthian Reforms](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/reform-images/player_faction_strongest_iranian.png)
+
+</div>
 
 **Who gets it:** [Parni](/Tarnholm/ris-wiki/wiki/factions-parni)
 

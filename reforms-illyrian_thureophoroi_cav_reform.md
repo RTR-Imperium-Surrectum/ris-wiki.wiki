@@ -1,6 +1,10 @@
 # Illyrian Thureophoroi Cavalry Reform
 
+<div class="reform-banner">
+
 ![Illyrian Thureophoroi Cavalry Reform](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/reform-images/illyrian_kingdom_reform.png)
+
+</div>
 
 **Who gets it:** [Histri](/Tarnholm/ris-wiki/wiki/factions-histri), [Liburni](/Tarnholm/ris-wiki/wiki/factions-liburni), [Delmatae](/Tarnholm/ris-wiki/wiki/factions-delmatae), [Labeatae](/Tarnholm/ris-wiki/wiki/factions-labeatae), [Ardiaei](/Tarnholm/ris-wiki/wiki/factions-ardiaei), [Illyrian Kingdom](/Tarnholm/ris-wiki/wiki/factions-illyrian_kingdom), [Dardania](/Tarnholm/ris-wiki/wiki/factions-dardania), [Iapodes](/Tarnholm/ris-wiki/wiki/factions-iapodes) and [Daesitiates](/Tarnholm/ris-wiki/wiki/factions-daesitiates)
 

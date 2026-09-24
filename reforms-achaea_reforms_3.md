@@ -1,6 +1,10 @@
 # Adoption of Mounted Aspis Cavalry
 
+<div class="reform-banner">
+
 ![Adoption of Mounted Aspis Cavalry](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/reform-images/player_faction_strongest_greek.png)
+
+</div>
 
 **Who gets it:** [Achaean League](/Tarnholm/ris-wiki/wiki/factions-achaea)
 

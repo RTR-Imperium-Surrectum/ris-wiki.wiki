@@ -1,6 +1,10 @@
 # Numidian Military Reforms
 
+<div class="reform-banner">
+
 ![Numidian Military Reforms](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/reform-images/player_faction_strongest_libyan.png)
+
+</div>
 
 **Who gets it:** [Massylii](/Tarnholm/ris-wiki/wiki/factions-massylii), [Masaesyli](/Tarnholm/ris-wiki/wiki/factions-masaesyli), [Mauri](/Tarnholm/ris-wiki/wiki/factions-mauri), [Musulamii](/Tarnholm/ris-wiki/wiki/factions-musulamii), [Garamantes](/Tarnholm/ris-wiki/wiki/factions-garamantes), [Nasamones](/Tarnholm/ris-wiki/wiki/factions-nasamones) and [Libyans](/Tarnholm/ris-wiki/wiki/factions-libyans)
 
