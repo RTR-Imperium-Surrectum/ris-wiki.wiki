@@ -33,7 +33,7 @@ Checked at the start of each turn, all of these hold:
 
 **`gracchi_event_done`** is kept by the campaign script. It changes:
 
-- At the start of each turn, if `gracchi_event_done` = 0, it is turn 100 (246 BC) or later, a 35% roll succeeds, [Polybian Reform](/Tarnholm/ris-wiki/wiki/reforms-polybian_reforms) has happened, `gracchi_farms` >= 5 and a 35% roll succeeds: is set to 1
+- At the start of each turn, if `gracchi_event_done` = 0, it is turn 100 (246 BC) or later, a 35% chance each round, [Polybian Reform](/Tarnholm/ris-wiki/wiki/reforms-polybian_reforms) has happened and `gracchi_farms` >= 5: is set to 1
 - `gracchi_farms`:
   - Recounted over every settlement held by any [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman#roman)-culture faction (AI factions included): 1 for each of these buildings standing in one — **Irrigated Great Estates (Crops)**, **Great Estates (Crops)**, **Livestock Estates (Husbandry)**, **Irrigation Aqueducts (Crops)**, **Crop Rotation (Crops)** or **Great Droveways (Husbandry)**
 
