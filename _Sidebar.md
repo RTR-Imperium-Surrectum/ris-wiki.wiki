@@ -31,7 +31,7 @@ prefix into **Find a page** above:
 `settlements-` `buildings-`
 `cultures-` `religions-`
 `goods-` `traits-` `ancillaries-`
-`reforms-`
+`reforms-` `revolts-`
 
 ---
 
