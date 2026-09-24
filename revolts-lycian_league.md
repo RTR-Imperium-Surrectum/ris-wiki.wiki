@@ -8,21 +8,21 @@
 
 **Breaks away:** [Lycian League](/Tarnholm/ris-wiki/wiki/factions-lycia) from The [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic), or whoever holds the Lycian cities at the time
 
-The six Lycian cities of Patara, Xanthos, Tlos, Limyra, Myra and Telmessos break away from whoever holds them, at the start of the campaign the Ptolemaic Empire, and form the [Lycian League](/Tarnholm/ris-wiki/wiki/factions-lycia). It can happen early when one of the cities rebels while Lycia is under Rhodian or foreign rule, and it happens anyway at turn 102 (245 BC).
+The six Lycian cities of [Patara](/Tarnholm/ris-wiki/wiki/settlements-Patara), [Xanthos](/Tarnholm/ris-wiki/wiki/settlements-Xanthos), [Tlos](/Tarnholm/ris-wiki/wiki/settlements-Tlos), [Limyra](/Tarnholm/ris-wiki/wiki/settlements-Limyra), [Myra](/Tarnholm/ris-wiki/wiki/settlements-Myra) and [Telmessos](/Tarnholm/ris-wiki/wiki/settlements-Telmessos) break away from whoever holds them, at the start of the campaign the [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic), and form the [Lycian League](/Tarnholm/ris-wiki/wiki/factions-lycia). It can happen early when one of the cities rebels while Lycia is under Rhodian or foreign rule, and it happens anyway at turn 102 (245 BC).
 
 _Every campaign, whoever holds the Lycian cities, human or AI._
 
 ## What sets it off
 
 - If one of the six Lycian cities rebels by itself through unrest, and [Rhodes](/Tarnholm/ris-wiki/wiki/factions-rhodes) has held 3 or more of the six cities for more than 10 rounds in total (not necessarily in a row), the whole of Lycia revolts.
-- From turn 72 (253 BC), if one of the six Lycian cities rebels by itself through unrest while 4 or more of the six are held by factions other than the Ptolemaic Empire, the [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) and Rhodes, the whole of Lycia revolts.
+- From turn 72 (253 BC), if one of the six Lycian cities rebels by itself through unrest while 4 or more of the six are held by factions other than the [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic), the [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) and Rhodes, the whole of Lycia revolts.
 - If neither of these has happened, the revolt happens at turn 102 (245 BC), no matter who holds the cities.
 
 ## What happens
 
-- At the start of the next turn Patara, Xanthos, Tlos, Limyra, Myra and Telmessos all rebel against whoever holds them.
-- All six cities pass to the Lycian League, which did not exist until now.
-- Each city gets a strong garrison, 3.5 times normal strength, drawn from Akontistai, Greek Slingers, Lycian Archers, Lycian Marines, Lycian Hoplites, Lycian Drepanophoroi, Prodromoi and Xystophoroi.
+- At the start of the next turn [Patara](/Tarnholm/ris-wiki/wiki/settlements-Patara), [Xanthos](/Tarnholm/ris-wiki/wiki/settlements-Xanthos), [Tlos](/Tarnholm/ris-wiki/wiki/settlements-Tlos), [Limyra](/Tarnholm/ris-wiki/wiki/settlements-Limyra), [Myra](/Tarnholm/ris-wiki/wiki/settlements-Myra) and [Telmessos](/Tarnholm/ris-wiki/wiki/settlements-Telmessos) all rebel against whoever holds them.
+- All six cities pass to the [Lycian League](/Tarnholm/ris-wiki/wiki/factions-lycia), which did not exist until now.
+- Each city gets a strong garrison, 3.5 times normal strength, drawn from [Akontistai](/Tarnholm/ris-wiki/wiki/units-psiloi), [Greek Slingers](/Tarnholm/ris-wiki/wiki/units-greek_slingers), [Lycian Archers](/Tarnholm/ris-wiki/wiki/units-lycian_archers), [Lycian Marines](/Tarnholm/ris-wiki/wiki/units-lycian_marines), [Lycian Hoplites](/Tarnholm/ris-wiki/wiki/units-lycian_infantry), [Lycian Drepanophoroi](/Tarnholm/ris-wiki/wiki/units-lycian_drepanophoroi), [Prodromoi](/Tarnholm/ris-wiki/wiki/units-prodromoi) and [Xystophoroi](/Tarnholm/ris-wiki/wiki/units-xystophoroi).
 - When Patara revolts, the Lycian League receives 10,000 denarii.
 - The revolt happens only once per campaign.
 
@@ -39,7 +39,7 @@ _Every campaign, whoever holds the Lycian cities, human or AI._
 
 ## Playing as the rebels
 
-If you, the human player, held at least one of the six Lycian cities when the revolt began, a message titled 'The Lycian League declares its independence!' appears a turn or so later and offers to let you play as the Lycian League. If you accept, you switch to playing the Lycian League and a government building is placed in Patara, Xanthos, Tlos, Limyra and Myra. No offer is made if you held none of the six cities.
+If you, the human player, held at least one of the six Lycian cities when the revolt began, a message titled 'The [Lycian League](/Tarnholm/ris-wiki/wiki/factions-lycia) declares its independence!' appears a turn or so later and offers to let you play as the Lycian League. If you accept, you switch to playing the Lycian League and a government building is placed in [Patara](/Tarnholm/ris-wiki/wiki/settlements-Patara), [Xanthos](/Tarnholm/ris-wiki/wiki/settlements-Xanthos), [Tlos](/Tarnholm/ris-wiki/wiki/settlements-Tlos), [Limyra](/Tarnholm/ris-wiki/wiki/settlements-Limyra) and [Myra](/Tarnholm/ris-wiki/wiki/settlements-Myra). No offer is made if you held none of the six cities.
 
 <details>
 <summary>The in-game message: The Lycian League declares its independence!</summary>

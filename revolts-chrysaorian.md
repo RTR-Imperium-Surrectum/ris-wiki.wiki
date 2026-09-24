@@ -6,23 +6,23 @@
 
 </div>
 
-**Breaks away:** [Chrysaorian League](/Tarnholm/ris-wiki/wiki/factions-chrysaoria) from Whoever holds Kaunos, Antiocheia-Alabanda and Stratonikeia (at the start, the [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) and the [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid))
+**Breaks away:** [Chrysaorian League](/Tarnholm/ris-wiki/wiki/factions-chrysaoria) from Whoever holds [Kaunos](/Tarnholm/ris-wiki/wiki/settlements-Kaunos), [Antiocheia-Alabanda](/Tarnholm/ris-wiki/wiki/settlements-Antiocheia-Alabanda) and [Stratonikeia](/Tarnholm/ris-wiki/wiki/settlements-Stratonikeia) (at the start, the [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) and the [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid))
 
-The Karian cities of Kaunos, Antiocheia-Alabanda and Stratonikeia break away and form the [Chrysaorian League](/Tarnholm/ris-wiki/wiki/factions-chrysaoria). At the start of the campaign Kaunos belongs to the Ptolemaic Empire and the other two to the Seleucid Empire. The revolt can break out early if one of the cities rises on its own, and it happens by itself at turn 102 (245 BC) at the latest.
+The Karian cities of [Kaunos](/Tarnholm/ris-wiki/wiki/settlements-Kaunos), [Antiocheia-Alabanda](/Tarnholm/ris-wiki/wiki/settlements-Antiocheia-Alabanda) and [Stratonikeia](/Tarnholm/ris-wiki/wiki/settlements-Stratonikeia) break away and form the [Chrysaorian League](/Tarnholm/ris-wiki/wiki/factions-chrysaoria). At the start of the campaign Kaunos belongs to the [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) and the other two to the [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid). The revolt can break out early if one of the cities rises on its own, and it happens by itself at turn 102 (245 BC) at the latest.
 
 _It can happen in any campaign, whether the three cities are held by the AI or by a human player._
 
 ## What sets it off
 
 - One of the three cities rebels on its own through unrest, after [Rhodes](/Tarnholm/ris-wiki/wiki/factions-rhodes) has held at least two of the three cities at the start of more than 10 turns in total (they need not be in a row).
-- From turn 72 (253 BC), one of the three cities rebels on its own through unrest while at least two of the three are held by someone other than the Ptolemaic Empire, the Seleucid Empire or Rhodes.
+- From turn 72 (253 BC), one of the three cities rebels on its own through unrest while at least two of the three are held by someone other than the [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic), the [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) or Rhodes.
 - If none of this has happened by turn 102 (245 BC), the revolt breaks out automatically at the start of that turn.
 
 ## What happens
 
-- Kaunos, Antiocheia-Alabanda and Stratonikeia all rebel at the start of the next turn, whoever owns them.
-- All three cities pass to the Chrysaorian League, a faction that does not exist at the start of the campaign.
-- Each city gets a garrison 3.5 times normal strength, drawn from Akontistai, Greek Slingers, Greek Archers, Greek Peltasts, Karian Hoplites, Karian Thureophoroi, Karian Leukaspides Swordsmen, Karian Light Infantry, Karian Heavy Infantry, Prodromoi and Xystophoroi.
+- [Kaunos](/Tarnholm/ris-wiki/wiki/settlements-Kaunos), [Antiocheia-Alabanda](/Tarnholm/ris-wiki/wiki/settlements-Antiocheia-Alabanda) and [Stratonikeia](/Tarnholm/ris-wiki/wiki/settlements-Stratonikeia) all rebel at the start of the next turn, whoever owns them.
+- All three cities pass to the [Chrysaorian League](/Tarnholm/ris-wiki/wiki/factions-chrysaoria), a faction that does not exist at the start of the campaign.
+- Each city gets a garrison 3.5 times normal strength, drawn from [Akontistai](/Tarnholm/ris-wiki/wiki/units-psiloi), [Greek Slingers](/Tarnholm/ris-wiki/wiki/units-greek_slingers), [Greek Archers](/Tarnholm/ris-wiki/wiki/units-greek_archers), [Greek Peltasts](/Tarnholm/ris-wiki/wiki/units-greek_peltasts), [Karian Hoplites](/Tarnholm/ris-wiki/wiki/units-karian_hoplites), [Karian Thureophoroi](/Tarnholm/ris-wiki/wiki/units-karian_thureophoroi), [Karian Leukaspides Swordsmen](/Tarnholm/ris-wiki/wiki/units-karian_leukaspides_swordsmen), [Karian Light Infantry](/Tarnholm/ris-wiki/wiki/units-karian_light_infantry), [Karian Heavy Infantry](/Tarnholm/ris-wiki/wiki/units-karian_heavy_infantry), [Prodromoi](/Tarnholm/ris-wiki/wiki/units-prodromoi) and [Xystophoroi](/Tarnholm/ris-wiki/wiki/units-xystophoroi).
 - The Chrysaorian League receives 10,000 denarii when Kaunos joins it.
 - The revolt happens only once per campaign.
 
@@ -36,7 +36,7 @@ _It can happen in any campaign, whether the three cities are held by the AI or b
 
 ## Playing as the rebels
 
-The Chrysaorian League cannot be chosen at the start of a campaign. If you, the human player, held at least one of the three cities at the start of the turn in which the revolt broke out, a message then offers you the chance to take over the Chrysaorian League. If you accept, you switch to playing the League and a government building is added in Stratonikeia, Kaunos and Antiocheia-Alabanda. If you do not own any of the three cities, no offer is made.
+The [Chrysaorian League](/Tarnholm/ris-wiki/wiki/factions-chrysaoria) cannot be chosen at the start of a campaign. If you, the human player, held at least one of the three cities at the start of the turn in which the revolt broke out, a message then offers you the chance to take over the Chrysaorian League. If you accept, you switch to playing the League and a government building is added in [Stratonikeia](/Tarnholm/ris-wiki/wiki/settlements-Stratonikeia), [Kaunos](/Tarnholm/ris-wiki/wiki/settlements-Kaunos) and [Antiocheia-Alabanda](/Tarnholm/ris-wiki/wiki/settlements-Antiocheia-Alabanda). If you do not own any of the three cities, no offer is made.
 
 <details>
 <summary>The in-game message: The Chrysaorian League declares independence!</summary>

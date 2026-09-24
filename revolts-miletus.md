@@ -6,23 +6,23 @@
 
 </div>
 
-**Breaks away:** [Miletus](/Tarnholm/ris-wiki/wiki/factions-miletus) from The [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic), or whoever holds Miletos at the time
+**Breaks away:** [Miletus](/Tarnholm/ris-wiki/wiki/factions-miletus) from The [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic), or whoever holds [Miletos](/Tarnholm/ris-wiki/wiki/settlements-Miletos) at the time
 
-The city of Miletos breaks away from whoever holds it, at the start of the campaign the Ptolemaic Empire, and becomes the independent faction of [Miletus](/Tarnholm/ris-wiki/wiki/factions-miletus). It can happen early if the city is unhappy, and it always happens by turn 16 (267 BC) at the latest.
+The city of [Miletos](/Tarnholm/ris-wiki/wiki/settlements-Miletos) breaks away from whoever holds it, at the start of the campaign the [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic), and becomes the independent faction of [Miletus](/Tarnholm/ris-wiki/wiki/factions-miletus). It can happen early if the city is unhappy, and it always happens by turn 16 (267 BC) at the latest.
 
-_Every campaign, whoever holds Miletos, human or AI._
+_Every campaign, whoever holds [Miletos](/Tarnholm/ris-wiki/wiki/settlements-Miletos), human or AI._
 
 ## What sets it off
 
-- If Miletos rebels by itself through unrest at any time, it goes over to Miletus.
+- If [Miletos](/Tarnholm/ris-wiki/wiki/settlements-Miletos) rebels by itself through unrest at any time, it goes over to [Miletus](/Tarnholm/ris-wiki/wiki/factions-miletus).
 - From turn 10 (268 BC), at the end of each of its owner's turns, there is a 25% chance of the revolt if Miletos is disillusioned or unhappier.
 - If none of the above has happened, Miletos revolts at the end of its owner's turn on turn 16 (267 BC), whatever its mood.
 
 ## What happens
 
-- At the start of the next turn Miletos rebels against its owner.
-- The city passes to Miletus, which did not exist until now.
-- Miletos gets a strong garrison, 3.5 times normal strength, drawn from Akontistai, Greek Slingers, Greek Archers, Greek Peltasts, Milesian Horophylakes, Milesian Hoplites, Thureophoroi, Prodromoi and Xystophoroi.
+- At the start of the next turn [Miletos](/Tarnholm/ris-wiki/wiki/settlements-Miletos) rebels against its owner.
+- The city passes to [Miletus](/Tarnholm/ris-wiki/wiki/factions-miletus), which did not exist until now.
+- Miletos gets a strong garrison, 3.5 times normal strength, drawn from [Akontistai](/Tarnholm/ris-wiki/wiki/units-psiloi), [Greek Slingers](/Tarnholm/ris-wiki/wiki/units-greek_slingers), [Greek Archers](/Tarnholm/ris-wiki/wiki/units-greek_archers), [Greek Peltasts](/Tarnholm/ris-wiki/wiki/units-greek_peltasts), [Milesian Horophylakes](/Tarnholm/ris-wiki/wiki/units-milesian_horophylakes), [Milesian Hoplites](/Tarnholm/ris-wiki/wiki/units-milesian_hoplites), [Thureophoroi](/Tarnholm/ris-wiki/wiki/units-thureophoroi), [Prodromoi](/Tarnholm/ris-wiki/wiki/units-prodromoi) and [Xystophoroi](/Tarnholm/ris-wiki/wiki/units-xystophoroi).
 - Miletus receives 10,000 denarii.
 - The revolt happens only once per campaign.
 
@@ -34,7 +34,7 @@ _Every campaign, whoever holds Miletos, human or AI._
 
 ## Playing as the rebels
 
-If you, the human player, held Miletos when the revolt began, a message titled 'Miletos regains its autonomy!' appears at the end of a turn after the revolt and offers to let you play as Miletus. If you accept, you switch to playing Miletus and a government building is placed in Miletos. No offer is made if an AI faction held the city.
+If you, the human player, held [Miletos](/Tarnholm/ris-wiki/wiki/settlements-Miletos) when the revolt began, a message titled 'Miletos regains its autonomy!' appears at the end of a turn after the revolt and offers to let you play as [Miletus](/Tarnholm/ris-wiki/wiki/factions-miletus). If you accept, you switch to playing Miletus and a government building is placed in Miletos. No offer is made if an AI faction held the city.
 
 <details>
 <summary>The in-game message: Miletos regains its autonomy!</summary>

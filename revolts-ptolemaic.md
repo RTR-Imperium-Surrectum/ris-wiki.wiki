@@ -2,19 +2,19 @@
 
 **Breaks away:** [Ptolemaic Rebels](/Tarnholm/ris-wiki/wiki/factions-non-playable) from The [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic)
 
-After the Egyptian revolt has broken out, a weak new Ptolemaic king can cause the Ptolemaic Empire's outer lands to break away. Every settlement the Ptolemaic Empire then holds in the Levant and Cyrenaica rebels and joins the Ptolemaic Rebels, who stay at war with the Ptolemaic Empire.
+After the Egyptian revolt has broken out, a weak new Ptolemaic king can cause the [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic)'s outer lands to break away. Every settlement the Ptolemaic Empire then holds in the Levant and Cyrenaica rebels and joins the Ptolemaic Rebels, who stay at war with the Ptolemaic Empire.
 
-_It can happen in any campaign where the Ptolemaic Empire is still alive, whether it is played by the AI or by a human player._
+_It can happen in any campaign where the [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) is still alive, whether it is played by the AI or by a human player._
 
 ## What sets it off
 
-- Once the Egyptian revolt has broken out, the revolt starts at the start of a Ptolemaic turn if the Ptolemaic Empire has a weak new king (low influence and command).
+- Once the Egyptian revolt has broken out, the revolt starts at the start of a Ptolemaic turn if the [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) has a weak new king (low influence and command).
 
 ## What happens
 
-- Every settlement the Ptolemaic Empire holds at that moment in the Levant and in Cyrenaica rebels at the start of the next turn.
+- Every settlement the [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) holds at that moment in the Levant and in Cyrenaica rebels at the start of the next turn.
 - The Levant covers 44 regions, of which 24 belong to the Ptolemaic Empire at the start of the campaign. Cyrenaica covers 6 regions, which at the start belong to [Cyrene](/Tarnholm/ris-wiki/wiki/factions-cyrene) (5) and the Free Peoples (1), so they only rebel if the Ptolemaic Empire has taken them by then.
-- These settlements pass to the Ptolemaic Rebels, a faction that does not exist at the start of the campaign, with a normal-strength garrison drawn from Akontistai, Greek Slingers, Greek Archers, Greek Peltasts, Greek Hoplites, Thureophoroi, Ptolemaic Machairophoroi, Ptolemaic Klerouchoi Phalangites, Ptolemaic Klerouchoi Agema, Ptolemaic Basilikon Agema, Prodromoi, Ptolemaic Xystophoroi and Ptolemaic Agema Cavalry.
+- These settlements pass to the Ptolemaic Rebels, a faction that does not exist at the start of the campaign, with a normal-strength garrison drawn from [Akontistai](/Tarnholm/ris-wiki/wiki/units-psiloi), [Greek Slingers](/Tarnholm/ris-wiki/wiki/units-greek_slingers), [Greek Archers](/Tarnholm/ris-wiki/wiki/units-greek_archers), [Greek Peltasts](/Tarnholm/ris-wiki/wiki/units-greek_peltasts), [Greek Hoplites](/Tarnholm/ris-wiki/wiki/units-greek_hoplites), [Thureophoroi](/Tarnholm/ris-wiki/wiki/units-thureophoroi), [Ptolemaic Machairophoroi](/Tarnholm/ris-wiki/wiki/units-machairaphoroi), [Ptolemaic Klerouchoi Phalangites](/Tarnholm/ris-wiki/wiki/units-ptolemaic_phalanx_of_the_kleruchoi), [Ptolemaic Klerouchoi Agema](/Tarnholm/ris-wiki/wiki/units-ptolemaic_agema_of_the_kleruchoi), [Ptolemaic Basilikon Agema](/Tarnholm/ris-wiki/wiki/units-ptolemaic_basilikon_agema), [Prodromoi](/Tarnholm/ris-wiki/wiki/units-prodromoi), [Ptolemaic Xystophoroi](/Tarnholm/ris-wiki/wiki/units-ptolemaic_xystophoroi_katoikoi) and [Ptolemaic Agema Cavalry](/Tarnholm/ris-wiki/wiki/units-ptolemaic_agema_cavalry).
 - The Ptolemaic Rebels receive 10,000 denarii if Philadelpheia is among the settlements that join them.
 - At the start of each of their turns, the Ptolemaic Rebels declare war on the Ptolemaic Empire if they are not already at war, so any peace does not last.
 - The revolt happens only once per campaign.

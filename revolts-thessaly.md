@@ -8,20 +8,20 @@
 
 **Breaks away:** [Thessalian League](/Tarnholm/ris-wiki/wiki/factions-thessaly) from The [Antigonid Kingdom](/Tarnholm/ris-wiki/wiki/factions-antigonid)
 
-The four Thessalian cities of Larissa, Pharsalos, Pherai and Trikka can break away from the Antigonid Kingdom and form the [Thessalian League](/Tarnholm/ris-wiki/wiki/factions-thessaly). It can only happen when a new Antigonid faction leader takes over, and only while the Antigonid Kingdom holds all four cities. The chance is much higher from turn 76 (252 BC), or once the Antigonid Kingdom has shrunk to 14 settlements or fewer.
+The four Thessalian cities of [Larissa](/Tarnholm/ris-wiki/wiki/settlements-Larissa), [Pharsalos](/Tarnholm/ris-wiki/wiki/settlements-Pharsalos), [Pherai](/Tarnholm/ris-wiki/wiki/settlements-Pherai) and [Trikka](/Tarnholm/ris-wiki/wiki/settlements-Trikka) can break away from the [Antigonid Kingdom](/Tarnholm/ris-wiki/wiki/factions-antigonid) and form the [Thessalian League](/Tarnholm/ris-wiki/wiki/factions-thessaly). It can only happen when a new Antigonid faction leader takes over, and only while the Antigonid Kingdom holds all four cities. The chance is much higher from turn 76 (252 BC), or once the Antigonid Kingdom has shrunk to 14 settlements or fewer.
 
-_Any campaign in which the Antigonid Kingdom holds Larissa, Pharsalos, Pherai and Trikka, whether it is played by a human or by the AI._
+_Any campaign in which the [Antigonid Kingdom](/Tarnholm/ris-wiki/wiki/factions-antigonid) holds [Larissa](/Tarnholm/ris-wiki/wiki/settlements-Larissa), [Pharsalos](/Tarnholm/ris-wiki/wiki/settlements-Pharsalos), [Pherai](/Tarnholm/ris-wiki/wiki/settlements-Pherai) and [Trikka](/Tarnholm/ris-wiki/wiki/settlements-Trikka), whether it is played by a human or by the AI._
 
 ## What sets it off
 
-- Each time a new Antigonid faction leader takes over, from turn 76 (252 BC) onwards, or at any time once the Antigonid Kingdom holds 14 settlements or fewer, there is a 25% chance of the revolt, as long as the Antigonid Kingdom holds all four Thessalian cities.
+- Each time a new Antigonid faction leader takes over, from turn 76 (252 BC) onwards, or at any time once the [Antigonid Kingdom](/Tarnholm/ris-wiki/wiki/factions-antigonid) holds 14 settlements or fewer, there is a 25% chance of the revolt, as long as the Antigonid Kingdom holds all four Thessalian cities.
 - Each time a new Antigonid faction leader takes over at any point in the campaign, and the chance above does not apply or fails, there is a further 5% chance of the revolt, again only if the Antigonid Kingdom holds all four Thessalian cities.
 
 ## What happens
 
-- At the start of the next turn Larissa, Pharsalos, Pherai and Trikka all rebel against the Antigonid Kingdom.
-- All four cities pass to the Thessalian League, which did not exist until now.
-- Each city gets a strong garrison of Thessalian League troops, 3.5 times normal strength, drawn from Akontistai, Greek Slingers, Greek Archers, Thessalian Peltasts, Greek Hoplites, Thureophoroi, Prodromoi, Perrhaibian Cavalry, Xystophoroi and Thessalian Cavalry.
+- At the start of the next turn [Larissa](/Tarnholm/ris-wiki/wiki/settlements-Larissa), [Pharsalos](/Tarnholm/ris-wiki/wiki/settlements-Pharsalos), [Pherai](/Tarnholm/ris-wiki/wiki/settlements-Pherai) and [Trikka](/Tarnholm/ris-wiki/wiki/settlements-Trikka) all rebel against the [Antigonid Kingdom](/Tarnholm/ris-wiki/wiki/factions-antigonid).
+- All four cities pass to the [Thessalian League](/Tarnholm/ris-wiki/wiki/factions-thessaly), which did not exist until now.
+- Each city gets a strong garrison of Thessalian League troops, 3.5 times normal strength, drawn from [Akontistai](/Tarnholm/ris-wiki/wiki/units-psiloi), [Greek Slingers](/Tarnholm/ris-wiki/wiki/units-greek_slingers), [Greek Archers](/Tarnholm/ris-wiki/wiki/units-greek_archers), [Thessalian Peltasts](/Tarnholm/ris-wiki/wiki/units-thessalian_peltast), [Greek Hoplites](/Tarnholm/ris-wiki/wiki/units-greek_hoplites), [Thureophoroi](/Tarnholm/ris-wiki/wiki/units-thureophoroi), [Prodromoi](/Tarnholm/ris-wiki/wiki/units-prodromoi), [Perrhaibian Cavalry](/Tarnholm/ris-wiki/wiki/units-perrhaibian_cavalry), [Xystophoroi](/Tarnholm/ris-wiki/wiki/units-xystophoroi) and [Thessalian Cavalry](/Tarnholm/ris-wiki/wiki/units-thessalian_lancers).
 - When Larissa revolts, [Taras](/Tarnholm/ris-wiki/wiki/factions-taras) receives 10,000 denarii.
 - The revolt happens only once per campaign.
 
@@ -36,7 +36,7 @@ _Any campaign in which the Antigonid Kingdom holds Larissa, Pharsalos, Pherai an
 
 ## Playing as the rebels
 
-Only a human playing the Antigonid Kingdom is offered the rebels, because the revolt needs all four cities in Antigonid hands. After the revolt, at the end of an Antigonid turn, a message titled 'The Thessalian League Declares its Independence from Macedon!' offers to let you play as the Thessalian League. If you accept, you switch to playing the Thessalian League and a government building is placed in Larissa, Pharsalos, Pherai and Trikka.
+Only a human playing the [Antigonid Kingdom](/Tarnholm/ris-wiki/wiki/factions-antigonid) is offered the rebels, because the revolt needs all four cities in Antigonid hands. After the revolt, at the end of an Antigonid turn, a message titled 'The [Thessalian League](/Tarnholm/ris-wiki/wiki/factions-thessaly) Declares its Independence from Macedon!' offers to let you play as the Thessalian League. If you accept, you switch to playing the Thessalian League and a government building is placed in [Larissa](/Tarnholm/ris-wiki/wiki/settlements-Larissa), [Pharsalos](/Tarnholm/ris-wiki/wiki/settlements-Pharsalos), [Pherai](/Tarnholm/ris-wiki/wiki/settlements-Pherai) and [Trikka](/Tarnholm/ris-wiki/wiki/settlements-Trikka).
 
 <details>
 <summary>The in-game message: The Thessalian League Declares its Independence from Macedon!</summary>

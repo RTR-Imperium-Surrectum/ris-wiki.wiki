@@ -8,15 +8,15 @@
 
 **Breaks away:** [Roman Rebels (`roman_rebels_1`)](/Tarnholm/ris-wiki/wiki/factions-non-playable#roman-rebels-roman-rebels-1), [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii), [Roman Rebels (`roman_rebels_2`)](/Tarnholm/ris-wiki/wiki/factions-non-playable#roman-rebels-roman-rebels-2) and [The Roman Senate](/Tarnholm/ris-wiki/wiki/factions-non-playable) from [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii) in the first war; in the second, whichever side won the first
 
-Two civil wars that can tear the Roman Republic apart, but only when a human plays Rome. In the first, the provinces of five legions break away to the Roman Rebels. In the second, whoever won the first war splits four ways.
+Two civil wars that can tear the Roman Republic apart, but only when a human plays [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii). In the first, the provinces of five legions break away to the Roman Rebels. In the second, whoever won the first war splits four ways.
 
-_Only when a human plays Rome. With a computer-run Rome neither war happens._
+_Only when a human plays [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii). With a computer-run Rome neither war happens._
 
 ## What sets it off
 
 ### First civil war
 
-- It is turn 122 (240 BC) or later and Rome holds more than 150 settlements.
+- It is turn 122 (240 BC) or later and [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii) holds more than 150 settlements.
 - The Italic revolt has already happened and is over.
 - Rome holds 5 or more regions in each of at least 5 legion recruiting areas.
 - It breaks out at the end of a Roman turn in which a Roman family general is out in the field.
@@ -31,9 +31,9 @@ _Only when a human plays Rome. With a computer-run Rome neither war happens._
 
 ### First civil war
 
-- A message, 'A Divided Republic', asks whether you stay with Rome (the Populares) or switch to the Roman Rebels (the Optimates). The war happens either way.
+- A message, 'A Divided Republic', asks whether you stay with [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii) (the Populares) or switch to the Roman Rebels (the Optimates). The war happens either way.
 - Rome's settlements in the Germanica, Gallica, Cyrenaica, Parthica and Alaudae legion areas join the Roman Rebels. The other legion areas and the city of Rome stay loyal.
-- The rebel cities are held by strong garrisons of Leves Armaturae and Legionary Cohorts.
+- The rebel cities are held by strong garrisons of [Leves Armaturae](/Tarnholm/ris-wiki/wiki/units-roman_leves_armaturae) and Legionary Cohorts.
 - If you switch sides, the Roman Rebels receive 30,000 and you take them over on the next turn, when their leader lands in central Italy.
 
 ### Second civil war
