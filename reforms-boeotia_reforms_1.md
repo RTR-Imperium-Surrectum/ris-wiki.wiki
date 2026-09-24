@@ -1,5 +1,7 @@
 # Boiotian Macedonian Reform
 
+![Boiotian Macedonian Reform](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/reform-images/boeotia_reform_2.png)
+
 **Who gets it:** [Boeotians](/Tarnholm/ris-wiki/wiki/factions-boeotia)
 
 > Strategoi: Boiotians, hear us!

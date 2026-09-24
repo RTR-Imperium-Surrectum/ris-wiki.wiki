@@ -1,5 +1,7 @@
 # Polybian Reform
 
+![Polybian Reform](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/reform-images/marian_reform.png)
+
 **Who gets it:** [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii), [Roman Rebels (`roman_rebels_1`)](/Tarnholm/ris-wiki/wiki/factions-non-playable#roman-rebels-roman-rebels-1), [Roman Rebels (`roman_rebels_2`)](/Tarnholm/ris-wiki/wiki/factions-non-playable#roman-rebels-roman-rebels-2) and [The Roman Senate](/Tarnholm/ris-wiki/wiki/factions-non-playable) — once it fires it applies to all of them at once
 
 > Hail, Consul! Decades of brutal warfare against Samnites, Gauls, and Carthaginians have shown the need for further military innovations. In response to these challenges, our armies are now being armed with the large oval scutum, the armor-piercing pilum, and the Iberian gladius. Our legions stand ready to defend the Republic and secure Roman hegemony across the Mediterranean.

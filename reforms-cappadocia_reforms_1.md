@@ -1,5 +1,7 @@
 # Adoption of the Thureos
 
+![Adoption of the Thureos](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/reform-images/pontus_reform_1.png)
+
 **Who gets it:** [Cappadocia](/Tarnholm/ris-wiki/wiki/factions-cappadocia)
 
 > Oh great king, the one who brings peace. Now that we have shaken off the bounds of the Macedonian tyrants, I urge you to adjust our army to the Greek fighting tactics so we can survive the onslaughter. We have taken the big shields of the Galatians and given them to our footmen so that they can hold out against the enemy's missiles. Use them wisely, and lead us to victory!

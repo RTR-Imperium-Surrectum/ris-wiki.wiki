@@ -1,5 +1,7 @@
 # Illyrian Epilektoi Reform
 
+![Illyrian Epilektoi Reform](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/reform-images/illyrian_kingdom_reform.png)
+
 **Who gets it:** [Illyrian Kingdom](/Tarnholm/ris-wiki/wiki/factions-illyrian_kingdom), [Ardiaei](/Tarnholm/ris-wiki/wiki/factions-ardiaei) and [Labeatae](/Tarnholm/ris-wiki/wiki/factions-labeatae)
 
 > Oh great king of Illyria! Thanks to your excellent leadership, your realm and army have considerably grown in size! Among our men are plenty of brave warriors who have shown the greatest courage and determination and would readily die for you in battle. It is time to separate the wheat from the chaff and pick these men out to serve in their own unit, which the Greeks call ‘epilektoi’. They shall move swiftly over the battlefield and strike fear into the hearts of your enemies!

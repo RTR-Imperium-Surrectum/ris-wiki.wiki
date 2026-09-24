@@ -1,5 +1,7 @@
 # Greek Reforms: Aspidophoroi
 
+![Greek Reforms: Aspidophoroi](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/reform-images/greeks1_reform.png)
+
 **Who gets it:** [Acragas](/Tarnholm/ris-wiki/wiki/factions-acragas), [Argos](/Tarnholm/ris-wiki/wiki/factions-argos), [Elis](/Tarnholm/ris-wiki/wiki/factions-elis), [Issa](/Tarnholm/ris-wiki/wiki/factions-issa), [Kydonia](/Tarnholm/ris-wiki/wiki/factions-kydonia), [Megalopolis](/Tarnholm/ris-wiki/wiki/factions-megalopolis) and [Messene](/Tarnholm/ris-wiki/wiki/factions-messene)
 
 > Chairete, noble citizens! We have received word that other Greek cities have started equipping some of their cavalrymen with shields…

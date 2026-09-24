@@ -1,5 +1,7 @@
 # Massalia Thorakitai Reform
 
+![Massalia Thorakitai Reform](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/reform-images/massalia_reform_2.png)
+
 **Who gets it:** [Massalia](/Tarnholm/ris-wiki/wiki/factions-massalia)
 
 > Strategoi: Noble six hundred of Massalia, we present you the new armour we have bought for our troops: breastplates, Gallic chainmail and metal reinforced Linothorakes. Our proud merchants have acquired these items to equip our Thureophoroi as Thorakitai, but they need to be reimbursed. Therefore, we ask for a leiturgia: Your money for the defense of Massalia!

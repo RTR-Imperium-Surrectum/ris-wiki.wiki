@@ -1,5 +1,7 @@
 # Labeataean Thureophoroi Reform
 
+![Labeataean Thureophoroi Reform](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/reform-images/labeatae_thureophoroi_reform.png)
+
 **Who gets it:** [Labeatae](/Tarnholm/ris-wiki/wiki/factions-labeatae)
 
 > Ahoy, me fellow Labeatai! Many battles we have fought against our foreign neighbours and you have seen for yourself how fast and unwavering they were! Their secret must lie in their shields! I have seen it for meself! Flat and almost as large as a man - like a small raft - with which you could float over our great lake! We must take these shields for ourselves and show these suckers what real men can do with them! HA!

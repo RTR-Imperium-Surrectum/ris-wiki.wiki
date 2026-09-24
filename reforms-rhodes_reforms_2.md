@@ -1,5 +1,7 @@
 # The Cavalry Decree
 
+![The Cavalry Decree](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/reform-images/rhodos_reform_2.png)
+
 **Who gets it:** [Rhodes](/Tarnholm/ris-wiki/wiki/factions-rhodes)
 
 > Messengers: Demos and Boule of the Rhodians, hear us out! We bring Aspis shields from Greece, to be carried by cavalry!

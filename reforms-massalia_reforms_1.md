@@ -1,5 +1,7 @@
 # Adoption of the Thureos
 
+![Adoption of the Thureos](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/reform-images/massalia_reform_1.png)
+
 **Who gets it:** [Massalia](/Tarnholm/ris-wiki/wiki/factions-massalia)
 
 > Strategos: Hear me, assembly of the six hundred noblest men of Massalia!

@@ -1,5 +1,7 @@
 # Gortynian Reforms
 
+![Gortynian Reforms](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/reform-images/gortyn_reform.png)
+
 **Who gets it:** [Gortyn](/Tarnholm/ris-wiki/wiki/factions-gortyn)
 
 > Aristocrats: Hear us, citizens of Gortyn! Our lands are prospering, and you have brought home many valuable goods. But wars never end, and we need more of you to participate! To achieve that, we have decided to hand out cheaper – <cough> I mean better – shields for all of you! The thureos will make you as ferocious as the Galatians who fought the Greeks on the mainland, we are sure of it! Now go, do your duty!

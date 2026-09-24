@@ -1,5 +1,7 @@
 # Epirote Reforms
 
+![Epirote Reforms](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/reform-images/epirus_reform.png)
+
 **Who gets it:** [Epirus](/Tarnholm/ris-wiki/wiki/factions-epirus)
 
 > Hail, Basileios! Over time, our soldiers have encountered and slain many foes. Among the barbarians we faced in Italy, we found cavalrymen hiding behind shields. Even if this practice was initially regarded as pure cowardice by our brave and noble warriors, over time we have come to see the merits of equipping our horsemen with an Aspis of their own. These new military strategies are represented by the Aspidophoroi, who have now become available for recruitment.

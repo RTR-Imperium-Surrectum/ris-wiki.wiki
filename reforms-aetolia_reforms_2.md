@@ -1,5 +1,7 @@
 # The Knossian Treaty
 
+![The Knossian Treaty](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/reform-images/aetolia_reform_2.png)
+
 **Who gets it:** [Aetolian League](/Tarnholm/ris-wiki/wiki/factions-aetolia)
 
 > Priest of Apollo: Assembly of Aitolia, welcome the envoy of Knossos!

@@ -1,5 +1,7 @@
 # Pentapolitan Reforms
 
+![Pentapolitan Reforms](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/reform-images/pentapolis_reform.png)
+
 **Who gets it:** [Pontic Pentapolis](/Tarnholm/ris-wiki/wiki/factions-pentapolis)
 
 > Esteemed Council of the Pentapolis! Many battles have been fought and much blood has been shed. As with all groups of people that get together, there are always those who perform better than others. And like the Tomians are the best polis in the pentapolis, their Epilektoi have shown to be the very best of soldiers. It’s time to make them an official part of our army!

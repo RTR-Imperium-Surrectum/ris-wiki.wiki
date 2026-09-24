@@ -1,5 +1,7 @@
 # Ptolemaic Military Reforms
 
+![Ptolemaic Military Reforms](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/reform-images/ptolemaic_reforms_3.png)
+
 **Who gets it:** [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) and [Ptolemaic Rebels](/Tarnholm/ris-wiki/wiki/factions-non-playable)
 
 > Hail, pharaoh! Following the reforms of Polykrates, our Therapeia guard cavalry has been retrained to become more efficient in battle. They have also been re-equipped with sturdy bronze muscle cuirasses and plumed helmets, a wonderful sight to behold. Inspired by the Cretans, Thracians and Gauls arriving in Polykrates' wake, part of our men have been trained in their fighting style as Neo-Cretans and Thorakitai. Combining the best of old and new, our reinvigorated forces will surely go on to dominate all of Alexanders' conquests and much beyond!

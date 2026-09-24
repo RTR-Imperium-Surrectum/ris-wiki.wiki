@@ -1,5 +1,7 @@
 # Illyrian Thureophoroi Reform
 
+![Illyrian Thureophoroi Reform](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/reform-images/delmatae_thureophoroi_reform.png)
+
 **Who gets it:** [Delmatae](/Tarnholm/ris-wiki/wiki/factions-delmatae)
 
 > Hail King! You have brought peace, stability, and wealth to our tribes and united them under your guidance. You have helped our settlements prosper and many powers now seek trade with us. The Greeks have sent us armour, money, and advisors all of which could make our warriors even more effective on the battlefield. Their cuirasses are made of linen and are a great addition to our bronze pectoral armour and our large thureos shields. We shall use that for our strongest soldiers and make us even more unstoppable!

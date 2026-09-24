@@ -1,5 +1,7 @@
 # Macedonian Mercenary & Guard Reforms
 
+![Macedonian Mercenary & Guard Reforms](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/reform-images/antigonid_reform_1.png)
+
 **Who gets it:** [Antigonid Kingdom](/Tarnholm/ris-wiki/wiki/factions-antigonid)
 
 > Hail, Basileios! In recent years, our army has been strengthened by ferocious mercenaries from a wide variety of foreign peoples. Some of them, such as the Trallians, have even been enlisted in your royal guard! These developments have resulted in our adopting new military strategies and equipment, which are represented through a number of reformed units that have now become available for recruitment.

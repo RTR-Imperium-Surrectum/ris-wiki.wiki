@@ -1,5 +1,7 @@
 # Aitolian Military Reforms
 
+![Aitolian Military Reforms](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/reform-images/aetolia_reform_1.png)
+
 **Who gets it:** [Aetolian League](/Tarnholm/ris-wiki/wiki/factions-aetolia)
 
 > Priest of Apollo: The Aitolian Assembly has assembled! To discuss: A proposal by the Kalydonians.

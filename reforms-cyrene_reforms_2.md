@@ -1,5 +1,7 @@
 # Kyrenean Reforms II
 
+![Kyrenean Reforms II](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/reform-images/cyrene_reform_2.png)
+
 **Who gets it:** [Cyrene](/Tarnholm/ris-wiki/wiki/factions-cyrene)
 
 > Mighty Basileios, autokrator of Kyrene, by Zeus, be praised! You have led us to many a victory, like a true Hellenic heros. Now that our kingdom has grown to such an impressive size, we have enough money to set up two elite regiments with richly decorated armour and helmets. After the example of Alexander's Hypaspists and Arygraspides, phalanx and hoplite like elite regiments are now available for recruitment.

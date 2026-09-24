@@ -1,5 +1,7 @@
 # Iapodian Swordsmen Reform
 
+![Iapodian Swordsmen Reform](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/reform-images/iapodes_swordsmen_reform.png)
+
 **Who gets it:** [Iapodes](/Tarnholm/ris-wiki/wiki/factions-iapodes)
 
 > Hail King! We’ve taken over the settlement and looked through their treasuries and armouries. These people have armours, like tunics that are made of iron rings. It is as sturdy as a thorax but still almost as flexible as a tunic! The making of this armour will likely take a while and be very costly, but it will protect our warriors a great deal! Only the best should wear it for now.

@@ -1,5 +1,7 @@
 # A New Man: Gaius Marius
 
+![A New Man: Gaius Marius](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/reform-images/marian_reform.png)
+
 **Who gets it:** [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii), [Roman Rebels (`roman_rebels_1`)](/Tarnholm/ris-wiki/wiki/factions-non-playable#roman-rebels-roman-rebels-1), [Roman Rebels (`roman_rebels_2`)](/Tarnholm/ris-wiki/wiki/factions-non-playable#roman-rebels-roman-rebels-2) and [The Roman Senate](/Tarnholm/ris-wiki/wiki/factions-non-playable) — once it fires it applies to all of them at once
 
 > In the long years of campaigning under him, the troops of Gaius Marius have become professional soldiers. This also means that all Roman foot soldiers have been armoured in a uniform way. Furthermore, they are now carrying their equipment themselves (hence the nickname muli mariani, Marius' mules), but fare more importantly, will serve for 16 years on average and receive a land allottment for their retirement afterwards. This will certainly bring about problems...

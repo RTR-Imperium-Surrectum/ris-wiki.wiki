@@ -1,5 +1,7 @@
 # Thracian Peltasts Reforms
 
+![Thracian Peltasts Reforms](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/reform-images/thracian_peltasts_reform.png)
+
 **Who gets it:** [Odrysian Kingdom](/Tarnholm/ris-wiki/wiki/factions-odrysians), [Cabyle](/Tarnholm/ris-wiki/wiki/factions-cabyle), [Paeonia](/Tarnholm/ris-wiki/wiki/factions-paeonia) and [Asti](/Tarnholm/ris-wiki/wiki/factions-asti)
 
 > Hail glorious King! You have led us in many battles against the power-hungry Greeks! We have looted plenty of their weapons and armours and our warriors have grown wealthy through our successes. Our kingdom is renowned for our resistance against their continuous expansion. Now it is time to make use of our new capabilities. Equip our peltasts with reinforced and superior shields and helmets for better protection. They will become an even more formidable force in our fight against our foes!

@@ -1,5 +1,7 @@
 # Integration of the Mysians
 
+![Integration of the Mysians](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/reform-images/pergamon_reform_1.png)
+
 **Who gets it:** [Pergamon](/Tarnholm/ris-wiki/wiki/factions-pergamon)
 
 > Chaire, Basileios, your friends greet you! By Athena, you have done well to consolidate our kingdom. Our borders are now not just bound by the Kaikos river below Pergamon, but many of the Mysians also stand under your control. Accordingly, we have integrated light Mysian infantry into our army - they are now ready to be recruited from cities across the kingdom.

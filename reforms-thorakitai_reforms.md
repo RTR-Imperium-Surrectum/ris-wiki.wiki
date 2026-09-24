@@ -1,5 +1,7 @@
 # Greek Reforms: Thorakitai
 
+![Greek Reforms: Thorakitai](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/reform-images/greeks2_reform.png)
+
 **Who gets it:** [Heraclea Pontica](/Tarnholm/ris-wiki/wiki/factions-heraclea_pontica), [Histria](/Tarnholm/ris-wiki/wiki/factions-histria) and [Olbia](/Tarnholm/ris-wiki/wiki/factions-olbia)
 
 > Chairete, noble Greeks! I speak to you today in the hope of instituting much-needed reforms in our military. In this age of barbarism and endless war, brave citizens wielding aspis and spear no longer suffice to stem the tide of ruin. Gauls threaten the Greek cities of Asia, Roman barbarians already rule our brothers in the West, and Hellas itself is under the heel of Makedonian kings. We could be next. If our fair city is to survive, we MUST adapt!

@@ -1,5 +1,7 @@
 # Pergamene Military Reforms
 
+![Pergamene Military Reforms](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/reform-images/pergamon_reform_2.png)
+
 **Who gets it:** [Pergamon](/Tarnholm/ris-wiki/wiki/factions-pergamon)
 
 > Chaire, Basileios, your friends greet you! How far we have come! When Athena raises her eyes to look across your realm, she sees bountiful valleys, bustling ports, mighty fortresses and flourishing cities. Many of the inhabitants of this kingdom are Mysians, and they have now adopted the equipment of our neighbours, the Seleucids. At the same time, we have created a new regiment of royal pikemen, the Agema, to further strengthen our forces. This new model army will be unstoppable, and your glory will stretch to the ends of Asia.

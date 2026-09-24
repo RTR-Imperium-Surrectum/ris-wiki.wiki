@@ -1,5 +1,7 @@
 # Greek Reforms: Aspidophoroi
 
+![Greek Reforms: Aspidophoroi](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/reform-images/greeks3_reform.png)
+
 **Who gets it:** [Acarnanian League](/Tarnholm/ris-wiki/wiki/factions-acarnania), [Taras](/Tarnholm/ris-wiki/wiki/factions-taras) and [Thessalian League](/Tarnholm/ris-wiki/wiki/factions-thessaly)
 
 > Chairete, noble citizens! We have received word that other Greek cities have started equipping some of their cavalrymen with shields…

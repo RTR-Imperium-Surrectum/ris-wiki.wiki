@@ -1,5 +1,7 @@
 # The Decree of Aratos
 
+![The Decree of Aratos](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/reform-images/achaea_reform_1.png)
+
 **Who gets it:** [Achaean League](/Tarnholm/ris-wiki/wiki/factions-achaea)
 
 > "In the early summer of the year in which Agetas was strategos of the Aitolians (217 BC) [...] Aratos (of Sikyon) had found the mercenary forces of the Achaians disaffected and the cities not at all disposed to tax themselves for the purpose of maintaining them [...] (5) However, he made an appeal to the Achaians, and obtaining a decree on the subject, occupied himself actively with preparations for war. (6) The substance of the decree was as follows. They were to keep up a mercenary force of eight thousand foot and five hundred horse and a picked (epilektoi) Achaian force of three thousand foot and three hundred horse, (7) including five hundred foot and fifty horse from Megalopolis, all brazen-shielded, and an equal number of Argives." (Polybios of Megalopolis, Histories 5.91.1-8)

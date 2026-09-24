@@ -1,5 +1,7 @@
 # Kyrenean Reforms
 
+![Kyrenean Reforms](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/reform-images/cyrene_reform_1.png)
+
 **Who gets it:** [Cyrene](/Tarnholm/ris-wiki/wiki/factions-cyrene)
 
 > Mighty Basileios, autokrator of Kyrene, we praise you! Under the guidance of Zeus himself, you have established ourselves among the great realms of the world. The time has come to expand our phalanx and we have therefore decided to admit Libyans into these regiments, since the number of Greeks and Macedonians in Africa does not suffice. Additionally, we have adopted the big, oval Thureos shield from our Galatian mercenaries. Use these new weapons and units wisely.

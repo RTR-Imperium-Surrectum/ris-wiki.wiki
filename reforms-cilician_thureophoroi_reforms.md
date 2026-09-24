@@ -1,5 +1,7 @@
 # Cilician Thureophoroi Reforms
 
+![Cilician Thureophoroi Reforms](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/reform-images/cilician_thureophoroi_reform.png)
+
 **Who gets it:** [Cilician Pirates](/Tarnholm/ris-wiki/wiki/factions-cilicians)
 
 > Great king, be praised! You have united Cilicia under your banner, and everyone acknowledges you as your rightful king. Greeks and Romans alike respect our ferocious warriors and skilled sailors, but you are thinking ahead. As you have ordered, we have equipped our troops with new, oval shields. We know you will use them wisely- for Cilicia!

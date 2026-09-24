@@ -1,5 +1,7 @@
 # Boiotian Military Reforms
 
+![Boiotian Military Reforms](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/reform-images/boeotia_reform_2.png)
+
 **Who gets it:** [Boeotians](/Tarnholm/ris-wiki/wiki/factions-boeotia)
 
 > Thebans: Why have we met today, Boiotian friends?

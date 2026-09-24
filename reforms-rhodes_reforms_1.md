@@ -1,5 +1,7 @@
 # Adoption of the Thureos
 
+![Adoption of the Thureos](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/reform-images/rhodos_reform_1.png)
+
 **Who gets it:** [Rhodes](/Tarnholm/ris-wiki/wiki/factions-rhodes)
 
 > Greetings, Strategos! Warfare beyond our Rhodian shore has changed, and it is time to adapt! A new, large, and oval-shaped shield has spread throughout Hellas and Asia. Its lightness makes it suitable for skirmishing but its size will also protect its bearer in a close formation. We should definitely make use of it on the battlefield!
