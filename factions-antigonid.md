@@ -199,6 +199,10 @@ Antigonid Kingdom begins with **34 settlements** and **98,800** people.
 
 For every faction: [Military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms), [Second wave of military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms_2).
 
+## Revolts
+
+- [The Thessalian Revolt](/Tarnholm/ris-wiki/wiki/revolts-thessaly)
+
 ## Units you can recruit
 
 462 unit types are available to Antigonid Kingdom: 24 faction units and 438 regional. The requirement column is what the mod states for the easiest route to that unit.

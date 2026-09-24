@@ -12,6 +12,7 @@
 - [Character traits](/Tarnholm/ris-wiki/wiki/traits)
 - [Retinue](/Tarnholm/ris-wiki/wiki/ancillaries)
 - [Reforms](/Tarnholm/ris-wiki/wiki/reforms)
+- [Revolts](/Tarnholm/ris-wiki/wiki/revolts)
 - [Settlement sizes](/Tarnholm/ris-wiki/wiki/sizes)
 
 ### Overviews

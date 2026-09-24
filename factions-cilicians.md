@@ -22,6 +22,10 @@ _No starting characters are defined for this faction._
 
 For every faction: [Military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms), [Second wave of military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms_2).
 
+## Revolts
+
+- [The Cilician Pirate Revolt](/Tarnholm/ris-wiki/wiki/revolts-cilician)
+
 ## Units you can recruit
 
 446 unit types are available to Cilician Pirates: 12 faction units and 434 regional. The requirement column is what the mod states for the easiest route to that unit.

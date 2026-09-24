@@ -53,6 +53,7 @@ For anything you want to sort or search rather than read:
 | [**Character traits**](/Tarnholm/ris-wiki/wiki/traits) | 30 | Every visible trait: its levels, effects, how it is gained, and the traits that pull against it |
 | [**Retinue**](/Tarnholm/ris-wiki/wiki/ancillaries) <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/intrepid_explorer.png" alt="" width="24"> | 27 | The followers, keepsakes and offices a character gathers, and the traits that attract them |
 | [**Reforms**](/Tarnholm/ris-wiki/wiki/reforms) | 80 | What each army reform takes to happen, and the units it unlocks, retires and converts |
+| [**Revolts**](/Tarnholm/ris-wiki/wiki/revolts) | 9 | Breakaways and civil wars: what sets each off, what happens, and whether you can take over the rebels |
 | [Factions overview](/Tarnholm/ris-wiki/wiki/factions-overview) | — | How crowded the world is beside vanilla |
 
 ### What they build and field

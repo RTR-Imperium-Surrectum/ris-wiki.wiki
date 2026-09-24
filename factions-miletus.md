@@ -25,6 +25,10 @@ _No starting characters are defined for this faction._
 
 For every faction: [Military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms), [Second wave of military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms_2).
 
+## Revolts
+
+- [The Revolt of Miletos](/Tarnholm/ris-wiki/wiki/revolts-miletus)
+
 ## Units you can recruit
 
 449 unit types are available to Miletus: 16 faction units and 433 regional. The requirement column is what the mod states for the easiest route to that unit.

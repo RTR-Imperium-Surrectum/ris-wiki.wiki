@@ -22,6 +22,10 @@ _No starting characters are defined for this faction._
 
 For every faction: [Military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms), [Second wave of military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms_2).
 
+## Revolts
+
+- [The Great Egyptian Revolt](/Tarnholm/ris-wiki/wiki/revolts-egyptian)
+
 ## Units you can recruit
 
 451 unit types are available to Egyptians: 16 faction units and 435 regional. The requirement column is what the mod states for the easiest route to that unit.

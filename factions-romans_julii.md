@@ -167,6 +167,10 @@ Rome begins with **26 settlements** and **78,300** people.
 
 For every faction: [Military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms), [Second wave of military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms_2).
 
+## Revolts
+
+- [The Italic Revolt](/Tarnholm/ris-wiki/wiki/revolts-italics)
+
 ## Units you can recruit
 
 466 unit types are available to Rome: 26 faction units and 440 regional. The requirement column is what the mod states for the easiest route to that unit.

@@ -405,6 +405,13 @@ Ptolemaic Empire begins with **84 settlements** and **277,800** people.
 
 For every faction: [Military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms), [Second wave of military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms_2).
 
+## Revolts
+
+- [The Chrysaorian Revolt](/Tarnholm/ris-wiki/wiki/revolts-chrysaorian)
+- [The Cilician Pirate Revolt](/Tarnholm/ris-wiki/wiki/revolts-cilician)
+- [The Revolt of Miletos](/Tarnholm/ris-wiki/wiki/revolts-miletus)
+- [The Lycian Revolt](/Tarnholm/ris-wiki/wiki/revolts-lycian_league)
+
 ## Units you can recruit
 
 467 unit types are available to Ptolemaic Empire: 28 faction units and 439 regional. The requirement column is what the mod states for the easiest route to that unit.

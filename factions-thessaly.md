@@ -24,6 +24,10 @@ _No starting characters are defined for this faction._
 
 For every faction: [Military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms), [Second wave of military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms_2).
 
+## Revolts
+
+- [The Thessalian Revolt](/Tarnholm/ris-wiki/wiki/revolts-thessaly)
+
 ## Units you can recruit
 
 448 unit types are available to Thessalian League: 16 faction units and 432 regional. The requirement column is what the mod states for the easiest route to that unit.

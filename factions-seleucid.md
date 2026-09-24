@@ -524,6 +524,10 @@ Seleucid Empire begins with **115 settlements** and **353,900** people.
 
 For every faction: [Military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms), [Second wave of military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms_2).
 
+## Revolts
+
+- [The Chrysaorian Revolt](/Tarnholm/ris-wiki/wiki/revolts-chrysaorian)
+
 ## Units you can recruit
 
 466 unit types are available to Seleucid Empire: 27 faction units and 439 regional. The requirement column is what the mod states for the easiest route to that unit.

@@ -22,6 +22,10 @@ _No reform is made for this faction alone._
 
 For every faction: [Military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms), [Second wave of military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms_2).
 
+## Revolts
+
+- [The Italic Revolt](/Tarnholm/ris-wiki/wiki/revolts-italics)
+
 ## Units you can recruit
 
 446 unit types are available to Italics: 4 faction units and 442 regional. The requirement column is what the mod states for the easiest route to that unit.
