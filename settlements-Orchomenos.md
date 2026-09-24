@@ -40,7 +40,7 @@ The settlement of the region of **[Boiotia](/Tarnholm/ris-wiki/wiki/regions-Boio
 
 **2 more units are raised here once something changes** — greyed out below, grouped by what each is waiting on.
 
-**Waiting on the Boiotian Military Reforms** — 2 units
+**Waiting on the [Boiotian Military Reforms](/Tarnholm/ris-wiki/wiki/reforms-boeotia_reforms_2)** — 2 units
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|

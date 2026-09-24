@@ -1,6 +1,6 @@
 # The Gracchan Reforms
 
-**Who gets it:** [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii), [Roman Rebels](/Tarnholm/ris-wiki/wiki/factions-non-playable), [Roman Rebels](/Tarnholm/ris-wiki/wiki/factions-non-playable) and [The Roman Senate](/Tarnholm/ris-wiki/wiki/factions-non-playable)
+**Who gets it:** [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii), [Roman Rebels (`roman_rebels_1`)](/Tarnholm/ris-wiki/wiki/factions-non-playable#roman-rebels-roman-rebels-1), [Roman Rebels (`roman_rebels_2`)](/Tarnholm/ris-wiki/wiki/factions-non-playable#roman-rebels-roman-rebels-2) and [The Roman Senate](/Tarnholm/ris-wiki/wiki/factions-non-playable)
 
 > Tiberius Gracchus, as Tribune of the Plebs sought to heal the growing divide in the Republic by passing the Lex Agraria. This land reform aimed to confiscate excess public lands hoarded by the elite and redistribute them to Rome's landless citizens and impoverished veterans. 
 > 

@@ -86,9 +86,9 @@ A core roster unit for one faction, which can raise it anywhere it holds the rig
 
 | Building | Also requires |
 |---|---|
-| Indirect Rule | Tier 2 Military Industrial Complex · Miletus reforms · Tier 1 Colony |
-| Direct Rule | Tier 2 Military Industrial Complex · Miletus reforms · Tier 1 Colony |
-| Homeland | Tier 2 Military Industrial Complex · Miletus reforms |
+| Indirect Rule | Tier 2 Military Industrial Complex · [Milesian Reforms](/Tarnholm/ris-wiki/wiki/reforms-miletus_reforms) · Tier 1 Colony |
+| Direct Rule | Tier 2 Military Industrial Complex · [Milesian Reforms](/Tarnholm/ris-wiki/wiki/reforms-miletus_reforms) · Tier 1 Colony |
+| Homeland | Tier 2 Military Industrial Complex · [Milesian Reforms](/Tarnholm/ris-wiki/wiki/reforms-miletus_reforms) |
 
 </details>
 

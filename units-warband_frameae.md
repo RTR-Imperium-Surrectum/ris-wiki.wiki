@@ -83,9 +83,9 @@ A core roster unit for 14 factions, each able to raise it anywhere they hold the
 
 | Building | Also requires |
 |---|---|
-| Indirect Rule | Tier 2 Military Industrial Complex · Suebi reforms 1 · Tier 1 Colony |
-| Direct Rule | Tier 2 Military Industrial Complex · Suebi reforms 1 · Tier 1 Colony |
-| Homeland | Tier 2 Military Industrial Complex · Suebi reforms 1 |
+| Indirect Rule | Tier 2 Military Industrial Complex · [Rise of the Warbands](/Tarnholm/ris-wiki/wiki/reforms-suebi_reforms_1) · Tier 1 Colony |
+| Direct Rule | Tier 2 Military Industrial Complex · [Rise of the Warbands](/Tarnholm/ris-wiki/wiki/reforms-suebi_reforms_1) · Tier 1 Colony |
+| Homeland | Tier 2 Military Industrial Complex · [Rise of the Warbands](/Tarnholm/ris-wiki/wiki/reforms-suebi_reforms_1) |
 
 </details>
 

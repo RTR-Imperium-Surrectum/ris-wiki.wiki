@@ -85,9 +85,9 @@ A core roster unit for one faction, which can raise it anywhere it holds the rig
 
 | Building | Also requires |
 |---|---|
-| Indirect Rule | Tier 2 Military Industrial Complex · Pergamon reforms 2 · Tier 1 Colony |
-| Direct Rule | Tier 2 Military Industrial Complex · Pergamon reforms 2 · Tier 1 Colony |
-| Homeland | Tier 2 Military Industrial Complex · Pergamon reforms 2 |
+| Indirect Rule | Tier 2 Military Industrial Complex · [Pergamene Military Reforms](/Tarnholm/ris-wiki/wiki/reforms-pergamon_reforms_2) · Tier 1 Colony |
+| Direct Rule | Tier 2 Military Industrial Complex · [Pergamene Military Reforms](/Tarnholm/ris-wiki/wiki/reforms-pergamon_reforms_2) · Tier 1 Colony |
+| Homeland | Tier 2 Military Industrial Complex · [Pergamene Military Reforms](/Tarnholm/ris-wiki/wiki/reforms-pergamon_reforms_2) |
 
 </details>
 

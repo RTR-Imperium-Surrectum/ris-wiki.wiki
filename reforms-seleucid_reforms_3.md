@@ -1,6 +1,6 @@
 # The Daphne Reforms
 
-**Who gets it:** [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid), [Seleucid Rebels](/Tarnholm/ris-wiki/wiki/factions-non-playable) and [Seleucid Rebels](/Tarnholm/ris-wiki/wiki/factions-non-playable)
+**Who gets it:** [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid), [Seleucid Rebels (`seleucid_rebels`)](/Tarnholm/ris-wiki/wiki/factions-non-playable#seleucid-rebels-seleucid-rebels) and [Seleucid Rebels (`seleucid_rebels2`)](/Tarnholm/ris-wiki/wiki/factions-non-playable#seleucid-rebels-seleucid-rebels2)
 
 > Praise you Basileios, with good wishes from your people, Agathe Tyche. The Barbarians who call themselves Rhomaioi are ever expanding their realm. They are now threatening your grand kingdom, and the time has come to counter their endless swordsmen with a new weapon. Five thousand of our Argyraspides have been re-armed with chainmail shirts, the big oval shields of the Barbarians, straight swords, and javelins. In difference to the Rhomaioi, they are professional soldiers and will cut through them like a Xiphos through hot Syrian butter. King Seleukos be praised!
 
@@ -16,6 +16,6 @@ The game checks this at the end of every round.
 
 | Unit | Who can raise it | |
 |---|---|---|
-| [Seleucid Argyraspides (Reform Swordsmen)](/Tarnholm/ris-wiki/wiki/units-argyraspides_reformed) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid), [Seleucid Rebels](/Tarnholm/ris-wiki/wiki/factions-non-playable) | |
+| [Seleucid Argyraspides (Reform Swordsmen)](/Tarnholm/ris-wiki/wiki/units-argyraspides_reformed) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid), [Seleucid Rebels (`seleucid_rebels`)](/Tarnholm/ris-wiki/wiki/factions-non-playable#seleucid-rebels-seleucid-rebels), [Seleucid Rebels (`seleucid_rebels2`)](/Tarnholm/ris-wiki/wiki/factions-non-playable#seleucid-rebels-seleucid-rebels2) | |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

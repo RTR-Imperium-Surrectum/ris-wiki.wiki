@@ -87,11 +87,11 @@ Any faction holding one of the provinces below can field it.
 
 | Building | Also requires |
 |---|---|
-| Region Information Scroll | Tier 2 Military Industrial Complex · Reforms 2 · Cilician area of recruitment · Any Government \| Tier 2 Colony not built |
-| Indirect Rule | Tier 2 Military Industrial Complex · Cilician thureophoroi reforms · Tier 1 Colony |
-| Direct Rule | Tier 2 Military Industrial Complex · Cilician thureophoroi reforms · Tier 1 Colony |
-| Homeland | Tier 2 Military Industrial Complex · Cilician thureophoroi reforms |
-| Region Information Scroll | Tier 2 Military Industrial Complex · Reforms 2 · Cilician area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built |
+| Region Information Scroll | Tier 2 Military Industrial Complex · [Second wave of military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms_2) · Cilician area of recruitment · Any Government \| Tier 2 Colony not built |
+| Indirect Rule | Tier 2 Military Industrial Complex · [Cilician Thureophoroi Reforms](/Tarnholm/ris-wiki/wiki/reforms-cilician_thureophoroi_reforms) · Tier 1 Colony |
+| Direct Rule | Tier 2 Military Industrial Complex · [Cilician Thureophoroi Reforms](/Tarnholm/ris-wiki/wiki/reforms-cilician_thureophoroi_reforms) · Tier 1 Colony |
+| Homeland | Tier 2 Military Industrial Complex · [Cilician Thureophoroi Reforms](/Tarnholm/ris-wiki/wiki/reforms-cilician_thureophoroi_reforms) |
+| Region Information Scroll | Tier 2 Military Industrial Complex · [Second wave of military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms_2) · Cilician area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built |
 
 </details>
 

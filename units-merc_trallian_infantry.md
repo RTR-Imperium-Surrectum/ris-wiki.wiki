@@ -81,7 +81,7 @@ offered by **4 pools** covering **28 regions**, at **5,813–6,470 dn** to hire 
 
 At least one of those pools sells to **any faction** that has an army in range — no faction restriction.
 
-Some pools additionally restrict it to [Pergamon](/Tarnholm/ris-wiki/wiki/factions-pergamon) · [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) · [Ptolemaic Rebels](/Tarnholm/ris-wiki/wiki/factions-non-playable) _(not playable)_.
+Some pools additionally restrict it to [Pergamon](/Tarnholm/ris-wiki/wiki/factions-pergamon) · [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) · [Ptolemaic Rebels](/Tarnholm/ris-wiki/wiki/factions-non-playable).
 
 <details>
 <summary>The 28 regions where this unit appears in a mercenary pool</summary>
@@ -104,8 +104,8 @@ A core roster unit for one faction, which can raise it anywhere it holds the rig
 
 | Building | Also requires |
 |---|---|
-| Direct Rule | Tier 3 Military Industrial Complex · Antigonid reforms 1 · Tier 2 Colony |
-| Homeland | Tier 2 Military Industrial Complex · Antigonid reforms 1 |
+| Direct Rule | Tier 3 Military Industrial Complex · [Macedonian Mercenary & Guard Reforms](/Tarnholm/ris-wiki/wiki/reforms-antigonid_reforms_1) · Tier 2 Colony |
+| Homeland | Tier 2 Military Industrial Complex · [Macedonian Mercenary & Guard Reforms](/Tarnholm/ris-wiki/wiki/reforms-antigonid_reforms_1) |
 
 </details>
 

@@ -42,7 +42,7 @@ The settlement of the region of **[Arktonnesos](/Tarnholm/ris-wiki/wiki/regions-
 
 **1 more unit is raised here once something changes** — greyed out below, grouped by what each is waiting on.
 
-**Waiting on the Kyzikan Aspidophoroi Reforms** — 1 unit
+**Waiting on the [Kyzikan Aspidophoroi Reforms](/Tarnholm/ris-wiki/wiki/reforms-kyzikan_aspidophoroi_reforms)** — 1 unit
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|

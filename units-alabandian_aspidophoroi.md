@@ -88,9 +88,9 @@ Any faction holding one of the provinces below can field it.
 
 | Building | Also requires |
 |---|---|
-| Direct Rule | Tier 2 Military Industrial Complex · Tier 2 Colony · Aspidophoroi two reforms |
-| Homeland | Garrison Building or Tier 1 Military Industrial Complex · Aspidophoroi two reforms |
-| Region Information Scroll | Tier 2 Military Industrial Complex · Alabandian area of recruitment · Aspidophoroi two reforms · Any Government · not Direct Rule · not Tier 1 Colony |
+| Direct Rule | Tier 2 Military Industrial Complex · Tier 2 Colony · [Greek Reforms: Aspidophoroi](/Tarnholm/ris-wiki/wiki/reforms-aspidophoroi_two_reforms) |
+| Homeland | Garrison Building or Tier 1 Military Industrial Complex · [Greek Reforms: Aspidophoroi](/Tarnholm/ris-wiki/wiki/reforms-aspidophoroi_two_reforms) |
+| Region Information Scroll | Tier 2 Military Industrial Complex · Alabandian area of recruitment · [Greek Reforms: Aspidophoroi](/Tarnholm/ris-wiki/wiki/reforms-aspidophoroi_two_reforms) · Any Government · not Direct Rule · not Tier 1 Colony |
 
 </details>
 

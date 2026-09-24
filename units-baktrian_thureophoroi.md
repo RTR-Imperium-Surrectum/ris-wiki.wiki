@@ -87,10 +87,10 @@ Any faction holding one of the provinces below can field it.
 
 | Building | Also requires |
 |---|---|
-| Region Information Scroll | Garrison Building or Tier 1 Military Industrial Complex · Greco bactrian area of recruitment · Any Government \| Tier 2 Colony not built · Bactria reforms |
-| Indirect Rule | Garrison Building or Tier 1 Military Industrial Complex · Tier 1 Colony · Bactria reforms |
-| Direct Rule | Garrison Building or Tier 1 Military Industrial Complex · Tier 1 Colony · Bactria reforms |
-| Homeland | Garrison Building or Tier 1 Military Industrial Complex · Bactria reforms |
+| Region Information Scroll | Garrison Building or Tier 1 Military Industrial Complex · Greco bactrian area of recruitment · Any Government \| Tier 2 Colony not built · [Baktrian Reforms](/Tarnholm/ris-wiki/wiki/reforms-bactria_reforms) |
+| Indirect Rule | Garrison Building or Tier 1 Military Industrial Complex · Tier 1 Colony · [Baktrian Reforms](/Tarnholm/ris-wiki/wiki/reforms-bactria_reforms) |
+| Direct Rule | Garrison Building or Tier 1 Military Industrial Complex · Tier 1 Colony · [Baktrian Reforms](/Tarnholm/ris-wiki/wiki/reforms-bactria_reforms) |
+| Homeland | Garrison Building or Tier 1 Military Industrial Complex · [Baktrian Reforms](/Tarnholm/ris-wiki/wiki/reforms-bactria_reforms) |
 
 </details>
 

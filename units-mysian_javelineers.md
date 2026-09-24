@@ -88,9 +88,9 @@ Any faction holding one of the provinces below can field it.
 | Building | Also requires |
 |---|---|
 | Region Information Scroll | Garrison Building or Tier 1 Military Industrial Complex · Mysian area of recruitment · Any Government \| Tier 2 Colony not built |
-| Indirect Rule | Garrison Building or Tier 1 Military Industrial Complex · Pergamon reforms 1 · Tier 1 Colony |
-| Direct Rule | Garrison Building or Tier 1 Military Industrial Complex · Pergamon reforms 1 · Tier 1 Colony |
-| Homeland | Garrison Building or Tier 1 Military Industrial Complex · Pergamon reforms 1 |
+| Indirect Rule | Garrison Building or Tier 1 Military Industrial Complex · [Integration of the Mysians](/Tarnholm/ris-wiki/wiki/reforms-pergamon_reforms_1) · Tier 1 Colony |
+| Direct Rule | Garrison Building or Tier 1 Military Industrial Complex · [Integration of the Mysians](/Tarnholm/ris-wiki/wiki/reforms-pergamon_reforms_1) · Tier 1 Colony |
+| Homeland | Garrison Building or Tier 1 Military Industrial Complex · [Integration of the Mysians](/Tarnholm/ris-wiki/wiki/reforms-pergamon_reforms_1) |
 
 </details>
 

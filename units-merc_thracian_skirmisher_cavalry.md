@@ -82,7 +82,7 @@ offered by **5 pools** covering **52 regions**, at **3,636–4,063 dn** to hire 
 
 At least one of those pools sells to **any faction** that has an army in range — no faction restriction.
 
-Some pools additionally restrict it to [Aetolian League](/Tarnholm/ris-wiki/wiki/factions-aetolia) · [Pontus](/Tarnholm/ris-wiki/wiki/factions-pontus) · [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) · [Ptolemaic Rebels](/Tarnholm/ris-wiki/wiki/factions-non-playable) _(not playable)_.
+Some pools additionally restrict it to [Aetolian League](/Tarnholm/ris-wiki/wiki/factions-aetolia) · [Pontus](/Tarnholm/ris-wiki/wiki/factions-pontus) · [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) · [Ptolemaic Rebels](/Tarnholm/ris-wiki/wiki/factions-non-playable).
 
 <details>
 <summary>The 52 regions where this unit appears in a mercenary pool</summary>

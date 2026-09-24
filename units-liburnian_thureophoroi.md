@@ -87,10 +87,10 @@ Any faction holding one of the provinces below can field it.
 
 | Building | Also requires |
 |---|---|
-| Region Information Scroll | Tier 3 Military Industrial Complex · Reforms 2 · Liburnian area of recruitment · Any Government \| Tier 2 Colony not built |
-| Direct Rule | Tier 2 Military Industrial Complex · Liburnian reform · Tier 2 Colony |
-| Homeland | Tier 2 Military Industrial Complex · Liburnian reform |
-| Region Information Scroll | Tier 2 Military Industrial Complex · Reforms 2 · Liburnian area of recruitment · Dependency only \| Tier 1 Colony not built |
+| Region Information Scroll | Tier 3 Military Industrial Complex · [Second wave of military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms_2) · Liburnian area of recruitment · Any Government \| Tier 2 Colony not built |
+| Direct Rule | Tier 2 Military Industrial Complex · [Illyrian Thureophoroi Reform](/Tarnholm/ris-wiki/wiki/reforms-liburnian_reform) · Tier 2 Colony |
+| Homeland | Tier 2 Military Industrial Complex · [Illyrian Thureophoroi Reform](/Tarnholm/ris-wiki/wiki/reforms-liburnian_reform) |
+| Region Information Scroll | Tier 2 Military Industrial Complex · [Second wave of military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms_2) · Liburnian area of recruitment · Dependency only \| Tier 1 Colony not built |
 
 </details>
 

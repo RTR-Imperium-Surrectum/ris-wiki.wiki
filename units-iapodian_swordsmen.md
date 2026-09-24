@@ -87,11 +87,11 @@ Any faction holding one of the provinces below can field it.
 
 | Building | Also requires |
 |---|---|
-| Region Information Scroll | Tier 2 Military Industrial Complex · Reforms · Iapodian area of recruitment · Any Government \| Tier 2 Colony not built |
-| Indirect Rule | Tier 2 Military Industrial Complex · Iapodian reform · Tier 1 Colony |
-| Direct Rule | Tier 2 Military Industrial Complex · Iapodian reform · Tier 1 Colony |
-| Homeland | Tier 2 Military Industrial Complex · Iapodian reform |
-| Region Information Scroll | Tier 2 Military Industrial Complex · Reforms · Iapodian area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built |
+| Region Information Scroll | Tier 2 Military Industrial Complex · [Military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms) · Iapodian area of recruitment · Any Government \| Tier 2 Colony not built |
+| Indirect Rule | Tier 2 Military Industrial Complex · [Iapodian Swordsmen Reform](/Tarnholm/ris-wiki/wiki/reforms-iapodian_reform) · Tier 1 Colony |
+| Direct Rule | Tier 2 Military Industrial Complex · [Iapodian Swordsmen Reform](/Tarnholm/ris-wiki/wiki/reforms-iapodian_reform) · Tier 1 Colony |
+| Homeland | Tier 2 Military Industrial Complex · [Iapodian Swordsmen Reform](/Tarnholm/ris-wiki/wiki/reforms-iapodian_reform) |
+| Region Information Scroll | Tier 2 Military Industrial Complex · [Military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms) · Iapodian area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built |
 
 </details>
 

@@ -88,10 +88,10 @@ Any faction holding one of the provinces below can field it.
 
 | Building | Also requires |
 |---|---|
-| Region Information Scroll | Garrison Building or Tier 1 Military Industrial Complex · Reforms · Southern illyrian area of recruitment · Northern illyrian area of recruitment · not Daesitiate area of recruitment · not Pannonian area of recruitment · Any Government \| Tier 2 Colony not built |
-| Indirect Rule | Garrison Building or Tier 1 Military Industrial Complex · Illyrian thureophoroi cav reform · Tier 1 Colony |
-| Direct Rule | Garrison Building or Tier 1 Military Industrial Complex · Illyrian thureophoroi cav reform · Tier 1 Colony |
-| Homeland | Garrison Building or Tier 1 Military Industrial Complex · Illyrian thureophoroi cav reform |
+| Region Information Scroll | Garrison Building or Tier 1 Military Industrial Complex · [Military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms) · Southern illyrian area of recruitment · Northern illyrian area of recruitment · not Daesitiate area of recruitment · not Pannonian area of recruitment · Any Government \| Tier 2 Colony not built |
+| Indirect Rule | Garrison Building or Tier 1 Military Industrial Complex · [Illyrian Thureophoroi Cavalry Reform](/Tarnholm/ris-wiki/wiki/reforms-illyrian_thureophoroi_cav_reform) · Tier 1 Colony |
+| Direct Rule | Garrison Building or Tier 1 Military Industrial Complex · [Illyrian Thureophoroi Cavalry Reform](/Tarnholm/ris-wiki/wiki/reforms-illyrian_thureophoroi_cav_reform) · Tier 1 Colony |
+| Homeland | Garrison Building or Tier 1 Military Industrial Complex · [Illyrian Thureophoroi Cavalry Reform](/Tarnholm/ris-wiki/wiki/reforms-illyrian_thureophoroi_cav_reform) |
 
 </details>
 

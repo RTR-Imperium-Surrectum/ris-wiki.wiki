@@ -40,7 +40,7 @@ The settlement of the region of **[Liburnia](/Tarnholm/ris-wiki/wiki/regions-Lib
 
 **1 more unit is raised here once something changes** — greyed out below, grouped by what each is waiting on.
 
-**Waiting on the Illyrian Thureophoroi Reform** — 1 unit
+**Waiting on the [Illyrian Thureophoroi Reform](/Tarnholm/ris-wiki/wiki/reforms-liburnian_reform)** — 1 unit
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|

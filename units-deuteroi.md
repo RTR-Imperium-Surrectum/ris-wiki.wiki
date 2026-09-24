@@ -84,7 +84,7 @@ A further 8 factions can raise it in the provinces below.
 
 | Building | Also requires |
 |---|---|
-| Region Information Scroll | Garrison Building or Tier 1 Military Industrial Complex · Reforms · Deuteroi area of recruitment · Any Government \| Tier 2 Colony not built |
+| Region Information Scroll | Garrison Building or Tier 1 Military Industrial Complex · [Military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms) · Deuteroi area of recruitment · Any Government \| Tier 2 Colony not built |
 | Indirect Rule | Garrison Building or Tier 1 Military Industrial Complex · Tier 1 Colony |
 | Direct Rule | Garrison Building or Tier 1 Military Industrial Complex · Tier 1 Colony |
 | Homeland | Garrison Building or Tier 1 Military Industrial Complex |

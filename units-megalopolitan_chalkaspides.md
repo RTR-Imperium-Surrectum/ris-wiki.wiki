@@ -85,11 +85,11 @@ A further 1 faction can raise it in the provinces below.
 | Building | Also requires |
 |---|---|
 | Indirect Rule | Tier 2 Military Industrial Complex · Tier 1 Colony |
-| Indirect Rule | Tier 2 Military Industrial Complex · Achaea reforms 1 · Megalopolitan area of recruitment · Tier 1 Colony |
+| Indirect Rule | Tier 2 Military Industrial Complex · [The Decree of Aratos](/Tarnholm/ris-wiki/wiki/reforms-achaea_reforms_1) · Megalopolitan area of recruitment · Tier 1 Colony |
 | Direct Rule | Tier 2 Military Industrial Complex · Tier 1 Colony |
-| Direct Rule | Tier 2 Military Industrial Complex · Achaea reforms 1 · Megalopolitan area of recruitment · Tier 1 Colony |
+| Direct Rule | Tier 2 Military Industrial Complex · [The Decree of Aratos](/Tarnholm/ris-wiki/wiki/reforms-achaea_reforms_1) · Megalopolitan area of recruitment · Tier 1 Colony |
 | Homeland | Tier 2 Military Industrial Complex |
-| Homeland | Tier 2 Military Industrial Complex · Achaea reforms 1 · Megalopolitan area of recruitment |
+| Homeland | Tier 2 Military Industrial Complex · [The Decree of Aratos](/Tarnholm/ris-wiki/wiki/reforms-achaea_reforms_1) · Megalopolitan area of recruitment |
 
 </details>
 

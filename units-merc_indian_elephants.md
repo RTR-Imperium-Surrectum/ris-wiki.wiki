@@ -85,7 +85,7 @@ offered by **3 pools** covering **3 regions**, at **7,890 dn** to hire and **4 e
 
 Every pool offering it is restricted. Only these factions can hire it:
 
-[Bactria](/Tarnholm/ris-wiki/wiki/factions-bactria) · [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) · [Seleucid Rebels `seleucid_rebels`](/Tarnholm/ris-wiki/wiki/factions-non-playable) _(not playable)_ · [Seleucid Rebels `seleucid_rebels2`](/Tarnholm/ris-wiki/wiki/factions-non-playable) _(not playable)_
+[Bactria](/Tarnholm/ris-wiki/wiki/factions-bactria) · [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) · [Seleucid Rebels `seleucid_rebels`](/Tarnholm/ris-wiki/wiki/factions-non-playable) · [Seleucid Rebels `seleucid_rebels2`](/Tarnholm/ris-wiki/wiki/factions-non-playable)
 
 <details>
 <summary>The 3 regions where this unit appears in a mercenary pool</summary>
@@ -101,7 +101,7 @@ Every pool offering it is restricted. Only these factions can hire it:
 
 A core roster unit for 5 factions, each able to raise it anywhere they hold the right building:
 
-[Bactria](/Tarnholm/ris-wiki/wiki/factions-bactria) · [Epirus](/Tarnholm/ris-wiki/wiki/factions-epirus) · [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) · [Seleucid Rebels `seleucid_rebels`](/Tarnholm/ris-wiki/wiki/factions-non-playable) _(not playable)_ · [Seleucid Rebels `seleucid_rebels2`](/Tarnholm/ris-wiki/wiki/factions-non-playable) _(not playable)_
+[Bactria](/Tarnholm/ris-wiki/wiki/factions-bactria) · [Epirus](/Tarnholm/ris-wiki/wiki/factions-epirus) · [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) · [Seleucid Rebels `seleucid_rebels`](/Tarnholm/ris-wiki/wiki/factions-non-playable) · [Seleucid Rebels `seleucid_rebels2`](/Tarnholm/ris-wiki/wiki/factions-non-playable)
 
 <details>
 <summary>Exactly what a settlement must have, route by route (2)</summary>

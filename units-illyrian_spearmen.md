@@ -87,10 +87,10 @@ Any faction holding one of the provinces below can field it.
 
 | Building | Also requires |
 |---|---|
-| Region Information Scroll | Tier 3 Military Industrial Complex · Reforms 2 · Southern illyrian area of recruitment · not Dardanian area of recruitment · Any Government \| Tier 2 Colony not built |
-| Direct Rule | Tier 3 Military Industrial Complex · Illyrian epilektoi reforms · Tier 2 Colony |
-| Homeland | Tier 2 Military Industrial Complex · Illyrian epilektoi reforms |
-| Region Information Scroll | Tier 2 Military Industrial Complex · Reforms 2 · Southern illyrian area of recruitment · not Dardanian area of recruitment · Dependency only \| Tier 1 Colony not built |
+| Region Information Scroll | Tier 3 Military Industrial Complex · [Second wave of military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms_2) · Southern illyrian area of recruitment · not Dardanian area of recruitment · Any Government \| Tier 2 Colony not built |
+| Direct Rule | Tier 3 Military Industrial Complex · [Illyrian Epilektoi Reform](/Tarnholm/ris-wiki/wiki/reforms-illyrian_epilektoi_reforms) · Tier 2 Colony |
+| Homeland | Tier 2 Military Industrial Complex · [Illyrian Epilektoi Reform](/Tarnholm/ris-wiki/wiki/reforms-illyrian_epilektoi_reforms) |
+| Region Information Scroll | Tier 2 Military Industrial Complex · [Second wave of military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms_2) · Southern illyrian area of recruitment · not Dardanian area of recruitment · Dependency only \| Tier 1 Colony not built |
 
 </details>
 

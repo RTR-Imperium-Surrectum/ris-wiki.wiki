@@ -83,7 +83,7 @@ Any faction holding one of the provinces below can field it.
 
 | Building | Also requires |
 |---|---|
-| Region Information Scroll | Tier 2 Military Industrial Complex · Latin area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built · Polybian reforms · not Marian reforms |
+| Region Information Scroll | Tier 2 Military Industrial Complex · Latin area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built · [Polybian Reform](/Tarnholm/ris-wiki/wiki/reforms-polybian_reforms) · not [A New Man: Gaius Marius](/Tarnholm/ris-wiki/wiki/reforms-marian_reforms) |
 
 </details>
 

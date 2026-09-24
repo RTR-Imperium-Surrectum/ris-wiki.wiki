@@ -43,13 +43,13 @@ The settlement of the region of **[Rhodos](/Tarnholm/ris-wiki/wiki/regions-Rhodo
 
 **2 more units are raised here once something changes** — greyed out below, grouped by what each is waiting on.
 
-**Waiting on the Adoption of the Thureos** — 1 unit
+**Waiting on the [Adoption of the Thureos](/Tarnholm/ris-wiki/wiki/reforms-rhodes_reforms_1)** — 1 unit
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|
 | <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/thureophoroi.png" alt="" width="41" height="56"> | [**Thureophoroi**](/Tarnholm/ris-wiki/wiki/units-thureophoroi) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,740 | 637 |
 
-**Waiting on the The Cavalry Decree** — 1 unit
+**Waiting on the [The Cavalry Decree](/Tarnholm/ris-wiki/wiki/reforms-rhodes_reforms_2)** — 1 unit
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|

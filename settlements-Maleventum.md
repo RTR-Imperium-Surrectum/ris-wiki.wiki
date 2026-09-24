@@ -38,7 +38,7 @@ The settlement of the region of **[Samnium](/Tarnholm/ris-wiki/wiki/regions-Samn
 
 **2 more units are raised here once something changes** — greyed out below, grouped by what each is waiting on.
 
-**Waiting on the The Late Republican Reforms** — 2 units
+**Waiting on the [The Late Republican Reforms](/Tarnholm/ris-wiki/wiki/reforms-late_republican_reforms)** — 2 units
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|

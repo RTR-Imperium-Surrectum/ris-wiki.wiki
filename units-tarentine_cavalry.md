@@ -90,9 +90,9 @@ Any faction holding one of the provinces below can field it.
 
 | Building | Also requires |
 |---|---|
-| Indirect Rule | Garrison Building or Tier 1 Military Industrial Complex · Athens reforms 2 · Tier 1 Colony |
-| Direct Rule | Garrison Building or Tier 1 Military Industrial Complex · Athens reforms 2 · Tier 1 Colony |
-| Homeland | Garrison Building or Tier 1 Military Industrial Complex · Athens reforms 2 |
+| Indirect Rule | Garrison Building or Tier 1 Military Industrial Complex · [Athenian Military Reforms](/Tarnholm/ris-wiki/wiki/reforms-athens_reforms_2) · Tier 1 Colony |
+| Direct Rule | Garrison Building or Tier 1 Military Industrial Complex · [Athenian Military Reforms](/Tarnholm/ris-wiki/wiki/reforms-athens_reforms_2) · Tier 1 Colony |
+| Homeland | Garrison Building or Tier 1 Military Industrial Complex · [Athenian Military Reforms](/Tarnholm/ris-wiki/wiki/reforms-athens_reforms_2) |
 | Region Information Scroll | Garrison Building or Tier 1 Military Industrial Complex · Tarentine area of recruitment · Any Government \| Tier 2 Colony not built |
 | Indirect Rule | Garrison Building or Tier 1 Military Industrial Complex · Tier 1 Colony |
 | Direct Rule | Garrison Building or Tier 1 Military Industrial Complex · Tier 1 Colony |

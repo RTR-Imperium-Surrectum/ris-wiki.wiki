@@ -55,7 +55,7 @@ The settlement of the region of **[Emathia](/Tarnholm/ris-wiki/wiki/regions-Emat
 
 **3 more units are raised here once something changes** — greyed out below, grouped by what each is waiting on.
 
-**Waiting on the Macedonian Mercenary & Guard Reforms** — 3 units
+**Waiting on the [Macedonian Mercenary & Guard Reforms](/Tarnholm/ris-wiki/wiki/reforms-antigonid_reforms_1)** — 3 units
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|

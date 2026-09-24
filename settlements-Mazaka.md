@@ -41,7 +41,7 @@ The settlement of the region of **[Kappadokia](/Tarnholm/ris-wiki/wiki/regions-K
 
 **4 more units are raised here once something changes** — greyed out below, grouped by what each is waiting on.
 
-**Waiting on the Cappadocian Cataphract Reforms** — 4 units
+**Waiting on the [Cappadocian Cataphract Reforms](/Tarnholm/ris-wiki/wiki/reforms-cappadocia_reforms_3)** — 4 units
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|

@@ -52,7 +52,7 @@ The settlement of the region of **[Ambrakikos Kolpos](/Tarnholm/ris-wiki/wiki/re
 
 **2 more units are raised here once something changes** — greyed out below, grouped by what each is waiting on.
 
-**Waiting on the Epirote Reforms** — 2 units
+**Waiting on the [Epirote Reforms](/Tarnholm/ris-wiki/wiki/reforms-epirus_reforms)** — 2 units
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|

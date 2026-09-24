@@ -85,9 +85,9 @@ A core roster unit for one faction, which can raise it anywhere it holds the rig
 
 | Building | Also requires |
 |---|---|
-| Indirect Rule | Tier 2 Military Industrial Complex · Antigonid reforms 2 · Tier 1 Colony |
-| Direct Rule | Tier 2 Military Industrial Complex · Antigonid reforms 2 · Tier 1 Colony |
-| Homeland | Tier 2 Military Industrial Complex · Antigonid reforms 2 |
+| Indirect Rule | Tier 2 Military Industrial Complex · [Macedonian Military Reforms](/Tarnholm/ris-wiki/wiki/reforms-antigonid_reforms_2) · Tier 1 Colony |
+| Direct Rule | Tier 2 Military Industrial Complex · [Macedonian Military Reforms](/Tarnholm/ris-wiki/wiki/reforms-antigonid_reforms_2) · Tier 1 Colony |
+| Homeland | Tier 2 Military Industrial Complex · [Macedonian Military Reforms](/Tarnholm/ris-wiki/wiki/reforms-antigonid_reforms_2) |
 
 </details>
 

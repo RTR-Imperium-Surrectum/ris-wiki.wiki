@@ -86,9 +86,9 @@ A core roster unit for one faction, which can raise it anywhere it holds the rig
 
 | Building | Also requires |
 |---|---|
-| Indirect Rule | Tier 2 Military Industrial Complex · Pontus reforms 2 · Tier 1 Colony · Requires horses resource, if not available locally you can build Fine Horse Exports to supply it |
-| Direct Rule | Tier 2 Military Industrial Complex · Pontus reforms 2 · Tier 1 Colony · Requires horses resource, if not available locally you can build Fine Horse Exports to supply it |
-| Homeland | Tier 2 Military Industrial Complex · Pontus reforms 2 |
+| Indirect Rule | Tier 2 Military Industrial Complex · [Pontic Hellenistic Reforms](/Tarnholm/ris-wiki/wiki/reforms-pontus_reforms_2) · Tier 1 Colony · Requires horses resource, if not available locally you can build Fine Horse Exports to supply it |
+| Direct Rule | Tier 2 Military Industrial Complex · [Pontic Hellenistic Reforms](/Tarnholm/ris-wiki/wiki/reforms-pontus_reforms_2) · Tier 1 Colony · Requires horses resource, if not available locally you can build Fine Horse Exports to supply it |
+| Homeland | Tier 2 Military Industrial Complex · [Pontic Hellenistic Reforms](/Tarnholm/ris-wiki/wiki/reforms-pontus_reforms_2) |
 
 </details>
 

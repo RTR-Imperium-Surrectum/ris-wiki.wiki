@@ -85,9 +85,9 @@ A core roster unit for one faction, which can raise it anywhere it holds the rig
 
 | Building | Also requires |
 |---|---|
-| Indirect Rule | Tier 2 Military Industrial Complex · Aetolia reforms 1 · Tier 1 Colony · Requires horses resource, if not available locally you can build Fine Horse Exports to supply it |
-| Direct Rule | Tier 2 Military Industrial Complex · Aetolia reforms 1 · Tier 1 Colony · Requires horses resource, if not available locally you can build Fine Horse Exports to supply it |
-| Homeland | Tier 2 Military Industrial Complex · Aetolia reforms 1 |
+| Indirect Rule | Tier 2 Military Industrial Complex · [Aitolian Military Reforms](/Tarnholm/ris-wiki/wiki/reforms-aetolia_reforms_1) · Tier 1 Colony · Requires horses resource, if not available locally you can build Fine Horse Exports to supply it |
+| Direct Rule | Tier 2 Military Industrial Complex · [Aitolian Military Reforms](/Tarnholm/ris-wiki/wiki/reforms-aetolia_reforms_1) · Tier 1 Colony · Requires horses resource, if not available locally you can build Fine Horse Exports to supply it |
+| Homeland | Tier 2 Military Industrial Complex · [Aitolian Military Reforms](/Tarnholm/ris-wiki/wiki/reforms-aetolia_reforms_1) |
 
 </details>
 

@@ -87,11 +87,11 @@ Any faction holding one of the provinces below can field it.
 
 | Building | Also requires |
 |---|---|
-| Region Information Scroll | Tier 2 Military Industrial Complex · Reforms · Achaian area of recruitment · Any Government \| Tier 2 Colony not built |
-| Indirect Rule | Tier 2 Military Industrial Complex · Achaea reforms 1 · Tier 1 Colony |
-| Direct Rule | Tier 2 Military Industrial Complex · Achaea reforms 1 · Tier 1 Colony |
-| Homeland | Tier 2 Military Industrial Complex · Achaea reforms 1 |
-| Region Information Scroll | Tier 2 Military Industrial Complex · Reforms · Achaian area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built |
+| Region Information Scroll | Tier 2 Military Industrial Complex · [Military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms) · Achaian area of recruitment · Any Government \| Tier 2 Colony not built |
+| Indirect Rule | Tier 2 Military Industrial Complex · [The Decree of Aratos](/Tarnholm/ris-wiki/wiki/reforms-achaea_reforms_1) · Tier 1 Colony |
+| Direct Rule | Tier 2 Military Industrial Complex · [The Decree of Aratos](/Tarnholm/ris-wiki/wiki/reforms-achaea_reforms_1) · Tier 1 Colony |
+| Homeland | Tier 2 Military Industrial Complex · [The Decree of Aratos](/Tarnholm/ris-wiki/wiki/reforms-achaea_reforms_1) |
+| Region Information Scroll | Tier 2 Military Industrial Complex · [Military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms) · Achaian area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built |
 
 </details>
 

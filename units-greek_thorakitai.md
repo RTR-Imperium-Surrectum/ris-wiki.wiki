@@ -87,11 +87,11 @@ Any faction holding one of the provinces below can field it.
 
 | Building | Also requires |
 |---|---|
-| Region Information Scroll | Tier 2 Military Industrial Complex · Reforms · Greek area of recruitment · not Achaian area of recruitment · not Aitolian area of recruitment · not Massaliote area of recruitment · not Syracusan area of recruitment · Any Government \| Tier 2 Colony not built |
-| Indirect Rule | Tier 2 Military Industrial Complex · Thorakitai reforms · Tier 1 Colony |
-| Direct Rule | Tier 2 Military Industrial Complex · Thorakitai reforms · Tier 1 Colony |
-| Homeland | Tier 2 Military Industrial Complex · Thorakitai reforms |
-| Region Information Scroll | Tier 2 Military Industrial Complex · Reforms · Greek area of recruitment · not Achaian area of recruitment · not Aitolian area of recruitment · not Massaliote area of recruitment · not Syracusan area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built |
+| Region Information Scroll | Tier 2 Military Industrial Complex · [Military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms) · Greek area of recruitment · not Achaian area of recruitment · not Aitolian area of recruitment · not Massaliote area of recruitment · not Syracusan area of recruitment · Any Government \| Tier 2 Colony not built |
+| Indirect Rule | Tier 2 Military Industrial Complex · [Greek Reforms: Thorakitai](/Tarnholm/ris-wiki/wiki/reforms-thorakitai_reforms) · Tier 1 Colony |
+| Direct Rule | Tier 2 Military Industrial Complex · [Greek Reforms: Thorakitai](/Tarnholm/ris-wiki/wiki/reforms-thorakitai_reforms) · Tier 1 Colony |
+| Homeland | Tier 2 Military Industrial Complex · [Greek Reforms: Thorakitai](/Tarnholm/ris-wiki/wiki/reforms-thorakitai_reforms) |
+| Region Information Scroll | Tier 2 Military Industrial Complex · [Military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms) · Greek area of recruitment · not Achaian area of recruitment · not Aitolian area of recruitment · not Massaliote area of recruitment · not Syracusan area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built |
 
 </details>
 

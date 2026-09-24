@@ -75,15 +75,15 @@
 
 A core roster unit for 2 factions, each able to raise it anywhere they hold the right building:
 
-[Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) · [Ptolemaic Rebels](/Tarnholm/ris-wiki/wiki/factions-non-playable) _(not playable)_
+[Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) · [Ptolemaic Rebels](/Tarnholm/ris-wiki/wiki/factions-non-playable)
 
 <details>
 <summary>Exactly what a settlement must have, route by route (2)</summary>
 
 | Building | Also requires |
 |---|---|
-| Direct Rule | Tier 3 Military Industrial Complex · Ptolemaic reforms 3 · Tier 2 Colony |
-| Homeland | Tier 2 Military Industrial Complex · Ptolemaic reforms 3 |
+| Direct Rule | Tier 3 Military Industrial Complex · [Ptolemaic Military Reforms](/Tarnholm/ris-wiki/wiki/reforms-ptolemaic_reforms_3) · Tier 2 Colony |
+| Homeland | Tier 2 Military Industrial Complex · [Ptolemaic Military Reforms](/Tarnholm/ris-wiki/wiki/reforms-ptolemaic_reforms_3) |
 
 </details>
 

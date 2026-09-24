@@ -78,18 +78,18 @@
 
 A core roster unit for 4 factions, each able to raise it anywhere they hold the right building:
 
-[Roman Rebels `roman_rebels_1`](/Tarnholm/ris-wiki/wiki/factions-non-playable) _(not playable)_ · [Roman Rebels `roman_rebels_2`](/Tarnholm/ris-wiki/wiki/factions-non-playable) _(not playable)_ · [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii) · [The Roman Senate](/Tarnholm/ris-wiki/wiki/factions-non-playable) _(not playable)_
+[Roman Rebels `roman_rebels_1`](/Tarnholm/ris-wiki/wiki/factions-non-playable) · [Roman Rebels `roman_rebels_2`](/Tarnholm/ris-wiki/wiki/factions-non-playable) · [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii) · [The Roman Senate](/Tarnholm/ris-wiki/wiki/factions-non-playable)
 
 <details>
 <summary>Exactly what a settlement must have, route by route (5)</summary>
 
 | Building | Also requires |
 |---|---|
-| Indirect Rule | Garrison Building or Tier 1 Military Industrial Complex · Marian reforms · Tier 1 Colony |
-| Direct Rule | Garrison Building or Tier 1 Military Industrial Complex · Marian reforms · Tier 1 Colony |
-| Direct Rule | Tier 2 Military Industrial Complex · Tier 1 Colony · Late republican reforms · not Marian reforms |
-| Homeland | Garrison Building or Tier 1 Military Industrial Complex · Marian reforms |
-| Homeland | Garrison Building or Tier 1 Military Industrial Complex · Late republican reforms · not Marian reforms |
+| Indirect Rule | Garrison Building or Tier 1 Military Industrial Complex · [A New Man: Gaius Marius](/Tarnholm/ris-wiki/wiki/reforms-marian_reforms) · Tier 1 Colony |
+| Direct Rule | Garrison Building or Tier 1 Military Industrial Complex · [A New Man: Gaius Marius](/Tarnholm/ris-wiki/wiki/reforms-marian_reforms) · Tier 1 Colony |
+| Direct Rule | Tier 2 Military Industrial Complex · Tier 1 Colony · [The Late Republican Reforms](/Tarnholm/ris-wiki/wiki/reforms-late_republican_reforms) · not [A New Man: Gaius Marius](/Tarnholm/ris-wiki/wiki/reforms-marian_reforms) |
+| Homeland | Garrison Building or Tier 1 Military Industrial Complex · [A New Man: Gaius Marius](/Tarnholm/ris-wiki/wiki/reforms-marian_reforms) |
+| Homeland | Garrison Building or Tier 1 Military Industrial Complex · [The Late Republican Reforms](/Tarnholm/ris-wiki/wiki/reforms-late_republican_reforms) · not [A New Man: Gaius Marius](/Tarnholm/ris-wiki/wiki/reforms-marian_reforms) |
 
 </details>
 

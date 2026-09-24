@@ -81,7 +81,7 @@ offered by **1 pool** covering **1 region**, at **3,520 dn** to hire and **1 exp
 
 Every pool offering it is restricted. Only these factions can hire it:
 
-[Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) · [Ptolemaic Rebels](/Tarnholm/ris-wiki/wiki/factions-non-playable) _(not playable)_
+[Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) · [Ptolemaic Rebels](/Tarnholm/ris-wiki/wiki/factions-non-playable)
 
 <details>
 <summary>The 1 region where this unit appears in a mercenary pool</summary>

@@ -43,7 +43,7 @@ The settlement of the region of **[Kaikia](/Tarnholm/ris-wiki/wiki/regions-Kaiki
 
 **2 more units are raised here once something changes** — greyed out below, grouped by what each is waiting on.
 
-**Waiting on the Integration of the Mysians** — 2 units
+**Waiting on the [Integration of the Mysians](/Tarnholm/ris-wiki/wiki/reforms-pergamon_reforms_1)** — 2 units
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|

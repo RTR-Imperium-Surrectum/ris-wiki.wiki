@@ -83,8 +83,8 @@ A core roster unit for one faction, which can raise it anywhere it holds the rig
 
 | Building | Also requires |
 |---|---|
-| Direct Rule | Tier 3 Military Industrial Complex · Bosporan reforms 2 · Tier 2 Colony · Requires horses resource, if not available locally you can build Fine Horse Exports to supply it |
-| Homeland | Tier 2 Military Industrial Complex · Bosporan reforms 2 |
+| Direct Rule | Tier 3 Military Industrial Complex · [Military Innovations from the Frontiers](/Tarnholm/ris-wiki/wiki/reforms-bosporan_reforms_2) · Tier 2 Colony · Requires horses resource, if not available locally you can build Fine Horse Exports to supply it |
+| Homeland | Tier 2 Military Industrial Complex · [Military Innovations from the Frontiers](/Tarnholm/ris-wiki/wiki/reforms-bosporan_reforms_2) |
 
 </details>
 

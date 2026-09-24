@@ -53,7 +53,7 @@ The settlement of the region of **[Qart-Khadasht](/Tarnholm/ris-wiki/wiki/region
 
 **2 more units are raised here once something changes** — greyed out below, grouped by what each is waiting on.
 
-**Waiting on the Barcid Reforms** — 2 units
+**Waiting on the [Barcid Reforms](/Tarnholm/ris-wiki/wiki/reforms-carthage_reforms_2)** — 2 units
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|

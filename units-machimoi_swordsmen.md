@@ -75,7 +75,7 @@
 
 A core roster unit for 3 factions, each able to raise it anywhere they hold the right building:
 
-[Egyptians](/Tarnholm/ris-wiki/wiki/factions-egypt) · [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) · [Ptolemaic Rebels](/Tarnholm/ris-wiki/wiki/factions-non-playable) _(not playable)_
+[Egyptians](/Tarnholm/ris-wiki/wiki/factions-egypt) · [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) · [Ptolemaic Rebels](/Tarnholm/ris-wiki/wiki/factions-non-playable)
 
 <details>
 <summary>Exactly what a settlement must have, route by route (6)</summary>
@@ -83,11 +83,11 @@ A core roster unit for 3 factions, each able to raise it anywhere they hold the 
 | Building | Also requires |
 |---|---|
 | Indirect Rule | Garrison Building or Tier 1 Military Industrial Complex · Tier 1 Colony |
-| Indirect Rule | Garrison Building or Tier 1 Military Industrial Complex · Ptolemaic reforms 2 · Tier 1 Colony |
+| Indirect Rule | Garrison Building or Tier 1 Military Industrial Complex · [Amnesty & Restructuring of the Machimoi](/Tarnholm/ris-wiki/wiki/reforms-ptolemaic_reforms_2) · Tier 1 Colony |
 | Direct Rule | Garrison Building or Tier 1 Military Industrial Complex · Tier 1 Colony |
-| Direct Rule | Garrison Building or Tier 1 Military Industrial Complex · Ptolemaic reforms 2 · Tier 1 Colony |
+| Direct Rule | Garrison Building or Tier 1 Military Industrial Complex · [Amnesty & Restructuring of the Machimoi](/Tarnholm/ris-wiki/wiki/reforms-ptolemaic_reforms_2) · Tier 1 Colony |
 | Homeland | Garrison Building or Tier 1 Military Industrial Complex |
-| Homeland | Garrison Building or Tier 1 Military Industrial Complex · Ptolemaic reforms 2 |
+| Homeland | Garrison Building or Tier 1 Military Industrial Complex · [Amnesty & Restructuring of the Machimoi](/Tarnholm/ris-wiki/wiki/reforms-ptolemaic_reforms_2) |
 
 </details>
 

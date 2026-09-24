@@ -87,9 +87,9 @@ A core roster unit for one faction, which can raise it anywhere it holds the rig
 
 | Building | Also requires |
 |---|---|
-| Indirect Rule | Trade Port · Pontus reforms 1 · Tier 1 Colony · Garrison Building or Tier 1 Military Industrial Complex |
-| Direct Rule | Trade Port · Garrison Building or Tier 1 Military Industrial Complex · Pontus reforms 1 · Tier 1 Colony |
-| Homeland | Trade Port · Garrison Building or Tier 1 Military Industrial Complex · Pontus reforms 1 |
+| Indirect Rule | Trade Port · [Adoption of the Thureos](/Tarnholm/ris-wiki/wiki/reforms-pontus_reforms_1) · Tier 1 Colony · Garrison Building or Tier 1 Military Industrial Complex |
+| Direct Rule | Trade Port · Garrison Building or Tier 1 Military Industrial Complex · [Adoption of the Thureos](/Tarnholm/ris-wiki/wiki/reforms-pontus_reforms_1) · Tier 1 Colony |
+| Homeland | Trade Port · Garrison Building or Tier 1 Military Industrial Complex · [Adoption of the Thureos](/Tarnholm/ris-wiki/wiki/reforms-pontus_reforms_1) |
 
 </details>
 

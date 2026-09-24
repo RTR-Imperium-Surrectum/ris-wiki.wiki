@@ -85,8 +85,8 @@ A core roster unit for one faction, which can raise it anywhere it holds the rig
 
 | Building | Also requires |
 |---|---|
-| Direct Rule | Tier 3 Military Industrial Complex · Pontus reforms 3 · Tier 2 Colony |
-| Homeland | Tier 2 Military Industrial Complex · Pontus reforms 3 |
+| Direct Rule | Tier 3 Military Industrial Complex · [Mithridatic Romanized Reforms](/Tarnholm/ris-wiki/wiki/reforms-pontus_reforms_3) · Tier 2 Colony |
+| Homeland | Tier 2 Military Industrial Complex · [Mithridatic Romanized Reforms](/Tarnholm/ris-wiki/wiki/reforms-pontus_reforms_3) |
 
 </details>
 

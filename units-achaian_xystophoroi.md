@@ -88,9 +88,9 @@ Any faction holding one of the provinces below can field it.
 | Building | Also requires |
 |---|---|
 | Region Information Scroll | Garrison Building or Tier 1 Military Industrial Complex · Achaian area of recruitment · Any Government \| Tier 2 Colony not built |
-| Indirect Rule | Garrison Building or Tier 1 Military Industrial Complex · not Achaea reforms 2 · Tier 1 Colony |
-| Direct Rule | Garrison Building or Tier 1 Military Industrial Complex · not Achaea reforms 2 · Tier 1 Colony |
-| Homeland | Garrison Building or Tier 1 Military Industrial Complex · not Achaea reforms 2 |
+| Indirect Rule | Garrison Building or Tier 1 Military Industrial Complex · not [The Great Reforms of Philopoimen](/Tarnholm/ris-wiki/wiki/reforms-achaea_reforms_2) · Tier 1 Colony |
+| Direct Rule | Garrison Building or Tier 1 Military Industrial Complex · not [The Great Reforms of Philopoimen](/Tarnholm/ris-wiki/wiki/reforms-achaea_reforms_2) · Tier 1 Colony |
+| Homeland | Garrison Building or Tier 1 Military Industrial Complex · not [The Great Reforms of Philopoimen](/Tarnholm/ris-wiki/wiki/reforms-achaea_reforms_2) |
 
 </details>
 

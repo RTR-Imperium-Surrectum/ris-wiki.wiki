@@ -37,7 +37,7 @@ The settlement of the region of **[Iapodia](/Tarnholm/ris-wiki/wiki/regions-Iapo
 
 **1 more unit is raised here once something changes** — greyed out below, grouped by what each is waiting on.
 
-**Waiting on the Iapodian Swordsmen Reform** — 1 unit
+**Waiting on the [Iapodian Swordsmen Reform](/Tarnholm/ris-wiki/wiki/reforms-iapodian_reform)** — 1 unit
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|

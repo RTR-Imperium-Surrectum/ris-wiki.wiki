@@ -85,8 +85,8 @@ A core roster unit for one faction, which can raise it anywhere it holds the rig
 
 | Building | Also requires |
 |---|---|
-| Direct Rule | Tier 3 Military Industrial Complex · Bithynia reforms · Tier 2 Colony |
-| Homeland | Tier 2 Military Industrial Complex · Bithynia reforms |
+| Direct Rule | Tier 3 Military Industrial Complex · [Bithynian Reforms I](/Tarnholm/ris-wiki/wiki/reforms-bithynia_reforms) · Tier 2 Colony |
+| Homeland | Tier 2 Military Industrial Complex · [Bithynian Reforms I](/Tarnholm/ris-wiki/wiki/reforms-bithynia_reforms) |
 
 </details>
 

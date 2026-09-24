@@ -47,7 +47,7 @@ The settlement of the region of **[Trinakria](/Tarnholm/ris-wiki/wiki/regions-Tr
 
 **1 more unit is raised here once something changes** — greyed out below, grouped by what each is waiting on.
 
-**Waiting on the Syracusan Military Reforms** — 1 unit
+**Waiting on the [Syracusan Military Reforms](/Tarnholm/ris-wiki/wiki/reforms-syracuse_reforms_2)** — 1 unit
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|

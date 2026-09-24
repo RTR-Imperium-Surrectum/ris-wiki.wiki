@@ -88,8 +88,8 @@ A core roster unit for one faction, which can raise it anywhere it holds the rig
 
 | Building | Also requires |
 |---|---|
-| Direct Rule | Tier 3 Military Industrial Complex · not Gortyn reforms · Tier 2 Colony |
-| Homeland | Tier 2 Military Industrial Complex · not Gortyn reforms |
+| Direct Rule | Tier 3 Military Industrial Complex · not [Gortynian Reforms](/Tarnholm/ris-wiki/wiki/reforms-gortyn_reforms) · Tier 2 Colony |
+| Homeland | Tier 2 Military Industrial Complex · not [Gortynian Reforms](/Tarnholm/ris-wiki/wiki/reforms-gortyn_reforms) |
 
 </details>
 

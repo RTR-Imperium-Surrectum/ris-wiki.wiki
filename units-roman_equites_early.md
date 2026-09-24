@@ -79,16 +79,16 @@
 
 A core roster unit for 4 factions, each able to raise it anywhere they hold the right building:
 
-[Roman Rebels `roman_rebels_1`](/Tarnholm/ris-wiki/wiki/factions-non-playable) _(not playable)_ · [Roman Rebels `roman_rebels_2`](/Tarnholm/ris-wiki/wiki/factions-non-playable) _(not playable)_ · [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii) · [The Roman Senate](/Tarnholm/ris-wiki/wiki/factions-non-playable) _(not playable)_
+[Roman Rebels `roman_rebels_1`](/Tarnholm/ris-wiki/wiki/factions-non-playable) · [Roman Rebels `roman_rebels_2`](/Tarnholm/ris-wiki/wiki/factions-non-playable) · [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii) · [The Roman Senate](/Tarnholm/ris-wiki/wiki/factions-non-playable)
 
 <details>
 <summary>Exactly what a settlement must have, route by route (3)</summary>
 
 | Building | Also requires |
 |---|---|
-| Indirect Rule | Garrison Building or Tier 1 Military Industrial Complex · Tier 1 Colony · not Marian reforms · not Polybian reforms |
-| Direct Rule | Garrison Building or Tier 1 Military Industrial Complex · Tier 1 Colony · not Marian reforms · not Polybian reforms |
-| Homeland | Garrison Building or Tier 1 Military Industrial Complex · not Marian reforms · not Polybian reforms |
+| Indirect Rule | Garrison Building or Tier 1 Military Industrial Complex · Tier 1 Colony · not [A New Man: Gaius Marius](/Tarnholm/ris-wiki/wiki/reforms-marian_reforms) · not [Polybian Reform](/Tarnholm/ris-wiki/wiki/reforms-polybian_reforms) |
+| Direct Rule | Garrison Building or Tier 1 Military Industrial Complex · Tier 1 Colony · not [A New Man: Gaius Marius](/Tarnholm/ris-wiki/wiki/reforms-marian_reforms) · not [Polybian Reform](/Tarnholm/ris-wiki/wiki/reforms-polybian_reforms) |
+| Homeland | Garrison Building or Tier 1 Military Industrial Complex · not [A New Man: Gaius Marius](/Tarnholm/ris-wiki/wiki/reforms-marian_reforms) · not [Polybian Reform](/Tarnholm/ris-wiki/wiki/reforms-polybian_reforms) |
 
 </details>
 

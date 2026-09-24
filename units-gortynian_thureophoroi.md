@@ -84,10 +84,10 @@ Any faction holding one of the provinces below can field it.
 
 | Building | Also requires |
 |---|---|
-| Region Information Scroll | Garrison Building or Tier 1 Military Industrial Complex · Reforms 2 · Gortynian area of recruitment · Any Government \| Tier 2 Colony not built |
-| Indirect Rule | Garrison Building or Tier 1 Military Industrial Complex · Gortyn reforms · Tier 1 Colony |
-| Direct Rule | Garrison Building or Tier 1 Military Industrial Complex · Gortyn reforms · Tier 1 Colony |
-| Homeland | Garrison Building or Tier 1 Military Industrial Complex · Gortyn reforms |
+| Region Information Scroll | Garrison Building or Tier 1 Military Industrial Complex · [Second wave of military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms_2) · Gortynian area of recruitment · Any Government \| Tier 2 Colony not built |
+| Indirect Rule | Garrison Building or Tier 1 Military Industrial Complex · [Gortynian Reforms](/Tarnholm/ris-wiki/wiki/reforms-gortyn_reforms) · Tier 1 Colony |
+| Direct Rule | Garrison Building or Tier 1 Military Industrial Complex · [Gortynian Reforms](/Tarnholm/ris-wiki/wiki/reforms-gortyn_reforms) · Tier 1 Colony |
+| Homeland | Garrison Building or Tier 1 Military Industrial Complex · [Gortynian Reforms](/Tarnholm/ris-wiki/wiki/reforms-gortyn_reforms) |
 
 </details>
 

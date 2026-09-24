@@ -90,9 +90,9 @@ Any faction holding one of the provinces below can field it.
 |---|---|
 | Region Information Scroll | Tier 3 Military Industrial Complex · Thracian area of recruitment · Any Government \| Tier 2 Colony not built · Requires horses resource, if not available locally you can build Fine Horse Exports to supply it |
 | Direct Rule | Tier 3 Military Industrial Complex · Tier 2 Colony · Requires horses resource, if not available locally you can build Fine Horse Exports to supply it |
-| Direct Rule | Tier 3 Military Industrial Complex · Pentapolis reforms · Tier 2 Colony · Requires horses resource, if not available locally you can build Fine Horse Exports to supply it |
+| Direct Rule | Tier 3 Military Industrial Complex · [Pentapolitan Reforms](/Tarnholm/ris-wiki/wiki/reforms-pentapolis_reforms) · Tier 2 Colony · Requires horses resource, if not available locally you can build Fine Horse Exports to supply it |
 | Homeland | Tier 2 Military Industrial Complex |
-| Homeland | Tier 2 Military Industrial Complex · Pentapolis reforms |
+| Homeland | Tier 2 Military Industrial Complex · [Pentapolitan Reforms](/Tarnholm/ris-wiki/wiki/reforms-pentapolis_reforms) |
 | Region Information Scroll | Tier 2 Military Industrial Complex · Thracian area of recruitment · Dependency only \| Tier 1 Colony not built |
 
 </details>

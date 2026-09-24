@@ -52,7 +52,7 @@ The settlement of the region of **[Attike](/Tarnholm/ris-wiki/wiki/regions-Attik
 
 **2 more units are raised here once something changes** — greyed out below, grouped by what each is waiting on.
 
-**Waiting on the Athenian Military Reforms** — 2 units
+**Waiting on the [Athenian Military Reforms](/Tarnholm/ris-wiki/wiki/reforms-athens_reforms_2)** — 2 units
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|

@@ -40,7 +40,7 @@ The settlement of the region of **[Lemnos](/Tarnholm/ris-wiki/wiki/regions-Lemno
 
 **1 more unit is raised here once something changes** — greyed out below, grouped by what each is waiting on.
 
-**Waiting on the Athenian Military Reforms** — 1 unit
+**Waiting on the [Athenian Military Reforms](/Tarnholm/ris-wiki/wiki/reforms-athens_reforms_2)** — 1 unit
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|

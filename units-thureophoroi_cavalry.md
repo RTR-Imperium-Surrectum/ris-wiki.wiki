@@ -79,7 +79,7 @@
 
 A core roster unit for 37 factions, each able to raise it anywhere they hold the right building:
 
-[Acarnanian League](/Tarnholm/ris-wiki/wiki/factions-acarnania) · [Acragas](/Tarnholm/ris-wiki/wiki/factions-acragas) · [Antigonid Kingdom](/Tarnholm/ris-wiki/wiki/factions-antigonid) · [Argos](/Tarnholm/ris-wiki/wiki/factions-argos) · [Bosporans](/Tarnholm/ris-wiki/wiki/factions-bosporan) · [Byzantium](/Tarnholm/ris-wiki/wiki/factions-byzantium) · [Chersonesus](/Tarnholm/ris-wiki/wiki/factions-chersonesus) · [Chios](/Tarnholm/ris-wiki/wiki/factions-chios) · [Chrysaorian League](/Tarnholm/ris-wiki/wiki/factions-chrysaoria) · [Cius](/Tarnholm/ris-wiki/wiki/factions-cius) · [Cyzicus](/Tarnholm/ris-wiki/wiki/factions-cyzicus) · [Elis](/Tarnholm/ris-wiki/wiki/factions-elis) · [Emporion](/Tarnholm/ris-wiki/wiki/factions-emporion) · [Epirus](/Tarnholm/ris-wiki/wiki/factions-epirus) · [Gortyn](/Tarnholm/ris-wiki/wiki/factions-gortyn) · [Heraclea Pontica](/Tarnholm/ris-wiki/wiki/factions-heraclea_pontica) · [Histria](/Tarnholm/ris-wiki/wiki/factions-histria) · [Issa](/Tarnholm/ris-wiki/wiki/factions-issa) · [Knossos](/Tarnholm/ris-wiki/wiki/factions-knossos) · [Kydonia](/Tarnholm/ris-wiki/wiki/factions-kydonia) · [Lycian League](/Tarnholm/ris-wiki/wiki/factions-lycia) · [Lyttos](/Tarnholm/ris-wiki/wiki/factions-lyttos) · [Massalia](/Tarnholm/ris-wiki/wiki/factions-massalia) · [Megalopolis](/Tarnholm/ris-wiki/wiki/factions-megalopolis) · [Messene](/Tarnholm/ris-wiki/wiki/factions-messene) · [Miletus](/Tarnholm/ris-wiki/wiki/factions-miletus) · [Olbia](/Tarnholm/ris-wiki/wiki/factions-olbia) · [Pontic Pentapolis](/Tarnholm/ris-wiki/wiki/factions-pentapolis) · [Priene](/Tarnholm/ris-wiki/wiki/factions-priene) · [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) · [Seleucid Rebels `seleucid_rebels`](/Tarnholm/ris-wiki/wiki/factions-non-playable) _(not playable)_ · [Seleucid Rebels `seleucid_rebels2`](/Tarnholm/ris-wiki/wiki/factions-non-playable) _(not playable)_ · [Selge](/Tarnholm/ris-wiki/wiki/factions-selge) · [Sinope](/Tarnholm/ris-wiki/wiki/factions-sinope) · [Syracuse](/Tarnholm/ris-wiki/wiki/factions-syracuse) · [Taras](/Tarnholm/ris-wiki/wiki/factions-taras) · [Thessalian League](/Tarnholm/ris-wiki/wiki/factions-thessaly)
+[Acarnanian League](/Tarnholm/ris-wiki/wiki/factions-acarnania) · [Acragas](/Tarnholm/ris-wiki/wiki/factions-acragas) · [Antigonid Kingdom](/Tarnholm/ris-wiki/wiki/factions-antigonid) · [Argos](/Tarnholm/ris-wiki/wiki/factions-argos) · [Bosporans](/Tarnholm/ris-wiki/wiki/factions-bosporan) · [Byzantium](/Tarnholm/ris-wiki/wiki/factions-byzantium) · [Chersonesus](/Tarnholm/ris-wiki/wiki/factions-chersonesus) · [Chios](/Tarnholm/ris-wiki/wiki/factions-chios) · [Chrysaorian League](/Tarnholm/ris-wiki/wiki/factions-chrysaoria) · [Cius](/Tarnholm/ris-wiki/wiki/factions-cius) · [Cyzicus](/Tarnholm/ris-wiki/wiki/factions-cyzicus) · [Elis](/Tarnholm/ris-wiki/wiki/factions-elis) · [Emporion](/Tarnholm/ris-wiki/wiki/factions-emporion) · [Epirus](/Tarnholm/ris-wiki/wiki/factions-epirus) · [Gortyn](/Tarnholm/ris-wiki/wiki/factions-gortyn) · [Heraclea Pontica](/Tarnholm/ris-wiki/wiki/factions-heraclea_pontica) · [Histria](/Tarnholm/ris-wiki/wiki/factions-histria) · [Issa](/Tarnholm/ris-wiki/wiki/factions-issa) · [Knossos](/Tarnholm/ris-wiki/wiki/factions-knossos) · [Kydonia](/Tarnholm/ris-wiki/wiki/factions-kydonia) · [Lycian League](/Tarnholm/ris-wiki/wiki/factions-lycia) · [Lyttos](/Tarnholm/ris-wiki/wiki/factions-lyttos) · [Massalia](/Tarnholm/ris-wiki/wiki/factions-massalia) · [Megalopolis](/Tarnholm/ris-wiki/wiki/factions-megalopolis) · [Messene](/Tarnholm/ris-wiki/wiki/factions-messene) · [Miletus](/Tarnholm/ris-wiki/wiki/factions-miletus) · [Olbia](/Tarnholm/ris-wiki/wiki/factions-olbia) · [Pontic Pentapolis](/Tarnholm/ris-wiki/wiki/factions-pentapolis) · [Priene](/Tarnholm/ris-wiki/wiki/factions-priene) · [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) · [Seleucid Rebels `seleucid_rebels`](/Tarnholm/ris-wiki/wiki/factions-non-playable) · [Seleucid Rebels `seleucid_rebels2`](/Tarnholm/ris-wiki/wiki/factions-non-playable) · [Selge](/Tarnholm/ris-wiki/wiki/factions-selge) · [Sinope](/Tarnholm/ris-wiki/wiki/factions-sinope) · [Syracuse](/Tarnholm/ris-wiki/wiki/factions-syracuse) · [Taras](/Tarnholm/ris-wiki/wiki/factions-taras) · [Thessalian League](/Tarnholm/ris-wiki/wiki/factions-thessaly)
 
 Any faction holding one of the provinces below can field it.
 
@@ -88,34 +88,34 @@ Any faction holding one of the provinces below can field it.
 
 | Building | Also requires |
 |---|---|
-| Region Information Scroll | Garrison Building or Tier 1 Military Industrial Complex · Reforms · Greek area of recruitment · not Tarentine area of recruitment · not Cypriot area of recruitment · Any Government \| Tier 2 Colony not built |
-| Indirect Rule | Garrison Building or Tier 1 Military Industrial Complex · Seleucid reforms 1 · Tier 1 Colony |
-| Indirect Rule | Garrison Building or Tier 1 Military Industrial Complex · Thureophoroi cavalry reforms · Tier 1 Colony |
+| Region Information Scroll | Garrison Building or Tier 1 Military Industrial Complex · [Military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms) · Greek area of recruitment · not Tarentine area of recruitment · not Cypriot area of recruitment · Any Government \| Tier 2 Colony not built |
+| Indirect Rule | Garrison Building or Tier 1 Military Industrial Complex · [Adoption of the Thorakitai](/Tarnholm/ris-wiki/wiki/reforms-seleucid_reforms_1) · Tier 1 Colony |
+| Indirect Rule | Garrison Building or Tier 1 Military Industrial Complex · [Greek Reforms: Thureophoroi Cavalry](/Tarnholm/ris-wiki/wiki/reforms-thureophoroi_cavalry_reforms) · Tier 1 Colony |
 | Indirect Rule | Garrison Building or Tier 1 Military Industrial Complex · Tier 1 Colony |
-| Indirect Rule | Garrison Building or Tier 1 Military Industrial Complex · Bosporan reforms 1 · Tier 1 Colony |
-| Indirect Rule | Garrison Building or Tier 1 Military Industrial Complex · Thureophoroi cavalry reforms · not Phrygian area of recruitment · Tier 1 Colony |
-| Indirect Rule | Garrison Building or Tier 1 Military Industrial Complex · Massalia reforms 1 · Tier 1 Colony |
+| Indirect Rule | Garrison Building or Tier 1 Military Industrial Complex · [Bosporan Thureos Reform](/Tarnholm/ris-wiki/wiki/reforms-bosporan_reforms_1) · Tier 1 Colony |
+| Indirect Rule | Garrison Building or Tier 1 Military Industrial Complex · [Greek Reforms: Thureophoroi Cavalry](/Tarnholm/ris-wiki/wiki/reforms-thureophoroi_cavalry_reforms) · not Phrygian area of recruitment · Tier 1 Colony |
+| Indirect Rule | Garrison Building or Tier 1 Military Industrial Complex · [Adoption of the Thureos](/Tarnholm/ris-wiki/wiki/reforms-massalia_reforms_1) · Tier 1 Colony |
 | Indirect Rule | Garrison Building or Tier 1 Military Industrial Complex · not Egyptian area of recruitment · Tier 1 Colony |
-| Indirect Rule | Garrison Building or Tier 1 Military Industrial Complex · Syracuse reforms 1 · Tier 1 Colony |
-| Indirect Rule | Garrison Building or Tier 1 Military Industrial Complex · Thureophoroi cavalry reforms · Greek area of recruitment · Tier 1 Colony |
-| Direct Rule | Garrison Building or Tier 1 Military Industrial Complex · Seleucid reforms 1 · Tier 1 Colony |
-| Direct Rule | Garrison Building or Tier 1 Military Industrial Complex · Thureophoroi cavalry reforms · Tier 1 Colony |
+| Indirect Rule | Garrison Building or Tier 1 Military Industrial Complex · [Adoption of the Thureos](/Tarnholm/ris-wiki/wiki/reforms-syracuse_reforms_1) · Tier 1 Colony |
+| Indirect Rule | Garrison Building or Tier 1 Military Industrial Complex · [Greek Reforms: Thureophoroi Cavalry](/Tarnholm/ris-wiki/wiki/reforms-thureophoroi_cavalry_reforms) · Greek area of recruitment · Tier 1 Colony |
+| Direct Rule | Garrison Building or Tier 1 Military Industrial Complex · [Adoption of the Thorakitai](/Tarnholm/ris-wiki/wiki/reforms-seleucid_reforms_1) · Tier 1 Colony |
+| Direct Rule | Garrison Building or Tier 1 Military Industrial Complex · [Greek Reforms: Thureophoroi Cavalry](/Tarnholm/ris-wiki/wiki/reforms-thureophoroi_cavalry_reforms) · Tier 1 Colony |
 | Direct Rule | Garrison Building or Tier 1 Military Industrial Complex · Tier 1 Colony |
-| Direct Rule | Garrison Building or Tier 1 Military Industrial Complex · Bosporan reforms 1 · Tier 1 Colony |
-| Direct Rule | Garrison Building or Tier 1 Military Industrial Complex · Thureophoroi cavalry reforms · not Phrygian area of recruitment · Tier 1 Colony |
-| Direct Rule | Garrison Building or Tier 1 Military Industrial Complex · Massalia reforms 1 · Tier 1 Colony |
+| Direct Rule | Garrison Building or Tier 1 Military Industrial Complex · [Bosporan Thureos Reform](/Tarnholm/ris-wiki/wiki/reforms-bosporan_reforms_1) · Tier 1 Colony |
+| Direct Rule | Garrison Building or Tier 1 Military Industrial Complex · [Greek Reforms: Thureophoroi Cavalry](/Tarnholm/ris-wiki/wiki/reforms-thureophoroi_cavalry_reforms) · not Phrygian area of recruitment · Tier 1 Colony |
+| Direct Rule | Garrison Building or Tier 1 Military Industrial Complex · [Adoption of the Thureos](/Tarnholm/ris-wiki/wiki/reforms-massalia_reforms_1) · Tier 1 Colony |
 | Direct Rule | Garrison Building or Tier 1 Military Industrial Complex · not Egyptian area of recruitment · Tier 1 Colony |
-| Direct Rule | Garrison Building or Tier 1 Military Industrial Complex · Syracuse reforms 1 · Tier 1 Colony |
-| Direct Rule | Garrison Building or Tier 1 Military Industrial Complex · Thureophoroi cavalry reforms · Greek area of recruitment · Tier 1 Colony |
-| Homeland | Garrison Building or Tier 1 Military Industrial Complex · Seleucid reforms 1 |
-| Homeland | Garrison Building or Tier 1 Military Industrial Complex · Thureophoroi cavalry reforms |
+| Direct Rule | Garrison Building or Tier 1 Military Industrial Complex · [Adoption of the Thureos](/Tarnholm/ris-wiki/wiki/reforms-syracuse_reforms_1) · Tier 1 Colony |
+| Direct Rule | Garrison Building or Tier 1 Military Industrial Complex · [Greek Reforms: Thureophoroi Cavalry](/Tarnholm/ris-wiki/wiki/reforms-thureophoroi_cavalry_reforms) · Greek area of recruitment · Tier 1 Colony |
+| Homeland | Garrison Building or Tier 1 Military Industrial Complex · [Adoption of the Thorakitai](/Tarnholm/ris-wiki/wiki/reforms-seleucid_reforms_1) |
+| Homeland | Garrison Building or Tier 1 Military Industrial Complex · [Greek Reforms: Thureophoroi Cavalry](/Tarnholm/ris-wiki/wiki/reforms-thureophoroi_cavalry_reforms) |
 | Homeland | Garrison Building or Tier 1 Military Industrial Complex |
-| Homeland | Garrison Building or Tier 1 Military Industrial Complex · Bosporan reforms 1 |
-| Homeland | Garrison Building or Tier 1 Military Industrial Complex · Thureophoroi cavalry reforms · not Phrygian area of recruitment |
-| Homeland | Garrison Building or Tier 1 Military Industrial Complex · Massalia reforms 1 |
+| Homeland | Garrison Building or Tier 1 Military Industrial Complex · [Bosporan Thureos Reform](/Tarnholm/ris-wiki/wiki/reforms-bosporan_reforms_1) |
+| Homeland | Garrison Building or Tier 1 Military Industrial Complex · [Greek Reforms: Thureophoroi Cavalry](/Tarnholm/ris-wiki/wiki/reforms-thureophoroi_cavalry_reforms) · not Phrygian area of recruitment |
+| Homeland | Garrison Building or Tier 1 Military Industrial Complex · [Adoption of the Thureos](/Tarnholm/ris-wiki/wiki/reforms-massalia_reforms_1) |
 | Homeland | Garrison Building or Tier 1 Military Industrial Complex · not Egyptian area of recruitment |
-| Homeland | Garrison Building or Tier 1 Military Industrial Complex · Syracuse reforms 1 |
-| Homeland | Garrison Building or Tier 1 Military Industrial Complex · Thureophoroi cavalry reforms · Greek area of recruitment |
+| Homeland | Garrison Building or Tier 1 Military Industrial Complex · [Adoption of the Thureos](/Tarnholm/ris-wiki/wiki/reforms-syracuse_reforms_1) |
+| Homeland | Garrison Building or Tier 1 Military Industrial Complex · [Greek Reforms: Thureophoroi Cavalry](/Tarnholm/ris-wiki/wiki/reforms-thureophoroi_cavalry_reforms) · Greek area of recruitment |
 
 </details>
 

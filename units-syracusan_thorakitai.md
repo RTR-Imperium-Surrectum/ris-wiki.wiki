@@ -87,11 +87,11 @@ Any faction holding one of the provinces below can field it.
 
 | Building | Also requires |
 |---|---|
-| Region Information Scroll | Tier 2 Military Industrial Complex · Reforms · Syracusan area of recruitment · Any Government \| Tier 2 Colony not built |
-| Indirect Rule | Tier 2 Military Industrial Complex · Syracuse reforms 1 · Tier 1 Colony |
-| Direct Rule | Tier 2 Military Industrial Complex · Syracuse reforms 1 · Tier 1 Colony |
-| Homeland | Tier 2 Military Industrial Complex · Syracuse reforms 1 |
-| Region Information Scroll | Tier 2 Military Industrial Complex · Reforms · Syracusan area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built |
+| Region Information Scroll | Tier 2 Military Industrial Complex · [Military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms) · Syracusan area of recruitment · Any Government \| Tier 2 Colony not built |
+| Indirect Rule | Tier 2 Military Industrial Complex · [Adoption of the Thureos](/Tarnholm/ris-wiki/wiki/reforms-syracuse_reforms_1) · Tier 1 Colony |
+| Direct Rule | Tier 2 Military Industrial Complex · [Adoption of the Thureos](/Tarnholm/ris-wiki/wiki/reforms-syracuse_reforms_1) · Tier 1 Colony |
+| Homeland | Tier 2 Military Industrial Complex · [Adoption of the Thureos](/Tarnholm/ris-wiki/wiki/reforms-syracuse_reforms_1) |
+| Region Information Scroll | Tier 2 Military Industrial Complex · [Military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms) · Syracusan area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built |
 
 </details>
 

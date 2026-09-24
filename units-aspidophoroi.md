@@ -89,39 +89,39 @@ A core roster unit for 26 factions, each able to raise it anywhere they hold the
 
 | Building | Also requires |
 |---|---|
-| Indirect Rule | Tier 2 Military Industrial Complex · Antigonid reforms 1 · Tier 1 Colony · Requires horses resource, if not available locally you can build Fine Horse Exports to supply it |
-| Direct Rule | Tier 2 Military Industrial Complex · Antigonid reforms 1 · Tier 1 Colony · Requires horses resource, if not available locally you can build Fine Horse Exports to supply it |
-| Homeland | Tier 2 Military Industrial Complex · Antigonid reforms 1 |
-| Indirect Rule | Tier 2 Military Industrial Complex · Pergamon reforms 2 · Tier 1 Colony · Requires horses resource, if not available locally you can build Fine Horse Exports to supply it |
-| Direct Rule | Tier 2 Military Industrial Complex · Pergamon reforms 2 · Tier 1 Colony · Requires horses resource, if not available locally you can build Fine Horse Exports to supply it |
-| Homeland | Tier 2 Military Industrial Complex · Pergamon reforms 2 |
-| Indirect Rule | Tier 2 Military Industrial Complex · Achaea reforms 3 · Tier 1 Colony · Requires horses resource, if not available locally you can build Fine Horse Exports to supply it |
-| Indirect Rule | Tier 2 Military Industrial Complex · Aspidophoroi one reforms · Tier 1 Colony · Requires horses resource, if not available locally you can build Fine Horse Exports to supply it |
-| Indirect Rule | Tier 2 Military Industrial Complex · Athens reforms 2 · Tier 1 Colony · Requires horses resource, if not available locally you can build Fine Horse Exports to supply it |
-| Indirect Rule | Tier 2 Military Industrial Complex · Boeotia reforms 2 · Tier 1 Colony · Requires horses resource, if not available locally you can build Fine Horse Exports to supply it |
-| Direct Rule | Tier 2 Military Industrial Complex · Achaea reforms 3 · Tier 1 Colony · Requires horses resource, if not available locally you can build Fine Horse Exports to supply it |
-| Direct Rule | Tier 2 Military Industrial Complex · Aspidophoroi one reforms · Tier 1 Colony · Requires horses resource, if not available locally you can build Fine Horse Exports to supply it |
-| Direct Rule | Tier 2 Military Industrial Complex · Athens reforms 2 · Tier 1 Colony · Requires horses resource, if not available locally you can build Fine Horse Exports to supply it |
-| Direct Rule | Tier 2 Military Industrial Complex · Boeotia reforms 2 · Tier 1 Colony · Requires horses resource, if not available locally you can build Fine Horse Exports to supply it |
-| Homeland | Tier 2 Military Industrial Complex · Achaea reforms 3 |
-| Homeland | Tier 2 Military Industrial Complex · Aspidophoroi one reforms |
-| Homeland | Tier 2 Military Industrial Complex · Athens reforms 2 |
-| Homeland | Tier 2 Military Industrial Complex · Boeotia reforms 2 |
-| Indirect Rule | Tier 2 Military Industrial Complex · Aspidophoroi two reforms · Tier 1 Colony · Requires horses resource, if not available locally you can build Fine Horse Exports to supply it |
-| Indirect Rule | Tier 2 Military Industrial Complex · Epirus reforms · Tier 1 Colony · Requires horses resource, if not available locally you can build Fine Horse Exports to supply it |
-| Indirect Rule | Tier 2 Military Industrial Complex · Rhodes reforms 2 · Tier 1 Colony · Requires horses resource, if not available locally you can build Fine Horse Exports to supply it |
-| Indirect Rule | Tier 2 Military Industrial Complex · Selge reforms 2 · Tier 1 Colony · Requires horses resource, if not available locally you can build Fine Horse Exports to supply it |
-| Direct Rule | Tier 2 Military Industrial Complex · Aspidophoroi two reforms · Tier 1 Colony · Requires horses resource, if not available locally you can build Fine Horse Exports to supply it |
-| Direct Rule | Tier 2 Military Industrial Complex · Epirus reforms · Tier 1 Colony · Requires horses resource, if not available locally you can build Fine Horse Exports to supply it |
-| Direct Rule | Tier 2 Military Industrial Complex · Rhodes reforms 2 · Tier 1 Colony · Requires horses resource, if not available locally you can build Fine Horse Exports to supply it |
-| Direct Rule | Tier 2 Military Industrial Complex · Selge reforms 2 · Tier 1 Colony · Requires horses resource, if not available locally you can build Fine Horse Exports to supply it |
-| Homeland | Tier 2 Military Industrial Complex · Aspidophoroi two reforms |
-| Homeland | Tier 2 Military Industrial Complex · Epirus reforms |
-| Homeland | Tier 2 Military Industrial Complex · Rhodes reforms 2 |
-| Homeland | Tier 2 Military Industrial Complex · Selge reforms 2 |
-| Indirect Rule | Tier 2 Military Industrial Complex · Aspidophoroi three reforms · Tier 1 Colony · Requires horses resource, if not available locally you can build Fine Horse Exports to supply it |
-| Direct Rule | Tier 2 Military Industrial Complex · Aspidophoroi three reforms · Tier 1 Colony · Requires horses resource, if not available locally you can build Fine Horse Exports to supply it |
-| Homeland | Tier 2 Military Industrial Complex · Aspidophoroi three reforms |
+| Indirect Rule | Tier 2 Military Industrial Complex · [Macedonian Mercenary & Guard Reforms](/Tarnholm/ris-wiki/wiki/reforms-antigonid_reforms_1) · Tier 1 Colony · Requires horses resource, if not available locally you can build Fine Horse Exports to supply it |
+| Direct Rule | Tier 2 Military Industrial Complex · [Macedonian Mercenary & Guard Reforms](/Tarnholm/ris-wiki/wiki/reforms-antigonid_reforms_1) · Tier 1 Colony · Requires horses resource, if not available locally you can build Fine Horse Exports to supply it |
+| Homeland | Tier 2 Military Industrial Complex · [Macedonian Mercenary & Guard Reforms](/Tarnholm/ris-wiki/wiki/reforms-antigonid_reforms_1) |
+| Indirect Rule | Tier 2 Military Industrial Complex · [Pergamene Military Reforms](/Tarnholm/ris-wiki/wiki/reforms-pergamon_reforms_2) · Tier 1 Colony · Requires horses resource, if not available locally you can build Fine Horse Exports to supply it |
+| Direct Rule | Tier 2 Military Industrial Complex · [Pergamene Military Reforms](/Tarnholm/ris-wiki/wiki/reforms-pergamon_reforms_2) · Tier 1 Colony · Requires horses resource, if not available locally you can build Fine Horse Exports to supply it |
+| Homeland | Tier 2 Military Industrial Complex · [Pergamene Military Reforms](/Tarnholm/ris-wiki/wiki/reforms-pergamon_reforms_2) |
+| Indirect Rule | Tier 2 Military Industrial Complex · [Adoption of Mounted Aspis Cavalry](/Tarnholm/ris-wiki/wiki/reforms-achaea_reforms_3) · Tier 1 Colony · Requires horses resource, if not available locally you can build Fine Horse Exports to supply it |
+| Indirect Rule | Tier 2 Military Industrial Complex · [Greek Reforms: Aspidophoroi](/Tarnholm/ris-wiki/wiki/reforms-aspidophoroi_one_reforms) · Tier 1 Colony · Requires horses resource, if not available locally you can build Fine Horse Exports to supply it |
+| Indirect Rule | Tier 2 Military Industrial Complex · [Athenian Military Reforms](/Tarnholm/ris-wiki/wiki/reforms-athens_reforms_2) · Tier 1 Colony · Requires horses resource, if not available locally you can build Fine Horse Exports to supply it |
+| Indirect Rule | Tier 2 Military Industrial Complex · [Boiotian Military Reforms](/Tarnholm/ris-wiki/wiki/reforms-boeotia_reforms_2) · Tier 1 Colony · Requires horses resource, if not available locally you can build Fine Horse Exports to supply it |
+| Direct Rule | Tier 2 Military Industrial Complex · [Adoption of Mounted Aspis Cavalry](/Tarnholm/ris-wiki/wiki/reforms-achaea_reforms_3) · Tier 1 Colony · Requires horses resource, if not available locally you can build Fine Horse Exports to supply it |
+| Direct Rule | Tier 2 Military Industrial Complex · [Greek Reforms: Aspidophoroi](/Tarnholm/ris-wiki/wiki/reforms-aspidophoroi_one_reforms) · Tier 1 Colony · Requires horses resource, if not available locally you can build Fine Horse Exports to supply it |
+| Direct Rule | Tier 2 Military Industrial Complex · [Athenian Military Reforms](/Tarnholm/ris-wiki/wiki/reforms-athens_reforms_2) · Tier 1 Colony · Requires horses resource, if not available locally you can build Fine Horse Exports to supply it |
+| Direct Rule | Tier 2 Military Industrial Complex · [Boiotian Military Reforms](/Tarnholm/ris-wiki/wiki/reforms-boeotia_reforms_2) · Tier 1 Colony · Requires horses resource, if not available locally you can build Fine Horse Exports to supply it |
+| Homeland | Tier 2 Military Industrial Complex · [Adoption of Mounted Aspis Cavalry](/Tarnholm/ris-wiki/wiki/reforms-achaea_reforms_3) |
+| Homeland | Tier 2 Military Industrial Complex · [Greek Reforms: Aspidophoroi](/Tarnholm/ris-wiki/wiki/reforms-aspidophoroi_one_reforms) |
+| Homeland | Tier 2 Military Industrial Complex · [Athenian Military Reforms](/Tarnholm/ris-wiki/wiki/reforms-athens_reforms_2) |
+| Homeland | Tier 2 Military Industrial Complex · [Boiotian Military Reforms](/Tarnholm/ris-wiki/wiki/reforms-boeotia_reforms_2) |
+| Indirect Rule | Tier 2 Military Industrial Complex · [Greek Reforms: Aspidophoroi](/Tarnholm/ris-wiki/wiki/reforms-aspidophoroi_two_reforms) · Tier 1 Colony · Requires horses resource, if not available locally you can build Fine Horse Exports to supply it |
+| Indirect Rule | Tier 2 Military Industrial Complex · [Epirote Reforms](/Tarnholm/ris-wiki/wiki/reforms-epirus_reforms) · Tier 1 Colony · Requires horses resource, if not available locally you can build Fine Horse Exports to supply it |
+| Indirect Rule | Tier 2 Military Industrial Complex · [The Cavalry Decree](/Tarnholm/ris-wiki/wiki/reforms-rhodes_reforms_2) · Tier 1 Colony · Requires horses resource, if not available locally you can build Fine Horse Exports to supply it |
+| Indirect Rule | Tier 2 Military Industrial Complex · [Selgian Military Reforms](/Tarnholm/ris-wiki/wiki/reforms-selge_reforms_2) · Tier 1 Colony · Requires horses resource, if not available locally you can build Fine Horse Exports to supply it |
+| Direct Rule | Tier 2 Military Industrial Complex · [Greek Reforms: Aspidophoroi](/Tarnholm/ris-wiki/wiki/reforms-aspidophoroi_two_reforms) · Tier 1 Colony · Requires horses resource, if not available locally you can build Fine Horse Exports to supply it |
+| Direct Rule | Tier 2 Military Industrial Complex · [Epirote Reforms](/Tarnholm/ris-wiki/wiki/reforms-epirus_reforms) · Tier 1 Colony · Requires horses resource, if not available locally you can build Fine Horse Exports to supply it |
+| Direct Rule | Tier 2 Military Industrial Complex · [The Cavalry Decree](/Tarnholm/ris-wiki/wiki/reforms-rhodes_reforms_2) · Tier 1 Colony · Requires horses resource, if not available locally you can build Fine Horse Exports to supply it |
+| Direct Rule | Tier 2 Military Industrial Complex · [Selgian Military Reforms](/Tarnholm/ris-wiki/wiki/reforms-selge_reforms_2) · Tier 1 Colony · Requires horses resource, if not available locally you can build Fine Horse Exports to supply it |
+| Homeland | Tier 2 Military Industrial Complex · [Greek Reforms: Aspidophoroi](/Tarnholm/ris-wiki/wiki/reforms-aspidophoroi_two_reforms) |
+| Homeland | Tier 2 Military Industrial Complex · [Epirote Reforms](/Tarnholm/ris-wiki/wiki/reforms-epirus_reforms) |
+| Homeland | Tier 2 Military Industrial Complex · [The Cavalry Decree](/Tarnholm/ris-wiki/wiki/reforms-rhodes_reforms_2) |
+| Homeland | Tier 2 Military Industrial Complex · [Selgian Military Reforms](/Tarnholm/ris-wiki/wiki/reforms-selge_reforms_2) |
+| Indirect Rule | Tier 2 Military Industrial Complex · [Greek Reforms: Aspidophoroi](/Tarnholm/ris-wiki/wiki/reforms-aspidophoroi_three_reforms) · Tier 1 Colony · Requires horses resource, if not available locally you can build Fine Horse Exports to supply it |
+| Direct Rule | Tier 2 Military Industrial Complex · [Greek Reforms: Aspidophoroi](/Tarnholm/ris-wiki/wiki/reforms-aspidophoroi_three_reforms) · Tier 1 Colony · Requires horses resource, if not available locally you can build Fine Horse Exports to supply it |
+| Homeland | Tier 2 Military Industrial Complex · [Greek Reforms: Aspidophoroi](/Tarnholm/ris-wiki/wiki/reforms-aspidophoroi_three_reforms) |
 
 </details>
 

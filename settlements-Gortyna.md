@@ -37,7 +37,7 @@ The settlement of the region of **[Gortynia](/Tarnholm/ris-wiki/wiki/regions-Gor
 
 **6 more units are raised here once something changes** — greyed out below, grouped by what each is waiting on.
 
-**Waiting on the Gortynian Reforms** — 6 units
+**Waiting on the [Gortynian Reforms](/Tarnholm/ris-wiki/wiki/reforms-gortyn_reforms)** — 6 units
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|

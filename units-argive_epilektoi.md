@@ -85,9 +85,9 @@ A further 1 faction can raise it in the provinces below.
 | Building | Also requires |
 |---|---|
 | Direct Rule | Tier 3 Military Industrial Complex · Tier 2 Colony |
-| Direct Rule | Tier 3 Military Industrial Complex · Achaea reforms 1 · Argive area of recruitment · Tier 2 Colony |
+| Direct Rule | Tier 3 Military Industrial Complex · [The Decree of Aratos](/Tarnholm/ris-wiki/wiki/reforms-achaea_reforms_1) · Argive area of recruitment · Tier 2 Colony |
 | Homeland | Tier 2 Military Industrial Complex |
-| Homeland | Tier 2 Military Industrial Complex · Achaea reforms 1 · Argive area of recruitment |
+| Homeland | Tier 2 Military Industrial Complex · [The Decree of Aratos](/Tarnholm/ris-wiki/wiki/reforms-achaea_reforms_1) · Argive area of recruitment |
 
 </details>
 

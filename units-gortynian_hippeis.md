@@ -89,9 +89,9 @@ Any faction holding one of the provinces below can field it.
 | Building | Also requires |
 |---|---|
 | Region Information Scroll | Tier 2 Military Industrial Complex · Gortynian area of recruitment · Any Government \| Tier 2 Colony not built · Requires horses resource, if not available locally you can build Fine Horse Exports to supply it |
-| Indirect Rule | Tier 2 Military Industrial Complex · not Gortyn reforms · Tier 1 Colony · Requires horses resource, if not available locally you can build Fine Horse Exports to supply it |
-| Direct Rule | Tier 2 Military Industrial Complex · not Gortyn reforms · Tier 1 Colony · Requires horses resource, if not available locally you can build Fine Horse Exports to supply it |
-| Homeland | Tier 2 Military Industrial Complex · not Gortyn reforms |
+| Indirect Rule | Tier 2 Military Industrial Complex · not [Gortynian Reforms](/Tarnholm/ris-wiki/wiki/reforms-gortyn_reforms) · Tier 1 Colony · Requires horses resource, if not available locally you can build Fine Horse Exports to supply it |
+| Direct Rule | Tier 2 Military Industrial Complex · not [Gortynian Reforms](/Tarnholm/ris-wiki/wiki/reforms-gortyn_reforms) · Tier 1 Colony · Requires horses resource, if not available locally you can build Fine Horse Exports to supply it |
+| Homeland | Tier 2 Military Industrial Complex · not [Gortynian Reforms](/Tarnholm/ris-wiki/wiki/reforms-gortyn_reforms) |
 | Region Information Scroll | Tier 2 Military Industrial Complex · Gortynian area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built |
 
 </details>

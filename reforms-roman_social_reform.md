@@ -1,6 +1,6 @@
 # The War of the Allies
 
-**Who gets it:** [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii), [Roman Rebels](/Tarnholm/ris-wiki/wiki/factions-non-playable), [Roman Rebels](/Tarnholm/ris-wiki/wiki/factions-non-playable) and [The Roman Senate](/Tarnholm/ris-wiki/wiki/factions-non-playable)
+**Who gets it:** [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii), [Roman Rebels (`roman_rebels_1`)](/Tarnholm/ris-wiki/wiki/factions-non-playable#roman-rebels-roman-rebels-1), [Roman Rebels (`roman_rebels_2`)](/Tarnholm/ris-wiki/wiki/factions-non-playable#roman-rebels-roman-rebels-2) and [The Roman Senate](/Tarnholm/ris-wiki/wiki/factions-non-playable)
 
 > For generations, the Italian allies, the Socii, have fought and bled alongside us, sharing the victories, but also the many burdens of the Republic. Yet, they are denied the rights of Roman citizenship, are subjected to the authority of Roman magistrates and with the public land reforms of Rome, they see their lands being taken away to be occupied by Roman settlers. 
 > 

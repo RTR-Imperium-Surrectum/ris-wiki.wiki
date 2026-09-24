@@ -85,8 +85,8 @@ A core roster unit for one faction, which can raise it anywhere it holds the rig
 
 | Building | Also requires |
 |---|---|
-| Direct Rule | Tier 3 Military Industrial Complex · not Achaea reforms 2 · Tier 2 Colony |
-| Homeland | Tier 2 Military Industrial Complex · not Achaea reforms 2 |
+| Direct Rule | Tier 3 Military Industrial Complex · not [The Great Reforms of Philopoimen](/Tarnholm/ris-wiki/wiki/reforms-achaea_reforms_2) · Tier 2 Colony |
+| Homeland | Tier 2 Military Industrial Complex · not [The Great Reforms of Philopoimen](/Tarnholm/ris-wiki/wiki/reforms-achaea_reforms_2) |
 
 </details>
 

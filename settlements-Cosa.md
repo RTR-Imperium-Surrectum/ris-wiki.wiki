@@ -36,7 +36,7 @@ The settlement of the region of **[Etruria Meridionalis](/Tarnholm/ris-wiki/wiki
 
 **1 more unit is raised here once something changes** — greyed out below, grouped by what each is waiting on.
 
-**Waiting on the The Late Republican Reforms** — 1 unit
+**Waiting on the [The Late Republican Reforms](/Tarnholm/ris-wiki/wiki/reforms-late_republican_reforms)** — 1 unit
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|

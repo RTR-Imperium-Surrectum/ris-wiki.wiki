@@ -83,8 +83,8 @@ A core roster unit for 13 factions, each able to raise it anywhere they hold the
 
 | Building | Also requires |
 |---|---|
-| Direct Rule | Tier 2 Military Industrial Complex · Suebi reforms 1 · Tier 2 Colony · Requires horses resource, if not available locally you can build Fine Horse Exports to supply it |
-| Homeland | Tier 2 Military Industrial Complex · Suebi reforms 1 |
+| Direct Rule | Tier 2 Military Industrial Complex · [Rise of the Warbands](/Tarnholm/ris-wiki/wiki/reforms-suebi_reforms_1) · Tier 2 Colony · Requires horses resource, if not available locally you can build Fine Horse Exports to supply it |
+| Homeland | Tier 2 Military Industrial Complex · [Rise of the Warbands](/Tarnholm/ris-wiki/wiki/reforms-suebi_reforms_1) |
 
 </details>
 

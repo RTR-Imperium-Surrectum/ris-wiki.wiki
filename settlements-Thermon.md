@@ -38,14 +38,14 @@ The settlement of the region of **[Aitolia](/Tarnholm/ris-wiki/wiki/regions-Aito
 
 **3 more units are raised here once something changes** — greyed out below, grouped by what each is waiting on.
 
-**Waiting on the Aitolian Military Reforms** — 2 units
+**Waiting on the [Aitolian Military Reforms](/Tarnholm/ris-wiki/wiki/reforms-aetolia_reforms_1)** — 2 units
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|
 | <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/aitolian_aspidophoroi.png" alt="" width="41" height="56"> | [**Aitolian Aspidophoroi**](/Tarnholm/ris-wiki/wiki/units-aitolian_aspidophoroi) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 2,507 | 1,009 |
 | <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/aitolian_thorakitai.png" alt="" width="41" height="56"> | [**Aitolian Thorakitai**](/Tarnholm/ris-wiki/wiki/units-aitolian_thorakitai) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,829 | 669 |
 
-**Waiting on the The Knossian Treaty** — 1 unit
+**Waiting on the [The Knossian Treaty](/Tarnholm/ris-wiki/wiki/reforms-aetolia_reforms_2)** — 1 unit
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|

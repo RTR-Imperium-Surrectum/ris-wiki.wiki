@@ -86,9 +86,9 @@ A core roster unit for one faction, which can raise it anywhere it holds the rig
 
 | Building | Also requires |
 |---|---|
-| Indirect Rule | Tier 2 Military Industrial Complex · Knossos reforms · Tier 1 Colony · Requires horses resource, if not available locally you can build Fine Horse Exports to supply it |
-| Direct Rule | Tier 2 Military Industrial Complex · Knossos reforms · Tier 1 Colony · Requires horses resource, if not available locally you can build Fine Horse Exports to supply it |
-| Homeland | Tier 2 Military Industrial Complex · Knossos reforms |
+| Indirect Rule | Tier 2 Military Industrial Complex · [Knossian Reforms](/Tarnholm/ris-wiki/wiki/reforms-knossos_reforms) · Tier 1 Colony · Requires horses resource, if not available locally you can build Fine Horse Exports to supply it |
+| Direct Rule | Tier 2 Military Industrial Complex · [Knossian Reforms](/Tarnholm/ris-wiki/wiki/reforms-knossos_reforms) · Tier 1 Colony · Requires horses resource, if not available locally you can build Fine Horse Exports to supply it |
+| Homeland | Tier 2 Military Industrial Complex · [Knossian Reforms](/Tarnholm/ris-wiki/wiki/reforms-knossos_reforms) |
 
 </details>
 

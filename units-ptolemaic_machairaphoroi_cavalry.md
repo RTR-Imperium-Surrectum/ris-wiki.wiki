@@ -74,7 +74,7 @@
 
 A core roster unit for 3 factions, each able to raise it anywhere they hold the right building:
 
-[Egyptians](/Tarnholm/ris-wiki/wiki/factions-egypt) · [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) · [Ptolemaic Rebels](/Tarnholm/ris-wiki/wiki/factions-non-playable) _(not playable)_
+[Egyptians](/Tarnholm/ris-wiki/wiki/factions-egypt) · [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) · [Ptolemaic Rebels](/Tarnholm/ris-wiki/wiki/factions-non-playable)
 
 Any faction holding one of the provinces below can field it.
 

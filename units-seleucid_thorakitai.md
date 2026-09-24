@@ -78,16 +78,16 @@
 
 A core roster unit for 4 factions, each able to raise it anywhere they hold the right building:
 
-[Lysiad Kingdom](/Tarnholm/ris-wiki/wiki/factions-lysiad) · [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) · [Seleucid Rebels `seleucid_rebels`](/Tarnholm/ris-wiki/wiki/factions-non-playable) _(not playable)_ · [Seleucid Rebels `seleucid_rebels2`](/Tarnholm/ris-wiki/wiki/factions-non-playable) _(not playable)_
+[Lysiad Kingdom](/Tarnholm/ris-wiki/wiki/factions-lysiad) · [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) · [Seleucid Rebels `seleucid_rebels`](/Tarnholm/ris-wiki/wiki/factions-non-playable) · [Seleucid Rebels `seleucid_rebels2`](/Tarnholm/ris-wiki/wiki/factions-non-playable)
 
 <details>
 <summary>Exactly what a settlement must have, route by route (3)</summary>
 
 | Building | Also requires |
 |---|---|
-| Indirect Rule | Tier 2 Military Industrial Complex · Seleucid reforms 1 · Tier 1 Colony |
-| Direct Rule | Tier 2 Military Industrial Complex · Seleucid reforms 1 · Tier 1 Colony |
-| Homeland | Tier 2 Military Industrial Complex · Seleucid reforms 1 |
+| Indirect Rule | Tier 2 Military Industrial Complex · [Adoption of the Thorakitai](/Tarnholm/ris-wiki/wiki/reforms-seleucid_reforms_1) · Tier 1 Colony |
+| Direct Rule | Tier 2 Military Industrial Complex · [Adoption of the Thorakitai](/Tarnholm/ris-wiki/wiki/reforms-seleucid_reforms_1) · Tier 1 Colony |
+| Homeland | Tier 2 Military Industrial Complex · [Adoption of the Thorakitai](/Tarnholm/ris-wiki/wiki/reforms-seleucid_reforms_1) |
 
 </details>
 

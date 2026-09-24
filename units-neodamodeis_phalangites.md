@@ -82,9 +82,9 @@ A core roster unit for one faction, which can raise it anywhere it holds the rig
 
 | Building | Also requires |
 |---|---|
-| Indirect Rule | Tier 2 Military Industrial Complex · Sparta reforms 1 · Tier 1 Colony |
-| Direct Rule | Tier 2 Military Industrial Complex · Sparta reforms 1 · Tier 1 Colony |
-| Homeland | Tier 2 Military Industrial Complex · Sparta reforms 1 |
+| Indirect Rule | Tier 2 Military Industrial Complex · [The Kleomenean Reforms](/Tarnholm/ris-wiki/wiki/reforms-sparta_reforms_1) · Tier 1 Colony |
+| Direct Rule | Tier 2 Military Industrial Complex · [The Kleomenean Reforms](/Tarnholm/ris-wiki/wiki/reforms-sparta_reforms_1) · Tier 1 Colony |
+| Homeland | Tier 2 Military Industrial Complex · [The Kleomenean Reforms](/Tarnholm/ris-wiki/wiki/reforms-sparta_reforms_1) |
 
 </details>
 

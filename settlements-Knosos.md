@@ -38,7 +38,7 @@ The settlement of the region of **[Minoa](/Tarnholm/ris-wiki/wiki/regions-Minoa)
 
 **5 more units are raised here once something changes** — greyed out below, grouped by what each is waiting on.
 
-**Waiting on the Knossian Reforms** — 5 units
+**Waiting on the [Knossian Reforms](/Tarnholm/ris-wiki/wiki/reforms-knossos_reforms)** — 5 units
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|

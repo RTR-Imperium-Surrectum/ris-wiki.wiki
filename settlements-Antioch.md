@@ -50,7 +50,7 @@ The settlement of the region of **[Syria](/Tarnholm/ris-wiki/wiki/regions-Syria)
 
 **1 more unit is raised here once something changes** — greyed out below, grouped by what each is waiting on.
 
-**Waiting on the The Daphne Reforms** — 1 unit
+**Waiting on the [The Daphne Reforms](/Tarnholm/ris-wiki/wiki/reforms-seleucid_reforms_3)** — 1 unit
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|

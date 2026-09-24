@@ -83,9 +83,9 @@ A core roster unit for 7 factions, each able to raise it anywhere they hold the 
 
 | Building | Also requires |
 |---|---|
-| Indirect Rule | Tier 2 Military Industrial Complex · Massylii reforms · Tier 1 Colony |
-| Direct Rule | Tier 2 Military Industrial Complex · Massylii reforms · Tier 1 Colony |
-| Homeland | Tier 2 Military Industrial Complex · Massylii reforms |
+| Indirect Rule | Tier 2 Military Industrial Complex · [Numidian Military Reforms](/Tarnholm/ris-wiki/wiki/reforms-massylii_reforms) · Tier 1 Colony |
+| Direct Rule | Tier 2 Military Industrial Complex · [Numidian Military Reforms](/Tarnholm/ris-wiki/wiki/reforms-massylii_reforms) · Tier 1 Colony |
+| Homeland | Tier 2 Military Industrial Complex · [Numidian Military Reforms](/Tarnholm/ris-wiki/wiki/reforms-massylii_reforms) |
 
 </details>
 

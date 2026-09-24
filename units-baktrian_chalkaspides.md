@@ -82,9 +82,9 @@ A core roster unit for one faction, which can raise it anywhere it holds the rig
 
 | Building | Also requires |
 |---|---|
-| Indirect Rule | Tier 2 Military Industrial Complex · not Bactria reforms · Tier 1 Colony |
-| Direct Rule | Tier 2 Military Industrial Complex · not Bactria reforms · Tier 1 Colony |
-| Homeland | Tier 2 Military Industrial Complex · not Bactria reforms |
+| Indirect Rule | Tier 2 Military Industrial Complex · not [Baktrian Reforms](/Tarnholm/ris-wiki/wiki/reforms-bactria_reforms) · Tier 1 Colony |
+| Direct Rule | Tier 2 Military Industrial Complex · not [Baktrian Reforms](/Tarnholm/ris-wiki/wiki/reforms-bactria_reforms) · Tier 1 Colony |
+| Homeland | Tier 2 Military Industrial Complex · not [Baktrian Reforms](/Tarnholm/ris-wiki/wiki/reforms-bactria_reforms) |
 
 </details>
 

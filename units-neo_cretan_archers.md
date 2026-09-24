@@ -79,7 +79,7 @@
 
 A core roster unit for 7 factions, each able to raise it anywhere they hold the right building:
 
-[Aetolian League](/Tarnholm/ris-wiki/wiki/factions-aetolia) · [Lysiad Kingdom](/Tarnholm/ris-wiki/wiki/factions-lysiad) · [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) · [Ptolemaic Rebels](/Tarnholm/ris-wiki/wiki/factions-non-playable) _(not playable)_ · [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) · [Seleucid Rebels `seleucid_rebels`](/Tarnholm/ris-wiki/wiki/factions-non-playable) _(not playable)_ · [Seleucid Rebels `seleucid_rebels2`](/Tarnholm/ris-wiki/wiki/factions-non-playable) _(not playable)_
+[Aetolian League](/Tarnholm/ris-wiki/wiki/factions-aetolia) · [Lysiad Kingdom](/Tarnholm/ris-wiki/wiki/factions-lysiad) · [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) · [Ptolemaic Rebels](/Tarnholm/ris-wiki/wiki/factions-non-playable) · [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) · [Seleucid Rebels `seleucid_rebels`](/Tarnholm/ris-wiki/wiki/factions-non-playable) · [Seleucid Rebels `seleucid_rebels2`](/Tarnholm/ris-wiki/wiki/factions-non-playable)
 
 Any faction holding one of the provinces below can field it.
 
@@ -88,17 +88,17 @@ Any faction holding one of the provinces below can field it.
 
 | Building | Also requires |
 |---|---|
-| Region Information Scroll | Tier 2 Military Industrial Complex · Reforms 2 · Ptolemaic · Any Government \| Tier 2 Colony not built |
-| Indirect Rule | Tier 2 Military Industrial Complex · Seleucid reforms 1 · Tier 1 Colony |
-| Indirect Rule | Tier 2 Military Industrial Complex · Ptolemaic reforms 3 · Tier 1 Colony |
-| Direct Rule | Tier 2 Military Industrial Complex · Seleucid reforms 1 · Tier 1 Colony |
-| Direct Rule | Tier 2 Military Industrial Complex · Ptolemaic reforms 3 · Tier 1 Colony |
-| Homeland | Tier 2 Military Industrial Complex · Seleucid reforms 1 |
-| Homeland | Tier 2 Military Industrial Complex · Ptolemaic reforms 3 |
-| Region Information Scroll | Tier 2 Military Industrial Complex · Reforms 2 · Ptolemaic · Dependency or Indirect Rule \| Tier 1 Colony not built |
-| Indirect Rule | Tier 2 Military Industrial Complex · Aetolia reforms 2 · Tier 1 Colony |
-| Direct Rule | Tier 2 Military Industrial Complex · Aetolia reforms 2 · Tier 1 Colony |
-| Homeland | Tier 2 Military Industrial Complex · Aetolia reforms 2 |
+| Region Information Scroll | Tier 2 Military Industrial Complex · [Second wave of military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms_2) · Ptolemaic · Any Government \| Tier 2 Colony not built |
+| Indirect Rule | Tier 2 Military Industrial Complex · [Adoption of the Thorakitai](/Tarnholm/ris-wiki/wiki/reforms-seleucid_reforms_1) · Tier 1 Colony |
+| Indirect Rule | Tier 2 Military Industrial Complex · [Ptolemaic Military Reforms](/Tarnholm/ris-wiki/wiki/reforms-ptolemaic_reforms_3) · Tier 1 Colony |
+| Direct Rule | Tier 2 Military Industrial Complex · [Adoption of the Thorakitai](/Tarnholm/ris-wiki/wiki/reforms-seleucid_reforms_1) · Tier 1 Colony |
+| Direct Rule | Tier 2 Military Industrial Complex · [Ptolemaic Military Reforms](/Tarnholm/ris-wiki/wiki/reforms-ptolemaic_reforms_3) · Tier 1 Colony |
+| Homeland | Tier 2 Military Industrial Complex · [Adoption of the Thorakitai](/Tarnholm/ris-wiki/wiki/reforms-seleucid_reforms_1) |
+| Homeland | Tier 2 Military Industrial Complex · [Ptolemaic Military Reforms](/Tarnholm/ris-wiki/wiki/reforms-ptolemaic_reforms_3) |
+| Region Information Scroll | Tier 2 Military Industrial Complex · [Second wave of military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms_2) · Ptolemaic · Dependency or Indirect Rule \| Tier 1 Colony not built |
+| Indirect Rule | Tier 2 Military Industrial Complex · [The Knossian Treaty](/Tarnholm/ris-wiki/wiki/reforms-aetolia_reforms_2) · Tier 1 Colony |
+| Direct Rule | Tier 2 Military Industrial Complex · [The Knossian Treaty](/Tarnholm/ris-wiki/wiki/reforms-aetolia_reforms_2) · Tier 1 Colony |
+| Homeland | Tier 2 Military Industrial Complex · [The Knossian Treaty](/Tarnholm/ris-wiki/wiki/reforms-aetolia_reforms_2) |
 
 </details>
 

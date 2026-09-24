@@ -83,10 +83,10 @@ A core roster unit for 2 factions, each able to raise it anywhere they hold the 
 
 | Building | Also requires |
 |---|---|
-| Direct Rule | Tier 3 Military Industrial Complex · not Cappadocia reforms 3 · Tier 2 Colony |
-| Direct Rule | Tier 3 Military Industrial Complex · not Pontus reforms 2 · Tier 2 Colony |
-| Homeland | Tier 2 Military Industrial Complex · not Cappadocia reforms 3 |
-| Homeland | Tier 2 Military Industrial Complex · not Pontus reforms 2 |
+| Direct Rule | Tier 3 Military Industrial Complex · not [Cappadocian Cataphract Reforms](/Tarnholm/ris-wiki/wiki/reforms-cappadocia_reforms_3) · Tier 2 Colony |
+| Direct Rule | Tier 3 Military Industrial Complex · not [Pontic Hellenistic Reforms](/Tarnholm/ris-wiki/wiki/reforms-pontus_reforms_2) · Tier 2 Colony |
+| Homeland | Tier 2 Military Industrial Complex · not [Cappadocian Cataphract Reforms](/Tarnholm/ris-wiki/wiki/reforms-cappadocia_reforms_3) |
+| Homeland | Tier 2 Military Industrial Complex · not [Pontic Hellenistic Reforms](/Tarnholm/ris-wiki/wiki/reforms-pontus_reforms_2) |
 
 </details>
 

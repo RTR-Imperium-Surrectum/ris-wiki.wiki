@@ -86,15 +86,15 @@ it**, so there is nowhere on the campaign map to hire it as the mod ships today.
 
 A core roster unit for 7 factions, each able to raise it anywhere they hold the right building:
 
-[Antigonid Kingdom](/Tarnholm/ris-wiki/wiki/factions-antigonid) · [Pergamon](/Tarnholm/ris-wiki/wiki/factions-pergamon) · [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) · [Ptolemaic Rebels](/Tarnholm/ris-wiki/wiki/factions-non-playable) _(not playable)_ · [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) · [Seleucid Rebels `seleucid_rebels`](/Tarnholm/ris-wiki/wiki/factions-non-playable) _(not playable)_ · [Seleucid Rebels `seleucid_rebels2`](/Tarnholm/ris-wiki/wiki/factions-non-playable) _(not playable)_
+[Antigonid Kingdom](/Tarnholm/ris-wiki/wiki/factions-antigonid) · [Pergamon](/Tarnholm/ris-wiki/wiki/factions-pergamon) · [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) · [Ptolemaic Rebels](/Tarnholm/ris-wiki/wiki/factions-non-playable) · [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) · [Seleucid Rebels `seleucid_rebels`](/Tarnholm/ris-wiki/wiki/factions-non-playable) · [Seleucid Rebels `seleucid_rebels2`](/Tarnholm/ris-wiki/wiki/factions-non-playable)
 
 <details>
 <summary>Exactly what a settlement must have, route by route (2)</summary>
 
 | Building | Also requires |
 |---|---|
-| Direct Rule | Tier 2 Military Industrial Complex · Tier 2 Colony · Thracian sica cavalry reforms · Requires horses resource, if not available locally you can build Fine Horse Exports to supply it |
-| Homeland | Garrison Building or Tier 1 Military Industrial Complex · Thracian sica cavalry reforms · Requires horses resource, if not available locally you can build Fine Horse Exports to supply it |
+| Direct Rule | Tier 2 Military Industrial Complex · Tier 2 Colony · [Thracian Sica Cavalry Reforms](/Tarnholm/ris-wiki/wiki/reforms-thracian_sica_cavalry_reforms) · Requires horses resource, if not available locally you can build Fine Horse Exports to supply it |
+| Homeland | Garrison Building or Tier 1 Military Industrial Complex · [Thracian Sica Cavalry Reforms](/Tarnholm/ris-wiki/wiki/reforms-thracian_sica_cavalry_reforms) · Requires horses resource, if not available locally you can build Fine Horse Exports to supply it |
 
 </details>
 

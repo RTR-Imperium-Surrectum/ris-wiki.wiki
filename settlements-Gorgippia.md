@@ -39,7 +39,7 @@ The settlement of the region of **[Sindike](/Tarnholm/ris-wiki/wiki/regions-Sind
 
 **1 more unit is raised here once something changes** — greyed out below, grouped by what each is waiting on.
 
-**Waiting on the Bosporan Thureos Reform** — 1 unit
+**Waiting on the [Bosporan Thureos Reform](/Tarnholm/ris-wiki/wiki/reforms-bosporan_reforms_1)** — 1 unit
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|

@@ -85,9 +85,9 @@ A core roster unit for 2 factions, each able to raise it anywhere they hold the 
 
 | Building | Also requires |
 |---|---|
-| Indirect Rule | Garrison Building or Tier 1 Military Industrial Complex · Carthage reforms 1 · Tier 1 Colony |
-| Direct Rule | Garrison Building or Tier 1 Military Industrial Complex · Carthage reforms 1 · Tier 1 Colony |
-| Homeland | Garrison Building or Tier 1 Military Industrial Complex · Carthage reforms 1 |
+| Indirect Rule | Garrison Building or Tier 1 Military Industrial Complex · [Xanthippos Reforms](/Tarnholm/ris-wiki/wiki/reforms-carthage_reforms_1) · Tier 1 Colony |
+| Direct Rule | Garrison Building or Tier 1 Military Industrial Complex · [Xanthippos Reforms](/Tarnholm/ris-wiki/wiki/reforms-carthage_reforms_1) · Tier 1 Colony |
+| Homeland | Garrison Building or Tier 1 Military Industrial Complex · [Xanthippos Reforms](/Tarnholm/ris-wiki/wiki/reforms-carthage_reforms_1) |
 
 </details>
 

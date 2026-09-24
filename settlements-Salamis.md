@@ -45,14 +45,14 @@ The settlement of the region of **[Salamina](/Tarnholm/ris-wiki/wiki/regions-Sal
 
 **4 more units are raised here once something changes** — greyed out below, grouped by what each is waiting on.
 
-**Waiting on the Mobilization of the Machimoi** — 2 units
+**Waiting on the [Mobilization of the Machimoi](/Tarnholm/ris-wiki/wiki/reforms-ptolemaic_reforms_1)** — 2 units
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|
 | <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/ptolemaic_epilektoi.png" alt="" width="41" height="56"> | [**Machimoi Epilektoi Phalangites**](/Tarnholm/ris-wiki/wiki/units-ptolemaic_epilektoi) | [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | 1,758 | 643 |
 | <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/machimoi_pikemen.png" alt="" width="41" height="56"> | [**Machimoi Phalangites**](/Tarnholm/ris-wiki/wiki/units-machimoi_pikemen) | [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | 1,575 | 576 |
 
-**Waiting on the Amnesty & Restructuring of the Machimoi** — 2 units
+**Waiting on the [Amnesty & Restructuring of the Machimoi](/Tarnholm/ris-wiki/wiki/reforms-ptolemaic_reforms_2)** — 2 units
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|
