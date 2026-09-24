@@ -12,7 +12,7 @@
 
 ## How to get it
 
-It fires when at least 15 mercenary units have been hired by [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid).
+It fires when mercenaries have been hired by [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) at least 15 times (each hiring counts once, however many units it takes on).
 
 The game checks this at the end of every round.
 
