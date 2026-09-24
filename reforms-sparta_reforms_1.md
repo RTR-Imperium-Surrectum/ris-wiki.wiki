@@ -14,9 +14,7 @@
 
 ## How to get it
 
-It fires when it is turn 48 (259 BC) or later and a settlement anywhere on the map carries `spartan_reforms_available` — **which no region has and no script ever places, so this can never happen**.
-
-The trigger file holds a second script after this one. Whether the game runs it as well is **not determined**; if it does, the reform also fires when it is turn 48 (259 BC) or later and at least 1 battle has been fought by [Sparta](/Tarnholm/ris-wiki/wiki/factions-sparta), against [Antigonid Kingdom](/Tarnholm/ris-wiki/wiki/factions-antigonid).
+It fires when it is turn 48 (259 BC) or later and at least 1 battle has been fought by [Sparta](/Tarnholm/ris-wiki/wiki/factions-sparta), against [Antigonid Kingdom](/Tarnholm/ris-wiki/wiki/factions-antigonid).
 
 The game checks this at the end of every round.
 
