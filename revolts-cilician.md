@@ -16,7 +16,7 @@ _It can happen in any campaign except one where a human plays the Cilician Pirat
 
 - Each time Nagidos or Korakesion rebels on its own through unrest, there are three chances in four that the Cilician revolt breaks out; it breaks out for certain if either city is already in rebel hands.
 - If it has not happened by turn 102 (245 BC), the revolt breaks out automatically at the start of that turn.
-- If a human chooses to play the Cilician Pirates, Nagidos and Isaura rise at the very start of the campaign, turn 2 (270 BC), instead.
+- If a human chooses to play the Cilician Pirates, Nagidos and Isaura rise right at the start of the campaign (270 BC) instead.
 
 ## What happens
 

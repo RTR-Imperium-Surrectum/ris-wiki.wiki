@@ -15,7 +15,7 @@ _It can happen in any campaign; when a human plays the Egyptians it always happe
 ## What sets it off
 
 - Once the Ptolemaic Empire has passed its first reform, there is a 5% chance at the start of each Ptolemaic turn that the revolt breaks out, whether the Ptolemaic Empire is played by a human or the AI.
-- If a human starts a campaign as the Egyptians, the uprising is set off at turn 2 (270 BC) and takes place at the start of turn 4 (270 BC).
+- If a human starts a campaign as the Egyptians, the uprising happens right at the start of the campaign (270 BC).
 
 ## What happens
 
