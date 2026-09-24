@@ -152,7 +152,7 @@ Internal token `iberian`, in the Iberian group. **109** of 1,312 regions · name
 
 </details>
 
-The two vocabularies do not line up exactly. **3** regions name this people but carry no belief tag for it — [Caristia](/Tarnholm/ris-wiki/wiki/regions-Caristia), [Cantabria Meridionalis](/Tarnholm/ris-wiki/wiki/regions-Cantabria_Meridionalis), [Baliares Maiores](/Tarnholm/ris-wiki/wiki/regions-Baliares_Maiores). **0** carry the tag without naming the people. Which of the two the mod means as authoritative is **not determined**; both are shown.
+The two vocabularies do not line up exactly. **3** regions name this people but carry no belief tag for it — [Caristia](/Tarnholm/ris-wiki/wiki/regions-Caristia), [Cantabria Meridionalis](/Tarnholm/ris-wiki/wiki/regions-Cantabria_Meridionalis), [Baliares Maiores](/Tarnholm/ris-wiki/wiki/regions-Baliares_Maiores). **0** carry the tag without naming the people. Which of the two the mod means as authoritative is **not determined**.
 
 ## Who follows it
 
@@ -173,7 +173,7 @@ The two vocabularies do not line up exactly. **3** regions name this people but 
 
 The temples and government levels test a separate list, `faction_religion_iberian`. It names **9** entries.
 
-**The two files disagree, and this page does not resolve it.** [Sardinians](/Tarnholm/ris-wiki/wiki/factions-sardinians) declares this as its default religion but is not in the alias, so the buildings file will not treat it as Iberian.
+**The two files disagree.** [Sardinians](/Tarnholm/ris-wiki/wiki/factions-sardinians) declares this as its default religion but is not in the alias, so the buildings file will not treat it as Iberian.
 
 ## What builds it
 

@@ -543,7 +543,7 @@ Appears on family members — generals, governors, leaders.
 
 > This general shows no leniency to captives or defeated foes. To him, enemy soldiers who yield have surrendered their right to live. Leniency only invites future insurrection, and captives should be put to the sword without hesitation.
 
-_No trigger in the file grants this trait. It comes from the campaign script, from birth, or from inheritance — the trait file itself does not say which._
+_No trigger grants this trait. It comes from the campaign script, from birth, or from inheritance._
 
 ---
 
@@ -740,7 +740,7 @@ Appears on family members — generals, governors, leaders.
 
 > This leader cannot be bribed.
 
-_No trigger in the file grants this trait. It comes from the campaign script, from birth, or from inheritance — the trait file itself does not say which._
+_No trigger grants this trait. It comes from the campaign script, from birth, or from inheritance._
 
 ---
 

@@ -219,7 +219,7 @@ Acquisition is tied to the trait: [Welcoming To Foreigners](/Tarnholm/ris-wiki/w
 
 </details>
 
-_No trigger in the file grants this — it comes from the campaign script or an event, and is listed here because the game still shows it when it arrives._
+_No trigger grants this — it comes from the campaign script or an event._
 
 ---
 
@@ -976,7 +976,7 @@ Acquisition is tied to the trait: [Agitator](/Tarnholm/ris-wiki/wiki/traits-a#ag
 
 </details>
 
-_No trigger in the file grants this — it comes from the campaign script or an event, and is listed here because the game still shows it when it arrives._
+_No trigger grants this — it comes from the campaign script or an event._
 
 ---
 
@@ -1090,7 +1090,7 @@ Acquisition is tied to the trait: [Casual Adulterer](/Tarnholm/ris-wiki/wiki/tra
 
 </details>
 
-_No trigger in the file grants this — it comes from the campaign script or an event, and is listed here because the game still shows it when it arrives._
+_No trigger grants this — it comes from the campaign script or an event._
 
 ---
 
@@ -1352,7 +1352,7 @@ Acquisition is tied to traits: [Educated in Carthage](/Tarnholm/ris-wiki/wiki/tr
 
 </details>
 
-_No trigger in the file grants this — it comes from the campaign script or an event, and is listed here because the game still shows it when it arrives._
+_No trigger grants this — it comes from the campaign script or an event._
 
 ---
 
@@ -2038,7 +2038,7 @@ Acquisition is tied to the trait: [Rational Concerns](/Tarnholm/ris-wiki/wiki/tr
 
 </details>
 
-_No trigger in the file grants this — it comes from the campaign script or an event, and is listed here because the game still shows it when it arrives._
+_No trigger grants this — it comes from the campaign script or an event._
 
 ---
 
@@ -2057,7 +2057,7 @@ _No trigger in the file grants this — it comes from the campaign script or an 
 
 </details>
 
-_No trigger in the file grants this — it comes from the campaign script or an event, and is listed here because the game still shows it when it arrives._
+_No trigger grants this — it comes from the campaign script or an event._
 
 ---
 

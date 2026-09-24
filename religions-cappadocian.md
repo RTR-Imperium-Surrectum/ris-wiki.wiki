@@ -63,7 +63,7 @@ Internal token `cappadocian`, in the Anatolian group. **20** of 1,312 regions ·
 
 </details>
 
-The two vocabularies do not line up exactly. **3** regions name this people but carry no belief tag for it — [Attike](/Tarnholm/ris-wiki/wiki/regions-Attike), [Peiraieus](/Tarnholm/ris-wiki/wiki/regions-Peiraieus), [Themiskyra Pedion](/Tarnholm/ris-wiki/wiki/regions-Themiskyra_Pedion). **0** carry the tag without naming the people. Which of the two the mod means as authoritative is **not determined**; both are shown.
+The two vocabularies do not line up exactly. **3** regions name this people but carry no belief tag for it — [Attike](/Tarnholm/ris-wiki/wiki/regions-Attike), [Peiraieus](/Tarnholm/ris-wiki/wiki/regions-Peiraieus), [Themiskyra Pedion](/Tarnholm/ris-wiki/wiki/regions-Themiskyra_Pedion). **0** carry the tag without naming the people. Which of the two the mod means as authoritative is **not determined**.
 
 ## Who follows it
 
@@ -71,7 +71,7 @@ _No faction states this as its default religion._
 
 The temples and government levels test a separate list, `faction_religion_cappadocian`. It names **2** entries.
 
-**The two files disagree, and this page does not resolve it.** The alias names [Cappadocia](/Tarnholm/ris-wiki/wiki/factions-cappadocia), [Pontus](/Tarnholm/ris-wiki/wiki/factions-pontus), whose faction blocks give a different default religion.
+**The two files disagree.** The alias names [Cappadocia](/Tarnholm/ris-wiki/wiki/factions-cappadocia), [Pontus](/Tarnholm/ris-wiki/wiki/factions-pontus), whose faction blocks give a different default religion.
 
 ## What builds it
 

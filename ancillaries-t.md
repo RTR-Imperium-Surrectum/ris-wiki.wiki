@@ -526,7 +526,7 @@ Acquisition is tied to the trait: [Wealthy](/Tarnholm/ris-wiki/wiki/traits-w#wea
 
 </details>
 
-_No trigger in the file grants this — it comes from the campaign script or an event, and is listed here because the game still shows it when it arrives._
+_No trigger grants this — it comes from the campaign script or an event._
 
 ---
 
@@ -612,7 +612,7 @@ Acquisition is tied to the trait: [Considerate Governor](/Tarnholm/ris-wiki/wiki
 
 > A Greek sceptic and a leading pupil of Pyrrho who is credited as being the first Skeptic philosopher, and the inspiration for the school known as Pyrrhonism. He also a celebrated writer who wrote satirical poems called “Silloi”.
 
-_No trigger in the file grants this — it comes from the campaign script or an event, and is listed here because the game still shows it when it arrives._
+_No trigger grants this — it comes from the campaign script or an event._
 
 ---
 
@@ -971,7 +971,7 @@ Acquisition is tied to the trait: [Phoenician Culture](/Tarnholm/ris-wiki/wiki/t
 
 </details>
 
-_No trigger in the file grants this — it comes from the campaign script or an event, and is listed here because the game still shows it when it arrives._
+_No trigger grants this — it comes from the campaign script or an event._
 
 ---
 

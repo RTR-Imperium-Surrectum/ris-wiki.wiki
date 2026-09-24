@@ -6,7 +6,6 @@
 
 **Beekepers (Rural) → Mead Brewer (Rural) → Wax Workshop (Rural) → Honey and Wax Exports (Rural)**
 
-Pictures are the game's own building art. Where a culture ships none of its own, the game falls back to another culture's, and that is what is shown here.
 
 
 ## Levels at a glance
@@ -194,8 +193,6 @@ The bees may be small, but their impact is mighty, they’ve made this region fa
 
 <details>
 <summary>What the shorthands in those conditions stand for (5)</summary>
-
-These are the mod's own, quoted from the game files unchanged.
 
 | Shorthand | Stands for |
 |---|---|

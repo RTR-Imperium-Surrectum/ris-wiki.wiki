@@ -223,7 +223,7 @@ Internal token `macedonian`, in the hellenic group. **137** of 1,312 regions · 
 
 </details>
 
-The two vocabularies do not line up exactly. **46** regions name this people but carry no belief tag for it — [Paionia](/Tarnholm/ris-wiki/wiki/regions-Paionia), [Kardia](/Tarnholm/ris-wiki/wiki/regions-Kardia), [Bessike](/Tarnholm/ris-wiki/wiki/regions-Bessike), [Poltymbria](/Tarnholm/ris-wiki/wiki/regions-Poltymbria), [Sapaia-Bistonia](/Tarnholm/ris-wiki/wiki/regions-Sapaia-Bistonia), [Korinthia](/Tarnholm/ris-wiki/wiki/regions-Korinthia), [Ambrakikos Kolpos](/Tarnholm/ris-wiki/wiki/regions-Ambrakikos_Kolpos), [Magnesia](/Tarnholm/ris-wiki/wiki/regions-Magnesia), [Pessinountis](/Tarnholm/ris-wiki/wiki/regions-Pessinountis), [Charonia](/Tarnholm/ris-wiki/wiki/regions-Charonia), [Petnelissos](/Tarnholm/ris-wiki/wiki/regions-Petnelissos), [Lykaonia](/Tarnholm/ris-wiki/wiki/regions-Lykaonia), and 34 more. **0** carry the tag without naming the people. Which of the two the mod means as authoritative is **not determined**; both are shown.
+The two vocabularies do not line up exactly. **46** regions name this people but carry no belief tag for it — [Paionia](/Tarnholm/ris-wiki/wiki/regions-Paionia), [Kardia](/Tarnholm/ris-wiki/wiki/regions-Kardia), [Bessike](/Tarnholm/ris-wiki/wiki/regions-Bessike), [Poltymbria](/Tarnholm/ris-wiki/wiki/regions-Poltymbria), [Sapaia-Bistonia](/Tarnholm/ris-wiki/wiki/regions-Sapaia-Bistonia), [Korinthia](/Tarnholm/ris-wiki/wiki/regions-Korinthia), [Ambrakikos Kolpos](/Tarnholm/ris-wiki/wiki/regions-Ambrakikos_Kolpos), [Magnesia](/Tarnholm/ris-wiki/wiki/regions-Magnesia), [Pessinountis](/Tarnholm/ris-wiki/wiki/regions-Pessinountis), [Charonia](/Tarnholm/ris-wiki/wiki/regions-Charonia), [Petnelissos](/Tarnholm/ris-wiki/wiki/regions-Petnelissos), [Lykaonia](/Tarnholm/ris-wiki/wiki/regions-Lykaonia), and 34 more. **0** carry the tag without naming the people. Which of the two the mod means as authoritative is **not determined**.
 
 ## Who follows it
 
@@ -244,7 +244,7 @@ The two vocabularies do not line up exactly. **46** regions name this people but
 
 The temples and government levels test a separate list, `faction_religion_macedonian`. It names **9** entries.
 
-**The two files disagree, and this page does not resolve it.** [Hellenistic Rebels](/Tarnholm/ris-wiki/wiki/factions-non-playable) declares this as its default religion but is not in the alias, so the buildings file will not treat it as Macedonian.
+**The two files disagree.** [Hellenistic Rebels](/Tarnholm/ris-wiki/wiki/factions-non-playable) declares this as its default religion but is not in the alias, so the buildings file will not treat it as Macedonian.
 
 ## What builds it
 

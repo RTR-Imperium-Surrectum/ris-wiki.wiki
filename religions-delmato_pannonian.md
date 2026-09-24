@@ -72,7 +72,7 @@ Every region that names this people also carries its belief tag, and every regio
 
 The temples and government levels test a separate list, `faction_religion_delmato_pannonian`. It names **3** entries.
 
-The two agree exactly on who follows this belief.
+
 
 ## What builds it
 

@@ -61,7 +61,7 @@ Internal token `armenian`, in the Armenian group. **19** of 1,312 regions · nam
 
 </details>
 
-The two vocabularies do not line up exactly. **2** regions name this people but carry no belief tag for it — [Melitene](/Tarnholm/ris-wiki/wiki/regions-Melitene), [Armenian Rebels Region](/Tarnholm/ris-wiki/wiki/regions-Armenian_Rebels_Region). **0** carry the tag without naming the people. Which of the two the mod means as authoritative is **not determined**; both are shown.
+The two vocabularies do not line up exactly. **2** regions name this people but carry no belief tag for it — [Melitene](/Tarnholm/ris-wiki/wiki/regions-Melitene), [Armenian Rebels Region](/Tarnholm/ris-wiki/wiki/regions-Armenian_Rebels_Region). **0** carry the tag without naming the people. Which of the two the mod means as authoritative is **not determined**.
 
 ## Who follows it
 
@@ -76,7 +76,7 @@ The two vocabularies do not line up exactly. **2** regions name this people but 
 
 The temples and government levels test a separate list, `faction_religion_armenian`. It names **4** entries.
 
-The two agree exactly on who follows this belief.
+
 
 ## What builds it
 

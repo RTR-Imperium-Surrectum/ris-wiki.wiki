@@ -124,7 +124,7 @@ Internal token `thracian`, in the Thracian group. **72** of 1,312 regions · nam
 
 </details>
 
-The two vocabularies do not line up exactly. **12** regions name this people but carry no belief tag for it — [Paionia](/Tarnholm/ris-wiki/wiki/regions-Paionia), [Kardia](/Tarnholm/ris-wiki/wiki/regions-Kardia), [Bosporos](/Tarnholm/ris-wiki/wiki/regions-Bosporos), [Tomea](/Tarnholm/ris-wiki/wiki/regions-Tomea), [Hesperos Triballia](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Triballia), [Thraikie Propontis](/Tarnholm/ris-wiki/wiki/regions-Thraikie_Propontis), [Briantike-Korpilike](/Tarnholm/ris-wiki/wiki/regions-Briantike-Korpilike), [Poltymbria](/Tarnholm/ris-wiki/wiki/regions-Poltymbria), [Elaiousa](/Tarnholm/ris-wiki/wiki/regions-Elaiousa), [Attike](/Tarnholm/ris-wiki/wiki/regions-Attike), [Amphaxitis](/Tarnholm/ris-wiki/wiki/regions-Amphaxitis), [Peiraieus](/Tarnholm/ris-wiki/wiki/regions-Peiraieus). **0** carry the tag without naming the people. Which of the two the mod means as authoritative is **not determined**; both are shown.
+The two vocabularies do not line up exactly. **12** regions name this people but carry no belief tag for it — [Paionia](/Tarnholm/ris-wiki/wiki/regions-Paionia), [Kardia](/Tarnholm/ris-wiki/wiki/regions-Kardia), [Bosporos](/Tarnholm/ris-wiki/wiki/regions-Bosporos), [Tomea](/Tarnholm/ris-wiki/wiki/regions-Tomea), [Hesperos Triballia](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Triballia), [Thraikie Propontis](/Tarnholm/ris-wiki/wiki/regions-Thraikie_Propontis), [Briantike-Korpilike](/Tarnholm/ris-wiki/wiki/regions-Briantike-Korpilike), [Poltymbria](/Tarnholm/ris-wiki/wiki/regions-Poltymbria), [Elaiousa](/Tarnholm/ris-wiki/wiki/regions-Elaiousa), [Attike](/Tarnholm/ris-wiki/wiki/regions-Attike), [Amphaxitis](/Tarnholm/ris-wiki/wiki/regions-Amphaxitis), [Peiraieus](/Tarnholm/ris-wiki/wiki/regions-Peiraieus). **0** carry the tag without naming the people. Which of the two the mod means as authoritative is **not determined**.
 
 ## Who follows it
 
@@ -146,7 +146,7 @@ The two vocabularies do not line up exactly. **12** regions name this people but
 
 The temples and government levels test a separate list, `faction_religion_thracian`. It names **11** entries.
 
-The two agree exactly on who follows this belief.
+
 
 ## What builds it
 

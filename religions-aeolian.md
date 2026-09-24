@@ -65,7 +65,7 @@ Internal token `aeolian`, in the hellenic group. **21** of 1,312 regions · name
 
 </details>
 
-The two vocabularies do not line up exactly. **4** regions name this people but carry no belief tag for it — [Attike](/Tarnholm/ris-wiki/wiki/regions-Attike), [Korinthia](/Tarnholm/ris-wiki/wiki/regions-Korinthia), [Peiraieus](/Tarnholm/ris-wiki/wiki/regions-Peiraieus), [Boreia Sittakene](/Tarnholm/ris-wiki/wiki/regions-Boreia_Sittakene). **0** carry the tag without naming the people. Which of the two the mod means as authoritative is **not determined**; both are shown.
+The two vocabularies do not line up exactly. **4** regions name this people but carry no belief tag for it — [Attike](/Tarnholm/ris-wiki/wiki/regions-Attike), [Korinthia](/Tarnholm/ris-wiki/wiki/regions-Korinthia), [Peiraieus](/Tarnholm/ris-wiki/wiki/regions-Peiraieus), [Boreia Sittakene](/Tarnholm/ris-wiki/wiki/regions-Boreia_Sittakene). **0** carry the tag without naming the people. Which of the two the mod means as authoritative is **not determined**.
 
 ## Who follows it
 
@@ -78,7 +78,7 @@ The two vocabularies do not line up exactly. **4** regions name this people but 
 
 The temples and government levels test a separate list, `faction_religion_aeolian`. It names **2** entries.
 
-The two agree exactly on who follows this belief.
+
 
 ## What builds it
 

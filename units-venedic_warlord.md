@@ -2,6 +2,8 @@
 
 [← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/venedic_warlord_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/venedic_warlord.png" alt="Venedic Warlord unit card" width="164" align="right"></a>
+
 **Class:** spearmen · **Category:** infantry
 
 ## Stats
@@ -59,12 +61,9 @@
 **In battle:** Can hide in long grass · A unit suitable for a general · Very good stamina
 
 <details>
-<summary>The full attribute list, as the unit file writes it (5)</summary>
+<summary>The full attribute list (5)</summary>
 
 `sea_faring`, `hide_forest`, `hide_long_grass`, `general_unit`, `very_hardy`
-
-The names above are the game's own wording for these flags. A flag the mod's text never
-puts into words is left as the file writes it rather than given a meaning it never states.
 
 </details>
 

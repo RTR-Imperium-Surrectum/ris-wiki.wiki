@@ -65,7 +65,7 @@ Internal token `indo_greek`, in the hellenic group. **28** of 1,312 regions · n
 
 </details>
 
-The two vocabularies do not line up exactly. **6** regions name this people but carry no belief tag for it — [Gandaritis](/Tarnholm/ris-wiki/wiki/regions-Gandaritis), [Gouraia](/Tarnholm/ris-wiki/wiki/regions-Gouraia), [Anatolike Assakenia](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Assakenia), [Assakenia](/Tarnholm/ris-wiki/wiki/regions-Assakenia), [Aspasia](/Tarnholm/ris-wiki/wiki/regions-Aspasia), [Oreitaia](/Tarnholm/ris-wiki/wiki/regions-Oreitaia). **2** carry the tag without naming the people — [The Road to Methora](/Tarnholm/ris-wiki/wiki/regions-The_Road_to_Methora), [The Road to Palibothra](/Tarnholm/ris-wiki/wiki/regions-The_Road_to_Palibothra). Which of the two the mod means as authoritative is **not determined**; both are shown.
+The two vocabularies do not line up exactly. **6** regions name this people but carry no belief tag for it — [Gandaritis](/Tarnholm/ris-wiki/wiki/regions-Gandaritis), [Gouraia](/Tarnholm/ris-wiki/wiki/regions-Gouraia), [Anatolike Assakenia](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Assakenia), [Assakenia](/Tarnholm/ris-wiki/wiki/regions-Assakenia), [Aspasia](/Tarnholm/ris-wiki/wiki/regions-Aspasia), [Oreitaia](/Tarnholm/ris-wiki/wiki/regions-Oreitaia). **2** carry the tag without naming the people — [The Road to Methora](/Tarnholm/ris-wiki/wiki/regions-The_Road_to_Methora), [The Road to Palibothra](/Tarnholm/ris-wiki/wiki/regions-The_Road_to_Palibothra). Which of the two the mod means as authoritative is **not determined**.
 
 ## Who follows it
 

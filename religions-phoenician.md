@@ -136,7 +136,7 @@ Internal token `phoenician`, in the Phoenician group. **88** of 1,312 regions ·
 
 </details>
 
-The two vocabularies do not line up exactly. **8** regions name this people but carry no belief tag for it — [Macaea](/Tarnholm/ris-wiki/wiki/regions-Macaea), [Musulamia](/Tarnholm/ris-wiki/wiki/regions-Musulamia), [Massylia Meridionalis](/Tarnholm/ris-wiki/wiki/regions-Massylia_Meridionalis), [Contestania Orientalis](/Tarnholm/ris-wiki/wiki/regions-Contestania_Orientalis), [Thasos](/Tarnholm/ris-wiki/wiki/regions-Thasos), [Aipeia](/Tarnholm/ris-wiki/wiki/regions-Aipeia), [Khalab](/Tarnholm/ris-wiki/wiki/regions-Khalab), [Hesperos Arabia](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Arabia). **0** carry the tag without naming the people. Which of the two the mod means as authoritative is **not determined**; both are shown.
+The two vocabularies do not line up exactly. **8** regions name this people but carry no belief tag for it — [Macaea](/Tarnholm/ris-wiki/wiki/regions-Macaea), [Musulamia](/Tarnholm/ris-wiki/wiki/regions-Musulamia), [Massylia Meridionalis](/Tarnholm/ris-wiki/wiki/regions-Massylia_Meridionalis), [Contestania Orientalis](/Tarnholm/ris-wiki/wiki/regions-Contestania_Orientalis), [Thasos](/Tarnholm/ris-wiki/wiki/regions-Thasos), [Aipeia](/Tarnholm/ris-wiki/wiki/regions-Aipeia), [Khalab](/Tarnholm/ris-wiki/wiki/regions-Khalab), [Hesperos Arabia](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Arabia). **0** carry the tag without naming the people. Which of the two the mod means as authoritative is **not determined**.
 
 ## Who follows it
 
@@ -152,7 +152,7 @@ The two vocabularies do not line up exactly. **8** regions name this people but 
 
 The temples and government levels test a separate list, `faction_religion_phoenician`. It names **5** entries.
 
-The two agree exactly on who follows this belief.
+
 
 ## What builds it
 

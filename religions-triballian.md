@@ -43,7 +43,7 @@ Internal token `triballian`, in the Thracian group. **4** of 1,312 regions · na
 | [Bessike](/Tarnholm/ris-wiki/wiki/regions-Bessike) | 5% |
 | [Skaia](/Tarnholm/ris-wiki/wiki/regions-Skaia) | 5% |
 
-The two vocabularies do not line up exactly. **4** regions name this people but carry no belief tag for it — [Ratiariai](/Tarnholm/ris-wiki/wiki/regions-Ratiariai), [Bessike](/Tarnholm/ris-wiki/wiki/regions-Bessike), [Skaia](/Tarnholm/ris-wiki/wiki/regions-Skaia), [Artakia](/Tarnholm/ris-wiki/wiki/regions-Artakia). **0** carry the tag without naming the people. Which of the two the mod means as authoritative is **not determined**; both are shown.
+The two vocabularies do not line up exactly. **4** regions name this people but carry no belief tag for it — [Ratiariai](/Tarnholm/ris-wiki/wiki/regions-Ratiariai), [Bessike](/Tarnholm/ris-wiki/wiki/regions-Bessike), [Skaia](/Tarnholm/ris-wiki/wiki/regions-Skaia), [Artakia](/Tarnholm/ris-wiki/wiki/regions-Artakia). **0** carry the tag without naming the people. Which of the two the mod means as authoritative is **not determined**.
 
 ## Who follows it
 
@@ -55,7 +55,7 @@ The two vocabularies do not line up exactly. **4** regions name this people but 
 
 The temples and government levels test a separate list, `faction_religion_triballian`. It names **1** entry.
 
-The two agree exactly on who follows this belief.
+
 
 ## What builds it
 

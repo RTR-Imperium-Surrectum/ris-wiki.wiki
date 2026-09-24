@@ -6,7 +6,6 @@
 
 **Trade Port → Shipwright → Dockyard → The Cothon of Carthage**
 
-Pictures are the game's own building art. Where a culture ships none of its own, the game falls back to another culture's, and that is what is shown here.
 
 
 ## Levels at a glance
@@ -16,7 +15,7 @@ Pictures are the game's own building art. Where a culture ships none of its own,
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__port.png" alt="" width="56"> | [Trade Port](#trade-port) | 2,500 | 4 | town | Shipwright |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__shipwright.png" alt="" width="56"> | [Shipwright](#shipwright) | 6,000 | 6 | city | Dockyard |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__dockyard.png" alt="" width="56"> | [Dockyard](#dockyard) | 12,500 | 10 | large city | — |
-|  | [The Cothon of Carthage](#the-cothon-of-carthage) | 15,000 | 12 | large city | — |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/carthaginian__dockyard_sp1.png" alt="" width="56"> | [The Cothon of Carthage](#the-cothon-of-carthage) | 15,000 | 12 | large city | — |
 
 Costs in denarii, build time in turns.
 
@@ -251,6 +250,8 @@ _Wording varies by culture: 3 versions of this description exist in the game fil
 
 ## The Cothon of Carthage
 
+![The Cothon of Carthage](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/art/carthaginian__dockyard_sp1.png)
+
 **A unique Dockyard suitable for a sea-trading empire**
 
 Carthage is one of the greatest ports in the known world and it shows. Its protected harbour is the envy of any sea-faring people. The rectangular outer harbour is protected by a seawall with only a narrow opening for ships to pass, this opening can be closed with a boom if needed. This large, well equipped, outer harbour is used for trading vessels.
@@ -331,8 +332,6 @@ The circular inner harbour used for Carthage's navy is even more impressive, onl
 
 <details>
 <summary>What the shorthands in those conditions stand for (14)</summary>
-
-These are the mod's own, quoted from the game files unchanged.
 
 | Shorthand | Stands for |
 |---|---|

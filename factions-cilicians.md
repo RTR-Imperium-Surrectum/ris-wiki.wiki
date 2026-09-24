@@ -25,7 +25,7 @@ _No starting characters are defined for this faction._
 | Unit | Requires |
 |---|---|
 | [Ballistas](/Tarnholm/ris-wiki/wiki/units-ballistas) | Government Building · not [Academies](/Tarnholm/ris-wiki/wiki/buildings-academic) |
-| [Cilician Archers](/Tarnholm/ris-wiki/wiki/units-cilician_archers) | Garrison Building or Tier 1 Military Industrial Complex |
+| [Cilician Neocretan Archers](/Tarnholm/ris-wiki/wiki/units-cilician_archers) | Garrison Building or Tier 1 Military Industrial Complex |
 | [Cilician Brigands](/Tarnholm/ris-wiki/wiki/units-cilician_brigands) | Garrison Building or Tier 1 Military Industrial Complex |
 | [Cilician Cavalry](/Tarnholm/ris-wiki/wiki/units-cilician_cavalry) | Tier 2 Military Industrial Complex |
 | [Cilician General's Bodyguard](/Tarnholm/ris-wiki/wiki/units-cilician_general) | Tier 2 Military Industrial Complex |
@@ -472,7 +472,7 @@ _No starting characters are defined for this faction._
 | [Umbrian Light Spearmen](/Tarnholm/ris-wiki/wiki/units-umbrian_light_spearmen) | Garrison Building or Tier 1 Military Industrial Complex · Umbrian area of recruitment · Any Government \| Tier 2 Colony not built |
 | [Umbrian Skirmishers](/Tarnholm/ris-wiki/wiki/units-umbrian_skirmishers) | Garrison Building or Tier 1 Military Industrial Complex · Umbrian area of recruitment · Any Government \| Tier 2 Colony not built |
 | [Umbrian Swordsmen](/Tarnholm/ris-wiki/wiki/units-umbrian_swordsmen) | Tier 2 Military Industrial Complex · Umbrian area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built |
-| [Slavic Infantry](/Tarnholm/ris-wiki/wiki/units-venedic_woodsmen) | Garrison Building or Tier 1 Military Industrial Complex · Venedic area of recruitment · Any Government \| Tier 2 Colony not built |
+| [Venedic Infantry](/Tarnholm/ris-wiki/wiki/units-venedic_woodsmen) | Garrison Building or Tier 1 Military Industrial Complex · Venedic area of recruitment · Any Government \| Tier 2 Colony not built |
 | [Aeduan Cavalry](/Tarnholm/ris-wiki/wiki/units-venetic_cavalry) | Tier 2 Military Industrial Complex · Aeduian area of recruitment · Dependency only \| Tier 1 Colony not built |
 | [Scordisci Skirmishers](/Tarnholm/ris-wiki/wiki/units-venetic_skirmishers) | Garrison Building or Tier 1 Military Industrial Complex · Scordiscian area of recruitment · Any Government \| Tier 2 Colony not built |
 | [Vestini Axemen](/Tarnholm/ris-wiki/wiki/units-vestini_axemen) | Tier 2 Military Industrial Complex · Marrucinian area of recruitment · Dependency only \| Tier 1 Colony not built |

@@ -58,7 +58,7 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 
 </details>
 
-_No trigger in the file grants this trait. It comes from the campaign script, from birth, or from inheritance — the trait file itself does not say which._
+_No trigger grants this trait. It comes from the campaign script, from birth, or from inheritance._
 
 ---
 
@@ -111,7 +111,7 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 
 </details>
 
-_No trigger in the file grants this trait. It comes from the campaign script, from birth, or from inheritance — the trait file itself does not say which._
+_No trigger grants this trait. It comes from the campaign script, from birth, or from inheritance._
 
 ---
 
@@ -130,7 +130,7 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 
 </details>
 
-_No trigger in the file grants this trait. It comes from the campaign script, from birth, or from inheritance — the trait file itself does not say which._
+_No trigger grants this trait. It comes from the campaign script, from birth, or from inheritance._
 
 ---
 
@@ -162,7 +162,7 @@ Appears on family members — generals, governors, leaders · pulls against [Ex 
 
 > This man holds the office of Pontifex Maximvs, "Great Bridge-Builder". He is the chief religious officer of the state, and most senior of all Rome's priests. His primary duty is to maintain the pax deorvm, or "peace of the Gods". Historically, the position was an invention of the early Republic, assuming the duties the King once held as "Rex Sacorvm, or King of all things Sacred. In a typically Roman solution, the new rulers of the Senate simply created a position that was superior to the Rex Sacorvm. He was called Pontifex Maximvs, and he was elected like any other office. He supervised all the various members of the priestly colleges, pontifices, augurs, fetials, and other minor priests, and was also responsible for the Vestal Virgins. His home was at the Domus Publicvs, a state-owned mansion, which he shared with the Vestals. His official headquarters, though, was the small temple of the Regia within the Forvm Romanvm.
 
-_No trigger in the file grants this trait. It comes from the campaign script, from birth, or from inheritance — the trait file itself does not say which._
+_No trigger grants this trait. It comes from the campaign script, from birth, or from inheritance._
 
 ---
 
@@ -207,7 +207,7 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 
 </details>
 
-_No trigger in the file grants this trait. It comes from the campaign script, from birth, or from inheritance — the trait file itself does not say which._
+_No trigger grants this trait. It comes from the campaign script, from birth, or from inheritance._
 
 ---
 
@@ -263,7 +263,7 @@ Appears on family members — generals, governors, leaders · sons inherit it 1%
 
 </details>
 
-_No trigger in the file grants this trait. It comes from the campaign script, from birth, or from inheritance — the trait file itself does not say which._
+_No trigger grants this trait. It comes from the campaign script, from birth, or from inheritance._
 
 ---
 
@@ -798,7 +798,7 @@ Appears on family members — generals, governors, leaders · sons inherit it 1%
 
 </details>
 
-_No trigger in the file grants this trait. It comes from the campaign script, from birth, or from inheritance — the trait file itself does not say which._
+_No trigger grants this trait. It comes from the campaign script, from birth, or from inheritance._
 
 ---
 
@@ -836,7 +836,7 @@ Appears on family members — generals, governors, leaders · sons inherit it 1%
 
 </details>
 
-_No trigger in the file grants this trait. It comes from the campaign script, from birth, or from inheritance — the trait file itself does not say which._
+_No trigger grants this trait. It comes from the campaign script, from birth, or from inheritance._
 
 ---
 
@@ -855,7 +855,7 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 
 </details>
 
-_No trigger in the file grants this trait. It comes from the campaign script, from birth, or from inheritance — the trait file itself does not say which._
+_No trigger grants this trait. It comes from the campaign script, from birth, or from inheritance._
 
 ---
 
@@ -963,7 +963,7 @@ Appears on family members — generals, governors, leaders · pulls against [Dou
 
 </details>
 
-_No trigger in the file grants this trait. It comes from the campaign script, from birth, or from inheritance — the trait file itself does not say which._
+_No trigger grants this trait. It comes from the campaign script, from birth, or from inheritance._
 
 ---
 
@@ -1183,6 +1183,6 @@ Appears on family members — generals, governors, leaders · sons inherit it 1%
 
 </details>
 
-_No trigger in the file grants this trait. It comes from the campaign script, from birth, or from inheritance — the trait file itself does not say which._
+_No trigger grants this trait. It comes from the campaign script, from birth, or from inheritance._
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

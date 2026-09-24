@@ -299,7 +299,7 @@ Appears on every character, agents included · **3** levels · pulls against [It
 
 </details>
 
-_No trigger in the file grants this trait. It comes from the campaign script, from birth, or from inheritance — the trait file itself does not say which._
+_No trigger grants this trait. It comes from the campaign script, from birth, or from inheritance._
 
 ---
 
@@ -571,7 +571,7 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 
 </details>
 
-_No trigger in the file grants this trait. It comes from the campaign script, from birth, or from inheritance — the trait file itself does not say which._
+_No trigger grants this trait. It comes from the campaign script, from birth, or from inheritance._
 
 ---
 
@@ -660,7 +660,7 @@ Appears on family members — generals, governors, leaders.
 
 > Andragoras was an Iranian satrap of the Seleucid provinces of Parthia and Hyrcania under the Seleucid rulers Antiochos I Soter and Antiochos II Theos. He later revolted against his overlords, ruling independently from 245 BC till his death following an invasion of his territories by the Parni.
 
-_No trigger in the file grants this trait. It comes from the campaign script, from birth, or from inheritance — the trait file itself does not say which._
+_No trigger grants this trait. It comes from the campaign script, from birth, or from inheritance._
 
 ---
 
@@ -672,7 +672,7 @@ Appears on family members — generals, governors, leaders.
 
 > Gisqo makes his appearance in history as being under siege by Romans at Agrigentum in 261 BC. The siege lasted for months, after which it fell to Rome.
 
-_No trigger in the file grants this trait. It comes from the campaign script, from birth, or from inheritance — the trait file itself does not say which._
+_No trigger grants this trait. It comes from the campaign script, from birth, or from inheritance._
 
 ---
 
@@ -684,7 +684,7 @@ Appears on family members — generals, governors, leaders.
 
 > Antigonos II Gonatas (c.320 – 239 BC) was a Makedonian ruler who solidified the position of the Antigonid dynasty in Makedonia after a long period defined by anarchy and chaos and acquired fame for his victory over the Gauls who had invaded the Balkans.
 
-_No trigger in the file grants this trait. It comes from the campaign script, from birth, or from inheritance — the trait file itself does not say which._
+_No trigger grants this trait. It comes from the campaign script, from birth, or from inheritance._
 
 ---
 
@@ -696,7 +696,7 @@ Appears on family members — generals, governors, leaders.
 
 > Barca means "lightning". At first, it was a nickname, but later referred to the Barcid faction of Carthaginian politics, the more democratic elements supported by the populace.
 
-_No trigger in the file grants this trait. It comes from the campaign script, from birth, or from inheritance — the trait file itself does not say which._
+_No trigger grants this trait. It comes from the campaign script, from birth, or from inheritance._
 
 ---
 
@@ -708,7 +708,7 @@ Appears on family members — generals, governors, leaders.
 
 > Hanno II the "Great" was a wealthy and powerful Carthaginian aristocrat, based on the land he owned in Africa and the Iberian Peninsula
 
-_No trigger in the file grants this trait. It comes from the campaign script, from birth, or from inheritance — the trait file itself does not say which._
+_No trigger grants this trait. It comes from the campaign script, from birth, or from inheritance._
 
 ---
 
@@ -727,7 +727,7 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 
 </details>
 
-_No trigger in the file grants this trait. It comes from the campaign script, from birth, or from inheritance — the trait file itself does not say which._
+_No trigger grants this trait. It comes from the campaign script, from birth, or from inheritance._
 
 ---
 
@@ -783,7 +783,7 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 
 </details>
 
-_No trigger in the file grants this trait. It comes from the campaign script, from birth, or from inheritance — the trait file itself does not say which._
+_No trigger grants this trait. It comes from the campaign script, from birth, or from inheritance._
 
 ---
 
@@ -841,7 +841,7 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 
 </details>
 
-_No trigger in the file grants this trait. It comes from the campaign script, from birth, or from inheritance — the trait file itself does not say which._
+_No trigger grants this trait. It comes from the campaign script, from birth, or from inheritance._
 
 ---
 
@@ -1091,7 +1091,7 @@ Appears on family members — generals, governors, leaders · sons inherit it 1%
 
 </details>
 
-_No trigger in the file grants this trait. It comes from the campaign script, from birth, or from inheritance — the trait file itself does not say which._
+_No trigger grants this trait. It comes from the campaign script, from birth, or from inheritance._
 
 ---
 
@@ -1200,7 +1200,7 @@ Appears on family members — generals, governors, leaders · sons inherit it 1%
 
 </details>
 
-_No trigger in the file grants this trait. It comes from the campaign script, from birth, or from inheritance — the trait file itself does not say which._
+_No trigger grants this trait. It comes from the campaign script, from birth, or from inheritance._
 
 ---
 
@@ -1244,7 +1244,7 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 
 </details>
 
-_No trigger in the file grants this trait. It comes from the campaign script, from birth, or from inheritance — the trait file itself does not say which._
+_No trigger grants this trait. It comes from the campaign script, from birth, or from inheritance._
 
 ---
 
@@ -1263,7 +1263,7 @@ Appears on family members — generals, governors, leaders · never on 17 of the
 
 </details>
 
-_No trigger in the file grants this trait. It comes from the campaign script, from birth, or from inheritance — the trait file itself does not say which._
+_No trigger grants this trait. It comes from the campaign script, from birth, or from inheritance._
 
 ---
 
@@ -1308,7 +1308,7 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 
 </details>
 
-_No trigger in the file grants this trait. It comes from the campaign script, from birth, or from inheritance — the trait file itself does not say which._
+_No trigger grants this trait. It comes from the campaign script, from birth, or from inheritance._
 
 ---
 
@@ -1327,7 +1327,7 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 
 </details>
 
-_No trigger in the file grants this trait. It comes from the campaign script, from birth, or from inheritance — the trait file itself does not say which._
+_No trigger grants this trait. It comes from the campaign script, from birth, or from inheritance._
 
 ---
 
@@ -1538,7 +1538,7 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 
 </details>
 
-_No trigger in the file grants this trait. It comes from the campaign script, from birth, or from inheritance — the trait file itself does not say which._
+_No trigger grants this trait. It comes from the campaign script, from birth, or from inheritance._
 
 ---
 
@@ -1557,6 +1557,6 @@ Appears on family members — generals, governors, leaders · sons inherit it 1%
 
 </details>
 
-_No trigger in the file grants this trait. It comes from the campaign script, from birth, or from inheritance — the trait file itself does not say which._
+_No trigger grants this trait. It comes from the campaign script, from birth, or from inheritance._
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

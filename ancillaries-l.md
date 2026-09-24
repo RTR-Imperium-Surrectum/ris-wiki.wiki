@@ -35,7 +35,7 @@ Acquisition is tied to traits: [Carian Culture](/Tarnholm/ris-wiki/wiki/traits-c
 
 > A Greek philosopher, was head of the Academy at Athens in succession to Arcesilaus, though the testimony of antiquity is that he adhered in general to the theory of Arcesilaus. He lectured in a garden called the Lacydeum and maintained the traditions of the Academy. He is a man of refined character, a hard worker and an accomplished orator.
 
-_No trigger in the file grants this — it comes from the campaign script or an event, and is listed here because the game still shows it when it arrives._
+_No trigger grants this — it comes from the campaign script or an event._
 
 ---
 
@@ -793,7 +793,7 @@ Acquisition is tied to the trait: [Confident in Defence](/Tarnholm/ris-wiki/wiki
 
 </details>
 
-_No trigger in the file grants this — it comes from the campaign script or an event, and is listed here because the game still shows it when it arrives._
+_No trigger grants this — it comes from the campaign script or an event._
 
 ---
 

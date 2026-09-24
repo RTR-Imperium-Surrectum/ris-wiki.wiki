@@ -4,7 +4,7 @@
 
 <a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_kasai_cataphracts_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_kasai_cataphracts.png" alt="Mercenary Kasai Cataphracts unit card" width="164" align="right"></a>
 
-> **Mercenary.** Hired from a regional pool, not recruited from a building. The mod calls it "Kasai Cataphracts"; this wiki prefixes "Mercenary" so the roster reads unambiguously.
+> **Mercenary.** Hired from a regional pool, not recruited from a building.
 
 **Class:** heavy · **Category:** cavalry · **Men per unit:** 30
 
@@ -66,12 +66,9 @@
 **In battle:** Very good stamina · Powerful charge
 
 <details>
-<summary>The full attribute list, as the unit file writes it (5)</summary>
+<summary>The full attribute list (5)</summary>
 
 `sea_faring`, `hide_forest`, `mercenary_unit`, `very_hardy`, `power_charge`
-
-The names above are the game's own wording for these flags. A flag the mod's text never
-puts into words is left as the file writes it rather than given a meaning it never states.
 
 </details>
 

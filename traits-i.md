@@ -20,7 +20,7 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 
 </details>
 
-_No trigger in the file grants this trait. It comes from the campaign script, from birth, or from inheritance — the trait file itself does not say which._
+_No trigger grants this trait. It comes from the campaign script, from birth, or from inheritance._
 
 ---
 
@@ -39,7 +39,7 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 
 </details>
 
-_No trigger in the file grants this trait. It comes from the campaign script, from birth, or from inheritance — the trait file itself does not say which._
+_No trigger grants this trait. It comes from the campaign script, from birth, or from inheritance._
 
 ---
 
@@ -549,7 +549,7 @@ Appears on family members — generals, governors, leaders.
 
 > This man has been tasked with the defense of his homeland.
 
-_No trigger in the file grants this trait. It comes from the campaign script, from birth, or from inheritance — the trait file itself does not say which._
+_No trigger grants this trait. It comes from the campaign script, from birth, or from inheritance._
 
 ---
 
@@ -1700,7 +1700,7 @@ Appears on family members — generals, governors, leaders · sons inherit it 1%
 
 </details>
 
-_No trigger in the file grants this trait. It comes from the campaign script, from birth, or from inheritance — the trait file itself does not say which._
+_No trigger grants this trait. It comes from the campaign script, from birth, or from inheritance._
 
 ---
 
@@ -2112,7 +2112,7 @@ Appears on family members — generals, governors, leaders · sons inherit it 1%
 
 </details>
 
-_No trigger in the file grants this trait. It comes from the campaign script, from birth, or from inheritance — the trait file itself does not say which._
+_No trigger grants this trait. It comes from the campaign script, from birth, or from inheritance._
 
 ---
 

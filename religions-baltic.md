@@ -62,7 +62,7 @@ _No faction states this as its default religion._
 
 The temples and government levels test a separate list, `faction_religion_baltic`. It names **1** entry.
 
-**The two files disagree, and this page does not resolve it.** The alias names [Venedae](/Tarnholm/ris-wiki/wiki/factions-venedae), whose faction block gives a different default religion.
+**The two files disagree.** The alias names [Venedae](/Tarnholm/ris-wiki/wiki/factions-venedae), whose faction block gives a different default religion.
 
 ## What builds it
 

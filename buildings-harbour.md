@@ -4,7 +4,6 @@
 
 A single-level building: there is nothing to upgrade it into.
 
-Pictures are the game's own building art. Where a culture ships none of its own, the game falls back to another culture's, and that is what is shown here.
 
 ## Harbour Improvement
 
@@ -60,8 +59,6 @@ This building allows constructing one level above the max natural port level. Se
 
 <details>
 <summary>What the shorthands in those conditions stand for (10)</summary>
-
-These are the mod's own, quoted from the game files unchanged.
 
 | Shorthand | Stands for |
 |---|---|

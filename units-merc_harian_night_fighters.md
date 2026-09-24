@@ -4,7 +4,7 @@
 
 <a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_harian_night_fighters_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_harian_night_fighters.png" alt="Mercenary Harian Night Fighters unit card" width="164" align="right"></a>
 
-> **Mercenary.** Hired from a regional pool, not recruited from a building. The mod calls it "Harian Night Fighters"; this wiki prefixes "Mercenary" so the roster reads unambiguously.
+> **Mercenary.** Hired from a regional pool, not recruited from a building.
 
 **Class:** light · **Category:** infantry
 
@@ -66,12 +66,9 @@
 **In battle:** Can sap · Frighten nearby enemy infantry · Very good stamina
 
 <details>
-<summary>The full attribute list, as the unit file writes it (7)</summary>
+<summary>The full attribute list (7)</summary>
 
 `sea_faring`, `hide_forest`, `can_sap`, `frighten_foot`, `frighten_mounted`, `mercenary_unit`, `very_hardy`
-
-The names above are the game's own wording for these flags. A flag the mod's text never
-puts into words is left as the file writes it rather than given a meaning it never states.
 
 </details>
 

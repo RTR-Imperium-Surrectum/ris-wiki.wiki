@@ -46,7 +46,7 @@ Appears on family members — generals, governors, leaders · sons inherit it 1%
 
 </details>
 
-_No trigger in the file grants this trait. It comes from the campaign script, from birth, or from inheritance — the trait file itself does not say which._
+_No trigger grants this trait. It comes from the campaign script, from birth, or from inheritance._
 
 ---
 
@@ -65,7 +65,7 @@ Appears on family members — generals, governors, leaders · sons inherit it 1%
 
 </details>
 
-_No trigger in the file grants this trait. It comes from the campaign script, from birth, or from inheritance — the trait file itself does not say which._
+_No trigger grants this trait. It comes from the campaign script, from birth, or from inheritance._
 
 ---
 
@@ -157,7 +157,7 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 
 </details>
 
-_No trigger in the file grants this trait. It comes from the campaign script, from birth, or from inheritance — the trait file itself does not say which._
+_No trigger grants this trait. It comes from the campaign script, from birth, or from inheritance._
 
 ---
 
@@ -335,7 +335,7 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 
 </details>
 
-_No trigger in the file grants this trait. It comes from the campaign script, from birth, or from inheritance — the trait file itself does not say which._
+_No trigger grants this trait. It comes from the campaign script, from birth, or from inheritance._
 
 ---
 
@@ -381,7 +381,7 @@ Appears on family members — generals, governors, leaders.
 
 > This man recognizes no divine boundaries and has now done the unthinkable. After conquering a city, he ordered his soldiers to sack all the temples in the region. The army got rich, but the local priests and the populace will never forgive the sacrilege.
 
-_No trigger in the file grants this trait. It comes from the campaign script, from birth, or from inheritance — the trait file itself does not say which._
+_No trigger grants this trait. It comes from the campaign script, from birth, or from inheritance._
 
 ---
 
@@ -420,7 +420,7 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 
 </details>
 
-_No trigger in the file grants this trait. It comes from the campaign script, from birth, or from inheritance — the trait file itself does not say which._
+_No trigger grants this trait. It comes from the campaign script, from birth, or from inheritance._
 
 ---
 
@@ -688,7 +688,7 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 
 </details>
 
-_No trigger in the file grants this trait. It comes from the campaign script, from birth, or from inheritance — the trait file itself does not say which._
+_No trigger grants this trait. It comes from the campaign script, from birth, or from inheritance._
 
 ---
 
@@ -822,7 +822,7 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 
 </details>
 
-_No trigger in the file grants this trait. It comes from the campaign script, from birth, or from inheritance — the trait file itself does not say which._
+_No trigger grants this trait. It comes from the campaign script, from birth, or from inheritance._
 
 ---
 
@@ -841,7 +841,7 @@ Appears on family members — generals, governors, leaders · sons inherit it 1%
 
 </details>
 
-_No trigger in the file grants this trait. It comes from the campaign script, from birth, or from inheritance — the trait file itself does not say which._
+_No trigger grants this trait. It comes from the campaign script, from birth, or from inheritance._
 
 ---
 
@@ -900,7 +900,7 @@ Appears on family members — generals, governors, leaders · sons inherit it 1%
 
 </details>
 
-_No trigger in the file grants this trait. It comes from the campaign script, from birth, or from inheritance — the trait file itself does not say which._
+_No trigger grants this trait. It comes from the campaign script, from birth, or from inheritance._
 
 ---
 
@@ -1058,7 +1058,7 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 
 </details>
 
-_No trigger in the file grants this trait. It comes from the campaign script, from birth, or from inheritance — the trait file itself does not say which._
+_No trigger grants this trait. It comes from the campaign script, from birth, or from inheritance._
 
 ---
 
@@ -1077,7 +1077,7 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 
 </details>
 
-_No trigger in the file grants this trait. It comes from the campaign script, from birth, or from inheritance — the trait file itself does not say which._
+_No trigger grants this trait. It comes from the campaign script, from birth, or from inheritance._
 
 ---
 
@@ -1133,7 +1133,7 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 
 </details>
 
-_No trigger in the file grants this trait. It comes from the campaign script, from birth, or from inheritance — the trait file itself does not say which._
+_No trigger grants this trait. It comes from the campaign script, from birth, or from inheritance._
 
 ---
 
@@ -1152,7 +1152,7 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 
 </details>
 
-_No trigger in the file grants this trait. It comes from the campaign script, from birth, or from inheritance — the trait file itself does not say which._
+_No trigger grants this trait. It comes from the campaign script, from birth, or from inheritance._
 
 ---
 
@@ -1299,7 +1299,7 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 
 </details>
 
-_No trigger in the file grants this trait. It comes from the campaign script, from birth, or from inheritance — the trait file itself does not say which._
+_No trigger grants this trait. It comes from the campaign script, from birth, or from inheritance._
 
 ---
 
@@ -1373,7 +1373,7 @@ Appears on family members — generals, governors, leaders · sons inherit it 1%
 
 </details>
 
-_No trigger in the file grants this trait. It comes from the campaign script, from birth, or from inheritance — the trait file itself does not say which._
+_No trigger grants this trait. It comes from the campaign script, from birth, or from inheritance._
 
 ---
 
@@ -1392,7 +1392,7 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 
 </details>
 
-_No trigger in the file grants this trait. It comes from the campaign script, from birth, or from inheritance — the trait file itself does not say which._
+_No trigger grants this trait. It comes from the campaign script, from birth, or from inheritance._
 
 ---
 
@@ -1561,7 +1561,7 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 
 </details>
 
-_No trigger in the file grants this trait. It comes from the campaign script, from birth, or from inheritance — the trait file itself does not say which._
+_No trigger grants this trait. It comes from the campaign script, from birth, or from inheritance._
 
 ---
 
@@ -1580,7 +1580,7 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 
 </details>
 
-_No trigger in the file grants this trait. It comes from the campaign script, from birth, or from inheritance — the trait file itself does not say which._
+_No trigger grants this trait. It comes from the campaign script, from birth, or from inheritance._
 
 ---
 
@@ -1599,7 +1599,7 @@ Appears on family members — generals, governors, leaders · sons inherit it 1%
 
 </details>
 
-_No trigger in the file grants this trait. It comes from the campaign script, from birth, or from inheritance — the trait file itself does not say which._
+_No trigger grants this trait. It comes from the campaign script, from birth, or from inheritance._
 
 ---
 
@@ -1722,7 +1722,7 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 
 </details>
 
-_No trigger in the file grants this trait. It comes from the campaign script, from birth, or from inheritance — the trait file itself does not say which._
+_No trigger grants this trait. It comes from the campaign script, from birth, or from inheritance._
 
 ---
 
@@ -1907,7 +1907,7 @@ Appears on family members — generals, governors, leaders · sons inherit it 1%
 
 </details>
 
-_No trigger in the file grants this trait. It comes from the campaign script, from birth, or from inheritance — the trait file itself does not say which._
+_No trigger grants this trait. It comes from the campaign script, from birth, or from inheritance._
 
 ---
 
@@ -1919,7 +1919,7 @@ Appears on family members — generals, governors, leaders.
 
 > Rejoice great General! Thanks to your great victory in the previous military campaign, you and your victorious army will now triumphantly walk throught the streets of our beautiful and splendid city!
 
-_No trigger in the file grants this trait. It comes from the campaign script, from birth, or from inheritance — the trait file itself does not say which._
+_No trigger grants this trait. It comes from the campaign script, from birth, or from inheritance._
 
 ---
 
@@ -2007,7 +2007,7 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 
 </details>
 
-_No trigger in the file grants this trait. It comes from the campaign script, from birth, or from inheritance — the trait file itself does not say which._
+_No trigger grants this trait. It comes from the campaign script, from birth, or from inheritance._
 
 ---
 
@@ -2240,7 +2240,7 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 
 </details>
 
-_No trigger in the file grants this trait. It comes from the campaign script, from birth, or from inheritance — the trait file itself does not say which._
+_No trigger grants this trait. It comes from the campaign script, from birth, or from inheritance._
 
 ---
 
@@ -2278,7 +2278,7 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 
 </details>
 
-_No trigger in the file grants this trait. It comes from the campaign script, from birth, or from inheritance — the trait file itself does not say which._
+_No trigger grants this trait. It comes from the campaign script, from birth, or from inheritance._
 
 ---
 

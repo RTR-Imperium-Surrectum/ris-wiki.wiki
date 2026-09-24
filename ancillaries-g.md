@@ -318,7 +318,7 @@ Acquisition is tied to the trait: [Rational Beliefs](/Tarnholm/ris-wiki/wiki/tra
 
 > This man has been elected to the office of General.
 
-_No trigger in the file grants this — it comes from the campaign script or an event, and is listed here because the game still shows it when it arrives._
+_No trigger grants this — it comes from the campaign script or an event._
 
 ---
 
@@ -330,7 +330,7 @@ _No trigger in the file grants this — it comes from the campaign script or an 
 
 > This man has been elected to the office of General.
 
-_No trigger in the file grants this — it comes from the campaign script or an event, and is listed here because the game still shows it when it arrives._
+_No trigger grants this — it comes from the campaign script or an event._
 
 ---
 
@@ -342,7 +342,7 @@ _No trigger in the file grants this — it comes from the campaign script or an 
 
 > This man has been elected to the office of General.
 
-_No trigger in the file grants this — it comes from the campaign script or an event, and is listed here because the game still shows it when it arrives._
+_No trigger grants this — it comes from the campaign script or an event._
 
 ---
 
@@ -1282,6 +1282,6 @@ Acquisition is tied to the trait: [Sneaky](/Tarnholm/ris-wiki/wiki/traits-agents
 
 </details>
 
-_No trigger in the file grants this — it comes from the campaign script or an event, and is listed here because the game still shows it when it arrives._
+_No trigger grants this — it comes from the campaign script or an event._
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

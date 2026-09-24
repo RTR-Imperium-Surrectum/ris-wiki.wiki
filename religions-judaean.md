@@ -47,7 +47,7 @@ Internal token `judaean`, in the Judaean group. **10** of 1,312 regions · named
 | [Ombites Nomos](/Tarnholm/ris-wiki/wiki/regions-Ombites_Nomos) | 10% |
 | [Abilene](/Tarnholm/ris-wiki/wiki/regions-Abilene) | 5% |
 
-The two vocabularies do not line up exactly. **2** regions name this people but carry no belief tag for it — [Abilene](/Tarnholm/ris-wiki/wiki/regions-Abilene), [Judaeans Region](/Tarnholm/ris-wiki/wiki/regions-Judaeans_Region). **0** carry the tag without naming the people. Which of the two the mod means as authoritative is **not determined**; both are shown.
+The two vocabularies do not line up exactly. **2** regions name this people but carry no belief tag for it — [Abilene](/Tarnholm/ris-wiki/wiki/regions-Abilene), [Judaeans Region](/Tarnholm/ris-wiki/wiki/regions-Judaeans_Region). **0** carry the tag without naming the people. Which of the two the mod means as authoritative is **not determined**.
 
 ## Who follows it
 
@@ -59,7 +59,7 @@ The two vocabularies do not line up exactly. **2** regions name this people but 
 
 The temples and government levels test a separate list, `faction_religion_judaean`. It names **1** entry.
 
-The two agree exactly on who follows this belief.
+
 
 ## What builds it
 

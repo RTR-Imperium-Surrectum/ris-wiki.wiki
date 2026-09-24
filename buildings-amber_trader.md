@@ -6,7 +6,6 @@
 
 **Amber Collectors (Urban) → Amber Merchants' Exchange (Urban) → Amber Exports (Urban)**
 
-Pictures are the game's own building art. Where a culture ships none of its own, the game falls back to another culture's, and that is what is shown here.
 
 
 ## Levels at a glance
@@ -146,8 +145,6 @@ The amber trade has grown so lucrative that other regions now look on with envy,
 
 <details>
 <summary>What the shorthands in those conditions stand for (5)</summary>
-
-These are the mod's own, quoted from the game files unchanged.
 
 | Shorthand | Stands for |
 |---|---|

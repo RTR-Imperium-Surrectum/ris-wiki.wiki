@@ -6,7 +6,6 @@
 
 **Nomad Communal Herding (Husbandry) → Water Covenants (Husbandry) → Breeding Stock Exchanges (Husbandry)**
 
-Pictures are the game's own building art. Where a culture ships none of its own, the game falls back to another culture's, and that is what is shown here.
 
 
 ## Levels at a glance
@@ -227,8 +226,6 @@ Tip: put any building in the building queue (and only that one) and look at the 
 
 <details>
 <summary>What the shorthands in those conditions stand for (7)</summary>
-
-These are the mod's own, quoted from the game files unchanged.
 
 | Shorthand | Stands for |
 |---|---|

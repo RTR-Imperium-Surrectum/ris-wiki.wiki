@@ -60,7 +60,7 @@ Internal token `phrygian`, in the Anatolian group. **17** of 1,312 regions · na
 
 </details>
 
-The two vocabularies do not line up exactly. **3** regions name this people but carry no belief tag for it — [Attike](/Tarnholm/ris-wiki/wiki/regions-Attike), [Peiraieus](/Tarnholm/ris-wiki/wiki/regions-Peiraieus), [Mlaundos](/Tarnholm/ris-wiki/wiki/regions-Mlaundos). **0** carry the tag without naming the people. Which of the two the mod means as authoritative is **not determined**; both are shown.
+The two vocabularies do not line up exactly. **3** regions name this people but carry no belief tag for it — [Attike](/Tarnholm/ris-wiki/wiki/regions-Attike), [Peiraieus](/Tarnholm/ris-wiki/wiki/regions-Peiraieus), [Mlaundos](/Tarnholm/ris-wiki/wiki/regions-Mlaundos). **0** carry the tag without naming the people. Which of the two the mod means as authoritative is **not determined**.
 
 ## Who follows it
 

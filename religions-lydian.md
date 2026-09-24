@@ -45,7 +45,7 @@ Internal token `lydian`, in the Anatolian group. **8** of 1,312 regions · named
 | [Attike](/Tarnholm/ris-wiki/wiki/regions-Attike) | 5% |
 | [Peiraieus](/Tarnholm/ris-wiki/wiki/regions-Peiraieus) | 5% |
 
-The two vocabularies do not line up exactly. **2** regions name this people but carry no belief tag for it — [Attike](/Tarnholm/ris-wiki/wiki/regions-Attike), [Peiraieus](/Tarnholm/ris-wiki/wiki/regions-Peiraieus). **0** carry the tag without naming the people. Which of the two the mod means as authoritative is **not determined**; both are shown.
+The two vocabularies do not line up exactly. **2** regions name this people but carry no belief tag for it — [Attike](/Tarnholm/ris-wiki/wiki/regions-Attike), [Peiraieus](/Tarnholm/ris-wiki/wiki/regions-Peiraieus). **0** carry the tag without naming the people. Which of the two the mod means as authoritative is **not determined**.
 
 ## Who follows it
 

@@ -60,7 +60,7 @@ Appears on family members — generals, governors, leaders · pulls against [Pas
 
 </details>
 
-_No trigger in the file grants this trait. It comes from the campaign script, from birth, or from inheritance — the trait file itself does not say which._
+_No trigger grants this trait. It comes from the campaign script, from birth, or from inheritance._
 
 ---
 
@@ -1735,7 +1735,7 @@ Appears on family members — generals, governors, leaders · pulls against [Dic
 
 </details>
 
-_No trigger in the file grants this trait. It comes from the campaign script, from birth, or from inheritance — the trait file itself does not say which._
+_No trigger grants this trait. It comes from the campaign script, from birth, or from inheritance._
 
 ---
 
@@ -1945,7 +1945,7 @@ Appears on family members — generals, governors, leaders.
 
 > This man’s claim to fame is simple: he’s the founder of his dynasty. While others may have noble blood or great achievements, he has the satisfaction of knowing that without him, there’d be no legacy at all. He reminds people of this frequently, and with good reason.
 
-_No trigger in the file grants this trait. It comes from the campaign script, from birth, or from inheritance — the trait file itself does not say which._
+_No trigger grants this trait. It comes from the campaign script, from birth, or from inheritance._
 
 ---
 

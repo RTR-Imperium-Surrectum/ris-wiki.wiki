@@ -178,7 +178,7 @@ Sarsinates begins with **1 settlement** and **3,200** people.
 | [Chersonesian Hoplites](/Tarnholm/ris-wiki/wiki/units-chersonesian_hoplites) | Garrison Building or Tier 1 Military Industrial Complex · Chersonesian area of recruitment · Any Government \| Tier 2 Colony not built |
 | [Chian Horophylakes](/Tarnholm/ris-wiki/wiki/units-chian_horophylakes) | Tier 2 Military Industrial Complex · Chian area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built |
 | [Massagetae Cataphracts](/Tarnholm/ris-wiki/wiki/units-chorasmian_heavy_cavalry) | Tier 2 Military Industrial Complex · Massagetan area of recruitment · Dependency only \| Tier 1 Colony not built |
-| [Cilician Archers](/Tarnholm/ris-wiki/wiki/units-cilician_archers) | Garrison Building or Tier 1 Military Industrial Complex · Cilician area of recruitment · Any Government \| Tier 2 Colony not built |
+| [Cilician Neocretan Archers](/Tarnholm/ris-wiki/wiki/units-cilician_archers) | Garrison Building or Tier 1 Military Industrial Complex · Cilician area of recruitment · Any Government \| Tier 2 Colony not built |
 | [Cilician Brigands](/Tarnholm/ris-wiki/wiki/units-cilician_brigands) | Garrison Building or Tier 1 Military Industrial Complex · Cilician area of recruitment · Any Government \| Tier 2 Colony not built |
 | [Cilician Cavalry](/Tarnholm/ris-wiki/wiki/units-cilician_cavalry) | Tier 2 Military Industrial Complex · Cilician area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built |
 | [Cilician Pirates](/Tarnholm/ris-wiki/wiki/units-cilician_pirates) | Garrison Building or Tier 1 Military Industrial Complex · Cilician area of recruitment · Any Government \| Tier 2 Colony not built |
@@ -499,7 +499,7 @@ Sarsinates begins with **1 settlement** and **3,200** people.
 | [Thynoi Clubmen](/Tarnholm/ris-wiki/wiki/units-thynoi_clubmen) | Garrison Building or Tier 1 Military Industrial Complex · Thynian area of recruitment · Any Government \| Tier 2 Colony not built |
 | [Towered Forest Elephants](/Tarnholm/ris-wiki/wiki/units-towered_forest_elephants) | Tier 2 Military Industrial Complex · Elephants · not Indian area of recruitment · not Greco bactrian area of recruitment · not Seleucid · not Babylonian area of recruitment · not Syrian area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built |
 | [Celtic Cavalry](/Tarnholm/ris-wiki/wiki/units-treverian_noble_cavalry) | Tier 2 Military Industrial Complex · Gallic area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built |
-| [Slavic Infantry](/Tarnholm/ris-wiki/wiki/units-venedic_woodsmen) | Garrison Building or Tier 1 Military Industrial Complex · Venedic area of recruitment · Any Government \| Tier 2 Colony not built |
+| [Venedic Infantry](/Tarnholm/ris-wiki/wiki/units-venedic_woodsmen) | Garrison Building or Tier 1 Military Industrial Complex · Venedic area of recruitment · Any Government \| Tier 2 Colony not built |
 | [Aeduan Cavalry](/Tarnholm/ris-wiki/wiki/units-venetic_cavalry) | Tier 2 Military Industrial Complex · Aeduian area of recruitment · Dependency only \| Tier 1 Colony not built |
 | [Scordisci Skirmishers](/Tarnholm/ris-wiki/wiki/units-venetic_skirmishers) | Garrison Building or Tier 1 Military Industrial Complex · Scordiscian area of recruitment · Any Government \| Tier 2 Colony not built |
 | [Vestini Axemen](/Tarnholm/ris-wiki/wiki/units-vestini_axemen) | Tier 2 Military Industrial Complex · Marrucinian area of recruitment · Dependency only \| Tier 1 Colony not built |

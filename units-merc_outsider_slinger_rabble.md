@@ -2,7 +2,7 @@
 
 [← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-> **Mercenary.** Hired from a regional pool, not recruited from a building. The mod calls it "Outsider Slinger Rabble"; this wiki prefixes "Mercenary" so the roster reads unambiguously.
+> **Mercenary.** Hired from a regional pool, not recruited from a building.
 
 **Class:** missile · **Category:** infantry
 
@@ -64,12 +64,9 @@
 **In battle:** Can hide in long grass · Very good stamina
 
 <details>
-<summary>The full attribute list, as the unit file writes it (5)</summary>
+<summary>The full attribute list (5)</summary>
 
 `sea_faring`, `hide_forest`, `hide_long_grass`, `mercenary_unit`, `very_hardy`
-
-The names above are the game's own wording for these flags. A flag the mod's text never
-puts into words is left as the file writes it rather than given a meaning it never states.
 
 </details>
 

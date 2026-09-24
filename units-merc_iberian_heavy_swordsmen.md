@@ -4,7 +4,7 @@
 
 <a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_iberian_heavy_swordsmen_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_iberian_heavy_swordsmen.png" alt="Mercenary Scutarii Spearmen unit card" width="164" align="right"></a>
 
-> **Mercenary.** Hired from a regional pool, not recruited from a building. The mod already names it as one.
+> **Mercenary.** Hired from a regional pool, not recruited from a building.
 
 **Class:** spearmen · **Category:** infantry · **Men per unit:** 40
 
@@ -68,12 +68,9 @@
 **In battle:** Can hide in long grass · Can sap · Very good stamina
 
 <details>
-<summary>The full attribute list, as the unit file writes it (6)</summary>
+<summary>The full attribute list (6)</summary>
 
 `sea_faring`, `hide_forest`, `hide_long_grass`, `can_sap`, `mercenary_unit`, `very_hardy`
-
-The names above are the game's own wording for these flags. A flag the mod's text never
-puts into words is left as the file writes it rather than given a meaning it never states.
 
 </details>
 

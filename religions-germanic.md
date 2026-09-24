@@ -124,7 +124,7 @@ Internal token `germanic`, in the Germanic group. **83** of 1,312 regions · nam
 
 </details>
 
-The two vocabularies do not line up exactly. **1** region names this people but carries no belief tag for it — [Volcaea](/Tarnholm/ris-wiki/wiki/regions-Volcaea). **0** carry the tag without naming the people. Which of the two the mod means as authoritative is **not determined**; both are shown.
+The two vocabularies do not line up exactly. **1** region names this people but carries no belief tag for it — [Volcaea](/Tarnholm/ris-wiki/wiki/regions-Volcaea). **0** carry the tag without naming the people. Which of the two the mod means as authoritative is **not determined**.
 
 ## Who follows it
 
@@ -156,7 +156,7 @@ The two vocabularies do not line up exactly. **1** region names this people but 
 
 The temples and government levels test a separate list, `faction_religion_germanic`. It names **14** entries.
 
-**The two files disagree, and this page does not resolve it.** [Germanics](/Tarnholm/ris-wiki/wiki/factions-germanics), [Venedae](/Tarnholm/ris-wiki/wiki/factions-venedae) declare this as their default religion but are not in the alias, so the buildings file will not treat them as Germanic.
+**The two files disagree.** [Germanics](/Tarnholm/ris-wiki/wiki/factions-germanics), [Venedae](/Tarnholm/ris-wiki/wiki/factions-venedae) declare this as their default religion but are not in the alias, so the buildings file will not treat them as Germanic.
 
 ## What builds it
 

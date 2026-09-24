@@ -6,7 +6,6 @@
 
 **Small School (Civic) → Academy (Civic) → Great Academy (Civic) → Mouseion and the Great Library → Library of Pergamum → Plato's Academy**
 
-Pictures are the game's own building art. Where a culture ships none of its own, the game falls back to another culture's, and that is what is shown here.
 
 
 ## Levels at a glance
@@ -492,8 +491,6 @@ This building complex can be improved as the settlement grows in size and import
 
 <details>
 <summary>What the shorthands in those conditions stand for (14)</summary>
-
-These are the mod's own, quoted from the game files unchanged.
 
 | Shorthand | Stands for |
 |---|---|

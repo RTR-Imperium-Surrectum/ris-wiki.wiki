@@ -6,7 +6,6 @@
 
 **Farms → Farms+1 → Farms+2 → Farms+3 → Farms+4**
 
-Pictures are the game's own building art. Where a culture ships none of its own, the game falls back to another culture's, and that is what is shown here.
 
 
 ## Levels at a glance
@@ -212,8 +211,6 @@ _The game files carry no description for this level — every culture's entry is
 
 <details>
 <summary>What the shorthands in those conditions stand for (11)</summary>
-
-These are the mod's own, quoted from the game files unchanged.
 
 | Shorthand | Stands for |
 |---|---|

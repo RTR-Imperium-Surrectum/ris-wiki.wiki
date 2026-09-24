@@ -91,7 +91,7 @@
 
 </details>
 
-_No trigger in the file grants this — it comes from the campaign script or an event, and is listed here because the game still shows it when it arrives._
+_No trigger grants this — it comes from the campaign script or an event._
 
 ---
 
@@ -213,7 +213,7 @@ Acquisition is tied to traits: [Reverent](/Tarnholm/ris-wiki/wiki/traits-r#rever
 
 > A Greek philosopher, originally from Carthage, who was head of the New Academy of Athens from 127/126 BCE. He characterized the wise man as one who suspends judgment about the objectivity of man’s knowledge. He was the pupil and literary exponent of Carneades and asserted, against other philosophers, that Carneades never disclosed a preference for any epistemological doctrine. His works were highly regarded by, unexpectly, the Romans.
 
-_No trigger in the file grants this — it comes from the campaign script or an event, and is listed here because the game still shows it when it arrives._
+_No trigger grants this — it comes from the campaign script or an event._
 
 ---
 
@@ -507,7 +507,7 @@ Acquisition is tied to the trait: [Feeling Poorly](/Tarnholm/ris-wiki/wiki/trait
 
 </details>
 
-_No trigger in the file grants this — it comes from the campaign script or an event, and is listed here because the game still shows it when it arrives._
+_No trigger grants this — it comes from the campaign script or an event._
 
 ---
 
@@ -576,7 +576,7 @@ Acquisition is tied to the trait: [Gourmet of Life](/Tarnholm/ris-wiki/wiki/trai
 
 </details>
 
-_No trigger in the file grants this — it comes from the campaign script or an event, and is listed here because the game still shows it when it arrives._
+_No trigger grants this — it comes from the campaign script or an event._
 
 ---
 
@@ -595,7 +595,7 @@ _No trigger in the file grants this — it comes from the campaign script or an 
 
 </details>
 
-_No trigger in the file grants this — it comes from the campaign script or an event, and is listed here because the game still shows it when it arrives._
+_No trigger grants this — it comes from the campaign script or an event._
 
 ---
 

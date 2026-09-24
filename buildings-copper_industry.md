@@ -4,7 +4,6 @@
 
 A single-level building: there is nothing to upgrade it into.
 
-Pictures are the game's own building art. Where a culture ships none of its own, the game falls back to another culture's, and that is what is shown here.
 
 ## Copper Exports (Special exports)
 
@@ -83,8 +82,6 @@ It’s a bustling hub of industry, commerce, and endless haggling for that extra
 
 <details>
 <summary>What the shorthands in those conditions stand for (5)</summary>
-
-These are the mod's own, quoted from the game files unchanged.
 
 | Shorthand | Stands for |
 |---|---|

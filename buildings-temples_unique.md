@@ -6,7 +6,6 @@
 
 **Acropolis of Athens → Capitoline Temple of Jupiter Optimus Maximus → Stonehenge → The Carnac Stones → The Oracle of Delphi → The Oracle of Dodona → Sanctuary of Asklepios → Karahunj → The Temple of Anahita at Ecbatana → Kogaionon → Persepolis → Paradise of Daphne → Pillars of Herakles → The Second Temple of Yahweh at Jerusalem → The Tophet of Carthage → The Oracle of Amon at Siwa → Temple of Herakles-Melqart at Gades**
 
-Pictures are the game's own building art. Where a culture ships none of its own, the game falls back to another culture's, and that is what is shown here.
 
 
 ## Levels at a glance
@@ -775,8 +774,6 @@ The Greeks and Romans insist on calling Lord Melqart ‘Herakles’ or ‘Tyrian
 
 <details>
 <summary>What the shorthands in those conditions stand for (10)</summary>
-
-These are the mod's own, quoted from the game files unchanged.
 
 | Shorthand | Stands for |
 |---|---|

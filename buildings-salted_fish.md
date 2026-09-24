@@ -6,7 +6,6 @@
 
 **Fish Salter (Urban) → Salted Fish Market (Urban) → Garum Factory (Urban)**
 
-Pictures are the game's own building art. Where a culture ships none of its own, the game falls back to another culture's, and that is what is shown here.
 
 
 ## Levels at a glance
@@ -168,8 +167,6 @@ _Wording varies by culture: 2 versions of this description exist in the game fil
 
 <details>
 <summary>What the shorthands in those conditions stand for (4)</summary>
-
-These are the mod's own, quoted from the game files unchanged.
 
 | Shorthand | Stands for |
 |---|---|

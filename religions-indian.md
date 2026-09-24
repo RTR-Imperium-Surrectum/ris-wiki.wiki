@@ -77,7 +77,7 @@ Internal token `indian`, in the Indian group. **34** of 1,312 regions · named a
 
 </details>
 
-The two vocabularies do not line up exactly. **3** regions name this people but carry no belief tag for it — [Gedrosia](/Tarnholm/ris-wiki/wiki/regions-Gedrosia), [Oreitaia](/Tarnholm/ris-wiki/wiki/regions-Oreitaia), [Indians Region](/Tarnholm/ris-wiki/wiki/regions-Indians_Region). **0** carry the tag without naming the people. Which of the two the mod means as authoritative is **not determined**; both are shown.
+The two vocabularies do not line up exactly. **3** regions name this people but carry no belief tag for it — [Gedrosia](/Tarnholm/ris-wiki/wiki/regions-Gedrosia), [Oreitaia](/Tarnholm/ris-wiki/wiki/regions-Oreitaia), [Indians Region](/Tarnholm/ris-wiki/wiki/regions-Indians_Region). **0** carry the tag without naming the people. Which of the two the mod means as authoritative is **not determined**.
 
 ## Who follows it
 
@@ -90,7 +90,7 @@ The two vocabularies do not line up exactly. **3** regions name this people but 
 
 The temples and government levels test a separate list, `faction_religion_indian`. It names **1** entry.
 
-**The two files disagree, and this page does not resolve it.** [Indians](/Tarnholm/ris-wiki/wiki/factions-indians) declares this as its default religion but is not in the alias, so the buildings file will not treat it as Indian.
+**The two files disagree.** [Indians](/Tarnholm/ris-wiki/wiki/factions-indians) declares this as its default religion but is not in the alias, so the buildings file will not treat it as Indian.
 
 ## What builds it
 

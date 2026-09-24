@@ -69,12 +69,9 @@
 **In battle:** Good stamina
 
 <details>
-<summary>The full attribute list, as the unit file writes it (3)</summary>
+<summary>The full attribute list (3)</summary>
 
 `sea_faring`, `hide_forest`, `hardy`
-
-The names above are the game's own wording for these flags. A flag the mod's text never
-puts into words is left as the file writes it rather than given a meaning it never states.
 
 </details>
 

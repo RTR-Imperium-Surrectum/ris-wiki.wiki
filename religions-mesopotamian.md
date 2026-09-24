@@ -58,7 +58,7 @@ Internal token `mesopotamian`, in the Mesopotamian group. **17** of 1,312 region
 
 </details>
 
-The two vocabularies do not line up exactly. **1** region names this people but carries no belief tag for it — [Chaldaia](/Tarnholm/ris-wiki/wiki/regions-Chaldaia). **0** carry the tag without naming the people. Which of the two the mod means as authoritative is **not determined**; both are shown.
+The two vocabularies do not line up exactly. **1** region names this people but carries no belief tag for it — [Chaldaia](/Tarnholm/ris-wiki/wiki/regions-Chaldaia). **0** carry the tag without naming the people. Which of the two the mod means as authoritative is **not determined**.
 
 ## Who follows it
 
@@ -70,7 +70,7 @@ The two vocabularies do not line up exactly. **1** region names this people but 
 
 The temples and government levels test a separate list, `faction_religion_mesopotamian`. It names **1** entry.
 
-The two agree exactly on who follows this belief.
+
 
 ## What builds it
 

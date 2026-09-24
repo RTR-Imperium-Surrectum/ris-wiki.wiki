@@ -152,7 +152,7 @@ Internal token `dorian`, in the hellenic group. **105** of 1,312 regions · name
 
 </details>
 
-The two vocabularies do not line up exactly. **7** regions name this people but carry no belief tag for it — [Maleth](/Tarnholm/ris-wiki/wiki/regions-Maleth), [Qart-Khadasht](/Tarnholm/ris-wiki/wiki/regions-Qart-Khadasht), [Attike](/Tarnholm/ris-wiki/wiki/regions-Attike), [Peiraieus](/Tarnholm/ris-wiki/wiki/regions-Peiraieus), [Hesperos Pamphylia](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Pamphylia), [Kilikia](/Tarnholm/ris-wiki/wiki/regions-Kilikia), [Ammonia](/Tarnholm/ris-wiki/wiki/regions-Ammonia). **0** carry the tag without naming the people. Which of the two the mod means as authoritative is **not determined**; both are shown.
+The two vocabularies do not line up exactly. **7** regions name this people but carry no belief tag for it — [Maleth](/Tarnholm/ris-wiki/wiki/regions-Maleth), [Qart-Khadasht](/Tarnholm/ris-wiki/wiki/regions-Qart-Khadasht), [Attike](/Tarnholm/ris-wiki/wiki/regions-Attike), [Peiraieus](/Tarnholm/ris-wiki/wiki/regions-Peiraieus), [Hesperos Pamphylia](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Pamphylia), [Kilikia](/Tarnholm/ris-wiki/wiki/regions-Kilikia), [Ammonia](/Tarnholm/ris-wiki/wiki/regions-Ammonia). **0** carry the tag without naming the people. Which of the two the mod means as authoritative is **not determined**.
 
 ## Who follows it
 
@@ -185,7 +185,7 @@ The two vocabularies do not line up exactly. **7** regions name this people but 
 
 The temples and government levels test a separate list, `faction_religion_dorian`. It names **17** entries.
 
-The two agree exactly on who follows this belief.
+
 
 ## What builds it
 

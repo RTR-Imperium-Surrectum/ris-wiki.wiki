@@ -35,7 +35,7 @@ Every faction has a default belief. All 11 Scythian factions carry the same one.
 
 This culture has its own strategy-map buildings: **4** of the 6 rungs have a block, with **7** wall models between them.
 
-**How far this culture's ladder goes is stated two ways, and this page does not pick one.** It is given `max settlement level: huge_city`, which reaches Huge city, but there is no strategy-map block at Large city or Huge city — so no model and no card for those rungs. Which of the two the engine obeys is **not determined**.
+**How far this culture's ladder goes is stated two ways.** It is given `max settlement level: huge_city`, which reaches Huge city, but there is no strategy-map block at Large city or Huge city — so no model and no card for those rungs. Which of the two the engine obeys is **not determined**.
 
 <details>
 <summary>What is drawn at each size (4)</summary>

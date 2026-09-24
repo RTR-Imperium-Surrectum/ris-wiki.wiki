@@ -30,8 +30,6 @@ spawn scripts and what it gives them at the campaign start.
 
 `dummies` · culture [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/ionian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Ionian](/Tarnholm/ris-wiki/wiki/religions-ionian) · Nothin but a bunch of dummies
 
-The mod's own text for this faction, verbatim:
-
 > These Dummies can't tell left from right! Go ahead and sit back, relax, let Eddopolis do nothing and see the world go 'round!
 >
 > SERIOUS NOTE: this faction is to be used for AI testing only.
@@ -70,8 +68,6 @@ _…and 440 more._
 
 `hellenistic_rebels` · culture [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic) · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/macedonian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Macedonian](/Tarnholm/ris-wiki/wiki/religions-macedonian) · Greek units with some unique cavalry and infantry
 
-The mod's own text for this faction, verbatim:
-
 > No description.
 
 Placed on the map by the campaign script, not chosen: `hellenistic_rebels_revolt.txt` in `spawn_scripts/` names it.
@@ -81,8 +77,6 @@ Placed on the map by the campaign script, not chosen: `hellenistic_rebels_revolt
 ### Ptolemaic Rebels
 
 `ptolemaic_rebels` · culture [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/macedonian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Macedonian](/Tarnholm/ris-wiki/wiki/religions-macedonian) · Diverse roster of professional infantry, phalangites, cavalry and native auxiliaries
-
-The mod's own text for this faction, verbatim:
 
 > This faction does not need a description to be written, since it triggers amidst a campaign in a scripted event.
 
@@ -95,8 +89,6 @@ Placed on the map by the campaign script, not chosen: `ptolemaic_revolt1.txt` in
 ### Roman Rebels (`roman_rebels_1`)
 
 `roman_rebels_1` · culture [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/italic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Italic](/Tarnholm/ris-wiki/wiki/religions-italic) · Legionary infantry and supporting auxiliary troops, limited cavalry
-
-The mod's own text for this faction, verbatim:
 
 > The founding of Rome is shrouded in legend. Legend has it, for example, that the Romans can trace their ancestry back to Aeneas, the hero who escaped from the sack of Troy. The founding of Rome also involves violence and murder. Viewed in a certain light, much of subsequent Roman history can be seen as a continuation of these aggressive ways. Since this time, the Romans have kept fine traditions of warfare and high-stakes (or even murderous) politics.
 >
@@ -121,8 +113,6 @@ Placed on the map by the campaign script, not chosen: `civil_war_2_blue.txt`, `c
 
 `roman_rebels_2` · culture [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/italic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Italic](/Tarnholm/ris-wiki/wiki/religions-italic) · Legionary infantry and supporting auxiliary troops, limited cavalry
 
-The mod's own text for this faction, verbatim:
-
 > The city of Rome had a violent foundation, one that mirrors much of the political and military infighting that happens between the great families of Rome. Romulus murdered Remus for jumping over the walls of the city, and then named himself King and renamed the city in his own honour. The patrician families of Rome claim descent from the adventurers, exiles and warriors Romulus recruited to help establish his city. The Scipii should be numbered among these ancient bloodlines.
 >
 > They are not, perhaps, of quite the first rank, although this in itself means that they are keen to prove themselves the equal of any other Romans, but they are certainly among the optimates, the aristocracy of the city, and have been for many generations. They are important people, used to the privileges of rank and the usages of power, both to further Rome’s ambitions and that of their own family. They have also produced able politicians and generals - the two go hand-in-hand in Rome, as political success rarely comes without success on the battlefield.
@@ -146,8 +136,6 @@ _No spawn script in `spawn_scripts/` names it._
 
 `seleucid_rebels` · culture [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/macedonian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Macedonian](/Tarnholm/ris-wiki/wiki/religions-macedonian) · Versatile mix of pike phalanxes, elite skirmisher infantry and strong cavalry
 
-The mod's own text for this faction, verbatim:
-
 > This faction does not need a description to be written, since it triggers amidst a campaign in a scripted event.
 
 Placed on the map by the campaign script, not chosen: `seleucid_revolt1.txt` in `spawn_scripts/` names it.
@@ -167,8 +155,6 @@ Placed on the map by the campaign script, not chosen: `seleucid_revolt1.txt` in 
 
 `seleucid_rebels2` · culture [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/macedonian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Macedonian](/Tarnholm/ris-wiki/wiki/religions-macedonian) · Powerful selection of pike phalanxes, heavy cataphract cavalry and elephants
 
-The mod's own text for this faction, verbatim:
-
 > This faction does not need a description to be written, since it triggers amidst a campaign in a scripted event.
 
 Placed on the map by the campaign script, not chosen: `seleucid_revolt2.txt` in `spawn_scripts/` names it.
@@ -180,8 +166,6 @@ Placed on the map by the campaign script, not chosen: `seleucid_revolt2.txt` in 
 ### The Roman Senate
 
 `roman_senate` · culture [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/italic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Italic](/Tarnholm/ris-wiki/wiki/religions-italic) · Legionary infantry and supporting auxiliary troops, limited cavalry
-
-The mod's own text for this faction, verbatim:
 
 > This faction should not be played as unless you are ready for glitches and CTDs
 

@@ -6,7 +6,6 @@
 
 **Toolmakers' Workshop (Industry) → Metalwork Artisans (Industry) → Metalworking District (Industry)**
 
-Pictures are the game's own building art. Where a culture ships none of its own, the game falls back to another culture's, and that is what is shown here.
 
 
 ## Levels at a glance
@@ -198,8 +197,6 @@ The regional governor recently attempted to tax our profits at a higher rate but
 
 <details>
 <summary>What the shorthands in those conditions stand for (7)</summary>
-
-These are the mod's own, quoted from the game files unchanged.
 
 | Shorthand | Stands for |
 |---|---|

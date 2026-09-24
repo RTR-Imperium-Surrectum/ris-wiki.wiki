@@ -2,6 +2,8 @@
 
 [← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/pisidian_brigands_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/pisidian_brigands.png" alt="Pisidian Brigands unit card" width="164" align="right"></a>
+
 **Class:** light · **Category:** infantry · **Men per unit:** 60
 
 ## Stats
@@ -64,12 +66,9 @@
 **In battle:** Can sap · Very good stamina
 
 <details>
-<summary>The full attribute list, as the unit file writes it (4)</summary>
+<summary>The full attribute list (4)</summary>
 
 `sea_faring`, `hide_forest`, `can_sap`, `very_hardy`
-
-The names above are the game's own wording for these flags. A flag the mod's text never
-puts into words is left as the file writes it rather than given a meaning it never states.
 
 </details>
 

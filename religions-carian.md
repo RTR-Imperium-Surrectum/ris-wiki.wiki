@@ -46,7 +46,7 @@ Internal token `carian`, in the Anatolian group. **7** of 1,312 regions · named
 | [Memphites-Letopolites Nomoi](/Tarnholm/ris-wiki/wiki/regions-Memphites-Letopolites_Nomoi) | 5% |
 | [Peiraieus](/Tarnholm/ris-wiki/wiki/regions-Peiraieus) | 5% |
 
-The two vocabularies do not line up exactly. **4** regions name this people but carry no belief tag for it — [Attike](/Tarnholm/ris-wiki/wiki/regions-Attike), [Peiraieus](/Tarnholm/ris-wiki/wiki/regions-Peiraieus), [Latmikos Kolpos](/Tarnholm/ris-wiki/wiki/regions-Latmikos_Kolpos), [Memphites-Letopolites Nomoi](/Tarnholm/ris-wiki/wiki/regions-Memphites-Letopolites_Nomoi). **0** carry the tag without naming the people. Which of the two the mod means as authoritative is **not determined**; both are shown.
+The two vocabularies do not line up exactly. **4** regions name this people but carry no belief tag for it — [Attike](/Tarnholm/ris-wiki/wiki/regions-Attike), [Peiraieus](/Tarnholm/ris-wiki/wiki/regions-Peiraieus), [Latmikos Kolpos](/Tarnholm/ris-wiki/wiki/regions-Latmikos_Kolpos), [Memphites-Letopolites Nomoi](/Tarnholm/ris-wiki/wiki/regions-Memphites-Letopolites_Nomoi). **0** carry the tag without naming the people. Which of the two the mod means as authoritative is **not determined**.
 
 ## Who follows it
 
@@ -58,7 +58,7 @@ The two vocabularies do not line up exactly. **4** regions name this people but 
 
 The temples and government levels test a separate list, `faction_religion_carian`. It names **1** entry.
 
-The two agree exactly on who follows this belief.
+
 
 ## What builds it
 

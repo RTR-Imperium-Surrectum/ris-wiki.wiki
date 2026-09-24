@@ -6,7 +6,6 @@
 
 **Tar Gatherer (Industry) → Pitch Rendering Kilns (Industry) → Pitch Exports (Industry)**
 
-Pictures are the game's own building art. Where a culture ships none of its own, the game falls back to another culture's, and that is what is shown here.
 
 
 ## Levels at a glance
@@ -157,8 +156,6 @@ All over the coasts great shipyards turn out and maintain numerous warships and 
 
 <details>
 <summary>What the shorthands in those conditions stand for (5)</summary>
-
-These are the mod's own, quoted from the game files unchanged.
 
 | Shorthand | Stands for |
 |---|---|

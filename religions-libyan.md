@@ -116,7 +116,7 @@ Internal token `libyan`, in the Libyan group. **72** of 1,312 regions · named a
 
 </details>
 
-The two vocabularies do not line up exactly. **4** regions name this people but carry no belief tag for it — [Barke](/Tarnholm/ris-wiki/wiki/regions-Barke), [Hesperos Kyrenaike](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Kyrenaike), [Taucheira](/Tarnholm/ris-wiki/wiki/regions-Taucheira), [Desertum](/Tarnholm/ris-wiki/wiki/regions-Desertum). **0** carry the tag without naming the people. Which of the two the mod means as authoritative is **not determined**; both are shown.
+The two vocabularies do not line up exactly. **4** regions name this people but carry no belief tag for it — [Barke](/Tarnholm/ris-wiki/wiki/regions-Barke), [Hesperos Kyrenaike](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Kyrenaike), [Taucheira](/Tarnholm/ris-wiki/wiki/regions-Taucheira), [Desertum](/Tarnholm/ris-wiki/wiki/regions-Desertum). **0** carry the tag without naming the people. Which of the two the mod means as authoritative is **not determined**.
 
 ## Who follows it
 
@@ -134,7 +134,7 @@ The two vocabularies do not line up exactly. **4** regions name this people but 
 
 The temples and government levels test a separate list, `faction_religion_libyan`. It names **7** entries.
 
-The two agree exactly on who follows this belief.
+
 
 ## What builds it
 

@@ -176,7 +176,7 @@ Acquisition is tied to the trait: [Huge Drama Fan](/Tarnholm/ris-wiki/wiki/trait
 
 </details>
 
-_No trigger in the file grants this — it comes from the campaign script or an event, and is listed here because the game still shows it when it arrives._
+_No trigger grants this — it comes from the campaign script or an event._
 
 ---
 
@@ -195,7 +195,7 @@ _No trigger in the file grants this — it comes from the campaign script or an 
 
 </details>
 
-_No trigger in the file grants this — it comes from the campaign script or an event, and is listed here because the game still shows it when it arrives._
+_No trigger grants this — it comes from the campaign script or an event._
 
 ---
 
@@ -228,7 +228,7 @@ Acquisition is tied to the trait: [Interested in Military Arts](/Tarnholm/ris-wi
 
 > A Greek skeptical philosopher, he taught in Alexandria and flourished shortly after the life of Cicero. His school is most commonly referred to as Pyrrhonism, but also as the third skeptic school. His chief work, the Pyrrhoneia discussed four main ideas: the reasons for scepticism and doubt, arguments against causality and truth, a physical theory and an ethical theory.
 
-_No trigger in the file grants this — it comes from the campaign script or an event, and is listed here because the game still shows it when it arrives._
+_No trigger grants this — it comes from the campaign script or an event._
 
 ---
 
@@ -362,7 +362,7 @@ Acquisition is tied to the trait: [Immoral](/Tarnholm/ris-wiki/wiki/traits-i#imm
 
 > The first female astronomer in ancient Greece. She was regarded as a sorceress for her ability to make the moon disappear from the sky. Although this ability isn’t magic at all but it to good use this manipulated those ignorant folks.
 
-_No trigger in the file grants this — it comes from the campaign script or an event, and is listed here because the game still shows it when it arrives._
+_No trigger grants this — it comes from the campaign script or an event._
 
 ---
 
@@ -517,7 +517,7 @@ Acquisition is tied to the trait: [Lover of Beauty](/Tarnholm/ris-wiki/wiki/trai
 
 </details>
 
-_No trigger in the file grants this — it comes from the campaign script or an event, and is listed here because the game still shows it when it arrives._
+_No trigger grants this — it comes from the campaign script or an event._
 
 ---
 
@@ -565,7 +565,7 @@ Acquisition is tied to the trait: [Lively](/Tarnholm/ris-wiki/wiki/traits-l#live
 
 </details>
 
-_No trigger in the file grants this — it comes from the campaign script or an event, and is listed here because the game still shows it when it arrives._
+_No trigger grants this — it comes from the campaign script or an event._
 
 ---
 
@@ -577,7 +577,7 @@ _No trigger in the file grants this — it comes from the campaign script or an 
 
 > A physician and Pythagorean philosopher. He was banished from Rome on the charge of practicing magic. Anaxilaus wrote about the "magical" properties of minerals, herbs, and other substances and derived drugs. Some believe his exceptional knowledge of natural science allowed him to produce tricks that were mistaken for magic.
 
-_No trigger in the file grants this — it comes from the campaign script or an event, and is listed here because the game still shows it when it arrives._
+_No trigger grants this — it comes from the campaign script or an event._
 
 ---
 
@@ -763,7 +763,7 @@ Acquisition is tied to the trait: [Rational Concerns](/Tarnholm/ris-wiki/wiki/tr
 
 </details>
 
-_No trigger in the file grants this — it comes from the campaign script or an event, and is listed here because the game still shows it when it arrives._
+_No trigger grants this — it comes from the campaign script or an event._
 
 ---
 
@@ -775,7 +775,7 @@ _No trigger in the file grants this — it comes from the campaign script or an 
 
 > An ancient Greek physician and author of a work titled " On the Soul," in which he said that the soul increased, diminished, and at last perished with the body. He is the physician who is belonged to the sect of the Methodici.
 
-_No trigger in the file grants this — it comes from the campaign script or an event, and is listed here because the game still shows it when it arrives._
+_No trigger grants this — it comes from the campaign script or an event._
 
 ---
 
@@ -872,7 +872,7 @@ Acquisition is tied to the trait: [Reverent](/Tarnholm/ris-wiki/wiki/traits-r#re
 
 </details>
 
-_No trigger in the file grants this — it comes from the campaign script or an event, and is listed here because the game still shows it when it arrives._
+_No trigger grants this — it comes from the campaign script or an event._
 
 ---
 
@@ -884,7 +884,7 @@ _No trigger in the file grants this — it comes from the campaign script or an 
 
 > A physician belonging to the Empiricist school of thought. He studied medicine in Alexandria under the surgeon Zopyros, but he lived in Kition. Appolonius wrote several books on medicine but his most important is Peri Arthron (On Joints) which is a study of the teachings of Hippocrates on the subject.
 
-_No trigger in the file grants this — it comes from the campaign script or an event, and is listed here because the game still shows it when it arrives._
+_No trigger grants this — it comes from the campaign script or an event._
 
 ---
 
@@ -981,7 +981,7 @@ Acquisition is tied to traits: [Curious Cartographer](/Tarnholm/ris-wiki/wiki/tr
 
 </details>
 
-_No trigger in the file grants this — it comes from the campaign script or an event, and is listed here because the game still shows it when it arrives._
+_No trigger grants this — it comes from the campaign script or an event._
 
 ---
 
@@ -1042,7 +1042,7 @@ Acquisition is tied to the trait: [Fond of Ribald Rhymes](/Tarnholm/ris-wiki/wik
 
 > A Greek philosopher and founder of the skeptical phase of the Academy. He was the first Academic to adopt a position of philosophical skepticism, that is, he doubted the ability of the senses to discover truth about the world, although he may have continued to believe in the existence of truth itself. His chief opponents were the Stoics and their belief that reality could be comprehended with certainty.
 
-_No trigger in the file grants this — it comes from the campaign script or an event, and is listed here because the game still shows it when it arrives._
+_No trigger grants this — it comes from the campaign script or an event._
 
 ---
 
@@ -1766,6 +1766,6 @@ Acquisition is tied to the trait: [Pillager](/Tarnholm/ris-wiki/wiki/traits-p#pi
 
 </details>
 
-_No trigger in the file grants this — it comes from the campaign script or an event, and is listed here because the game still shows it when it arrives._
+_No trigger grants this — it comes from the campaign script or an event._
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

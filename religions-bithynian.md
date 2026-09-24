@@ -42,7 +42,7 @@ Internal token `bithynian`, in the Thracian group. **5** of 1,312 regions · nam
 | [Salone](/Tarnholm/ris-wiki/wiki/regions-Salone) | 10% |
 | [Astia](/Tarnholm/ris-wiki/wiki/regions-Astia) | 5% |
 
-The two vocabularies do not line up exactly. **2** regions name this people but carry no belief tag for it — [Astia](/Tarnholm/ris-wiki/wiki/regions-Astia), [Chalkedonia](/Tarnholm/ris-wiki/wiki/regions-Chalkedonia). **0** carry the tag without naming the people. Which of the two the mod means as authoritative is **not determined**; both are shown.
+The two vocabularies do not line up exactly. **2** regions name this people but carry no belief tag for it — [Astia](/Tarnholm/ris-wiki/wiki/regions-Astia), [Chalkedonia](/Tarnholm/ris-wiki/wiki/regions-Chalkedonia). **0** carry the tag without naming the people. Which of the two the mod means as authoritative is **not determined**.
 
 ## Who follows it
 
@@ -54,7 +54,7 @@ The two vocabularies do not line up exactly. **2** regions name this people but 
 
 The temples and government levels test a separate list, `faction_religion_bithynian`. It names **1** entry.
 
-The two agree exactly on who follows this belief.
+
 
 ## What builds it
 

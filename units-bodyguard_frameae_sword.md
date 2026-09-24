@@ -68,12 +68,9 @@
 **In battle:** A unit suitable for a general · Powerful charge
 
 <details>
-<summary>The full attribute list, as the unit file writes it (6)</summary>
+<summary>The full attribute list (6)</summary>
 
 `sea_faring`, `hide_forest`, `frighten_mounted`, `general_unit`, `extremely_hardy`, `power_charge`
-
-The names above are the game's own wording for these flags. A flag the mod's text never
-puts into words is left as the file writes it rather than given a meaning it never states.
 
 </details>
 

@@ -31,7 +31,7 @@ Internal token `isaurian`, in the Anatolian group. **2** of 1,312 regions · nam
 | [Isauria](/Tarnholm/ris-wiki/wiki/regions-Isauria) | 100% |
 | [Anatolike Isauria](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Isauria) | 90% |
 
-The two vocabularies do not line up exactly. **1** region names this people but carries no belief tag for it — [Homonadia-Oroandia](/Tarnholm/ris-wiki/wiki/regions-Homonadia-Oroandia). **0** carry the tag without naming the people. Which of the two the mod means as authoritative is **not determined**; both are shown.
+The two vocabularies do not line up exactly. **1** region names this people but carries no belief tag for it — [Homonadia-Oroandia](/Tarnholm/ris-wiki/wiki/regions-Homonadia-Oroandia). **0** carry the tag without naming the people. Which of the two the mod means as authoritative is **not determined**.
 
 ## Who follows it
 

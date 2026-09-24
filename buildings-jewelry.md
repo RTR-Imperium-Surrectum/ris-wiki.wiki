@@ -6,7 +6,6 @@
 
 **Jewellery Crafter (Industry) → Artisan Jeweller (Industry) → Jewellers Quarter (Industry) → Jewellery Exports (Industry)**
 
-Pictures are the game's own building art. Where a culture ships none of its own, the game falls back to another culture's, and that is what is shown here.
 
 
 ## Levels at a glance
@@ -249,8 +248,6 @@ This region now supplies your capital with the most elaborated pieces of jewellr
 
 <details>
 <summary>What the shorthands in those conditions stand for (7)</summary>
-
-These are the mod's own, quoted from the game files unchanged.
 
 | Shorthand | Stands for |
 |---|---|

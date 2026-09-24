@@ -65,12 +65,9 @@
 **In battle:** Can sap
 
 <details>
-<summary>The full attribute list, as the unit file writes it (5)</summary>
+<summary>The full attribute list (5)</summary>
 
 `sea_faring`, `hide_forest`, `can_sap`, `frighten_mounted`, `extremely_hardy`
-
-The names above are the game's own wording for these flags. A flag the mod's text never
-puts into words is left as the file writes it rather than given a meaning it never states.
 
 </details>
 

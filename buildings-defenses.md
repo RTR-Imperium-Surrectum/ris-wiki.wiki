@@ -6,7 +6,6 @@
 
 **Wooden Palisade → Small Stone Wall → Stone Wall → Large Stone Wall → Epic Stone Wall**
 
-Pictures are the game's own building art. Where a culture ships none of its own, the game falls back to another culture's, and that is what is shown here.
 
 
 ## Levels at a glance
@@ -251,8 +250,6 @@ Improving the walls also adds grain stores to extend the time a settlement can r
 
 <details>
 <summary>What the shorthands in those conditions stand for (2)</summary>
-
-These are the mod's own, quoted from the game files unchanged.
 
 | Shorthand | Stands for |
 |---|---|

@@ -67,12 +67,9 @@
 **In battle:** Can form Cantabrian circle · Very good stamina
 
 <details>
-<summary>The full attribute list, as the unit file writes it (4)</summary>
+<summary>The full attribute list (4)</summary>
 
 `sea_faring`, `hide_forest`, `cantabrian_circle`, `very_hardy`
-
-The names above are the game's own wording for these flags. A flag the mod's text never
-puts into words is left as the file writes it rather than given a meaning it never states.
 
 </details>
 

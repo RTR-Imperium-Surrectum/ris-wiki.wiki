@@ -119,7 +119,7 @@ Internal token `iranian`, in the Iranian group. **71** of 1,312 regions · named
 
 </details>
 
-The two vocabularies do not line up exactly. **8** regions name this people but carry no belief tag for it — [Mysia](/Tarnholm/ris-wiki/wiki/regions-Mysia), [Ashqalon](/Tarnholm/ris-wiki/wiki/regions-Ashqalon), [Khamat](/Tarnholm/ris-wiki/wiki/regions-Khamat), [Arbelitis](/Tarnholm/ris-wiki/wiki/regions-Arbelitis), [Sousiane](/Tarnholm/ris-wiki/wiki/regions-Sousiane), [Arsacid Rebels Region](/Tarnholm/ris-wiki/wiki/regions-Arsacid_Rebels_Region), [Xiongnu Region](/Tarnholm/ris-wiki/wiki/regions-Xiongnu_Region), [Han Region](/Tarnholm/ris-wiki/wiki/regions-Han_Region). **0** carry the tag without naming the people. Which of the two the mod means as authoritative is **not determined**; both are shown.
+The two vocabularies do not line up exactly. **8** regions name this people but carry no belief tag for it — [Mysia](/Tarnholm/ris-wiki/wiki/regions-Mysia), [Ashqalon](/Tarnholm/ris-wiki/wiki/regions-Ashqalon), [Khamat](/Tarnholm/ris-wiki/wiki/regions-Khamat), [Arbelitis](/Tarnholm/ris-wiki/wiki/regions-Arbelitis), [Sousiane](/Tarnholm/ris-wiki/wiki/regions-Sousiane), [Arsacid Rebels Region](/Tarnholm/ris-wiki/wiki/regions-Arsacid_Rebels_Region), [Xiongnu Region](/Tarnholm/ris-wiki/wiki/regions-Xiongnu_Region), [Han Region](/Tarnholm/ris-wiki/wiki/regions-Han_Region). **0** carry the tag without naming the people. Which of the two the mod means as authoritative is **not determined**.
 
 ## Who follows it
 
@@ -135,7 +135,7 @@ The two vocabularies do not line up exactly. **8** regions name this people but 
 
 The temples and government levels test a separate list, `faction_religion_iranian`. It names **4** entries.
 
-**The two files disagree, and this page does not resolve it.** The alias names [Osrhoene](/Tarnholm/ris-wiki/wiki/factions-osrhoene), whose faction block gives a different default religion. [Cappadocia](/Tarnholm/ris-wiki/wiki/factions-cappadocia), [Pontus](/Tarnholm/ris-wiki/wiki/factions-pontus) declare this as their default religion but are not in the alias, so the buildings file will not treat them as Iranian.
+**The two files disagree.** The alias names [Osrhoene](/Tarnholm/ris-wiki/wiki/factions-osrhoene), whose faction block gives a different default religion. [Cappadocia](/Tarnholm/ris-wiki/wiki/factions-cappadocia), [Pontus](/Tarnholm/ris-wiki/wiki/factions-pontus) declare this as their default religion but are not in the alias, so the buildings file will not treat them as Iranian.
 
 ## What builds it
 

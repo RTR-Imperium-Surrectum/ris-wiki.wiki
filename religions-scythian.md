@@ -135,7 +135,7 @@ Internal token `scythian`, in the Scythian group. **88** of 1,312 regions · nam
 
 </details>
 
-The two vocabularies do not line up exactly. **7** regions name this people but carry no belief tag for it — [Hesperos Getaia](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Getaia), [Kallatia](/Tarnholm/ris-wiki/wiki/regions-Kallatia), [Tomea](/Tarnholm/ris-wiki/wiki/regions-Tomea), [Attike](/Tarnholm/ris-wiki/wiki/regions-Attike), [Peiraieus](/Tarnholm/ris-wiki/wiki/regions-Peiraieus), [Borouskia-Pagyritaia](/Tarnholm/ris-wiki/wiki/regions-Borouskia-Pagyritaia), [Iberia](/Tarnholm/ris-wiki/wiki/regions-Iberia). **0** carry the tag without naming the people. Which of the two the mod means as authoritative is **not determined**; both are shown.
+The two vocabularies do not line up exactly. **7** regions name this people but carry no belief tag for it — [Hesperos Getaia](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Getaia), [Kallatia](/Tarnholm/ris-wiki/wiki/regions-Kallatia), [Tomea](/Tarnholm/ris-wiki/wiki/regions-Tomea), [Attike](/Tarnholm/ris-wiki/wiki/regions-Attike), [Peiraieus](/Tarnholm/ris-wiki/wiki/regions-Peiraieus), [Borouskia-Pagyritaia](/Tarnholm/ris-wiki/wiki/regions-Borouskia-Pagyritaia), [Iberia](/Tarnholm/ris-wiki/wiki/regions-Iberia). **0** carry the tag without naming the people. Which of the two the mod means as authoritative is **not determined**.
 
 ## Who follows it
 
@@ -157,7 +157,7 @@ The two vocabularies do not line up exactly. **7** regions name this people but 
 
 The temples and government levels test a separate list, `faction_religion_scythian`. It names **10** entries.
 
-**The two files disagree, and this page does not resolve it.** [Scythians](/Tarnholm/ris-wiki/wiki/factions-scythians) declares this as its default religion but is not in the alias, so the buildings file will not treat it as Scythian.
+**The two files disagree.** [Scythians](/Tarnholm/ris-wiki/wiki/factions-scythians) declares this as its default religion but is not in the alias, so the buildings file will not treat it as Scythian.
 
 ## What builds it
 

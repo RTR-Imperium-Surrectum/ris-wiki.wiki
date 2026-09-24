@@ -86,7 +86,7 @@ Internal token `assyrian`, in the Assyrian group. **43** of 1,312 regions · nam
 
 </details>
 
-The two vocabularies do not line up exactly. **3** regions name this people but carry no belief tag for it — [Attike](/Tarnholm/ris-wiki/wiki/regions-Attike), [Peiraieus](/Tarnholm/ris-wiki/wiki/regions-Peiraieus), [Arwad-Marat](/Tarnholm/ris-wiki/wiki/regions-Arwad-Marat). **0** carry the tag without naming the people. Which of the two the mod means as authoritative is **not determined**; both are shown.
+The two vocabularies do not line up exactly. **3** regions name this people but carry no belief tag for it — [Attike](/Tarnholm/ris-wiki/wiki/regions-Attike), [Peiraieus](/Tarnholm/ris-wiki/wiki/regions-Peiraieus), [Arwad-Marat](/Tarnholm/ris-wiki/wiki/regions-Arwad-Marat). **0** carry the tag without naming the people. Which of the two the mod means as authoritative is **not determined**.
 
 ## Who follows it
 
@@ -98,7 +98,7 @@ The two vocabularies do not line up exactly. **3** regions name this people but 
 
 The temples and government levels test a separate list, `faction_religion_assyrian`. It names **1** entry.
 
-The two agree exactly on who follows this belief.
+
 
 ## What builds it
 

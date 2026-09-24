@@ -45,7 +45,7 @@ Internal token `epirote`, in the hellenic group. **9** of 1,312 regions · named
 | [Ambrakikos Kolpos](/Tarnholm/ris-wiki/wiki/regions-Ambrakikos_Kolpos) | 15% |
 | [Kerkyra](/Tarnholm/ris-wiki/wiki/regions-Kerkyra) | 5% |
 
-The two vocabularies do not line up exactly. **1** region names this people but carries no belief tag for it — [Kerkyra](/Tarnholm/ris-wiki/wiki/regions-Kerkyra). **0** carry the tag without naming the people. Which of the two the mod means as authoritative is **not determined**; both are shown.
+The two vocabularies do not line up exactly. **1** region names this people but carries no belief tag for it — [Kerkyra](/Tarnholm/ris-wiki/wiki/regions-Kerkyra). **0** carry the tag without naming the people. Which of the two the mod means as authoritative is **not determined**.
 
 ## Who follows it
 
@@ -57,7 +57,7 @@ The two vocabularies do not line up exactly. **1** region names this people but 
 
 The temples and government levels test a separate list, `faction_religion_epirote`. It names **1** entry.
 
-The two agree exactly on who follows this belief.
+
 
 ## What builds it
 

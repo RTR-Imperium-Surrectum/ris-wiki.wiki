@@ -65,7 +65,7 @@ Internal token `illyrian`, in the Illyrian group. **21** of 1,312 regions · nam
 
 </details>
 
-The two vocabularies do not line up exactly. **4** regions name this people but carry no belief tag for it — [Gylakeia](/Tarnholm/ris-wiki/wiki/regions-Gylakeia), [Attike](/Tarnholm/ris-wiki/wiki/regions-Attike), [Korinthia](/Tarnholm/ris-wiki/wiki/regions-Korinthia), [Peiraieus](/Tarnholm/ris-wiki/wiki/regions-Peiraieus). **0** carry the tag without naming the people. Which of the two the mod means as authoritative is **not determined**; both are shown.
+The two vocabularies do not line up exactly. **4** regions name this people but carry no belief tag for it — [Gylakeia](/Tarnholm/ris-wiki/wiki/regions-Gylakeia), [Attike](/Tarnholm/ris-wiki/wiki/regions-Attike), [Korinthia](/Tarnholm/ris-wiki/wiki/regions-Korinthia), [Peiraieus](/Tarnholm/ris-wiki/wiki/regions-Peiraieus). **0** carry the tag without naming the people. Which of the two the mod means as authoritative is **not determined**.
 
 ## Who follows it
 
@@ -79,7 +79,7 @@ The two vocabularies do not line up exactly. **4** regions name this people but 
 
 The temples and government levels test a separate list, `faction_religion_illyrian`. It names **3** entries.
 
-The two agree exactly on who follows this belief.
+
 
 ## What builds it
 

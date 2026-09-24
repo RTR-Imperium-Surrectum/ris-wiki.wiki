@@ -144,7 +144,7 @@ Every region that names this people also carries its belief tag, and every regio
 
 The temples and government levels test a separate list, `faction_religion_arab`. It names **10** entries.
 
-The two agree exactly on who follows this belief.
+
 
 ## What builds it
 

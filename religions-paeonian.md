@@ -36,7 +36,7 @@ Internal token `paeonian`, in the Thracian group. **4** of 1,312 regions · name
 | [Denthelentike](/Tarnholm/ris-wiki/wiki/regions-Denthelentike) | 5% |
 | [Maidia](/Tarnholm/ris-wiki/wiki/regions-Maidia) | 5% |
 
-The two vocabularies do not line up exactly. **4** regions name this people but carry no belief tag for it — [Maidia](/Tarnholm/ris-wiki/wiki/regions-Maidia), [Denthelentike](/Tarnholm/ris-wiki/wiki/regions-Denthelentike), [Agriania](/Tarnholm/ris-wiki/wiki/regions-Agriania), [Amphaxitis](/Tarnholm/ris-wiki/wiki/regions-Amphaxitis). **0** carry the tag without naming the people. Which of the two the mod means as authoritative is **not determined**; both are shown.
+The two vocabularies do not line up exactly. **4** regions name this people but carry no belief tag for it — [Maidia](/Tarnholm/ris-wiki/wiki/regions-Maidia), [Denthelentike](/Tarnholm/ris-wiki/wiki/regions-Denthelentike), [Agriania](/Tarnholm/ris-wiki/wiki/regions-Agriania), [Amphaxitis](/Tarnholm/ris-wiki/wiki/regions-Amphaxitis). **0** carry the tag without naming the people. Which of the two the mod means as authoritative is **not determined**.
 
 ## Who follows it
 
@@ -48,7 +48,7 @@ The two vocabularies do not line up exactly. **4** regions name this people but 
 
 The temples and government levels test a separate list, `faction_religion_paeonian`. It names **1** entry.
 
-The two agree exactly on who follows this belief.
+
 
 ## What builds it
 

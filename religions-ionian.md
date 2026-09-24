@@ -131,7 +131,7 @@ Internal token `ionian`, in the hellenic group. **84** of 1,312 regions · named
 
 </details>
 
-The two vocabularies do not line up exactly. **7** regions name this people but carry no belief tag for it — [Kyrnos](/Tarnholm/ris-wiki/wiki/regions-Kyrnos), [Saguntia](/Tarnholm/ris-wiki/wiki/regions-Saguntia), [Sapaia-Bistonia](/Tarnholm/ris-wiki/wiki/regions-Sapaia-Bistonia), [Krobyzia](/Tarnholm/ris-wiki/wiki/regions-Krobyzia), [Korinthia](/Tarnholm/ris-wiki/wiki/regions-Korinthia), [Phanaroia](/Tarnholm/ris-wiki/wiki/regions-Phanaroia), [Memphites-Letopolites Nomoi](/Tarnholm/ris-wiki/wiki/regions-Memphites-Letopolites_Nomoi). **0** carry the tag without naming the people. Which of the two the mod means as authoritative is **not determined**; both are shown.
+The two vocabularies do not line up exactly. **7** regions name this people but carry no belief tag for it — [Kyrnos](/Tarnholm/ris-wiki/wiki/regions-Kyrnos), [Saguntia](/Tarnholm/ris-wiki/wiki/regions-Saguntia), [Sapaia-Bistonia](/Tarnholm/ris-wiki/wiki/regions-Sapaia-Bistonia), [Krobyzia](/Tarnholm/ris-wiki/wiki/regions-Krobyzia), [Korinthia](/Tarnholm/ris-wiki/wiki/regions-Korinthia), [Phanaroia](/Tarnholm/ris-wiki/wiki/regions-Phanaroia), [Memphites-Letopolites Nomoi](/Tarnholm/ris-wiki/wiki/regions-Memphites-Letopolites_Nomoi). **0** carry the tag without naming the people. Which of the two the mod means as authoritative is **not determined**.
 
 ## Who follows it
 
@@ -163,7 +163,7 @@ The two vocabularies do not line up exactly. **7** regions name this people but 
 
 The temples and government levels test a separate list, `faction_religion_ionian`. It names **13** entries.
 
-**The two files disagree, and this page does not resolve it.** [Dummies](/Tarnholm/ris-wiki/wiki/factions-non-playable), [Greek City States](/Tarnholm/ris-wiki/wiki/factions-greeks), [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) declare this as their default religion but are not in the alias, so the buildings file will not treat them as Ionian.
+**The two files disagree.** [Dummies](/Tarnholm/ris-wiki/wiki/factions-non-playable), [Greek City States](/Tarnholm/ris-wiki/wiki/factions-greeks), [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) declare this as their default religion but are not in the alias, so the buildings file will not treat them as Ionian.
 
 ## What builds it
 

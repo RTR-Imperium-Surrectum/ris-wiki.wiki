@@ -101,7 +101,7 @@ Internal token `italic`, in the Italic group. **59** of 1,312 regions · named a
 
 </details>
 
-The two vocabularies do not line up exactly. **2** regions name this people but carry no belief tag for it — [Roman Rebels 1 Region](/Tarnholm/ris-wiki/wiki/regions-Roman_Rebels_1_Region), [Roman Rebels 2 Region](/Tarnholm/ris-wiki/wiki/regions-Roman_Rebels_2_Region). **0** carry the tag without naming the people. Which of the two the mod means as authoritative is **not determined**; both are shown.
+The two vocabularies do not line up exactly. **2** regions name this people but carry no belief tag for it — [Roman Rebels 1 Region](/Tarnholm/ris-wiki/wiki/regions-Roman_Rebels_1_Region), [Roman Rebels 2 Region](/Tarnholm/ris-wiki/wiki/regions-Roman_Rebels_2_Region). **0** carry the tag without naming the people. Which of the two the mod means as authoritative is **not determined**.
 
 ## Who follows it
 
@@ -131,7 +131,7 @@ The two vocabularies do not line up exactly. **2** regions name this people but 
 
 The temples and government levels test a separate list, `faction_religion_italic`. It names **16** entries, 1 of which is a culture rather than a faction ([Roman](/Tarnholm/ris-wiki/wiki/cultures-roman)).
 
-**The two files disagree, and this page does not resolve it.** The alias names [Sardinians](/Tarnholm/ris-wiki/wiki/factions-sardinians), whose faction block gives a different default religion.
+**The two files disagree.** The alias names [Sardinians](/Tarnholm/ris-wiki/wiki/factions-sardinians), whose faction block gives a different default religion.
 
 ## What builds it
 

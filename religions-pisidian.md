@@ -35,7 +35,7 @@ Internal token `pisidian`, in the Anatolian group. **8** of 1,312 regions · nam
 | [Eurymedoneia](/Tarnholm/ris-wiki/wiki/regions-Eurymedoneia) | 60% |
 | [Hesperos Pisidia](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Pisidia) | 60% |
 
-The two vocabularies do not line up exactly. **0** regions name this people but carry no belief tag for it. **1** carries the tag without naming the people — [Homonadia-Oroandia](/Tarnholm/ris-wiki/wiki/regions-Homonadia-Oroandia). Which of the two the mod means as authoritative is **not determined**; both are shown.
+The two vocabularies do not line up exactly. **0** regions name this people but carry no belief tag for it. **1** carries the tag without naming the people — [Homonadia-Oroandia](/Tarnholm/ris-wiki/wiki/regions-Homonadia-Oroandia). Which of the two the mod means as authoritative is **not determined**.
 
 ## Who follows it
 
@@ -47,7 +47,7 @@ The two vocabularies do not line up exactly. **0** regions name this people but 
 
 The temples and government levels test a separate list, `faction_religion_pisidian`. It names **1** entry.
 
-The two agree exactly on who follows this belief.
+
 
 ## What builds it
 

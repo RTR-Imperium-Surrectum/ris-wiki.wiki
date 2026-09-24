@@ -403,7 +403,7 @@ Internal token `celtic`, in the Celtic group. **354** of 1,312 regions · named 
 
 </details>
 
-The two vocabularies do not line up exactly. **9** regions name this people but carry no belief tag for it — [Marcomannia Vetus](/Tarnholm/ris-wiki/wiki/regions-Marcomannia_Vetus), [Quadia Vetus](/Tarnholm/ris-wiki/wiki/regions-Quadia_Vetus), [Buria](/Tarnholm/ris-wiki/wiki/regions-Buria), [Chamavia](/Tarnholm/ris-wiki/wiki/regions-Chamavia), [Ampsivaria](/Tarnholm/ris-wiki/wiki/regions-Ampsivaria), [Chasuaria-Dulgubnia](/Tarnholm/ris-wiki/wiki/regions-Chasuaria-Dulgubnia), [Hesperos Triballia](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Triballia), [Albocensia](/Tarnholm/ris-wiki/wiki/regions-Albocensia), [Pessinountis](/Tarnholm/ris-wiki/wiki/regions-Pessinountis). **0** carry the tag without naming the people. Which of the two the mod means as authoritative is **not determined**; both are shown.
+The two vocabularies do not line up exactly. **9** regions name this people but carry no belief tag for it — [Marcomannia Vetus](/Tarnholm/ris-wiki/wiki/regions-Marcomannia_Vetus), [Quadia Vetus](/Tarnholm/ris-wiki/wiki/regions-Quadia_Vetus), [Buria](/Tarnholm/ris-wiki/wiki/regions-Buria), [Chamavia](/Tarnholm/ris-wiki/wiki/regions-Chamavia), [Ampsivaria](/Tarnholm/ris-wiki/wiki/regions-Ampsivaria), [Chasuaria-Dulgubnia](/Tarnholm/ris-wiki/wiki/regions-Chasuaria-Dulgubnia), [Hesperos Triballia](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Triballia), [Albocensia](/Tarnholm/ris-wiki/wiki/regions-Albocensia), [Pessinountis](/Tarnholm/ris-wiki/wiki/regions-Pessinountis). **0** carry the tag without naming the people. Which of the two the mod means as authoritative is **not determined**.
 
 ## Who follows it
 
@@ -482,7 +482,7 @@ The two vocabularies do not line up exactly. **9** regions name this people but 
 
 The temples and government levels test a separate list, `faction_religion_celtic`. It names **62** entries.
 
-**The two files disagree, and this page does not resolve it.** [Gauls](/Tarnholm/ris-wiki/wiki/factions-gauls) declares this as its default religion but is not in the alias, so the buildings file will not treat it as Celtic.
+**The two files disagree.** [Gauls](/Tarnholm/ris-wiki/wiki/factions-gauls) declares this as its default religion but is not in the alias, so the buildings file will not treat it as Celtic.
 
 ## What builds it
 
