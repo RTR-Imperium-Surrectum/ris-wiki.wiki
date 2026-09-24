@@ -13,25 +13,25 @@
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 28% |
-| Attack | 14 | `███████···` 72% |
-| Charge bonus | 15 | `██████····` 64% |
-| Defence | 45 | `█████████·` 87% |
+| Attack | 15 | `████████··` 83% |
+| Charge bonus | 18 | `███████···` 72% |
+| Defence | 46 | `█████████·` 89% |
 | &nbsp;&nbsp;· armour | 10 | `██████····` 55% |
-| &nbsp;&nbsp;· defence skill | 30 | `█████████·` 93% |
+| &nbsp;&nbsp;· defence skill | 31 | `██████████` 95% |
 | &nbsp;&nbsp;· shield | 5 | `██████····` 58% |
-| Morale | 14 | `████████··` 80% |
+| Morale | 14 | `████████··` 79% |
 | Discipline | normal | |
 | Training | highly_trained | |
-| Recruitment cost | 3,075 dn | `█████████·` 86% |
-| Upkeep per turn | 750 dn | `███████···` 73% |
+| Recruitment cost | 2,667 dn | `████████··` 75% |
+| Upkeep per turn | 651 dn | `█████·····` 53% |
 | Turns to recruit | 4 |  |
 
 ### Weapons
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 14 | — |
-| Charge bonus | 15 | — |
+| Attack | 15 | — |
+| Charge bonus | 18 | — |
 | Type | melee · blade | — |
 | Damage | piercing | — |
 | Attributes | light_spear · spear_bonus_8 | — |
@@ -41,9 +41,9 @@
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 45 | — |
+| Total | 46 | — |
 | Armour | 10 | — |
-| Defence skill | 30 | — |
+| Defence skill | 31 | — |
 | Shield | 5 | — |
 | Material | metal | — |
 
@@ -51,7 +51,7 @@
 
 | | |
 |---|---|
-| Hit points | 1 · mount 5 |
+| Hit points | 1 · mount 6 |
 | Ground: scrub / sand / forest / snow | -1 / -1 / -4 / -1 |
 | Heat penalty | 3 |
 | Charge distance | 30 |

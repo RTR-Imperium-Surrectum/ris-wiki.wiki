@@ -21,7 +21,7 @@
 | Discipline | impetuous | |
 | Training | highly_trained | |
 | Recruitment cost | 1,546 dn | `██········` 20% |
-| Upkeep per turn | 566 dn | `███·······` 31% |
+| Upkeep per turn | 566 dn | `███·······` 32% |
 | Turns to recruit | 2 |  |
 
 ### Weapons

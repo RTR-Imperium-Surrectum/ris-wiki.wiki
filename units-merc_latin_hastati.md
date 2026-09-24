@@ -14,24 +14,24 @@
 |---|---:|---|
 | Men per unit | 40 | `███·······` 28% |
 | Attack | 12 | `█████·····` 53% |
-| Charge bonus | 12 | `████······` 43% |
-| Defence | 29 | `████······` 41% |
+| Charge bonus | 14 | `██████····` 59% |
+| Defence | 30 | `████······` 44% |
 | &nbsp;&nbsp;· armour | 6 | `████······` 39% |
-| &nbsp;&nbsp;· defence skill | 18 | `████······` 38% |
+| &nbsp;&nbsp;· defence skill | 19 | `█████·····` 45% |
 | &nbsp;&nbsp;· shield | 5 | `██████····` 58% |
 | Morale | 11 | `████······` 40% |
 | Discipline | impetuous | |
 | Training | highly_trained | |
-| Recruitment cost | 2,038 dn | `█████·····` 51% |
-| Upkeep per turn | 497 dn | `██········` 20% |
+| Recruitment cost | 1,761 dn | `███·······` 34% |
+| Upkeep per turn | 430 dn | `██········` 16% |
 | Turns to recruit | 2 |  |
 
 ### Weapons
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 12 | 11 |
-| Charge bonus | 12 | 14 |
+| Attack | 12 | 12 |
+| Charge bonus | 14 | 17 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | piercing |
 | Projectile | pilum_early | — |
@@ -44,9 +44,9 @@
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 29 | — |
+| Total | 30 | — |
 | Armour | 6 | — |
-| Defence skill | 18 | — |
+| Defence skill | 19 | — |
 | Shield | 5 | — |
 | Material | metal | — |
 
@@ -54,7 +54,7 @@
 
 | | |
 |---|---|
-| Hit points | 1 · mount 6 |
+| Hit points | 1 · mount 7 |
 | Ground: scrub / sand / forest / snow | 0 / -1 / -1 / -1 |
 | Heat penalty | 1 |
 | Charge distance | 30 |

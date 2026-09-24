@@ -14,7 +14,7 @@
 
 Once 25 turns (about 6 years) have passed since Rome's first civil war was decided, it has a 35% chance to fire each round.
 
-The first civil war counts as decided once the losing side — Rome or the Roman Rebels — is down to its last settlement. 25 turns is roughly halfway to the second civil war, which cannot begin until the same count reaches 50.
+The first civil war counts as decided once the losing side — Rome or the Roman Rebels — is down to its last settlement. 25 turns is roughly halfway to the second civil war, which cannot begin until the same count passes 50.
 
 <details>
 <summary>The script, step by step</summary>

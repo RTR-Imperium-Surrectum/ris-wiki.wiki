@@ -12,11 +12,11 @@
 |---|---:|---|
 | Attack | 16 | `█████████·` 89% |
 | Charge bonus | 27 | `█████████·` 85% |
-| Defence | 41 | `████████··` 78% |
+| Defence | 41 | `████████··` 77% |
 | &nbsp;&nbsp;· armour | 12 | `███████···` 71% |
 | &nbsp;&nbsp;· defence skill | 24 | `███████···` 68% |
 | &nbsp;&nbsp;· shield | 5 | `██████····` 58% |
-| Morale | 15 | `█████████·` 91% |
+| Morale | 15 | `█████████·` 90% |
 | Discipline | normal | |
 | Training | highly_trained | |
 | Recruitment cost | 4,676 dn | `██████████` 95% |

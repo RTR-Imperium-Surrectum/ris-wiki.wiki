@@ -10,13 +10,13 @@
 
 | | | Rank in roster |
 |---|---:|---|
-| Attack | 15 | `████████··` 84% |
+| Attack | 15 | `████████··` 83% |
 | Charge bonus | 24 | `████████··` 81% |
 | Defence | 46 | `█████████·` 89% |
 | &nbsp;&nbsp;· armour | 14 | `████████··` 80% |
 | &nbsp;&nbsp;· defence skill | 27 | `████████··` 84% |
 | &nbsp;&nbsp;· shield | 5 | `██████····` 58% |
-| Morale | 14 | `████████··` 80% |
+| Morale | 14 | `████████··` 79% |
 | Discipline | normal | |
 | Training | untrained | |
 | Recruitment cost | 2,522 dn | `███████···` 72% |

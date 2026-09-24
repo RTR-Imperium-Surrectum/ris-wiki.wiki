@@ -479,11 +479,11 @@ by rather than the number you will see on the field.
 | [Large Boats](/Tarnholm/ris-wiki/wiki/units-naval_large_boats) | heavy | — | 8 | 8 | 8 | 756 | 188 | 2 |
 | [Large Lithoboloi](/Tarnholm/ris-wiki/wiki/units-large_lithoboloi) | missile | 16 | 6 | 16 | 10 | 3,132 | 1,146 |  |
 | [Late Praetorian Cohort](/Tarnholm/ris-wiki/wiki/units-roman_late_praetorian) | heavy | — | 18 | 51 | 13 | 1,907 | 698 |  |
-| [Latin Cohort](/Tarnholm/ris-wiki/wiki/units-latin_cohort) | heavy | 40 | 13 | 40 | 12 | 1,793 | 656 | 2 |
-| [Latin Equites](/Tarnholm/ris-wiki/wiki/units-latin_equites) | heavy | 30 | 11 | 33 | 12 | 2,463 | 992 | 2 |
-| [Latin Hastati](/Tarnholm/ris-wiki/wiki/units-latin_hastati) | spearmen | 40 | 12 | 29 | 11 | 1,359 | 497 | 2 |
-| [Latin Principes](/Tarnholm/ris-wiki/wiki/units-latin_principes) | heavy | 40 | 12 | 36 | 11 | 1,589 | 582 | 2 |
-| [Latin Triarii](/Tarnholm/ris-wiki/wiki/units-latin_triarii) | spearmen | 40 | 14 | 45 | 14 | 2,050 | 750 | 2 |
+| [Latin Cohort](/Tarnholm/ris-wiki/wiki/units-latin_cohort) | heavy | 40 | 13 | 41 | 12 | 1,552 | 568 | 2 |
+| [Latin Equites](/Tarnholm/ris-wiki/wiki/units-latin_equites) | heavy | 30 | 11 | 33 | 12 | 2,849 | 1,147 | 2 |
+| [Latin Hastati](/Tarnholm/ris-wiki/wiki/units-latin_hastati) | spearmen | 40 | 12 | 30 | 11 | 1,174 | 430 | 2 |
+| [Latin Principes](/Tarnholm/ris-wiki/wiki/units-latin_principes) | heavy | 40 | 12 | 37 | 11 | 1,373 | 503 | 2 |
+| [Latin Triarii](/Tarnholm/ris-wiki/wiki/units-latin_triarii) | spearmen | 40 | 15 | 46 | 14 | 1,778 | 651 | 2 |
 | [Legatus Legionis](/Tarnholm/ris-wiki/wiki/units-legatus_legionis) | heavy | — | 12 | 41 | 15 | 5,826 | 88 |  |
 | [Legio I](/Tarnholm/ris-wiki/wiki/units-legio_i_early) | heavy | 40 | 14 | 42 | 13 | 1,725 | 631 |  |
 | [Legio I 1st Cohort](/Tarnholm/ris-wiki/wiki/units-legio_i_early_first) | heavy | 60 | 14 | 42 | 14 | 2,740 | 1,003 |  |
@@ -542,8 +542,8 @@ by rather than the number you will see on the field.
 | [Maeotian Archers](/Tarnholm/ris-wiki/wiki/units-maeotian_archers) | missile | 40 | 10 | 16 | 6 | 1,443 | 528 | 2 |
 | [Maeotian Mounted Archers](/Tarnholm/ris-wiki/wiki/units-maeotian_mounted_archers) | missile | 32 | 11 | 22 | 11 | 2,234 | 899 | 2 |
 | [Mariandynian Javelinmen](/Tarnholm/ris-wiki/wiki/units-mariandynian_javelinmen) | missile | 40 | 9 | 17 | 4 | 813 | 298 | 2 |
-| [Marrucini Spearmen](/Tarnholm/ris-wiki/wiki/units-marrucini_spearmen) | spearmen | 40 | 14 | 37 | 12 | 1,682 | 616 | 2 |
-| [Marsi Swordsmen](/Tarnholm/ris-wiki/wiki/units-marsi_swordsmen) | light | 40 | 14 | 35 | 12 | 1,670 | 611 | 2 |
+| [Marrucini Spearmen](/Tarnholm/ris-wiki/wiki/units-marrucini_spearmen) | spearmen | 40 | 14 | 39 | 12 | 1,728 | 632 | 2 |
+| [Marsi Swordsmen](/Tarnholm/ris-wiki/wiki/units-marsi_swordsmen) | light | 40 | 15 | 43 | 15 | 2,150 | 787 | 2 |
 | [Masdyenian Infantry](/Tarnholm/ris-wiki/wiki/units-masdyenian_infantry) | spearmen | 40 | 11 | 40 | 12 | 1,938 | 709 | 2 |
 | [Maskat Pirates](/Tarnholm/ris-wiki/wiki/units-maskat_pirates) | light | — | 10 | 27 | 11 | 1,640 | 600 |  |
 | [Massagetae Cataphracts](/Tarnholm/ris-wiki/wiki/units-chorasmian_heavy_cavalry) | missile | — | 12 | 32 | 14 | 4,029 | 1,622 |  |
@@ -723,11 +723,11 @@ by rather than the number you will see on the field.
 | [Mercenary Kyzikan Aspidophoroi](/Tarnholm/ris-wiki/wiki/units-merc_kyzikan_aspidophoroi) | heavy | 30 | 14 | 30 | 12 | 3,129 | 840 |  |
 | [Mercenary Kyzikan Hoplites](/Tarnholm/ris-wiki/wiki/units-merc_kyzikan_hoplites) | spearmen | 40 | 9 | 41 | 10 | 2,470 | 603 |  |
 | [Mercenary Labeataean Thureophoroi](/Tarnholm/ris-wiki/wiki/units-merc_labeataean_thureophoroi) | spearmen | 40 | 14 | 41 | 12 | 2,774 | 677 |  |
-| [Mercenary Latin Cohort](/Tarnholm/ris-wiki/wiki/units-merc_latin_cohort) | heavy | 40 | 13 | 40 | 12 | 2,690 | 656 |  |
-| [Mercenary Latin Equites](/Tarnholm/ris-wiki/wiki/units-merc_latin_equites) | heavy | 30 | 11 | 33 | 12 | 3,694 | 992 |  |
-| [Mercenary Latin Hastati](/Tarnholm/ris-wiki/wiki/units-merc_latin_hastati) | spearmen | 40 | 12 | 29 | 11 | 2,038 | 497 |  |
-| [Mercenary Latin Principes](/Tarnholm/ris-wiki/wiki/units-merc_latin_principes) | heavy | 40 | 12 | 36 | 11 | 2,384 | 582 |  |
-| [Mercenary Latin Triarii](/Tarnholm/ris-wiki/wiki/units-merc_latin_triarii) | spearmen | 40 | 14 | 45 | 14 | 3,075 | 750 |  |
+| [Mercenary Latin Cohort](/Tarnholm/ris-wiki/wiki/units-merc_latin_cohort) | heavy | 40 | 13 | 41 | 12 | 2,328 | 568 |  |
+| [Mercenary Latin Equites](/Tarnholm/ris-wiki/wiki/units-merc_latin_equites) | heavy | 30 | 11 | 33 | 12 | 4,274 | 1,147 |  |
+| [Mercenary Latin Hastati](/Tarnholm/ris-wiki/wiki/units-merc_latin_hastati) | spearmen | 40 | 12 | 30 | 11 | 1,761 | 430 |  |
+| [Mercenary Latin Principes](/Tarnholm/ris-wiki/wiki/units-merc_latin_principes) | heavy | 40 | 12 | 37 | 11 | 2,060 | 503 |  |
+| [Mercenary Latin Triarii](/Tarnholm/ris-wiki/wiki/units-merc_latin_triarii) | spearmen | 40 | 15 | 46 | 14 | 2,667 | 651 |  |
 | [Mercenary Liburnian Pirates](/Tarnholm/ris-wiki/wiki/units-merc_liburnian_pirates) | light | 40 | 10 | 34 | 11 | 2,518 | 615 |  |
 | [Mercenary Libyan Skirmishers](/Tarnholm/ris-wiki/wiki/units-merc_libyan_skirmishers) | missile | 40 | 10 | 13 | 6 | 1,518 | 370 |  |
 | [Mercenary Lycian Archers](/Tarnholm/ris-wiki/wiki/units-merc_lycian_archers) | missile | 40 | 8 | 20 | 6 | 1,959 | 478 |  |
@@ -743,8 +743,8 @@ by rather than the number you will see on the field.
 | [Mercenary Maeotian Archers](/Tarnholm/ris-wiki/wiki/units-merc_maeotian_archers) | missile | 40 | 10 | 16 | 6 | 2,164 | 528 |  |
 | [Mercenary Maeotian Mounted Archers](/Tarnholm/ris-wiki/wiki/units-merc_maeotian_mounted_archers) | missile | 32 | 11 | 22 | 11 | 3,351 | 899 |  |
 | [Mercenary Mariandynian Javelinmen](/Tarnholm/ris-wiki/wiki/units-merc_mariandynian_javelinmen) | missile | 40 | 9 | 17 | 4 | 1,220 | 298 |  |
-| [Mercenary Marrucini Spearmen](/Tarnholm/ris-wiki/wiki/units-merc_marrucini_spearmen) | spearmen | 40 | 14 | 37 | 12 | 2,523 | 616 |  |
-| [Mercenary Marsi Swordsmen](/Tarnholm/ris-wiki/wiki/units-merc_marsi_swordsmen) | light | 40 | 14 | 35 | 12 | 2,505 | 611 |  |
+| [Mercenary Marrucini Spearmen](/Tarnholm/ris-wiki/wiki/units-merc_marrucini_spearmen) | spearmen | 40 | 14 | 39 | 12 | 2,592 | 632 |  |
+| [Mercenary Marsi Swordsmen](/Tarnholm/ris-wiki/wiki/units-merc_marsi_swordsmen) | light | 40 | 15 | 43 | 15 | 3,225 | 787 |  |
 | [Mercenary Masdyenian Infantry](/Tarnholm/ris-wiki/wiki/units-merc_masdyenian_infantry) | spearmen | 40 | 11 | 40 | 12 | 2,907 | 709 |  |
 | [Mercenary Maskat Pirates](/Tarnholm/ris-wiki/wiki/units-merc_maskat_pirates) | light | — | 10 | 27 | 11 | 2,460 | 600 |  |
 | [Mercenary Massagetae Cataphracts](/Tarnholm/ris-wiki/wiki/units-merc_chorasmian_heavy_cavalry) | missile | — | 12 | 32 | 14 | 6,044 | 1,622 |  |

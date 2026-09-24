@@ -22,8 +22,8 @@
 | Morale | 12 | `██████····` 58% |
 | Discipline | normal | |
 | Training | trained | |
-| Recruitment cost | 3,694 dn | `█████████·` 91% |
-| Upkeep per turn | 992 dn | `█████████·` 88% |
+| Recruitment cost | 4,274 dn | `█████████·` 93% |
+| Upkeep per turn | 1,147 dn | `██████████` 95% |
 | Turns to recruit | 3 |  |
 
 ### Weapons
@@ -51,7 +51,7 @@
 
 | | |
 |---|---|
-| Hit points | 1 · mount 8 |
+| Hit points | 1 · mount 9 |
 | Mount | heavy horse |
 | Ground: scrub / sand / forest / snow | -3 / -1 / -8 / -1 |
 | Heat penalty | 3 |

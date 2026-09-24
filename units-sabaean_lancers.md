@@ -13,7 +13,7 @@
 | Attack | 11 | `████······` 44% |
 | Charge bonus | 22 | `████████··` 77% |
 | Defence | 35 | `██████····` 59% |
-| &nbsp;&nbsp;· armour | 8 | `█████·····` 48% |
+| &nbsp;&nbsp;· armour | 8 | `█████·····` 47% |
 | &nbsp;&nbsp;· defence skill | 24 | `███████···` 68% |
 | &nbsp;&nbsp;· shield | 3 | `████······` 38% |
 | Morale | 12 | `██████····` 58% |

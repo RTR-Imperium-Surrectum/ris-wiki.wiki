@@ -23,7 +23,7 @@ _Only when a human plays Rome. With a computer-run Rome neither war happens._
 
 ### Second civil war
 
-- The first war has been decided (the losing side is down to its last settlement) and 2 more turns have passed.
+- The first war has been decided (the losing side is down to its last settlement) and more than 50 turns have passed since then.
 - The winner holds more than 200 settlements and 5 or more regions in at least 6 of the 10 legion recruiting areas.
 - From then on there is a 35% chance at the start of each of the winner's turns. Once it succeeds, the provinces rise 3 turns later.
 

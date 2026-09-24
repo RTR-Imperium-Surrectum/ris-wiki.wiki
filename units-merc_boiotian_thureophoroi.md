@@ -15,7 +15,7 @@
 | Men per unit | 40 | `███·······` 28% |
 | Attack | 11 | `████······` 44% |
 | Charge bonus | 9 | `███·······` 33% |
-| Defence | 42 | `████████··` 82% |
+| Defence | 42 | `████████··` 81% |
 | &nbsp;&nbsp;· armour | 10 | `██████····` 55% |
 | &nbsp;&nbsp;· defence skill | 27 | `████████··` 84% |
 | &nbsp;&nbsp;· shield | 5 | `██████····` 58% |
@@ -23,7 +23,7 @@
 | Discipline | normal | |
 | Training | trained | |
 | Recruitment cost | 2,686 dn | `████████··` 76% |
-| Upkeep per turn | 656 dn | `█████·····` 53% |
+| Upkeep per turn | 656 dn | `█████·····` 54% |
 | Turns to recruit | 2 |  |
 
 ### Weapons

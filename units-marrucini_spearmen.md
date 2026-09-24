@@ -12,16 +12,16 @@
 |---|---:|---|
 | Men per unit | 40 | `███·······` 28% |
 | Attack | 14 | `███████···` 72% |
-| Charge bonus | 10 | `████······` 36% |
-| Defence | 37 | `███████···` 66% |
-| &nbsp;&nbsp;· armour | 6 | `████······` 39% |
+| Charge bonus | 11 | `████······` 39% |
+| Defence | 39 | `███████···` 72% |
+| &nbsp;&nbsp;· armour | 8 | `█████·····` 47% |
 | &nbsp;&nbsp;· defence skill | 26 | `████████··` 78% |
 | &nbsp;&nbsp;· shield | 5 | `██████····` 58% |
 | Morale | 12 | `██████····` 58% |
 | Discipline | normal | |
 | Training | highly_trained | |
-| Recruitment cost | 1,682 dn | `███·······` 32% |
-| Upkeep per turn | 616 dn | `█████·····` 48% |
+| Recruitment cost | 1,728 dn | `███·······` 33% |
+| Upkeep per turn | 632 dn | `█████·····` 50% |
 | Turns to recruit | 2 |  |
 
 ### Weapons
@@ -29,7 +29,7 @@
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 14 | 13 |
-| Charge bonus | 10 | 13 |
+| Charge bonus | 11 | 13 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | piercing |
 | Projectile | javelin | — |
@@ -42,11 +42,11 @@
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 37 | — |
-| Armour | 6 | — |
+| Total | 39 | — |
+| Armour | 8 | — |
 | Defence skill | 26 | — |
 | Shield | 5 | — |
-| Material | flesh | — |
+| Material | metal | — |
 
 ### Condition, terrain and upkeep
 
@@ -58,7 +58,7 @@
 | Charge distance | 30 |
 | Fire delay | 0 |
 | Food consumed (low / high) | 60 / 300 |
-| Mass per man | 1.05 |
+| Mass per man | 1.12 |
 | Formation: close / loose | 1 x 1.2 / 2 x 2.4 · 5 ranks · square |
 | Men per unit | 40 as the unit file states — the game multiplies this by your unit size |
 

@@ -15,7 +15,7 @@
 | Men per unit | 40 | `███·······` 28% |
 | Attack | 14 | `███████···` 72% |
 | Charge bonus | 15 | `██████····` 64% |
-| Defence | 38 | `███████···` 70% |
+| Defence | 38 | `███████···` 69% |
 | &nbsp;&nbsp;· armour | 6 | `████······` 39% |
 | &nbsp;&nbsp;· defence skill | 27 | `████████··` 84% |
 | &nbsp;&nbsp;· shield | 5 | `██████····` 58% |

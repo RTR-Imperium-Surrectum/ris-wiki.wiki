@@ -170,6 +170,7 @@ For every faction: [Military innovations have arrived!](/Tarnholm/ris-wiki/wiki/
 ## Revolts
 
 - [The Italic Revolt](/Tarnholm/ris-wiki/wiki/revolts-italics)
+- [The Roman Civil Wars](/Tarnholm/ris-wiki/wiki/revolts-rome_two_civil_wars)
 
 ## Units you can recruit
 
