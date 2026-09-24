@@ -4,7 +4,7 @@
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/chrysaoria.png" alt="Chrysaorian League" width="120" height="120" style="vertical-align:middle">
 
-> **This faction does not exist at the start of the campaign.** It only comes to life through [The Chrysaorian Revolt](/Tarnholm/ris-wiki/wiki/revolts-chrysaorian).
+**This faction does not exist at the start of the campaign.** It only comes to life through [The Chrysaorian Revolt](/Tarnholm/ris-wiki/wiki/revolts-chrysaorian).
 
 ## The campaign brief
 

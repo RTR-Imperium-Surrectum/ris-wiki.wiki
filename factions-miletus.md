@@ -4,7 +4,7 @@
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/miletus.png" alt="Miletus" width="120" height="120" style="vertical-align:middle">
 
-> **This faction does not exist at the start of the campaign.** It only comes to life through [The Revolt of Miletos](/Tarnholm/ris-wiki/wiki/revolts-miletus).
+**This faction does not exist at the start of the campaign.** It only comes to life through [The Revolt of Miletos](/Tarnholm/ris-wiki/wiki/revolts-miletus).
 
 ## The campaign brief
 

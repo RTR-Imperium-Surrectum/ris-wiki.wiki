@@ -4,7 +4,7 @@
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/thessaly.png" alt="Thessalian League" width="120" height="120" style="vertical-align:middle">
 
-> **This faction does not exist at the start of the campaign.** It only comes to life through [The Thessalian Revolt](/Tarnholm/ris-wiki/wiki/revolts-thessaly).
+**This faction does not exist at the start of the campaign.** It only comes to life through [The Thessalian Revolt](/Tarnholm/ris-wiki/wiki/revolts-thessaly).
 
 ## The campaign brief
 

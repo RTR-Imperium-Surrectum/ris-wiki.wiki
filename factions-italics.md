@@ -4,7 +4,7 @@
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/italics.png" alt="Italics" width="120" height="120" style="vertical-align:middle">
 
-> **This faction does not exist at the start of the campaign.** It only comes to life through [The Italic Revolt](/Tarnholm/ris-wiki/wiki/revolts-italics).
+**This faction does not exist at the start of the campaign.** It only comes to life through [The Italic Revolt](/Tarnholm/ris-wiki/wiki/revolts-italics).
 
 ## The campaign brief
 
