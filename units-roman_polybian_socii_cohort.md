@@ -6,7 +6,7 @@
 
 **Class:** light · **Category:** infantry · **Men per unit:** 40
 
-**Reforms:** Unlocked by [Polybian Reform](/Tarnholm/ris-wiki/wiki/reforms-polybian_reforms) · Older units become this one with [Polybian Reform](/Tarnholm/ris-wiki/wiki/reforms-polybian_reforms) · No longer recruitable after [A New Man: Gaius Marius](/Tarnholm/ris-wiki/wiki/reforms-marian_reforms), [The Late Republican Reforms](/Tarnholm/ris-wiki/wiki/reforms-late_republican_reforms) · Becomes a newer unit with [The Late Republican Reforms](/Tarnholm/ris-wiki/wiki/reforms-late_republican_reforms)
+**Reforms:** Unlocked by [Polybian Reform](/Tarnholm/ris-wiki/wiki/reforms-polybian_reforms) · Older units become this one with [Polybian Reform](/Tarnholm/ris-wiki/wiki/reforms-polybian_reforms) · No longer recruitable after [A New Man: Gaius Marius](/Tarnholm/ris-wiki/wiki/reforms-marian_reforms) _(switched off)_, [The Late Republican Reforms](/Tarnholm/ris-wiki/wiki/reforms-late_republican_reforms) · Becomes a newer unit with [The Late Republican Reforms](/Tarnholm/ris-wiki/wiki/reforms-late_republican_reforms)
 
 ## Stats
 

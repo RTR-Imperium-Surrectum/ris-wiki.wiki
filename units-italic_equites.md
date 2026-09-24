@@ -6,7 +6,7 @@
 
 **Class:** heavy · **Category:** cavalry · **Men per unit:** 30
 
-**Reforms:** Becomes a newer unit with [A New Man: Gaius Marius](/Tarnholm/ris-wiki/wiki/reforms-marian_reforms)
+**Reforms:** Becomes a newer unit with [A New Man: Gaius Marius](/Tarnholm/ris-wiki/wiki/reforms-marian_reforms) _(switched off)_
 
 ## Stats
 

@@ -6,7 +6,7 @@
 
 **Class:** heavy · **Category:** infantry
 
-**Reforms:** Unlocked by [A New Man: Gaius Marius](/Tarnholm/ris-wiki/wiki/reforms-marian_reforms)
+**Reforms:** Unlocked by [A New Man: Gaius Marius](/Tarnholm/ris-wiki/wiki/reforms-marian_reforms) _(switched off)_
 
 ## Stats
 

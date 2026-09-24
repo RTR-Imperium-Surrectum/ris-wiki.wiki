@@ -14,11 +14,7 @@
 
 ## How to get it
 
-It fires when a settlement anywhere on the map lies in Italy (41 regions), it is not [Rome](/Tarnholm/ris-wiki/wiki/settlements-Rome), it is a [huge city](/Tarnholm/ris-wiki/wiki/sizes-huge_city) or larger, its owner is of [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman#roman) culture and turn 4,002 has been reached — which is after the campaign ends in AD 14, so this can never happen.
-
-**In practice this reform cannot happen in a campaign as the mod ships it.**
-
-The game checks this at the end of every round.
+**Switched off in this version of the mod.** Its trigger waits for turn 4,002, long after the campaign ends in AD 14, so it never fires.
 
 ## What it unlocks
 
