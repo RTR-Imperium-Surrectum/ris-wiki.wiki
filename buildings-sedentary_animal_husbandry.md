@@ -12,7 +12,7 @@
 
 | | Level | Cost | Build time | Minimum settlement | Upgrades to |
 |:-:|---|---:|---:|---|---|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__open_grazing_fields.png" alt="" width="56"> | Open Field Pasturing (Husbandry) | 900 | 2 | town | Enclosures (Husbandry) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__open_grazing_fields.png" alt="" width="56"> | Open Field Pasturing (Husbandry) | 700 | 2 | town | Enclosures (Husbandry) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__enclosures.png" alt="" width="56"> | Enclosures (Husbandry) | 2,100 | 4 | large town | Breeding Farms (Husbandry) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__livestock_drive.png" alt="" width="56"> | Breeding Farms (Husbandry) | 4,200 | 6 | city | Great Droveways (Husbandry) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__stockbreeding_estate.png" alt="" width="56"> | Great Droveways (Husbandry) | 6,400 | 8 | large city | Livestock Estates (Husbandry) |
@@ -38,7 +38,7 @@ Tip: put any building in the building queue (and only that one) and look at the 
 
 | | |
 |---|---|
-| Cost | 900 denarii |
+| Cost | 700 denarii |
 | Build time | 2 turns |
 | Minimum settlement | town |
 | Upgrades to | Enclosures (Husbandry) |
@@ -59,14 +59,14 @@ Tip: put any building in the building queue (and only that one) and look at the 
 
 **What it does**
 
-- -2 population growth _(player only)_
+- -1 population growth _(player only)_
 
 <details>
 <summary>Show 7 effects that apply only in the circumstances shown</summary>
 
-- +3 farming level — only when `not resource livestock`
-- +4 farming level — only when `resource livestock`
-- -2 population growth — only when `not is_player and building_present_min_level sedentary_animal_husbandry open_grazing_fields`
+- +2 farming level — only when `not resource livestock`
+- +3 farming level — only when `resource livestock`
+- -1 population growth — only when `not is_player and building_present_min_level sedentary_animal_husbandry open_grazing_fields`
 - +1 trade income — only when `sedentary_trade_animals`
 - Additional +1 farming due to resource: livestock — only when `resource livestock`
 - Trade bonus 10% due to resources: livestock, sheep, horses — only when `sedentary_trade_animals`
@@ -236,8 +236,8 @@ Tip: put any building in the building queue (and only that one) and look at the 
 - +10 farming level — only when `resource livestock`
 - -5 population growth — only when `not is_player and building_present_min_level sedentary_animal_husbandry stockbreeding_estate`
 - +1 trade income — only when `salt_building_supply and not sedentary_trade_animals`
-- +1 trade income — only when `not salt_building_supply and sedentary_trade_animals`
-- +2 trade income — only when `salt_building_supply and sedentary_trade_animals`
+- +2 trade income — only when `not salt_building_supply and sedentary_trade_animals`
+- +3 trade income — only when `salt_building_supply and sedentary_trade_animals`
 - Additional +1 farming due to resource: livestock — only when `resource livestock`
 - Trade bonus 10% due to resources: livestock, sheep, horses — only when `sedentary_trade_animals`
 - Trade bonus 10% due to resource: salt — only when `salt_building_supply`

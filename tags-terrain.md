@@ -10,12 +10,12 @@ pastoralism chains, qanats, marsh reclamation — and several of them carry a st
 
 | Terrain | Regions | Builds | Blocks | Effects | Units |
 |---|---:|---:|---:|---:|---:|
-| [Desert](#desert) | 87 | 9 | 10 | 5 | — |
+| [Desert](#desert) | 87 | 9 | 9 | 5 | — |
 | [Floodplains delta](#floodplains-delta) | 62 | 5 | 5 | — | — |
 | [Forest](#forest) | 96 | 13 | 10 | 1 | — |
 | [Grassland](#grassland) | 116 | 8 | 5 | — | — |
 | [Hills](#hills) | 176 | 5 | 8 | 7 | — |
-| [Karst terrain](#karst-terrain) | 47 | 4 | 13 | 1 | — |
+| [Karst terrain](#karst-terrain) | 47 | 4 | 12 | 1 | — |
 | [Mountain valley](#mountain-valley) | 187 | 5 | 6 | 7 | — |
 | [Mountains](#mountains) | 122 | 4 | 14 | 11 | — |
 | [Plateau](#plateau) | 91 | 5 | 6 | — | — |
@@ -29,7 +29,7 @@ pastoralism chains, qanats, marsh reclamation — and several of them carry a st
 On **87** regions.
 
 - **Lets you build** — 9 building levels: [Farms](/Tarnholm/ris-wiki/wiki/buildings-farms), [Farms+1](/Tarnholm/ris-wiki/wiki/buildings-farms), [Farms+2](/Tarnholm/ris-wiki/wiki/buildings-farms), [Farms+3](/Tarnholm/ris-wiki/wiki/buildings-farms), [Farms+4](/Tarnholm/ris-wiki/wiki/buildings-farms), [Subterranean Aquaducts (Crops)](/Tarnholm/ris-wiki/wiki/buildings-qanat_farming), [Nomad Communal Herding (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-nomadic_pastoralism), [Water Covenants (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-nomadic_pastoralism), [Breeding Stock Exchanges (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-nomadic_pastoralism)
-- **Blocks** — 10 building levels: [Small Colony](/Tarnholm/ris-wiki/wiki/buildings-colony), [Large Colony](/Tarnholm/ris-wiki/wiki/buildings-colony), [Canal Network (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Irrigation Aqueducts (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Irrigated Great Estates (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Land Clearance (Crops)](/Tarnholm/ris-wiki/wiki/buildings-rainfed_farming), [Contour Furrows (Crops)](/Tarnholm/ris-wiki/wiki/buildings-rainfed_farming), [Runoff Water Collection (Crops)](/Tarnholm/ris-wiki/wiki/buildings-rainfed_farming), [Crop Rotation (Crops)](/Tarnholm/ris-wiki/wiki/buildings-rainfed_farming), [Great Estates (Crops)](/Tarnholm/ris-wiki/wiki/buildings-rainfed_farming)
+- **Blocks** — 9 building levels: [Large Colony](/Tarnholm/ris-wiki/wiki/buildings-colony), [Canal Network (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Irrigation Aqueducts (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Irrigated Great Estates (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Land Clearance (Crops)](/Tarnholm/ris-wiki/wiki/buildings-rainfed_farming), [Contour Furrows (Crops)](/Tarnholm/ris-wiki/wiki/buildings-rainfed_farming), [Runoff Water Collection (Crops)](/Tarnholm/ris-wiki/wiki/buildings-rainfed_farming), [Crop Rotation (Crops)](/Tarnholm/ris-wiki/wiki/buildings-rainfed_farming), [Great Estates (Crops)](/Tarnholm/ris-wiki/wiki/buildings-rainfed_farming)
 - **Numeric effects where it is present** — public order (law) -4 (Region Information Scroll); military construction time -20% (Region Information Scroll); religious construction time -20% (Region Information Scroll); defensive construction time -20% (Region Information Scroll); other construction time -20% (Region Information Scroll)
 
 <details>
@@ -103,7 +103,7 @@ On **176** regions.
 On **47** regions.
 
 - **Lets you build** — 4 building levels: [Slope Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Highland Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Transhumance (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Great Transhumance Roads (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism)
-- **Blocks** — 13 building levels: [Large Colony](/Tarnholm/ris-wiki/wiki/buildings-colony), [Farms](/Tarnholm/ris-wiki/wiki/buildings-farms), [Farms+1](/Tarnholm/ris-wiki/wiki/buildings-farms), [Farms+2](/Tarnholm/ris-wiki/wiki/buildings-farms), [Farms+3](/Tarnholm/ris-wiki/wiki/buildings-farms), [Farms+4](/Tarnholm/ris-wiki/wiki/buildings-farms), [Basin Irrigation (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Canal Network (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Irrigation Aqueducts (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Irrigated Great Estates (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Runoff Water Collection (Crops)](/Tarnholm/ris-wiki/wiki/buildings-rainfed_farming), [Crop Rotation (Crops)](/Tarnholm/ris-wiki/wiki/buildings-rainfed_farming), [Great Estates (Crops)](/Tarnholm/ris-wiki/wiki/buildings-rainfed_farming)
+- **Blocks** — 12 building levels: [Farms](/Tarnholm/ris-wiki/wiki/buildings-farms), [Farms+1](/Tarnholm/ris-wiki/wiki/buildings-farms), [Farms+2](/Tarnholm/ris-wiki/wiki/buildings-farms), [Farms+3](/Tarnholm/ris-wiki/wiki/buildings-farms), [Farms+4](/Tarnholm/ris-wiki/wiki/buildings-farms), [Basin Irrigation (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Canal Network (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Irrigation Aqueducts (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Irrigated Great Estates (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Runoff Water Collection (Crops)](/Tarnholm/ris-wiki/wiki/buildings-rainfed_farming), [Crop Rotation (Crops)](/Tarnholm/ris-wiki/wiki/buildings-rainfed_farming), [Great Estates (Crops)](/Tarnholm/ris-wiki/wiki/buildings-rainfed_farming)
 - **Numeric effects where it is present** — public order (law) -1 (Region Information Scroll)
 
 <details>

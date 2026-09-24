@@ -62,7 +62,7 @@ For a few extra coins, even the most rebellious citizen is content to wait in li
 - +2 public order (happiness)
 - -10 taxable income
 - -1 trade income
-- Consumes 1 grain supply point from your faction. \nAny faction starts with 1 base grain supply point. \nGrain supply points can be increased by building grain supply chain
+- Consumes 1 grain supply point. All factions start with 1 point, grain supply points can be increased by building granary buildings
 
 > **Excludes:** building this rules out Small Granary (Food trade). Choose deliberately — this is not reversible by demolition in every case.
 
@@ -110,7 +110,7 @@ The people may not notice the rising costs, but the city’s leaders certainly d
 - +4 public order (happiness)
 - -20 taxable income
 - -1 trade income
-- Consumes 2 grain supply points from your faction. \nAny faction starts with 1 base grain supply point. \nGrain supply points can be increased by building grain supply chain
+- Consumes 2 grain supply point. All factions start with 1 point, grain supply points can be increased by building granary buildings
 
 > **Excludes:** building this rules out Small Granary (Food trade). Choose deliberately — this is not reversible by demolition in every case.
 
@@ -155,8 +155,8 @@ It’s almost enough to make one forget the astronomical costs. The coffers may 
 - happiness +6 to +8
 - -20 taxable income
 - trade base income -3 to -2
-- Consumes 3 grain supply points from your faction. \nAny faction starts with 1 base grain supply point. \nGrain supply points can be increased by building grain supply chain
-- Consumes 4 grain supply points from your faction. \nAny faction starts with 1 base grain supply point. \nGrain supply points can be increased by building grain supply chain
+- Consumes 3 grain supply point. All factions start with 1 point, grain supply points can be increased by building granary buildings
+- Consumes 4 grain supply point. All factions start with 1 point, grain supply points can be increased by building granary buildings
 
 > **Excludes:** building this rules out Small Granary (Food trade). Choose deliberately — this is not reversible by demolition in every case.
 

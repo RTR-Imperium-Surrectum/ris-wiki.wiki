@@ -11,9 +11,17 @@ A single-level building: there is nothing to upgrade it into.
 
 **Direct Rule**
 
-Allows recruitment of tier 2 AOR units, and all factional units (requires colony level 1 outside unit's origin regions for units up to tier 3, and colony level 2 for top tier units). It increases spread of the local cultures present within the region in 50%.
+Our state has chosen to exert its control over this region, not trusting the local people to properly act in our interest we have set our own officials in charge of administration, taxation and all matters of governance. Our laws now prevail in these lands rather than their own ancient customs. It is true that these people may not appreciate us taking such a direct interest in their lives but in time they may come to see the benefits of living in our new order.
 
-_Wording varies by culture: 4 versions of this description exist in the game files._
+Strategy
+
+Direct Rule represents our state exerting direct control on this region through the appointment of state officials. As such you will enjoy full tax and trade revenues, while offering a good chance of converting the local culture given further investment.
+
+You will also have acces to all relevant buildings such as grain imports, resource exports, colonies, garrisons and law courts. Temples will spread your own culture when upgraded. Your full factional roster is available when colonies are built.
+
+The advantages are the unlocking the full economic potential of the region and reducing corruption with garrisons and law courts. But at a higher cost and with unhappiness from reduced autonomy that increases with settlement size.
+
+_Wording varies by culture: 6 versions of this description exist in the game files._
 
 | | |
 |---|---|
@@ -41,11 +49,13 @@ _Wording varies by culture: 4 versions of this description exist in the game fil
 - +1 public order (law)
 
 <details>
-<summary>Show 3 effects that apply only in the circumstances shown</summary>
+<summary>Show 5 effects that apply only in the circumstances shown</summary>
 
-- -2 public order (happiness) — only when `religion macedonian > 74 and factions { seleucid, ptolemaic, }`
-- -4 public order (happiness) — only when `religion macedonian < 75 and religion macedonian > 49 and factions { seleucid, ptolemaic, }`
-- -6 public order (happiness) — only when `religion macedonian < 50 and factions { seleucid, ptolemaic, }`
+- -2 public order (happiness) — only when `building_present_min_level core_building governors_house and not building_present_min_level core_building governors_villa`
+- -3 public order (happiness) — only when `building_present_min_level core_building governors_villa and not building_present_min_level core_building governors_palace`
+- -4 public order (happiness) — only when `building_present_min_level core_building governors_palace and not building_present_min_level core_building proconsuls_palace`
+- -5 public order (happiness) — only when `building_present_min_level core_building proconsuls_palace and not building_present_min_level core_building imperial_palace`
+- -6 public order (happiness) — only when `building_present_min_level core_building imperial_palace`
 
 </details>
 

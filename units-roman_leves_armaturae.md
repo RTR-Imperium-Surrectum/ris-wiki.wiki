@@ -85,7 +85,7 @@ A core roster unit for 4 factions, each able to raise it anywhere they hold the 
 |---|---|
 | Indirect Rule | Garrison Building or Tier 1 Military Industrial Complex · Tier 1 Colony · [The Late Republican Reforms](/Tarnholm/ris-wiki/wiki/reforms-late_republican_reforms) · not [A New Man: Gaius Marius](/Tarnholm/ris-wiki/wiki/reforms-marian_reforms) |
 | Direct Rule | Garrison Building or Tier 1 Military Industrial Complex · Tier 1 Colony · [The Late Republican Reforms](/Tarnholm/ris-wiki/wiki/reforms-late_republican_reforms) · not [A New Man: Gaius Marius](/Tarnholm/ris-wiki/wiki/reforms-marian_reforms) |
-| Homeland | Garrison Building or Tier 1 Military Industrial Complex · Tier 1 Colony · [The Late Republican Reforms](/Tarnholm/ris-wiki/wiki/reforms-late_republican_reforms) · not [A New Man: Gaius Marius](/Tarnholm/ris-wiki/wiki/reforms-marian_reforms) |
+| Homeland | Garrison Building or Tier 1 Military Industrial Complex · [The Late Republican Reforms](/Tarnholm/ris-wiki/wiki/reforms-late_republican_reforms) · not [A New Man: Gaius Marius](/Tarnholm/ris-wiki/wiki/reforms-marian_reforms) |
 
 </details>
 

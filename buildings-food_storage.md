@@ -109,7 +109,7 @@ _Wording varies by culture: 2 versions of this description exist in the game fil
 
 - +1 trade income
 - -1 population growth
-- Adds 1 grain supply points to your faction. \nMax grain supply points allowed per faction = 16
+- Adds 1 grain supply points to your faction. Max grain supply points allowed per faction = 16
 
 > **Excludes:** building this rules out Grain Imports (Food trade). Choose deliberately — this is not reversible by demolition in every case.
 
@@ -159,7 +159,7 @@ _Wording varies by culture: 2 versions of this description exist in the game fil
 
 - +2 trade income
 - -2 population growth
-- Adds 2 grain supply points to your faction. \nMax grain supply points allowed per faction = 16
+- Adds 2 grain supply points to your faction. Max grain supply points allowed per faction = 16
 
 > **Excludes:** building this rules out Grain Imports (Food trade). Choose deliberately — this is not reversible by demolition in every case.
 
@@ -202,7 +202,7 @@ _Wording varies by culture: 2 versions of this description exist in the game fil
 
 - +3 trade income
 - -3 population growth
-- Adds 3 grain supply points to your faction. \nMax grain supply points allowed per faction = 16
+- Adds 3 grain supply points to your faction. Max grain supply points allowed per faction = 16
 
 > **Excludes:** building this rules out Grain Imports (Food trade). Choose deliberately — this is not reversible by demolition in every case.
 

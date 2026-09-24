@@ -26,6 +26,10 @@ Costs in denarii, build time in turns.
 
 Religion also makes a people feel happy and content to know that the Gods are honoured.
 
+Strategy
+
+The effects of this temple depend on your government and what faction built it. If you have direct rule or homeland here your own people's pantheon is honoured and you gain culture conversion to your culture. If the temple was built by another faction it spreads their culture, upgrade it or destroy it and rebuild to ensure it doesn't spread another culture anymore. The happiness bonus is increased as well if the majority culture in the region matches your own.
+
 | | |
 |---|---|
 | Cost | 1,000 denarii |
@@ -53,8 +57,10 @@ Religion also makes a people feel happy and content to know that the Gods are ho
 - taxable income -5 to -1, scaling with settlement size _(player only)_
 
 <details>
-<summary>Show 52 effects that apply only in the circumstances shown</summary>
+<summary>Show 54 effects that apply only in the circumstances shown</summary>
 
+- State pantheon worship (homeland or direct rule): gives culture conversion to your own culture — only when `is_player and direct_govs`
+- Additional happiness due to your culture being the majority culture — only when `own_religion_majority`
 - +1 public order (happiness) — only when `majority_religion italic and faction_religion_italic`
 - +1 public order (happiness) — only when `majority_religion germanic and faction_religion_germanic`
 - +1 public order (happiness) — only when `majority_religion celtic and faction_religion_celtic`
@@ -166,6 +172,10 @@ Religion also makes a people feel happy and content to know that the Gods are ho
 
 Religion also makes a people feel happy and content to know that the Gods are honoured.
 
+Strategy
+
+The effects of this temple depend on your government and what faction built it. If you have direct rule or homeland here your own people's pantheon is honoured and you gain culture conversion to your culture. If the temple was built by another faction it spreads their culture, upgrade it or destroy it and rebuild to ensure it doesn't spread another culture anymore. The happiness bonus is increased as well if the majority culture in the region matches your own.
+
 | | |
 |---|---|
 | Cost | 2,000 denarii |
@@ -192,8 +202,10 @@ Religion also makes a people feel happy and content to know that the Gods are ho
 - taxable income -6 to -2, scaling with settlement size _(player only)_
 
 <details>
-<summary>Show 52 effects that apply only in the circumstances shown</summary>
+<summary>Show 54 effects that apply only in the circumstances shown</summary>
 
+- State pantheon worship (homeland or direct rule): gives culture conversion to your own culture — only when `is_player and direct_govs`
+- Additional happiness due to your culture being the majority culture — only when `own_religion_majority`
 - +1 public order (happiness) — only when `majority_religion italic and faction_religion_italic`
 - +1 public order (happiness) — only when `majority_religion germanic and faction_religion_germanic`
 - +1 public order (happiness) — only when `majority_religion celtic and faction_religion_celtic`
@@ -305,6 +317,12 @@ Religion also makes a people feel happy and content to know that the Gods are ho
 
 Religion also makes a people feel happy and content to know that the Gods are honoured.
 
+Strategy
+
+The effects of this temple depend on your government and what faction built it. If you have direct rule or homeland here your own people's pantheon is honoured and you gain culture conversion to your culture. If the temple was built by another faction it spreads their culture, upgrade it or destroy it and rebuild to ensure it doesn't spread another culture anymore. The happiness bonus is increased as well if the majority culture in the region matches your own.
+
+_Wording varies by culture: 2 versions of this description exist in the game files._
+
 | | |
 |---|---|
 | Cost | 6,000 denarii |
@@ -332,8 +350,10 @@ Religion also makes a people feel happy and content to know that the Gods are ho
 - taxable income -7 to -3, scaling with settlement size _(player only)_
 
 <details>
-<summary>Show 52 effects that apply only in the circumstances shown</summary>
+<summary>Show 54 effects that apply only in the circumstances shown</summary>
 
+- State pantheon worship (homeland or direct rule): gives culture conversion to your own culture — only when `is_player and direct_govs`
+- Additional happiness due to your culture being the majority culture — only when `own_religion_majority`
 - +1 public order (happiness) — only when `majority_religion italic and faction_religion_italic`
 - +1 public order (happiness) — only when `majority_religion germanic and faction_religion_germanic`
 - +1 public order (happiness) — only when `majority_religion celtic and faction_religion_celtic`
@@ -445,6 +465,10 @@ Religion also makes a people feel happy and content to know that the Gods are ho
 
 Religion also makes a people feel happy and content to know that the Gods are honoured.
 
+Strategy
+
+The effects of this temple depend on your government and what faction built it. If you have direct rule or homeland here your own people's pantheon is honoured and you gain culture conversion to your culture. If the temple was built by another faction it spreads their culture, upgrade it or destroy it and rebuild to ensure it doesn't spread another culture anymore. The happiness bonus is increased as well if the majority culture in the region matches your own.
+
 | | |
 |---|---|
 | Cost | 9,000 denarii |
@@ -472,8 +496,10 @@ Religion also makes a people feel happy and content to know that the Gods are ho
 - taxable income -8 to -4, scaling with settlement size _(player only)_
 
 <details>
-<summary>Show 52 effects that apply only in the circumstances shown</summary>
+<summary>Show 54 effects that apply only in the circumstances shown</summary>
 
+- State pantheon worship (homeland or direct rule): gives culture conversion to your own culture — only when `is_player and direct_govs`
+- Additional happiness due to your culture being the majority culture — only when `own_religion_majority`
 - +2 public order (happiness) — only when `majority_religion italic and faction_religion_italic`
 - +2 public order (happiness) — only when `majority_religion germanic and faction_religion_germanic`
 - +2 public order (happiness) — only when `majority_religion celtic and faction_religion_celtic`
@@ -585,6 +611,10 @@ Religion also makes a people feel happy and content to know that the Gods are ho
 
 Religion also makes a people feel happy and content to know that the Gods are honoured.
 
+Strategy
+
+The effects of this temple depend on your government and what faction built it. If you have direct rule or homeland here your own people's pantheon is honoured and you gain culture conversion to your culture. If the temple was built by another faction it spreads their culture, upgrade it or destroy it and rebuild to ensure it doesn't spread another culture anymore. The happiness bonus is increased as well if the majority culture in the region matches your own.
+
 | | |
 |---|---|
 | Cost | 12,000 denarii |
@@ -611,8 +641,10 @@ Religion also makes a people feel happy and content to know that the Gods are ho
 - taxable income -10 to -5, scaling with settlement size _(player only)_
 
 <details>
-<summary>Show 52 effects that apply only in the circumstances shown</summary>
+<summary>Show 54 effects that apply only in the circumstances shown</summary>
 
+- State pantheon worship (homeland or direct rule): gives culture conversion to your own culture — only when `is_player and direct_govs`
+- Additional happiness due to your culture being the majority culture — only when `own_religion_majority`
 - +2 public order (happiness) — only when `majority_religion italic and faction_religion_italic`
 - +2 public order (happiness) — only when `majority_religion germanic and faction_religion_germanic`
 - +2 public order (happiness) — only when `majority_religion celtic and faction_religion_celtic`
@@ -720,10 +752,11 @@ Religion also makes a people feel happy and content to know that the Gods are ho
 
 
 <details>
-<summary>What the shorthands in those conditions stand for (58)</summary>
+<summary>What the shorthands in those conditions stand for (61)</summary>
 
 | Shorthand | Stands for |
 |---|---|
+| `direct_govs` | `building_present governmentC or building_present governmentD` |
 | `faction_religion_aeolian` | `factions { boeotia, thessaly, }` |
 | `faction_religion_arab` | `factions { nabataea, saba, thamud, lihyan, minaeans, qataban, himyar, hadhramaut, gerrha, palmyra, }` |
 | `faction_religion_arcadian` | `factions { megalopolis, }` |
@@ -766,9 +799,11 @@ Religion also makes a people feel happy and content to know that the Gods are ho
 | `faction_religion_thracian` | `factions { asti, dentheletae, getae, cabyle, maedi, odrysians, bessi, costoboci, buri, crobyzi, tyragetae, }` |
 | `faction_religion_triballian` | `factions { triballi, }` |
 | `faction_religion_venetic` | `factions { histri, veneti, }` |
+| `homeland` | any one of 221 alternatives — too long to quote here |
 | `large_temple` | `building_present_min_level temples_standard large_temple` |
 | `no_other_temple` | `no_building_tagged temple queued` |
 | `nobuilding` | `not hidden_resource nobuild` |
+| `own_religion_majority` | any one of 42 alternatives — too long to quote here |
 | `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD or not is_player` |
 | `shrine` | `building_present_min_level temples_standard shrine` |
 | `size1` | `major_event "empire_size1"` |

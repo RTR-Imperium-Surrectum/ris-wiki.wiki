@@ -11,9 +11,17 @@ A single-level building: there is nothing to upgrade it into.
 
 **Homeland**
 
-Available only in designated homeland regions for each faction: Full factional recruitment, no AOR avaiability. It increases spread of the factional culture in 80%.
+Our sacred homeland! Our gods live here and by their will we sprung from this soil and we will return to the soil when we die. This land is a core part of our state and our religion, institutions, laws and customs are deeply ingrained here. The people here enjoy full Roman citizenship with all the privileges and duties that entails, but then for a Roman they are one and the same.
 
-_Wording varies by culture: 2 versions of this description exist in the game files._
+Strategy
+
+Homeland represents the core territories of our state and our peoples ancestral homeland. As such you will enjoy a tax bonus, faster construction, your own culture entrenched, and increased morale for troops recruited here.
+
+You will also have acces to all buildings such as grain imports, resource exports, colonies, garrisons and law courts. Your full factional roster is available with no colonies required and at earlier tiers.
+
+This form of government is only available in specific regions per factions, other forms of government are not available in these regions.
+
+_Wording varies by culture: 11 versions of this description exist in the game files._
 
 | | |
 |---|---|
@@ -39,7 +47,7 @@ _Wording varies by culture: 2 versions of this description exist in the game fil
 **What it does**
 
 - extra construction points 1
-- recruits gain 1 experience
+- recruits gain 1 morale
 - +10 taxable income
 
 <details>

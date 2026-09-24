@@ -48,14 +48,11 @@ _Wording varies by culture: 3 versions of this description exist in the game fil
 - Indirect Rule
 - the region does not have the hidden resource `nobuild` (`nobuilding`)
 - Not Homeland region
-- the region does not have the hidden resource `sub_artic` and the region does not have the hidden resource `alpine` (`not_extreme_cold`)
-- the region has the hidden resource `irrigation_river` — or — the region has the hidden resource `irrigation_springs` — or — the region has the hidden resource `irrigation_lake` — or — the region has the hidden resource `irrigation_oasis` (`water`) — or — the region has the hidden resource `irrigation_aquifer` — or — the region does not have the hidden resource `desert` (`not_desert`)
-- the region does not have the hidden resource `arid` (`not_arid`)
 
 <details>
 <summary>Show the condition as the game files write it</summary>
 
-- `factions { all, } and gov_tier_2 and nobuilding and not_homeland and not_extreme_cold and water or hidden_resource irrigation_aquifer or not_desert and not_arid`
+- `factions { all, } and gov_tier_2 and nobuilding and not_homeland`
 
 </details>
 
@@ -63,6 +60,14 @@ _Wording varies by culture: 3 versions of this description exist in the game fil
 
 - +1 trade income
 - +5 taxable income
+
+<details>
+<summary>Show 2 effects that apply only in the circumstances shown</summary>
+
+- This colony can never be upgraded as the terrain or climate is not suitable for a large colony \n(desert, mountains, subarctic, alpine, arid without water access) — only when `hidden_resource desert or hidden_resource mountains or hidden_resource alpine or hidden_resource sub_artic`
+- This colony can never be upgraded as the terrain or climate is not suitable for a large colony \n(desert, mountains, subarctic, alpine, arid without water access) — only when `hidden_resource arid and not not_water and not hidden_resource desert and not hidden_resource mountains`
+
+</details>
 
 **Religious belief** — spreads 41 beliefs, by how much depending on what the region already believes.
 
@@ -140,19 +145,18 @@ _Wording varies by culture: 4 versions of this description exist in the game fil
 **Requirements** — all of these must hold before this level can be built.
 
 - any faction
-- Indirect Rule
+- Direct Rule
 - the region does not have the hidden resource `nobuild` (`nobuilding`)
 - Not Homeland region
 - the region does not have the hidden resource `desert` (`not_desert`)
 - the region does not have the hidden resource `mountains` (`not_mountains`)
-- the region does not have the hidden resource `karst_terrain` (`not_karst_terrain`)
 - the region does not have the hidden resource `sub_artic` and the region does not have the hidden resource `alpine` (`not_extreme_cold`)
 - the region does not have the hidden resource `arid` (`not_arid`) — or — the region has the hidden resource `irrigation_river` — or — the region has the hidden resource `irrigation_springs` — or — the region has the hidden resource `irrigation_lake` — or — the region has the hidden resource `irrigation_oasis` (`water`)
 
 <details>
 <summary>Show the condition as the game files write it</summary>
 
-- `factions { all, } and gov_tier_2 and nobuilding and not_homeland and not_desert and not_mountains and not_karst_terrain and not_extreme_cold and not_arid or water`
+- `factions { all, } and gov_tier_3 and nobuilding and not_homeland and not_desert and not_mountains and not_extreme_cold and not_arid or water`
 
 </details>
 
@@ -214,19 +218,20 @@ _Wording varies by culture: 4 versions of this description exist in the game fil
 
 
 <details>
-<summary>What the shorthands in those conditions stand for (10)</summary>
+<summary>What the shorthands in those conditions stand for (11)</summary>
 
 | Shorthand | Stands for |
 |---|---|
 | `gov_tier_2` | `building_present_min_level governmentB gov2 or building_present_min_level governmentC gov3` |
+| `gov_tier_3` | `building_present_min_level governmentC gov3` |
 | `homeland` | any one of 221 alternatives — too long to quote here |
 | `nobuilding` | `not hidden_resource nobuild` |
 | `not_arid` | `not hidden_resource arid` |
 | `not_desert` | `not hidden_resource desert` |
 | `not_extreme_cold` | `not hidden_resource sub_artic and not hidden_resource alpine` |
 | `not_homeland` | `not homeland and not building_present_min_level governmentD gov4` |
-| `not_karst_terrain` | `not hidden_resource karst_terrain` |
 | `not_mountains` | `not hidden_resource mountains` |
+| `not_water` | `not hidden_resource irrigation_river and not hidden_resource irrigation_springs and not hidden_resource irrigation_lake and not hidden_resource irrigation_oasis and not hidden_resource irrigation_aquifer` |
 | `water` | `hidden_resource irrigation_river or hidden_resource irrigation_springs or hidden_resource irrigation_lake or hidden_resource irrigation_oasis` |
 
 </details>

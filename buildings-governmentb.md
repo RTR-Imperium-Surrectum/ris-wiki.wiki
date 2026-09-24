@@ -13,9 +13,15 @@ A single-level building: there is nothing to upgrade it into.
 
 These lands have become closely integrated into our state while local affairs are still managed by their local rulers and councils. These cities are self governing, because we have, 'given back' their constitution or their laws, and have granted their continuing existence as political communities. This community is however our subject state, and obligated to pay tribute for the privileges they enjoy. While in war they are treaty-bound to supply us with soldiers and ships. In return they have our full protection and a continued semblance of autonomy.
 
-Allows recruitment of tier 3 AOR units, and tier 1 factional units (requires colony level 1 outside unit's origin regions).
+Strategy
 
-_Wording varies by culture: 3 versions of this description exist in the game files._
+Indirect Rule represents our state exerting its rule on this region, but working through local intermediaries to make our influence more palatable. As such local elites will take a portion of the tax and trade revenues, while preserving their own culture.
+
+You will also be limited in your building options, though less so than with the dependency government. Grain imports and resource exports, are unavailable. Colonies, garrisons and law courts will be limited. Only your basic factional troops are available.
+
+The advantages are the balance between low cost and income, and access to both some factional troops and most AoR units of the region (See Region Information Building for more details).
+
+_Wording varies by culture: 4 versions of this description exist in the game files._
 
 | | |
 |---|---|
@@ -50,57 +56,57 @@ _Wording varies by culture: 3 versions of this description exist in the game fil
 <details>
 <summary>Show the 51 beliefs</summary>
 
-- Aeolian +4 to +16
-- Arab +4 to +16
-- Arcadian +4 to +16
-- Armenian +4 to +16
-- Assyrian +4 to +16
-- Baltic +4 to +16
-- Bithynian +4 to +16
-- Bosporan +4 to +16
-- Cappadocian +4 to +16
-- Carian +4 to +16
-- Caucasian +4 to +16
-- Celtic +4 to +16
-- Cilician +4 to +16
-- Cypriot Greek +4 to +16
-- Dardanian +4 to +16
-- delmato_pannonian (no name in the text files) +4 to +16
-- Dorian +4 to +16
-- Egyptian +4 to +16
-- Epirote +4 to +16
-- Ethiopian +4 to +16
-- Germanic +4 to +16
-- Greco-Bactrian +4 to +16
-- Iberian +4 to +16
-- Illyrian +4 to +16
-- Indian +4 to +16
-- Indo-Greek +4 to +16
-- Ionian +4 to +16
-- Iranian +4 to +16
-- Isaurian +4 to +16
-- Italic +4 to +16
-- Judaean +4 to +16
-- Liburnian +4 to +16
-- Libyan +4 to +16
-- Lycaonian +4 to +16
-- Lycian +4 to +16
-- Lydian +4 to +16
-- Macedonian +4 to +16
-- Mesopotamian +4 to +16
-- Mysian +4 to +16
-- Northwest Greek +4 to +16
-- Paeonian +4 to +16
-- Pamphylian +4 to +16
-- Pamphylian Greek +4 to +16
-- Paphlagonian +4 to +16
-- Phoenician +4 to +16
-- Phrygian +4 to +16
-- Pisidian +4 to +16
-- Scythian +4 to +16
-- Thracian +4 to +16
-- Triballian +4 to +16
-- Venetic +4 to +16
+- Aeolian +3 to +12
+- Arab +3 to +12
+- Arcadian +3 to +12
+- Armenian +3 to +12
+- Assyrian +3 to +12
+- Baltic +3 to +12
+- Bithynian +3 to +12
+- Bosporan +3 to +12
+- Cappadocian +3 to +12
+- Carian +3 to +12
+- Caucasian +3 to +12
+- Celtic +3 to +12
+- Cilician +3 to +12
+- Cypriot Greek +3 to +12
+- Dardanian +3 to +12
+- delmato_pannonian (no name in the text files) +3 to +12
+- Dorian +3 to +12
+- Egyptian +3 to +12
+- Epirote +3 to +12
+- Ethiopian +3 to +12
+- Germanic +3 to +12
+- Greco-Bactrian +3 to +12
+- Iberian +3 to +12
+- Illyrian +3 to +12
+- Indian +3 to +12
+- Indo-Greek +3 to +12
+- Ionian +3 to +12
+- Iranian +3 to +12
+- Isaurian +3 to +12
+- Italic +3 to +12
+- Judaean +3 to +12
+- Liburnian +3 to +12
+- Libyan +3 to +12
+- Lycaonian +3 to +12
+- Lycian +3 to +12
+- Lydian +3 to +12
+- Macedonian +3 to +12
+- Mesopotamian +3 to +12
+- Mysian +3 to +12
+- Northwest Greek +3 to +12
+- Paeonian +3 to +12
+- Pamphylian +3 to +12
+- Pamphylian Greek +3 to +12
+- Paphlagonian +3 to +12
+- Phoenician +3 to +12
+- Phrygian +3 to +12
+- Pisidian +3 to +12
+- Scythian +3 to +12
+- Thracian +3 to +12
+- Triballian +3 to +12
+- Venetic +3 to +12
 
 </details>
 
