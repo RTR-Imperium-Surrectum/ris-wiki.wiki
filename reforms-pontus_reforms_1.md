@@ -12,7 +12,7 @@
 
 ## How to get it
 
-It fires when at least 10 units that are [Biremes](/Tarnholm/ris-wiki/wiki/units-naval_bireme) and are [Triremes](/Tarnholm/ris-wiki/wiki/units-naval_trireme) and are [Quinquiremes](/Tarnholm/ris-wiki/wiki/units-naval_quinquireme) are fielded by [Pontus](/Tarnholm/ris-wiki/wiki/factions-pontus).
+It fires when at least 10 units that are [Biremes](/Tarnholm/ris-wiki/wiki/units-naval_bireme), [Triremes](/Tarnholm/ris-wiki/wiki/units-naval_trireme) or [Quinquiremes](/Tarnholm/ris-wiki/wiki/units-naval_quinquireme) are fielded by [Pontus](/Tarnholm/ris-wiki/wiki/factions-pontus).
 
 The game checks this at the end of every round.
 

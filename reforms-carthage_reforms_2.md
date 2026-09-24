@@ -17,7 +17,7 @@
 It fires when **any one** of these holds:
 
 - the conditions below are met
-- the faction is not [Carthage](/Tarnholm/ris-wiki/wiki/factions-carthage) and it is turn 122 (240 BC) or later
+- the faction is [Gades](/Tarnholm/ris-wiki/wiki/factions-gades) (not [Carthage](/Tarnholm/ris-wiki/wiki/factions-carthage)) and it is turn 122 (240 BC) or later
 
 At least 2 settlements that lie in Italy (41 regions) are held by [Carthage](/Tarnholm/ris-wiki/wiki/factions-carthage) (counted at the end of its turn).
 
