@@ -43,7 +43,7 @@ _Only when a human plays Rome. With a computer-run Rome neither war happens._
 
 ### Both wars
 
-- A beaten Roman faction may offer to surrender to you: a 20% chance each turn once you have taken at least 2 of its settlements and it is down to fewer than 6 (for The Roman Senate, between 6 and 12). Accepting hands you all its settlements.
+- From turn 102 (245 BC), a beaten Roman faction may offer to surrender to you: a 20% chance each turn once you have taken at least 2 of its settlements and it is down to fewer than 6 (for The Roman Senate, between 6 and 12). Accepting hands you all its settlements.
 
 ## Playing as the rebels
 
