@@ -18,13 +18,26 @@
 
 ## How to get it
 
-It fires when the campaign counter `gracchi_event_done` is exactly 1 (see below).
+It fires when the conditions below are met.
+
+Checked at the start of each turn, all of these hold:
+
+- it is turn 100 (246 BC) or later
+- a 35% chance each time it is checked
+- [Polybian Reform](/Tarnholm/ris-wiki/wiki/reforms-polybian_reforms) has happened
+- at least 5 of these buildings stand in settlements of `roman` — **no faction is called `roman`, so this is never met**: **Irrigated Great Estates (Crops)**, **Great Estates (Crops)**, **Livestock Estates (Husbandry)**, **Irrigation Aqueducts (Crops)**, **Crop Rotation (Crops)** or **Great Droveways (Husbandry)**
+- then a further 35% chance
+
+<details>
+<summary>The script, step by step</summary>
 
 **`gracchi_event_done`** is kept by the campaign script. It changes:
 
-- At the start of each turn, if `gracchi_event_done` = 0, it is turn 100 (246 BC) or later, a 35% roll succeeds, [Polybian Reform](/Tarnholm/ris-wiki/wiki/reforms-polybian_reforms) has happened and `gracchi_farms` >= 5: is set to 1
+- At the start of each turn, if `gracchi_event_done` = 0, it is turn 100 (246 BC) or later, a 35% roll succeeds, [Polybian Reform](/Tarnholm/ris-wiki/wiki/reforms-polybian_reforms) has happened, `gracchi_farms` >= 5 and a 35% roll succeeds: is set to 1
 - `gracchi_farms` — **never rises, so any test that needs it above 0 fails**:
-  - Recounted over every settlement of `roman` — **no faction is called `roman`, so this counts nothing**: 1 for each settlement with **Irrigated Great Estates (Crops)**, **Great Estates (Crops)**, **Livestock Estates (Husbandry)**, **Irrigation Aqueducts (Crops)**, **Crop Rotation (Crops)** or **Great Droveways (Husbandry)**
+  - Recounted over every settlement of `roman` — **no faction is called `roman`, so this counts nothing**: 1 for each of these buildings standing in one — **Irrigated Great Estates (Crops)**, **Great Estates (Crops)**, **Livestock Estates (Husbandry)**, **Irrigation Aqueducts (Crops)**, **Crop Rotation (Crops)** or **Great Droveways (Husbandry)**
+
+</details>
 
 The game checks this at the end of every round.
 

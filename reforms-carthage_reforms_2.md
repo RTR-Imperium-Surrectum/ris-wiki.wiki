@@ -16,8 +16,13 @@
 
 It fires when **any one** of these holds:
 
-- the campaign counter `italian_cities_owned` is at least 2 (see below) and the campaign counter `sicilian_cities_owned` is at least 5 (see below)
+- the conditions below are met
 - the faction is not [Carthage](/Tarnholm/ris-wiki/wiki/factions-carthage) and it is turn 122 (240 BC) or later
+
+At least 2 settlements that lie in Italy (41 regions) are held by [Carthage](/Tarnholm/ris-wiki/wiki/factions-carthage) (counted at the end of its turn).
+
+<details>
+<summary>The script, step by step</summary>
 
 **`italian_cities_owned`** is kept by the campaign script. It changes:
 
@@ -25,11 +30,20 @@ It fires when **any one** of these holds:
 - `italian_tally`:
   - At the end of the turn, for each settlement that lies in Italy (41 regions): goes up by 1
 
+</details>
+
+At least 5 settlements that lie in Sicily (17 regions) are held by [Carthage](/Tarnholm/ris-wiki/wiki/factions-carthage) (counted at the end of its turn).
+
+<details>
+<summary>The script, step by step</summary>
+
 **`sicilian_cities_owned`** is kept by the campaign script. It changes:
 
 - At the end of [Carthage](/Tarnholm/ris-wiki/wiki/factions-carthage)'s turn: is set to `sicilian_tally`
 - `sicilian_tally`:
   - At the end of the turn, for each settlement that lies in Sicily (17 regions): goes up by 1
+
+</details>
 
 The game checks this at the end of every round.
 

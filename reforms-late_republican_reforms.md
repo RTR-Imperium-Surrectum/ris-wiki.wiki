@@ -18,11 +18,25 @@
 
 ## How to get it
 
-It fires when the campaign counter `italic_cw1_gate` is at least 2 (see below).
+It fires when the conditions below are met.
+
+For 2 turns, counted at the start of each turn, all of these hold:
+
+- `italic_revolt_done` has been set — checked at the end of a faction's turn, all of these hold:
+  - it is turn 120 (241 BC) or later
+  - [The Gracchan Reforms](/Tarnholm/ris-wiki/wiki/reforms-gracchi_reform) has happened
+  - at least 20 of these buildings stand in settlements that lie in the [Camillan](/Tarnholm/ris-wiki/wiki/tags-specialty-recruitment#camillan) recruitment area: **Small Colony** or **Large Colony**
+  - a 35% chance each time it is checked
+- the faction [Italics](/Tarnholm/ris-wiki/wiki/factions-italics) has been destroyed
+
+<details>
+<summary>The script, step by step</summary>
 
 **`italic_cw1_gate`** is kept by the campaign script. It changes:
 
 - At the start of each turn, if `italic_revolt_done` = 1 and the faction [Italics](/Tarnholm/ris-wiki/wiki/factions-italics) has been destroyed: goes up by 1
+
+</details>
 
 The game checks this at the end of every round.
 
