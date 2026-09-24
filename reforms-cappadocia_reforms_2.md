@@ -1,5 +1,7 @@
 # Cappadocian Military Reforms
 
+![Cappadocian Military Reforms](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/reform-images/player_faction_strongest_iranian.png)
+
 **Who gets it:** [Cappadocia](/Tarnholm/ris-wiki/wiki/factions-cappadocia)
 
 > Beloved king, the one who brings peace to Cappadocia. The people praise you, and the gods are on your side. But to preserve the peace, we must prepare for war. Reports have come to us that our light horsemen suffer many losses, and great numbers of Cappadocian mothers weep for their sons. Now is the time to change this: We, the richest nobles in the land, have personally bought linen cuirasses, shields and helmets for your skirmisher cavalry. Now they are much better protected than before, and Cappadocia's sons shall live!

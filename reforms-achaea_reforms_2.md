@@ -1,5 +1,7 @@
 # The Great Reforms of Philopoimen
 
+![The Great Reforms of Philopoimen](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/reform-images/player_faction_strongest_greek.png)
+
 **Who gets it:** [Achaean League](/Tarnholm/ris-wiki/wiki/factions-achaea)
 
 > Philopoimen of Megalopolis: Assembly of the honourable Achaian Koinon, hear me!

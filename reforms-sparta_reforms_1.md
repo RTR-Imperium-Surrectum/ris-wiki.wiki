@@ -1,5 +1,7 @@
 # The Kleomenean Reforms
 
+![The Kleomenean Reforms](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/reform-images/player_faction_strongest_greek.png)
+
 **Who gets it:** [Sparta](/Tarnholm/ris-wiki/wiki/factions-sparta)
 
 > After the success of Alexander and his successors, to which the Greek city states found no answer, the latter began to consider to retrain their Hoplites to fight as Macedonian style pikemen. The number of Homoioi had fallen to a mere 700 by the middle of the 3rd century BC, a number so small that it made an effective Macedonian phalanx with its depth of 12 or 16 ranks almost impossible. To solve the lack of manpower, Kleomenes had 2000 members of the lower strata of Spartan society, some of them former citizens (Hypomeiones), enfranchised, along with 2000 or 2500 Peroikoi and mercenaries. They received the social status of Neodamodeis, new citizens (Plutarch, Life of Kleomenes 11, 3). Most of them were equipped as Macedonian phalangites, though Ray (Hellenistic Land Battles 2020, p. 76-78) speculates that some of the Spartiates and other Hoplites retained their traditional equipment.

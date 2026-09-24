@@ -26,8 +26,12 @@ The game checks this at the end of every round.
 
 Comes after: [Polybian Reform](/Tarnholm/ris-wiki/wiki/reforms-polybian_reforms).
 
+Opens the way to: [The Late Republican Reforms](/Tarnholm/ris-wiki/wiki/reforms-late_republican_reforms).
+
 ## What it unlocks
 
-_No recruitment line tests this reform and it converts no units: it changes nothing a player can recruit._
+**Message only.** It unlocks, retires and converts no units.
+
+Its only effect is that [The Late Republican Reforms](/Tarnholm/ris-wiki/wiki/reforms-late_republican_reforms) waits for it.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

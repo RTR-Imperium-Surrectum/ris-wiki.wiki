@@ -1,5 +1,7 @@
 # Adoption of the Thureos
 
+![Adoption of the Thureos](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/reform-images/player_faction_strongest_greek.png)
+
 **Who gets it:** [Athens](/Tarnholm/ris-wiki/wiki/factions-athens)
 
 > Strategoi: Honourable Archontes and Demos of Athens, we, the strategoi, propose to equip some of our soldiers with the oval Thureos shield.

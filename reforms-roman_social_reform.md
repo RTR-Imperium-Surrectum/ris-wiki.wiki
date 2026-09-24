@@ -18,6 +18,6 @@ The game checks this at the end of every round.
 
 ## What it unlocks
 
-_No recruitment line tests this reform and it converts no units: it changes nothing a player can recruit._
+**Message only.** It unlocks, retires and converts no units.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

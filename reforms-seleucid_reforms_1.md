@@ -1,5 +1,7 @@
 # Adoption of the Thorakitai
 
+![Adoption of the Thorakitai](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/reform-images/player_faction_strongest_e_hellenistic.png)
+
 **Who gets it:** [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid), [Seleucid Rebels (`seleucid_rebels`)](/Tarnholm/ris-wiki/wiki/factions-non-playable#seleucid-rebels-seleucid-rebels), [Seleucid Rebels (`seleucid_rebels2`)](/Tarnholm/ris-wiki/wiki/factions-non-playable#seleucid-rebels-seleucid-rebels2) and [Lysiad Kingdom](/Tarnholm/ris-wiki/wiki/factions-lysiad)
 
 > Greetings, mighty Basileios, may you live long and prosper, Agathe Tyche. Our Macedonian soldiers are the best in the world, sons of the divine Herakles themselves, worthy of Alexander the demigod. Yet, sometimes us mortals have to change, and it seems that now a new type of armour has become available, which will protect the Thorax (chest) of our soldiers. Allow us to retrain our men to fight as Thorakitai and you will see how effective our Greek armour is. Long live the dynasty of Seleukos!

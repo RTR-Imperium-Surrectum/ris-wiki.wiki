@@ -1,5 +1,7 @@
 # Athenian Military Reforms
 
+![Athenian Military Reforms](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/reform-images/player_faction_strongest_greek.png)
+
 **Who gets it:** [Athens](/Tarnholm/ris-wiki/wiki/factions-athens)
 
 > Strategos Erechteus: Dear people of Athens! Hear me out! I know that you love your coins, but today you have to part with some of your drachmai, for we can strengthen our armies!

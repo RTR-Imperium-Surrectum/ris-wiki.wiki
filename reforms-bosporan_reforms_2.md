@@ -1,5 +1,7 @@
 # Military Innovations from the Frontiers
 
+![Military Innovations from the Frontiers](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/reform-images/player_faction_strongest_w_hellenistic.png)
+
 **Who gets it:** [Bosporans](/Tarnholm/ris-wiki/wiki/factions-bosporan)
 
 > Hail, strategos! Over time, our soldiers have encountered and slain many foes. This has also resulted in adopting new military strategies and equipment, that are represented through a number of reformed units that have now become available for recruitment.

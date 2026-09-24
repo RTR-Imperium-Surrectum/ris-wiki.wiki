@@ -1,5 +1,7 @@
 # Numidian Military Reforms
 
+![Numidian Military Reforms](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/reform-images/player_faction_strongest_libyan.png)
+
 **Who gets it:** [Massylii](/Tarnholm/ris-wiki/wiki/factions-massylii), [Masaesyli](/Tarnholm/ris-wiki/wiki/factions-masaesyli), [Mauri](/Tarnholm/ris-wiki/wiki/factions-mauri), [Musulamii](/Tarnholm/ris-wiki/wiki/factions-musulamii), [Garamantes](/Tarnholm/ris-wiki/wiki/factions-garamantes), [Nasamones](/Tarnholm/ris-wiki/wiki/factions-nasamones) and [Libyans](/Tarnholm/ris-wiki/wiki/factions-libyans)
 
 > Hail, my king! Over time, our soldiers have encountered and slain many foes. This has also resulted in adopting new military strategies and equipment, that are represented through a number of reformed units that have now become available for recruitment.

@@ -1,5 +1,7 @@
 # Mithridatic Romanized Reforms
 
+![Mithridatic Romanized Reforms](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/reform-images/player_faction_strongest_iranian.png)
+
 **Who gets it:** [Pontus](/Tarnholm/ris-wiki/wiki/factions-pontus)
 
 > Chaire, mighty Basileios, ruler of the land, mightiest of all the men in mother Asia! By Kybele and Athena, your greatness knows no bounds. The poets are already writing verses about your great victory against the western Barbarians. At the same time, our best engineers and officers have worked hard to reproduce the shiny armour of the Romaioi you spoke about. New troops that are equipped exactly like our foes are now available for recruitment and will ram home our advantage: Pontic courage!

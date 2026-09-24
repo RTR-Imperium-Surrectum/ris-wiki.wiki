@@ -1,5 +1,7 @@
 # Adoption of the Thureos
 
+![Adoption of the Thureos](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/reform-images/player_faction_strongest_anatolian.png)
+
 **Who gets it:** [Selge](/Tarnholm/ris-wiki/wiki/factions-selge)
 
 > Esteemed Nobles of Selge, hear me out! We stand here, on our beautiful plain in the Pisidian mountains, independent, strong and unmatched in bravery. For generations, we have fought in the way of our forefathers, but the arrival of the horrible Galatians in Asia has changed much. We should not rest on our laurels, like our Spartan ancestors now do, but rather embrace the new and adopt the oval shield of the Galatians, so that Selgian soldiers shall prevail for ever more! For Selge! For Pisidia!!!

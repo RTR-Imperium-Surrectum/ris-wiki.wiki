@@ -1,5 +1,7 @@
 # Barcid Reforms
 
+![Barcid Reforms](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/reform-images/player_faction_strongest_carthaginian.png)
+
 **Who gets it:** [Carthage](/Tarnholm/ris-wiki/wiki/factions-carthage) and [Gades](/Tarnholm/ris-wiki/wiki/factions-gades)
 
 > The Libyans have undergone major transformations during the course of the wars with the Romans, or the Punic Wars as they are often known. Under the influence of these repeated military encounters, many of their techniques (and much of their equipment) started to be 'borrowed' from their Roman foe. The Libyans moved more towards the Roman way of fighting, and although nowhere near a manipular army, they definitely separated more from the Greek influence of their predecessors. During Hannibal's Italian campaign, most famously, many of his soldiers were re-equiped with Roman weapons looted from the battlefield.

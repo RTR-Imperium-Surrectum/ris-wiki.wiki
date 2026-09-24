@@ -1,5 +1,7 @@
 # Xanthippos Reforms
 
+![Xanthippos Reforms](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/reform-images/player_faction_strongest_carthaginian.png)
+
 **Who gets it:** [Carthage](/Tarnholm/ris-wiki/wiki/factions-carthage) and [Gades](/Tarnholm/ris-wiki/wiki/factions-gades)
 
 > Carthage always to a large extent relied on mercenaries, strangers, to fight its wars. Over time, military innovations in the Greek world, such as the adoption of Thureos-bearing infantry, therefore also became reflected in its roster. This reform, situated in 255 BC, makes some of these new units available for recruitment, following the retraining of a Carthaginian army by Xanthippos the Spartan. Check the recruitment scroll to view their details.

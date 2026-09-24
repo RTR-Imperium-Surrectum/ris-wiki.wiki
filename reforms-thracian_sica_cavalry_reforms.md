@@ -1,5 +1,7 @@
 # Thracian Sica Cavalry Reforms
 
+![Thracian Sica Cavalry Reforms](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/reform-images/player_faction_strongest_thracian.png)
+
 **Who gets it:** [Odrysian Kingdom](/Tarnholm/ris-wiki/wiki/factions-odrysians), [Cabyle](/Tarnholm/ris-wiki/wiki/factions-cabyle), [Asti](/Tarnholm/ris-wiki/wiki/factions-asti), [Antigonid Kingdom](/Tarnholm/ris-wiki/wiki/factions-antigonid), [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid), [Seleucid Rebels (`seleucid_rebels`)](/Tarnholm/ris-wiki/wiki/factions-non-playable#seleucid-rebels-seleucid-rebels), [Seleucid Rebels (`seleucid_rebels2`)](/Tarnholm/ris-wiki/wiki/factions-non-playable#seleucid-rebels-seleucid-rebels2), [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic), [Ptolemaic Rebels](/Tarnholm/ris-wiki/wiki/factions-non-playable) and [Pergamon](/Tarnholm/ris-wiki/wiki/factions-pergamon)
 
 > Hail, great king! Over time, our soldiers have encountered and slain many foes. This has also resulted in adopting new military strategies and equipment, that are represented through a number of reformed units that have now become available for recruitment.

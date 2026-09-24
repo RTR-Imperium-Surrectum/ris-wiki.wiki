@@ -1,5 +1,7 @@
 # Pontic Hellenistic Reforms
 
+![Pontic Hellenistic Reforms](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/reform-images/player_faction_strongest_iranian.png)
+
 **Who gets it:** [Pontus](/Tarnholm/ris-wiki/wiki/factions-pontus)
 
 > Chaire, Basileios! Let Zeus and Mithras attest how splendidly you have led our kingdom, how great our wealth has become and how strong our army. We have followed your latest instructions and implemented the training of the terrible Macedonian phalanx, which has hurt us so profoundly in the past. No longer will Macedonian pikes defeat Pontic bravery, for now both former slaves and men born free will be able to fight back as phalangites themselves. Additionally, a new royal guard has been formed, which will make you proud: it is the Hypaspists of the demigod Alexander reborn! Cappadocia, Paphlagonia and the friendly Sea be praised!

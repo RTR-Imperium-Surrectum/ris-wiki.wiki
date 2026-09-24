@@ -1,5 +1,7 @@
 # Knossian Reforms
 
+![Knossian Reforms](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/reform-images/player_faction_strongest_greek.png)
+
 **Who gets it:** [Knossos](/Tarnholm/ris-wiki/wiki/factions-knossos)
 
 > Knossian aristocrat: My dearest erastai! I have decided to ride into battle!

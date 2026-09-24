@@ -1,5 +1,7 @@
 # Selgian Military Reforms
 
+![Selgian Military Reforms](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/reform-images/player_faction_strongest_anatolian.png)
+
 **Who gets it:** [Selge](/Tarnholm/ris-wiki/wiki/factions-selge)
 
 > Esteemed council of Selge, today is a glorious day. Our officers have worked hard to make this day reality, and now here, in front of you, stand our first riders who can fight with a Hoplite shield from horseback. Selected as Ephebes when they were still young, they are now some of Pisidia's most renowned warriors, and they will terribly strike the enemy from their mounts. Protected by the great Greek round shield, they can deflect any missile the enemy can come up with. Selge is glorious!

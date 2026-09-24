@@ -1,5 +1,7 @@
 # Military Innovations from the East
 
+![Military Innovations from the East](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/reform-images/player_faction_strongest_e_hellenistic.png)
+
 **Who gets it:** [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid), [Seleucid Rebels (`seleucid_rebels`)](/Tarnholm/ris-wiki/wiki/factions-non-playable#seleucid-rebels-seleucid-rebels) and [Seleucid Rebels (`seleucid_rebels2`)](/Tarnholm/ris-wiki/wiki/factions-non-playable#seleucid-rebels-seleucid-rebels2)
 
 > Hail Basileios, we are well and hope to find you well, Agathe Tyche. A storm from the east has ravaged our lands. The Barbarians our philosophers call Parnoi have ruthlessly attacked our cities, stolen our cattle and enslaved good Greek citizens. But, there is good news, Zeus Olympios has led your generals to victory! They have learnt that the enemy uses a cavalry clad in metal plates, which we now call Kataphraktoi. It seems sensible to copy this style of fighting, so if you agree, mighty king, you may recruit our own regiment of these beasts now.

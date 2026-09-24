@@ -1,5 +1,7 @@
 # Adoption of Mounted Aspis Cavalry
 
+![Adoption of Mounted Aspis Cavalry](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/reform-images/player_faction_strongest_greek.png)
+
 **Who gets it:** [Achaean League](/Tarnholm/ris-wiki/wiki/factions-achaea)
 
 > Strategos of Achaia: We have bought Aspis shields to equip our horsemen with them. Any objections?

@@ -22,6 +22,8 @@ It fires when the campaign counter `italic_cw1_gate` is at least 2 (see below).
 
 The game checks this at the end of every round.
 
+Comes after: [The Gracchan Reforms](/Tarnholm/ris-wiki/wiki/reforms-gracchi_reform).
+
 ## What it unlocks
 
 **2 units can be recruited once it fires:**

@@ -1,5 +1,7 @@
 # Bosporan Military Reform
 
+![Bosporan Military Reform](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/reform-images/player_faction_strongest_w_hellenistic.png)
+
 **Who gets it:** [Bosporans](/Tarnholm/ris-wiki/wiki/factions-bosporan)
 
 > Hail, Basileios, Strategos Autokrator and Archon of the Greek cities on the Bosporos! You have led our men from victory to victory, and now, finally, the Black Sea yields when you speak. From beyond the great waves, military innovations have found their way into our land, and our melee infantry has been improved to fight ever more competently against those who cast covetous eyes on our rich lands. You may now recruit these men and lead us to yet another famous triumph!
