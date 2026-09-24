@@ -36,6 +36,8 @@ _It can happen in any campaign, whoever the player is._
 
 No offer is made. The Italics cannot be played; they are always run by the AI.
 
-Related reforms: [The Gracchan Reforms](/Tarnholm/ris-wiki/wiki/reforms-gracchi_reform).
+**Comes after:** [The Gracchan Reforms](/Tarnholm/ris-wiki/wiki/reforms-gracchi_reform).
+
+**Opens the way to:** [The War of the Allies](/Tarnholm/ris-wiki/wiki/reforms-roman_social_reform), [The Late Republican Reforms](/Tarnholm/ris-wiki/wiki/reforms-late_republican_reforms), [Named Legions are now available](/Tarnholm/ris-wiki/wiki/reforms-named_legions_reform), [The Roman Civil Wars](/Tarnholm/ris-wiki/wiki/revolts-rome_two_civil_wars).
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

@@ -117,4 +117,8 @@ In the first war, the 'A Divided Republic' message lets you switch to the Roman 
 
 </details>
 
+**Comes after:** [The Italic Revolt](/Tarnholm/ris-wiki/wiki/revolts-italics).
+
+**Opens the way to:** [Named Legions are now available](/Tarnholm/ris-wiki/wiki/reforms-named_legions_reform).
+
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

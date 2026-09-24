@@ -16,7 +16,7 @@ It fires when a settlement held by [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/fa
 
 The game checks this at the end of every round.
 
-Comes after: [Mobilization of the Machimoi](/Tarnholm/ris-wiki/wiki/reforms-ptolemaic_reforms_1).
+Comes after: [Mobilization of the Machimoi](/Tarnholm/ris-wiki/wiki/reforms-ptolemaic_reforms_1), [The Great Egyptian Revolt](/Tarnholm/ris-wiki/wiki/revolts-egyptian).
 
 ## What it unlocks
 

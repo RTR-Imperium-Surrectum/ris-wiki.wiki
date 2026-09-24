@@ -50,4 +50,6 @@ If you, the human player, held Miletos when the revolt began, a message titled '
 
 </details>
 
+**Opens the way to:** [Milesian Reforms](/Tarnholm/ris-wiki/wiki/reforms-miletus_reforms).
+
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

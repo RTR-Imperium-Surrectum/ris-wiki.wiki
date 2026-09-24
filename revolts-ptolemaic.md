@@ -23,4 +23,6 @@ _It can happen in any campaign where the Ptolemaic Empire is still alive, whethe
 
 No offer is made. The Ptolemaic Rebels cannot be played; they are always run by the AI.
 
+**Comes after:** [The Great Egyptian Revolt](/Tarnholm/ris-wiki/wiki/revolts-egyptian).
+
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

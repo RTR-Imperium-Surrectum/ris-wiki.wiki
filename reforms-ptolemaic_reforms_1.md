@@ -19,7 +19,7 @@ It fires when **any one** of these holds:
 
 The game checks this at the end of every round.
 
-Opens the way to: [Amnesty & Restructuring of the Machimoi](/Tarnholm/ris-wiki/wiki/reforms-ptolemaic_reforms_2).
+Opens the way to: [Amnesty & Restructuring of the Machimoi](/Tarnholm/ris-wiki/wiki/reforms-ptolemaic_reforms_2), [The Great Egyptian Revolt](/Tarnholm/ris-wiki/wiki/revolts-egyptian).
 
 ## What it unlocks
 

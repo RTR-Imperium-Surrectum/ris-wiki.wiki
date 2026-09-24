@@ -16,6 +16,8 @@ It fires when at least 4 points have been scored by [Miletus](/Tarnholm/ris-wiki
 
 The game checks this at the end of every round.
 
+Comes after: [The Revolt of Miletos](/Tarnholm/ris-wiki/wiki/revolts-miletus).
+
 ## What it unlocks
 
 **1 unit can be recruited once it fires:**

@@ -55,6 +55,8 @@ If a human is playing the Ptolemaic Empire when the revolt breaks out, a pop-up 
 
 </details>
 
-Related reforms: [Mobilization of the Machimoi](/Tarnholm/ris-wiki/wiki/reforms-ptolemaic_reforms_1).
+**Comes after:** [Mobilization of the Machimoi](/Tarnholm/ris-wiki/wiki/reforms-ptolemaic_reforms_1).
+
+**Opens the way to:** [Amnesty & Restructuring of the Machimoi](/Tarnholm/ris-wiki/wiki/reforms-ptolemaic_reforms_2), [The Ptolemaic Revolt](/Tarnholm/ris-wiki/wiki/revolts-ptolemaic).
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

@@ -109,7 +109,46 @@ _Wording varies by culture: 2 versions of this description exist in the game fil
 
 - +1 trade income
 - -1 population growth
-- Adds 1 grain supply points to your faction. Max grain supply points allowed per faction = 16
+- Adds 1 grain supply points to your faction. \nMax grain supply points allowed per faction = 16
+
+<details>
+<summary>Show 33 effects that apply only in the circumstances shown</summary>
+
+- Current grain points: 1 — only when `hidden_resource grain_supply_1 factionwide`
+- Current grain points: 2 — only when `hidden_resource grain_supply_2 factionwide`
+- Current grain points: 3 — only when `hidden_resource grain_supply_3 factionwide`
+- Current grain points: 4 — only when `hidden_resource grain_supply_4 factionwide`
+- Current grain points: 5 — only when `hidden_resource grain_supply_5 factionwide`
+- Current grain points: 6 — only when `hidden_resource grain_supply_6 factionwide`
+- Current grain points: 7 — only when `hidden_resource grain_supply_7 factionwide`
+- Current grain points: 8 — only when `hidden_resource grain_supply_8 factionwide`
+- Current grain points: 9 — only when `hidden_resource grain_supply_9 factionwide`
+- Current grain points: 10 — only when `hidden_resource grain_supply_10 factionwide`
+- Current grain points: 11 — only when `hidden_resource grain_supply_11 factionwide`
+- Current grain points: 12 — only when `hidden_resource grain_supply_12 factionwide`
+- Current grain points: 13 — only when `hidden_resource grain_supply_13 factionwide`
+- Current grain points: 14 — only when `hidden_resource grain_supply_14 factionwide`
+- Current grain points: 15 — only when `hidden_resource grain_supply_15 factionwide`
+- Current grain points: 16 (maximum reached) — only when `hidden_resource grain_supply_16 factionwide`
+- Of which spent on imports: 0 — only when `hidden_resource grain_imports_0 factionwide`
+- Of which spent on imports: 1 — only when `hidden_resource grain_imports_1 factionwide`
+- Of which spent on imports: 2 — only when `hidden_resource grain_imports_2 factionwide`
+- Of which spent on imports: 3 — only when `hidden_resource grain_imports_3 factionwide`
+- Of which spent on imports: 4 — only when `hidden_resource grain_imports_4 factionwide`
+- Of which spent on imports: 5 — only when `hidden_resource grain_imports_5 factionwide`
+- Of which spent on imports: 6 — only when `hidden_resource grain_imports_6 factionwide`
+- Of which spent on imports: 7 — only when `hidden_resource grain_imports_7 factionwide`
+- Of which spent on imports: 8 — only when `hidden_resource grain_imports_8 factionwide`
+- Of which spent on imports: 9 — only when `hidden_resource grain_imports_9 factionwide`
+- Of which spent on imports: 10 — only when `hidden_resource grain_imports_10 factionwide`
+- Of which spent on imports: 11 — only when `hidden_resource grain_imports_11 factionwide`
+- Of which spent on imports: 12 — only when `hidden_resource grain_imports_12 factionwide`
+- Of which spent on imports: 13 — only when `hidden_resource grain_imports_13 factionwide`
+- Of which spent on imports: 14 — only when `hidden_resource grain_imports_14 factionwide`
+- Of which spent on imports: 15 — only when `hidden_resource grain_imports_15 factionwide`
+- Of which spent on imports: 16 (maximum reached) — only when `hidden_resource grain_imports_16 factionwide`
+
+</details>
 
 > **Excludes:** building this rules out Grain Imports (Food trade). Choose deliberately — this is not reversible by demolition in every case.
 
@@ -159,7 +198,46 @@ _Wording varies by culture: 2 versions of this description exist in the game fil
 
 - +2 trade income
 - -2 population growth
-- Adds 2 grain supply points to your faction. Max grain supply points allowed per faction = 16
+- Adds 2 grain supply points to your faction. \nMax grain supply points allowed per faction = 16
+
+<details>
+<summary>Show 33 effects that apply only in the circumstances shown</summary>
+
+- Current grain points: 1 — only when `hidden_resource grain_supply_1 factionwide`
+- Current grain points: 2 — only when `hidden_resource grain_supply_2 factionwide`
+- Current grain points: 3 — only when `hidden_resource grain_supply_3 factionwide`
+- Current grain points: 4 — only when `hidden_resource grain_supply_4 factionwide`
+- Current grain points: 5 — only when `hidden_resource grain_supply_5 factionwide`
+- Current grain points: 6 — only when `hidden_resource grain_supply_6 factionwide`
+- Current grain points: 7 — only when `hidden_resource grain_supply_7 factionwide`
+- Current grain points: 8 — only when `hidden_resource grain_supply_8 factionwide`
+- Current grain points: 9 — only when `hidden_resource grain_supply_9 factionwide`
+- Current grain points: 10 — only when `hidden_resource grain_supply_10 factionwide`
+- Current grain points: 11 — only when `hidden_resource grain_supply_11 factionwide`
+- Current grain points: 12 — only when `hidden_resource grain_supply_12 factionwide`
+- Current grain points: 13 — only when `hidden_resource grain_supply_13 factionwide`
+- Current grain points: 14 — only when `hidden_resource grain_supply_14 factionwide`
+- Current grain points: 15 — only when `hidden_resource grain_supply_15 factionwide`
+- Current grain points: 16 (maximum reached) — only when `hidden_resource grain_supply_16 factionwide`
+- Of which spent on imports: 0 — only when `hidden_resource grain_imports_0 factionwide`
+- Of which spent on imports: 1 — only when `hidden_resource grain_imports_1 factionwide`
+- Of which spent on imports: 2 — only when `hidden_resource grain_imports_2 factionwide`
+- Of which spent on imports: 3 — only when `hidden_resource grain_imports_3 factionwide`
+- Of which spent on imports: 4 — only when `hidden_resource grain_imports_4 factionwide`
+- Of which spent on imports: 5 — only when `hidden_resource grain_imports_5 factionwide`
+- Of which spent on imports: 6 — only when `hidden_resource grain_imports_6 factionwide`
+- Of which spent on imports: 7 — only when `hidden_resource grain_imports_7 factionwide`
+- Of which spent on imports: 8 — only when `hidden_resource grain_imports_8 factionwide`
+- Of which spent on imports: 9 — only when `hidden_resource grain_imports_9 factionwide`
+- Of which spent on imports: 10 — only when `hidden_resource grain_imports_10 factionwide`
+- Of which spent on imports: 11 — only when `hidden_resource grain_imports_11 factionwide`
+- Of which spent on imports: 12 — only when `hidden_resource grain_imports_12 factionwide`
+- Of which spent on imports: 13 — only when `hidden_resource grain_imports_13 factionwide`
+- Of which spent on imports: 14 — only when `hidden_resource grain_imports_14 factionwide`
+- Of which spent on imports: 15 — only when `hidden_resource grain_imports_15 factionwide`
+- Of which spent on imports: 16 (maximum reached) — only when `hidden_resource grain_imports_16 factionwide`
+
+</details>
 
 > **Excludes:** building this rules out Grain Imports (Food trade). Choose deliberately — this is not reversible by demolition in every case.
 
@@ -202,7 +280,46 @@ _Wording varies by culture: 2 versions of this description exist in the game fil
 
 - +3 trade income
 - -3 population growth
-- Adds 3 grain supply points to your faction. Max grain supply points allowed per faction = 16
+- Adds 3 grain supply points to your faction. \nMax grain supply points allowed per faction = 16
+
+<details>
+<summary>Show 33 effects that apply only in the circumstances shown</summary>
+
+- Current grain points: 1 — only when `hidden_resource grain_supply_1 factionwide`
+- Current grain points: 2 — only when `hidden_resource grain_supply_2 factionwide`
+- Current grain points: 3 — only when `hidden_resource grain_supply_3 factionwide`
+- Current grain points: 4 — only when `hidden_resource grain_supply_4 factionwide`
+- Current grain points: 5 — only when `hidden_resource grain_supply_5 factionwide`
+- Current grain points: 6 — only when `hidden_resource grain_supply_6 factionwide`
+- Current grain points: 7 — only when `hidden_resource grain_supply_7 factionwide`
+- Current grain points: 8 — only when `hidden_resource grain_supply_8 factionwide`
+- Current grain points: 9 — only when `hidden_resource grain_supply_9 factionwide`
+- Current grain points: 10 — only when `hidden_resource grain_supply_10 factionwide`
+- Current grain points: 11 — only when `hidden_resource grain_supply_11 factionwide`
+- Current grain points: 12 — only when `hidden_resource grain_supply_12 factionwide`
+- Current grain points: 13 — only when `hidden_resource grain_supply_13 factionwide`
+- Current grain points: 14 — only when `hidden_resource grain_supply_14 factionwide`
+- Current grain points: 15 — only when `hidden_resource grain_supply_15 factionwide`
+- Current grain points: 16 (maximum reached) — only when `hidden_resource grain_supply_16 factionwide`
+- Of which spent on imports: 0 — only when `hidden_resource grain_imports_0 factionwide`
+- Of which spent on imports: 1 — only when `hidden_resource grain_imports_1 factionwide`
+- Of which spent on imports: 2 — only when `hidden_resource grain_imports_2 factionwide`
+- Of which spent on imports: 3 — only when `hidden_resource grain_imports_3 factionwide`
+- Of which spent on imports: 4 — only when `hidden_resource grain_imports_4 factionwide`
+- Of which spent on imports: 5 — only when `hidden_resource grain_imports_5 factionwide`
+- Of which spent on imports: 6 — only when `hidden_resource grain_imports_6 factionwide`
+- Of which spent on imports: 7 — only when `hidden_resource grain_imports_7 factionwide`
+- Of which spent on imports: 8 — only when `hidden_resource grain_imports_8 factionwide`
+- Of which spent on imports: 9 — only when `hidden_resource grain_imports_9 factionwide`
+- Of which spent on imports: 10 — only when `hidden_resource grain_imports_10 factionwide`
+- Of which spent on imports: 11 — only when `hidden_resource grain_imports_11 factionwide`
+- Of which spent on imports: 12 — only when `hidden_resource grain_imports_12 factionwide`
+- Of which spent on imports: 13 — only when `hidden_resource grain_imports_13 factionwide`
+- Of which spent on imports: 14 — only when `hidden_resource grain_imports_14 factionwide`
+- Of which spent on imports: 15 — only when `hidden_resource grain_imports_15 factionwide`
+- Of which spent on imports: 16 (maximum reached) — only when `hidden_resource grain_imports_16 factionwide`
+
+</details>
 
 > **Excludes:** building this rules out Grain Imports (Food trade). Choose deliberately — this is not reversible by demolition in every case.
 

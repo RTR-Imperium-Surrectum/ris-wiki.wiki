@@ -16,6 +16,8 @@ It fires when at least 49 battles have been fought by [Cilician Pirates](/Tarnho
 
 The game checks this at the end of every round.
 
+Comes after: [The Cilician Pirate Revolt](/Tarnholm/ris-wiki/wiki/revolts-cilician).
+
 ## What it unlocks
 
 **1 unit can be recruited once it fires:**

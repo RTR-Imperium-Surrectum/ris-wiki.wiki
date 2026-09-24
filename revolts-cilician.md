@@ -50,4 +50,6 @@ If the revolt breaks out after a city rises on its own, a message offers a human
 
 </details>
 
+**Opens the way to:** [Cilician Thureophoroi Reforms](/Tarnholm/ris-wiki/wiki/reforms-cilician_thureophoroi_reforms).
+
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
