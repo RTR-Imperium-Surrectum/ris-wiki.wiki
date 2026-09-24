@@ -1,0 +1,25 @@
+# Adoption of Mounted Aspis Cavalry
+
+**Who gets it:** [Achaean League](/Tarnholm/ris-wiki/wiki/factions-achaea)
+
+> Strategos of Achaia: We have bought Aspis shields to equip our horsemen with them. Any objections?
+> 
+> Achaians: <remain silent>
+> 
+> Strategos: And thus it is decided!
+
+## How to get it
+
+It fires when a settlement held by [Achaean League](/Tarnholm/ris-wiki/wiki/factions-achaea) is a [huge city](/Tarnholm/ris-wiki/wiki/sizes-huge_city) or larger.
+
+The game checks this at the end of every round.
+
+## What it unlocks
+
+**1 unit can be recruited once it fires:**
+
+| Unit | Who can raise it | |
+|---|---|---|
+| [Aspidophoroi](/Tarnholm/ris-wiki/wiki/units-aspidophoroi) | [Achaean League](/Tarnholm/ris-wiki/wiki/factions-achaea) | |
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

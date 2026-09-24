@@ -46,6 +46,12 @@ Samnites begins with **2 settlements** and **4,100** people.
 | Numeriis | General | 46 |
 | Heriis | General | 20 |
 
+## Reforms
+
+_No reform is made for this faction alone._
+
+For every faction: [Military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms), [Second wave of military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms_2).
+
 ## Units you can recruit
 
 446 unit types are available to Samnites: 11 faction units and 435 regional. The requirement column is what the mod states for the easiest route to that unit.

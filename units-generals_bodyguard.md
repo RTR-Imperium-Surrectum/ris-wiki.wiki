@@ -6,6 +6,8 @@
 
 **Class:** heavy · **Category:** cavalry · **Men per unit:** 6
 
+**Reforms:** Unlocked by [Adoption of the Thorakitai](/Tarnholm/ris-wiki/wiki/reforms-seleucid_reforms_1), [Military Innovations from the East](/Tarnholm/ris-wiki/wiki/reforms-seleucid_reforms_2)
+
 ## Stats
 
 | | | Rank in roster |

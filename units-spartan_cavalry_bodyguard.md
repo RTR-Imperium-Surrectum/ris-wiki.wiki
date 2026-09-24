@@ -6,6 +6,8 @@
 
 **Class:** heavy · **Category:** cavalry · **Men per unit:** 6
 
+**Reforms:** Unlocked by [The Kleomenean Reforms](/Tarnholm/ris-wiki/wiki/reforms-sparta_reforms_1) · Older units become this one with [The Kleomenean Reforms](/Tarnholm/ris-wiki/wiki/reforms-sparta_reforms_1)
+
 ## Stats
 
 | | | Rank in roster |

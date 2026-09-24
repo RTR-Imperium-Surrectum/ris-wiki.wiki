@@ -6,6 +6,8 @@
 
 **Class:** heavy · **Category:** cavalry · **Men per unit:** 6
 
+**Reforms:** No longer recruitable after [Baktrian Reforms](/Tarnholm/ris-wiki/wiki/reforms-bactria_reforms) · Becomes a newer unit with [Baktrian Reforms](/Tarnholm/ris-wiki/wiki/reforms-bactria_reforms)
+
 ## Stats
 
 | | | Rank in roster |

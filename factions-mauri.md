@@ -43,6 +43,12 @@ Mauri begins with **1 settlement** and **5,800** people.
 | Niptasan | General | 46 |
 | Yutpan | General | 20 |
 
+## Reforms
+
+- [Numidian Military Reforms](/Tarnholm/ris-wiki/wiki/reforms-massylii_reforms)
+
+For every faction: [Military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms), [Second wave of military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms_2).
+
 ## Units you can recruit
 
 447 unit types are available to Mauri: 12 faction units and 435 regional. The requirement column is what the mod states for the easiest route to that unit.

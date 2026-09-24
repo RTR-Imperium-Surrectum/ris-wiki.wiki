@@ -6,6 +6,8 @@
 
 **Class:** spearmen · **Category:** infantry · **Men per unit:** 60
 
+**Reforms:** Unlocked by [Mobilization of the Machimoi](/Tarnholm/ris-wiki/wiki/reforms-ptolemaic_reforms_1)
+
 ## Stats
 
 | | | Rank in roster |

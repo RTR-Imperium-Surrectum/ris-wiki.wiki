@@ -6,6 +6,8 @@
 
 **Class:** heavy · **Category:** cavalry · **Men per unit:** 6
 
+**Reforms:** No longer recruitable after [A New Man: Gaius Marius](/Tarnholm/ris-wiki/wiki/reforms-marian_reforms) · Becomes a newer unit with [A New Man: Gaius Marius](/Tarnholm/ris-wiki/wiki/reforms-marian_reforms), [The Late Republican Reforms](/Tarnholm/ris-wiki/wiki/reforms-late_republican_reforms)
+
 ## Stats
 
 | | | Rank in roster |

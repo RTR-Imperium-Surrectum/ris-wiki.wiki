@@ -6,6 +6,8 @@
 
 **Class:** heavy · **Category:** cavalry · **Men per unit:** 30
 
+**Reforms:** Unlocked by [Aitolian Military Reforms](/Tarnholm/ris-wiki/wiki/reforms-aetolia_reforms_1)
+
 ## Stats
 
 | | | Rank in roster |

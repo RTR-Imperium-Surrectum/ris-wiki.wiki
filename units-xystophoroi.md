@@ -6,6 +6,8 @@
 
 **Class:** heavy · **Category:** cavalry · **Men per unit:** 30
 
+**Reforms:** No longer recruitable after [Macedonian Mercenary & Guard Reforms](/Tarnholm/ris-wiki/wiki/reforms-antigonid_reforms_1), [Pontic Hellenistic Reforms](/Tarnholm/ris-wiki/wiki/reforms-pontus_reforms_2), [Boiotian Military Reforms](/Tarnholm/ris-wiki/wiki/reforms-boeotia_reforms_2), [Selgian Military Reforms](/Tarnholm/ris-wiki/wiki/reforms-selge_reforms_2), [Epirote Reforms](/Tarnholm/ris-wiki/wiki/reforms-epirus_reforms), [Greek Reforms: Aspidophoroi](/Tarnholm/ris-wiki/wiki/reforms-aspidophoroi_one_reforms), [Greek Reforms: Aspidophoroi](/Tarnholm/ris-wiki/wiki/reforms-aspidophoroi_two_reforms), [Greek Reforms: Aspidophoroi](/Tarnholm/ris-wiki/wiki/reforms-aspidophoroi_three_reforms) · Becomes a newer unit with [Boiotian Military Reforms](/Tarnholm/ris-wiki/wiki/reforms-boeotia_reforms_2)
+
 ## Stats
 
 | | | Rank in roster |

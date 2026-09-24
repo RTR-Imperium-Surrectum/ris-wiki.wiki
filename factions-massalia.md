@@ -60,6 +60,13 @@ Massalia begins with **3 settlements** and **9,700** people.
 | Phokaios | General | 27 |
 | Pytheas | Admiral | 43 |
 
+## Reforms
+
+- [Adoption of the Thureos](/Tarnholm/ris-wiki/wiki/reforms-massalia_reforms_1)
+- [Massalia Thorakitai Reform](/Tarnholm/ris-wiki/wiki/reforms-massalia_reforms_2)
+
+For every faction: [Military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms), [Second wave of military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms_2).
+
 ## Units you can recruit
 
 448 unit types are available to Massalia: 16 faction units and 432 regional. The requirement column is what the mod states for the easiest route to that unit.

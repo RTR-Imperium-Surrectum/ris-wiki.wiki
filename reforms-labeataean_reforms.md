@@ -1,0 +1,21 @@
+# Labeataean Thureophoroi Reform
+
+**Who gets it:** [Labeatae](/Tarnholm/ris-wiki/wiki/factions-labeatae)
+
+> Ahoy, me fellow Labeatai! Many battles we have fought against our foreign neighbours and you have seen for yourself how fast and unwavering they were! Their secret must lie in their shields! I have seen it for meself! Flat and almost as large as a man - like a small raft - with which you could float over our great lake! We must take these shields for ourselves and show these suckers what real men can do with them! HA!
+
+## How to get it
+
+It fires when at least 10 battles have been fought by [Labeatae](/Tarnholm/ris-wiki/wiki/factions-labeatae), led by a general and against [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek#greek) armies, [Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian#gallic) armies or [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic#western-hellenistic) armies.
+
+The game checks this at the end of every round.
+
+## What it unlocks
+
+**1 unit can be recruited once it fires:**
+
+| Unit | Who can raise it | |
+|---|---|---|
+| [Labeataean Thureophoroi](/Tarnholm/ris-wiki/wiki/units-labeataean_thureophoroi) | [Labeatae](/Tarnholm/ris-wiki/wiki/factions-labeatae) | |
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

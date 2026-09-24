@@ -1,0 +1,38 @@
+# Adoption of the Thureos
+
+**Who gets it:** [Massalia](/Tarnholm/ris-wiki/wiki/factions-massalia)
+
+> Strategos: Hear me, assembly of the six hundred noblest men of Massalia!
+> 
+> Assembly: Hear, hear!
+> 
+> Strategos: We are proud Massaliotes, much more elegant, intelligent and controlled than those barbaric Celts and Ligurians.
+> 
+> Assembly: Hear, hear!
+> 
+> Strategos: Yet, in order to defend ourselves, we should adopt their big, oval shield, the Thureos.
+> 
+> Assembly: Hear, hear!
+> 
+> Strategos: I have spoken.
+> 
+> Assembly: We agree! For Massalia!
+> 
+> Strategos: For Massalia!
+
+## How to get it
+
+It fires when at least 10 battles have been fought by [Massalia](/Tarnholm/ris-wiki/wiki/factions-massalia), led by a general.
+
+The game checks this at the end of every round.
+
+## What it unlocks
+
+**2 units can be recruited once it fires:**
+
+| Unit | Who can raise it | |
+|---|---|---|
+| [Thureophoroi](/Tarnholm/ris-wiki/wiki/units-thureophoroi) | [Massalia](/Tarnholm/ris-wiki/wiki/factions-massalia) | |
+| [Thureophoroi Cavalry](/Tarnholm/ris-wiki/wiki/units-thureophoroi_cavalry) | [Massalia](/Tarnholm/ris-wiki/wiki/factions-massalia) | |
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

@@ -6,6 +6,8 @@
 
 **Class:** spearmen · **Category:** infantry · **Men per unit:** 40
 
+**Reforms:** Unlocked by [Military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms), [Labeataean Thureophoroi Reform](/Tarnholm/ris-wiki/wiki/reforms-labeataean_reforms)
+
 ## Stats
 
 | | | Rank in roster |

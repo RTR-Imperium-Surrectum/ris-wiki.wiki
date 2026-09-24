@@ -66,6 +66,13 @@ Athens begins with **3 settlements** and **13,600** people.
 | Kallimedes | General | 40 |
 | Sosistratos | Admiral | 40 |
 
+## Reforms
+
+- [Adoption of the Thureos](/Tarnholm/ris-wiki/wiki/reforms-athens_reforms_1)
+- [Athenian Military Reforms](/Tarnholm/ris-wiki/wiki/reforms-athens_reforms_2)
+
+For every faction: [Military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms), [Second wave of military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms_2).
+
 ## Units you can recruit
 
 455 unit types are available to Athens: 22 faction units and 433 regional. The requirement column is what the mod states for the easiest route to that unit.

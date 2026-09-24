@@ -6,6 +6,8 @@
 
 **Class:** heavy · **Category:** infantry · **Men per unit:** 40
 
+**Reforms:** Unlocked by [The Daphne Reforms](/Tarnholm/ris-wiki/wiki/reforms-seleucid_reforms_3)
+
 ## Stats
 
 | | | Rank in roster |

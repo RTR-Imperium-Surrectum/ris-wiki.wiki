@@ -67,6 +67,14 @@ Achaean League begins with **3 settlements** and **7,500** people.
 | Dion | General | 55 |
 | Metron | Admiral | 52 |
 
+## Reforms
+
+- [The Decree of Aratos](/Tarnholm/ris-wiki/wiki/reforms-achaea_reforms_1)
+- [The Great Reforms of Philopoimen](/Tarnholm/ris-wiki/wiki/reforms-achaea_reforms_2)
+- [Adoption of Mounted Aspis Cavalry](/Tarnholm/ris-wiki/wiki/reforms-achaea_reforms_3)
+
+For every faction: [Military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms), [Second wave of military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms_2).
+
 ## Units you can recruit
 
 457 unit types are available to Achaean League: 21 faction units and 436 regional. The requirement column is what the mod states for the easiest route to that unit.

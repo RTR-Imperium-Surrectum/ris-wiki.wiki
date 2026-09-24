@@ -6,6 +6,8 @@
 
 **Class:** heavy · **Category:** infantry · **Men per unit:** 40
 
+**Reforms:** Unlocked by [Military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms), [The Decree of Aratos](/Tarnholm/ris-wiki/wiki/reforms-achaea_reforms_1)
+
 ## Stats
 
 | | | Rank in roster |

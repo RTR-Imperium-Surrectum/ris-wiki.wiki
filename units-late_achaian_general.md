@@ -6,6 +6,8 @@
 
 **Class:** heavy · **Category:** cavalry · **Men per unit:** 6
 
+**Reforms:** Unlocked by [The Decree of Aratos](/Tarnholm/ris-wiki/wiki/reforms-achaea_reforms_1) · Older units become this one with [The Decree of Aratos](/Tarnholm/ris-wiki/wiki/reforms-achaea_reforms_1)
+
 ## Stats
 
 | | | Rank in roster |

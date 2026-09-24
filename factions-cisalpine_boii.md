@@ -46,6 +46,12 @@ Cisalpine Boii begins with **2 settlements** and **11,800** people.
 | Boiorix | General | 40 |
 | Critosiros | General | 20 |
 
+## Reforms
+
+_No reform is made for this faction alone._
+
+For every faction: [Military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms), [Second wave of military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms_2).
+
 ## Units you can recruit
 
 451 unit types are available to Cisalpine Boii: 20 faction units and 431 regional. The requirement column is what the mod states for the easiest route to that unit.

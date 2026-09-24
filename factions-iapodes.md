@@ -47,6 +47,13 @@ Iapodes begins with **2 settlements** and **5,300** people.
 | Tarnis | General | 24 |
 | Eiotinios | General | 23 |
 
+## Reforms
+
+- [Illyrian Thureophoroi Cavalry Reform](/Tarnholm/ris-wiki/wiki/reforms-illyrian_thureophoroi_cav_reform)
+- [Iapodian Swordsmen Reform](/Tarnholm/ris-wiki/wiki/reforms-iapodian_reform)
+
+For every faction: [Military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms), [Second wave of military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms_2).
+
 ## Units you can recruit
 
 448 unit types are available to Iapodes: 15 faction units and 433 regional. The requirement column is what the mod states for the easiest route to that unit.

@@ -6,6 +6,8 @@
 
 **Class:** light · **Category:** cavalry · **Men per unit:** 30
 
+**Reforms:** No longer recruitable after [A New Man: Gaius Marius](/Tarnholm/ris-wiki/wiki/reforms-marian_reforms), [Polybian Reform](/Tarnholm/ris-wiki/wiki/reforms-polybian_reforms) · Becomes a newer unit with [Polybian Reform](/Tarnholm/ris-wiki/wiki/reforms-polybian_reforms)
+
 ## Stats
 
 | | | Rank in roster |

@@ -43,6 +43,12 @@ Volsinii begins with **1 settlement** and **5,200** people.
 | Larth Hescana | General | 46 |
 | Arnth Hescana | General | 20 |
 
+## Reforms
+
+_No reform is made for this faction alone._
+
+For every faction: [Military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms), [Second wave of military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms_2).
+
 ## Units you can recruit
 
 446 unit types are available to Volsinii: 13 faction units and 433 regional. The requirement column is what the mod states for the easiest route to that unit.

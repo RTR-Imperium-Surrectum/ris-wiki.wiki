@@ -6,6 +6,8 @@
 
 **Class:** missile · **Category:** infantry
 
+**Reforms:** Unlocked by [Military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms), [Rise of the Warbands](/Tarnholm/ris-wiki/wiki/reforms-suebi_reforms_1)
+
 ## Stats
 
 | | | Rank in roster |

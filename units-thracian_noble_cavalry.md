@@ -6,6 +6,8 @@
 
 **Class:** heavy · **Category:** cavalry · **Men per unit:** 30
 
+**Reforms:** Unlocked by [Pentapolitan Reforms](/Tarnholm/ris-wiki/wiki/reforms-pentapolis_reforms)
+
 ## Stats
 
 | | | Rank in roster |

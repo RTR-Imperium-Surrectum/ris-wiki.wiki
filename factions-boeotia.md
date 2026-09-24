@@ -67,6 +67,13 @@ Boeotians begins with **3 settlements** and **8,700** people.
 | Aischriondas | General | 57 |
 | Kratyllos | General | 70 |
 
+## Reforms
+
+- [Boiotian Macedonian Reform](/Tarnholm/ris-wiki/wiki/reforms-boeotia_reforms_1)
+- [Boiotian Military Reforms](/Tarnholm/ris-wiki/wiki/reforms-boeotia_reforms_2)
+
+For every faction: [Military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms), [Second wave of military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms_2).
+
 ## Units you can recruit
 
 452 unit types are available to Boeotians: 17 faction units and 435 regional. The requirement column is what the mod states for the easiest route to that unit.

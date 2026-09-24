@@ -6,6 +6,8 @@
 
 **Class:** heavy · **Category:** cavalry · **Men per unit:** 32
 
+**Reforms:** Unlocked by [Military Innovations from the Frontiers](/Tarnholm/ris-wiki/wiki/reforms-bosporan_reforms_2)
+
 ## Stats
 
 | | | Rank in roster |

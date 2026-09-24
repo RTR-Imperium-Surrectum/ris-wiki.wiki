@@ -6,6 +6,8 @@
 
 **Class:** heavy · **Category:** infantry · **Men per unit:** 40
 
+**Reforms:** Unlocked by [Amnesty & Restructuring of the Machimoi](/Tarnholm/ris-wiki/wiki/reforms-ptolemaic_reforms_2)
+
 ## Stats
 
 | | | Rank in roster |

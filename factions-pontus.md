@@ -70,6 +70,15 @@ Pontus begins with **6 settlements** and **15,100** people.
 | Lotoxes | General | 46 |
 | Rostam | General | 23 |
 
+## Reforms
+
+- [Adoption of the Thureos](/Tarnholm/ris-wiki/wiki/reforms-pontus_reforms_1)
+- [Pontic Hellenistic Reforms](/Tarnholm/ris-wiki/wiki/reforms-pontus_reforms_2)
+- [Mithridatic Romanized Reforms](/Tarnholm/ris-wiki/wiki/reforms-pontus_reforms_3)
+- [Greek Reforms: Thureophoroi Cavalry](/Tarnholm/ris-wiki/wiki/reforms-thureophoroi_cavalry_reforms)
+
+For every faction: [Military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms), [Second wave of military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms_2).
+
 ## Units you can recruit
 
 460 unit types are available to Pontus: 14 faction units and 446 regional. The requirement column is what the mod states for the easiest route to that unit.

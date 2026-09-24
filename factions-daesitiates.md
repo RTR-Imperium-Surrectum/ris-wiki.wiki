@@ -45,6 +45,12 @@ Daesitiates begins with **1 settlement** and **2,900** people.
 | Bardurius | General | 40 |
 | Dasas | General | 25 |
 
+## Reforms
+
+- [Illyrian Thureophoroi Cavalry Reform](/Tarnholm/ris-wiki/wiki/reforms-illyrian_thureophoroi_cav_reform)
+
+For every faction: [Military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms), [Second wave of military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms_2).
+
 ## Units you can recruit
 
 448 unit types are available to Daesitiates: 14 faction units and 434 regional. The requirement column is what the mod states for the easiest route to that unit.

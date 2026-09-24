@@ -66,6 +66,13 @@ Aetolian League begins with **4 settlements** and **10,100** people.
 | Peithagoras | General | 30 |
 | Pleiston | Admiral | 32 |
 
+## Reforms
+
+- [Aitolian Military Reforms](/Tarnholm/ris-wiki/wiki/reforms-aetolia_reforms_1)
+- [The Knossian Treaty](/Tarnholm/ris-wiki/wiki/reforms-aetolia_reforms_2)
+
+For every faction: [Military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms), [Second wave of military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms_2).
+
 ## Units you can recruit
 
 449 unit types are available to Aetolian League: 15 faction units and 434 regional. The requirement column is what the mod states for the easiest route to that unit.

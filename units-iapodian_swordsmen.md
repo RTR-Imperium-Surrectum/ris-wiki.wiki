@@ -6,6 +6,8 @@
 
 **Class:** light · **Category:** infantry · **Men per unit:** 40
 
+**Reforms:** Unlocked by [Military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms), [Iapodian Swordsmen Reform](/Tarnholm/ris-wiki/wiki/reforms-iapodian_reform)
+
 ## Stats
 
 | | | Rank in roster |

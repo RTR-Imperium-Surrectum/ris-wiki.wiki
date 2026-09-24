@@ -6,6 +6,8 @@
 
 **Class:** heavy · **Category:** cavalry · **Men per unit:** 30
 
+**Reforms:** Unlocked by [Pontic Hellenistic Reforms](/Tarnholm/ris-wiki/wiki/reforms-pontus_reforms_2)
+
 ## Stats
 
 | | | Rank in roster |

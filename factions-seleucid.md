@@ -515,6 +515,15 @@ Seleucid Empire begins with **115 settlements** and **353,900** people.
 | Euthydemos | Admiral | 20 |
 | Attalos | Admiral | 20 |
 
+## Reforms
+
+- [Adoption of the Thorakitai](/Tarnholm/ris-wiki/wiki/reforms-seleucid_reforms_1)
+- [Military Innovations from the East](/Tarnholm/ris-wiki/wiki/reforms-seleucid_reforms_2)
+- [The Daphne Reforms](/Tarnholm/ris-wiki/wiki/reforms-seleucid_reforms_3)
+- [Thracian Sica Cavalry Reforms](/Tarnholm/ris-wiki/wiki/reforms-thracian_sica_cavalry_reforms)
+
+For every faction: [Military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms), [Second wave of military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms_2).
+
 ## Units you can recruit
 
 466 unit types are available to Seleucid Empire: 27 faction units and 439 regional. The requirement column is what the mod states for the easiest route to that unit.

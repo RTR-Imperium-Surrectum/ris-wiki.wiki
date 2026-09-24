@@ -67,6 +67,12 @@ Nabataea begins with **3 settlements** and **7,600** people.
 | Solle | General | 35 |
 | Hufallo | General | 55 |
 
+## Reforms
+
+_No reform is made for this faction alone._
+
+For every faction: [Military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms), [Second wave of military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms_2).
+
 ## Units you can recruit
 
 454 unit types are available to Nabataea: 21 faction units and 433 regional. The requirement column is what the mod states for the easiest route to that unit.

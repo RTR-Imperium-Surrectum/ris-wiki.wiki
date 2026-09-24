@@ -4,6 +4,8 @@
 
 **Class:** heavy · **Category:** cavalry · **Men per unit:** 6
 
+**Reforms:** Older units become this one with [The Late Republican Reforms](/Tarnholm/ris-wiki/wiki/reforms-late_republican_reforms)
+
 ## Stats
 
 | | | Rank in roster |

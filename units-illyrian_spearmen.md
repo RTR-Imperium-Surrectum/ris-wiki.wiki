@@ -6,6 +6,8 @@
 
 **Class:** heavy · **Category:** infantry · **Men per unit:** 40
 
+**Reforms:** Unlocked by [Second wave of military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms_2), [Illyrian Epilektoi Reform](/Tarnholm/ris-wiki/wiki/reforms-illyrian_epilektoi_reforms)
+
 ## Stats
 
 | | | Rank in roster |

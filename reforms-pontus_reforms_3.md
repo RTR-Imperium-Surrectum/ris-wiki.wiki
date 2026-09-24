@@ -1,0 +1,21 @@
+# Mithridatic Romanized Reforms
+
+**Who gets it:** [Pontus](/Tarnholm/ris-wiki/wiki/factions-pontus)
+
+> Chaire, mighty Basileios, ruler of the land, mightiest of all the men in mother Asia! By Kybele and Athena, your greatness knows no bounds. The poets are already writing verses about your great victory against the western Barbarians. At the same time, our best engineers and officers have worked hard to reproduce the shiny armour of the Romaioi you spoke about. New troops that are equipped exactly like our foes are now available for recruitment and will ram home our advantage: Pontic courage!
+
+## How to get it
+
+It fires when at least 5 battles have been fought by [Pontus](/Tarnholm/ris-wiki/wiki/factions-pontus), against [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman#roman) armies.
+
+The game checks this at the end of every round.
+
+## What it unlocks
+
+**1 unit can be recruited once it fires:**
+
+| Unit | Who can raise it | |
+|---|---|---|
+| [Pontic Imitation Legionaries](/Tarnholm/ris-wiki/wiki/units-imitation_legionaries) | [Pontus](/Tarnholm/ris-wiki/wiki/factions-pontus) | |
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

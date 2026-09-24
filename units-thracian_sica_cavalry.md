@@ -6,6 +6,8 @@
 
 **Class:** light · **Category:** cavalry · **Men per unit:** 30
 
+**Reforms:** Unlocked by [Second wave of military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms_2), [Thracian Sica Cavalry Reforms](/Tarnholm/ris-wiki/wiki/reforms-thracian_sica_cavalry_reforms)
+
 ## Stats
 
 | | | Rank in roster |

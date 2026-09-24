@@ -6,6 +6,8 @@
 
 **Class:** spearmen · **Category:** infantry · **Men per unit:** 40
 
+**Reforms:** No longer recruitable after [The Great Reforms of Philopoimen](/Tarnholm/ris-wiki/wiki/reforms-achaea_reforms_2) · Becomes a newer unit with [The Great Reforms of Philopoimen](/Tarnholm/ris-wiki/wiki/reforms-achaea_reforms_2)
+
 ## Stats
 
 | | | Rank in roster |

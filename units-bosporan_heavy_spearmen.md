@@ -6,6 +6,8 @@
 
 **Class:** spearmen · **Category:** infantry · **Men per unit:** 40
 
+**Reforms:** Unlocked by [Bosporan Military Reform](/Tarnholm/ris-wiki/wiki/reforms-bosporan_reforms_3)
+
 ## Stats
 
 | | | Rank in roster |

@@ -52,6 +52,7 @@ For anything you want to sort or search rather than read:
 | [**Beliefs**](/Tarnholm/ris-wiki/wiki/religions) <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/indian.png" alt="" width="22"> | 53 | Where each is on the map and at what strength, whose people it is, who follows it |
 | [**Character traits**](/Tarnholm/ris-wiki/wiki/traits) | 30 | Every visible trait: its levels, effects, how it is gained, and the traits that pull against it |
 | [**Retinue**](/Tarnholm/ris-wiki/wiki/ancillaries) <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/intrepid_explorer.png" alt="" width="24"> | 27 | The followers, keepsakes and offices a character gathers, and the traits that attract them |
+| [**Reforms**](/Tarnholm/ris-wiki/wiki/reforms) | 80 | What each army reform takes to happen, and the units it unlocks, retires and converts |
 | [Factions overview](/Tarnholm/ris-wiki/wiki/factions-overview) | — | How crowded the world is beside vanilla |
 
 ### What they build and field

@@ -6,6 +6,8 @@
 
 **Class:** light · **Category:** infantry · **Men per unit:** 40
 
+**Reforms:** Unlocked by [Military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms), [Adoption of the Thureos](/Tarnholm/ris-wiki/wiki/reforms-cappadocia_reforms_1)
+
 ## Stats
 
 | | | Rank in roster |

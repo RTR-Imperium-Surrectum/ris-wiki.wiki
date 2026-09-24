@@ -6,6 +6,8 @@
 
 **Class:** missile · **Category:** infantry · **Men per unit:** 40
 
+**Reforms:** Unlocked by [Second wave of military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms_2) · Older units become this one with [Military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms), [Thracian Peltasts Reforms](/Tarnholm/ris-wiki/wiki/reforms-thracian_peltasts_reforms)
+
 ## Stats
 
 | | | Rank in roster |

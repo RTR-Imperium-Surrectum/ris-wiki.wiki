@@ -83,6 +83,13 @@ Syracuse begins with **6 settlements** and **26,300** people.
 | Italios | General | 40 |
 | Dionysios | Admiral | 47 |
 
+## Reforms
+
+- [Adoption of the Thureos](/Tarnholm/ris-wiki/wiki/reforms-syracuse_reforms_1)
+- [Syracusan Military Reforms](/Tarnholm/ris-wiki/wiki/reforms-syracuse_reforms_2)
+
+For every faction: [Military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms), [Second wave of military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms_2).
+
 ## Units you can recruit
 
 450 unit types are available to Syracuse: 17 faction units and 433 regional. The requirement column is what the mod states for the easiest route to that unit.

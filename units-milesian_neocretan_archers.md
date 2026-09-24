@@ -6,6 +6,8 @@
 
 **Class:** missile · **Category:** infantry · **Men per unit:** 40
 
+**Reforms:** Unlocked by [Milesian Reforms](/Tarnholm/ris-wiki/wiki/reforms-miletus_reforms)
+
 ## Stats
 
 | | | Rank in roster |

@@ -6,6 +6,8 @@
 
 **Class:** spearmen · **Category:** infantry · **Men per unit:** 40
 
+**Reforms:** Unlocked by [Barcid Reforms](/Tarnholm/ris-wiki/wiki/reforms-carthage_reforms_2)
+
 ## Stats
 
 | | | Rank in roster |

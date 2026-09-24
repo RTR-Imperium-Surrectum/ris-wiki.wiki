@@ -6,6 +6,8 @@
 
 **Class:** spearmen · **Category:** infantry · **Men per unit:** 60
 
+**Reforms:** Unlocked by [Dardanian Pikemen Reform](/Tarnholm/ris-wiki/wiki/reforms-dardanian_reform)
+
 ## Stats
 
 | | | Rank in roster |

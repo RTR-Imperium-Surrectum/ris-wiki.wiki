@@ -6,6 +6,8 @@
 
 **Class:** missile · **Category:** infantry · **Men per unit:** 40
 
+**Reforms:** Unlocked by [Macedonian Military Reforms](/Tarnholm/ris-wiki/wiki/reforms-antigonid_reforms_2)
+
 ## Stats
 
 | | | Rank in roster |

@@ -6,6 +6,8 @@
 
 **Class:** heavy · **Category:** cavalry
 
+**Reforms:** Unlocked by [Rise of the Warbands](/Tarnholm/ris-wiki/wiki/reforms-suebi_reforms_1)
+
 ## Stats
 
 | | | Rank in roster |

@@ -59,6 +59,13 @@ Emporion begins with **3 settlements** and **11,100** people.
 | sub faction edeta | Basigerrhos | 34 |
 | Kyprios | Admiral | 20 |
 
+## Reforms
+
+- [Pan-Hellenic Military Innovations](/Tarnholm/ris-wiki/wiki/reforms-greeks_reforms)
+- [Greek Reforms: Thureophoroi Cavalry](/Tarnholm/ris-wiki/wiki/reforms-thureophoroi_cavalry_reforms)
+
+For every faction: [Military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms), [Second wave of military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms_2).
+
 ## Units you can recruit
 
 447 unit types are available to Emporion: 12 faction units and 435 regional. The requirement column is what the mod states for the easiest route to that unit.

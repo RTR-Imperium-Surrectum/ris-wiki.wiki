@@ -43,6 +43,12 @@ Timbuktu begins with **1 settlement** and **4,300** people.
 | Arakamani | General | 46 |
 | Kash | General | 20 |
 
+## Reforms
+
+_No reform is made for this faction alone._
+
+For every faction: [Military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms), [Second wave of military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms_2).
+
 ## Units you can recruit
 
 453 unit types are available to Timbuktu: 11 faction units and 442 regional. The requirement column is what the mod states for the easiest route to that unit.

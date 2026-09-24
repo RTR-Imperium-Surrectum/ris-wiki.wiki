@@ -1,0 +1,25 @@
+# Pergamene Military Reforms
+
+**Who gets it:** [Pergamon](/Tarnholm/ris-wiki/wiki/factions-pergamon)
+
+> Chaire, Basileios, your friends greet you! How far we have come! When Athena raises her eyes to look across your realm, she sees bountiful valleys, bustling ports, mighty fortresses and flourishing cities. Many of the inhabitants of this kingdom are Mysians, and they have now adopted the equipment of our neighbours, the Seleucids. At the same time, we have created a new regiment of royal pikemen, the Agema, to further strengthen our forces. This new model army will be unstoppable, and your glory will stretch to the ends of Asia.
+
+## How to get it
+
+It fires when at least 25 settlements are held by [Pergamon](/Tarnholm/ris-wiki/wiki/factions-pergamon).
+
+The game checks this at the end of every round.
+
+## What it unlocks
+
+**5 units can be recruited once it fires:**
+
+| Unit | Who can raise it | |
+|---|---|---|
+| [Aspidophoroi](/Tarnholm/ris-wiki/wiki/units-aspidophoroi) | [Pergamon](/Tarnholm/ris-wiki/wiki/factions-pergamon) | |
+| [Mysian Cavalry](/Tarnholm/ris-wiki/wiki/units-mysian_cavalry) | [Pergamon](/Tarnholm/ris-wiki/wiki/factions-pergamon) | |
+| [Mysian Thureophoroi](/Tarnholm/ris-wiki/wiki/units-mysian_thureophoroi) | [Pergamon](/Tarnholm/ris-wiki/wiki/factions-pergamon) | |
+| [Pergamene Agema Phalangites](/Tarnholm/ris-wiki/wiki/units-pergamene_agema_phalangites) | [Pergamon](/Tarnholm/ris-wiki/wiki/factions-pergamon) | |
+| [Pergamene Thorakitai](/Tarnholm/ris-wiki/wiki/units-pergamene_thorakitai_hoplite_epikletoi) | [Pergamon](/Tarnholm/ris-wiki/wiki/factions-pergamon) | |
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

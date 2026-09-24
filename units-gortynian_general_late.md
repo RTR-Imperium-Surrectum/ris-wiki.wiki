@@ -6,6 +6,8 @@
 
 **Class:** heavy · **Category:** cavalry · **Men per unit:** 6
 
+**Reforms:** Unlocked by [Gortynian Reforms](/Tarnholm/ris-wiki/wiki/reforms-gortyn_reforms) · Older units become this one with [Gortynian Reforms](/Tarnholm/ris-wiki/wiki/reforms-gortyn_reforms)
+
 ## Stats
 
 | | | Rank in roster |

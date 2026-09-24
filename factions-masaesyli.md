@@ -55,6 +55,12 @@ Masaesyli begins with **2 settlements** and **4,400** people.
 | Yutpan | General | 23 |
 | Juva | General | 35 |
 
+## Reforms
+
+- [Numidian Military Reforms](/Tarnholm/ris-wiki/wiki/reforms-massylii_reforms)
+
+For every faction: [Military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms), [Second wave of military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms_2).
+
 ## Units you can recruit
 
 447 unit types are available to Masaesyli: 12 faction units and 435 regional. The requirement column is what the mod states for the easiest route to that unit.

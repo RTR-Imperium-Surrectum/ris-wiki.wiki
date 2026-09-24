@@ -6,6 +6,8 @@
 
 **Class:** heavy · **Category:** cavalry · **Men per unit:** 30
 
+**Reforms:** Unlocked by [Greek Reforms: Aspidophoroi](/Tarnholm/ris-wiki/wiki/reforms-aspidophoroi_two_reforms)
+
 ## Stats
 
 | | | Rank in roster |

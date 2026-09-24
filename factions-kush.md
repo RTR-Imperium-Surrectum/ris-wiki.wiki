@@ -72,6 +72,12 @@ Kush begins with **8 settlements** and **21,300** people.
 | Piankhi-yerike-qa | General | 45 |
 | Amanisio | General | 22 |
 
+## Reforms
+
+_No reform is made for this faction alone._
+
+For every faction: [Military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms), [Second wave of military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms_2).
+
 ## Units you can recruit
 
 449 unit types are available to Kush: 11 faction units and 438 regional. The requirement column is what the mod states for the easiest route to that unit.

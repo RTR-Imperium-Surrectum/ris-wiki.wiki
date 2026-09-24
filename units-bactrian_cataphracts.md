@@ -6,6 +6,8 @@
 
 **Class:** heavy · **Category:** cavalry · **Men per unit:** 30
 
+**Reforms:** Unlocked by [Baktrian Reforms](/Tarnholm/ris-wiki/wiki/reforms-bactria_reforms)
+
 ## Stats
 
 | | | Rank in roster |

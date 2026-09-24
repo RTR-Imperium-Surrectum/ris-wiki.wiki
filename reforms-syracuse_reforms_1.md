@@ -1,0 +1,22 @@
+# Adoption of the Thureos
+
+**Who gets it:** [Syracuse](/Tarnholm/ris-wiki/wiki/factions-syracuse)
+
+> Chaire, Basileios, ruler of Sikelia, first citizen of Syrakousai, the queen of all cities! You have brought wealth and happiness to your people, you have restored the temples and pacified the land. Now, the time has come to conquer beyond Sicily and retake what the mighty Dionysios once ruled: the ancient valleys and bountiful coasts of Italia. For this enterprise, we have retrained our cavalry to bear the big Thureos shield, and we have re-equipped some of our Thureophoroi foot soldiers with heavier armour. These new units will make our army even more powerful. May Apollo guide us to victory - Syrakousai forever!
+
+## How to get it
+
+It fires when at least 20 battles have been fought by [Syracuse](/Tarnholm/ris-wiki/wiki/factions-syracuse), led by a general.
+
+The game checks this at the end of every round.
+
+## What it unlocks
+
+**2 units can be recruited once it fires:**
+
+| Unit | Who can raise it | |
+|---|---|---|
+| [Syracusan Thorakitai](/Tarnholm/ris-wiki/wiki/units-syracusan_thorakitai) | [Syracuse](/Tarnholm/ris-wiki/wiki/factions-syracuse) | |
+| [Thureophoroi Cavalry](/Tarnholm/ris-wiki/wiki/units-thureophoroi_cavalry) | [Syracuse](/Tarnholm/ris-wiki/wiki/factions-syracuse) | |
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

@@ -6,6 +6,8 @@
 
 **Class:** missile · **Category:** infantry · **Men per unit:** 40
 
+**Reforms:** Unlocked by [Integration of the Mysians](/Tarnholm/ris-wiki/wiki/reforms-pergamon_reforms_1)
+
 ## Stats
 
 | | | Rank in roster |

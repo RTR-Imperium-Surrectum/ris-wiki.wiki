@@ -47,6 +47,12 @@ Histri begins with **2 settlements** and **4,600** people.
 | Taras | General | 40 |
 | Dagisamo | Admiral | 40 |
 
+## Reforms
+
+- [Illyrian Thureophoroi Cavalry Reform](/Tarnholm/ris-wiki/wiki/reforms-illyrian_thureophoroi_cav_reform)
+
+For every faction: [Military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms), [Second wave of military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms_2).
+
 ## Units you can recruit
 
 448 unit types are available to Histri: 14 faction units and 434 regional. The requirement column is what the mod states for the easiest route to that unit.

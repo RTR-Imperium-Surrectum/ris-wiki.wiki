@@ -43,6 +43,12 @@ Dentheletae begins with **1 settlement** and **2,600** people.
 | Tarousinas | General | 46 |
 | Sitas | General | 20 |
 
+## Reforms
+
+_No reform is made for this faction alone._
+
+For every faction: [Military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms), [Second wave of military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms_2).
+
 ## Units you can recruit
 
 448 unit types are available to Dentheletae: 14 faction units and 434 regional. The requirement column is what the mod states for the easiest route to that unit.

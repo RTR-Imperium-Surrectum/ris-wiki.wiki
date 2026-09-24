@@ -6,6 +6,8 @@
 
 **Class:** heavy · **Category:** cavalry
 
+**Reforms:** Unlocked by [Spoils of War](/Tarnholm/ris-wiki/wiki/reforms-suebi_reforms_2)
+
 ## Stats
 
 | | | Rank in roster |

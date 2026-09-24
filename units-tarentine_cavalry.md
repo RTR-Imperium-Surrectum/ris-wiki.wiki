@@ -6,6 +6,8 @@
 
 **Class:** heavy · **Category:** cavalry · **Men per unit:** 30
 
+**Reforms:** Unlocked by [Athenian Military Reforms](/Tarnholm/ris-wiki/wiki/reforms-athens_reforms_2)
+
 ## Stats
 
 | | | Rank in roster |

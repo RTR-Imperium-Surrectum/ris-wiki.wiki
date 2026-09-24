@@ -1,0 +1,21 @@
+# Military Innovations from the Frontiers
+
+**Who gets it:** [Bosporans](/Tarnholm/ris-wiki/wiki/factions-bosporan)
+
+> Hail, strategos! Over time, our soldiers have encountered and slain many foes. This has also resulted in adopting new military strategies and equipment, that are represented through a number of reformed units that have now become available for recruitment.
+
+## How to get it
+
+It fires when at least 30 battles have been fought by [Bosporans](/Tarnholm/ris-wiki/wiki/factions-bosporan).
+
+The game checks this at the end of every round.
+
+## What it unlocks
+
+**1 unit can be recruited once it fires:**
+
+| Unit | Who can raise it | |
+|---|---|---|
+| [Bosporan Cataphracts](/Tarnholm/ris-wiki/wiki/units-bosporan_cataphracts) | [Bosporans](/Tarnholm/ris-wiki/wiki/factions-bosporan) | |
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

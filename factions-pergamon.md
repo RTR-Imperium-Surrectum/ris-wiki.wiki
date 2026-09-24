@@ -62,6 +62,14 @@ Pergamon begins with **2 settlements** and **7,500** people.
 | Attalos | General | 30 |
 | Theos | Admiral | 36 |
 
+## Reforms
+
+- [Integration of the Mysians](/Tarnholm/ris-wiki/wiki/reforms-pergamon_reforms_1)
+- [Pergamene Military Reforms](/Tarnholm/ris-wiki/wiki/reforms-pergamon_reforms_2)
+- [Thracian Sica Cavalry Reforms](/Tarnholm/ris-wiki/wiki/reforms-thracian_sica_cavalry_reforms)
+
+For every faction: [Military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms), [Second wave of military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms_2).
+
 ## Units you can recruit
 
 457 unit types are available to Pergamon: 21 faction units and 436 regional. The requirement column is what the mod states for the easiest route to that unit.

@@ -6,6 +6,8 @@
 
 **Class:** spearmen · **Category:** infantry · **Men per unit:** 60
 
+**Reforms:** Unlocked by [The Great Reforms of Philopoimen](/Tarnholm/ris-wiki/wiki/reforms-achaea_reforms_2) · Older units become this one with [The Great Reforms of Philopoimen](/Tarnholm/ris-wiki/wiki/reforms-achaea_reforms_2)
+
 ## Stats
 
 | | | Rank in roster |

@@ -6,6 +6,8 @@
 
 **Class:** heavy · **Category:** infantry · **Men per unit:** 40
 
+**Reforms:** Unlocked by [Military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms), [Greek Reforms: Thorakitai](/Tarnholm/ris-wiki/wiki/reforms-thorakitai_reforms)
+
 ## Stats
 
 | | | Rank in roster |

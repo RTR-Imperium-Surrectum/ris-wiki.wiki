@@ -156,6 +156,17 @@ Rome begins with **26 settlements** and **78,300** people.
 | Manius | Admiral | 33 |
 | Lucius | Admiral | 33 |
 
+## Reforms
+
+- [A New Man: Gaius Marius](/Tarnholm/ris-wiki/wiki/reforms-marian_reforms)
+- [Polybian Reform](/Tarnholm/ris-wiki/wiki/reforms-polybian_reforms)
+- [The Gracchan Reforms](/Tarnholm/ris-wiki/wiki/reforms-gracchi_reform)
+- [The War of the Allies](/Tarnholm/ris-wiki/wiki/reforms-roman_social_reform)
+- [The Late Republican Reforms](/Tarnholm/ris-wiki/wiki/reforms-late_republican_reforms)
+- [Named Legions are now available](/Tarnholm/ris-wiki/wiki/reforms-named_legions_reform)
+
+For every faction: [Military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms), [Second wave of military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms_2).
+
 ## Units you can recruit
 
 466 unit types are available to Rome: 26 faction units and 440 regional. The requirement column is what the mod states for the easiest route to that unit.

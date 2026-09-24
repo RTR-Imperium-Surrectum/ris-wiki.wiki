@@ -6,6 +6,8 @@
 
 **Class:** missile · **Category:** cavalry · **Men per unit:** 30
 
+**Reforms:** Unlocked by [Military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms), [Adoption of the Thorakitai](/Tarnholm/ris-wiki/wiki/reforms-seleucid_reforms_1), [Bosporan Thureos Reform](/Tarnholm/ris-wiki/wiki/reforms-bosporan_reforms_1), [Adoption of the Thureos](/Tarnholm/ris-wiki/wiki/reforms-massalia_reforms_1), [Adoption of the Thureos](/Tarnholm/ris-wiki/wiki/reforms-syracuse_reforms_1), [Greek Reforms: Thureophoroi Cavalry](/Tarnholm/ris-wiki/wiki/reforms-thureophoroi_cavalry_reforms)
+
 ## Stats
 
 | | | Rank in roster |

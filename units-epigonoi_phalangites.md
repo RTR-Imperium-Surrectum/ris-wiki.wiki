@@ -6,6 +6,8 @@
 
 **Class:** spearmen · **Category:** infantry · **Men per unit:** 60
 
+**Reforms:** Unlocked by [Baktrian Reforms](/Tarnholm/ris-wiki/wiki/reforms-bactria_reforms) · Older units become this one with [Baktrian Reforms](/Tarnholm/ris-wiki/wiki/reforms-bactria_reforms)
+
 ## Stats
 
 | | | Rank in roster |

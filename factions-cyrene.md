@@ -81,6 +81,13 @@ Cyrene begins with **7 settlements** and **22,300** people.
 | Apellas | General | 34 |
 | Aristoteles | General | 38 |
 
+## Reforms
+
+- [Kyrenean Reforms](/Tarnholm/ris-wiki/wiki/reforms-cyrene_reforms_1)
+- [Kyrenean Reforms II](/Tarnholm/ris-wiki/wiki/reforms-cyrene_reforms_2)
+
+For every faction: [Military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms), [Second wave of military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms_2).
+
 ## Units you can recruit
 
 456 unit types are available to Cyrene: 19 faction units and 437 regional. The requirement column is what the mod states for the easiest route to that unit.

@@ -6,6 +6,8 @@
 
 **Class:** spearmen · **Category:** infantry · **Men per unit:** 40
 
+**Reforms:** Unlocked by [Second wave of military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms_2), [Illyrian Thureophoroi Reform](/Tarnholm/ris-wiki/wiki/reforms-dalmatian_reform)
+
 ## Stats
 
 | | | Rank in roster |

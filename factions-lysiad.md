@@ -46,6 +46,13 @@ Lysiad Kingdom begins with **1 settlement** and **3,600** people.
 | Kleumachos | General | 45 |
 | Theophilos | General | 48 |
 
+## Reforms
+
+- [Adoption of the Thorakitai](/Tarnholm/ris-wiki/wiki/reforms-seleucid_reforms_1)
+- [Greek Reforms: Thureophoroi Cavalry](/Tarnholm/ris-wiki/wiki/reforms-thureophoroi_cavalry_reforms)
+
+For every faction: [Military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms), [Second wave of military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms_2).
+
 ## Units you can recruit
 
 455 unit types are available to Lysiad Kingdom: 21 faction units and 434 regional. The requirement column is what the mod states for the easiest route to that unit.

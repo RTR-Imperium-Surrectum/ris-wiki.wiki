@@ -70,6 +70,12 @@ Galatians begins with **6 settlements** and **13,600** people.
 | Tarkondarios | General | 55 |
 | Katumaros | General | 19 |
 
+## Reforms
+
+- [Galatian Military Reforms](/Tarnholm/ris-wiki/wiki/reforms-galatians_reforms)
+
+For every faction: [Military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms), [Second wave of military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms_2).
+
 ## Units you can recruit
 
 453 unit types are available to Galatians: 21 faction units and 432 regional. The requirement column is what the mod states for the easiest route to that unit.

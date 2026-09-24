@@ -6,6 +6,8 @@
 
 **Class:** heavy · **Category:** cavalry · **Men per unit:** 30
 
+**Reforms:** No longer recruitable after [Knossian Reforms](/Tarnholm/ris-wiki/wiki/reforms-knossos_reforms) · Becomes a newer unit with [Knossian Reforms](/Tarnholm/ris-wiki/wiki/reforms-knossos_reforms)
+
 ## Stats
 
 | | | Rank in roster |

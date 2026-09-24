@@ -48,6 +48,14 @@ Gortyn begins with **2 settlements** and **6,700** people.
 | Kleachos | General | 38 |
 | Epikles | General | 27 |
 
+## Reforms
+
+- [Pan-Hellenic Military Innovations](/Tarnholm/ris-wiki/wiki/reforms-greeks_reforms)
+- [Gortynian Reforms](/Tarnholm/ris-wiki/wiki/reforms-gortyn_reforms)
+- [Greek Reforms: Thureophoroi Cavalry](/Tarnholm/ris-wiki/wiki/reforms-thureophoroi_cavalry_reforms)
+
+For every faction: [Military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms), [Second wave of military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms_2).
+
 ## Units you can recruit
 
 452 unit types are available to Gortyn: 17 faction units and 435 regional. The requirement column is what the mod states for the easiest route to that unit.

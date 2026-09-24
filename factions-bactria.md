@@ -118,6 +118,12 @@ Bactria begins with **12 settlements** and **32,300** people.
 | Euthydemos | General | 24 |
 | Dotari | General | 62 |
 
+## Reforms
+
+- [Baktrian Reforms](/Tarnholm/ris-wiki/wiki/reforms-bactria_reforms)
+
+For every faction: [Military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms), [Second wave of military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms_2).
+
 ## Units you can recruit
 
 456 unit types are available to Bactria: 20 faction units and 436 regional. The requirement column is what the mod states for the easiest route to that unit.

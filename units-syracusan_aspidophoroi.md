@@ -6,6 +6,8 @@
 
 **Class:** heavy · **Category:** cavalry · **Men per unit:** 30
 
+**Reforms:** Unlocked by [Syracusan Military Reforms](/Tarnholm/ris-wiki/wiki/reforms-syracuse_reforms_2)
+
 ## Stats
 
 | | | Rank in roster |

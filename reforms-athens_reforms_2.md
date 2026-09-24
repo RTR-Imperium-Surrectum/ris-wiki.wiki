@@ -1,0 +1,32 @@
+# Athenian Military Reforms
+
+**Who gets it:** [Athens](/Tarnholm/ris-wiki/wiki/factions-athens)
+
+> Strategos Erechteus: Dear people of Athens! Hear me out! I know that you love your coins, but today you have to part with some of your drachmai, for we can strengthen our armies!
+> 
+> Demos: Booo!!!
+> 
+> Erechtheus: Please, Athenians, we could use round shields and equip two different regiments of horsemen with them...
+> 
+> Demos: BOOOOOOOOO!!!!
+> 
+> Strategos Lysanias: Erechtheus is right, this new, flexible cavalry will be able to guard our mines, protect our farms and safeguard your families! If you want security, you need to vote for the Aspis! For our future! For Athens!
+> 
+> Demos: FOR ATHENS!!!!!
+
+## How to get it
+
+It fires when a settlement held by [Athens](/Tarnholm/ris-wiki/wiki/factions-athens) is a [huge city](/Tarnholm/ris-wiki/wiki/sizes-huge_city) or larger.
+
+The game checks this at the end of every round.
+
+## What it unlocks
+
+**2 units can be recruited once it fires:**
+
+| Unit | Who can raise it | |
+|---|---|---|
+| [Aspidophoroi](/Tarnholm/ris-wiki/wiki/units-aspidophoroi) | [Athens](/Tarnholm/ris-wiki/wiki/factions-athens) | |
+| [Tarantine Cavalry](/Tarnholm/ris-wiki/wiki/units-tarentine_cavalry) | [Athens](/Tarnholm/ris-wiki/wiki/factions-athens) | |
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

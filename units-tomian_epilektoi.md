@@ -6,6 +6,8 @@
 
 **Class:** spearmen · **Category:** infantry · **Men per unit:** 40
 
+**Reforms:** Unlocked by [Pentapolitan Reforms](/Tarnholm/ris-wiki/wiki/reforms-pentapolis_reforms)
+
 ## Stats
 
 | | | Rank in roster |

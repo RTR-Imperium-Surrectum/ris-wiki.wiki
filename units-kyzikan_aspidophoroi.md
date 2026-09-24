@@ -6,6 +6,8 @@
 
 **Class:** heavy · **Category:** cavalry · **Men per unit:** 30
 
+**Reforms:** Unlocked by [Second wave of military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms_2), [Kyzikan Aspidophoroi Reforms](/Tarnholm/ris-wiki/wiki/reforms-kyzikan_aspidophoroi_reforms)
+
 ## Stats
 
 | | | Rank in roster |

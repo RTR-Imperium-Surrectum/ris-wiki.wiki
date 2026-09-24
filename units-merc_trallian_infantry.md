@@ -8,6 +8,8 @@
 
 **Class:** light · **Category:** infantry · **Men per unit:** 40
 
+**Reforms:** Unlocked by [Macedonian Mercenary & Guard Reforms](/Tarnholm/ris-wiki/wiki/reforms-antigonid_reforms_1)
+
 ## Stats
 
 | | | Rank in roster |

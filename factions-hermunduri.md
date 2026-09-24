@@ -43,6 +43,13 @@ Hermunduri begins with **1 settlement** and **2,400** people.
 | Inguo | General | 46 |
 | Wallia | General | 20 |
 
+## Reforms
+
+- [Rise of the Warbands](/Tarnholm/ris-wiki/wiki/reforms-suebi_reforms_1)
+- [Spoils of War](/Tarnholm/ris-wiki/wiki/reforms-suebi_reforms_2)
+
+For every faction: [Military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms), [Second wave of military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms_2).
+
 ## Units you can recruit
 
 458 unit types are available to Hermunduri: 17 faction units and 441 regional. The requirement column is what the mod states for the easiest route to that unit.

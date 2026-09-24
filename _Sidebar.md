@@ -11,6 +11,7 @@
 - [Beliefs](/Tarnholm/ris-wiki/wiki/religions)
 - [Character traits](/Tarnholm/ris-wiki/wiki/traits)
 - [Retinue](/Tarnholm/ris-wiki/wiki/ancillaries)
+- [Reforms](/Tarnholm/ris-wiki/wiki/reforms)
 - [Settlement sizes](/Tarnholm/ris-wiki/wiki/sizes)
 
 ### Overviews
@@ -30,6 +31,7 @@ prefix into **Find a page** above:
 `settlements-` `buildings-`
 `cultures-` `religions-`
 `goods-` `traits-` `ancillaries-`
+`reforms-`
 
 ---
 

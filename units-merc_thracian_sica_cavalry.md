@@ -8,6 +8,8 @@
 
 **Class:** light · **Category:** cavalry · **Men per unit:** 30
 
+**Reforms:** Unlocked by [Thracian Sica Cavalry Reforms](/Tarnholm/ris-wiki/wiki/reforms-thracian_sica_cavalry_reforms)
+
 ## Stats
 
 | | | Rank in roster |

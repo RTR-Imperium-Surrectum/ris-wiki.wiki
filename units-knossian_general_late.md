@@ -6,6 +6,8 @@
 
 **Class:** heavy · **Category:** cavalry · **Men per unit:** 6
 
+**Reforms:** Unlocked by [Knossian Reforms](/Tarnholm/ris-wiki/wiki/reforms-knossos_reforms) · Older units become this one with [Knossian Reforms](/Tarnholm/ris-wiki/wiki/reforms-knossos_reforms)
+
 ## Stats
 
 | | | Rank in roster |

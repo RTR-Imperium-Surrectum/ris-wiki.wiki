@@ -54,6 +54,14 @@ Kydonia begins with **2 settlements** and **6,300** people.
 | Diodoros | General | 24 |
 | Sosianax | Admiral | 30 |
 
+## Reforms
+
+- [Pan-Hellenic Military Innovations](/Tarnholm/ris-wiki/wiki/reforms-greeks_reforms)
+- [Greek Reforms: Aspidophoroi](/Tarnholm/ris-wiki/wiki/reforms-aspidophoroi_one_reforms)
+- [Greek Reforms: Thureophoroi Cavalry](/Tarnholm/ris-wiki/wiki/reforms-thureophoroi_cavalry_reforms)
+
+For every faction: [Military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms), [Second wave of military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms_2).
+
 ## Units you can recruit
 
 449 unit types are available to Kydonia: 14 faction units and 435 regional. The requirement column is what the mod states for the easiest route to that unit.

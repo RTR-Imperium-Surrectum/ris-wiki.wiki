@@ -56,6 +56,12 @@ Arevaci begins with **3 settlements** and **9,200** people.
 | Indortes | General | 25 |
 | Ambon | General | 32 |
 
+## Reforms
+
+_No reform is made for this faction alone._
+
+For every faction: [Military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms), [Second wave of military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms_2).
+
 ## Units you can recruit
 
 449 unit types are available to Arevaci: 15 faction units and 434 regional. The requirement column is what the mod states for the easiest route to that unit.

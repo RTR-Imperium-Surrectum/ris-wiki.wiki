@@ -6,6 +6,8 @@
 
 **Class:** missile · **Category:** cavalry · **Men per unit:** 30
 
+**Reforms:** Unlocked by [Military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms), [Illyrian Thureophoroi Cavalry Reform](/Tarnholm/ris-wiki/wiki/reforms-illyrian_thureophoroi_cav_reform)
+
 ## Stats
 
 | | | Rank in roster |

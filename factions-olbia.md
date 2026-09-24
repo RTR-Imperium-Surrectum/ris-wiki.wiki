@@ -44,6 +44,14 @@ Olbia begins with **1 settlement** and **4,400** people.
 | Anthesterios | General | 24 |
 | Skopas | Admiral | 34 |
 
+## Reforms
+
+- [Pan-Hellenic Military Innovations](/Tarnholm/ris-wiki/wiki/reforms-greeks_reforms)
+- [Greek Reforms: Thureophoroi Cavalry](/Tarnholm/ris-wiki/wiki/reforms-thureophoroi_cavalry_reforms)
+- [Greek Reforms: Thorakitai](/Tarnholm/ris-wiki/wiki/reforms-thorakitai_reforms)
+
+For every faction: [Military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms), [Second wave of military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms_2).
+
 ## Units you can recruit
 
 447 unit types are available to Olbia: 15 faction units and 432 regional. The requirement column is what the mod states for the easiest route to that unit.

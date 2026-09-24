@@ -6,6 +6,8 @@
 
 **Class:** heavy · **Category:** cavalry · **Men per unit:** 30
 
+**Reforms:** Unlocked by [Cappadocian Cataphract Reforms](/Tarnholm/ris-wiki/wiki/reforms-cappadocia_reforms_3)
+
 ## Stats
 
 | | | Rank in roster |

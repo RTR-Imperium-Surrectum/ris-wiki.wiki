@@ -6,6 +6,8 @@
 
 **Class:** heavy · **Category:** cavalry · **Men per unit:** 6
 
+**Reforms:** No longer recruitable after [Gortynian Reforms](/Tarnholm/ris-wiki/wiki/reforms-gortyn_reforms) · Becomes a newer unit with [Gortynian Reforms](/Tarnholm/ris-wiki/wiki/reforms-gortyn_reforms)
+
 ## Stats
 
 | | | Rank in roster |

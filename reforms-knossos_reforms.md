@@ -1,0 +1,51 @@
+# Knossian Reforms
+
+**Who gets it:** [Knossos](/Tarnholm/ris-wiki/wiki/factions-knossos)
+
+> Knossian aristocrat: My dearest erastai! I have decided to ride into battle!
+> 
+> Erastai: Incredible! You are so brave!
+> 
+> Knossian aristocrat: Also, along with the newest developments on the mainland, I shall take an aspis with me into battle!
+> 
+> Erastai: That must be truly heavy! What a hero!
+> 
+> Knossian Xystophoros: Only cowards hide behind their shields, when their armour isn’t strong, and their horse isn’t fast enough!
+> 
+> Xystophoros’ Erastai: Yes, tell him!
+> 
+> Knossian Xystophoros: I don’t need a shield. All I need is my trusty xyston and the favour of the gods.
+> 
+> Xystophoros’ Erastai: You are the god’s and our favourite!
+
+## How to get it
+
+It fires when a settlement held by [Knossos](/Tarnholm/ris-wiki/wiki/factions-knossos) lies in the [Cretan](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#cretan) recruitment area and it is a [large city](/Tarnholm/ris-wiki/wiki/sizes-large_city) or larger.
+
+The game checks this at the end of every round.
+
+## What it unlocks
+
+**3 units can be recruited once it fires:**
+
+| Unit | Who can raise it | |
+|---|---|---|
+| [Knossian Aspidophoroi](/Tarnholm/ris-wiki/wiki/units-knossian_aspidophoroi) | [Knossos](/Tarnholm/ris-wiki/wiki/factions-knossos) | |
+| [Knossian General's Bodyguard (Late)](/Tarnholm/ris-wiki/wiki/units-knossian_general_late) | [Knossos](/Tarnholm/ris-wiki/wiki/factions-knossos) | player only |
+| [Knossian Hippeis (Late)](/Tarnholm/ris-wiki/wiki/units-knossian_hippeis_late) | [Knossos](/Tarnholm/ris-wiki/wiki/factions-knossos) | |
+
+**Units already in your armies are converted:**
+
+| Before | After |
+|---|---|
+| [Knossian Hippeis](/Tarnholm/ris-wiki/wiki/units-knossian_hippeis) | [Knossian Hippeis (Late)](/Tarnholm/ris-wiki/wiki/units-knossian_hippeis_late) |
+| [Knossian General's Bodyguard](/Tarnholm/ris-wiki/wiki/units-knossian_general) | [Knossian General's Bodyguard (Late)](/Tarnholm/ris-wiki/wiki/units-knossian_general_late) |
+
+**2 units can no longer be recruited:**
+
+| Unit | Who can raise it | |
+|---|---|---|
+| [Knossian General's Bodyguard](/Tarnholm/ris-wiki/wiki/units-knossian_general) | [Knossos](/Tarnholm/ris-wiki/wiki/factions-knossos) | player only |
+| [Knossian Hippeis](/Tarnholm/ris-wiki/wiki/units-knossian_hippeis) | [Knossos](/Tarnholm/ris-wiki/wiki/factions-knossos) | |
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

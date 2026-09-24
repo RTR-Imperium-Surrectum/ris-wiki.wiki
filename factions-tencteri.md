@@ -43,6 +43,12 @@ Tencteri begins with **1 settlement** and **3,300** people.
 | Bolgios | General | 46 |
 | Catuuolcus | General | 20 |
 
+## Reforms
+
+_No reform is made for this faction alone._
+
+For every faction: [Military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms), [Second wave of military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms_2).
+
 ## Units you can recruit
 
 451 unit types are available to Tencteri: 19 faction units and 432 regional. The requirement column is what the mod states for the easiest route to that unit.

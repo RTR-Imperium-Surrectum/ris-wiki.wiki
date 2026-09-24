@@ -62,6 +62,12 @@ Sparta begins with **3 settlements** and **8,800** people.
 | Leonidas | General | 25 |
 | Kallon | Admiral | 36 |
 
+## Reforms
+
+- [The Kleomenean Reforms](/Tarnholm/ris-wiki/wiki/reforms-sparta_reforms_1)
+
+For every faction: [Military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms), [Second wave of military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms_2).
+
 ## Units you can recruit
 
 458 unit types are available to Sparta: 16 faction units and 442 regional. The requirement column is what the mod states for the easiest route to that unit.

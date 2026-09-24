@@ -6,6 +6,8 @@
 
 **Class:** spearmen · **Category:** infantry · **Men per unit:** 60
 
+**Reforms:** Unlocked by [Boiotian Macedonian Reform](/Tarnholm/ris-wiki/wiki/reforms-boeotia_reforms_1)
+
 ## Stats
 
 | | | Rank in roster |

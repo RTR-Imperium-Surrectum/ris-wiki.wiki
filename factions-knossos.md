@@ -56,6 +56,14 @@ Knossos begins with **2 settlements** and **7,100** people.
 | Pharos | General | 16 |
 | Hygesiteles | Admiral | 30 |
 
+## Reforms
+
+- [Pan-Hellenic Military Innovations](/Tarnholm/ris-wiki/wiki/reforms-greeks_reforms)
+- [Knossian Reforms](/Tarnholm/ris-wiki/wiki/reforms-knossos_reforms)
+- [Greek Reforms: Thureophoroi Cavalry](/Tarnholm/ris-wiki/wiki/reforms-thureophoroi_cavalry_reforms)
+
+For every faction: [Military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms), [Second wave of military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms_2).
+
 ## Units you can recruit
 
 451 unit types are available to Knossos: 17 faction units and 434 regional. The requirement column is what the mod states for the easiest route to that unit.

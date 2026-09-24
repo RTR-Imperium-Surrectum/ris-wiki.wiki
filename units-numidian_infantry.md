@@ -6,6 +6,8 @@
 
 **Class:** light · **Category:** infantry
 
+**Reforms:** Unlocked by [Numidian Military Reforms](/Tarnholm/ris-wiki/wiki/reforms-massylii_reforms)
+
 ## Stats
 
 | | | Rank in roster |

@@ -52,6 +52,12 @@ Cimbri begins with **1 settlement** and **2,800** people.
 | Wallia | General | 18 |
 | Horsa | General | 40 |
 
+## Reforms
+
+_No reform is made for this faction alone._
+
+For every faction: [Military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms), [Second wave of military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms_2).
+
 ## Units you can recruit
 
 451 unit types are available to Cimbri: 16 faction units and 435 regional. The requirement column is what the mod states for the easiest route to that unit.

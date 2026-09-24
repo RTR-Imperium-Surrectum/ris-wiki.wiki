@@ -79,6 +79,14 @@ Bosporans begins with **8 settlements** and **21,900** people.
 | Prytanis | General | 24 |
 | Akas | Admiral | 36 |
 
+## Reforms
+
+- [Bosporan Thureos Reform](/Tarnholm/ris-wiki/wiki/reforms-bosporan_reforms_1)
+- [Military Innovations from the Frontiers](/Tarnholm/ris-wiki/wiki/reforms-bosporan_reforms_2)
+- [Bosporan Military Reform](/Tarnholm/ris-wiki/wiki/reforms-bosporan_reforms_3)
+
+For every faction: [Military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms), [Second wave of military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms_2).
+
 ## Units you can recruit
 
 451 unit types are available to Bosporans: 24 faction units and 427 regional. The requirement column is what the mod states for the easiest route to that unit.

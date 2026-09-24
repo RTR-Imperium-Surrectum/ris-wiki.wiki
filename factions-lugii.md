@@ -64,6 +64,12 @@ Lugii begins with **5 settlements** and **11,200** people.
 | Tillo | General | 25 |
 | Adalwolf | General | 31 |
 
+## Reforms
+
+_No reform is made for this faction alone._
+
+For every faction: [Military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms), [Second wave of military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms_2).
+
 ## Units you can recruit
 
 459 unit types are available to Lugii: 18 faction units and 441 regional. The requirement column is what the mod states for the easiest route to that unit.

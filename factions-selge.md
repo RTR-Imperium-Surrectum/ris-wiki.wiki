@@ -43,6 +43,14 @@ Selge begins with **1 settlement** and **4,000** people.
 | Kalchas | General | 44 |
 | Logbasis | General | 16 |
 
+## Reforms
+
+- [Adoption of the Thureos](/Tarnholm/ris-wiki/wiki/reforms-selge_reforms_1)
+- [Selgian Military Reforms](/Tarnholm/ris-wiki/wiki/reforms-selge_reforms_2)
+- [Greek Reforms: Thureophoroi Cavalry](/Tarnholm/ris-wiki/wiki/reforms-thureophoroi_cavalry_reforms)
+
+For every faction: [Military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms), [Second wave of military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms_2).
+
 ## Units you can recruit
 
 447 unit types are available to Selge: 14 faction units and 433 regional. The requirement column is what the mod states for the easiest route to that unit.

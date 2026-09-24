@@ -52,6 +52,13 @@ Dardania begins with **3 settlements** and **7,100** people.
 | Bardylis | General | 45 |
 | Times | General | 22 |
 
+## Reforms
+
+- [Illyrian Thureophoroi Cavalry Reform](/Tarnholm/ris-wiki/wiki/reforms-illyrian_thureophoroi_cav_reform)
+- [Dardanian Pikemen Reform](/Tarnholm/ris-wiki/wiki/reforms-dardanian_reform)
+
+For every faction: [Military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms), [Second wave of military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms_2).
+
 ## Units you can recruit
 
 450 unit types are available to Dardania: 13 faction units and 437 regional. The requirement column is what the mod states for the easiest route to that unit.

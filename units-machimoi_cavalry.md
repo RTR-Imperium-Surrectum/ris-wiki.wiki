@@ -6,6 +6,8 @@
 
 **Class:** missile · **Category:** cavalry · **Men per unit:** 30
 
+**Reforms:** Unlocked by [Second wave of military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms_2), [Amnesty & Restructuring of the Machimoi](/Tarnholm/ris-wiki/wiki/reforms-ptolemaic_reforms_2)
+
 ## Stats
 
 | | | Rank in roster |

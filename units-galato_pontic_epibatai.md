@@ -6,6 +6,8 @@
 
 **Class:** missile · **Category:** infantry · **Men per unit:** 40
 
+**Reforms:** Unlocked by [Adoption of the Thureos](/Tarnholm/ris-wiki/wiki/reforms-pontus_reforms_1)
+
 ## Stats
 
 | | | Rank in roster |

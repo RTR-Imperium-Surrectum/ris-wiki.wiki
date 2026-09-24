@@ -6,6 +6,8 @@
 
 **Class:** spearmen · **Category:** infantry · **Men per unit:** 60
 
+**Reforms:** No longer recruitable after [Baktrian Reforms](/Tarnholm/ris-wiki/wiki/reforms-bactria_reforms) · Becomes a newer unit with [Baktrian Reforms](/Tarnholm/ris-wiki/wiki/reforms-bactria_reforms)
+
 ## Stats
 
 | | | Rank in roster |

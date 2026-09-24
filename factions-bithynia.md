@@ -56,6 +56,12 @@ Bithynia begins with **2 settlements** and **6,800** people.
 | Nikomedes | General | 30 |
 | Drenis | General | 35 |
 
+## Reforms
+
+- [Bithynian Reforms I](/Tarnholm/ris-wiki/wiki/reforms-bithynia_reforms)
+
+For every faction: [Military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms), [Second wave of military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms_2).
+
 ## Units you can recruit
 
 453 unit types are available to Bithynia: 18 faction units and 435 regional. The requirement column is what the mod states for the easiest route to that unit.

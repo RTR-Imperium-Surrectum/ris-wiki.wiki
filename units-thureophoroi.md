@@ -6,6 +6,8 @@
 
 **Class:** spearmen · **Category:** infantry · **Men per unit:** 40
 
+**Reforms:** Unlocked by [Military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms), [Adoption of the Thureos](/Tarnholm/ris-wiki/wiki/reforms-athens_reforms_1), [Adoption of the Thureos](/Tarnholm/ris-wiki/wiki/reforms-massalia_reforms_1), [Adoption of the Thureos](/Tarnholm/ris-wiki/wiki/reforms-rhodes_reforms_1), [Kyrenean Reforms](/Tarnholm/ris-wiki/wiki/reforms-cyrene_reforms_1), [Kabylean Reforms](/Tarnholm/ris-wiki/wiki/reforms-thureophoroi_reforms)
+
 ## Stats
 
 | | | Rank in roster |

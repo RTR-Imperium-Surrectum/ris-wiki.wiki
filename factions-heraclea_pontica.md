@@ -51,6 +51,15 @@ Heraclea Pontica begins with **3 settlements** and **10,700** people.
 | Poseidaos | General | 51 |
 | Charidemos | Admiral | 33 |
 
+## Reforms
+
+- [Pan-Hellenic Military Innovations](/Tarnholm/ris-wiki/wiki/reforms-greeks_reforms)
+- [Greek Reforms: Aspidophoroi](/Tarnholm/ris-wiki/wiki/reforms-aspidophoroi_two_reforms)
+- [Greek Reforms: Thureophoroi Cavalry](/Tarnholm/ris-wiki/wiki/reforms-thureophoroi_cavalry_reforms)
+- [Greek Reforms: Thorakitai](/Tarnholm/ris-wiki/wiki/reforms-thorakitai_reforms)
+
+For every faction: [Military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms), [Second wave of military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms_2).
+
 ## Units you can recruit
 
 447 unit types are available to Heraclea Pontica: 16 faction units and 431 regional. The requirement column is what the mod states for the easiest route to that unit.

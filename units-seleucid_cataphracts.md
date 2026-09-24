@@ -6,6 +6,8 @@
 
 **Class:** heavy · **Category:** cavalry · **Men per unit:** 30
 
+**Reforms:** Unlocked by [Military Innovations from the East](/Tarnholm/ris-wiki/wiki/reforms-seleucid_reforms_2)
+
 ## Stats
 
 | | | Rank in roster |

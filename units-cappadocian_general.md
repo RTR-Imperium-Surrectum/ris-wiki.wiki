@@ -6,6 +6,8 @@
 
 **Class:** heavy · **Category:** cavalry · **Men per unit:** 6
 
+**Reforms:** No longer recruitable after [Pontic Hellenistic Reforms](/Tarnholm/ris-wiki/wiki/reforms-pontus_reforms_2), [Cappadocian Cataphract Reforms](/Tarnholm/ris-wiki/wiki/reforms-cappadocia_reforms_3) · Becomes a newer unit with [Pontic Hellenistic Reforms](/Tarnholm/ris-wiki/wiki/reforms-pontus_reforms_2), [Cappadocian Cataphract Reforms](/Tarnholm/ris-wiki/wiki/reforms-cappadocia_reforms_3)
+
 ## Stats
 
 | | | Rank in roster |

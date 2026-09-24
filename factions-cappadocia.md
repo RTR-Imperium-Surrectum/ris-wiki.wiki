@@ -73,6 +73,14 @@ Cappadocia begins with **5 settlements** and **14,000** people.
 | sub faction athens | Isokrates | 30 |
 | Apollonios | General | 47 |
 
+## Reforms
+
+- [Adoption of the Thureos](/Tarnholm/ris-wiki/wiki/reforms-cappadocia_reforms_1)
+- [Cappadocian Military Reforms](/Tarnholm/ris-wiki/wiki/reforms-cappadocia_reforms_2)
+- [Cappadocian Cataphract Reforms](/Tarnholm/ris-wiki/wiki/reforms-cappadocia_reforms_3)
+
+For every faction: [Military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms), [Second wave of military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms_2).
+
 ## Units you can recruit
 
 453 unit types are available to Cappadocia: 20 faction units and 433 regional. The requirement column is what the mod states for the easiest route to that unit.

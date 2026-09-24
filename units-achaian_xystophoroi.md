@@ -6,6 +6,8 @@
 
 **Class:** heavy · **Category:** cavalry · **Men per unit:** 30
 
+**Reforms:** No longer recruitable after [The Great Reforms of Philopoimen](/Tarnholm/ris-wiki/wiki/reforms-achaea_reforms_2) · Becomes a newer unit with [Military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms), [The Great Reforms of Philopoimen](/Tarnholm/ris-wiki/wiki/reforms-achaea_reforms_2)
+
 ## Stats
 
 | | | Rank in roster |

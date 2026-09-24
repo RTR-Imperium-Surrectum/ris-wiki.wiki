@@ -217,6 +217,13 @@ Carthage begins with **41 settlements** and **128,600** people.
 | Sakarbaal | General | 29 |
 | Hasdrubal | General | 61 |
 
+## Reforms
+
+- [Xanthippos Reforms](/Tarnholm/ris-wiki/wiki/reforms-carthage_reforms_1)
+- [Barcid Reforms](/Tarnholm/ris-wiki/wiki/reforms-carthage_reforms_2)
+
+For every faction: [Military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms), [Second wave of military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms_2).
+
 ## Units you can recruit
 
 453 unit types are available to Carthage: 20 faction units and 433 regional. The requirement column is what the mod states for the easiest route to that unit.

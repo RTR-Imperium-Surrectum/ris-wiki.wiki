@@ -6,6 +6,8 @@
 
 **Class:** heavy · **Category:** infantry · **Men per unit:** 40
 
+**Reforms:** Unlocked by [Military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms), [Massalia Thorakitai Reform](/Tarnholm/ris-wiki/wiki/reforms-massalia_reforms_2)
+
 ## Stats
 
 | | | Rank in roster |

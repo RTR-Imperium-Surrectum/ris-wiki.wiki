@@ -67,6 +67,12 @@ Maurya Empire begins with **6 settlements** and **35,700** people.
 |---|---|---:|
 | Ashoka | General | 34 |
 
+## Reforms
+
+_No reform is made for this faction alone._
+
+For every faction: [Military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms), [Second wave of military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms_2).
+
 ## Units you can recruit
 
 449 unit types are available to Maurya Empire: 17 faction units and 432 regional. The requirement column is what the mod states for the easiest route to that unit.

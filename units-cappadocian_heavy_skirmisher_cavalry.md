@@ -6,6 +6,8 @@
 
 **Class:** missile · **Category:** cavalry · **Men per unit:** 30
 
+**Reforms:** Unlocked by [Cappadocian Military Reforms](/Tarnholm/ris-wiki/wiki/reforms-cappadocia_reforms_2)
+
 ## Stats
 
 | | | Rank in roster |

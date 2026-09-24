@@ -50,6 +50,12 @@ Parni begins with **1 settlement** and **4,400** people.
 | Arsames | General | 35 |
 | Phraotes | General | 60 |
 
+## Reforms
+
+- [Parthian Reforms](/Tarnholm/ris-wiki/wiki/reforms-parni_reforms)
+
+For every faction: [Military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms), [Second wave of military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms_2).
+
 ## Units you can recruit
 
 449 unit types are available to Parni: 16 faction units and 433 regional. The requirement column is what the mod states for the easiest route to that unit.

@@ -6,6 +6,8 @@
 
 **Class:** spearmen · **Category:** infantry · **Men per unit:** 40
 
+**Reforms:** Unlocked by [Bithynian Reforms I](/Tarnholm/ris-wiki/wiki/reforms-bithynia_reforms)
+
 ## Stats
 
 | | | Rank in roster |
