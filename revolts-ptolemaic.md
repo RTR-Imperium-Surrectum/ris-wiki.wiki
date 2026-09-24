@@ -1,6 +1,6 @@
 # The Ptolemaic Revolt
 
-**Breaks away:** [Ptolemaic Rebels](/Tarnholm/ris-wiki/wiki/factions-non-playable) from The Ptolemaic Empire
+**Breaks away:** [Ptolemaic Rebels](/Tarnholm/ris-wiki/wiki/factions-non-playable) from The [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic)
 
 After the Egyptian revolt has broken out, a weak new Ptolemaic king can cause the Ptolemaic Empire's outer lands to break away. Every settlement the Ptolemaic Empire then holds in the Levant and Cyrenaica rebels and joins the Ptolemaic Rebels, who stay at war with the Ptolemaic Empire.
 
@@ -13,7 +13,7 @@ _It can happen in any campaign where the Ptolemaic Empire is still alive, whethe
 ## What happens
 
 - Every settlement the Ptolemaic Empire holds at that moment in the Levant and in Cyrenaica rebels at the start of the next turn.
-- The Levant covers 44 regions, of which 24 belong to the Ptolemaic Empire at the start of the campaign. Cyrenaica covers 6 regions, which at the start belong to Cyrene (5) and the Free Peoples (1), so they only rebel if the Ptolemaic Empire has taken them by then.
+- The Levant covers 44 regions, of which 24 belong to the Ptolemaic Empire at the start of the campaign. Cyrenaica covers 6 regions, which at the start belong to [Cyrene](/Tarnholm/ris-wiki/wiki/factions-cyrene) (5) and the Free Peoples (1), so they only rebel if the Ptolemaic Empire has taken them by then.
 - These settlements pass to the Ptolemaic Rebels, a faction that does not exist at the start of the campaign, with a normal-strength garrison drawn from Akontistai, Greek Slingers, Greek Archers, Greek Peltasts, Greek Hoplites, Thureophoroi, Ptolemaic Machairophoroi, Ptolemaic Klerouchoi Phalangites, Ptolemaic Klerouchoi Agema, Ptolemaic Basilikon Agema, Prodromoi, Ptolemaic Xystophoroi and Ptolemaic Agema Cavalry.
 - The Ptolemaic Rebels receive 10,000 denarii if Philadelpheia is among the settlements that join them.
 - At the start of each of their turns, the Ptolemaic Rebels declare war on the Ptolemaic Empire if they are not already at war, so any peace does not last.

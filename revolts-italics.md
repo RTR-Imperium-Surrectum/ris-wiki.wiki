@@ -1,8 +1,8 @@
 # The Italic Revolt
 
-**Breaks away:** [Italics](/Tarnholm/ris-wiki/wiki/factions-italics) from Rome, or whoever holds the eight towns at the time
+**Breaks away:** [Italics](/Tarnholm/ris-wiki/wiki/factions-italics) from [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii), or whoever holds the eight towns at the time
 
-Eight towns of central and southern Italy rise up and form a new faction, the Italics. It can only happen from turn 120 (241 BC), after the Gracchan reform, once Italy is dotted with colonies. The Italics are at war with Rome from the moment they appear.
+Eight towns of central and southern Italy rise up and form a new faction, the [Italics](/Tarnholm/ris-wiki/wiki/factions-italics). It can only happen from turn 120 (241 BC), after the [Gracchan reform](/Tarnholm/ris-wiki/wiki/reforms-gracchi_reform), once Italy is dotted with colonies. The Italics are at war with Rome from the moment they appear.
 
 _It can happen in any campaign, whoever the player is._
 

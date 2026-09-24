@@ -6,7 +6,7 @@
 
 </div>
 
-**Breaks away:** [Roman Rebels (`roman_rebels_1`)](/Tarnholm/ris-wiki/wiki/factions-non-playable#roman-rebels-roman-rebels-1), [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii), [Roman Rebels (`roman_rebels_2`)](/Tarnholm/ris-wiki/wiki/factions-non-playable#roman-rebels-roman-rebels-2) and [The Roman Senate](/Tarnholm/ris-wiki/wiki/factions-non-playable) from Rome in the first war; in the second, whichever side won the first
+**Breaks away:** [Roman Rebels (`roman_rebels_1`)](/Tarnholm/ris-wiki/wiki/factions-non-playable#roman-rebels-roman-rebels-1), [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii), [Roman Rebels (`roman_rebels_2`)](/Tarnholm/ris-wiki/wiki/factions-non-playable#roman-rebels-roman-rebels-2) and [The Roman Senate](/Tarnholm/ris-wiki/wiki/factions-non-playable) from [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii) in the first war; in the second, whichever side won the first
 
 Two civil wars that can tear the Roman Republic apart, but only when a human plays Rome. In the first, the provinces of five legions break away to the Roman Rebels. In the second, whoever won the first war splits four ways.
 

@@ -6,15 +6,15 @@
 
 </div>
 
-**Breaks away:** [Chrysaorian League](/Tarnholm/ris-wiki/wiki/factions-chrysaoria) from Whoever holds Kaunos, Antiocheia-Alabanda and Stratonikeia (at the start, the Ptolemaic Empire and the Seleucid Empire)
+**Breaks away:** [Chrysaorian League](/Tarnholm/ris-wiki/wiki/factions-chrysaoria) from Whoever holds Kaunos, Antiocheia-Alabanda and Stratonikeia (at the start, the [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) and the [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid))
 
-The Karian cities of Kaunos, Antiocheia-Alabanda and Stratonikeia break away and form the Chrysaorian League. At the start of the campaign Kaunos belongs to the Ptolemaic Empire and the other two to the Seleucid Empire. The revolt can break out early if one of the cities rises on its own, and it happens by itself at turn 102 (245 BC) at the latest.
+The Karian cities of Kaunos, Antiocheia-Alabanda and Stratonikeia break away and form the [Chrysaorian League](/Tarnholm/ris-wiki/wiki/factions-chrysaoria). At the start of the campaign Kaunos belongs to the Ptolemaic Empire and the other two to the Seleucid Empire. The revolt can break out early if one of the cities rises on its own, and it happens by itself at turn 102 (245 BC) at the latest.
 
 _It can happen in any campaign, whether the three cities are held by the AI or by a human player._
 
 ## What sets it off
 
-- One of the three cities rebels on its own through unrest, after Rhodes has held at least two of the three cities at the start of more than 10 turns in total (they need not be in a row).
+- One of the three cities rebels on its own through unrest, after [Rhodes](/Tarnholm/ris-wiki/wiki/factions-rhodes) has held at least two of the three cities at the start of more than 10 turns in total (they need not be in a row).
 - From turn 72 (253 BC), one of the three cities rebels on its own through unrest while at least two of the three are held by someone other than the Ptolemaic Empire, the Seleucid Empire or Rhodes.
 - If none of this has happened by turn 102 (245 BC), the revolt breaks out automatically at the start of that turn.
 

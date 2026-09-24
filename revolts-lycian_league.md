@@ -6,16 +6,16 @@
 
 </div>
 
-**Breaks away:** [Lycian League](/Tarnholm/ris-wiki/wiki/factions-lycia) from The Ptolemaic Empire, or whoever holds the Lycian cities at the time
+**Breaks away:** [Lycian League](/Tarnholm/ris-wiki/wiki/factions-lycia) from The [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic), or whoever holds the Lycian cities at the time
 
-The six Lycian cities of Patara, Xanthos, Tlos, Limyra, Myra and Telmessos break away from whoever holds them, at the start of the campaign the Ptolemaic Empire, and form the Lycian League. It can happen early when one of the cities rebels while Lycia is under Rhodian or foreign rule, and it happens anyway at turn 102 (245 BC).
+The six Lycian cities of Patara, Xanthos, Tlos, Limyra, Myra and Telmessos break away from whoever holds them, at the start of the campaign the Ptolemaic Empire, and form the [Lycian League](/Tarnholm/ris-wiki/wiki/factions-lycia). It can happen early when one of the cities rebels while Lycia is under Rhodian or foreign rule, and it happens anyway at turn 102 (245 BC).
 
 _Every campaign, whoever holds the Lycian cities, human or AI._
 
 ## What sets it off
 
-- If one of the six Lycian cities rebels by itself through unrest, and Rhodes has held 3 or more of the six cities for more than 10 rounds in total (not necessarily in a row), the whole of Lycia revolts.
-- From turn 72 (253 BC), if one of the six Lycian cities rebels by itself through unrest while 4 or more of the six are held by factions other than the Ptolemaic Empire, the Seleucid Empire and Rhodes, the whole of Lycia revolts.
+- If one of the six Lycian cities rebels by itself through unrest, and [Rhodes](/Tarnholm/ris-wiki/wiki/factions-rhodes) has held 3 or more of the six cities for more than 10 rounds in total (not necessarily in a row), the whole of Lycia revolts.
+- From turn 72 (253 BC), if one of the six Lycian cities rebels by itself through unrest while 4 or more of the six are held by factions other than the Ptolemaic Empire, the [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) and Rhodes, the whole of Lycia revolts.
 - If neither of these has happened, the revolt happens at turn 102 (245 BC), no matter who holds the cities.
 
 ## What happens

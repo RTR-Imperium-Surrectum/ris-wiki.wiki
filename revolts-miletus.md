@@ -6,9 +6,9 @@
 
 </div>
 
-**Breaks away:** [Miletus](/Tarnholm/ris-wiki/wiki/factions-miletus) from The Ptolemaic Empire, or whoever holds Miletos at the time
+**Breaks away:** [Miletus](/Tarnholm/ris-wiki/wiki/factions-miletus) from The [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic), or whoever holds Miletos at the time
 
-The city of Miletos breaks away from whoever holds it, at the start of the campaign the Ptolemaic Empire, and becomes the independent faction of Miletus. It can happen early if the city is unhappy, and it always happens by turn 16 (267 BC) at the latest.
+The city of Miletos breaks away from whoever holds it, at the start of the campaign the Ptolemaic Empire, and becomes the independent faction of [Miletus](/Tarnholm/ris-wiki/wiki/factions-miletus). It can happen early if the city is unhappy, and it always happens by turn 16 (267 BC) at the latest.
 
 _Every campaign, whoever holds Miletos, human or AI._
 

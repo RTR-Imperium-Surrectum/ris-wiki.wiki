@@ -6,9 +6,9 @@
 
 </div>
 
-**Breaks away:** [Thessalian League](/Tarnholm/ris-wiki/wiki/factions-thessaly) from The Antigonid Kingdom
+**Breaks away:** [Thessalian League](/Tarnholm/ris-wiki/wiki/factions-thessaly) from The [Antigonid Kingdom](/Tarnholm/ris-wiki/wiki/factions-antigonid)
 
-The four Thessalian cities of Larissa, Pharsalos, Pherai and Trikka can break away from the Antigonid Kingdom and form the Thessalian League. It can only happen when a new Antigonid faction leader takes over, and only while the Antigonid Kingdom holds all four cities. The chance is much higher from turn 76 (252 BC), or once the Antigonid Kingdom has shrunk to 14 settlements or fewer.
+The four Thessalian cities of Larissa, Pharsalos, Pherai and Trikka can break away from the Antigonid Kingdom and form the [Thessalian League](/Tarnholm/ris-wiki/wiki/factions-thessaly). It can only happen when a new Antigonid faction leader takes over, and only while the Antigonid Kingdom holds all four cities. The chance is much higher from turn 76 (252 BC), or once the Antigonid Kingdom has shrunk to 14 settlements or fewer.
 
 _Any campaign in which the Antigonid Kingdom holds Larissa, Pharsalos, Pherai and Trikka, whether it is played by a human or by the AI._
 
@@ -22,7 +22,7 @@ _Any campaign in which the Antigonid Kingdom holds Larissa, Pharsalos, Pherai an
 - At the start of the next turn Larissa, Pharsalos, Pherai and Trikka all rebel against the Antigonid Kingdom.
 - All four cities pass to the Thessalian League, which did not exist until now.
 - Each city gets a strong garrison of Thessalian League troops, 3.5 times normal strength, drawn from Akontistai, Greek Slingers, Greek Archers, Thessalian Peltasts, Greek Hoplites, Thureophoroi, Prodromoi, Perrhaibian Cavalry, Xystophoroi and Thessalian Cavalry.
-- When Larissa revolts, Taras receives 10,000 denarii.
+- When Larissa revolts, [Taras](/Tarnholm/ris-wiki/wiki/factions-taras) receives 10,000 denarii.
 - The revolt happens only once per campaign.
 
 **The settlements that revolt** (4):

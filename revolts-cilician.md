@@ -6,9 +6,9 @@
 
 </div>
 
-**Breaks away:** [Cilician Pirates](/Tarnholm/ris-wiki/wiki/factions-cilicians) from Whoever holds Nagidos and Korakesion (at the start, the Ptolemaic Empire)
+**Breaks away:** [Cilician Pirates](/Tarnholm/ris-wiki/wiki/factions-cilicians) from Whoever holds Nagidos and Korakesion (at the start, the [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic))
 
-The rough coast of Cilicia rises and Nagidos and Korakesion become the Cilician Pirates. Both start the campaign in the hands of the Ptolemaic Empire. The revolt can break out whenever one of the two rebels on its own, and it happens by itself at turn 102 (245 BC) at the latest.
+The rough coast of Cilicia rises and Nagidos and Korakesion become the [Cilician Pirates](/Tarnholm/ris-wiki/wiki/factions-cilicians). Both start the campaign in the hands of the Ptolemaic Empire. The revolt can break out whenever one of the two rebels on its own, and it happens by itself at turn 102 (245 BC) at the latest.
 
 _It can happen in any campaign. If you choose the Cilician Pirates when starting a campaign, the game plays forward until they rise and then hands them to you._
 
@@ -34,7 +34,7 @@ _It can happen in any campaign. If you choose the Cilician Pirates when starting
 
 ## Playing as the rebels
 
-If the revolt breaks out after a city rises on its own, a message offers a human player the chance to take over the Cilician Pirates, provided that player is playing the Seleucid Empire or the Ptolemaic Empire, or owns Nagidos or Korakesion. If you accept, you switch to playing the Cilician Pirates and a government building is added in Nagidos and Korakesion; declining changes nothing. No offer is made when the revolt breaks out automatically at turn 102 (245 BC). The Cilician Pirates can also be chosen at the start of a new campaign: the game plays forward until they rise, and you take over from there.
+If the revolt breaks out after a city rises on its own, a message offers a human player the chance to take over the Cilician Pirates, provided that player is playing the [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) or the Ptolemaic Empire, or owns Nagidos or Korakesion. If you accept, you switch to playing the Cilician Pirates and a government building is added in Nagidos and Korakesion; declining changes nothing. No offer is made when the revolt breaks out automatically at turn 102 (245 BC). The Cilician Pirates can also be chosen at the start of a new campaign: the game plays forward until they rise, and you take over from there.
 
 <details>
 <summary>The in-game message: Cilician Pirates Ravage Trade Routes!</summary>

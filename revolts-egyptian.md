@@ -6,9 +6,9 @@
 
 </div>
 
-**Breaks away:** [Egyptians](/Tarnholm/ris-wiki/wiki/factions-egypt) from the Ptolemaic Empire
+**Breaks away:** [Egyptians](/Tarnholm/ris-wiki/wiki/factions-egypt) from the [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic)
 
-The native Egyptians of Upper Egypt rise against the Ptolemaic Empire and form their own faction, the Egyptians. In a normal campaign it can only happen after the first Ptolemaic reform. If you choose to play the Egyptians, the game plays forward until they rise and then hands them to you.
+The native [Egyptians](/Tarnholm/ris-wiki/wiki/factions-egypt) of Upper Egypt rise against the Ptolemaic Empire and form their own faction, the Egyptians. In a normal campaign it can only happen after the first Ptolemaic reform. If you choose to play the Egyptians, the game plays forward until they rise and then hands them to you.
 
 _It can happen in any campaign once the Ptolemaic Empire has passed its first reform._
 
