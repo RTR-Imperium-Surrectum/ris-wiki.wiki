@@ -16,10 +16,6 @@
 
 </div>
 
-## The campaign brief
-
-> No description.
-
 ## Starting settlements
 
 Royal Scythians begins with **4 settlements** and **11,100** people.

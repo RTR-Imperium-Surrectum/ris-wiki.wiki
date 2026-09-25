@@ -16,10 +16,6 @@
 
 </div>
 
-## The campaign brief
-
-> No description.
-
 ## Starting settlements
 
 Brigantes begins with **4 settlements** and **8,000** people.

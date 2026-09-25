@@ -16,10 +16,6 @@
 
 </div>
 
-## The campaign brief
-
-> No description.
-
 ## Starting settlements
 
 Celtici begins with **2 settlements** and **4,800** people.

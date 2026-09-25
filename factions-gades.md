@@ -16,10 +16,6 @@
 
 </div>
 
-## The campaign brief
-
-> No description.
-
 ## Starting settlements
 
 Gades begins with **1 settlement** and **7,800** people.

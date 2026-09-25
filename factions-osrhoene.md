@@ -2,11 +2,17 @@
 
 [← all factions](/Tarnholm/ris-wiki/wiki/factions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/osrhoene.png" alt="Osrhoene" width="120" height="120" style="vertical-align:middle">
 
-## The campaign brief
+<div class="fmeta">
 
-> No description.
+**[Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/assyrian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Assyrian](/Tarnholm/ris-wiki/wiki/religions-assyrian) · **0** settlements · **0** characters · **15** faction units · **432** regional
+
+</div>
+
+</div>
 
 ## Starting settlements
 

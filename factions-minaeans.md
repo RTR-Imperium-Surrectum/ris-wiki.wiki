@@ -16,10 +16,6 @@
 
 </div>
 
-## The campaign brief
-
-> No description.
-
 ## Starting settlements
 
 Minaeans begins with **5 settlements** and **11,800** people.

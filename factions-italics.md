@@ -2,13 +2,19 @@
 
 [← all factions](/Tarnholm/ris-wiki/wiki/factions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/italics.png" alt="Italics" width="120" height="120" style="vertical-align:middle">
+
+<div class="fmeta">
 
 **This faction does not exist at the start of the campaign.** It only comes to life through [The Italic Revolt](/Tarnholm/ris-wiki/wiki/revolts-italics).
 
-## The campaign brief
+**[Roman](/Tarnholm/ris-wiki/wiki/cultures-roman)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/italic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Italic](/Tarnholm/ris-wiki/wiki/religions-italic) · **0** settlements · **0** characters · **4** faction units · **442** regional
 
-> No description.
+</div>
+
+</div>
 
 ## Starting settlements
 

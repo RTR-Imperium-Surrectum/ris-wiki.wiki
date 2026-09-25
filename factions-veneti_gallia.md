@@ -16,10 +16,6 @@
 
 </div>
 
-## The campaign brief
-
-> No description.
-
 ## Starting settlements
 
 Veneti (Gauls) begins with **1 settlement** and **4,200** people.

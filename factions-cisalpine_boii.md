@@ -16,10 +16,6 @@
 
 </div>
 
-## The campaign brief
-
-> No description.
-
 ## Starting settlements
 
 Cisalpine Boii begins with **2 settlements** and **11,800** people.

@@ -16,10 +16,6 @@
 
 </div>
 
-## The campaign brief
-
-> No description.
-
 ## Starting settlements
 
 Royal Sarmatians begins with **2 settlements** and **6,600** people.

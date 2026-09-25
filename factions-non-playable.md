@@ -49,7 +49,6 @@ _No spawn script in `spawn_scripts/` names it._
 
 `slave` · culture [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/ionian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Ionian](/Tarnholm/ris-wiki/wiki/religions-ionian) · Gladiators and cheap (but weak) peasants
 
-_The mod ships no campaign description for this faction._
 
 Placed on the map by the campaign script, not chosen: `civil_war_revolt.txt`, `slaves.txt` in `spawn_scripts/` names it.
 
@@ -68,7 +67,6 @@ _…and 440 more._
 
 `hellenistic_rebels` · culture [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic) · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/macedonian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Macedonian](/Tarnholm/ris-wiki/wiki/religions-macedonian) · Greek units with some unique cavalry and infantry
 
-> No description.
 
 Placed on the map by the campaign script, not chosen: `hellenistic_rebels_revolt.txt` in `spawn_scripts/` names it.
 

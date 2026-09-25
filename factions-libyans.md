@@ -2,11 +2,17 @@
 
 [← all factions](/Tarnholm/ris-wiki/wiki/factions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/libyans.png" alt="Libyans" width="120" height="120" style="vertical-align:middle">
 
-## The campaign brief
+<div class="fmeta">
 
-> No description.
+**[Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/libyan.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Libyan](/Tarnholm/ris-wiki/wiki/religions-libyan) · **0** settlements · **0** characters · **12** faction units · **435** regional
+
+</div>
+
+</div>
 
 ## Starting settlements
 

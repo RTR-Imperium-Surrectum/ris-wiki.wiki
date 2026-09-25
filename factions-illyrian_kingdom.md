@@ -16,10 +16,6 @@
 
 </div>
 
-## The campaign brief
-
-> No description.
-
 ## Starting settlements
 
 Illyrian Kingdom begins with **5 settlements** and **16,800** people.

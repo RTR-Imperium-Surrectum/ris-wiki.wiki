@@ -2,7 +2,17 @@
 
 [← all factions](/Tarnholm/ris-wiki/wiki/factions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/greeks.png" alt="Greek City States" width="120" height="120" style="vertical-align:middle">
+
+<div class="fmeta">
+
+**[Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/ionian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Ionian](/Tarnholm/ris-wiki/wiki/religions-ionian) · **0** settlements · **0** characters · **3** faction units · **442** regional
+
+</div>
+
+</div>
 
 ## The campaign brief
 

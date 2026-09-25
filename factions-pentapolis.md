@@ -16,10 +16,6 @@
 
 </div>
 
-## The campaign brief
-
-> No description.
-
 ## Starting settlements
 
 Pontic Pentapolis begins with **5 settlements** and **17,300** people.

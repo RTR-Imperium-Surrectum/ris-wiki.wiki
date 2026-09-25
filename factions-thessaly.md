@@ -2,13 +2,19 @@
 
 [← all factions](/Tarnholm/ris-wiki/wiki/factions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/thessaly.png" alt="Thessalian League" width="120" height="120" style="vertical-align:middle">
+
+<div class="fmeta">
 
 **This faction does not exist at the start of the campaign.** It only comes to life through [The Thessalian Revolt](/Tarnholm/ris-wiki/wiki/revolts-thessaly).
 
-## The campaign brief
+**[Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/aeolian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Aeolian](/Tarnholm/ris-wiki/wiki/religions-aeolian) · **0** settlements · **0** characters · **16** faction units · **432** regional
 
-> No description.
+</div>
+
+</div>
 
 ## Starting settlements
 

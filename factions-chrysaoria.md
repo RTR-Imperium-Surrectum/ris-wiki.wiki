@@ -2,13 +2,19 @@
 
 [← all factions](/Tarnholm/ris-wiki/wiki/factions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/chrysaoria.png" alt="Chrysaorian League" width="120" height="120" style="vertical-align:middle">
+
+<div class="fmeta">
 
 **This faction does not exist at the start of the campaign.** It only comes to life through [The Chrysaorian Revolt](/Tarnholm/ris-wiki/wiki/revolts-chrysaorian).
 
-## The campaign brief
+**[Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/carian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Carian](/Tarnholm/ris-wiki/wiki/religions-carian) · **0** settlements · **0** characters · **17** faction units · **430** regional
 
-> No description.
+</div>
+
+</div>
 
 ## Starting settlements
 

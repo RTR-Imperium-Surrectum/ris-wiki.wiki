@@ -16,10 +16,6 @@
 
 </div>
 
-## The campaign brief
-
-> No description.
-
 ## Starting settlements
 
 Volcae (Gaul) begins with **2 settlements** and **10,200** people.
