@@ -6,49 +6,49 @@ Hello! We have another DD ready for you today, focusing on another maritime fact
 
 **AKONTISTAI**
 
-https://cdn.discordapp.com/attachments/1058071431323324558/1058074153514717255/image.png
+![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1058074153514717255-image.webp)
 
 **SLINGERS**
 
-https://cdn.discordapp.com/attachments/1058071431323324558/1058074428895924264/image.png
+![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1058074428895924264-image.webp)
 
 **ARCHERS**
 
-https://cdn.discordapp.com/attachments/1058071431323324558/1058074581358878781/image.png
+![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1058074581358878781-image.webp)
 
 **GREEK PELTASTS**
 
-https://cdn.discordapp.com/attachments/1058071431323324558/1058075048709214278/image.png
+![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1058075048709214278-image.webp)
 
 **RHODIAN SLINGERS**
 
-https://cdn.discordapp.com/attachments/1058071431323324558/1058076366395944960/image.png
+![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1058076366395944960-image.webp)
 
 **RHODIAN HOPLITES**
 
-https://cdn.discordapp.com/attachments/1058071431323324558/1058076474202132540/image.png
+![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1058076474202132540-image.webp)
 
 **THUREOPHOROI**
 
-https://cdn.discordapp.com/attachments/1058071431323324558/1058076666959769611/image.png
+![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1058076666959769611-image.webp)
 
 **RHODIAN EPIBATAI (MARINES)**
 
-https://cdn.discordapp.com/attachments/1058071431323324558/1058077397838204938/image.png
+![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1058077397838204938-image.webp)
 
 **PRODROMOI**
 
-https://cdn.discordapp.com/attachments/1058071431323324558/1058077731092435054/image.png
+![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1058077731092435054-image.webp)
 
 **ASPIDOPHOROI (REFORM**
 
-https://cdn.discordapp.com/attachments/1058071431323324558/1058078083300728902/image.png
+![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1058078083300728902-image.webp)
 
 **ACTION SHOTS**
 
-https://cdn.discordapp.com/attachments/1058071431323324558/1058080378356781136/image.png
+![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1058080378356781136-image.webp)
 
-https://cdn.discordapp.com/attachments/1058071431323324558/1058080378751041656/image.png
+![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1058080378751041656-image.webp)
 
 Rhodes will certainly be a difficult faction to play as, starting on such a small island and also having hardly any cavalry. Good strategy and some strokes of good luck will be needed for victory!
 We hope you enjoyed this latest DD, as we continue to work on the Greek world!

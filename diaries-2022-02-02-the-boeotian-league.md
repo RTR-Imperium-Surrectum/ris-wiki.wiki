@@ -2,7 +2,7 @@
 
 _2022-02-02 · ahowl11_
 
-https://cdn.discordapp.com/attachments/894286297802362931/937449942031671316/RTRIS_small_separator_small_wide.png
+![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/937449942031671316-rtris-small-separator-small-wide.webp)
 
 "The Boiotians were reputed to be inferior to none of the Greek nations in the number of their men and in military valour" – Diodoros of Agyrion
 
@@ -26,23 +26,15 @@ Hello everyone! We are doing DD's by committee due to illness and RL making many
 
 In todays Dev Diary, we will preview the Boiotian League. The history of the Boiotian League in our time is not as famous as that in the classical period, but they remained an independent power and a respectable military force no one in Greece could ignore. Enjoy!
 
-https://cdn.discordapp.com/attachments/938529081417408552/938532466032009256/boeotia.png
-
-https://cdn.discordapp.com/attachments/938529081417408552/938539561078890506/standard_boeotia.tga.png
-
 The Boiotians might be the toughest, if not one of the toughest factions to play as in RIS. The odds are stacked against you:
 1. You have a weak army
 2. You are vulnerable from all sides
 3. You start with only one region
 
-https://cdn.discordapp.com/attachments/938529081417408552/938534266416021534/unknown.png
-
-https://cdn.discordapp.com/attachments/938529081417408552/938537509334425600/unknown.png
-
 You have a very uneasy alliance with Athens, though allied formally, you hate each other. The Antigonids to the north have major interest in the lands to your south and you are an obstacle that they'd like to move out of the way. To the west, the ever treacherous and scheming Aitolians lurk, waiting to incorporate your league into theirs. If you can survive all of this, many other great powers are in the vicinity, and Rome can always land it's legions on the shores of Greece. It will take courage, strategic skill and just the right amount of insanity to gain victory as the Boiotian League. Will you accept the challenge?
 
 That's it for todays DD! Hope you all enjoyed and learned a bit about the Boiotian League. Until next time!
 
-https://cdn.discordapp.com/attachments/894286297802362931/937449942031671316/RTRIS_small_separator_small_wide.png
+![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/937449942031671316-rtris-small-separator-small-wide.webp)
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

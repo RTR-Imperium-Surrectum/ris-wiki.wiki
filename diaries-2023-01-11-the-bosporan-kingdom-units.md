@@ -7,47 +7,47 @@ The Bosporan Kingdom!
 
 **AKONTISTAI**
 
-https://cdn.discordapp.com/attachments/1062740890126397490/1062740955423318116/image.png
+![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1062740955423318116-image.webp)
 
 **ARCHERS**
 
-https://cdn.discordapp.com/attachments/1062740890126397490/1062741076865200228/image.png
+![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1062741076865200228-image.webp)
 
 **GREEK PELTASTS**
 
-https://cdn.discordapp.com/attachments/1062740890126397490/1062741352212860968/image.png
+![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1062741352212860968-image.webp)
 
 **BOSPORAN HOPLITES**
 
-https://cdn.discordapp.com/attachments/1062740890126397490/1062741863423017091/image.png
+![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1062741863423017091-image.webp)
 
 **BOSPORAN MACHAIRAPHOROI**
 
-https://cdn.discordapp.com/attachments/1062740890126397490/1062742249429020682/image.png
+![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1062742249429020682-image.webp)
 
-https://cdn.discordapp.com/attachments/1062740890126397490/1062742884245323906/image.png
+![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1062742884245323906-image.webp)
 
 **THUREOPHOROI CAVALRY**
 
-https://cdn.discordapp.com/attachments/1062740890126397490/1062743265012625458/image.png
+![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1062743265012625458-image.webp)
 
 **THRACIAN PELTASTS**
 
-https://cdn.discordapp.com/attachments/1062740890126397490/1062745763127505026/image.png
+![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1062745763127505026-image.webp)
 
-https://cdn.discordapp.com/attachments/1062740890126397490/1062745763504996392/image.png
+![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1062745763504996392-image.webp)
 
-https://cdn.discordapp.com/attachments/1062740890126397490/1062745763848933417/image.png
+![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1062745763848933417-image.webp)
 
-https://cdn.discordapp.com/attachments/1062740890126397490/1062745764234801232/image.png
+![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1062745764234801232-image.webp)
 
-https://cdn.discordapp.com/attachments/1062740890126397490/1062749463787098122/image.png
+![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1062749463787098122-image.webp)
 
 **ACTION SHOTS**
 
-https://cdn.discordapp.com/attachments/1062740890126397490/1062749464181346405/image.png
+![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1062749464181346405-image.webp)
 
-https://cdn.discordapp.com/attachments/1062740890126397490/1062749464516894822/image.png
+![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1062749464516894822-image.webp)
 
 So, the Bosporan Roster is actually more diverse than what we have presented today. Today showcased the Greek side of their roster, as well as the Thracians that they frequently hired and recruited. They have a whole other Scythian and Sarmatian side to their roster. However, we have zero assets for those cultures made, and won't have them made until we get to those factions and cultures.
 To understand the Bosporan Roster better, please take a look at this book!

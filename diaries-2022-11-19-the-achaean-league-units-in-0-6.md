@@ -2,7 +2,7 @@
 
 _2022-11-19 · ahowl11_
 
-https://cdn.discordapp.com/attachments/894286297802362931/1025443667672047726/unknown.png
+![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1025443667672047726-unknown.webp)
 
 Hello! We have been taking some much needed R&R since 050 released, but that hasn't kept us working on RIS 060! We are in beta mode now and we have some stuff to show off in the coming weeks and months. For those interested in when we will be releasing it will be around late January, as most of us will be very busy with family during the holiday season.
 
@@ -12,76 +12,76 @@ This faction has a rich history in our mod timeframe, and they have a very well 
 
 **AKONTISTAI**
 
-https://cdn.discordapp.com/attachments/1042857254174601336/1042857337834180708/image.png
+![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1042857337834180708-image.webp)
 
 **SLINGERS**
 
-https://cdn.discordapp.com/attachments/1042857254174601336/1042857550699298846/image.png
+![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1042857550699298846-image.webp)
 
 **ARCHERS**
 
-https://cdn.discordapp.com/attachments/1042857254174601336/1042857734523072614/image.png
+![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1042857734523072614-image.webp)
 
 **NEO-CRETAN EPHEBES**
 
-https://cdn.discordapp.com/attachments/1042857254174601336/1042857960226951249/image.png
+![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1042857960226951249-image.webp)
 
 **ACHAEAN PELTASTS**
 
-https://cdn.discordapp.com/attachments/1042857254174601336/1042858264066539520/image.png
+![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1042858264066539520-image.webp)
 
 **FOREIGN THUREOPHOROI**
 
-https://cdn.discordapp.com/attachments/1042857254174601336/1042858572075241552/image.png
+![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1042858572075241552-image.webp)
 
 **ACHAEAN HOPLITES**
 
-https://cdn.discordapp.com/attachments/1042857254174601336/1042859391524802593/image.png
+![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1042859391524802593-image.webp)
 
 **PRODROMOI**
 
-https://cdn.discordapp.com/attachments/1042857254174601336/1042859728209977344/image.png
+![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1042859728209977344-image.webp)
 
 **ACHAEAN XYSTOPHOROI**
 
-https://cdn.discordapp.com/attachments/1042857254174601336/1042860461818904696/image.png
+![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1042860461818904696-image.webp)
 
 **ACHAEAN EPILEKTOI**
 
-https://cdn.discordapp.com/attachments/1042857254174601336/1042865662126731364/image.png
+![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1042865662126731364-image.webp)
 
 Now, the Achaean Reform units!
 
 **ACHAEAN THUREOPHOROI**
 
-https://cdn.discordapp.com/attachments/1042857254174601336/1042861237194731550/image.png
+![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1042861237194731550-image.webp)
 
 **ACHAEAN THORAKITAI**
 
-https://cdn.discordapp.com/attachments/1042857254174601336/1042862312081588355/image.png
+![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1042862312081588355-image.webp)
 
 **ACHAEAN PELTOPHOROI**
 
-https://cdn.discordapp.com/attachments/1042857254174601336/1042862630173409350/image.png
+![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1042862630173409350-image.webp)
 
 **MEGALOPOLITAN CHALKASPIDES**
 
-https://cdn.discordapp.com/attachments/1042857254174601336/1042862900089454652/image.png
+![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1042862900089454652-image.webp)
 
 **ACHAEAN EPILEKTOI PHALANGITES**
 
-https://cdn.discordapp.com/attachments/1042857254174601336/1042863455008456704/image.png
+![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1042863455008456704-image.webp)
 
 **ACHAEAN XYSTOPHOROI (LATE)**
 
-https://cdn.discordapp.com/attachments/1042857254174601336/1042863798173827172/image.png
+![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1042863798173827172-image.webp)
 
 **ACHAEAN ASPIDOPHOROI**
 
-https://cdn.discordapp.com/attachments/1042857254174601336/1042874229080731698/image.png
+![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1042874229080731698-image.webp)
 
 That does it for the Achaean League unit preview! Our beta will be out sometime soon, and we are about two months away from another release. We will have another DD out in the next few days, previewing another unit overhaul!
 
-https://cdn.discordapp.com/attachments/894286297802362931/1025443667672047726/unknown.png
+![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1025443667672047726-unknown.webp)
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

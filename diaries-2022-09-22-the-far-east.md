@@ -71,7 +71,7 @@ I know our artists really enjoyed working on these helmets:
 
 Here is also a stelle from Kampyr Tepe, which was a base for our Thorakitai unit model:
 
-https://images-ext-2.discordapp.net/external/ETqrooUEcnHRBzzNN8AvutR3NPFvJ3q6_7U2puIiMcU/https/pbs.twimg.com/media/DkFstIOW4AAn1jn.jpg
+![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/ext-https-pbs-twimg-com-media-dkfstiow4aan1jn-jpg.webp)
 
 Ah, but here we come to the important bit – the phalanx.
 As we all know, Bactria was a region in which Alexander and the Seleucids settled many Greek colonists or *katoikoi*. 

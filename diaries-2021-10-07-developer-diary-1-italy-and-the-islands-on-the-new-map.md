@@ -8,7 +8,6 @@ Hello! I'm Apple and I'm going to be the one delivering the first DD to you all 
 In the coming weeks we are going to show you the many changes we are introducing in RIS 0.2.0, so sit back relax of course give us your comments.
 But for now, let's start with showing you all some of our map changes.
 
-
 The Map
 
 One of the largest changes for 0.2.0 is the introduction of a much larger, more detailed map based upon the great Mundus Magnus map.

@@ -2,7 +2,7 @@
 
 _2022-11-21 · moscaflaca_
 
-https://cdn.discordapp.com/attachments/894286297802362931/1025443667672047726/unknown.png
+![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1025443667672047726-unknown.webp)
 
 Today we have released our first official beta for 0.6 and encourage anyone interested to join through a channel . 
 

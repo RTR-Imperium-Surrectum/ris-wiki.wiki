@@ -54,8 +54,6 @@ The Theater of Elis:
 
 ![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1141826375356006410-d1a632df-2322-4872-8d1a-67414569714d-2.webp)
 
-https://media.discordapp.net/attachments/894286297802362931/1141826106161365072/elis.png?width=540&height=540
-
 ![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1141826446424289362-image.webp)
 
 Elean Ephebes:
