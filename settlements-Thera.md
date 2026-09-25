@@ -1,6 +1,6 @@
 # Thera
 
-[← all settlements](/Tarnholm/ris-wiki/wiki/settlements) · [all regions](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
 The settlement of the region of **[Kalliste](/Tarnholm/ris-wiki/wiki/regions-Kalliste)**, held at the campaign start by [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)).
 

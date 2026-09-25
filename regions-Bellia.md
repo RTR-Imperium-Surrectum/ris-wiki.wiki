@@ -1,6 +1,6 @@
 # Bellia
 
-[← all regions](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
 **Its settlement is [Segeda](/Tarnholm/ris-wiki/wiki/settlements-Segeda)**, held at the campaign start by [Belli](/Tarnholm/ris-wiki/wiki/factions-belli) ([Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian)) — **their capital**. That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.

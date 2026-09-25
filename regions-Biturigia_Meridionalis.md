@@ -1,6 +1,6 @@
 # Biturigia Meridionalis
 
-[← all regions](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
 **Its settlement is [Argentomagus](/Tarnholm/ris-wiki/wiki/settlements-Argentomagus)**, held at the campaign start by [Bituriges](/Tarnholm/ris-wiki/wiki/factions-bituriges) ([Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.

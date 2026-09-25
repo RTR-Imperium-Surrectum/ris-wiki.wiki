@@ -1,6 +1,6 @@
 # Ouspe
 
-[← all settlements](/Tarnholm/ris-wiki/wiki/settlements) · [all regions](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
 The settlement of the region of **[Pandaia](/Tarnholm/ris-wiki/wiki/regions-Pandaia)**, held at the campaign start by [Siraces](/Tarnholm/ris-wiki/wiki/factions-siraces) ([Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian)).
 

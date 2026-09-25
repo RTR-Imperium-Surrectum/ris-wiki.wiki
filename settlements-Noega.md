@@ -1,6 +1,6 @@
 # Noega
 
-[← all settlements](/Tarnholm/ris-wiki/wiki/settlements) · [all regions](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
 The settlement of the region of **[Asturia Septentrionalis](/Tarnholm/ris-wiki/wiki/regions-Asturia_Septentrionalis)**, held at the campaign start by [Astures](/Tarnholm/ris-wiki/wiki/factions-astures) ([Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian)).
 

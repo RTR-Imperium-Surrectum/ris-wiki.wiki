@@ -1,6 +1,6 @@
 # Ardiaia
 
-[← all regions](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
 **Its settlement is [Rhizon](/Tarnholm/ris-wiki/wiki/settlements-Rhizon)**, held at the campaign start by [Ardiaei](/Tarnholm/ris-wiki/wiki/factions-ardiaei) ([Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian)) — **their capital**. That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.

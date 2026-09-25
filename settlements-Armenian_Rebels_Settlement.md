@@ -1,6 +1,6 @@
 # Armenian Rebels Settlement
 
-[← all settlements](/Tarnholm/ris-wiki/wiki/settlements) · [all regions](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
 The settlement of the region of **[Armenian Rebels Region](/Tarnholm/ris-wiki/wiki/regions-Armenian_Rebels_Region)**, held at the campaign start by [Dummies](/Tarnholm/ris-wiki/wiki/factions-non-playable) ([Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)) — **their capital**.
 

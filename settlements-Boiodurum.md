@@ -1,6 +1,6 @@
 # Boiodurum
 
-[← all settlements](/Tarnholm/ris-wiki/wiki/settlements) · [all regions](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
 The settlement of the region of **[Boihaemum Meridionale](/Tarnholm/ris-wiki/wiki/regions-Boihaemum_Meridionale)**, held at the campaign start by [Boii](/Tarnholm/ris-wiki/wiki/factions-boii) ([Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)).
 

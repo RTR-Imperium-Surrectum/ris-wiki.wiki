@@ -1,6 +1,6 @@
 # Cimbrium
 
-[← all settlements](/Tarnholm/ris-wiki/wiki/settlements) · [all regions](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
 The settlement of the region of **[Cimbria](/Tarnholm/ris-wiki/wiki/regions-Cimbria)**, held at the campaign start by [Cimbri](/Tarnholm/ris-wiki/wiki/factions-cimbri) ([Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic)) — **their capital**.
 

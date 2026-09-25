@@ -1,6 +1,6 @@
 # Oiniadai
 
-[← all settlements](/Tarnholm/ris-wiki/wiki/settlements) · [all regions](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
 The settlement of the region of **[Acheloos](/Tarnholm/ris-wiki/wiki/regions-Acheloos)**, held at the campaign start by [Acarnanian League](/Tarnholm/ris-wiki/wiki/factions-acarnania) ([Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)).
 

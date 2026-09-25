@@ -1,6 +1,6 @@
 # Labai
 
-[← all settlements](/Tarnholm/ris-wiki/wiki/settlements) · [all regions](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
 The settlement of the region of **[Chattenia](/Tarnholm/ris-wiki/wiki/regions-Chattenia)**, held at the campaign start by [Gerrha](/Tarnholm/ris-wiki/wiki/factions-gerrha) ([Arab](/Tarnholm/ris-wiki/wiki/cultures-arab)).
 

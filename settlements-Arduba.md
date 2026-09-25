@@ -1,6 +1,6 @@
 # Arduba
 
-[← all settlements](/Tarnholm/ris-wiki/wiki/settlements) · [all regions](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
 The settlement of the region of **[Daesitiatia](/Tarnholm/ris-wiki/wiki/regions-Daesitiatia)**, held at the campaign start by [Daesitiates](/Tarnholm/ris-wiki/wiki/factions-daesitiates) ([Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian)) — **their capital**.
 

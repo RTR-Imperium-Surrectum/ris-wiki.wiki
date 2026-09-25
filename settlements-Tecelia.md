@@ -1,6 +1,6 @@
 # Tecelia
 
-[← all settlements](/Tarnholm/ris-wiki/wiki/settlements) · [all regions](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
 The settlement of the region of **[Chaucia Minor](/Tarnholm/ris-wiki/wiki/regions-Chaucia_Minor)**, held at the campaign start by [Chauci](/Tarnholm/ris-wiki/wiki/factions-chauci) ([Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic)).
 

@@ -1,6 +1,6 @@
 # Prasiai
 
-[← all settlements](/Tarnholm/ris-wiki/wiki/settlements) · [all regions](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
 The settlement of the region of **[Brasiai](/Tarnholm/ris-wiki/wiki/regions-Brasiai)**, held at the campaign start by [Argos](/Tarnholm/ris-wiki/wiki/factions-argos) ([Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)).
 

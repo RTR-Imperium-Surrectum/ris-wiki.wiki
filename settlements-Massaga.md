@@ -1,6 +1,6 @@
 # Massaga
 
-[← all settlements](/Tarnholm/ris-wiki/wiki/settlements) · [all regions](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
 The settlement of the region of **[Hesperos Assakenia](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Assakenia)**, held at the campaign start by [Indians](/Tarnholm/ris-wiki/wiki/factions-indians) ([Indian](/Tarnholm/ris-wiki/wiki/cultures-indian)).
 

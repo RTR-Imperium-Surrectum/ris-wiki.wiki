@@ -1,6 +1,6 @@
 # Skython Taphai
 
-[← all settlements](/Tarnholm/ris-wiki/wiki/settlements) · [all regions](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
 The settlement of the region of **[Nomadike Skythia](/Tarnholm/ris-wiki/wiki/regions-Nomadike_Skythia)**, held at the campaign start by [Royal Scythians](/Tarnholm/ris-wiki/wiki/factions-royal_scythians) ([Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian)).
 

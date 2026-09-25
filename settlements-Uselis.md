@@ -1,6 +1,6 @@
 # Uselis
 
-[← all settlements](/Tarnholm/ris-wiki/wiki/settlements) · [all regions](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
 The settlement of the region of **[Iliensia](/Tarnholm/ris-wiki/wiki/regions-Iliensia)**, held at the campaign start by [Sardinians](/Tarnholm/ris-wiki/wiki/factions-sardinians) ([Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian)).
 

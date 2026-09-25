@@ -1,6 +1,6 @@
 # Garamantia Orientalis
 
-[← all regions](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
 **Its settlement is [Sabae](/Tarnholm/ris-wiki/wiki/settlements-Sabae)**, held at the campaign start by [Garamantes](/Tarnholm/ris-wiki/wiki/factions-garamantes) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.

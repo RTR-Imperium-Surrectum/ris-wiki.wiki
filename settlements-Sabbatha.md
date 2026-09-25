@@ -1,6 +1,6 @@
 # Sabbatha
 
-[← all settlements](/Tarnholm/ris-wiki/wiki/settlements) · [all regions](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
 The settlement of the region of **[Lhabwat](/Tarnholm/ris-wiki/wiki/regions-Lhabwat)**, held at the campaign start by [Hadhramaut](/Tarnholm/ris-wiki/wiki/factions-hadhramaut) ([Arab](/Tarnholm/ris-wiki/wiki/cultures-arab)) — **their capital**.
 

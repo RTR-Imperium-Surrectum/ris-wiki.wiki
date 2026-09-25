@@ -2,8 +2,7 @@
 
 - [Wiki index](/Tarnholm/ris-wiki/wiki/Home)
 - [All factions](/Tarnholm/ris-wiki/wiki/factions)
-- [All regions](/Tarnholm/ris-wiki/wiki/regions)
-- [All settlements](/Tarnholm/ris-wiki/wiki/settlements)
+- [All regions and settlements](/Tarnholm/ris-wiki/wiki/regions)
 - [All units](/Tarnholm/ris-wiki/wiki/units)
 - [All buildings](/Tarnholm/ris-wiki/wiki/buildings)
 - [Trade goods](/Tarnholm/ris-wiki/wiki/trade-goods)

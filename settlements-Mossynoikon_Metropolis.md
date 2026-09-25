@@ -1,6 +1,6 @@
 # Mossynoikon Metropolis
 
-[← all settlements](/Tarnholm/ris-wiki/wiki/settlements) · [all regions](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
 The settlement of the region of **[Mossynoikia](/Tarnholm/ris-wiki/wiki/regions-Mossynoikia)**, held at the campaign start by [Mossynoeci](/Tarnholm/ris-wiki/wiki/factions-mossynoeci) ([Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern)) — **their capital**.
 

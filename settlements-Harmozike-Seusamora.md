@@ -1,6 +1,6 @@
 # Harmozike-Seusamora
 
-[← all settlements](/Tarnholm/ris-wiki/wiki/settlements) · [all regions](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
 The settlement of the region of **[Iberia](/Tarnholm/ris-wiki/wiki/regions-Iberia)**, held at the campaign start by [Iberians](/Tarnholm/ris-wiki/wiki/factions-iberians) ([Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern)) — **their capital**.
 

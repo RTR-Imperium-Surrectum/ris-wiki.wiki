@@ -1,6 +1,6 @@
 # Dardanon Teichos
 
-[← all settlements](/Tarnholm/ris-wiki/wiki/settlements) · [all regions](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
 The settlement of the region of **[Anatolike Dardania](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Dardania)**, held at the campaign start by [Dardania](/Tarnholm/ris-wiki/wiki/factions-dardania) ([Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian)).
 

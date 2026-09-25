@@ -1,6 +1,6 @@
 # Aptera
 
-[← all settlements](/Tarnholm/ris-wiki/wiki/settlements) · [all regions](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
 The settlement of the region of **[Apteraia](/Tarnholm/ris-wiki/wiki/regions-Apteraia)**, held at the campaign start by [Knossos](/Tarnholm/ris-wiki/wiki/factions-knossos) ([Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)).
 

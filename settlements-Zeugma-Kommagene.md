@@ -1,6 +1,6 @@
 # Zeugma-Kommagene
 
-[← all settlements](/Tarnholm/ris-wiki/wiki/settlements) · [all regions](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
 The settlement of the region of **[Kato Kommagene](/Tarnholm/ris-wiki/wiki/regions-Kato_Kommagene)**, held at the campaign start by [Sophene](/Tarnholm/ris-wiki/wiki/factions-sophene) ([Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern)).
 

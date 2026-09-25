@@ -1,6 +1,6 @@
 # The Road to Methora
 
-[← all settlements](/Tarnholm/ris-wiki/wiki/settlements) · [all regions](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
 The settlement of the region of **[The Road to Methora](/Tarnholm/ris-wiki/wiki/regions-The_Road_to_Methora)**, held at the campaign start by [Maurya Empire](/Tarnholm/ris-wiki/wiki/factions-mauryan) ([Indian](/Tarnholm/ris-wiki/wiki/cultures-indian)).
 

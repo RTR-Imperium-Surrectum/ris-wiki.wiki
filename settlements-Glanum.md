@@ -1,6 +1,6 @@
 # Glanum
 
-[← all settlements](/Tarnholm/ris-wiki/wiki/settlements) · [all regions](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
 The settlement of the region of **[Salluvia](/Tarnholm/ris-wiki/wiki/regions-Salluvia)**, held at the campaign start by [Salluvii](/Tarnholm/ris-wiki/wiki/factions-salluvii) ([Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)) — **their capital**.
 

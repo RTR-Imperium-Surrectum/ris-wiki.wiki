@@ -1,6 +1,6 @@
 # Shigan
 
-[← all regions](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
 **Its settlement is [Siga](/Tarnholm/ris-wiki/wiki/settlements-Siga)**, held at the campaign start by [Masaesyli](/Tarnholm/ris-wiki/wiki/factions-masaesyli) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)) — **their capital**. That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.

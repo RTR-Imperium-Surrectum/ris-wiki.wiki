@@ -1,6 +1,6 @@
 # Pautalia
 
-[← all settlements](/Tarnholm/ris-wiki/wiki/settlements) · [all regions](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
 The settlement of the region of **[Denthelentike](/Tarnholm/ris-wiki/wiki/regions-Denthelentike)**, held at the campaign start by [Dentheletae](/Tarnholm/ris-wiki/wiki/factions-dentheletae) ([Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian)) — **their capital**.
 

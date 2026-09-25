@@ -1,6 +1,6 @@
 # Kydonia
 
-[← all settlements](/Tarnholm/ris-wiki/wiki/settlements) · [all regions](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
 The settlement of the region of **[Kydoniatis](/Tarnholm/ris-wiki/wiki/regions-Kydoniatis)**, held at the campaign start by [Kydonia](/Tarnholm/ris-wiki/wiki/factions-kydonia) ([Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)) — **their capital**.
 

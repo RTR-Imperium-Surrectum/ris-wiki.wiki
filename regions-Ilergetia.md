@@ -1,6 +1,6 @@
 # Ilergetia
 
-[← all regions](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
 **Its settlement is [Ilerda](/Tarnholm/ris-wiki/wiki/settlements-Ilerda)**, held at the campaign start by [Ilergetes](/Tarnholm/ris-wiki/wiki/factions-ilergetes) ([Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.

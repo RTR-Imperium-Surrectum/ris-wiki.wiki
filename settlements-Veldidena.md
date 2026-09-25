@@ -1,6 +1,6 @@
 # Veldidena
 
-[← all settlements](/Tarnholm/ris-wiki/wiki/settlements) · [all regions](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
 The settlement of the region of **[Breunia](/Tarnholm/ris-wiki/wiki/regions-Breunia)**, held at the campaign start by [Breuni](/Tarnholm/ris-wiki/wiki/factions-breuni) ([Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)) — **their capital**.
 

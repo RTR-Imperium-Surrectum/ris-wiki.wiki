@@ -1,6 +1,6 @@
 # Venedium
 
-[← all settlements](/Tarnholm/ris-wiki/wiki/settlements) · [all regions](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
 The settlement of the region of **[Venedia](/Tarnholm/ris-wiki/wiki/regions-Venedia)**, held at the campaign start by [Venedae](/Tarnholm/ris-wiki/wiki/factions-venedae) ([Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic)) — **their capital**.
 

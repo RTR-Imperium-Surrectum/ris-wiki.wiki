@@ -1,6 +1,6 @@
 # Bizye
 
-[← all settlements](/Tarnholm/ris-wiki/wiki/settlements) · [all regions](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
 The settlement of the region of **[Astia](/Tarnholm/ris-wiki/wiki/regions-Astia)**, held at the campaign start by [Asti](/Tarnholm/ris-wiki/wiki/factions-asti) ([Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian)) — **their capital**.
 

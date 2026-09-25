@@ -1,6 +1,6 @@
 # Salassium
 
-[← all settlements](/Tarnholm/ris-wiki/wiki/settlements) · [all regions](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
 The settlement of the region of **[Salassia](/Tarnholm/ris-wiki/wiki/regions-Salassia)**, held at the campaign start by [Salassi](/Tarnholm/ris-wiki/wiki/factions-salassi) ([Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)) — **their capital**.
 

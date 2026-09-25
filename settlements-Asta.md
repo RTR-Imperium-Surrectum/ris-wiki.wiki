@@ -1,6 +1,6 @@
 # Asta
 
-[← all settlements](/Tarnholm/ris-wiki/wiki/settlements) · [all regions](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
 The settlement of the region of **[Hasta](/Tarnholm/ris-wiki/wiki/regions-Hasta)**, held at the campaign start by [Asta](/Tarnholm/ris-wiki/wiki/factions-asta) ([Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian)) — **their capital**.
 

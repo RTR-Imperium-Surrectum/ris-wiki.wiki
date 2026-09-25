@@ -1,6 +1,6 @@
 # Oppidum Trinobantium
 
-[← all settlements](/Tarnholm/ris-wiki/wiki/settlements) · [all regions](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
 The settlement of the region of **[Trinobantia Orientalis](/Tarnholm/ris-wiki/wiki/regions-Trinobantia_Orientalis)**, held at the campaign start by [Trinovantes](/Tarnholm/ris-wiki/wiki/factions-trinovantes) ([Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic)).
 

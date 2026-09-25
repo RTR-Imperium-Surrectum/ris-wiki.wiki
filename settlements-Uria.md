@@ -1,6 +1,6 @@
 # Uria
 
-[← all settlements](/Tarnholm/ris-wiki/wiki/settlements) · [all regions](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
 The settlement of the region of **[Salentinia](/Tarnholm/ris-wiki/wiki/regions-Salentinia)**, held at the campaign start by [Messapians](/Tarnholm/ris-wiki/wiki/factions-messapians) ([Roman](/Tarnholm/ris-wiki/wiki/cultures-roman)).
 

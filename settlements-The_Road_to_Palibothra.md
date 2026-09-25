@@ -1,6 +1,6 @@
 # The Road to Palibothra
 
-[← all settlements](/Tarnholm/ris-wiki/wiki/settlements) · [all regions](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
 The settlement of the region of **[The Road to Palibothra](/Tarnholm/ris-wiki/wiki/regions-The_Road_to_Palibothra)**, held at the campaign start by [Maurya Empire](/Tarnholm/ris-wiki/wiki/factions-mauryan) ([Indian](/Tarnholm/ris-wiki/wiki/cultures-indian)) — **their capital**.
 

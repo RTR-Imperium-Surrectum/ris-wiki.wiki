@@ -1,6 +1,6 @@
 # Istrie
 
-[← all settlements](/Tarnholm/ris-wiki/wiki/settlements) · [all regions](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
 The settlement of the region of **[Halmyris](/Tarnholm/ris-wiki/wiki/regions-Halmyris)**, held at the campaign start by [Histria](/Tarnholm/ris-wiki/wiki/factions-histria) ([Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)) — **their capital**.
 

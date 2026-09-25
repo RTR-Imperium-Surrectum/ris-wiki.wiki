@@ -1,6 +1,6 @@
 # Carpetania Meridionalis
 
-[← all regions](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
 **Its settlement is [Consabura](/Tarnholm/ris-wiki/wiki/settlements-Consabura)**, held at the campaign start by [Carpetani](/Tarnholm/ris-wiki/wiki/factions-carpetani) ([Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.

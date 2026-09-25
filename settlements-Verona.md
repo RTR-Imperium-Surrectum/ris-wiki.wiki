@@ -1,6 +1,6 @@
 # Verona
 
-[← all settlements](/Tarnholm/ris-wiki/wiki/settlements) · [all regions](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
 The settlement of the region of **[Athesia](/Tarnholm/ris-wiki/wiki/regions-Athesia)**, held at the campaign start by [Cenomani](/Tarnholm/ris-wiki/wiki/factions-cenomani) ([Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)).
 

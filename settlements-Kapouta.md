@@ -1,6 +1,6 @@
 # Kapouta
 
-[← all settlements](/Tarnholm/ris-wiki/wiki/settlements) · [all regions](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
 The settlement of the region of **[Matiane](/Tarnholm/ris-wiki/wiki/regions-Matiane)**, held at the campaign start by [Atropatene](/Tarnholm/ris-wiki/wiki/factions-atropatene) ([Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian)).
 

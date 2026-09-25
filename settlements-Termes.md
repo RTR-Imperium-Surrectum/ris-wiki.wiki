@@ -1,6 +1,6 @@
 # Termes
 
-[← all settlements](/Tarnholm/ris-wiki/wiki/settlements) · [all regions](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
 The settlement of the region of **[Arevacia Centralis](/Tarnholm/ris-wiki/wiki/regions-Arevacia_Centralis)**, held at the campaign start by [Arevaci](/Tarnholm/ris-wiki/wiki/factions-arevaci) ([Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian)).
 

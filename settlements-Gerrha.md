@@ -1,6 +1,6 @@
 # Gerrha
 
-[← all settlements](/Tarnholm/ris-wiki/wiki/settlements) · [all regions](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
 The settlement of the region of **[Gerrhaia](/Tarnholm/ris-wiki/wiki/regions-Gerrhaia)**, held at the campaign start by [Gerrha](/Tarnholm/ris-wiki/wiki/factions-gerrha) ([Arab](/Tarnholm/ris-wiki/wiki/cultures-arab)) — **their capital**.
 

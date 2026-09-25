@@ -1,6 +1,6 @@
 # Miglis
 
-[← all settlements](/Tarnholm/ris-wiki/wiki/settlements) · [all regions](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
 The settlement of the region of **[Gaetulia Septentrionalis](/Tarnholm/ris-wiki/wiki/regions-Gaetulia_Septentrionalis)**, held at the campaign start by [Musulamii](/Tarnholm/ris-wiki/wiki/factions-musulamii) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)).
 

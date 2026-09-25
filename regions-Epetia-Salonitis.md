@@ -1,6 +1,6 @@
 # Epetia-Salonitis
 
-[← all regions](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
 **Its settlement is [Epetion-Salona](/Tarnholm/ris-wiki/wiki/settlements-Epetion-Salona)**, held at the campaign start by [Issa](/Tarnholm/ris-wiki/wiki/factions-issa) ([Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.

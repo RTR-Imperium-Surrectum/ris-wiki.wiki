@@ -1,6 +1,6 @@
 # Mauretania
 
-[← all regions](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
 **Its settlement is [Volubilis](/Tarnholm/ris-wiki/wiki/settlements-Volubilis)**, held at the campaign start by [Mauri](/Tarnholm/ris-wiki/wiki/factions-mauri) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)) — **their capital**. That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.

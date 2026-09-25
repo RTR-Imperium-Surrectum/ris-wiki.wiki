@@ -1,6 +1,6 @@
 # Carmo
 
-[← all settlements](/Tarnholm/ris-wiki/wiki/settlements) · [all regions](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
 The settlement of the region of **[Turdetania Centralis](/Tarnholm/ris-wiki/wiki/regions-Turdetania_Centralis)**, held at the campaign start by [Carmo](/Tarnholm/ris-wiki/wiki/factions-carmo) ([Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian)) — **their capital**.
 

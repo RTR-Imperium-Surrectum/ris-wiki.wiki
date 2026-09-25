@@ -1,6 +1,6 @@
 # Ratostabius
 
-[← all settlements](/Tarnholm/ris-wiki/wiki/settlements) · [all regions](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
 The settlement of the region of **[Siluria](/Tarnholm/ris-wiki/wiki/regions-Siluria)**, held at the campaign start by [Silures](/Tarnholm/ris-wiki/wiki/factions-silures) ([Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic)) — **their capital**.
 

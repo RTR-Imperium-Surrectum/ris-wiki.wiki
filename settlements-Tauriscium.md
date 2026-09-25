@@ -1,6 +1,6 @@
 # Tauriscium
 
-[← all settlements](/Tarnholm/ris-wiki/wiki/settlements) · [all regions](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
 The settlement of the region of **[Tauriscia Centralis](/Tarnholm/ris-wiki/wiki/regions-Tauriscia_Centralis)**, held at the campaign start by [Taurisci](/Tarnholm/ris-wiki/wiki/factions-taurisci) ([Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)).
 

@@ -1,6 +1,6 @@
 # Bicurgium
 
-[← all settlements](/Tarnholm/ris-wiki/wiki/settlements) · [all regions](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
 The settlement of the region of **[Canninefatia Vetus](/Tarnholm/ris-wiki/wiki/regions-Canninefatia_Vetus)**, held at the campaign start by [Chatti](/Tarnholm/ris-wiki/wiki/factions-chatti) ([Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic)).
 

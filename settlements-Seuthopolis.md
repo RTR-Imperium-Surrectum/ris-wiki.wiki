@@ -1,6 +1,6 @@
 # Seuthopolis
 
-[← all settlements](/Tarnholm/ris-wiki/wiki/settlements) · [all regions](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
 The settlement of the region of **[Basilike Brenaia](/Tarnholm/ris-wiki/wiki/regions-Odrysia)**, held at the campaign start by [Odrysian Kingdom](/Tarnholm/ris-wiki/wiki/factions-odrysians) ([Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian)) — **their capital**.
 

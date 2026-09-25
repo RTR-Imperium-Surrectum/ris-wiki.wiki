@@ -1,6 +1,6 @@
 # Osismia
 
-[← all regions](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
 **Its settlement is [Osismium](/Tarnholm/ris-wiki/wiki/settlements-Osismium)**, held at the campaign start by [Osismii](/Tarnholm/ris-wiki/wiki/factions-osismii) ([Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)) — **their capital**. That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.

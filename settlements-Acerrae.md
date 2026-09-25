@@ -1,6 +1,6 @@
 # Acerrae
 
-[← all settlements](/Tarnholm/ris-wiki/wiki/settlements) · [all regions](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
 The settlement of the region of **[Insubria Meridionalis](/Tarnholm/ris-wiki/wiki/regions-Insubria_Meridionalis)**, held at the campaign start by [Insubres](/Tarnholm/ris-wiki/wiki/factions-insubres) ([Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)).
 

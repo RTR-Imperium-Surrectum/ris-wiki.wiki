@@ -1,6 +1,6 @@
 # Parnon Taphai
 
-[← all settlements](/Tarnholm/ris-wiki/wiki/settlements) · [all regions](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
 The settlement of the region of **[Parnia](/Tarnholm/ris-wiki/wiki/regions-Parnia)**, held at the campaign start by [Parni](/Tarnholm/ris-wiki/wiki/factions-parni) ([Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian)) — **their capital**.
 

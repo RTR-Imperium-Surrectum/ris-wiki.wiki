@@ -1,6 +1,6 @@
 # Akilisene
 
-[← all regions](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
 **Its settlement is [Erez](/Tarnholm/ris-wiki/wiki/settlements-Erez)**, held at the campaign start by [Armenia Minor](/Tarnholm/ris-wiki/wiki/factions-armenia_minor) ([Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.

@@ -1,6 +1,6 @@
 # Tolosa
 
-[← all settlements](/Tarnholm/ris-wiki/wiki/settlements) · [all regions](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
 The settlement of the region of **[Tectosagia](/Tarnholm/ris-wiki/wiki/regions-Tectosagia)**, held at the campaign start by [Volcae (Gaul)](/Tarnholm/ris-wiki/wiki/factions-volcae_gallia) ([Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)).
 

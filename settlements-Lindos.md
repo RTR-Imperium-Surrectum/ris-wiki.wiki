@@ -1,6 +1,6 @@
 # Lindos
 
-[← all settlements](/Tarnholm/ris-wiki/wiki/settlements) · [all regions](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
 The settlement of the region of **[Notios Rhodos](/Tarnholm/ris-wiki/wiki/regions-Notios_Rhodos)**, held at the campaign start by [Rhodes](/Tarnholm/ris-wiki/wiki/factions-rhodes) ([Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)).
 

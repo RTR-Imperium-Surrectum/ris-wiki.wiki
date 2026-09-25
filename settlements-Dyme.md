@@ -1,6 +1,6 @@
 # Dyme
 
-[← all settlements](/Tarnholm/ris-wiki/wiki/settlements) · [all regions](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
 The settlement of the region of **[Hesperos Achaia](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Achaia)**, held at the campaign start by [Achaean League](/Tarnholm/ris-wiki/wiki/factions-achaea) ([Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)).
 

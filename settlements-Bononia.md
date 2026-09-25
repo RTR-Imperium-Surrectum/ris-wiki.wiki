@@ -1,6 +1,6 @@
 # Bononia
 
-[← all settlements](/Tarnholm/ris-wiki/wiki/settlements) · [all regions](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
 The settlement of the region of **[Boia](/Tarnholm/ris-wiki/wiki/regions-Boia)**, held at the campaign start by [Cisalpine Boii](/Tarnholm/ris-wiki/wiki/factions-cisalpine_boii) ([Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)) — **their capital**.
 

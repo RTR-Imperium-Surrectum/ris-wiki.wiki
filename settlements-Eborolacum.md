@@ -1,6 +1,6 @@
 # Eborolacum
 
-[← all settlements](/Tarnholm/ris-wiki/wiki/settlements) · [all regions](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
 The settlement of the region of **[Arvernia Septentrionalis](/Tarnholm/ris-wiki/wiki/regions-Arvernia_Septentrionalis)**, held at the campaign start by [Arverni](/Tarnholm/ris-wiki/wiki/factions-arverni) ([Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)).
 

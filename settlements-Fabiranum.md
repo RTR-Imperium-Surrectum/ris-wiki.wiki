@@ -1,6 +1,6 @@
 # Fabiranum
 
-[← all settlements](/Tarnholm/ris-wiki/wiki/settlements) · [all regions](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
 The settlement of the region of **[Chaucia Maior](/Tarnholm/ris-wiki/wiki/regions-Chaucia_Maior)**, held at the campaign start by [Chauci](/Tarnholm/ris-wiki/wiki/factions-chauci) ([Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic)) — **their capital**.
 

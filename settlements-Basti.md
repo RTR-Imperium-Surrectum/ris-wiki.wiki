@@ -1,6 +1,6 @@
 # Basti
 
-[← all settlements](/Tarnholm/ris-wiki/wiki/settlements) · [all regions](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
 The settlement of the region of **[Bastetania](/Tarnholm/ris-wiki/wiki/regions-Bastetania)**, held at the campaign start by [Basti](/Tarnholm/ris-wiki/wiki/factions-basti) ([Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian)) — **their capital**.
 

@@ -1,6 +1,6 @@
 # Vienna
 
-[← all settlements](/Tarnholm/ris-wiki/wiki/settlements) · [all regions](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
 The settlement of the region of **[Allobrogia](/Tarnholm/ris-wiki/wiki/regions-Allobrogia)**, held at the campaign start by [Allobroges](/Tarnholm/ris-wiki/wiki/factions-allobroges) ([Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)) — **their capital**.
 

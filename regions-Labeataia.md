@@ -1,6 +1,6 @@
 # Labeataia
 
-[← all regions](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
 **Its settlement is [Skodra](/Tarnholm/ris-wiki/wiki/settlements-Skodra)**, held at the campaign start by [Labeatae](/Tarnholm/ris-wiki/wiki/factions-labeatae) ([Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian)) — **their capital**. That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.

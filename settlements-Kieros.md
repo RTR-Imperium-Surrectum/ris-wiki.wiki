@@ -1,6 +1,6 @@
 # Kieros
 
-[← all settlements](/Tarnholm/ris-wiki/wiki/settlements) · [all regions](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
 The settlement of the region of **[Hypios](/Tarnholm/ris-wiki/wiki/regions-Hypios)**, held at the campaign start by [Heraclea Pontica](/Tarnholm/ris-wiki/wiki/factions-heraclea_pontica) ([Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)).
 

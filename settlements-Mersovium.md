@@ -1,6 +1,6 @@
 # Mersovium
 
-[← all settlements](/Tarnholm/ris-wiki/wiki/settlements) · [all regions](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
 The settlement of the region of **[Hermunduria](/Tarnholm/ris-wiki/wiki/regions-Hermunduria)**, held at the campaign start by [Hermunduri](/Tarnholm/ris-wiki/wiki/factions-hermunduri) ([Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic)) — **their capital**.
 

@@ -1,6 +1,6 @@
 # Dumnonium
 
-[← all settlements](/Tarnholm/ris-wiki/wiki/settlements) · [all regions](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
 The settlement of the region of **[Dumnonia Meridionalis](/Tarnholm/ris-wiki/wiki/regions-Dumnonia_Meridionalis)**, held at the campaign start by [Dumnonii](/Tarnholm/ris-wiki/wiki/factions-dumnonii) ([Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic)).
 

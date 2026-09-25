@@ -1,6 +1,6 @@
 # Basilike Sauromataia
 
-[← all regions](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
 **Its settlement is [Basilikon Sauromaton Taphai](/Tarnholm/ris-wiki/wiki/settlements-Basilikon_Sauromaton_Taphai)**, held at the campaign start by [Royal Sarmatians](/Tarnholm/ris-wiki/wiki/factions-royal_sarmatians) ([Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian)) — **their capital**. That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.

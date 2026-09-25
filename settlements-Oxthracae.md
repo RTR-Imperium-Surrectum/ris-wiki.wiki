@@ -1,6 +1,6 @@
 # Oxthracae
 
-[← all settlements](/Tarnholm/ris-wiki/wiki/settlements) · [all regions](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
 The settlement of the region of **[Lusitania](/Tarnholm/ris-wiki/wiki/regions-Lusitania)**, held at the campaign start by [Lusitanians](/Tarnholm/ris-wiki/wiki/factions-lusitani) ([Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian)) — **their capital**.
 

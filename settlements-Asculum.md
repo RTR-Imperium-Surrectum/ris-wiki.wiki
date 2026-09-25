@@ -1,6 +1,6 @@
 # Asculum
 
-[← all settlements](/Tarnholm/ris-wiki/wiki/settlements) · [all regions](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
 The settlement of the region of **[Picenum](/Tarnholm/ris-wiki/wiki/regions-Picenum)**, held at the campaign start by [Picentes](/Tarnholm/ris-wiki/wiki/factions-picentes) ([Roman](/Tarnholm/ris-wiki/wiki/cultures-roman)) — **their capital**.
 

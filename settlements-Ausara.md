@@ -1,6 +1,6 @@
 # Ausara
 
-[← all settlements](/Tarnholm/ris-wiki/wiki/settlements) · [all regions](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
 The settlement of the region of **[Notia Lechienia](/Tarnholm/ris-wiki/wiki/regions-Notia_Lechienia)**, held at the campaign start by [Lihyan](/Tarnholm/ris-wiki/wiki/factions-lihyan) ([Arab](/Tarnholm/ris-wiki/wiki/cultures-arab)).
 

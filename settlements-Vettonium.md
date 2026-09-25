@@ -1,6 +1,6 @@
 # Vettonium
 
-[← all settlements](/Tarnholm/ris-wiki/wiki/settlements) · [all regions](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
 The settlement of the region of **[Vettonia Montana](/Tarnholm/ris-wiki/wiki/regions-Vettonia_Montana)**, held at the campaign start by [Vettones](/Tarnholm/ris-wiki/wiki/factions-vettones) ([Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian)) — **their capital**.
 

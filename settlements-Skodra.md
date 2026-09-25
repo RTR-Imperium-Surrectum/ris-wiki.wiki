@@ -1,6 +1,6 @@
 # Skodra
 
-[← all settlements](/Tarnholm/ris-wiki/wiki/settlements) · [all regions](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
 The settlement of the region of **[Labeataia](/Tarnholm/ris-wiki/wiki/regions-Labeataia)**, held at the campaign start by [Labeatae](/Tarnholm/ris-wiki/wiki/factions-labeatae) ([Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian)) — **their capital**.
 

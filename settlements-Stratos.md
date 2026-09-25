@@ -1,6 +1,6 @@
 # Stratos
 
-[← all settlements](/Tarnholm/ris-wiki/wiki/settlements) · [all regions](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
 The settlement of the region of **[Akarnania](/Tarnholm/ris-wiki/wiki/regions-Akarnania)**, held at the campaign start by [Acarnanian League](/Tarnholm/ris-wiki/wiki/factions-acarnania) ([Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)) — **their capital**.
 

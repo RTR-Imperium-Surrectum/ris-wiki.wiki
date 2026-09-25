@@ -1,6 +1,6 @@
 # Treverium
 
-[← all settlements](/Tarnholm/ris-wiki/wiki/settlements) · [all regions](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
 The settlement of the region of **[Treveria](/Tarnholm/ris-wiki/wiki/regions-Treveria)**, held at the campaign start by [Treveri](/Tarnholm/ris-wiki/wiki/factions-treveri) ([Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)) — **their capital**.
 

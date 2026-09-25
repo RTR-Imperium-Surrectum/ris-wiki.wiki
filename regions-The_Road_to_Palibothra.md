@@ -1,6 +1,6 @@
 # The Road to Palibothra
 
-[← all regions](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
 **Its settlement is [The Road to Palibothra](/Tarnholm/ris-wiki/wiki/settlements-The_Road_to_Palibothra)**, held at the campaign start by [Maurya Empire](/Tarnholm/ris-wiki/wiki/factions-mauryan) ([Indian](/Tarnholm/ris-wiki/wiki/cultures-indian)) — **their capital**. That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.

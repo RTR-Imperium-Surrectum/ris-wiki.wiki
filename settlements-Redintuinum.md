@@ -1,6 +1,6 @@
 # Redintuinum
 
-[← all settlements](/Tarnholm/ris-wiki/wiki/settlements) · [all regions](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
 The settlement of the region of **[Quadia Vetus](/Tarnholm/ris-wiki/wiki/regions-Quadia_Vetus)**, held at the campaign start by [Quadi](/Tarnholm/ris-wiki/wiki/factions-quadi) ([Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic)) — **their capital**.
 

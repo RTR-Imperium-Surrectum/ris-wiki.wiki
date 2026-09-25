@@ -1,6 +1,6 @@
 # Volsinii
 
-[← all settlements](/Tarnholm/ris-wiki/wiki/settlements) · [all regions](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
 The settlement of the region of **[Velzna](/Tarnholm/ris-wiki/wiki/regions-Velzna)**, held at the campaign start by [Volsinii](/Tarnholm/ris-wiki/wiki/factions-volsinii) ([Roman](/Tarnholm/ris-wiki/wiki/cultures-roman)) — **their capital**.
 

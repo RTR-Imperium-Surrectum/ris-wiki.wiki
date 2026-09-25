@@ -1,6 +1,6 @@
 # Arwad-Marat
 
-[← all regions](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
 **Its settlement is [Arados-Marathos](/Tarnholm/ris-wiki/wiki/settlements-Arados-Marathos)**, held at the campaign start by [Arados](/Tarnholm/ris-wiki/wiki/factions-arados) ([Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian)) — **their capital**. That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.

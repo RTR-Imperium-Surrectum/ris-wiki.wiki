@@ -1,6 +1,6 @@
 # Oiskos
 
-[← all settlements](/Tarnholm/ris-wiki/wiki/settlements) · [all regions](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
 The settlement of the region of **[Triballia](/Tarnholm/ris-wiki/wiki/regions-Triballia)**, held at the campaign start by [Triballi](/Tarnholm/ris-wiki/wiki/factions-triballi) ([Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian)) — **their capital**.
 

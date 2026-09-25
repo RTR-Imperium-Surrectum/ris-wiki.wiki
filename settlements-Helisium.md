@@ -1,6 +1,6 @@
 # Helisium
 
-[← all settlements](/Tarnholm/ris-wiki/wiki/settlements) · [all regions](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
 The settlement of the region of **[Helisia](/Tarnholm/ris-wiki/wiki/regions-Helisia)**, held at the campaign start by [Lugii](/Tarnholm/ris-wiki/wiki/factions-lugii) ([Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic)).
 

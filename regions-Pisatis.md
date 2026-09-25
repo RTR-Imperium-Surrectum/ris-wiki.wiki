@@ -1,6 +1,6 @@
 # Pisatis
 
-[← all regions](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
 **Its settlement is [Olympia](/Tarnholm/ris-wiki/wiki/settlements-Olympia)**, held at the campaign start by [Elis](/Tarnholm/ris-wiki/wiki/factions-elis) ([Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.

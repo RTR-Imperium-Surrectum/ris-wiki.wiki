@@ -1,6 +1,6 @@
 # Ilici
 
-[← all settlements](/Tarnholm/ris-wiki/wiki/settlements) · [all regions](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
 The settlement of the region of **[Contestania Meridionalis](/Tarnholm/ris-wiki/wiki/regions-Contestania_Meridionalis)**, held at the campaign start by [Ilici](/Tarnholm/ris-wiki/wiki/factions-ilici) ([Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian)) — **their capital**.
 

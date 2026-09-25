@@ -1,6 +1,6 @@
 # Acragas
 
-[← all settlements](/Tarnholm/ris-wiki/wiki/settlements) · [all regions](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
 The settlement of the region of **[Akragas](/Tarnholm/ris-wiki/wiki/regions-Akragas)**, held at the campaign start by [Acragas](/Tarnholm/ris-wiki/wiki/factions-acragas) ([Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)) — **their capital**.
 

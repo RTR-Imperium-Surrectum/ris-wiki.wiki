@@ -1,6 +1,6 @@
 # Gutum
 
-[← all settlements](/Tarnholm/ris-wiki/wiki/settlements) · [all regions](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
 The settlement of the region of **[Gutia](/Tarnholm/ris-wiki/wiki/regions-Gutia)**, held at the campaign start by [Gauts](/Tarnholm/ris-wiki/wiki/factions-gauts) ([Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic)) — **their capital**.
 

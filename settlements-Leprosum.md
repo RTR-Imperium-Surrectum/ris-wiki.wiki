@@ -1,6 +1,6 @@
 # Leprosum
 
-[← all settlements](/Tarnholm/ris-wiki/wiki/settlements) · [all regions](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
 The settlement of the region of **[Biturigia Occidentalis](/Tarnholm/ris-wiki/wiki/regions-Biturigia_Occidentalis)**, held at the campaign start by [Bituriges](/Tarnholm/ris-wiki/wiki/factions-bituriges) ([Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)).
 

@@ -1,6 +1,6 @@
 # Olbia
 
-[← all settlements](/Tarnholm/ris-wiki/wiki/settlements) · [all regions](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
 The settlement of the region of **[Olbiana](/Tarnholm/ris-wiki/wiki/regions-Olbiana)**, held at the campaign start by [Olbia](/Tarnholm/ris-wiki/wiki/factions-olbia) ([Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)) — **their capital**.
 

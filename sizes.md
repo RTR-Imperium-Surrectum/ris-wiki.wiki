@@ -1,6 +1,6 @@
 # Settlement sizes
 
-[← all settlements](/Tarnholm/ris-wiki/wiki/settlements) · [all regions](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
 Every settlement in RIS sits on a ladder of **6** sizes. The rung it is on decides three
 things: what it can build, what it can raise, and how large it is allowed to grow before

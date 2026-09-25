@@ -1,6 +1,6 @@
 # Scurgum
 
-[← all settlements](/Tarnholm/ris-wiki/wiki/settlements) · [all regions](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
 The settlement of the region of **[Bastarnia Vetus](/Tarnholm/ris-wiki/wiki/regions-Bastarnia_Vetus)**, held at the campaign start by [Bastarnae](/Tarnholm/ris-wiki/wiki/factions-bastarnae) ([Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic)) — **their capital**.
 

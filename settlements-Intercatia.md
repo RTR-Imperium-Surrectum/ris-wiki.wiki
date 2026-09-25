@@ -1,6 +1,6 @@
 # Intercatia
 
-[← all settlements](/Tarnholm/ris-wiki/wiki/settlements) · [all regions](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
 The settlement of the region of **[Vaccaea Occidentalis](/Tarnholm/ris-wiki/wiki/regions-Vaccaea_Occidentalis)**, held at the campaign start by [Vaccaei](/Tarnholm/ris-wiki/wiki/factions-vaccaei) ([Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian)).
 

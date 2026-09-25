@@ -1,6 +1,6 @@
 # Hygreis
 
-[← all settlements](/Tarnholm/ris-wiki/wiki/settlements) · [all regions](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
 The settlement of the region of **[Rhoxolania](/Tarnholm/ris-wiki/wiki/regions-Rhoxolania)**, held at the campaign start by [Rhoxolani](/Tarnholm/ris-wiki/wiki/factions-rhoxolani) ([Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian)) — **their capital**.
 

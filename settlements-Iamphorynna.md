@@ -1,6 +1,6 @@
 # Iamphorynna
 
-[← all settlements](/Tarnholm/ris-wiki/wiki/settlements) · [all regions](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
 The settlement of the region of **[Maidia](/Tarnholm/ris-wiki/wiki/regions-Maidia)**, held at the campaign start by [Maedi](/Tarnholm/ris-wiki/wiki/factions-maedi) ([Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian)) — **their capital**.
 

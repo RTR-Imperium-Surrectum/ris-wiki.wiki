@@ -1,6 +1,6 @@
 # Kabyle
 
-[← all settlements](/Tarnholm/ris-wiki/wiki/settlements) · [all regions](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
 The settlement of the region of **[Kabylia](/Tarnholm/ris-wiki/wiki/regions-Kabylia)**, held at the campaign start by [Cabyle](/Tarnholm/ris-wiki/wiki/factions-cabyle) ([Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian)) — **their capital**.
 

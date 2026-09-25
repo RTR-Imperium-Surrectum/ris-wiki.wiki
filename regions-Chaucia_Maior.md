@@ -1,6 +1,6 @@
 # Chaucia Maior
 
-[← all regions](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
 **Its settlement is [Fabiranum](/Tarnholm/ris-wiki/wiki/settlements-Fabiranum)**, held at the campaign start by [Chauci](/Tarnholm/ris-wiki/wiki/factions-chauci) ([Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic)) — **their capital**. That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.

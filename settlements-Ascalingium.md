@@ -1,6 +1,6 @@
 # Ascalingium
 
-[← all settlements](/Tarnholm/ris-wiki/wiki/settlements) · [all regions](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
 The settlement of the region of **[Cheruscia](/Tarnholm/ris-wiki/wiki/regions-Cheruscia)**, held at the campaign start by [Cherusci](/Tarnholm/ris-wiki/wiki/factions-cherusci) ([Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic)) — **their capital**.
 

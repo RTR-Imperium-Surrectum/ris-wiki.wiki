@@ -1,6 +1,6 @@
 # Cultures
 
-[← all factions](/Tarnholm/ris-wiki/wiki/factions) · [all settlements](/Tarnholm/ris-wiki/wiki/settlements) · [beliefs](/Tarnholm/ris-wiki/wiki/religions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all factions](/Tarnholm/ris-wiki/wiki/factions) · [all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [beliefs](/Tarnholm/ris-wiki/wiki/religions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
 Culture is the game's own grouping of its 239 factions, and it is not cosmetic. It settles what a
 settlement is drawn with, how far the mod lets it grow, which government levels can be

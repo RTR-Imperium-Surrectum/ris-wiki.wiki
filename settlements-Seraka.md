@@ -1,6 +1,6 @@
 # Seraka
 
-[← all settlements](/Tarnholm/ris-wiki/wiki/settlements) · [all regions](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
 The settlement of the region of **[Sirakene](/Tarnholm/ris-wiki/wiki/regions-Sirakene)**, held at the campaign start by [Siraces](/Tarnholm/ris-wiki/wiki/factions-siraces) ([Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian)) — **their capital**.
 

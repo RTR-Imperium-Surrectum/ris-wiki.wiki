@@ -1,6 +1,6 @@
 # Beliefs
 
-[← all cultures](/Tarnholm/ris-wiki/wiki/cultures) · [all regions](/Tarnholm/ris-wiki/wiki/regions) · [all settlements](/Tarnholm/ris-wiki/wiki/settlements) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all cultures](/Tarnholm/ris-wiki/wiki/cultures) · [all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
 RIS replaces the base game's handful of religions with **53** local beliefs — one per people, near
 enough — and spreads them across the map as a **strength tier** rather than a share. Every one

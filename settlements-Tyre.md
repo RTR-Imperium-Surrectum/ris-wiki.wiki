@@ -1,6 +1,6 @@
 # Tyre
 
-[← all settlements](/Tarnholm/ris-wiki/wiki/settlements) · [all regions](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
 The settlement of the region of **[Zur](/Tarnholm/ris-wiki/wiki/regions-Zur)**, held at the campaign start by [Tyre](/Tarnholm/ris-wiki/wiki/factions-tyre) ([Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian)) — **their capital**.
 

@@ -1,6 +1,6 @@
 # Nigira Metropolis
 
-[← all settlements](/Tarnholm/ris-wiki/wiki/settlements) · [all regions](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
 The settlement of the region of **[Nigiria Septentrionalis](/Tarnholm/ris-wiki/wiki/regions-Nigiria_Septentrionalis)**, held at the campaign start by [Timbuktu](/Tarnholm/ris-wiki/wiki/factions-timbuktu) ([Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian)) — **their capital**.
 

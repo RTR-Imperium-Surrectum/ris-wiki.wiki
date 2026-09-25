@@ -1,6 +1,6 @@
 # Osismium
 
-[← all settlements](/Tarnholm/ris-wiki/wiki/settlements) · [all regions](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
 The settlement of the region of **[Osismia](/Tarnholm/ris-wiki/wiki/regions-Osismia)**, held at the campaign start by [Osismii](/Tarnholm/ris-wiki/wiki/factions-osismii) ([Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)) — **their capital**.
 

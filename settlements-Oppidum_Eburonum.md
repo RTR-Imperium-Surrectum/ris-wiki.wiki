@@ -1,6 +1,6 @@
 # Oppidum Eburonum
 
-[← all settlements](/Tarnholm/ris-wiki/wiki/settlements) · [all regions](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
 The settlement of the region of **[Eburonia Orientalis](/Tarnholm/ris-wiki/wiki/regions-Eburonia_Orientalis)**, held at the campaign start by [Eburones](/Tarnholm/ris-wiki/wiki/factions-eburones) ([Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)).
 
