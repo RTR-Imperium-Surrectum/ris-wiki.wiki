@@ -65,4 +65,10 @@ For anything you want to sort or search rather than read:
 | [Units overview](/Tarnholm/ris-wiki/wiki/units-overview) | — | How the roster compares with vanilla |
 | [Buildings and economy](/Tarnholm/ris-wiki/wiki/buildings-and-economy) | — | A wider, shallower tree than vanilla's |
 
+### From the team
+
+| | Pages | What is on them |
+|---|---:|---|
+| [**Developer diaries**](/Tarnholm/ris-wiki/wiki/diaries) | 65 | Every diary the team has posted on the RIS Discord, with its pictures, newest first |
+
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

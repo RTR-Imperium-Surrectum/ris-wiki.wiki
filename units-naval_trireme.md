@@ -73,11 +73,14 @@
 _No recruitment route for this unit was found in the building files._
 
 <details>
-<summary>Exactly what a settlement must have, route by route (1)</summary>
+<summary>Exactly what a settlement must have, route by route (4)</summary>
 
 | Building | Also requires |
 |---|---|
 | Trade Port | Government Building · `disabling_in_winter` · Garrison Building or Tier 1 Military Industrial Complex |
+| Shipwright | Government Building · `disabling_in_winter` · Garrison Building or Tier 1 Military Industrial Complex |
+| Dockyard | Government Building · `disabling_in_winter` · Garrison Building or Tier 1 Military Industrial Complex |
+| The Cothon of Carthage | Government Building · Garrison Building or Tier 1 Military Industrial Complex |
 
 </details>
 
