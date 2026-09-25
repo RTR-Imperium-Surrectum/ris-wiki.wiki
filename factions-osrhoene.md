@@ -2,7 +2,7 @@
 
 [← all factions](/Tarnholm/ris-wiki/wiki/factions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-<div class="fhead">
+<div class="fhead femblem">
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/osrhoene.png" alt="Osrhoene" width="120" height="120" style="vertical-align:middle">
 
