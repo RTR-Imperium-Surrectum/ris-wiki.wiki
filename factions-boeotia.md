@@ -73,6 +73,14 @@ Boeotians begins with **3 settlements** and **8,700** people.
 </details>
 
 
+## Homeland
+
+Boeotians's homeland is **3** regions. Only there can it install the [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) government ([more on homelands](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#boiotian)).
+
+![Homeland of Boeotians](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-c38229bb4d99.webp)
+
+[Boiotia](/Tarnholm/ris-wiki/wiki/regions-Boiotia) · [Poimandris](/Tarnholm/ris-wiki/wiki/regions-Poimandris) · [Thebai](/Tarnholm/ris-wiki/wiki/regions-Thebai)
+
 ## Starting characters
 
 | Name | Role | Age |

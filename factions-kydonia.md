@@ -60,6 +60,14 @@ Kydonia begins with **2 settlements** and **6,300** people.
 </details>
 
 
+## Homeland
+
+Kydonia's homeland is **1** region. Only there can it install the [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) government ([more on homelands](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#kydonian)).
+
+![Homeland of Kydonia](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-4f16d3ae8748.webp)
+
+[Kydoniatis](/Tarnholm/ris-wiki/wiki/regions-Kydoniatis)
+
 ## Starting characters
 
 | Name | Role | Age |

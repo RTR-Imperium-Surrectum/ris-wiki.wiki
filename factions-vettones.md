@@ -50,6 +50,14 @@ Vettones begins with **2 settlements** and **4,000** people.
 </details>
 
 
+## Homeland
+
+Vettones's homeland is **5** regions. Only there can it install the [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) government ([more on homelands](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#vettonian)).
+
+![Homeland of Vettones](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-7386e2f22534.webp)
+
+[Helmantike](/Tarnholm/ris-wiki/wiki/regions-Helmantike) · [Vettonia](/Tarnholm/ris-wiki/wiki/regions-Vettonia) · [Vettonia Meridionalis](/Tarnholm/ris-wiki/wiki/regions-Vettonia_Meridionalis) · [Vettonia Montana](/Tarnholm/ris-wiki/wiki/regions-Vettonia_Montana) · [Vettonia Septentrionalis](/Tarnholm/ris-wiki/wiki/regions-Vettonia_Septentrionalis)
+
 ## Starting characters
 
 | Name | Role | Age |

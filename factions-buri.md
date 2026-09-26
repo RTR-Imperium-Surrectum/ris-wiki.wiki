@@ -50,6 +50,14 @@ Buri begins with **2 settlements** and **7,500** people.
 </details>
 
 
+## Homeland
+
+Buri's homeland is **2** regions. Only there can it install the [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) government ([more on homelands](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#burian)).
+
+![Homeland of Buri](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-bb5f587c3899.webp)
+
+[Buridavensia](/Tarnholm/ris-wiki/wiki/regions-Buridavensia) · [Buridavensia Meridionalis](/Tarnholm/ris-wiki/wiki/regions-Buridavensia_Meridionalis)
+
 ## Starting characters
 
 | Name | Role | Age |

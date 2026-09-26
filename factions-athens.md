@@ -71,6 +71,14 @@ Athens begins with **3 settlements** and **13,600** people.
 </details>
 
 
+## Homeland
+
+Athens's homeland is **4** regions. Only there can it install the [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) government ([more on homelands](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#athenian)).
+
+![Homeland of Athens](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-68b0a8bbb0d9.webp)
+
+[Attike](/Tarnholm/ris-wiki/wiki/regions-Attike) · [Lemnos](/Tarnholm/ris-wiki/wiki/regions-Lemnos) · [Peiraieus](/Tarnholm/ris-wiki/wiki/regions-Peiraieus) · [Skyros](/Tarnholm/ris-wiki/wiki/regions-Skyros)
+
 ## Starting characters
 
 | Name | Role | Age |

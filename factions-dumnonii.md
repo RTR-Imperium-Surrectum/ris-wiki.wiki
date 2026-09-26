@@ -53,6 +53,14 @@ Dumnonii begins with **3 settlements** and **5,900** people.
 </details>
 
 
+## Homeland
+
+Dumnonii's homeland is **3** regions. Only there can it install the [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) government ([more on homelands](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#dumnonian)).
+
+![Homeland of Dumnonii](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-6e3b0d6dcf64.webp)
+
+[Dumnonia](/Tarnholm/ris-wiki/wiki/regions-Dumnonia) · [Dumnonia Meridionalis](/Tarnholm/ris-wiki/wiki/regions-Dumnonia_Meridionalis) · [Dumnonia Occidentalis](/Tarnholm/ris-wiki/wiki/regions-Dumnonia_Occidentalis)
+
 ## Starting characters
 
 | Name | Role | Age |

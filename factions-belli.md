@@ -50,6 +50,14 @@ Belli begins with **2 settlements** and **7,100** people.
 </details>
 
 
+## Homeland
+
+Belli's homeland is **3** regions. Only there can it install the [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) government ([more on homelands](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#bellian)).
+
+![Homeland of Belli](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-a1ad83c63da1.webp)
+
+[Bellia](/Tarnholm/ris-wiki/wiki/regions-Bellia) · [Bellia Orientalis](/Tarnholm/ris-wiki/wiki/regions-Bellia_Orientalis) · [Bellia Septentrionalis](/Tarnholm/ris-wiki/wiki/regions-Bellia_Septentrionalis)
+
 ## Starting characters
 
 | Name | Role | Age |

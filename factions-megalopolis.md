@@ -47,6 +47,14 @@ Megalopolis begins with **1 settlement** and **4,400** people.
 </details>
 
 
+## Homeland
+
+Megalopolis's homeland is **1** region. Only there can it install the [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) government ([more on homelands](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#megalopolitan)).
+
+![Homeland of Megalopolis](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-d61f54fb23f9.webp)
+
+[Arkadia](/Tarnholm/ris-wiki/wiki/regions-Arkadia)
+
 ## Starting characters
 
 | Name | Role | Age |

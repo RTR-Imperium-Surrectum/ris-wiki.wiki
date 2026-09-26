@@ -47,6 +47,14 @@ Apuani begins with **1 settlement** and **2,800** people.
 </details>
 
 
+## Homeland
+
+Apuani's homeland is **1** region. Only there can it install the [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) government ([more on homelands](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#apuanian)).
+
+![Homeland of Apuani](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-77ce2c0e87d8.webp)
+
+[Apuania](/Tarnholm/ris-wiki/wiki/regions-Apuania)
+
 ## Starting characters
 
 | Name | Role | Age |

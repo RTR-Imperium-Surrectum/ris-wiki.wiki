@@ -59,6 +59,14 @@ Volsinii begins with **1 settlement** and **5,200** people.
 </details>
 
 
+## Homeland
+
+Volsinii's homeland is **1** region. Only there can it install the [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) government ([more on homelands](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#volsinian)).
+
+![Homeland of Volsinii](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-6c4507530f54.webp)
+
+[Velzna](/Tarnholm/ris-wiki/wiki/regions-Velzna)
+
 ## Starting characters
 
 | Name | Role | Age |

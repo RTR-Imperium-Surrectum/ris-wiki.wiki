@@ -50,6 +50,14 @@ Eburones begins with **2 settlements** and **4,100** people.
 </details>
 
 
+## Homeland
+
+Eburones's homeland is **2** regions. Only there can it install the [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) government ([more on homelands](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#eburonian)).
+
+![Homeland of Eburones](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-89d01c992a09.webp)
+
+[Eburonia](/Tarnholm/ris-wiki/wiki/regions-Eburonia) · [Eburonia Orientalis](/Tarnholm/ris-wiki/wiki/regions-Eburonia_Orientalis)
+
 ## Starting characters
 
 | Name | Role | Age |

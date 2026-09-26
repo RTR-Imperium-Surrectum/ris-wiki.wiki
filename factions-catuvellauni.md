@@ -53,6 +53,14 @@ Catuvellauni begins with **3 settlements** and **5,900** people.
 </details>
 
 
+## Homeland
+
+Catuvellauni's homeland is **3** regions. Only there can it install the [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) government ([more on homelands](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#catuvellaunian)).
+
+![Homeland of Catuvellauni](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-a666adaed5cd.webp)
+
+[Catuvellaunia](/Tarnholm/ris-wiki/wiki/regions-Catuvellaunia) · [Catuvellaunia Occidentalis](/Tarnholm/ris-wiki/wiki/regions-Catuvellaunia_Occidentalis) · [Catuvellaunia Orientalis](/Tarnholm/ris-wiki/wiki/regions-Catuvellaunia_Orientalis)
+
 ## Starting characters
 
 | Name | Role | Age |

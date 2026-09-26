@@ -50,6 +50,14 @@ Labeatae begins with **2 settlements** and **5,700** people.
 </details>
 
 
+## Homeland
+
+Labeatae's homeland is **2** regions. Only there can it install the [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) government ([more on homelands](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#labeataean)).
+
+![Homeland of Labeatae](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-246bf1c61c4e.webp)
+
+[Boreia Labeataia](/Tarnholm/ris-wiki/wiki/regions-Boreios_Labeataia) · [Labeataia](/Tarnholm/ris-wiki/wiki/regions-Labeataia)
+
 ## Starting characters
 
 | Name | Role | Age |

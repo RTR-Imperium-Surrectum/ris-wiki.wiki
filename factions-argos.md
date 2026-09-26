@@ -50,6 +50,14 @@ Argos begins with **2 settlements** and **6,300** people.
 </details>
 
 
+## Homeland
+
+Argos's homeland is **1** region. Only there can it install the [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) government ([more on homelands](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#argive)).
+
+![Homeland of Argos](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-664f5da4bf86.webp)
+
+[Argolis](/Tarnholm/ris-wiki/wiki/regions-Argolis)
+
 ## Starting characters
 
 | Name | Role | Age |

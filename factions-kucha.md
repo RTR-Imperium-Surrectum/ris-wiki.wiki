@@ -47,6 +47,14 @@ Kucha begins with **1 settlement** and **3,800** people.
 </details>
 
 
+## Homeland
+
+Kucha's homeland is **1** region. Only there can it install the [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) government ([more on homelands](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#kuchean)).
+
+![Homeland of Kucha](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-004608c11c2f.webp)
+
+[Gusan](/Tarnholm/ris-wiki/wiki/regions-Gusan)
+
 ## Starting characters
 
 | Name | Role | Age |

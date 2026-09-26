@@ -73,6 +73,14 @@ Belgae begins with **5 settlements** and **10,300** people.
 </details>
 
 
+## Homeland
+
+Belgae's homeland is **5** regions. Only there can it install the [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) government ([more on homelands](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#belgic)).
+
+![Homeland of Belgae](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-9d5c36a96d69.webp)
+
+[Ambiana](/Tarnholm/ris-wiki/wiki/regions-Ambiana) · [Atrebatia](/Tarnholm/ris-wiki/wiki/regions-Atrebatia) · [Bellovacia](/Tarnholm/ris-wiki/wiki/regions-Bellovacia) · [Suessionia](/Tarnholm/ris-wiki/wiki/regions-Suessionia) · [Viromandua](/Tarnholm/ris-wiki/wiki/regions-Viromandua)
+
 ## Starting characters
 
 | Name | Role | Age |

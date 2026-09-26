@@ -53,6 +53,14 @@ Bituriges begins with **3 settlements** and **7,500** people.
 </details>
 
 
+## Homeland
+
+Bituriges's homeland is **3** regions. Only there can it install the [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) government ([more on homelands](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#biturigian)).
+
+![Homeland of Bituriges](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-f8860e66782b.webp)
+
+[Biturigia](/Tarnholm/ris-wiki/wiki/regions-Biturigia) · [Biturigia Meridionalis](/Tarnholm/ris-wiki/wiki/regions-Biturigia_Meridionalis) · [Biturigia Occidentalis](/Tarnholm/ris-wiki/wiki/regions-Biturigia_Occidentalis)
+
 ## Starting characters
 
 | Name | Role | Age |

@@ -50,6 +50,14 @@ Vaccaei begins with **2 settlements** and **6,100** people.
 </details>
 
 
+## Homeland
+
+Vaccaei's homeland is **5** regions. Only there can it install the [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) government ([more on homelands](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#vaccaean)).
+
+![Homeland of Vaccaei](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-c9692818076f.webp)
+
+[Helmantike](/Tarnholm/ris-wiki/wiki/regions-Helmantike) · [Vaccaea](/Tarnholm/ris-wiki/wiki/regions-Vaccaea) · [Vaccaea Durica](/Tarnholm/ris-wiki/wiki/regions-Vaccaea_Durica) · [Vaccaea Meridionalis](/Tarnholm/ris-wiki/wiki/regions-Vaccaea_Meridionalis) · [Vaccaea Occidentalis](/Tarnholm/ris-wiki/wiki/regions-Vaccaea_Occidentalis)
+
 ## Starting characters
 
 | Name | Role | Age |

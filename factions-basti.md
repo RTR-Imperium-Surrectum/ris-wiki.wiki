@@ -47,6 +47,14 @@ Basti begins with **1 settlement** and **3,400** people.
 </details>
 
 
+## Homeland
+
+Basti's homeland is **1** region. Only there can it install the [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) government ([more on homelands](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#bastetanian)).
+
+![Homeland of Basti](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-c15914df158a.webp)
+
+[Bastetania](/Tarnholm/ris-wiki/wiki/regions-Bastetania)
+
 ## Starting characters
 
 | Name | Role | Age |

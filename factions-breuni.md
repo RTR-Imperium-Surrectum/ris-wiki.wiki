@@ -47,6 +47,14 @@ Breuni begins with **1 settlement** and **3,500** people.
 </details>
 
 
+## Homeland
+
+Breuni's homeland is **1** region. Only there can it install the [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) government ([more on homelands](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#breunian)).
+
+![Homeland of Breuni](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-7d19b9f79eaf.webp)
+
+[Breunia](/Tarnholm/ris-wiki/wiki/regions-Breunia)
+
 ## Starting characters
 
 | Name | Role | Age |

@@ -50,6 +50,14 @@ Astures begins with **2 settlements** and **4,700** people.
 </details>
 
 
+## Homeland
+
+Astures's homeland is **3** regions. Only there can it install the [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) government ([more on homelands](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#asturian)).
+
+![Homeland of Astures](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-b449085df4b0.webp)
+
+[Asturia](/Tarnholm/ris-wiki/wiki/regions-Asturia) · [Asturia Septentrionalis](/Tarnholm/ris-wiki/wiki/regions-Asturia_Septentrionalis) · [Zoelaea](/Tarnholm/ris-wiki/wiki/regions-Zoelaea)
+
 ## Starting characters
 
 | Name | Role | Age |

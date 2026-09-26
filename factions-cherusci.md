@@ -47,6 +47,14 @@ Cherusci begins with **1 settlement** and **2,900** people.
 </details>
 
 
+## Homeland
+
+Cherusci's homeland is **1** region. Only there can it install the [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) government ([more on homelands](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#cheruscian)).
+
+![Homeland of Cherusci](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-9e6f4466a97c.webp)
+
+[Cheruscia](/Tarnholm/ris-wiki/wiki/regions-Cheruscia)
+
 ## Starting characters
 
 | Name | Role | Age |

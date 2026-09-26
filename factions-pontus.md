@@ -74,6 +74,14 @@ Pontus begins with **6 settlements** and **15,100** people.
 </details>
 
 
+## Homeland
+
+Pontus's homeland is **3** regions. Only there can it install the [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) government ([more on homelands](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#pontic)).
+
+![Homeland of Pontus](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-fce901726f7f.webp)
+
+[Phanaroia](/Tarnholm/ris-wiki/wiki/regions-Phanaroia) · [Pimolisene](/Tarnholm/ris-wiki/wiki/regions-Pimolisene) · [Pontos](/Tarnholm/ris-wiki/wiki/regions-Pontos)
+
 ## Starting characters
 
 | Name | Role | Age |

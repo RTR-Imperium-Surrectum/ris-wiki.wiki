@@ -50,6 +50,14 @@ Treveri begins with **2 settlements** and **5,200** people.
 </details>
 
 
+## Homeland
+
+Treveri's homeland is **2** regions. Only there can it install the [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) government ([more on homelands](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#treverian)).
+
+![Homeland of Treveri](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-357a0623f0f8.webp)
+
+[Treveria](/Tarnholm/ris-wiki/wiki/regions-Treveria) · [Treveria Orientalis](/Tarnholm/ris-wiki/wiki/regions-Treveria_Orientalis)
+
 ## Starting characters
 
 | Name | Role | Age |

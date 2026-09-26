@@ -47,6 +47,14 @@ Ilici begins with **1 settlement** and **3,000** people.
 </details>
 
 
+## Homeland
+
+Ilici's homeland is **1** region. Only there can it install the [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) government ([more on homelands](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#ilician)).
+
+![Homeland of Ilici](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-9108ea863730.webp)
+
+[Contestania Meridionalis](/Tarnholm/ris-wiki/wiki/regions-Contestania_Meridionalis)
+
 ## Starting characters
 
 | Name | Role | Age |

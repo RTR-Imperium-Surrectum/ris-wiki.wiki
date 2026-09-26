@@ -47,6 +47,14 @@ Arse begins with **1 settlement** and **6,200** people.
 </details>
 
 
+## Homeland
+
+Arse's homeland is **1** region. Only there can it install the [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) government ([more on homelands](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#arsetan)).
+
+![Homeland of Arse](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-ac034b3db1eb.webp)
+
+[Saguntia](/Tarnholm/ris-wiki/wiki/regions-Saguntia)
+
 ## Starting characters
 
 | Name | Role | Age |

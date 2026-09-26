@@ -63,6 +63,14 @@ Byzantium begins with **3 settlements** and **11,200** people.
 </details>
 
 
+## Homeland
+
+Byzantium's homeland is **1** region. Only there can it install the [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) government ([more on homelands](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#byzantine)).
+
+![Homeland of Byzantium](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-47654571465c.webp)
+
+[Bosporos](/Tarnholm/ris-wiki/wiki/regions-Bosporos)
+
 ## Starting characters
 
 | Name | Role | Age |

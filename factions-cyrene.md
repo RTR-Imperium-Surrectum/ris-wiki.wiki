@@ -83,6 +83,14 @@ Cyrene begins with **7 settlements** and **22,300** people.
 </details>
 
 
+## Homeland
+
+Cyrene's homeland is **4** regions. Only there can it install the [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) government ([more on homelands](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#kyrenaean)).
+
+![Homeland of Cyrene](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-df173f7a52f4.webp)
+
+[Barke](/Tarnholm/ris-wiki/wiki/regions-Barke) · [Euesperidai](/Tarnholm/ris-wiki/wiki/regions-Euesperidai) · [Kyrenaike](/Tarnholm/ris-wiki/wiki/regions-Kyrenaike) · [Taucheira](/Tarnholm/ris-wiki/wiki/regions-Taucheira)
+
 ## Starting characters
 
 | Name | Role | Age |

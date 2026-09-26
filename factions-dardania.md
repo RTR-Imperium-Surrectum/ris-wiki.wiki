@@ -53,6 +53,14 @@ Dardania begins with **3 settlements** and **7,100** people.
 </details>
 
 
+## Homeland
+
+Dardania's homeland is **3** regions. Only there can it install the [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) government ([more on homelands](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#dardanian)).
+
+![Homeland of Dardania](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-8ff621f1ace3.webp)
+
+[Anatolike Dardania](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Dardania) · [Dardania](/Tarnholm/ris-wiki/wiki/regions-Dardania) · [Galabria](/Tarnholm/ris-wiki/wiki/regions-Galabria)
+
 ## Starting characters
 
 | Name | Role | Age |

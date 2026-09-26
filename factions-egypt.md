@@ -37,6 +37,14 @@
 
 _This faction holds no settlements at the campaign start._
 
+## Homeland
+
+Egyptians's homeland is **18** regions. Only there can it install the [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) government ([more on homelands](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#egyptian)).
+
+![Homeland of Egyptians](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-7cb8c0e5cbbf.webp)
+
+[Aidaia](/Tarnholm/ris-wiki/wiki/regions-Aidaia) · [Apollonopolites-Latopolites Nomoi](/Tarnholm/ris-wiki/wiki/regions-Apollonopolites-Latopolites_Nomoi) · [Athribites-Leontopolites Nomoi](/Tarnholm/ris-wiki/wiki/regions-Athribites-Leontopolites_Nomoi) · [Boubastites-Arabia Nomoi](/Tarnholm/ris-wiki/wiki/regions-Boubastites-Arabia_Nomoi) · [Hermopolites-Kynopolites Nomoi](/Tarnholm/ris-wiki/wiki/regions-Hermopolites-Kynopolites_Nomoi) · [Heroopolites-Heliopolites Nomoi](/Tarnholm/ris-wiki/wiki/regions-Heroopolites-Heliopolites_Nomoi) · [Koptites-Tentyrites Nomoi](/Tarnholm/ris-wiki/wiki/regions-Koptites-Tentyrites_Nomoi) · [Lykopolites-Hypselites Nomoi](/Tarnholm/ris-wiki/wiki/regions-Lykopolites-Hypselites_Nomoi) · [Memphites-Letopolites Nomoi](/Tarnholm/ris-wiki/wiki/regions-Memphites-Letopolites_Nomoi) · [Mendesios-Diospolites Kato Nomoi](/Tarnholm/ris-wiki/wiki/regions-Mendesios-Diospolites_Kato_Nomoi) · [Ombites Nomos](/Tarnholm/ris-wiki/wiki/regions-Ombites_Nomos) · [Oxyrhynchites-Herakleopolites Nomoi](/Tarnholm/ris-wiki/wiki/regions-Oxyrhynchites-Herakleopolites_Nomoi) · [Panopolites-Antaiopolites Nomoi](/Tarnholm/ris-wiki/wiki/regions-Panopolites-Antaiopolites_Nomoi) · [Pelousiake](/Tarnholm/ris-wiki/wiki/regions-Pelousiake) · [Peri Thebas-Pathyrites Nomos](/Tarnholm/ris-wiki/wiki/regions-Peri_Thebas-Pathyrites_Nomos) · [Saites-Xoites Nomoi](/Tarnholm/ris-wiki/wiki/regions-Saites-Xoites_Nomoi) · [Sebennytes-Bousirites Nomoi](/Tarnholm/ris-wiki/wiki/regions-Sebennytes-Bousirites_Nomoi) · [Tanites-Sethroites Nomoi](/Tarnholm/ris-wiki/wiki/regions-Tanites-Sethroites_Nomoi)
+
 ## Starting characters
 
 _No starting characters are defined for this faction._

@@ -62,6 +62,14 @@ Siraces begins with **2 settlements** and **5,700** people.
 </details>
 
 
+## Homeland
+
+Siraces's homeland is **2** regions. Only there can it install the [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) government ([more on homelands](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#siracian)).
+
+![Homeland of Siraces](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-cce1cc82ad0b.webp)
+
+[Pandaia](/Tarnholm/ris-wiki/wiki/regions-Pandaia) · [Sirakene](/Tarnholm/ris-wiki/wiki/regions-Sirakene)
+
 ## Starting characters
 
 | Name | Role | Age |

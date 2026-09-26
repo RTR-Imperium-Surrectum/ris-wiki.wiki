@@ -65,6 +65,14 @@ Atropatene begins with **3 settlements** and **8,700** people.
 </details>
 
 
+## Homeland
+
+Atropatene's homeland is **2** regions. Only there can it install the [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) government ([more on homelands](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#atropatenian)).
+
+![Homeland of Atropatene](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-111c42f66e89.webp)
+
+[Pedias Atropatene](/Tarnholm/ris-wiki/wiki/regions-Pedias_Atropatene) · [Tracheia Atropatene](/Tarnholm/ris-wiki/wiki/regions-Tracheia_Atropatene)
+
 ## Starting characters
 
 | Name | Role | Age |

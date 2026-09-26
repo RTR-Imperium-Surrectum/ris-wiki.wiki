@@ -50,6 +50,14 @@ Paeonia begins with **2 settlements** and **5,300** people.
 </details>
 
 
+## Homeland
+
+Paeonia's homeland is **5** regions. Only there can it install the [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) government ([more on homelands](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#paionian)).
+
+![Homeland of Paeonia](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-108d4f3b990d.webp)
+
+[Agriania](/Tarnholm/ris-wiki/wiki/regions-Agriania) · [Axios](/Tarnholm/ris-wiki/wiki/regions-Axios) · [Deuriopos-Pelagonia](/Tarnholm/ris-wiki/wiki/regions-Deuriopos-Pelagonia) · [Erigonia](/Tarnholm/ris-wiki/wiki/regions-Erigonia) · [Paionia](/Tarnholm/ris-wiki/wiki/regions-Paionia)
+
 ## Starting characters
 
 | Name | Role | Age |

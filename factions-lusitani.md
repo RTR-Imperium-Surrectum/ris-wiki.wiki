@@ -64,6 +64,14 @@ Lusitanians begins with **2 settlements** and **7,800** people.
 </details>
 
 
+## Homeland
+
+Lusitanians's homeland is **5** regions. Only there can it install the [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) government ([more on homelands](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#lusitanian)).
+
+![Homeland of Lusitanians](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-2915b196ba21.webp)
+
+[Lusitania](/Tarnholm/ris-wiki/wiki/regions-Lusitania) · [Lusitania Occidentalis](/Tarnholm/ris-wiki/wiki/regions-Lusitania_Occidentalis) · [Lusitania Orientalis](/Tarnholm/ris-wiki/wiki/regions-Lusitania_Orientalis) · [Tagia](/Tarnholm/ris-wiki/wiki/regions-Tagia) · [Turdulorum Oppida](/Tarnholm/ris-wiki/wiki/regions-Turdulorum_Oppida)
+
 ## Starting characters
 
 | Name | Role | Age |

@@ -59,6 +59,14 @@ Taurisci begins with **5 settlements** and **11,700** people.
 </details>
 
 
+## Homeland
+
+Taurisci's homeland is **6** regions. Only there can it install the [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) government ([more on homelands](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#tauriscian)).
+
+![Homeland of Taurisci](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-23389b0963fb.webp)
+
+[Hercuniatia](/Tarnholm/ris-wiki/wiki/regions-Hercuniatia) · [Tauriscia](/Tarnholm/ris-wiki/wiki/regions-Tauriscia) · [Tauriscia Centralis](/Tarnholm/ris-wiki/wiki/regions-Tauriscia_Centralis) · [Tauriscia Meridionalis](/Tarnholm/ris-wiki/wiki/regions-Tauriscia_Meridionalis) · [Tauriscia Occidentalis](/Tarnholm/ris-wiki/wiki/regions-Tauriscia_Occidentalis) · [Tauriscia Orientalis](/Tarnholm/ris-wiki/wiki/regions-Tauriscia_Orientalis)
+
 ## Starting characters
 
 | Name | Role | Age |

@@ -71,6 +71,14 @@ Lugii begins with **5 settlements** and **11,200** people.
 </details>
 
 
+## Homeland
+
+Lugii's homeland is **5** regions. Only there can it install the [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) government ([more on homelands](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#lugian)).
+
+![Homeland of Lugii](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-20de49bc4751.webp)
+
+[Haria](/Tarnholm/ris-wiki/wiki/regions-Haria) · [Helisia](/Tarnholm/ris-wiki/wiki/regions-Helisia) · [Helveconia](/Tarnholm/ris-wiki/wiki/regions-Helveconia) · [Manimia](/Tarnholm/ris-wiki/wiki/regions-Manimia) · [Naharvalia](/Tarnholm/ris-wiki/wiki/regions-Naharvalia)
+
 ## Starting characters
 
 | Name | Role | Age |

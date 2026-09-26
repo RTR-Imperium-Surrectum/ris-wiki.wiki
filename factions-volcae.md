@@ -70,6 +70,14 @@ Volcae begins with **4 settlements** and **11,000** people.
 </details>
 
 
+## Homeland
+
+Volcae's homeland is **6** regions. Only there can it install the [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) government ([more on homelands](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#volcaean)).
+
+![Homeland of Volcae](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-d9df21dd6668.webp)
+
+[Arecomicia](/Tarnholm/ris-wiki/wiki/regions-Arecomicia) · [Hercynia](/Tarnholm/ris-wiki/wiki/regions-Hercynia) · [Tectosagia](/Tarnholm/ris-wiki/wiki/regions-Tectosagia) · [Volcaea](/Tarnholm/ris-wiki/wiki/regions-Volcaea) · [Volcaea Orientalis](/Tarnholm/ris-wiki/wiki/regions-Volcaea_Orientalis) · [Volcaea Septentrionalis](/Tarnholm/ris-wiki/wiki/regions-Volcaea_Septentrionalis)
+
 ## Starting characters
 
 | Name | Role | Age |

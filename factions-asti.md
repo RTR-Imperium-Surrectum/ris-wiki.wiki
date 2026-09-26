@@ -47,6 +47,14 @@ Asti begins with **1 settlement** and **3,200** people.
 </details>
 
 
+## Homeland
+
+Asti's homeland is **1** region. Only there can it install the [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) government ([more on homelands](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#astian)).
+
+![Homeland of Asti](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-1ce004135b27.webp)
+
+[Astia](/Tarnholm/ris-wiki/wiki/regions-Astia)
+
 ## Starting characters
 
 | Name | Role | Age |

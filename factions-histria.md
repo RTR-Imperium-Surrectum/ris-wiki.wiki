@@ -47,6 +47,14 @@ Histria begins with **1 settlement** and **3,900** people.
 </details>
 
 
+## Homeland
+
+Histria's homeland is **1** region. Only there can it install the [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) government ([more on homelands](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#istrian)).
+
+![Homeland of Histria](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-20aca784cae6.webp)
+
+[Halmyris](/Tarnholm/ris-wiki/wiki/regions-Halmyris)
+
 ## Starting characters
 
 | Name | Role | Age |

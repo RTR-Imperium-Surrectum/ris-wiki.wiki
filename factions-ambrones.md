@@ -47,6 +47,14 @@ Ambrones begins with **1 settlement** and **2,100** people.
 </details>
 
 
+## Homeland
+
+Ambrones's homeland is **1** region. Only there can it install the [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) government ([more on homelands](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#ambronian)).
+
+![Homeland of Ambrones](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-d345e6392fb8.webp)
+
+[Ambronia](/Tarnholm/ris-wiki/wiki/regions-Ambronia)
+
 ## Starting characters
 
 | Name | Role | Age |

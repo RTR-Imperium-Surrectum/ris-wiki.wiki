@@ -70,6 +70,14 @@ Trinovantes begins with **2 settlements** and **4,400** people.
 </details>
 
 
+## Homeland
+
+Trinovantes's homeland is **2** regions. Only there can it install the [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) government ([more on homelands](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#trinovantian)).
+
+![Homeland of Trinovantes](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-c580e0bf32bb.webp)
+
+[Trinobantia](/Tarnholm/ris-wiki/wiki/regions-Trinobantia) · [Trinobantia Orientalis](/Tarnholm/ris-wiki/wiki/regions-Trinobantia_Orientalis)
+
 ## Starting characters
 
 | Name | Role | Age |

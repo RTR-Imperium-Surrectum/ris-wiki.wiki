@@ -183,6 +183,14 @@ Carthage begins with **41 settlements** and **128,600** people.
 </details>
 
 
+## Homeland
+
+Carthage's homeland is **1** region. Only there can it install the [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) government ([more on homelands](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#carthaginian)).
+
+![Homeland of Carthage](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-371da43fa904.webp)
+
+[Qart-Khadasht](/Tarnholm/ris-wiki/wiki/regions-Qart-Khadasht)
+
 ## Starting characters
 
 | Name | Role | Age |

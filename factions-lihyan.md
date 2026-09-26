@@ -50,6 +50,14 @@ Lihyan begins with **2 settlements** and **3,800** people.
 </details>
 
 
+## Homeland
+
+Lihyan's homeland is **2** regions. Only there can it install the [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) government ([more on homelands](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#lihyanite)).
+
+![Homeland of Lihyan](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-df061ec151ff.webp)
+
+[Lechienia](/Tarnholm/ris-wiki/wiki/regions-Lechienia) · [Notia Lechienia](/Tarnholm/ris-wiki/wiki/regions-Notia_Lechienia)
+
 ## Starting characters
 
 | Name | Role | Age |

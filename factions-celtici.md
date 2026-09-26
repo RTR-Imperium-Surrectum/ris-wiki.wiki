@@ -50,6 +50,14 @@ Celtici begins with **2 settlements** and **4,800** people.
 </details>
 
 
+## Homeland
+
+Celtici's homeland is **5** regions. Only there can it install the [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) government ([more on homelands](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#celtician)).
+
+![Homeland of Celtici](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-b33f45187527.webp)
+
+[Celticia](/Tarnholm/ris-wiki/wiki/regions-Celticia) · [Celticia Maritima](/Tarnholm/ris-wiki/wiki/regions-Celticia_Maritima) · [Celticia Meridionalis](/Tarnholm/ris-wiki/wiki/regions-Celticia_Meridionalis) · [Celticia Occidentalis](/Tarnholm/ris-wiki/wiki/regions-Celticia_Occidentalis) · [Celticia Orientalis](/Tarnholm/ris-wiki/wiki/regions-Celticia_Orientalis)
+
 ## Starting characters
 
 | Name | Role | Age |

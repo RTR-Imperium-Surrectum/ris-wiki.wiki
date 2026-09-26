@@ -47,6 +47,14 @@ Corsi begins with **1 settlement** and **2,300** people.
 </details>
 
 
+## Homeland
+
+Corsi's homeland is **2** regions. Only there can it install the [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) government ([more on homelands](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#corsican)).
+
+![Homeland of Corsi](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-ee468e9abc50.webp)
+
+[Corsica](/Tarnholm/ris-wiki/wiki/regions-Corsica) · [Corsicosardinia](/Tarnholm/ris-wiki/wiki/regions-Corsicosardinia)
+
 ## Starting characters
 
 | Name | Role | Age |

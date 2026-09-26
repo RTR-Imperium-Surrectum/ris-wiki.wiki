@@ -50,6 +50,14 @@ Elis begins with **2 settlements** and **4,900** people.
 </details>
 
 
+## Homeland
+
+Elis's homeland is **1** region. Only there can it install the [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) government ([more on homelands](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#elean)).
+
+![Homeland of Elis](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-877d64a74689.webp)
+
+[Elis](/Tarnholm/ris-wiki/wiki/regions-Elis)
+
 ## Starting characters
 
 | Name | Role | Age |

@@ -56,6 +56,14 @@ Chorasmia begins with **4 settlements** and **9,300** people.
 </details>
 
 
+## Homeland
+
+Chorasmia's homeland is **4** regions. Only there can it install the [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) government ([more on homelands](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#chorasmian)).
+
+![Homeland of Chorasmia](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-b35f85f16191.webp)
+
+[Anatolike Chorasmene](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Chorasmene) · [Boreia Chorasmene](/Tarnholm/ris-wiki/wiki/regions-Boreia_Chorasmene) · [Chorasmene](/Tarnholm/ris-wiki/wiki/regions-Chorasmene) · [Hesperos Chorasmene](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Chorasmene)
+
 ## Starting characters
 
 | Name | Role | Age |

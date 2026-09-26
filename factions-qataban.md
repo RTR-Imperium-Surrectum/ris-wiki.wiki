@@ -53,6 +53,14 @@ Qataban begins with **3 settlements** and **7,000** people.
 </details>
 
 
+## Homeland
+
+Qataban's homeland is **3** regions. Only there can it install the [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) government ([more on homelands](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#qatabanian)).
+
+![Homeland of Qataban](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-40e48cd5366a.webp)
+
+[Haribut](/Tarnholm/ris-wiki/wiki/regions-Haribut) · [Kattabaneia](/Tarnholm/ris-wiki/wiki/regions-Kattabaneia) · [Marda](/Tarnholm/ris-wiki/wiki/regions-Marda)
+
 ## Starting characters
 
 | Name | Role | Age |

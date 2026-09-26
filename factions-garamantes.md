@@ -53,6 +53,14 @@ Garamantes begins with **3 settlements** and **7,900** people.
 </details>
 
 
+## Homeland
+
+Garamantes's homeland is **3** regions. Only there can it install the [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) government ([more on homelands](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#garamantian)).
+
+![Homeland of Garamantes](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-3faa491b62e6.webp)
+
+[Garamantia](/Tarnholm/ris-wiki/wiki/regions-Garamantia) · [Garamantia Occidentalis](/Tarnholm/ris-wiki/wiki/regions-Garamantia_Occidentalis) · [Garamantia Orientalis](/Tarnholm/ris-wiki/wiki/regions-Garamantia_Orientalis)
+
 ## Starting characters
 
 | Name | Role | Age |

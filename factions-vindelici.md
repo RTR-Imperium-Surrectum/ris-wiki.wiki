@@ -56,6 +56,14 @@ Vindelici begins with **4 settlements** and **12,700** people.
 </details>
 
 
+## Homeland
+
+Vindelici's homeland is **6** regions. Only there can it install the [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) government ([more on homelands](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#vindelician)).
+
+![Homeland of Vindelici](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-199e1f706cbf.webp)
+
+[Brigantia-Alpes](/Tarnholm/ris-wiki/wiki/regions-Brigantia-Alpes) · [Catenatia](/Tarnholm/ris-wiki/wiki/regions-Catenatia) · [Cosuanetia](/Tarnholm/ris-wiki/wiki/regions-Cosuanetia) · [Estionia](/Tarnholm/ris-wiki/wiki/regions-Estionia) · [Licatia-Focunatia](/Tarnholm/ris-wiki/wiki/regions-Licatia-Focunatia) · [Rucinatia](/Tarnholm/ris-wiki/wiki/regions-Rucinatia)
+
 ## Starting characters
 
 | Name | Role | Age |

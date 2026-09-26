@@ -56,6 +56,14 @@ Royal Scythians begins with **4 settlements** and **11,100** people.
 </details>
 
 
+## Homeland
+
+Royal Scythians's homeland is **4** regions. Only there can it install the [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) government ([more on homelands](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#royal-scythian)).
+
+![Homeland of Royal Scythians](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-0b3fa50acf7d.webp)
+
+[Basilike Skythia](/Tarnholm/ris-wiki/wiki/regions-Basilike_Skythia) · [Megale Chersonesos](/Tarnholm/ris-wiki/wiki/regions-Megale_Chersonesos) · [Nomadike Skythia](/Tarnholm/ris-wiki/wiki/regions-Nomadike_Skythia) · [Notia Basilike Skythia](/Tarnholm/ris-wiki/wiki/regions-Notia_Basilike_Skythia)
+
 ## Starting characters
 
 | Name | Role | Age |

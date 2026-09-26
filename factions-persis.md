@@ -50,6 +50,14 @@ Persis begins with **2 settlements** and **6,200** people.
 </details>
 
 
+## Homeland
+
+Persis's homeland is **2** regions. Only there can it install the [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) government ([more on homelands](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#persian)).
+
+![Homeland of Persis](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-47711cd7490a.webp)
+
+[Pasargadaia-Kyrtia](/Tarnholm/ris-wiki/wiki/regions-Pasargadaia-Kyrtia) · [Persia](/Tarnholm/ris-wiki/wiki/regions-Persia)
+
 ## Starting characters
 
 | Name | Role | Age |

@@ -72,6 +72,14 @@ Scordisci begins with **4 settlements** and **7,800** people.
 </details>
 
 
+## Homeland
+
+Scordisci's homeland is **2** regions. Only there can it install the [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) government ([more on homelands](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#scordiscian)).
+
+![Homeland of Scordisci](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-5aa949e8feba.webp)
+
+[Boreia Skordiskia](/Tarnholm/ris-wiki/wiki/regions-Boreia_Skordiskia) · [Skordiskia](/Tarnholm/ris-wiki/wiki/regions-Skordiskia)
+
 ## Starting characters
 
 | Name | Role | Age |

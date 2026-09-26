@@ -47,6 +47,14 @@ Lacetani begins with **1 settlement** and **2,400** people.
 </details>
 
 
+## Homeland
+
+Lacetani's homeland is **1** region. Only there can it install the [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) government ([more on homelands](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#lacetanian)).
+
+![Homeland of Lacetani](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-ae2ab627d0e3.webp)
+
+[Lacetania](/Tarnholm/ris-wiki/wiki/regions-Lacetania)
+
 ## Starting characters
 
 | Name | Role | Age |

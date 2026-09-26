@@ -33,6 +33,14 @@
 
 _This faction holds no settlements at the campaign start._
 
+## Homeland
+
+Miletus's homeland is **1** region. Only there can it install the [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) government ([more on homelands](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#milesian)).
+
+![Homeland of Miletus](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-00f80bc176cd.webp)
+
+[Latmikos Kolpos](/Tarnholm/ris-wiki/wiki/regions-Latmikos_Kolpos)
+
 ## Starting characters
 
 _No starting characters are defined for this faction._

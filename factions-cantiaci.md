@@ -50,6 +50,14 @@ Cantiaci begins with **2 settlements** and **4,550** people.
 </details>
 
 
+## Homeland
+
+Cantiaci's homeland is **2** regions. Only there can it install the [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) government ([more on homelands](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#cantiacian)).
+
+![Homeland of Cantiaci](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-c53f59c7ece8.webp)
+
+[Cantiacia](/Tarnholm/ris-wiki/wiki/regions-Cantiacia) · [Cantiacia Orientalis](/Tarnholm/ris-wiki/wiki/regions-Cantiacia_Orientalis)
+
 ## Starting characters
 
 | Name | Role | Age |

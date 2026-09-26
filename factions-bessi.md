@@ -47,6 +47,14 @@ Bessi begins with **1 settlement** and **3,400** people.
 </details>
 
 
+## Homeland
+
+Bessi's homeland is **2** regions. Only there can it install the [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) government ([more on homelands](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#bessian)).
+
+![Homeland of Bessi](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-3136a66b38b2.webp)
+
+[Bessike](/Tarnholm/ris-wiki/wiki/regions-Bessike) · [Diotike](/Tarnholm/ris-wiki/wiki/regions-Diotike)
+
 ## Starting characters
 
 | Name | Role | Age |

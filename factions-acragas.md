@@ -57,6 +57,14 @@ Acragas begins with **1 settlement** and **5,200** people.
 </details>
 
 
+## Homeland
+
+Acragas's homeland is **1** region. Only there can it install the [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) government ([more on homelands](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#akragantine)).
+
+![Homeland of Acragas](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-ada70ec4a8ed.webp)
+
+[Akragas](/Tarnholm/ris-wiki/wiki/regions-Akragas)
+
 ## Starting characters
 
 | Name | Role | Age |

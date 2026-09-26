@@ -50,6 +50,14 @@ Musulamii begins with **2 settlements** and **3,900** people.
 </details>
 
 
+## Homeland
+
+Musulamii's homeland is **5** regions. Only there can it install the [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) government ([more on homelands](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#musulamian)).
+
+![Homeland of Musulamii](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-f962b270adfc.webp)
+
+[Gaetulia](/Tarnholm/ris-wiki/wiki/regions-Gaetulia) · [Gaetulia Septentrionalis](/Tarnholm/ris-wiki/wiki/regions-Gaetulia_Septentrionalis) · [Melanogaetulia](/Tarnholm/ris-wiki/wiki/regions-Melanogaetulia) · [Musulamia](/Tarnholm/ris-wiki/wiki/regions-Musulamia) · [Nicivia-Suburburia](/Tarnholm/ris-wiki/wiki/regions-Nicivia-Suburburia)
+
 ## Starting characters
 
 | Name | Role | Age |

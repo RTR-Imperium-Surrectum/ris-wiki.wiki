@@ -50,6 +50,14 @@ Cantabri begins with **2 settlements** and **4,300** people.
 </details>
 
 
+## Homeland
+
+Cantabri's homeland is **2** regions. Only there can it install the [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) government ([more on homelands](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#cantabrian)).
+
+![Homeland of Cantabri](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-364eb56bd4b9.webp)
+
+[Cantabria](/Tarnholm/ris-wiki/wiki/regions-Cantabria) · [Cantabria Meridionalis](/Tarnholm/ris-wiki/wiki/regions-Cantabria_Meridionalis)
+
 ## Starting characters
 
 | Name | Role | Age |

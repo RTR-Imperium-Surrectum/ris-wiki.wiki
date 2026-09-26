@@ -53,6 +53,14 @@ Gerrha begins with **3 settlements** and **5,200** people.
 </details>
 
 
+## Homeland
+
+Gerrha's homeland is **3** regions. Only there can it install the [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) government ([more on homelands](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#gerrhaean)).
+
+![Homeland of Gerrha](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-be6a77a39260.webp)
+
+[Chattenia](/Tarnholm/ris-wiki/wiki/regions-Chattenia) · [Gerrhaia](/Tarnholm/ris-wiki/wiki/regions-Gerrhaia) · [Hesperos Chattenia](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Chattenia)
+
 ## Starting characters
 
 | Name | Role | Age |

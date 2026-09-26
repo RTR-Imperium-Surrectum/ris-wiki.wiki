@@ -47,6 +47,14 @@ Quadi begins with **1 settlement** and **2,500** people.
 </details>
 
 
+## Homeland
+
+Quadi's homeland is **1** region. Only there can it install the [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) government ([more on homelands](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#quadian)).
+
+![Homeland of Quadi](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-c765c7c16733.webp)
+
+[Quadia Vetus](/Tarnholm/ris-wiki/wiki/regions-Quadia_Vetus)
+
 ## Starting characters
 
 | Name | Role | Age |

@@ -50,6 +50,14 @@ Salassi begins with **2 settlements** and **3,900** people.
 </details>
 
 
+## Homeland
+
+Salassi's homeland is **2** regions. Only there can it install the [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) government ([more on homelands](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#salassian)).
+
+![Homeland of Salassi](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-013d26ecb92f.webp)
+
+[Salassia](/Tarnholm/ris-wiki/wiki/regions-Salassia) · [Salassia Meridionalis](/Tarnholm/ris-wiki/wiki/regions-Salassia_Meridionalis)
+
 ## Starting characters
 
 | Name | Role | Age |

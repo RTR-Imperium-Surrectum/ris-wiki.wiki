@@ -53,6 +53,14 @@ Himyar begins with **3 settlements** and **5,900** people.
 </details>
 
 
+## Homeland
+
+Himyar's homeland is **3** regions. Only there can it install the [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) government ([more on homelands](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#himyarite)).
+
+![Homeland of Himyar](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-9f03f626af7d.webp)
+
+[Anatolike Homeritis](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Homeritis) · [Eudaimon Arabia](/Tarnholm/ris-wiki/wiki/regions-Eudaimon_Arabia) · [Homeritis](/Tarnholm/ris-wiki/wiki/regions-Homeritis)
+
 ## Starting characters
 
 | Name | Role | Age |

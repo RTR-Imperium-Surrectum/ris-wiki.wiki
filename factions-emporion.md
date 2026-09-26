@@ -65,6 +65,14 @@ Emporion begins with **3 settlements** and **11,100** people.
 </details>
 
 
+## Homeland
+
+Emporion's homeland is **1** region. Only there can it install the [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) government ([more on homelands](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#emporitan)).
+
+![Homeland of Emporion](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-46f0e371a697.webp)
+
+[Emporitia](/Tarnholm/ris-wiki/wiki/regions-Emporitia)
+
 ## Starting characters
 
 | Name | Role | Age |

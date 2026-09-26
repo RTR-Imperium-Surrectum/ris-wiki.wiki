@@ -56,6 +56,14 @@ Gortyn begins with **2 settlements** and **6,700** people.
 </details>
 
 
+## Homeland
+
+Gortyn's homeland is **1** region. Only there can it install the [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) government ([more on homelands](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#gortynian)).
+
+![Homeland of Gortyn](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-fb3e14cabeb0.webp)
+
+[Gortynia](/Tarnholm/ris-wiki/wiki/regions-Gortynia)
+
 ## Starting characters
 
 | Name | Role | Age |

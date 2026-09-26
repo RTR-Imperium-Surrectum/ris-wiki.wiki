@@ -74,6 +74,14 @@ Galatians begins with **6 settlements** and **13,600** people.
 </details>
 
 
+## Homeland
+
+Galatians's homeland is **4** regions. Only there can it install the [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) government ([more on homelands](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#galatian)).
+
+![Homeland of Galatians](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-97db04bc0def.webp)
+
+[Anatolike Tolistobogia](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Tolistobogia) · [Tektosagia](/Tarnholm/ris-wiki/wiki/regions-Tektosagia) · [Tolistobogia](/Tarnholm/ris-wiki/wiki/regions-Tolistobogia) · [Trokmia](/Tarnholm/ris-wiki/wiki/regions-Trokmia)
+
 ## Starting characters
 
 | Name | Role | Age |

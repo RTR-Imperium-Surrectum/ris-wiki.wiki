@@ -116,6 +116,14 @@ Bactria begins with **12 settlements** and **32,300** people.
 </details>
 
 
+## Homeland
+
+Bactria's homeland is **5** regions. Only there can it install the [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) government ([more on homelands](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#bactrian)).
+
+![Homeland of Bactria](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-dcad4a590d43.webp)
+
+[Anatolike Baktriane](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Baktriane) · [Boreia Baktriane](/Tarnholm/ris-wiki/wiki/regions-Boreia_Baktriane) · [Mardyenia](/Tarnholm/ris-wiki/wiki/regions-Mardyenia) · [Oxeiane](/Tarnholm/ris-wiki/wiki/regions-Oxeiane) · [Oxos](/Tarnholm/ris-wiki/wiki/regions-Oxos)
+
 ## Starting characters
 
 | Name | Role | Age |

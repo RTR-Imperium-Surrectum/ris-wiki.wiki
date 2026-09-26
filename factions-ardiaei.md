@@ -64,6 +64,14 @@ Ardiaei begins with **2 settlements** and **5,200** people.
 </details>
 
 
+## Homeland
+
+Ardiaei's homeland is **2** regions. Only there can it install the [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) government ([more on homelands](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#ardiaian)).
+
+![Homeland of Ardiaei](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-ae0f0ff70b53.webp)
+
+[Ardiaia](/Tarnholm/ris-wiki/wiki/regions-Ardiaia) · [Narensia](/Tarnholm/ris-wiki/wiki/regions-Narensia)
+
 ## Starting characters
 
 | Name | Role | Age |

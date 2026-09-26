@@ -31,6 +31,14 @@
 
 _This faction holds no settlements at the campaign start._
 
+## Homeland
+
+Osrhoene's homeland is **3** regions. Only there can it install the [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) government ([more on homelands](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#osrhoenian)).
+
+![Homeland of Osrhoene](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-10e5d33652fb.webp)
+
+[Anthemousia](/Tarnholm/ris-wiki/wiki/regions-Anthemousia) · [Kharranu](/Tarnholm/ris-wiki/wiki/regions-Kharranu) · [Osrhoene](/Tarnholm/ris-wiki/wiki/regions-Osrhoene)
+
 ## Starting characters
 
 _No starting characters are defined for this faction._

@@ -53,6 +53,14 @@ Costoboci begins with **3 settlements** and **5,500** people.
 </details>
 
 
+## Homeland
+
+Costoboci's homeland is **3** regions. Only there can it install the [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) government ([more on homelands](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#costobocian)).
+
+![Homeland of Costoboci](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-fe8ce7e9c14c.webp)
+
+[Coisstobocia](/Tarnholm/ris-wiki/wiki/regions-Coisstobocia) · [Coisstobocia Meridionalis](/Tarnholm/ris-wiki/wiki/regions-Coisstobocia_Meridionalis) · [Coisstobocia Transmontana](/Tarnholm/ris-wiki/wiki/regions-Coisstobocia_Transmontana)
+
 ## Starting characters
 
 | Name | Role | Age |

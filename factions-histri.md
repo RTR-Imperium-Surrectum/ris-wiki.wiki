@@ -50,6 +50,14 @@ Histri begins with **2 settlements** and **4,600** people.
 </details>
 
 
+## Homeland
+
+Histri's homeland is **2** regions. Only there can it install the [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) government ([more on homelands](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#histrian)).
+
+![Homeland of Histri](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-2c6ff3ac32ab.webp)
+
+[Histria](/Tarnholm/ris-wiki/wiki/regions-Histria) · [Histria Septentrionalis](/Tarnholm/ris-wiki/wiki/regions-Histria_Septentrionalis)
+
 ## Starting characters
 
 | Name | Role | Age |

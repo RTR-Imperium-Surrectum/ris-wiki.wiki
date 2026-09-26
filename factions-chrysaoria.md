@@ -33,6 +33,14 @@
 
 _This faction holds no settlements at the campaign start._
 
+## Homeland
+
+Chrysaorian League's homeland is **3** regions. Only there can it install the [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) government ([more on homelands](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#chrysaorian)).
+
+![Homeland of Chrysaorian League](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-cee6efca549c.webp)
+
+[Idrias](/Tarnholm/ris-wiki/wiki/regions-Idrias) · [Kalbia](/Tarnholm/ris-wiki/wiki/regions-Kalbia) · [Marsyas](/Tarnholm/ris-wiki/wiki/regions-Marsyas)
+
 ## Starting characters
 
 _No starting characters are defined for this faction._

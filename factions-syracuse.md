@@ -86,6 +86,14 @@ Syracuse begins with **6 settlements** and **26,300** people.
 </details>
 
 
+## Homeland
+
+Syracuse's homeland is **1** region. Only there can it install the [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) government ([more on homelands](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#syracusan)).
+
+![Homeland of Syracuse](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-309a3be10599.webp)
+
+[Trinakria](/Tarnholm/ris-wiki/wiki/regions-Trinakria)
+
 ## Starting characters
 
 | Name | Role | Age |

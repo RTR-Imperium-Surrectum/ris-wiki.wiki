@@ -57,6 +57,14 @@ Parni begins with **1 settlement** and **4,400** people.
 </details>
 
 
+## Homeland
+
+Parni's homeland is **9** regions. Only there can it install the [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) government ([more on homelands](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#parnian)).
+
+![Homeland of Parni](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-c2e3cf2990f9.webp)
+
+[Apauarktikene](/Tarnholm/ris-wiki/wiki/regions-Apauarktikene) · [Komisene](/Tarnholm/ris-wiki/wiki/regions-Komisene) · [Nisaia](/Tarnholm/ris-wiki/wiki/regions-Nisaia) · [Notia Parthia](/Tarnholm/ris-wiki/wiki/regions-Notia_Parthia) · [Parnia](/Tarnholm/ris-wiki/wiki/regions-Parnia) · [Parthia](/Tarnholm/ris-wiki/wiki/regions-Parthia) · [Rhagiane](/Tarnholm/ris-wiki/wiki/regions-Rhagiane) · [Tapyria-Kyrtia](/Tarnholm/ris-wiki/wiki/regions-Tapyria-Kyrtia) · [Xandia-Paria](/Tarnholm/ris-wiki/wiki/regions-Xandia-Paria)
+
 ## Starting characters
 
 | Name | Role | Age |

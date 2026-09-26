@@ -47,6 +47,14 @@ Trapezus begins with **1 settlement** and **3,800** people.
 </details>
 
 
+## Homeland
+
+Trapezus's homeland is **1** region. Only there can it install the [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) government ([more on homelands](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#trapezountine)).
+
+![Homeland of Trapezus](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-beb269dc7ae8.webp)
+
+[Hellenike Makronia](/Tarnholm/ris-wiki/wiki/regions-Hellenike_Makronia)
+
 ## Starting characters
 
 | Name | Role | Age |

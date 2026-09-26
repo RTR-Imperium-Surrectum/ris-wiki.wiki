@@ -50,6 +50,14 @@ Iapodes begins with **2 settlements** and **5,300** people.
 </details>
 
 
+## Homeland
+
+Iapodes's homeland is **1** region. Only there can it install the [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) government ([more on homelands](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#iapodian)).
+
+![Homeland of Iapodes](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-61d0430ad43f.webp)
+
+[Iapodia](/Tarnholm/ris-wiki/wiki/regions-Iapodia)
+
 ## Starting characters
 
 | Name | Role | Age |

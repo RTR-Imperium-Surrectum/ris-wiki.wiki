@@ -47,6 +47,14 @@ Rhoxolani begins with **1 settlement** and **2,900** people.
 </details>
 
 
+## Homeland
+
+Rhoxolani's homeland is **1** region. Only there can it install the [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) government ([more on homelands](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#rhoxolanian)).
+
+![Homeland of Rhoxolani](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-bded631db80f.webp)
+
+[Rhoxolania](/Tarnholm/ris-wiki/wiki/regions-Rhoxolania)
+
 ## Starting characters
 
 | Name | Role | Age |

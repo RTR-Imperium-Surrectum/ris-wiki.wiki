@@ -31,6 +31,14 @@
 
 _This faction holds no settlements at the campaign start._
 
+## Homeland
+
+Commagene's homeland is **2** regions. Only there can it install the [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) government ([more on homelands](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#commagenian)).
+
+![Homeland of Commagene](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-228ee8106fc3.webp)
+
+[Kato Kommagene](/Tarnholm/ris-wiki/wiki/regions-Kato_Kommagene) · [Kommagene](/Tarnholm/ris-wiki/wiki/regions-Kommagene)
+
 ## Starting characters
 
 _No starting characters are defined for this faction._

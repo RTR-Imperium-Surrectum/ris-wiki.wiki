@@ -33,6 +33,14 @@
 
 _This faction holds no settlements at the campaign start._
 
+## Homeland
+
+Thessalian League's homeland is **4** regions. Only there can it install the [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) government ([more on homelands](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#thessalian)).
+
+![Homeland of Thessalian League](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-4f7253989e54.webp)
+
+[Histiaiotis](/Tarnholm/ris-wiki/wiki/regions-Histiaiotis) · [Pelasgiotis](/Tarnholm/ris-wiki/wiki/regions-Pelasgiotis) · [Thessalia](/Tarnholm/ris-wiki/wiki/regions-Thessalia) · [Thessaliotis](/Tarnholm/ris-wiki/wiki/regions-Thessaliotis)
+
 ## Starting characters
 
 _No starting characters are defined for this faction._

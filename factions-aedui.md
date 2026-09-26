@@ -67,6 +67,14 @@ Aedui begins with **3 settlements** and **8,400** people.
 </details>
 
 
+## Homeland
+
+Aedui's homeland is **2** regions. Only there can it install the [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) government ([more on homelands](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#aeduian)).
+
+![Homeland of Aedui](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-90e8286ba893.webp)
+
+[Aeduia](/Tarnholm/ris-wiki/wiki/regions-Aeduia) · [Aeduia Occidentalis](/Tarnholm/ris-wiki/wiki/regions-Aeduia_Occidentalis)
+
 ## Starting characters
 
 | Name | Role | Age |

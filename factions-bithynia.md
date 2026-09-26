@@ -64,6 +64,14 @@ Bithynia begins with **2 settlements** and **6,800** people.
 </details>
 
 
+## Homeland
+
+Bithynia's homeland is **3** regions. Only there can it install the [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) government ([more on homelands](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#bithynian)).
+
+![Homeland of Bithynia](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-5520eba5d2ca.webp)
+
+[Bithynia](/Tarnholm/ris-wiki/wiki/regions-Bithynia) · [Notia Bithynia](/Tarnholm/ris-wiki/wiki/regions-Notia_Bithynia) · [Salone](/Tarnholm/ris-wiki/wiki/regions-Salone)
+
 ## Starting characters
 
 | Name | Role | Age |

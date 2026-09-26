@@ -47,6 +47,14 @@ Chios begins with **1 settlement** and **4,200** people.
 </details>
 
 
+## Homeland
+
+Chios's homeland is **1** region. Only there can it install the [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) government ([more on homelands](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#chian)).
+
+![Homeland of Chios](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-22fd9b762fe8.webp)
+
+[Chios](/Tarnholm/ris-wiki/wiki/regions-Chios)
+
 ## Starting characters
 
 | Name | Role | Age |

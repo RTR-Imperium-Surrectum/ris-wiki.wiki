@@ -47,6 +47,14 @@ Timbuktu begins with **1 settlement** and **4,300** people.
 </details>
 
 
+## Homeland
+
+Timbuktu's homeland is **1** region. Only there can it install the [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) government ([more on homelands](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#timbuktuan)).
+
+![Homeland of Timbuktu](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-55ec67dede87.webp)
+
+[Nigiria Septentrionalis](/Tarnholm/ris-wiki/wiki/regions-Nigiria_Septentrionalis)
+
 ## Starting characters
 
 | Name | Role | Age |

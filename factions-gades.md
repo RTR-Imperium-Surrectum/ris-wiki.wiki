@@ -47,6 +47,14 @@ Gades begins with **1 settlement** and **7,800** people.
 </details>
 
 
+## Homeland
+
+Gades's homeland is **1** region. Only there can it install the [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) government ([more on homelands](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#gaditanian)).
+
+![Homeland of Gades](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-ee66bfc88c42.webp)
+
+[Agadir](/Tarnholm/ris-wiki/wiki/regions-Agadir)
+
 ## Starting characters
 
 | Name | Role | Age |

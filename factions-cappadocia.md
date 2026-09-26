@@ -77,6 +77,14 @@ Cappadocia begins with **5 settlements** and **14,000** people.
 </details>
 
 
+## Homeland
+
+Cappadocia's homeland is **6** regions. Only there can it install the [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) government ([more on homelands](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#cappadocian)).
+
+![Homeland of Cappadocia](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-580ed1f8d350.webp)
+
+[Garsaouritis](/Tarnholm/ris-wiki/wiki/regions-Garsaouritis) · [Kappadokia](/Tarnholm/ris-wiki/wiki/regions-Kappadokia) · [Kappadokike Kilikia](/Tarnholm/ris-wiki/wiki/regions-Kappadokike_Kilikia) · [Melitene](/Tarnholm/ris-wiki/wiki/regions-Melitene) · [Saraouene-Laouiniasene](/Tarnholm/ris-wiki/wiki/regions-Saraouene-Laouiniasene) · [Tyanitis](/Tarnholm/ris-wiki/wiki/regions-Tyanitis)
+
 ## Starting characters
 
 | Name | Role | Age |

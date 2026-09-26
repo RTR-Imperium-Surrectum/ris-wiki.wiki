@@ -136,6 +136,14 @@ Rome begins with **26 settlements** and **78,300** people.
 </details>
 
 
+## Homeland
+
+Rome's homeland is **1** region. Only there can it install the [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) government ([more on homelands](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#roman)).
+
+![Homeland of Rome](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-de5429d6f4fa.webp)
+
+[Roma](/Tarnholm/ris-wiki/wiki/regions-Roma)
+
 ## Starting characters
 
 | Name | Role | Age |

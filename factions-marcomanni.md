@@ -47,6 +47,14 @@ Marcomanni begins with **1 settlement** and **2,400** people.
 </details>
 
 
+## Homeland
+
+Marcomanni's homeland is **1** region. Only there can it install the [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) government ([more on homelands](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#marcomannian)).
+
+![Homeland of Marcomanni](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-21d4c5651fa7.webp)
+
+[Marcomannia Vetus](/Tarnholm/ris-wiki/wiki/regions-Marcomannia_Vetus)
+
 ## Starting characters
 
 | Name | Role | Age |

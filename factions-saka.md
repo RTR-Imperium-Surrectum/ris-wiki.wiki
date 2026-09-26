@@ -66,6 +66,14 @@ Saka begins with **2 settlements** and **5,500** people.
 </details>
 
 
+## Homeland
+
+Saka's homeland is **2** regions. Only there can it install the [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) government ([more on homelands](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#saka)).
+
+![Homeland of Saka](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-f068b1dcc092.webp)
+
+[Sakaia](/Tarnholm/ris-wiki/wiki/regions-Sakaia) · [Sakaraulia](/Tarnholm/ris-wiki/wiki/regions-Sakaraulia)
+
 ## Starting characters
 
 | Name | Role | Age |

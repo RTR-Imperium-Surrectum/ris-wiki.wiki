@@ -47,6 +47,14 @@ Sotiates begins with **1 settlement** and **2,500** people.
 </details>
 
 
+## Homeland
+
+Sotiates's homeland is **1** region. Only there can it install the [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) government ([more on homelands](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#sotiate)).
+
+![Homeland of Sotiates](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-11090f6fc36c.webp)
+
+[Sotiatia](/Tarnholm/ris-wiki/wiki/regions-Sotiatia)
+
 ## Starting characters
 
 | Name | Role | Age |

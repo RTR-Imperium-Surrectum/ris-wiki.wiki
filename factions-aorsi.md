@@ -50,6 +50,14 @@ Aorsi begins with **2 settlements** and **6,600** people.
 </details>
 
 
+## Homeland
+
+Aorsi's homeland is **2** regions. Only there can it install the [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) government ([more on homelands](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#aorsian)).
+
+![Homeland of Aorsi](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-22fefa500372.webp)
+
+[Ano Aorsia](/Tarnholm/ris-wiki/wiki/regions-Ano_Aorsia) · [Aorsia](/Tarnholm/ris-wiki/wiki/regions-Aorsia)
+
 ## Starting characters
 
 | Name | Role | Age |

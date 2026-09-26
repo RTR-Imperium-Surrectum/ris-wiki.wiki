@@ -68,6 +68,14 @@ Boii begins with **4 settlements** and **11,700** people.
 </details>
 
 
+## Homeland
+
+Boii's homeland is **6** regions. Only there can it install the [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) government ([more on homelands](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#boian)).
+
+![Homeland of Boii](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-684c5b004186.webp)
+
+[Boia](/Tarnholm/ris-wiki/wiki/regions-Boia) · [Boia Occidentalis](/Tarnholm/ris-wiki/wiki/regions-Boia_Occidentalis) · [Boihaemum](/Tarnholm/ris-wiki/wiki/regions-Boihaemum) · [Boihaemum Meridionale](/Tarnholm/ris-wiki/wiki/regions-Boihaemum_Meridionale) · [Boihaemum Occidentale](/Tarnholm/ris-wiki/wiki/regions-Boihaemum_Occidentale) · [Boihaemum Orientale](/Tarnholm/ris-wiki/wiki/regions-Boihaemum_Orientale)
+
 ## Starting characters
 
 | Name | Role | Age |

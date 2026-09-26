@@ -62,6 +62,14 @@ Knossos begins with **2 settlements** and **7,100** people.
 </details>
 
 
+## Homeland
+
+Knossos's homeland is **1** region. Only there can it install the [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) government ([more on homelands](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#knossian)).
+
+![Homeland of Knossos](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-00040327e3c4.webp)
+
+[Minoa](/Tarnholm/ris-wiki/wiki/regions-Minoa)
+
 ## Starting characters
 
 | Name | Role | Age |

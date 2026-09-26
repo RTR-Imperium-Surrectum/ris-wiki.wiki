@@ -47,6 +47,14 @@ Mauri begins with **1 settlement** and **5,800** people.
 </details>
 
 
+## Homeland
+
+Mauri's homeland is **4** regions. Only there can it install the [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) government ([more on homelands](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#maurian)).
+
+![Homeland of Mauri](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-f7a44d47ccc9.webp)
+
+[Mauretania](/Tarnholm/ris-wiki/wiki/regions-Mauretania) · [Mauretania Meridionalis](/Tarnholm/ris-wiki/wiki/regions-Mauretania_Meridionalis) · [Mauretania Orientalis](/Tarnholm/ris-wiki/wiki/regions-Mauretania_Orientalis) · [Mauretania Septentrionalis](/Tarnholm/ris-wiki/wiki/regions-Mauretania_Septentrionalis)
+
 ## Starting characters
 
 | Name | Role | Age |

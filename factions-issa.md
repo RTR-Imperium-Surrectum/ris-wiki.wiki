@@ -56,6 +56,14 @@ Issa begins with **4 settlements** and **8,500** people.
 </details>
 
 
+## Homeland
+
+Issa's homeland is **1** region. Only there can it install the [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) government ([more on homelands](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#issaian)).
+
+![Homeland of Issa](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-8befce978e9b.webp)
+
+[Issa](/Tarnholm/ris-wiki/wiki/regions-Issa)
+
 ## Starting characters
 
 | Name | Role | Age |

@@ -53,6 +53,14 @@ Veneti begins with **3 settlements** and **9,000** people.
 </details>
 
 
+## Homeland
+
+Veneti's homeland is **3** regions. Only there can it install the [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) government ([more on homelands](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#venetic)).
+
+![Homeland of Veneti](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-de9b64eb2a14.webp)
+
+[Venetia](/Tarnholm/ris-wiki/wiki/regions-Venetia) · [Venetia Occidentalis](/Tarnholm/ris-wiki/wiki/regions-Venetia_Occidentalis) · [Venetia Orientalis](/Tarnholm/ris-wiki/wiki/regions-Venetia_Orientalis)
+
 ## Starting characters
 
 | Name | Role | Age |

@@ -47,6 +47,14 @@ Caledonii begins with **1 settlement** and **2,200** people.
 </details>
 
 
+## Homeland
+
+Caledonii's homeland is **1** region. Only there can it install the [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) government ([more on homelands](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#caledonian)).
+
+![Homeland of Caledonii](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-d0fa411a05f9.webp)
+
+[Caledonia](/Tarnholm/ris-wiki/wiki/regions-Caledonia)
+
 ## Starting characters
 
 | Name | Role | Age |

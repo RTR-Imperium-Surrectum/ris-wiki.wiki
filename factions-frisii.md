@@ -47,6 +47,14 @@ Frisii begins with **1 settlement** and **2,400** people.
 </details>
 
 
+## Homeland
+
+Frisii's homeland is **1** region. Only there can it install the [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) government ([more on homelands](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#frisian)).
+
+![Homeland of Frisii](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-90baca555c6d.webp)
+
+[Frisia](/Tarnholm/ris-wiki/wiki/regions-Frisia)
+
 ## Starting characters
 
 | Name | Role | Age |

@@ -69,6 +69,14 @@ Semnones begins with **1 settlement** and **4,600** people.
 </details>
 
 
+## Homeland
+
+Semnones's homeland is **1** region. Only there can it install the [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) government ([more on homelands](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#suebian)).
+
+![Homeland of Semnones](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-22347584f1e9.webp)
+
+[Semnonia](/Tarnholm/ris-wiki/wiki/regions-Semnonia)
+
 ## Starting characters
 
 | Name | Role | Age |

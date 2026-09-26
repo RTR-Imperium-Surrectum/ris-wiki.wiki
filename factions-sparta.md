@@ -67,6 +67,14 @@ Sparta begins with **3 settlements** and **8,800** people.
 </details>
 
 
+## Homeland
+
+Sparta's homeland is **2** regions. Only there can it install the [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) government ([more on homelands](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#spartan)).
+
+![Homeland of Sparta](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-2156b339a856.webp)
+
+[Lakonia](/Tarnholm/ris-wiki/wiki/regions-Lakonia) · [Lakonikos Kolpos](/Tarnholm/ris-wiki/wiki/regions-Lakonikos_Kolpos)
+
 ## Starting characters
 
 | Name | Role | Age |

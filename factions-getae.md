@@ -60,6 +60,14 @@ Getae begins with **2 settlements** and **6,400** people.
 </details>
 
 
+## Homeland
+
+Getae's homeland is **2** regions. Only there can it install the [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) government ([more on homelands](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#getic)).
+
+![Homeland of Getae](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-d99a5b2ff3b3.webp)
+
+[Getaia](/Tarnholm/ris-wiki/wiki/regions-Getaia) · [Hesperos Getaia](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Getaia)
+
 ## Starting characters
 
 | Name | Role | Age |

@@ -57,6 +57,14 @@ Messene begins with **1 settlement** and **3,800** people.
 </details>
 
 
+## Homeland
+
+Messene's homeland is **1** region. Only there can it install the [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) government ([more on homelands](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#messenian)).
+
+![Homeland of Messene](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-7af8751bf9b1.webp)
+
+[Messenia](/Tarnholm/ris-wiki/wiki/regions-Messenia)
+
 ## Starting characters
 
 | Name | Role | Age |

@@ -47,6 +47,14 @@ Paphlagonia begins with **1 settlement** and **3,200** people.
 </details>
 
 
+## Homeland
+
+Paphlagonia's homeland is **3** regions. Only there can it install the [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) government ([more on homelands](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#paphlagonian)).
+
+![Homeland of Paphlagonia](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-38457c1952ec.webp)
+
+[Boreia Paphlagonia](/Tarnholm/ris-wiki/wiki/regions-Boreia_Paphlagonia) · [Kimiatene](/Tarnholm/ris-wiki/wiki/regions-Kimiatene) · [Paphlagonia](/Tarnholm/ris-wiki/wiki/regions-Paphlagonia)
+
 ## Starting characters
 
 | Name | Role | Age |

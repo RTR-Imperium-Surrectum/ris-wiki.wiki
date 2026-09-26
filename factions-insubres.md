@@ -62,6 +62,14 @@ Insubres begins with **2 settlements** and **8,900** people.
 </details>
 
 
+## Homeland
+
+Insubres's homeland is **2** regions. Only there can it install the [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) government ([more on homelands](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#insubrian)).
+
+![Homeland of Insubres](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-fa5d2ce99bac.webp)
+
+[Insubria](/Tarnholm/ris-wiki/wiki/regions-Insubria) · [Insubria Meridionalis](/Tarnholm/ris-wiki/wiki/regions-Insubria_Meridionalis)
+
 ## Starting characters
 
 | Name | Role | Age |

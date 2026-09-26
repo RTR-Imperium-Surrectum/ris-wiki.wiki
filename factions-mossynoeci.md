@@ -47,6 +47,14 @@ Mossynoeci begins with **1 settlement** and **2,400** people.
 </details>
 
 
+## Homeland
+
+Mossynoeci's homeland is **1** region. Only there can it install the [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) government ([more on homelands](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#mossynoecian)).
+
+![Homeland of Mossynoeci](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-1709066d2665.webp)
+
+[Mossynoikia](/Tarnholm/ris-wiki/wiki/regions-Mossynoikia)
+
 ## Starting characters
 
 | Name | Role | Age |

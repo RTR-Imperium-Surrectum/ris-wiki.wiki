@@ -50,6 +50,14 @@ Sardinians begins with **2 settlements** and **4,000** people.
 </details>
 
 
+## Homeland
+
+Sardinians's homeland is **2** regions. Only there can it install the [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) government ([more on homelands](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#sardinian)).
+
+![Homeland of Sardinians](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-f0fbbc8bbfc9.webp)
+
+[Balaria](/Tarnholm/ris-wiki/wiki/regions-Balaria) · [Iliensia](/Tarnholm/ris-wiki/wiki/regions-Iliensia)
+
 ## Starting characters
 
 | Name | Role | Age |

@@ -59,6 +59,14 @@ Minaeans begins with **5 settlements** and **11,800** people.
 </details>
 
 
+## Homeland
+
+Minaeans's homeland is **6** regions. Only there can it install the [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) government ([more on homelands](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#minaean)).
+
+![Homeland of Minaeans](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-8a61226ed0e2.webp)
+
+[Boreia Minaia](/Tarnholm/ris-wiki/wiki/regions-Boreia_Minaia) · [Nagran](/Tarnholm/ris-wiki/wiki/regions-Nagran) · [Nalhan](/Tarnholm/ris-wiki/wiki/regions-Nalhan) · [Nashaq](/Tarnholm/ris-wiki/wiki/regions-Nashaq) · [Qarnawu](/Tarnholm/ris-wiki/wiki/regions-Qarnawu) · [Yathil](/Tarnholm/ris-wiki/wiki/regions-Yathil)
+
 ## Starting characters
 
 | Name | Role | Age |

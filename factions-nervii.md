@@ -47,6 +47,14 @@ Nervii begins with **1 settlement** and **3,500** people.
 </details>
 
 
+## Homeland
+
+Nervii's homeland is **1** region. Only there can it install the [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) government ([more on homelands](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#nervian)).
+
+![Homeland of Nervii](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-19c6dd5b9b7e.webp)
+
+[Nervia](/Tarnholm/ris-wiki/wiki/regions-Nervia)
+
 ## Starting characters
 
 | Name | Role | Age |

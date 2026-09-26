@@ -73,6 +73,14 @@ Nabataea begins with **3 settlements** and **7,600** people.
 </details>
 
 
+## Homeland
+
+Nabataea's homeland is **2** regions. Only there can it install the [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) government ([more on homelands](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#nabataean)).
+
+![Homeland of Nabataea](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-241f24e3b77a.webp)
+
+[Hesperos Arabia](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Arabia) · [Raqemo](/Tarnholm/ris-wiki/wiki/regions-Raqemo)
+
 ## Starting characters
 
 | Name | Role | Age |

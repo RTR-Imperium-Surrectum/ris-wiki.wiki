@@ -50,6 +50,14 @@ Albanians begins with **2 settlements** and **4,300** people.
 </details>
 
 
+## Homeland
+
+Albanians's homeland is **2** regions. Only there can it install the [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) government ([more on homelands](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#albanian)).
+
+![Homeland of Albanians](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-ccc671d2a074.webp)
+
+[Albania](/Tarnholm/ris-wiki/wiki/regions-Albania) · [Anatolike Albania](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Albania)
+
 ## Starting characters
 
 | Name | Role | Age |

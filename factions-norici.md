@@ -53,6 +53,14 @@ Norici begins with **3 settlements** and **8,200** people.
 </details>
 
 
+## Homeland
+
+Norici's homeland is **3** regions. Only there can it install the [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) government ([more on homelands](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#norician)).
+
+![Homeland of Norici](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-8143192e9a2e.webp)
+
+[Noricum](/Tarnholm/ris-wiki/wiki/regions-Noricum) · [Noricum Occidentale](/Tarnholm/ris-wiki/wiki/regions-Noricum_Occidentale) · [Noricum Septentrionale](/Tarnholm/ris-wiki/wiki/regions-Noricum_Septentrionale)
+
 ## Starting characters
 
 | Name | Role | Age |

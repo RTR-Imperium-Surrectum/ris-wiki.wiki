@@ -56,6 +56,14 @@ Hadhramaut begins with **4 settlements** and **8,500** people.
 </details>
 
 
+## Homeland
+
+Hadhramaut's homeland is **5** regions. Only there can it install the [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) government ([more on homelands](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#hadhramite)).
+
+![Homeland of Hadhramaut](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-297b07bdb0e9.webp)
+
+[Adramitia](/Tarnholm/ris-wiki/wiki/regions-Adramitia) · [Anatolike Chatramonitaia](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Chatramonitaia) · [Lhabwat](/Tarnholm/ris-wiki/wiki/regions-Lhabwat) · [Omana Kolpos](/Tarnholm/ris-wiki/wiki/regions-Omana_Kolpos) · [Raybun](/Tarnholm/ris-wiki/wiki/regions-Raybun)
+
 ## Starting characters
 
 | Name | Role | Age |

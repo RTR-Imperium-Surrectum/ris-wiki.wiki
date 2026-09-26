@@ -47,6 +47,14 @@ Tencteri begins with **1 settlement** and **3,300** people.
 </details>
 
 
+## Homeland
+
+Tencteri's homeland is **1** region. Only there can it install the [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) government ([more on homelands](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#tencterian)).
+
+![Homeland of Tencteri](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-2e40d3b88c75.webp)
+
+[Tencteria Vetus](/Tarnholm/ris-wiki/wiki/regions-Tencteria_Vetus)
+
 ## Starting characters
 
 | Name | Role | Age |

@@ -80,6 +80,14 @@ Saba begins with **6 settlements** and **15,400** people.
 </details>
 
 
+## Homeland
+
+Saba's homeland is **3** regions. Only there can it install the [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) government ([more on homelands](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#sabaean)).
+
+![Homeland of Saba](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-1c311f7d7912.webp)
+
+[Manahiytim](/Tarnholm/ris-wiki/wiki/regions-Manahiytim) · [Sabaia](/Tarnholm/ris-wiki/wiki/regions-Sabaia) · [Swirwakh](/Tarnholm/ris-wiki/wiki/regions-Swirwakh)
+
 ## Starting characters
 
 | Name | Role | Age |

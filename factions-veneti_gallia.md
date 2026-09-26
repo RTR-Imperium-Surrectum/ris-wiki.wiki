@@ -47,6 +47,14 @@ Veneti (Gauls) begins with **1 settlement** and **4,200** people.
 </details>
 
 
+## Homeland
+
+Veneti (Gauls)'s homeland is **1** region. Only there can it install the [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) government ([more on homelands](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#gallic-venetic)).
+
+![Homeland of Veneti (Gauls)](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-764bc4faa341.webp)
+
+[Venetia-Aremorica](/Tarnholm/ris-wiki/wiki/regions-Venetia-Aremorica)
+
 ## Starting characters
 
 | Name | Role | Age |

@@ -47,6 +47,14 @@ Asta begins with **1 settlement** and **6,000** people.
 </details>
 
 
+## Homeland
+
+Asta's homeland is **1** region. Only there can it install the [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) government ([more on homelands](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#astan)).
+
+![Homeland of Asta](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-ccdaad85efd5.webp)
+
+[Hasta](/Tarnholm/ris-wiki/wiki/regions-Hasta)
+
 ## Starting characters
 
 | Name | Role | Age |

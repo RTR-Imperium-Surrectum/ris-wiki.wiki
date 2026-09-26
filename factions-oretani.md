@@ -50,6 +50,14 @@ Oretani begins with **2 settlements** and **8,600** people.
 </details>
 
 
+## Homeland
+
+Oretani's homeland is **4** regions. Only there can it install the [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) government ([more on homelands](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#oretanian)).
+
+![Homeland of Oretani](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-18a9800d6a28.webp)
+
+[Oretania](/Tarnholm/ris-wiki/wiki/regions-Oretania) · [Oretania Meridionalis](/Tarnholm/ris-wiki/wiki/regions-Oretania_Meridionalis) · [Oretania Orientalis](/Tarnholm/ris-wiki/wiki/regions-Oretania_Orientalis) · [Turdulia Orientalis](/Tarnholm/ris-wiki/wiki/regions-Turdulia_Orientalis)
+
 ## Starting characters
 
 | Name | Role | Age |

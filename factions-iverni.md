@@ -47,6 +47,14 @@ Iverni begins with **1 settlement** and **1,900** people.
 </details>
 
 
+## Homeland
+
+Iverni's homeland is **1** region. Only there can it install the [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) government ([more on homelands](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#ivernian)).
+
+![Homeland of Iverni](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-cc1b0c5e92b8.webp)
+
+[Ivernia Meridionalis](/Tarnholm/ris-wiki/wiki/regions-Ivernia_Meridionalis)
+
 ## Starting characters
 
 | Name | Role | Age |

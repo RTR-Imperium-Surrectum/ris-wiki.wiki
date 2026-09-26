@@ -47,6 +47,14 @@ Cius begins with **1 settlement** and **3,600** people.
 </details>
 
 
+## Homeland
+
+Cius's homeland is **1** region. Only there can it install the [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) government ([more on homelands](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#kian)).
+
+![Homeland of Cius](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-c182ff5d54bd.webp)
+
+[Kianos Kolpos](/Tarnholm/ris-wiki/wiki/regions-Kianos_Kolpos)
+
 ## Starting characters
 
 | Name | Role | Age |

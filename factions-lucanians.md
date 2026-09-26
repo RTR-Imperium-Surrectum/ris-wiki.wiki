@@ -50,6 +50,14 @@ Lucanians begins with **2 settlements** and **4,300** people.
 </details>
 
 
+## Homeland
+
+Lucanians's homeland is **3** regions. Only there can it install the [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) government ([more on homelands](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#lucanian)).
+
+![Homeland of Lucanians](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-d3a04db0f9ea.webp)
+
+[Lucania](/Tarnholm/ris-wiki/wiki/regions-Lucania) · [Lucania Vetus](/Tarnholm/ris-wiki/wiki/regions-Lucania_Vetus) · [Poseidonia](/Tarnholm/ris-wiki/wiki/regions-Poseidonia)
+
 ## Starting characters
 
 | Name | Role | Age |

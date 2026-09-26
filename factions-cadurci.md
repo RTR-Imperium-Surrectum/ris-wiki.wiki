@@ -47,6 +47,14 @@ Cadurci begins with **1 settlement** and **2,800** people.
 </details>
 
 
+## Homeland
+
+Cadurci's homeland is **1** region. Only there can it install the [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) government ([more on homelands](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#cadurcian)).
+
+![Homeland of Cadurci](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-e52ccab5aeb2.webp)
+
+[Cadurcia](/Tarnholm/ris-wiki/wiki/regions-Cadurcia)
+
 ## Starting characters
 
 | Name | Role | Age |

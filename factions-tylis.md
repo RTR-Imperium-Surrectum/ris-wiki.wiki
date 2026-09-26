@@ -62,6 +62,14 @@ Tylis begins with **2 settlements** and **6,100** people.
 </details>
 
 
+## Homeland
+
+Tylis's homeland is **1** region. Only there can it install the [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) government ([more on homelands](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#tylisian)).
+
+![Homeland of Tylis](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-ca771c4bebc6.webp)
+
+[Tyle](/Tarnholm/ris-wiki/wiki/regions-Tyle)
+
 ## Starting characters
 
 | Name | Role | Age |

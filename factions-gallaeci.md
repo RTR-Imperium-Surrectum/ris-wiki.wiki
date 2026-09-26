@@ -50,6 +50,14 @@ Gallaeci begins with **2 settlements** and **3,600** people.
 </details>
 
 
+## Homeland
+
+Gallaeci's homeland is **3** regions. Only there can it install the [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) government ([more on homelands](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#gallaecian)).
+
+![Homeland of Gallaeci](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-a95eb6011b3b.webp)
+
+[Bracarensia](/Tarnholm/ris-wiki/wiki/regions-Bracarensia) · [Bracarensia Septentrionalis](/Tarnholm/ris-wiki/wiki/regions-Bracarensia_Septentrionalis) · [Lucensia Meridionalis](/Tarnholm/ris-wiki/wiki/regions-Lucensia_Meridionalis)
+
 ## Starting characters
 
 | Name | Role | Age |

@@ -80,6 +80,14 @@ Bosporans begins with **8 settlements** and **21,900** people.
 </details>
 
 
+## Homeland
+
+Bosporans's homeland is **5** regions. Only there can it install the [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) government ([more on homelands](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#bosporan)).
+
+![Homeland of Bosporans](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-ffae3165edda.webp)
+
+[Kimmerikos Bosporos](/Tarnholm/ris-wiki/wiki/regions-Kimmerikos_Bosporos) · [Korokondamitis](/Tarnholm/ris-wiki/wiki/regions-Korokondamitis) · [Phanagoreion](/Tarnholm/ris-wiki/wiki/regions-Phanagoreion) · [Sindike](/Tarnholm/ris-wiki/wiki/regions-Sindike) · [Stenopos](/Tarnholm/ris-wiki/wiki/regions-Stenopos)
+
 ## Starting characters
 
 | Name | Role | Age |

@@ -47,6 +47,14 @@ Sinope begins with **1 settlement** and **6,800** people.
 </details>
 
 
+## Homeland
+
+Sinope's homeland is **1** region. Only there can it install the [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) government ([more on homelands](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#sinopian)).
+
+![Homeland of Sinope](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-57a557cb4e0f.webp)
+
+[Sinopeia](/Tarnholm/ris-wiki/wiki/regions-Sinopeia)
+
 ## Starting characters
 
 | Name | Role | Age |

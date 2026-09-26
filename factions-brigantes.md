@@ -56,6 +56,14 @@ Brigantes begins with **4 settlements** and **8,000** people.
 </details>
 
 
+## Homeland
+
+Brigantes's homeland is **4** regions. Only there can it install the [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) government ([more on homelands](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#brigantian)).
+
+![Homeland of Brigantes](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-69e856c5cf06.webp)
+
+[Brigantia](/Tarnholm/ris-wiki/wiki/regions-Brigantia) · [Brigantia Centralis](/Tarnholm/ris-wiki/wiki/regions-Brigantia_Centralis) · [Brigantia Orientalis](/Tarnholm/ris-wiki/wiki/regions-Brigantia_Orientalis) · [Ituna Aestuarium](/Tarnholm/ris-wiki/wiki/regions-Ituna_Aestuarium)
+
 ## Starting characters
 
 | Name | Role | Age |

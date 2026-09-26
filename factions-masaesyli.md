@@ -62,6 +62,14 @@ Masaesyli begins with **2 settlements** and **4,400** people.
 </details>
 
 
+## Homeland
+
+Masaesyli's homeland is **2** regions. Only there can it install the [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) government ([more on homelands](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#masaesylian)).
+
+![Homeland of Masaesyli](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-d45039beb1db.webp)
+
+[Masaesylia Septentrionalis](/Tarnholm/ris-wiki/wiki/regions-Masaesylia_Septentrionalis) · [Shigan](/Tarnholm/ris-wiki/wiki/regions-Shigan)
+
 ## Starting characters
 
 | Name | Role | Age |

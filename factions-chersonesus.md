@@ -50,6 +50,14 @@ Chersonesus begins with **2 settlements** and **5,200** people.
 </details>
 
 
+## Homeland
+
+Chersonesus's homeland is **1** region. Only there can it install the [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) government ([more on homelands](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#chersonesian)).
+
+![Homeland of Chersonesus](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-a3828f7f79d0.webp)
+
+[Mikra Chersonesos](/Tarnholm/ris-wiki/wiki/regions-Mikra_Chersonesos)
+
 ## Starting characters
 
 | Name | Role | Age |

@@ -89,6 +89,14 @@ Indians begins with **15 settlements** and **34,200** people.
 </details>
 
 
+## Homeland
+
+Indians's homeland is **26** regions. Only there can it install the [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) government ([more on homelands](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#indian)).
+
+![Homeland of Indians](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-a7540068013e.webp)
+
+[Abastania](/Tarnholm/ris-wiki/wiki/regions-Abastania) · [Adraistaia](/Tarnholm/ris-wiki/wiki/regions-Adraistaia) · [Agalassia](/Tarnholm/ris-wiki/wiki/regions-Agalassia) · [Arbia](/Tarnholm/ris-wiki/wiki/regions-Arbia) · [Arsa](/Tarnholm/ris-wiki/wiki/regions-Arsa) · [Audoumbaria](/Tarnholm/ris-wiki/wiki/regions-Audoumbaria) · [Chatriaia](/Tarnholm/ris-wiki/wiki/regions-Chatriaia) · [Gandaritis](/Tarnholm/ris-wiki/wiki/regions-Gandaritis) · [Glausaia](/Tarnholm/ris-wiki/wiki/regions-Glausaia) · [Hydaspes](/Tarnholm/ris-wiki/wiki/regions-Hydaspes) · [Indos](/Tarnholm/ris-wiki/wiki/regions-Indos) · [Kaspeiraia](/Tarnholm/ris-wiki/wiki/regions-Kaspeiraia) · [Kathaia](/Tarnholm/ris-wiki/wiki/regions-Kathaia) · [Kounindia](/Tarnholm/ris-wiki/wiki/regions-Kounindia) · [Mallia](/Tarnholm/ris-wiki/wiki/regions-Mallia) · [Mousikania](/Tarnholm/ris-wiki/wiki/regions-Mousikania) · [Oreitaia](/Tarnholm/ris-wiki/wiki/regions-Oreitaia) · [Pandoouia](/Tarnholm/ris-wiki/wiki/regions-Pandoouia) · [Patalene](/Tarnholm/ris-wiki/wiki/regions-Patalene) · [Portikania](/Tarnholm/ris-wiki/wiki/regions-Portikania) · [Samboia](/Tarnholm/ris-wiki/wiki/regions-Samboia) · [Sibia](/Tarnholm/ris-wiki/wiki/regions-Sibia) · [Sogdia-Indos](/Tarnholm/ris-wiki/wiki/regions-Sogdia-Indos) · [Sopeitheia](/Tarnholm/ris-wiki/wiki/regions-Sopeitheia) · [Sydrakaia](/Tarnholm/ris-wiki/wiki/regions-Sydrakaia) · [Syrastrene](/Tarnholm/ris-wiki/wiki/regions-Syrastrene)
+
 ## Starting characters
 
 | Name | Role | Age |

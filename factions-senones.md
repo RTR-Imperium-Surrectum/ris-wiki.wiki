@@ -53,6 +53,14 @@ Senones begins with **3 settlements** and **8,900** people.
 </details>
 
 
+## Homeland
+
+Senones's homeland is **3** regions. Only there can it install the [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) government ([more on homelands](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#senonian)).
+
+![Homeland of Senones](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-364000a0f7f4.webp)
+
+[Senonia](/Tarnholm/ris-wiki/wiki/regions-Senonia) · [Senonia Orientalis](/Tarnholm/ris-wiki/wiki/regions-Senonia_Orientalis) · [Senonia Septentrionalis](/Tarnholm/ris-wiki/wiki/regions-Senonia_Septentrionalis)
+
 ## Starting characters
 
 | Name | Role | Age |

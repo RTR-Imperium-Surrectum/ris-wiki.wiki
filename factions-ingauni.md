@@ -47,6 +47,14 @@ Ingauni begins with **1 settlement** and **2,600** people.
 </details>
 
 
+## Homeland
+
+Ingauni's homeland is **1** region. Only there can it install the [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) government ([more on homelands](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#ingaunian)).
+
+![Homeland of Ingauni](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-9351d6a1e2a7.webp)
+
+[Ingaunia](/Tarnholm/ris-wiki/wiki/regions-Ingaunia)
+
 ## Starting characters
 
 | Name | Role | Age |

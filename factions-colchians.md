@@ -50,6 +50,14 @@ Colchians begins with **2 settlements** and **4,400** people.
 </details>
 
 
+## Homeland
+
+Colchians's homeland is **2** regions. Only there can it install the [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) government ([more on homelands](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#colchian)).
+
+![Homeland of Colchians](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-6e20c9f58da7.webp)
+
+[Kolchis](/Tarnholm/ris-wiki/wiki/regions-Kolchis) · [Notia Kolchis](/Tarnholm/ris-wiki/wiki/regions-Notia_Kolchis)
+
 ## Starting characters
 
 | Name | Role | Age |

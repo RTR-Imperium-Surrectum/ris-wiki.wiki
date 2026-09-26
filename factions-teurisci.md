@@ -50,6 +50,14 @@ Teurisci begins with **2 settlements** and **4,000** people.
 </details>
 
 
+## Homeland
+
+Teurisci's homeland is **2** regions. Only there can it install the [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) government ([more on homelands](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#teuriscian)).
+
+![Homeland of Teurisci](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-b0c9d47a6682.webp)
+
+[Teuriscia](/Tarnholm/ris-wiki/wiki/regions-Teuriscia) · [Teuriscia Occidentalis](/Tarnholm/ris-wiki/wiki/regions-Teuriscia_Occidentalis)
+
 ## Starting characters
 
 | Name | Role | Age |

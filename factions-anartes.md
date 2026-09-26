@@ -53,6 +53,14 @@ Anartes begins with **3 settlements** and **8,700** people.
 </details>
 
 
+## Homeland
+
+Anartes's homeland is **3** regions. Only there can it install the [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) government ([more on homelands](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#anartian)).
+
+![Homeland of Anartes](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-dbf037eda66f.webp)
+
+[Anartia](/Tarnholm/ris-wiki/wiki/regions-Anartia) · [Anartia Orientalis](/Tarnholm/ris-wiki/wiki/regions-Anartia_Orientalis) · [Anartia Septentrionalis](/Tarnholm/ris-wiki/wiki/regions-Anartia_Septentrionalis)
+
 ## Starting characters
 
 | Name | Role | Age |

@@ -56,6 +56,14 @@ Characene begins with **4 settlements** and **9,900** people.
 </details>
 
 
+## Homeland
+
+Characene's homeland is **2** regions. Only there can it install the [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) government ([more on homelands](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#characenian)).
+
+![Homeland of Characene](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-eee963d63970.webp)
+
+[Charakene](/Tarnholm/ris-wiki/wiki/regions-Charakene) · [Notia Charakene](/Tarnholm/ris-wiki/wiki/regions-Notia_Charakene)
+
 ## Starting characters
 
 | Name | Role | Age |

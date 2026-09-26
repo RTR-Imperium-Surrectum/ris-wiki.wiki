@@ -76,6 +76,14 @@ Maurya Empire begins with **6 settlements** and **35,700** people.
 </details>
 
 
+## Homeland
+
+Maurya Empire's homeland is **2** regions. Only there can it install the [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) government ([more on homelands](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#mauryan)).
+
+![Homeland of Maurya Empire](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-f9228b9ba8dc.webp)
+
+[The Road to Methora](/Tarnholm/ris-wiki/wiki/regions-The_Road_to_Methora) · [The Road to Palibothra](/Tarnholm/ris-wiki/wiki/regions-The_Road_to_Palibothra)
+
 ## Starting characters
 
 | Name | Role | Age |

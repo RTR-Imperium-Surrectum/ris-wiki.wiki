@@ -47,6 +47,14 @@ Thamud begins with **1 settlement** and **2,700** people.
 </details>
 
 
+## Homeland
+
+Thamud's homeland is **1** region. Only there can it install the [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) government ([more on homelands](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#thamudean)).
+
+![Homeland of Thamud](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-a18427076826.webp)
+
+[Thamoudaia](/Tarnholm/ris-wiki/wiki/regions-Thamoudaia)
+
 ## Starting characters
 
 | Name | Role | Age |

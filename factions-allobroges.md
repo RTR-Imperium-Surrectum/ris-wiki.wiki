@@ -63,6 +63,14 @@ Allobroges begins with **3 settlements** and **8,700** people.
 </details>
 
 
+## Homeland
+
+Allobroges's homeland is **2** regions. Only there can it install the [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) government ([more on homelands](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#allobrogian)).
+
+![Homeland of Allobroges](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-8690e0d8dfb4.webp)
+
+[Allobrogia](/Tarnholm/ris-wiki/wiki/regions-Allobrogia) · [Lemannus Inferior](/Tarnholm/ris-wiki/wiki/regions-Lemannus_Inferior)
+
 ## Starting characters
 
 | Name | Role | Age |

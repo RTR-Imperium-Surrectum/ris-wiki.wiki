@@ -73,6 +73,14 @@ Chatti begins with **3 settlements** and **7,500** people.
 </details>
 
 
+## Homeland
+
+Chatti's homeland is **3** regions. Only there can it install the [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) government ([more on homelands](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#chattian)).
+
+![Homeland of Chatti](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-35e36eb788cf.webp)
+
+[Canninefatia Vetus](/Tarnholm/ris-wiki/wiki/regions-Canninefatia_Vetus) · [Chattia](/Tarnholm/ris-wiki/wiki/regions-Chattia) · [Marvingia Vetus](/Tarnholm/ris-wiki/wiki/regions-Marvingia_Vetus)
+
 ## Starting characters
 
 | Name | Role | Age |

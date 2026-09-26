@@ -50,6 +50,14 @@ Bruttians begins with **2 settlements** and **5,300** people.
 </details>
 
 
+## Homeland
+
+Bruttians's homeland is **2** regions. Only there can it install the [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) government ([more on homelands](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#bruttian)).
+
+![Homeland of Bruttians](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-14d7247f9cc7.webp)
+
+[Bruttium](/Tarnholm/ris-wiki/wiki/regions-Bruttium) · [Chonia](/Tarnholm/ris-wiki/wiki/regions-Chonia)
+
 ## Starting characters
 
 | Name | Role | Age |

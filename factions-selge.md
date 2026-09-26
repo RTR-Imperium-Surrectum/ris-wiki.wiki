@@ -47,6 +47,14 @@ Selge begins with **1 settlement** and **4,000** people.
 </details>
 
 
+## Homeland
+
+Selge's homeland is **1** region. Only there can it install the [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) government ([more on homelands](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#selgian)).
+
+![Homeland of Selge](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-8818ba495b6a.webp)
+
+[Eurymedoneia](/Tarnholm/ris-wiki/wiki/regions-Eurymedoneia)
+
 ## Starting characters
 
 | Name | Role | Age |

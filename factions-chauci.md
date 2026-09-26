@@ -50,6 +50,14 @@ Chauci begins with **2 settlements** and **4,600** people.
 </details>
 
 
+## Homeland
+
+Chauci's homeland is **2** regions. Only there can it install the [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) government ([more on homelands](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#chaucian)).
+
+![Homeland of Chauci](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-2d717545c7d5.webp)
+
+[Chaucia Maior](/Tarnholm/ris-wiki/wiki/regions-Chaucia_Maior) · [Chaucia Minor](/Tarnholm/ris-wiki/wiki/regions-Chaucia_Minor)
+
 ## Starting characters
 
 | Name | Role | Age |

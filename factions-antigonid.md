@@ -166,6 +166,14 @@ Antigonid Kingdom begins with **34 settlements** and **98,800** people.
 </details>
 
 
+## Homeland
+
+Antigonid Kingdom's homeland is **17** regions. Only there can it install the [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) government ([more on homelands](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#macedonian)).
+
+![Homeland of Antigonid Kingdom](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-e33b9c96b078.webp)
+
+[Amphaxitis](/Tarnholm/ris-wiki/wiki/regions-Amphaxitis) · [Apamene](/Tarnholm/ris-wiki/wiki/regions-Apamene) · [Arsinoites-Aphroditopolites Nomoi](/Tarnholm/ris-wiki/wiki/regions-Arsinoites-Aphroditopolites_Nomoi) · [Bottiaia](/Tarnholm/ris-wiki/wiki/regions-Bottiaia) · [Chalkidike](/Tarnholm/ris-wiki/wiki/regions-Chalkidike) · [Datos](/Tarnholm/ris-wiki/wiki/regions-Datos) · [Emathia](/Tarnholm/ris-wiki/wiki/regions-Emathia) · [Gynaikopolites Nomos](/Tarnholm/ris-wiki/wiki/regions-Gynaikopolites_Nomos) · [Leuke Akte](/Tarnholm/ris-wiki/wiki/regions-Leuke_Akte) · [Magnesia](/Tarnholm/ris-wiki/wiki/regions-Magnesia) · [Mesopotamia](/Tarnholm/ris-wiki/wiki/regions-Mesopotamia) · [Mygdonia](/Tarnholm/ris-wiki/wiki/regions-Mygdonia) · [Notia Bottiaia](/Tarnholm/ris-wiki/wiki/regions-Notia_Bottiaia) · [Pieria](/Tarnholm/ris-wiki/wiki/regions-Pieria) · [Pieria-Syria](/Tarnholm/ris-wiki/wiki/regions-Pieria-Syria) · [Syria](/Tarnholm/ris-wiki/wiki/regions-Syria) · [Thinites-Diospolites Mikros Nomoi](/Tarnholm/ris-wiki/wiki/regions-Thinites-Diospolites_Mikros_Nomoi)
+
 ## Starting characters
 
 | Name | Role | Age |

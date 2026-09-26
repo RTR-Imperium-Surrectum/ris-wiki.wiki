@@ -33,6 +33,14 @@
 
 _This faction holds no settlements at the campaign start._
 
+## Homeland
+
+Italics's homeland is **1** region. Only there can it install the [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) government ([more on homelands](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#italic)).
+
+![Homeland of Italics](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-216e3d121c5c.webp)
+
+[Paelignia-Marsica](/Tarnholm/ris-wiki/wiki/regions-Paelignia-Marsica)
+
 ## Starting characters
 
 _No starting characters are defined for this faction._

@@ -50,6 +50,14 @@ Ilergetes begins with **2 settlements** and **4,100** people.
 </details>
 
 
+## Homeland
+
+Ilergetes's homeland is **2** regions. Only there can it install the [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) government ([more on homelands](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#ilergetian)).
+
+![Homeland of Ilergetes](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-bda2c331c3e0.webp)
+
+[Ilergetia](/Tarnholm/ris-wiki/wiki/regions-Ilergetia) · [Ilergetia Orientalis](/Tarnholm/ris-wiki/wiki/regions-Ilergetia_Orientalis)
+
 ## Starting characters
 
 | Name | Role | Age |

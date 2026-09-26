@@ -59,6 +59,14 @@ Illyrian Kingdom begins with **5 settlements** and **16,800** people.
 </details>
 
 
+## Homeland
+
+Illyrian Kingdom's homeland is **1** region. Only there can it install the [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) government ([more on homelands](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#illyrian-kingdom)).
+
+![Homeland of Illyrian Kingdom](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-8b5f9accaf36.webp)
+
+[Taulantia](/Tarnholm/ris-wiki/wiki/regions-Taulantia)
+
 ## Starting characters
 
 | Name | Role | Age |

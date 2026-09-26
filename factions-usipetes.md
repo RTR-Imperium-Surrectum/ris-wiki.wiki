@@ -47,6 +47,14 @@ Usipetes begins with **1 settlement** and **3,000** people.
 </details>
 
 
+## Homeland
+
+Usipetes's homeland is **1** region. Only there can it install the [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) government ([more on homelands](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#usipetan)).
+
+![Homeland of Usipetes](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-29416f1c8604.webp)
+
+[Usipetia Vetus](/Tarnholm/ris-wiki/wiki/regions-Usipetia_Vetus)
+
 ## Starting characters
 
 | Name | Role | Age |

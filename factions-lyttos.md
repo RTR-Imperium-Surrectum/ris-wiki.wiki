@@ -50,6 +50,14 @@ Lyttos begins with **2 settlements** and **5,700** people.
 </details>
 
 
+## Homeland
+
+Lyttos's homeland is **1** region. Only there can it install the [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) government ([more on homelands](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#lyttian)).
+
+![Homeland of Lyttos](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-2f20c355badd.webp)
+
+[Lyttos](/Tarnholm/ris-wiki/wiki/regions-Lyttos)
+
 ## Starting characters
 
 | Name | Role | Age |

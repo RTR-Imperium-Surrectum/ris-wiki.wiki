@@ -68,6 +68,14 @@ Odrysian Kingdom begins with **2 settlements** and **5,200** people.
 </details>
 
 
+## Homeland
+
+Odrysian Kingdom's homeland is **6** regions. Only there can it install the [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) government ([more on homelands](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#odrysian)).
+
+![Homeland of Odrysian Kingdom](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-ae6c1001f365.webp)
+
+[Basilike Brenaia](/Tarnholm/ris-wiki/wiki/regions-Odrysia) · [Brenaia](/Tarnholm/ris-wiki/wiki/regions-Brenaia) · [Eumolpia](/Tarnholm/ris-wiki/wiki/regions-Eumolpia) · [Kabylia](/Tarnholm/ris-wiki/wiki/regions-Kabylia) · [Koilaletia](/Tarnholm/ris-wiki/wiki/regions-Koilaletia) · [Pyrogeria](/Tarnholm/ris-wiki/wiki/regions-Pyrogeria)
+
 ## Starting characters
 
 | Name | Role | Age |

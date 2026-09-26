@@ -50,6 +50,14 @@ Salluvii begins with **2 settlements** and **5,900** people.
 </details>
 
 
+## Homeland
+
+Salluvii's homeland is **2** regions. Only there can it install the [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) government ([more on homelands](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#salluvian)).
+
+![Homeland of Salluvii](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-a158750b6c33.webp)
+
+[Avaticia](/Tarnholm/ris-wiki/wiki/regions-Avaticia) · [Salluvia](/Tarnholm/ris-wiki/wiki/regions-Salluvia)
+
 ## Starting characters
 
 | Name | Role | Age |

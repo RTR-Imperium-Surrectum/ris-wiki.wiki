@@ -56,6 +56,14 @@ Eravisci begins with **4 settlements** and **7,900** people.
 </details>
 
 
+## Homeland
+
+Eravisci's homeland is **4** regions. Only there can it install the [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) government ([more on homelands](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#eraviscian)).
+
+![Homeland of Eravisci](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-19620e4ffb75.webp)
+
+[Eraviscia](/Tarnholm/ris-wiki/wiki/regions-Eraviscia) · [Eraviscia Occidentalis](/Tarnholm/ris-wiki/wiki/regions-Eraviscia_Occidentalis) · [Eraviscia Orientalis](/Tarnholm/ris-wiki/wiki/regions-Eraviscia_Orientalis) · [Eraviscia Septentrionalis](/Tarnholm/ris-wiki/wiki/regions-Eraviscia_Septentrionalis)
+
 ## Starting characters
 
 | Name | Role | Age |

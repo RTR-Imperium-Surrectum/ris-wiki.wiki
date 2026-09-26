@@ -33,6 +33,14 @@
 
 _This faction holds no settlements at the campaign start._
 
+## Homeland
+
+Lycian League's homeland is **6** regions. Only there can it install the [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) government ([more on homelands](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#lycian)).
+
+![Homeland of Lycian League](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-b37ec46329a5.webp)
+
+[Arinna](/Tarnholm/ris-wiki/wiki/regions-Arinna) · [Lykia](/Tarnholm/ris-wiki/wiki/regions-Lykia) · [Myros](/Tarnholm/ris-wiki/wiki/regions-Myros) · [Telmessis](/Tarnholm/ris-wiki/wiki/regions-Telmessis) · [Tlawa](/Tarnholm/ris-wiki/wiki/regions-Tlawa) · [Tsenmure](/Tarnholm/ris-wiki/wiki/regions-Tsenmure)
+
 ## Starting characters
 
 _No starting characters are defined for this faction._

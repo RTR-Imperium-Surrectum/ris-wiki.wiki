@@ -47,6 +47,14 @@ Sarsinates begins with **1 settlement** and **3,200** people.
 </details>
 
 
+## Homeland
+
+Sarsinates's homeland is **1** region. Only there can it install the [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) government ([more on homelands](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#sarsinate)).
+
+![Homeland of Sarsinates](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-ed765463d88d.webp)
+
+[Sassinia](/Tarnholm/ris-wiki/wiki/regions-Sassinia)
+
 ## Starting characters
 
 | Name | Role | Age |

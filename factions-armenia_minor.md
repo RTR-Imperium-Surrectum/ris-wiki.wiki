@@ -53,6 +53,14 @@ Armenia Minor begins with **3 settlements** and **6,300** people.
 </details>
 
 
+## Homeland
+
+Armenia Minor's homeland is **3** regions. Only there can it install the [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) government ([more on homelands](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#lesser-armenian)).
+
+![Homeland of Armenia Minor](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-fa931a60b372.webp)
+
+[Akilisene](/Tarnholm/ris-wiki/wiki/regions-Akilisene) · [Karanitis](/Tarnholm/ris-wiki/wiki/regions-Karanitis) · [Mikra Armenia](/Tarnholm/ris-wiki/wiki/regions-Mikra_Armenia)
+
 ## Starting characters
 
 | Name | Role | Age |

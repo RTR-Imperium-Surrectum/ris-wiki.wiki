@@ -68,6 +68,14 @@ Pergamon begins with **2 settlements** and **7,500** people.
 </details>
 
 
+## Homeland
+
+Pergamon's homeland is **1** region. Only there can it install the [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) government ([more on homelands](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#pergamene)).
+
+![Homeland of Pergamon](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-202aaacc0981.webp)
+
+[Kaikia](/Tarnholm/ris-wiki/wiki/regions-Kaikia)
+
 ## Starting characters
 
 | Name | Role | Age |

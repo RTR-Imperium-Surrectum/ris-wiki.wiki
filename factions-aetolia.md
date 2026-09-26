@@ -70,6 +70,14 @@ Aetolian League begins with **4 settlements** and **10,100** people.
 </details>
 
 
+## Homeland
+
+Aetolian League's homeland is **1** region. Only there can it install the [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) government ([more on homelands](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#aitolian)).
+
+![Homeland of Aetolian League](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-c8ca8bc935ef.webp)
+
+[Aitolia](/Tarnholm/ris-wiki/wiki/regions-Aitolia)
+
 ## Starting characters
 
 | Name | Role | Age |

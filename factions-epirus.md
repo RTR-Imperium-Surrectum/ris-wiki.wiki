@@ -87,6 +87,14 @@ Epirus begins with **9 settlements** and **23,700** people.
 </details>
 
 
+## Homeland
+
+Epirus's homeland is **7** regions. Only there can it install the [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) government ([more on homelands](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#epirote)).
+
+![Homeland of Epirus](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-2bfab0212f4d.webp)
+
+[Ambrakikos Kolpos](/Tarnholm/ris-wiki/wiki/regions-Ambrakikos_Kolpos) · [Ano Chaonia](/Tarnholm/ris-wiki/wiki/regions-Ano_Chaonia) · [Chaonia](/Tarnholm/ris-wiki/wiki/regions-Chaonia) · [Hellas](/Tarnholm/ris-wiki/wiki/regions-Hellas) · [Molossia](/Tarnholm/ris-wiki/wiki/regions-Molossia) · [Thesprotia](/Tarnholm/ris-wiki/wiki/regions-Thesprotia) · [Tymphaia](/Tarnholm/ris-wiki/wiki/regions-Tymphaia)
+
 ## Starting characters
 
 | Name | Role | Age |

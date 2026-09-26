@@ -47,6 +47,14 @@ Capua begins with **1 settlement** and **9,000** people.
 </details>
 
 
+## Homeland
+
+Capua's homeland is **1** region. Only there can it install the [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) government ([more on homelands](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#capuan)).
+
+![Homeland of Capua](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-5acc6a21e45c.webp)
+
+[Campania](/Tarnholm/ris-wiki/wiki/regions-Campania)
+
 ## Starting characters
 
 | Name | Role | Age |

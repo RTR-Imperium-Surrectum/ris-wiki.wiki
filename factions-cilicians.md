@@ -33,6 +33,14 @@
 
 _This faction holds no settlements at the campaign start._
 
+## Homeland
+
+Cilician Pirates's homeland is **2** regions. Only there can it install the [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) government ([more on homelands](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#cilician)).
+
+![Homeland of Cilician Pirates](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-1328e9d8c397.webp)
+
+[Hesperos Tracheiotis](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Tracheiotis) · [Notia Tracheiotis](/Tarnholm/ris-wiki/wiki/regions-Notia_Tracheiotis)
+
 ## Starting characters
 
 _No starting characters are defined for this faction._

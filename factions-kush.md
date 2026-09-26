@@ -78,6 +78,14 @@ Kush begins with **8 settlements** and **21,300** people.
 </details>
 
 
+## Homeland
+
+Kush's homeland is **8** regions. Only there can it install the [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) government ([more on homelands](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#kushite)).
+
+![Homeland of Kush](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-7c7ecdde1f25.webp)
+
+[Aborepi](/Tarnholm/ris-wiki/wiki/regions-Aborepi) · [Euonymitaia](/Tarnholm/ris-wiki/wiki/regions-Euonymitaia) · [Medwi](/Tarnholm/ris-wiki/wiki/regions-Medwi) · [Napa](/Tarnholm/ris-wiki/wiki/regions-Napa) · [Notia Euonymitaia](/Tarnholm/ris-wiki/wiki/regions-Notia_Euonymitaia) · [Notia Meroitis](/Tarnholm/ris-wiki/wiki/regions-Notia_Meroitis) · [Pedeme](/Tarnholm/ris-wiki/wiki/regions-Pedeme) · [Sirtibis](/Tarnholm/ris-wiki/wiki/regions-Sirtibis)
+
 ## Starting characters
 
 | Name | Role | Age |

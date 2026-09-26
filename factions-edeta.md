@@ -63,6 +63,14 @@ Edeta begins with **1 settlement** and **3,700** people.
 </details>
 
 
+## Homeland
+
+Edeta's homeland is **1** region. Only there can it install the [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) government ([more on homelands](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#edetanian)).
+
+![Homeland of Edeta](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-bccaa4b27e80.webp)
+
+[Edetania](/Tarnholm/ris-wiki/wiki/regions-Edetania)
+
 ## Starting characters
 
 | Name | Role | Age |

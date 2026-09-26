@@ -59,6 +59,14 @@ Pontic Pentapolis begins with **5 settlements** and **17,300** people.
 </details>
 
 
+## Homeland
+
+Pontic Pentapolis's homeland is **5** regions. Only there can it install the [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) government ([more on homelands](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#pentapolitan)).
+
+![Homeland of Pontic Pentapolis](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-a7fdbdc85ea2.webp)
+
+[Antheia](/Tarnholm/ris-wiki/wiki/regions-Antheia) · [Kallatia](/Tarnholm/ris-wiki/wiki/regions-Kallatia) · [Mesambria](/Tarnholm/ris-wiki/wiki/regions-Mesambria) · [Odessia](/Tarnholm/ris-wiki/wiki/regions-Odessia) · [Tomea](/Tarnholm/ris-wiki/wiki/regions-Tomea)
+
 ## Starting characters
 
 | Name | Role | Age |

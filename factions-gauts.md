@@ -53,6 +53,14 @@ Gauts begins with **3 settlements** and **5,300** people.
 </details>
 
 
+## Homeland
+
+Gauts's homeland is **3** regions. Only there can it install the [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) government ([more on homelands](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#gothonic)).
+
+![Homeland of Gauts](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-cd6877e5941d.webp)
+
+[Gutia](/Tarnholm/ris-wiki/wiki/regions-Gutia) · [Gutia Orientalis](/Tarnholm/ris-wiki/wiki/regions-Gutia_Orientalis) · [Insula Gutarum](/Tarnholm/ris-wiki/wiki/regions-Insula_Gutarum)
+
 ## Starting characters
 
 | Name | Role | Age |

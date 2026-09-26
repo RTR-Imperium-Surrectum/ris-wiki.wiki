@@ -56,6 +56,14 @@ Liburni begins with **4 settlements** and **8,700** people.
 </details>
 
 
+## Homeland
+
+Liburni's homeland is **5** regions. Only there can it install the [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) government ([more on homelands](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#liburnian)).
+
+![Homeland of Liburni](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-93409f59ae9d.webp)
+
+[Liburnia](/Tarnholm/ris-wiki/wiki/regions-Liburnia) · [Liburnia Orientalis](/Tarnholm/ris-wiki/wiki/regions-Liburnia_Orientalis) · [Liburnia Septentrionalis](/Tarnholm/ris-wiki/wiki/regions-Liburnia_Septentrionalis) · [Seniensia](/Tarnholm/ris-wiki/wiki/regions-Seniensia) · [Sinus Liburnicus](/Tarnholm/ris-wiki/wiki/regions-Sinus_Liburnicus)
+
 ## Starting characters
 
 | Name | Role | Age |

@@ -63,6 +63,14 @@ Arevaci begins with **3 settlements** and **9,200** people.
 </details>
 
 
+## Homeland
+
+Arevaci's homeland is **5** regions. Only there can it install the [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) government ([more on homelands](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#arevacian)).
+
+![Homeland of Arevaci](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-9698a9c24d2c.webp)
+
+[Arevacia](/Tarnholm/ris-wiki/wiki/regions-Arevacia) · [Arevacia Centralis](/Tarnholm/ris-wiki/wiki/regions-Arevacia_Centralis) · [Arevacia Meridionalis](/Tarnholm/ris-wiki/wiki/regions-Arevacia_Meridionalis) · [Arevacia Occidentalis](/Tarnholm/ris-wiki/wiki/regions-Arevacia_Occidentalis) · [Arevacia Septentrionalis](/Tarnholm/ris-wiki/wiki/regions-Arevacia_Septentrionalis)
+
 ## Starting characters
 
 | Name | Role | Age |

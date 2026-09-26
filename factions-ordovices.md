@@ -50,6 +50,14 @@ Ordovices begins with **2 settlements** and **3,700** people.
 </details>
 
 
+## Homeland
+
+Ordovices's homeland is **3** regions. Only there can it install the [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) government ([more on homelands](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#ordovician)).
+
+![Homeland of Ordovices](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-36aeee7d61f7.webp)
+
+[Mona](/Tarnholm/ris-wiki/wiki/regions-Mona) · [Ordovicia](/Tarnholm/ris-wiki/wiki/regions-Ordovicia) · [Ordovicia Meridionalis](/Tarnholm/ris-wiki/wiki/regions-Ordovicia_Meridionalis)
+
 ## Starting characters
 
 | Name | Role | Age |

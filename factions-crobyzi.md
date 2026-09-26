@@ -47,6 +47,14 @@ Crobyzi begins with **1 settlement** and **2,700** people.
 </details>
 
 
+## Homeland
+
+Crobyzi's homeland is **1** region. Only there can it install the [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) government ([more on homelands](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#crobyzian)).
+
+![Homeland of Crobyzi](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-e325f97c0574.webp)
+
+[Krobyzia](/Tarnholm/ris-wiki/wiki/regions-Krobyzia)
+
 ## Starting characters
 
 | Name | Role | Age |

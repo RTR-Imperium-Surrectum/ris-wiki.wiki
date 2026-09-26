@@ -50,6 +50,14 @@ Vascones begins with **2 settlements** and **3,800** people.
 </details>
 
 
+## Homeland
+
+Vascones's homeland is **3** regions. Only there can it install the [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) government ([more on homelands](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#vasconian)).
+
+![Homeland of Vascones](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-544910b74c43.webp)
+
+[Vasconia](/Tarnholm/ris-wiki/wiki/regions-Vasconia) · [Vasconia Maritima](/Tarnholm/ris-wiki/wiki/regions-Vasconia_Maritima) · [Vasconia Meridionalis](/Tarnholm/ris-wiki/wiki/regions-Vasconia_Meridionalis)
+
 ## Starting characters
 
 | Name | Role | Age |

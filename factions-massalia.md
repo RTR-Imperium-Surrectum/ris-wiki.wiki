@@ -65,6 +65,14 @@ Massalia begins with **3 settlements** and **9,700** people.
 </details>
 
 
+## Homeland
+
+Massalia's homeland is **3** regions. Only there can it install the [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) government ([more on homelands](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#massaliote)).
+
+![Homeland of Massalia](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-077ec8d092b1.webp)
+
+[Hellenike Arekomikia](/Tarnholm/ris-wiki/wiki/regions-Hellenike_Arekomikia) · [Hellenike Dekiataia](/Tarnholm/ris-wiki/wiki/regions-Hellenike_Dekiataia) · [Segobrigia](/Tarnholm/ris-wiki/wiki/regions-Segobrigia)
+
 ## Starting characters
 
 | Name | Role | Age |

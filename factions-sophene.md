@@ -56,6 +56,14 @@ Sophene begins with **4 settlements** and **9,300** people.
 </details>
 
 
+## Homeland
+
+Sophene's homeland is **2** regions. Only there can it install the [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) government ([more on homelands](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#sophenian)).
+
+![Homeland of Sophene](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-536e181dea9a.webp)
+
+[Hesperos Sophene](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Sophene) · [Sophene](/Tarnholm/ris-wiki/wiki/regions-Sophene)
+
 ## Starting characters
 
 | Name | Role | Age |

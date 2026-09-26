@@ -50,6 +50,14 @@ Samnites begins with **2 settlements** and **4,100** people.
 </details>
 
 
+## Homeland
+
+Samnites's homeland is **3** regions. Only there can it install the [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) government ([more on homelands](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#samnite)).
+
+![Homeland of Samnites](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-f01c9473ef1a.webp)
+
+[Hirpinia](/Tarnholm/ris-wiki/wiki/regions-Hirpinia) · [Pentria-Carricinia](/Tarnholm/ris-wiki/wiki/regions-Pentria-Carricinia) · [Samnium](/Tarnholm/ris-wiki/wiki/regions-Samnium)
+
 ## Starting characters
 
 | Name | Role | Age |

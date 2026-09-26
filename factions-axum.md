@@ -47,6 +47,14 @@ Axum begins with **1 settlement** and **3,000** people.
 </details>
 
 
+## Homeland
+
+Axum's homeland is **1** region. Only there can it install the [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) government ([more on homelands](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#axumite)).
+
+![Homeland of Axum](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-622ff153a7e8.webp)
+
+[Axoumitis](/Tarnholm/ris-wiki/wiki/regions-Axoumitis)
+
 ## Starting characters
 
 | Name | Role | Age |

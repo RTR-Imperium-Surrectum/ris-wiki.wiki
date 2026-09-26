@@ -47,6 +47,14 @@ Dentheletae begins with **1 settlement** and **2,600** people.
 </details>
 
 
+## Homeland
+
+Dentheletae's homeland is **1** region. Only there can it install the [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) government ([more on homelands](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#dentheletan)).
+
+![Homeland of Dentheletae](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-8554df72905a.webp)
+
+[Denthelentike](/Tarnholm/ris-wiki/wiki/regions-Denthelentike)
+
 ## Starting characters
 
 | Name | Role | Age |

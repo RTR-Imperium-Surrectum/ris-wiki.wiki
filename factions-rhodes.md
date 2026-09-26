@@ -86,6 +86,14 @@ Rhodes begins with **2 settlements** and **10,600** people.
 </details>
 
 
+## Homeland
+
+Rhodes's homeland is **2** regions. Only there can it install the [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) government ([more on homelands](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#rhodian)).
+
+![Homeland of Rhodes](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-14039ee41386.webp)
+
+[Notios Rhodos](/Tarnholm/ris-wiki/wiki/regions-Notios_Rhodos) · [Rhodos](/Tarnholm/ris-wiki/wiki/regions-Rhodos)
+
 ## Starting characters
 
 | Name | Role | Age |

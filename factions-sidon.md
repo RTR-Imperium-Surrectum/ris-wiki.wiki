@@ -47,6 +47,14 @@ Sidon begins with **1 settlement** and **6,400** people.
 </details>
 
 
+## Homeland
+
+Sidon's homeland is **1** region. Only there can it install the [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) government ([more on homelands](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#sidonian)).
+
+![Homeland of Sidon](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-9cb48710abea.webp)
+
+[Zidun](/Tarnholm/ris-wiki/wiki/regions-Zidun)
+
 ## Starting characters
 
 | Name | Role | Age |

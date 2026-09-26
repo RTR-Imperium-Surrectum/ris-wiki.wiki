@@ -50,6 +50,14 @@ Carpetani begins with **2 settlements** and **5,900** people.
 </details>
 
 
+## Homeland
+
+Carpetani's homeland is **3** regions. Only there can it install the [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) government ([more on homelands](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#carpetanian)).
+
+![Homeland of Carpetani](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-7cf902d56d89.webp)
+
+[Carpetania](/Tarnholm/ris-wiki/wiki/regions-Carpetania) · [Carpetania Meridionalis](/Tarnholm/ris-wiki/wiki/regions-Carpetania_Meridionalis) · [Carpetania Septentrionalis](/Tarnholm/ris-wiki/wiki/regions-Carpetania_Septentrionalis)
+
 ## Starting characters
 
 | Name | Role | Age |

@@ -53,6 +53,14 @@ Sequani begins with **3 settlements** and **8,000** people.
 </details>
 
 
+## Homeland
+
+Sequani's homeland is **3** regions. Only there can it install the [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) government ([more on homelands](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#sequanian)).
+
+![Homeland of Sequani](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-90250f4c313b.webp)
+
+[Sequania](/Tarnholm/ris-wiki/wiki/regions-Sequania) · [Sequania Meridionalis](/Tarnholm/ris-wiki/wiki/regions-Sequania_Meridionalis) · [Sequania Orientalis](/Tarnholm/ris-wiki/wiki/regions-Sequania_Orientalis)
+
 ## Starting characters
 
 | Name | Role | Age |

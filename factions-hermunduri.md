@@ -47,6 +47,14 @@ Hermunduri begins with **1 settlement** and **2,400** people.
 </details>
 
 
+## Homeland
+
+Hermunduri's homeland is **1** region. Only there can it install the [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) government ([more on homelands](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#hermundurian)).
+
+![Homeland of Hermunduri](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-c37a39b88774.webp)
+
+[Hermunduria](/Tarnholm/ris-wiki/wiki/regions-Hermunduria)
+
 ## Starting characters
 
 | Name | Role | Age |

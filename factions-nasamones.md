@@ -50,6 +50,14 @@ Nasamones begins with **2 settlements** and **3,600** people.
 </details>
 
 
+## Homeland
+
+Nasamones's homeland is **1** region. Only there can it install the [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) government ([more on homelands](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#nasamonian)).
+
+![Homeland of Nasamones](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-e12dd5cacf7e.webp)
+
+[Nasamonia](/Tarnholm/ris-wiki/wiki/regions-Nasamonia)
+
 ## Starting characters
 
 | Name | Role | Age |

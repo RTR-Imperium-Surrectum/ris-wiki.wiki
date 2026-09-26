@@ -56,6 +56,14 @@ Durotriges begins with **4 settlements** and **7,500** people.
 </details>
 
 
+## Homeland
+
+Durotriges's homeland is **4** regions. Only there can it install the [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) government ([more on homelands](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#durotrigian)).
+
+![Homeland of Durotriges](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-36a5f73cc5a7.webp)
+
+[Durotrigia](/Tarnholm/ris-wiki/wiki/regions-Durotrigia) · [Durotrigia Centralis](/Tarnholm/ris-wiki/wiki/regions-Durotrigia_Centralis) · [Durotrigia Occidentalis](/Tarnholm/ris-wiki/wiki/regions-Durotrigia_Occidentalis) · [Durotrigia Orientalis](/Tarnholm/ris-wiki/wiki/regions-Durotrigia_Orientalis)
+
 ## Starting characters
 
 | Name | Role | Age |

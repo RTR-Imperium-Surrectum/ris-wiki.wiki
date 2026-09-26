@@ -47,6 +47,14 @@ Lysiad Kingdom begins with **1 settlement** and **3,600** people.
 </details>
 
 
+## Homeland
+
+Lysiad Kingdom's homeland is **1** region. Only there can it install the [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) government ([more on homelands](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#lysiad)).
+
+![Homeland of Lysiad Kingdom](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-5c07f3c4a9f7.webp)
+
+[Synnadia](/Tarnholm/ris-wiki/wiki/regions-Synnadia)
+
 ## Starting characters
 
 | Name | Role | Age |

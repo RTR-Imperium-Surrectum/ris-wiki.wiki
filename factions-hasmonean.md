@@ -31,6 +31,14 @@
 
 _This faction holds no settlements at the campaign start._
 
+## Homeland
+
+Hasmonean Kingdom's homeland is **1** region. Only there can it install the [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) government ([more on homelands](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#hasmonean)).
+
+![Homeland of Hasmonean Kingdom](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-40b7146f2ded.webp)
+
+[Ioudaia](/Tarnholm/ris-wiki/wiki/regions-Ioudaia)
+
 ## Starting characters
 
 _No starting characters are defined for this faction._

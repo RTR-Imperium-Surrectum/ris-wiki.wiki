@@ -47,6 +47,14 @@ Osismii begins with **1 settlement** and **6,900** people.
 </details>
 
 
+## Homeland
+
+Osismii's homeland is **1** region. Only there can it install the [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) government ([more on homelands](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#osismian)).
+
+![Homeland of Osismii](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-dd615830ae88.webp)
+
+[Osismia](/Tarnholm/ris-wiki/wiki/regions-Osismia)
+
 ## Starting characters
 
 | Name | Role | Age |

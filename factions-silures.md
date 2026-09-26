@@ -50,6 +50,14 @@ Silures begins with **2 settlements** and **4,100** people.
 </details>
 
 
+## Homeland
+
+Silures's homeland is **2** regions. Only there can it install the [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) government ([more on homelands](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#silurian)).
+
+![Homeland of Silures](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-dc1ee841d340.webp)
+
+[Siluria](/Tarnholm/ris-wiki/wiki/regions-Siluria) · [Siluria Orientalis](/Tarnholm/ris-wiki/wiki/regions-Siluria_Orientalis)
+
 ## Starting characters
 
 | Name | Role | Age |
