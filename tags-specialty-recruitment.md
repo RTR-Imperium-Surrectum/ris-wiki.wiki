@@ -1,6 +1,6 @@
 # Specialty recruitment
 
-[← reference tables](/Tarnholm/ris-wiki/wiki/tags) · [all regions](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
 Five zones that mark a kind of soldier or a military era rather than a place. They work like
 any other recruitment zone.

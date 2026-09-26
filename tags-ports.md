@@ -1,6 +1,6 @@
 # Ports
 
-[← reference tables](/Tarnholm/ris-wiki/wiki/tags) · [all regions](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
 How good a natural harbour the coast gives, before you build anything. It sets how far up the
 port chain a settlement can go: a coast with no natural harbour allows no port at all, and the

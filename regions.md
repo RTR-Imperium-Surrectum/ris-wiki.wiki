@@ -1,6 +1,6 @@
 # All regions and settlements
 
-[← wiki index](/Tarnholm/ris-wiki/wiki/README) · [settlement sizes](/Tarnholm/ris-wiki/wiki/sizes) · [region tag reference](/Tarnholm/ris-wiki/wiki/tags) · [cultures](/Tarnholm/ris-wiki/wiki/cultures) · [beliefs](/Tarnholm/ris-wiki/wiki/religions)
+[← wiki index](/Tarnholm/ris-wiki/wiki/README) · [settlement sizes](/Tarnholm/ris-wiki/wiki/sizes) · [cultures](/Tarnholm/ris-wiki/wiki/cultures) · [beliefs](/Tarnholm/ris-wiki/wiki/religions)
 
 1,305 regions, each with one settlement, every one held by a faction at the campaign start.
 220 settlements are a faction's capital, marked ★.

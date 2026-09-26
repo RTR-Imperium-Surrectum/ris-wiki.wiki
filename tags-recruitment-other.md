@@ -1,6 +1,6 @@
 # Other recruitment tags
 
-[← reference tables](/Tarnholm/ris-wiki/wiki/tags) · [all regions](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
 Region markers that recruitment checks but that are neither a recruitment zone nor a homeland. A
 unit requirement "not in a Ptolemaic region" means the unit cannot be raised in the regions listed

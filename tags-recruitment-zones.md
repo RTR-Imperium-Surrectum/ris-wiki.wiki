@@ -1,6 +1,6 @@
 # Recruitment zones
 
-[← reference tables](/Tarnholm/ris-wiki/wiki/tags) · [all regions](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
 A recruitment zone is a region tag that unlocks local troops. Hold a region inside the zone,
 build the military building the unit needs, and you may raise it — whoever you are. This is how

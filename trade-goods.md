@@ -1,6 +1,6 @@
 # Trade goods
 
-[← all regions](/Tarnholm/ris-wiki/wiki/regions) · [region tag reference](/Tarnholm/ris-wiki/wiki/tags) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all regions](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
 A trade good is a resource placed on the campaign map at a fixed spot. Whoever holds the
 region around it has it, and it does three things: it is worth trade income, it may let the

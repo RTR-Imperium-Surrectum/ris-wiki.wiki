@@ -1,6 +1,6 @@
 # Climate
 
-[← reference tables](/Tarnholm/ris-wiki/wiki/tags) · [all regions](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
 Climate sits alongside terrain: a region has one of each. Where a climate does anything, it
 is usually through the farming level the rainfed farming chain grants, which is higher in

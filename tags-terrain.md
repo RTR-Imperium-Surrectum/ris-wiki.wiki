@@ -1,6 +1,6 @@
 # Terrain
 
-[← reference tables](/Tarnholm/ris-wiki/wiki/tags) · [all regions](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
 Every region on the map carries one terrain tag. Terrain decides which of the mod's competing
 land-use chains you may build — farms, irrigated farming, rainfed farming, the four
