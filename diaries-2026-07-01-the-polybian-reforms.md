@@ -31,11 +31,11 @@ This is the famed equipment of the hastati everyone knows ever since booting up 
 
 Images from: Francesco Galluccio: Gli Elmi di Tipo Montefortino con Decorazioni Apicali dal Mare di Sicilia (2023):
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1521901743242215455-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1521901743242215455-1521901741581533354-image.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1521901743242215455-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1521901743242215455-1521901742093242659-image.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1521901743242215455-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1521901743242215455-1521901742894350346-image.webp)
 
 The *kardiophylax* is still a mystery to us. It is usually interpreted as a simple bronze sheet attached to the breast with leather straps. This is not necessarily wrong. Still, we went with the elaborate muscle-shaped *kardiophylakes* depicted on Campanian wall paintings and pottery. Though it may go a little bit beyond of what Polybios describes, it still remains the closest evidence from a visual point of view. The metal attachments offer more protection to the shoulders and sides than leather straps and make this whole construction into something moreso resembling a tube and yoke cuirass rather than just a flat and ineffective metals sheet protecting a very small area.
 Image: Campanian Wall painting from Nola, ca. 4th century BC

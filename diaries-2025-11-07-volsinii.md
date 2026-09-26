@@ -24,9 +24,9 @@ Thus, the Etruscan roster contains the following units.
 
 On the lowest tiers we can of course see the usual arrangement of skirmishers, including *Etruscan slingers* and *Etruscan Javelinmen*.
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1436416863314776085-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1436416863314776085-1436416862706729192-image.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1436416863314776085-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1436416863314776085-1436416863201525780-image.webp)
 
 Next up, we have *Etruscan light swordsmen*, based on a bronze figurine from Telamon (now in the Florence Archaeological Museum no. 10646).
 

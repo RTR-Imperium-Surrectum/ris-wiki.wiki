@@ -26,11 +26,11 @@ Thracian Rhomphaiophoroi:
 
 Odrysian Royal Warriors:
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1102986546946244668-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1102986546946244668-1102986544740057180-image.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1102986546946244668-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1102986546946244668-1102986545461473280-image.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1102986546946244668-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1102986546946244668-1102986546250006528-image.webp)
 
 Thracian Hippakontistai:
 
@@ -81,17 +81,17 @@ Thracian Pectorals' various archaeological artefacts:
 
 And the RIS models:
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1102988370629640353-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1102988370629640353-1102988368377294879-image.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1102988370629640353-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1102988370629640353-1102988368918364312-image.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1102988370629640353-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1102988370629640353-1102988369270681620-image.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1102988370629640353-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1102988370629640353-1102988369706893332-image.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1102988370629640353-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1102988370629640353-1102988369987895336-image.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1102988370629640353-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1102988370629640353-1102988370319257600-image.webp)
 
 Scabbard based on the one from Seuthes III's tomb:
 

@@ -85,13 +85,13 @@ Campanian Heavy Cavalry is the Romanized version of the Campanian cavalry, armed
 
 Here are some amazing traits you can unlock when you play as Capua:
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1553093724576157746-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1553093724576157746-1553093719501316136-image.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1553093724576157746-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1553093724576157746-1553093720033722398-image.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1553093724576157746-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1553093724576157746-1553093721841737810-image.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1553093724576157746-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1553093724576157746-1553093723460476938-image.webp)
 
 And here are some amazing action shots of the units! Enjoy!
 

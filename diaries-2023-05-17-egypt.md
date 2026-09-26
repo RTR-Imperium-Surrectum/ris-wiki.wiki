@@ -33,11 +33,11 @@ Machimoi Archers:
 
 Egyptian Longspearmen:
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1108395355374112869-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1108395355374112869-1108395353973215322-image.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1108395355374112869-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1108395355374112869-1108395354447163412-image.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1108395355374112869-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1108395355374112869-1108395354971447446-image.webp)
 
 Machairophoroi:
 
@@ -45,9 +45,9 @@ Machairophoroi:
 
 Machimoi Swordsmen:
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1108395565122850896-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1108395565122850896-1108395563688411258-image.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1108395565122850896-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1108395565122850896-1108395564615356517-image.webp)
 
 Machimoi Phalangites:
 
@@ -71,11 +71,11 @@ Machairophoroi Cavalry:
 
 Kasai Cataphracts:
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1108396317908140072-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1108396317908140072-1108396316322697216-image.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1108396317908140072-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1108396317908140072-1108396316993798144-image.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1108396317908140072-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1108396317908140072-1108396317488713788-image.webp)
 
 Machimoi Reforms:
 

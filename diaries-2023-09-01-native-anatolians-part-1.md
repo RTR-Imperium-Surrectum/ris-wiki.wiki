@@ -43,9 +43,9 @@ Karian Light Infantry:
 
 Karian Heavy Infantry:
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1147245912725389384-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1147245912725389384-1147245911706189935-image.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1147245912725389384-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1147245912725389384-1147245912238870588-image.webp)
 
 From Caria, we move eastwards to neighbouring LYCIA and the LYCIAN LEAGUE. Like the Carians, they initially spoke a Luwian language, traced back to the Bronze Age, during which a Lycian kingdom is already attested. As players of Total War: Troy - or avid readers of the Iliad - will doubtlessly know, King Sarpedon of Lycia led a sizeable contingent of his men to the defence of Troy. Sarpedon fought bravely but was eventually killed by Patroklos. Like their Carian relatives, the Lycians were accordingly known as renowned warriors and became famous mercenaries. 
 There were also connections with the Greek world from the earliest times on. Though the Persians conquered Lycia in the late 6th century BC, its local dynasts took advantage of the Greek victory during the Graeco-Persian Wars and became allies of the Athenians. The rulers of Xanthos dominated the region, and their monumental graves can nowadays be seen in the British Museum (surprise, surprise). 

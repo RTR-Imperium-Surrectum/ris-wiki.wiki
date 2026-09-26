@@ -85,9 +85,9 @@ For the unit textures the modular layout looks more or less like this:
 As with a lot of artistic work, the beginning of the process sees a lot of creating, refining, creating again, refining again, and the last two months have really been a process of working on processes, workflows, refining unit textures and unit models.
 With the Greek units, we’ve needed to create some new parts including the shoulder protection and pteryges, as well as some variants on these. @El Santo Padre helped in creating the initial shoulder armour and pteryges models, which I’ve then created some variants on.
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/949537496956567632-unknown.webp)
+![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/949537496956567632-949537495421427772-unknown.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/949537496956567632-unknown.webp)
+![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/949537496956567632-949537495647916052-unknown.webp)
 
 Once the model components are created there’s the challenge of doing the vertex weighting in order to get the models animated as they should. Each vertex on a model component needs to be weighted to one of the skeleton “bones” within Blender. Vertices can be partially weighted to more than one vertex which helps create more natural movement but also increases the complexity of the process. Here you can see the weights assigned to a set of pteryges – in this case weighting to the pelvis bone (red represents a weighting of one and blue a weighting of zero):
 
@@ -148,21 +148,21 @@ OK, OK, so this is the bit you’ve been waiting for. What’s the end result? W
 
 **Variant 1**
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/949539855602421800-unknown.webp)
+![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/949539855602421800-949539850955141140-unknown.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/949539855602421800-unknown.webp)
+![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/949539855602421800-949539851332620329-unknown.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/949539855602421800-unknown.webp)
+![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/949539855602421800-949539851676577882-unknown.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/949539855602421800-unknown.webp)
+![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/949539855602421800-949539852733530133-unknown.webp)
 
 **Variant 2**
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/949540406956277820-unknown.webp)
+![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/949540406956277820-949540403852496927-unknown.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/949540406956277820-unknown.webp)
+![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/949540406956277820-949540404259323934-unknown.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/949540406956277820-unknown.webp)
+![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/949540406956277820-949540404615852042-unknown.webp)
 
 And just for fun some more parts and components and work in progress, including some of Grimbold's amazing helmets, including both the raw creations:
 
@@ -170,41 +170,41 @@ And just for fun some more parts and components and work in progress, including 
 
 and ones where I've started adding additional wear, ageing and shadowing:
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/949542100981137428-unknown.webp)
+![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/949542100981137428-949542097986388048-unknown.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/949542100981137428-unknown.webp)
+![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/949542100981137428-949542098313576538-unknown.webp)
 
 And here's showing some of the linothorax variants that are underway:
 
 These are just a few of the many many variants that will be worked up
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/949544607933431858-unknown.webp)
+![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/949544607933431858-949544594339659796-unknown.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/949544607933431858-unknown.webp)
+![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/949544607933431858-949544594666823730-unknown.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/949544607933431858-unknown.webp)
+![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/949544607933431858-949544595052695602-unknown.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/949544607933431858-unknown.webp)
+![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/949544607933431858-949544595409235998-unknown.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/949544607933431858-unknown.webp)
+![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/949544607933431858-949544595786702918-unknown.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/949544607933431858-unknown.webp)
+![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/949544607933431858-949544596269072424-unknown.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/949544607933431858-unknown.webp)
+![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/949544607933431858-949544596747202560-unknown.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/949544607933431858-unknown.webp)
+![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/949544607933431858-949544597158232124-unknown.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/949544607933431858-unknown.webp)
+![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/949544607933431858-949544597565104198-unknown.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/949544607933431858-unknown.webp)
+![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/949544607933431858-949544598030680104-unknown.webp)
 
 And finally some shots of some of these unit textures in game - there's still a bit of work needing doing to tweak the colour saturation, metalness and roughness to optimise the look under game lighting, but it's getting pretty close.
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/949546166205431858-unknown.webp)
+![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/949546166205431858-949546162212462632-unknown.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/949546166205431858-unknown.webp)
+![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/949546166205431858-949546162766098443-unknown.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/949546166205431858-unknown.webp)
+![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/949546166205431858-949546163286208512-unknown.webp)
 
 So hopefully that’s enough to give you a flavour of what we’re doing and what will be coming in the future. If you’d like to join the creative process, please message me.
 

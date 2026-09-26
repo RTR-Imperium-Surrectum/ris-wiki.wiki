@@ -47,39 +47,39 @@ Found in: Sirolo (AN), Window Sill Area/ t. 199
 Their roster includes the following units:
 Picentine Skirmishers, a missile unit which, like Greek akontistai, is just armed with javelins.
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1450132990431858759-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1450132990431858759-1450132989622227107-image.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1450132990431858759-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1450132990431858759-1450132990175871141-image.webp)
 
 Next, there are Picentine Swordsmen, based on findings of La Tène swords and scabbards in Picenum.
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1450133142789820448-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1450133142789820448-1450133141946892349-image.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1450133142789820448-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1450133142789820448-1450133142462795959-image.webp)
 
 The Picentine Spearmen are a basic low-tier infantry that may be used to fill the ranks.
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1450133260524060816-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1450133260524060816-1450133259450192055-image.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1450133260524060816-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1450133260524060816-1450133260024680538-image.webp)
 
 The Picentine Heavy Spearmen are a high-tier spear infantry unit that can more reliably serve as main line soldiers; the feather decoration on their helmets shows Roman influence.
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1450133575277219841-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1450133575277219841-1450133574585155787-image.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1450133575277219841-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1450133575277219841-1450133575067369633-image.webp)
 
 Though we don’t have much evidence on Picentine Cavalry, we gave them at least two unit to round off their roster, which includes a light cavalry unit for scouting.
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1450133664871485440-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1450133664871485440-1450133663835619399-image.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1450133664871485440-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1450133664871485440-1450133664594919455-image.webp)
 
 As well as Picentine Heavy Cavalry that are more dependable in battle.
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1450133776192766137-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1450133776192766137-1450133774913376306-image.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1450133776192766137-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1450133776192766137-1450133775769010186-image.webp)
 
 Of course, some new traits, as well as some unique ancillaries await you, when playing this faction:
 
