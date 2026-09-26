@@ -43,7 +43,7 @@ For every faction: [Military innovations have arrived!](/Tarnholm/ris-wiki/wiki/
 
 ## Units you can recruit
 
-444 unit types are available to Gauls: 3 faction units and 441 regional. The requirement column is what the mod states for the easiest route to that unit.
+444 unit types are available to Gauls: 3 faction units and 441 regional. The Requires column names the building the unit is raised in, then the other conditions of the easiest route to it; that building's own page says what it takes to build.
 
 ### Faction units
 
@@ -51,9 +51,9 @@ For every faction: [Military innovations have arrived!](/Tarnholm/ris-wiki/wiki/
 
 | | Unit | Requires |
 |---|---|---|
-| [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/ballistas.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-ballistas) | [Ballistas](/Tarnholm/ris-wiki/wiki/units-ballistas) | Government Building |
-| [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/large_lithoboloi.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-large_lithoboloi) | [Large Lithoboloi](/Tarnholm/ris-wiki/wiki/units-large_lithoboloi) | Government Building |
-| [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/lithoboloi.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-lithoboloi) | [Lithoboloi](/Tarnholm/ris-wiki/wiki/units-lithoboloi) | Government Building |
+| [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/ballistas.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-ballistas) | [Ballistas](/Tarnholm/ris-wiki/wiki/units-ballistas) | **[Armourer (Industry)](/Tarnholm/ris-wiki/wiki/buildings-smith)** · Government Building |
+| [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/large_lithoboloi.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-large_lithoboloi) | [Large Lithoboloi](/Tarnholm/ris-wiki/wiki/units-large_lithoboloi) | **[Foundry (Industry)](/Tarnholm/ris-wiki/wiki/buildings-smith)** · Government Building |
+| [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/lithoboloi.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-lithoboloi) | [Lithoboloi](/Tarnholm/ris-wiki/wiki/units-lithoboloi) | **[Armourer (Industry)](/Tarnholm/ris-wiki/wiki/buildings-smith)** · Government Building |
 
 </div>
 

@@ -62,7 +62,7 @@ For every faction: [Military innovations have arrived!](/Tarnholm/ris-wiki/wiki/
 
 ## Units you can recruit
 
-448 unit types are available to Kucha: 10 faction units and 438 regional. The requirement column is what the mod states for the easiest route to that unit.
+448 unit types are available to Kucha: 10 faction units and 438 regional. The Requires column names the building the unit is raised in, then the other conditions of the easiest route to it; that building's own page says what it takes to build.
 
 ### Faction units
 
@@ -70,16 +70,16 @@ For every faction: [Military innovations have arrived!](/Tarnholm/ris-wiki/wiki/
 
 | | Unit | Requires |
 |---|---|---|
-| [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/ballistas.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-ballistas) | [Ballistas](/Tarnholm/ris-wiki/wiki/units-ballistas) | Government Building |
-| [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/elite_saka_cataphracts.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-elite_saka_cataphracts) | [Saka General](/Tarnholm/ris-wiki/wiki/units-elite_saka_cataphracts) | Tier 2 Military Industrial Complex |
-| [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/large_lithoboloi.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-large_lithoboloi) | [Large Lithoboloi](/Tarnholm/ris-wiki/wiki/units-large_lithoboloi) | Government Building |
-| [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/lithoboloi.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-lithoboloi) | [Lithoboloi](/Tarnholm/ris-wiki/wiki/units-lithoboloi) | Government Building |
-| [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/roxolanian_lancers.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-roxolanian_lancers) | [Saka Noble Cavalry](/Tarnholm/ris-wiki/wiki/units-roxolanian_lancers) | Tier 2 Military Industrial Complex |
-| [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/saka_horse_archers.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-saka_horse_archers) | [Saka Horse Archers](/Tarnholm/ris-wiki/wiki/units-saka_horse_archers) | Garrison Building or Tier 1 Military Industrial Complex |
-| [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/saka_noble_cavalry.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-saka_noble_cavalry) | [Saka Cataphracts](/Tarnholm/ris-wiki/wiki/units-saka_noble_cavalry) | Tier 2 Military Industrial Complex |
-| [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/sarmatian_archers.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-sarmatian_archers) | [Steppe Archers](/Tarnholm/ris-wiki/wiki/units-sarmatian_archers) | Garrison Building or Tier 1 Military Industrial Complex |
-| [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/scythian_axemen.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-scythian_axemen) | [Steppe Axemen](/Tarnholm/ris-wiki/wiki/units-scythian_axemen) | Garrison Building or Tier 1 Military Industrial Complex |
-| [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/scythian_medium_cavalry.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-scythian_medium_cavalry) | [Steppe Cavalry](/Tarnholm/ris-wiki/wiki/units-scythian_medium_cavalry) | Tier 2 Military Industrial Complex |
+| [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/ballistas.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-ballistas) | [Ballistas](/Tarnholm/ris-wiki/wiki/units-ballistas) | **[Armourer (Industry)](/Tarnholm/ris-wiki/wiki/buildings-smith)** · Government Building |
+| [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/elite_saka_cataphracts.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-elite_saka_cataphracts) | [Saka General](/Tarnholm/ris-wiki/wiki/units-elite_saka_cataphracts) | **Homeland** · Tier 2 Military Industrial Complex |
+| [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/large_lithoboloi.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-large_lithoboloi) | [Large Lithoboloi](/Tarnholm/ris-wiki/wiki/units-large_lithoboloi) | **[Foundry (Industry)](/Tarnholm/ris-wiki/wiki/buildings-smith)** · Government Building |
+| [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/lithoboloi.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-lithoboloi) | [Lithoboloi](/Tarnholm/ris-wiki/wiki/units-lithoboloi) | **[Armourer (Industry)](/Tarnholm/ris-wiki/wiki/buildings-smith)** · Government Building |
+| [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/roxolanian_lancers.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-roxolanian_lancers) | [Saka Noble Cavalry](/Tarnholm/ris-wiki/wiki/units-roxolanian_lancers) | **Homeland** · Tier 2 Military Industrial Complex |
+| [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/saka_horse_archers.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-saka_horse_archers) | [Saka Horse Archers](/Tarnholm/ris-wiki/wiki/units-saka_horse_archers) | **Homeland** · Garrison Building or Tier 1 Military Industrial Complex |
+| [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/saka_noble_cavalry.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-saka_noble_cavalry) | [Saka Cataphracts](/Tarnholm/ris-wiki/wiki/units-saka_noble_cavalry) | **Homeland** · Tier 2 Military Industrial Complex |
+| [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/sarmatian_archers.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-sarmatian_archers) | [Steppe Archers](/Tarnholm/ris-wiki/wiki/units-sarmatian_archers) | **Homeland** · Garrison Building or Tier 1 Military Industrial Complex |
+| [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/scythian_axemen.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-scythian_axemen) | [Steppe Axemen](/Tarnholm/ris-wiki/wiki/units-scythian_axemen) | **Homeland** · Garrison Building or Tier 1 Military Industrial Complex |
+| [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/scythian_medium_cavalry.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-scythian_medium_cavalry) | [Steppe Cavalry](/Tarnholm/ris-wiki/wiki/units-scythian_medium_cavalry) | **Homeland** · Tier 2 Military Industrial Complex |
 
 </div>
 
