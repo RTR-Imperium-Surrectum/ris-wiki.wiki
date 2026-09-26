@@ -2,6 +2,10 @@
 
 [← back to index](/Tarnholm/ris-wiki/wiki/README)
 
+[![The campaign map — open the interactive map](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/world-map/preview.webp)](world-map.html)
+
+**[Open the interactive map](world-map.html)** — drag, zoom, point at a region to see who holds it, click to open it.
+
 | | Vanilla | RIS | Change | |
 |---|---:|---:|---:|---:|
 | Regions | 103 | 1,305 | +1,202 | 12.7x |
