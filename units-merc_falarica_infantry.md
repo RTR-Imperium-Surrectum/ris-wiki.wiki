@@ -2,11 +2,15 @@
 
 [← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_falarica_infantry_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_falarica_infantry.png" alt="Mercenary Iberian Falarica Infantry unit card" width="164" align="right"></a>
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_falarica_infantry_info.png" alt="Mercenary Iberian Falarica Infantry info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_falarica_infantry.png" alt="Mercenary Iberian Falarica Infantry unit card" width="164" height="224" align="right">
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 
 **Class:** light · **Category:** infantry · **Men per unit:** 40
+
+## Description
+
+Falarica Infantry are light infantry armed with a special javelin, the Falarica. The Falarica is a javelin that is set on fire before it is thrown, causing panic and discord in the enemy! They use it as their main weapon, throwing it before charging with their swords. Their light equipment, in the form of leather armour, a small round wooden shield (the Caetra), and a leather helmet, gives them the plenty of protection and agility required for good skirmisher troops. The only difference between them and "regular" Caetrati infantry is the use of the Falarica, a javelin that can be set ablaze, and which is the ultimate anti-elephant weapon, next only to the famous flaming pigs.
 
 ## Stats
 
@@ -94,9 +98,5 @@ _…and 72 more._
 
 > The **Recruitment cost** in the stats table above is the EDU figure the engine uses for
 > building-recruited units. What you actually pay for this unit is the pool price above.
-
-## Description
-
-Falarica Infantry are light infantry armed with a special javelin, the Falarica. The Falarica is a javelin that is set on fire before it is thrown, causing panic and discord in the enemy! They use it as their main weapon, throwing it before charging with their swords. Their light equipment, in the form of leather armour, a small round wooden shield (the Caetra), and a leather helmet, gives them the plenty of protection and agility required for good skirmisher troops. The only difference between them and "regular" Caetrati infantry is the use of the Falarica, a javelin that can be set ablaze, and which is the ultimate anti-elephant weapon, next only to the famous flaming pigs.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

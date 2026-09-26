@@ -2,9 +2,13 @@
 
 [← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/legio_iii_augusta_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/legio_iii_augusta.png" alt="III Augusta Iterum Pia Iterum Vindex unit card" width="164" align="right"></a>
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/legio_iii_augusta_info.png" alt="III Augusta Iterum Pia Iterum Vindex info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/legio_iii_augusta.png" alt="III Augusta Iterum Pia Iterum Vindex unit card" width="164" height="224" align="right">
 
 **Class:** heavy · **Category:** infantry
+
+## Description
+
+Legio III Augusta Pia Vindex (Faithful Avenger) was a Roman legion levied by Augustus in 43 BC. Activity of this legion in the African Roman provinces, its principal theatre of operations, is still mentioned in late 4th century, early 5th century. Among the emblems of the legion were the winged horse Pegasus and the Capricornus.
 
 ## Stats
 
@@ -73,9 +77,5 @@
 ## Who can recruit it
 
 _No recruitment route for this unit was found in the building files._
-
-## Description
-
-Legio III Augusta Pia Vindex (Faithful Avenger) was a Roman legion levied by Augustus in 43 BC. Activity of this legion in the African Roman provinces, its principal theatre of operations, is still mentioned in late 4th century, early 5th century. Among the emblems of the legion were the winged horse Pegasus and the Capricornus.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

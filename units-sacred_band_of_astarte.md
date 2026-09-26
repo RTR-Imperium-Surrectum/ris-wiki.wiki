@@ -2,9 +2,13 @@
 
 [← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/sacred_band_of_astarte_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/sacred_band_of_astarte.png" alt="Sacred Band of Astarte unit card" width="164" align="right"></a>
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/sacred_band_of_astarte_info.png" alt="Sacred Band of Astarte info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/sacred_band_of_astarte.png" alt="Sacred Band of Astarte unit card" width="164" height="224" align="right">
 
 **Class:** heavy · **Category:** cavalry · **Men per unit:** 30
+
+## Description
+
+The Sacred Band Cavalry were modelled on the heavy cavalry of Alexander the Great and the Hellenistic kingdoms of the east. Their equipment, training and discipline was such that they were ranked among the world's finest heavy cavalry. They were shieldless, and fought with a lance, the xyston (sometimes called a dory), some 7-10 feet long, with a bronze butt-spike. The xyston was able to be used as a thrusting weapon with two hands, yet was also light enough to be manipulated with one hand in close combat, when a cavalryman needed to strike to his rear and flanks. When the xyston broke, the rider sometimes used the butt-spike as a weapon.
 
 ## Stats
 
@@ -83,13 +87,9 @@ A core roster unit for 2 factions, each able to raise it anywhere they hold the 
 
 | Building | Also requires |
 |---|---|
-| Direct Rule | Tier 3 Military Industrial Complex · Tier 2 Colony · Requires horses resource, if not available locally you can build Fine Horse Exports to supply it |
-| Homeland | Tier 2 Military Industrial Complex |
+| [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | [Tier 3 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 2 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) · Requires [horses](/Tarnholm/ris-wiki/wiki/goods-horses) resource, if not available locally you can build [Fine Horse Exports](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer) to supply it |
+| [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) |
 
 </details>
-
-## Description
-
-The Sacred Band Cavalry were modelled on the heavy cavalry of Alexander the Great and the Hellenistic kingdoms of the east. Their equipment, training and discipline was such that they were ranked among the world's finest heavy cavalry. They were shieldless, and fought with a lance, the xyston (sometimes called a dory), some 7-10 feet long, with a bronze butt-spike. The xyston was able to be used as a thrusting weapon with two hands, yet was also light enough to be manipulated with one hand in close combat, when a cavalryman needed to strike to his rear and flanks. When the xyston broke, the rider sometimes used the butt-spike as a weapon.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

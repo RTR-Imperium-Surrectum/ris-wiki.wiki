@@ -2,11 +2,15 @@
 
 [← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_euzonoi_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_euzonoi.png" alt="Mercenary Euzonoi unit card" width="164" align="right"></a>
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_euzonoi_info.png" alt="Mercenary Euzonoi info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_euzonoi.png" alt="Mercenary Euzonoi unit card" width="164" height="224" align="right">
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 
 **Class:** missile · **Category:** infantry · **Men per unit:** 40
+
+## Description
+
+The Euzonoi are fierce, well-trained missile troops. These men may be lightly armoured skirmishers, but they are well-protected by their helmets and large thureos shields. While they can defend themselves in melee with shorts swords or thrusting spears, their main weapons are their javelins. The ancient Greek javelin consisted of a wooden shaft with a leaf-shaped iron head that was sometimes barbed. Most javelins had a so called ankyle (a cord loop) fixed to their point of balance. Before throwing the javelin, the soldier would place his first two fingers through the loop, which increased the range from about 75 to somewhere between 90 and 100 metres (Spence, Historical Dictionary of Ancient Greek Warfare, p. 186).
 
 ## Stats
 
@@ -92,9 +96,5 @@ At least one of those pools sells to **any faction** that has an army in range �
 
 > The **Recruitment cost** in the stats table above is the EDU figure the engine uses for
 > building-recruited units. What you actually pay for this unit is the pool price above.
-
-## Description
-
-The Euzonoi are fierce, well-trained missile troops. These men may be lightly armoured skirmishers, but they are well-protected by their helmets and large thureos shields. While they can defend themselves in melee with shorts swords or thrusting spears, their main weapons are their javelins. The ancient Greek javelin consisted of a wooden shaft with a leaf-shaped iron head that was sometimes barbed. Most javelins had a so called ankyle (a cord loop) fixed to their point of balance. Before throwing the javelin, the soldier would place his first two fingers through the loop, which increased the range from about 75 to somewhere between 90 and 100 metres (Spence, Historical Dictionary of Ancient Greek Warfare, p. 186).
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

@@ -2,9 +2,13 @@
 
 [← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/brittonic_heavy_spearmen_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/brittonic_heavy_spearmen.png" alt="Brittonic Heavy Spearmen unit card" width="164" align="right"></a>
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/brittonic_heavy_spearmen_info.png" alt="Brittonic Heavy Spearmen info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/brittonic_heavy_spearmen.png" alt="Brittonic Heavy Spearmen unit card" width="164" height="224" align="right">
 
 **Class:** spearmen · **Category:** infantry
+
+## Description
+
+The land of the Britons are, like any other Celtic enClaue, ready to send spearmen out by the thousands at the call of their chieftains. The spearmen of Britain are on said to be on par with their continental brothers who also field armies full of spearmen themselves. The Belgae have arrived on their island and settled there, creating a small, yet strong extension of their homelands on the continent. These Brittonic warriors have thrown aside their differences and have allied themselves with their newly arrived brothers and fighting alongside them as equals, not enemies. Clinging to the old ways is a standard among their warrior dress, or lack of it. Fighting naked proves to themselves and to others that they are not afraid to die and that body armour from their armour smiths is certainly not needed to be able to kill you. As old as their tradition is, so is their assurance upon their strong weapons and agility to overcome the enemy in battle.
 
 ## Stats
 
@@ -78,14 +82,10 @@ A core roster unit for 10 factions, each able to raise it anywhere they hold the
 
 | Building | Also requires |
 |---|---|
-| Indirect Rule | Tier 2 Military Industrial Complex · Tier 1 Colony |
-| Direct Rule | Tier 2 Military Industrial Complex · Tier 1 Colony |
-| Homeland | Tier 2 Military Industrial Complex |
+| [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 1 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+| [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 1 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+| [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) |
 
 </details>
-
-## Description
-
-The land of the Britons are, like any other Celtic enClaue, ready to send spearmen out by the thousands at the call of their chieftains. The spearmen of Britain are on said to be on par with their continental brothers who also field armies full of spearmen themselves. The Belgae have arrived on their island and settled there, creating a small, yet strong extension of their homelands on the continent. These Brittonic warriors have thrown aside their differences and have allied themselves with their newly arrived brothers and fighting alongside them as equals, not enemies. Clinging to the old ways is a standard among their warrior dress, or lack of it. Fighting naked proves to themselves and to others that they are not afraid to die and that body armour from their armour smiths is certainly not needed to be able to kill you. As old as their tradition is, so is their assurance upon their strong weapons and agility to overcome the enemy in battle.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

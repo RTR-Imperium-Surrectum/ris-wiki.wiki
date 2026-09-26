@@ -2,9 +2,13 @@
 
 [← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/nubian_spearmen_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/nubian_spearmen.png" alt="Nubian Spearmen unit card" width="164" align="right"></a>
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/nubian_spearmen_info.png" alt="Nubian Spearmen info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/nubian_spearmen.png" alt="Nubian Spearmen unit card" width="164" height="224" align="right">
 
 **Class:** spearmen · **Category:** infantry
+
+## Description
+
+The spearmen of Nubia are the rank and file warriors of their country. Their spears and shields are standard, not great, but not bad either. With their spears, they can still overcome lions of their homelands, and can kill a man just as well. Cavalry, especially the unarmoured or lightly armoured types will have difficulty if they are caught or charge into these spearmen. As with all spearmen vs. cavalry encounters, the armour of each side is an important factor. In melee, commanders of these troops should be careful to have them face heavy troops. Many commanders have had success keeping these men as a reserve force, holding or plugging gaps in the battle line until better equipped troops can arrive. Still, these warriors are cheap and their logistical upkeep for the Ptolemaci kingdom is not a strain on the royal coffers. Recruited in great numbers, the Ptolemaic strategos has a formidable infantry to rely upon.
 
 ## Stats
 
@@ -78,7 +82,7 @@ Any faction holding one of the provinces below can field it.
 
 | Building | Also requires |
 |---|---|
-| Region Information Scroll | Garrison Building or Tier 1 Military Industrial Complex · Ethiopian area of recruitment · not Macedonian area of recruitment · Any Government \| Tier 2 Colony not built |
+| [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [Garrison Building](/Tarnholm/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Ethiopian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#ethiopian) · not [Macedonian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#macedonian) · Any Government ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) or [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc)) \| [Tier 2 Colony not built](/Tarnholm/ris-wiki/wiki/buildings-colony) |
 
 </details>
 
@@ -89,9 +93,5 @@ Any faction holding one of the provinces below can field it.
 | Zone | Provinces |
 |---|---:|
 | [Ethiopian](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#ethiopian) | 34 |
-
-## Description
-
-The spearmen of Nubia are the rank and file warriors of their country. Their spears and shields are standard, not great, but not bad either. With their spears, they can still overcome lions of their homelands, and can kill a man just as well. Cavalry, especially the unarmoured or lightly armoured types will have difficulty if they are caught or charge into these spearmen. As with all spearmen vs. cavalry encounters, the armour of each side is an important factor. In melee, commanders of these troops should be careful to have them face heavy troops. Many commanders have had success keeping these men as a reserve force, holding or plugging gaps in the battle line until better equipped troops can arrive. Still, these warriors are cheap and their logistical upkeep for the Ptolemaci kingdom is not a strain on the royal coffers. Recruited in great numbers, the Ptolemaic strategos has a formidable infantry to rely upon.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

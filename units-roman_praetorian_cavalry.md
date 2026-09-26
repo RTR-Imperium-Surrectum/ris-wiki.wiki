@@ -2,11 +2,15 @@
 
 [← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/roman_praetorian_cavalry_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/roman_praetorian_cavalry.png" alt="Roman Praetorian Cavalry unit card" width="164" align="right"></a>
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/roman_praetorian_cavalry_info.png" alt="Roman Praetorian Cavalry info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/roman_praetorian_cavalry.png" alt="Roman Praetorian Cavalry unit card" width="164" height="224" align="right">
 
 **Class:** heavy · **Category:** cavalry
 
 **Reforms:** Unlocked by [A New Man: Gaius Marius](/Tarnholm/ris-wiki/wiki/reforms-marian_reforms) _(switched off)_ · Older units become this one with [A New Man: Gaius Marius](/Tarnholm/ris-wiki/wiki/reforms-marian_reforms) _(switched off)_
+
+## Description
+
+The Praetorian cavalry are depicted here as they appeared from the reign of Tiberius onwards. Tiberius was considered the second founder of the Praetorian Guard; thus, many Praetorian shields were decorated, like this unit's, with the Scorpio - the star-sign under which Tiberius was born. The hexagonal shield appears to have been common among elite cavalry units, though initially it seems that it was used by Cavalry Alae of Germanic origin after their native fashion. The helmet is of the Koblenz-Bubenheim type and is suitably decorated with bronze. The armour is bronze scale-mail (lorica squamata), and the scales are alternately polished and tinned, so that they alternate in colour. This flashiness was seen as appropriate for the elite Praetorian cavalry. Like most Roman cavalrymen of the period, the Praetorian cavalry were armed with spathae - longer versions of the gladius designed for use from horseback. The soldier also carries a long ash spear with an iron head and butt, used when charging. It is likely that Trajan's Equites Singulares Augusti (described below) were also similarly equipped. It is also likely that everywhere the Praetorian Guard were involved in fighting, be it in Germania under Germanicus Caesar, in Dacia under Trajan, in the East against the Parthians, or in Marcus Aurelius' Marcomannic Wars, the cavalry were there too.
 
 ## Stats
 
@@ -83,13 +87,9 @@ A core roster unit for 4 factions, each able to raise it anywhere they hold the 
 
 | Building | Also requires |
 |---|---|
-| Direct Rule | Tier 3 Military Industrial Complex · [A New Man: Gaius Marius](/Tarnholm/ris-wiki/wiki/reforms-marian_reforms) · Tier 2 Colony · Requires horses resource, if not available locally you can build Fine Horse Exports to supply it |
-| Homeland | Tier 2 Military Industrial Complex · [A New Man: Gaius Marius](/Tarnholm/ris-wiki/wiki/reforms-marian_reforms) |
+| [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | [Tier 3 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [A New Man: Gaius Marius](/Tarnholm/ris-wiki/wiki/reforms-marian_reforms) · [Tier 2 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) · Requires [horses](/Tarnholm/ris-wiki/wiki/goods-horses) resource, if not available locally you can build [Fine Horse Exports](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer) to supply it |
+| [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [A New Man: Gaius Marius](/Tarnholm/ris-wiki/wiki/reforms-marian_reforms) |
 
 </details>
-
-## Description
-
-The Praetorian cavalry are depicted here as they appeared from the reign of Tiberius onwards. Tiberius was considered the second founder of the Praetorian Guard; thus, many Praetorian shields were decorated, like this unit's, with the Scorpio - the star-sign under which Tiberius was born. The hexagonal shield appears to have been common among elite cavalry units, though initially it seems that it was used by Cavalry Alae of Germanic origin after their native fashion. The helmet is of the Koblenz-Bubenheim type and is suitably decorated with bronze. The armour is bronze scale-mail (lorica squamata), and the scales are alternately polished and tinned, so that they alternate in colour. This flashiness was seen as appropriate for the elite Praetorian cavalry. Like most Roman cavalrymen of the period, the Praetorian cavalry were armed with spathae - longer versions of the gladius designed for use from horseback. The soldier also carries a long ash spear with an iron head and butt, used when charging. It is likely that Trajan's Equites Singulares Augusti (described below) were also similarly equipped. It is also likely that everywhere the Praetorian Guard were involved in fighting, be it in Germania under Germanicus Caesar, in Dacia under Trajan, in the East against the Parthians, or in Marcus Aurelius' Marcomannic Wars, the cavalry were there too.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

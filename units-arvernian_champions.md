@@ -2,9 +2,15 @@
 
 [← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/arvernian_champions_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/arvernian_champions.png" alt="Celtic Dismounted General unit card" width="164" align="right"></a>
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/arvernian_champions_info.png" alt="Celtic Dismounted General info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/arvernian_champions.png" alt="Celtic Dismounted General unit card" width="164" height="224" align="right">
 
 **Class:** spearmen · **Category:** infantry
+
+## Description
+
+The champions of all the Gallic lands, armed as richly as nobles, they take the lead in planting the Arverni battle standards across Europe. Unmistakable in battle, the enemy that does not have the best armour or training will surely buckle under their furious charge and the melee that would immediately follow. Gleaming golden helmets cause them to stand out in a sword fight, complete with some decorative flair atop the helmet and intricate trefoil cheek guards. They proudly wear their largest golden torcs around their neck, another sign of their importance. As with other Gallic shields, their shield is every bit as strong and reinforced with a standard metal boss for added life of the shield. The forges of the Arverni smiths have created the popular Celtic sword, and the chainmail that the champions wear is on par with what nobility would dress into on the eve of war, affording the champion a complete suit of mail that will help save his life as they are often in the thickest areas of the battle line. Having these men nearby can inspire lesser troops and the young fighters with the bravery that is needed to become a champion in the future.
+
+Often accused of being glory seekers and nothing else, the Champions of the Arverni are composed of every fit warrior of the tribes that attained personal glory through combat and achieved outstanding success in war. They can be seen out front in a battle line, taunting, boasting of their action and the noble doings of their ancestors to unnerve the opposition. Champions are not born, however, they are definitely made, and in the Arverni warrior society every professional fighter would wish for this status. Only the Gallic chieftain or commander might have more experience and reputation than they. Some of them are following the dictates of Gallic war gods, such as Camulos, and bringing the heads of their enemies and captured slaves directly to those altars. Others are talented fighters, giving much time to sparing, duelling, and swordplay. All have seen action against other Gallic tribes at one time or another in raids and wars. As a champion, each and every warrior has attained a notorious reputation, and they are seldom in agreement over much, except that when battle is near, these men will put aside their differences and concentrate on the fight ahead and for a glorious outcome.
 
 ## Stats
 
@@ -80,15 +86,9 @@ _…and 2 more._
 
 | Building | Also requires |
 |---|---|
-| Direct Rule | Tier 3 Military Industrial Complex · Tier 2 Colony |
-| Homeland | Tier 2 Military Industrial Complex |
+| [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | [Tier 3 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 2 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+| [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) |
 
 </details>
-
-## Description
-
-The champions of all the Gallic lands, armed as richly as nobles, they take the lead in planting the Arverni battle standards across Europe. Unmistakable in battle, the enemy that does not have the best armour or training will surely buckle under their furious charge and the melee that would immediately follow. Gleaming golden helmets cause them to stand out in a sword fight, complete with some decorative flair atop the helmet and intricate trefoil cheek guards. They proudly wear their largest golden torcs around their neck, another sign of their importance. As with other Gallic shields, their shield is every bit as strong and reinforced with a standard metal boss for added life of the shield. The forges of the Arverni smiths have created the popular Celtic sword, and the chainmail that the champions wear is on par with what nobility would dress into on the eve of war, affording the champion a complete suit of mail that will help save his life as they are often in the thickest areas of the battle line. Having these men nearby can inspire lesser troops and the young fighters with the bravery that is needed to become a champion in the future.
-
-Often accused of being glory seekers and nothing else, the Champions of the Arverni are composed of every fit warrior of the tribes that attained personal glory through combat and achieved outstanding success in war. They can be seen out front in a battle line, taunting, boasting of their action and the noble doings of their ancestors to unnerve the opposition. Champions are not born, however, they are definitely made, and in the Arverni warrior society every professional fighter would wish for this status. Only the Gallic chieftain or commander might have more experience and reputation than they. Some of them are following the dictates of Gallic war gods, such as Camulos, and bringing the heads of their enemies and captured slaves directly to those altars. Others are talented fighters, giving much time to sparing, duelling, and swordplay. All have seen action against other Gallic tribes at one time or another in raids and wars. As a champion, each and every warrior has attained a notorious reputation, and they are seldom in agreement over much, except that when battle is near, these men will put aside their differences and concentrate on the fight ahead and for a glorious outcome.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

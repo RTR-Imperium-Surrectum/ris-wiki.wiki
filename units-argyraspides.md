@@ -2,9 +2,13 @@
 
 [← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/argyraspides_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/argyraspides.png" alt="Seleucid Argyraspides unit card" width="164" align="right"></a>
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/argyraspides_info.png" alt="Seleucid Argyraspides info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/argyraspides.png" alt="Seleucid Argyraspides unit card" width="164" height="224" align="right">
 
 **Class:** spearmen · **Category:** infantry · **Men per unit:** 60
+
+## Description
+
+"Under Theodotos the Aitolian, who had played the traitor to Ptolemy, was a force of ten thousand selected from every part of the kingdom and armed in the Macedonian manner, most of them with silver shields." (Polyb. 5.79.4)
 
 ## Stats
 
@@ -80,13 +84,9 @@ A core roster unit for 3 factions, each able to raise it anywhere they hold the 
 
 | Building | Also requires |
 |---|---|
-| Direct Rule | Tier 3 Military Industrial Complex · Tier 2 Colony |
-| Homeland | Tier 2 Military Industrial Complex |
+| [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | [Tier 3 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 2 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+| [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) |
 
 </details>
-
-## Description
-
-"Under Theodotos the Aitolian, who had played the traitor to Ptolemy, was a force of ten thousand selected from every part of the kingdom and armed in the Macedonian manner, most of them with silver shields." (Polyb. 5.79.4)
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

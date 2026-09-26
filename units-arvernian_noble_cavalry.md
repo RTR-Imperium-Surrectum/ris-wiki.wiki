@@ -2,9 +2,15 @@
 
 [← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/arvernian_noble_cavalry_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/arvernian_noble_cavalry.png" alt="Celtic Noble Cavalry unit card" width="164" align="right"></a>
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/arvernian_noble_cavalry_info.png" alt="Celtic Noble Cavalry info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/arvernian_noble_cavalry.png" alt="Celtic Noble Cavalry unit card" width="164" height="224" align="right">
 
 **Class:** heavy · **Category:** cavalry
+
+## Description
+
+Simply, these warriors are the best cavalry in Gaul, mainly composed of the rich nobility, to form a deadly, crushing cavalry force. Their spears, shields and flexible chain mail is the very finest that can be found amongst the Arverni tribes. They are best used to break weakened enemy formations, fight against other cavalry and pursue fleeing enemies. In an emergency, they can quickly ride to the spot, and often remedy the situation in mere moments. They are brave and superb horsemen, many which have been riding for years. Although they can last in a melee versus infantry and other cavalry, shock and initial impact of their charge are the most effective tactics.
+
+Before Caesar marched against all Gaul, the nobility had trained and ridden cavalry into war for generations, and this was their favourite mode of warfare during that time period. The bravery and skill achieved by these nobles was popular in their lands, and for them to attain, and more importantly hold onto such titles and position, required a swift horse, a sharp spear, and a talent for horsemanship and war that seldom could be equalled by a lesser race of men.
 
 ## Stats
 
@@ -83,10 +89,10 @@ Any faction holding one of the provinces below can field it.
 
 | Building | Also requires |
 |---|---|
-| Region Information Scroll | Tier 3 Military Industrial Complex · Gallic area of recruitment · not Aeduian area of recruitment · Any Government \| Tier 2 Colony not built · Requires horses resource, if not available locally you can build Fine Horse Exports to supply it |
-| Direct Rule | Tier 3 Military Industrial Complex · Tier 2 Colony · Requires horses resource, if not available locally you can build Fine Horse Exports to supply it |
-| Homeland | Tier 2 Military Industrial Complex |
-| Region Information Scroll | Tier 2 Military Industrial Complex · Gallic area of recruitment · not Aeduian area of recruitment · Dependency only \| Tier 1 Colony not built |
+| [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [Tier 3 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Gallic area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#gallic) · not [Aeduian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#aeduian) · Any Government ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) or [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc)) \| [Tier 2 Colony not built](/Tarnholm/ris-wiki/wiki/buildings-colony) · Requires [horses](/Tarnholm/ris-wiki/wiki/goods-horses) resource, if not available locally you can build [Fine Horse Exports](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer) to supply it |
+| [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | [Tier 3 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 2 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) · Requires [horses](/Tarnholm/ris-wiki/wiki/goods-horses) resource, if not available locally you can build [Fine Horse Exports](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer) to supply it |
+| [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) |
+| [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Gallic area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#gallic) · not [Aeduian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#aeduian) · [Dependency only](/Tarnholm/ris-wiki/wiki/buildings-governmenta) \| [Tier 1 Colony not built](/Tarnholm/ris-wiki/wiki/buildings-colony) |
 
 </details>
 
@@ -97,11 +103,5 @@ Any faction holding one of the provinces below can field it.
 | Zone | Provinces |
 |---|---:|
 | [Gallic](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#gallic) | 170 |
-
-## Description
-
-Simply, these warriors are the best cavalry in Gaul, mainly composed of the rich nobility, to form a deadly, crushing cavalry force. Their spears, shields and flexible chain mail is the very finest that can be found amongst the Arverni tribes. They are best used to break weakened enemy formations, fight against other cavalry and pursue fleeing enemies. In an emergency, they can quickly ride to the spot, and often remedy the situation in mere moments. They are brave and superb horsemen, many which have been riding for years. Although they can last in a melee versus infantry and other cavalry, shock and initial impact of their charge are the most effective tactics.
-
-Before Caesar marched against all Gaul, the nobility had trained and ridden cavalry into war for generations, and this was their favourite mode of warfare during that time period. The bravery and skill achieved by these nobles was popular in their lands, and for them to attain, and more importantly hold onto such titles and position, required a swift horse, a sharp spear, and a talent for horsemanship and war that seldom could be equalled by a lesser race of men.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

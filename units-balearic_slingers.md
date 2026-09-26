@@ -2,9 +2,13 @@
 
 [← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/balearic_slingers_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/balearic_slingers.png" alt="Mercenary Balearic Slingers unit card" width="164" align="right"></a>
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/balearic_slingers_info.png" alt="Mercenary Balearic Slingers info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/balearic_slingers.png" alt="Mercenary Balearic Slingers unit card" width="164" height="224" align="right">
 
 **Class:** missile · **Category:** infantry
+
+## Description
+
+Balearic slingers were the finest slingers found in the western Mediterranean, renowned throughout the ancient world for their skill, range and accuracy with their simple but terrible weapons, and they were highly sought after mercenaries.
 
 ## Stats
 
@@ -83,7 +87,7 @@ Any faction holding one of the provinces below can field it.
 
 | Building | Also requires |
 |---|---|
-| Region Information Scroll | Tier 2 Military Industrial Complex · Balearic area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built |
+| [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Balearic area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#balearic) · [Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta) or [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) \| [Tier 1 Colony not built](/Tarnholm/ris-wiki/wiki/buildings-colony) |
 
 </details>
 
@@ -94,9 +98,5 @@ Any faction holding one of the provinces below can field it.
 | Zone | Provinces |
 |---|---:|
 | [Balearic](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#balearic) | 2 |
-
-## Description
-
-Balearic slingers were the finest slingers found in the western Mediterranean, renowned throughout the ancient world for their skill, range and accuracy with their simple but terrible weapons, and they were highly sought after mercenaries.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

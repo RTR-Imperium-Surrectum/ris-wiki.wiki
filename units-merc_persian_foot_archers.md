@@ -2,11 +2,15 @@
 
 [← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_persian_foot_archers_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_persian_foot_archers.png" alt="Mercenary Asian Archers unit card" width="164" align="right"></a>
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_persian_foot_archers_info.png" alt="Mercenary Asian Archers info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_persian_foot_archers.png" alt="Mercenary Asian Archers unit card" width="164" height="224" align="right">
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 
 **Class:** missile · **Category:** infantry
+
+## Description
+
+South of Parthia lies Persia, a land with a long history of warfare. These Persian foot soldiers were low-born men trained well with the bow but lacking any close-combat ability. They have poor morale and discipline, and should never meet the enemy face to face. That said, they are inexpensive and their arrows will help darken the skies and rain death.
 
 ## Stats
 
@@ -93,9 +97,5 @@ _…and 136 more._
 
 > The **Recruitment cost** in the stats table above is the EDU figure the engine uses for
 > building-recruited units. What you actually pay for this unit is the pool price above.
-
-## Description
-
-South of Parthia lies Persia, a land with a long history of warfare. These Persian foot soldiers were low-born men trained well with the bow but lacking any close-combat ability. They have poor morale and discipline, and should never meet the enemy face to face. That said, they are inexpensive and their arrows will help darken the skies and rain death.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

@@ -4,6 +4,10 @@
 
 **Class:** heavy · **Category:** cavalry
 
+## Description
+
+The term Cataphract comes from the Greek, and it means enclosed from all sides. These men and their horses are a perfect example of it. Covered from tail to head with scale, their horses can smash right through an enemy line with few problems. The riders themselves have little to fear, their scale armour protect most of their body, in exception to the legs because it is impossible to lead a horse when the lower half of the body is rigid. When charging, the cataphracts used their six-foot long lance, the kontos, with both hands, resulting in a dreadful chock for the soldiers skewered.
+
 ## Stats
 
 | | | Rank in roster |
@@ -79,10 +83,10 @@ Any faction holding one of the provinces below can field it.
 
 | Building | Also requires |
 |---|---|
-| Region Information Scroll | Tier 3 Military Industrial Complex · Albanian area of recruitment · Any Government \| Tier 2 Colony not built · Requires horses resource, if not available locally you can build Fine Horse Exports to supply it |
-| Direct Rule | Tier 3 Military Industrial Complex · Caucasian iberian area of recruitment · Tier 2 Colony · Requires horses resource, if not available locally you can build Fine Horse Exports to supply it |
-| Homeland | Tier 2 Military Industrial Complex · Caucasian iberian area of recruitment |
-| Region Information Scroll | Tier 2 Military Industrial Complex · Albanian area of recruitment · Dependency only \| Tier 1 Colony not built |
+| [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [Tier 3 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Albanian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#albanian) · Any Government ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) or [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc)) \| [Tier 2 Colony not built](/Tarnholm/ris-wiki/wiki/buildings-colony) · Requires [horses](/Tarnholm/ris-wiki/wiki/goods-horses) resource, if not available locally you can build [Fine Horse Exports](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer) to supply it |
+| [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | [Tier 3 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Caucasian Iberian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#caucasian-iberian) · [Tier 2 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) · Requires [horses](/Tarnholm/ris-wiki/wiki/goods-horses) resource, if not available locally you can build [Fine Horse Exports](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer) to supply it |
+| [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Caucasian Iberian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#caucasian-iberian) |
+| [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Albanian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#albanian) · [Dependency only](/Tarnholm/ris-wiki/wiki/buildings-governmenta) \| [Tier 1 Colony not built](/Tarnholm/ris-wiki/wiki/buildings-colony) |
 
 </details>
 
@@ -94,9 +98,5 @@ Any faction holding one of the provinces below can field it.
 |---|---:|
 | [Albanian](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#albanian) | 2 |
 | [Caucasian iberian](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#caucasian-iberian) | 5 |
-
-## Description
-
-The term Cataphract comes from the Greek, and it means enclosed from all sides. These men and their horses are a perfect example of it. Covered from tail to head with scale, their horses can smash right through an enemy line with few problems. The riders themselves have little to fear, their scale armour protect most of their body, in exception to the legs because it is impossible to lead a horse when the lower half of the body is rigid. When charging, the cataphracts used their six-foot long lance, the kontos, with both hands, resulting in a dreadful chock for the soldiers skewered.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

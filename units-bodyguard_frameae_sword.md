@@ -2,9 +2,13 @@
 
 [← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/bodyguard_frameae_sword_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/bodyguard_frameae_sword.png" alt="Bodyguard (Frameae and Swords) unit card" width="164" align="right"></a>
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/bodyguard_frameae_sword_info.png" alt="Bodyguard (Frameae and Swords) info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/bodyguard_frameae_sword.png" alt="Bodyguard (Frameae and Swords) unit card" width="164" height="224" align="right">
 
 **Class:** heavy · **Category:** cavalry
+
+## Description
+
+Towards the end of the first century AD, the personal guard of Germanic leaders would have been drawn from the best warriors of his warband. Earlier Germanic leaders also surrounded themselves with picked warriors, but it is less clear from what pool they were recruited in those times. A plausible guess is that they were drawn from his kinsmen. These men form the elite of early Germanic units. Considering the danger posed by unarmored Germanics, these well-armored ones are force to be reckoned with indeed. Like all Germanic cavalry, they are particularly adept at taking out enemy cavalry.
 
 ## Stats
 
@@ -85,13 +89,9 @@ A core roster unit for 8 factions, each able to raise it anywhere they hold the 
 
 | Building | Also requires |
 |---|---|
-| Direct Rule | Tier 3 Military Industrial Complex · Tier 2 Colony |
-| Homeland | Tier 2 Military Industrial Complex |
+| [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | [Tier 3 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 2 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+| [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) |
 
 </details>
-
-## Description
-
-Towards the end of the first century AD, the personal guard of Germanic leaders would have been drawn from the best warriors of his warband. Earlier Germanic leaders also surrounded themselves with picked warriors, but it is less clear from what pool they were recruited in those times. A plausible guess is that they were drawn from his kinsmen. These men form the elite of early Germanic units. Considering the danger posed by unarmored Germanics, these well-armored ones are force to be reckoned with indeed. Like all Germanic cavalry, they are particularly adept at taking out enemy cavalry.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

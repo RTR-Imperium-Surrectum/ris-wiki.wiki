@@ -2,11 +2,15 @@
 
 [← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_thureophoroi_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_thureophoroi.png" alt="Mercenary Thureophoroi unit card" width="164" align="right"></a>
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_thureophoroi_info.png" alt="Mercenary Thureophoroi info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_thureophoroi.png" alt="Mercenary Thureophoroi unit card" width="164" height="224" align="right">
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 
 **Class:** spearmen · **Category:** infantry · **Men per unit:** 40
+
+## Description
+
+The Thureophoroi were flexible infantry, not only adept as skirmishers and ambushers, but also able to form a tighter formation and serve in the main battle line. Their principal weapon was the javelin, and they went into battle with a bundle of these, but they also carried spears and swords as secondary weapons. Thureophoroi carried the oval thureos, from which they derived their name. The thureos was modelled after the standard Celtic shield, which the Greeks encountered during the Galatian invasion of Greece and Asia Minor in 280-275 BC. After these events, the Thureos became popular among especially Greeks and Illyrians, but its use later spread as far as Nabataea (Trophy Tomb of Maghar al Nassara, ca. 100 BC). The shield was usually painted white, with a spined boss and central handgrip. Some Thureophoroi wore armour, usually the standard Hellenistic linen cuirass (Linothorax) with pteryges, and some wore cloaks. Various helmets completed their defensive equipment.
 
 ## Stats
 
@@ -96,9 +100,5 @@ _…and 166 more._
 
 > The **Recruitment cost** in the stats table above is the EDU figure the engine uses for
 > building-recruited units. What you actually pay for this unit is the pool price above.
-
-## Description
-
-The Thureophoroi were flexible infantry, not only adept as skirmishers and ambushers, but also able to form a tighter formation and serve in the main battle line. Their principal weapon was the javelin, and they went into battle with a bundle of these, but they also carried spears and swords as secondary weapons. Thureophoroi carried the oval thureos, from which they derived their name. The thureos was modelled after the standard Celtic shield, which the Greeks encountered during the Galatian invasion of Greece and Asia Minor in 280-275 BC. After these events, the Thureos became popular among especially Greeks and Illyrians, but its use later spread as far as Nabataea (Trophy Tomb of Maghar al Nassara, ca. 100 BC). The shield was usually painted white, with a spined boss and central handgrip. Some Thureophoroi wore armour, usually the standard Hellenistic linen cuirass (Linothorax) with pteryges, and some wore cloaks. Various helmets completed their defensive equipment.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

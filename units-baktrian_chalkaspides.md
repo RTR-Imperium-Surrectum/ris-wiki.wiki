@@ -2,11 +2,21 @@
 
 [← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/baktrian_chalkaspides_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/baktrian_chalkaspides.png" alt="Bactrian Chalkaspides unit card" width="164" align="right"></a>
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/baktrian_chalkaspides_info.png" alt="Bactrian Chalkaspides info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/baktrian_chalkaspides.png" alt="Bactrian Chalkaspides unit card" width="164" height="224" align="right">
 
 **Class:** spearmen · **Category:** infantry · **Men per unit:** 60
 
 **Reforms:** No longer recruitable after [Baktrian Reforms](/Tarnholm/ris-wiki/wiki/reforms-bactria_reforms) · Becomes a newer unit with [Baktrian Reforms](/Tarnholm/ris-wiki/wiki/reforms-bactria_reforms)
+
+## Description
+
+Bactrian Chalkaspides (lit. "Bronze Shields" or "Brass Shields") are recruited among the Greek and Macedonian settlers in the land of thousand cities. Armed and armoured in the style of Alexander’s phalangites, they confront their foes with a bristling wall of sarissa lances. Protected by sturdy linothorax armour, pteryges, greaves, a combination of Bactrian and Konos helmets as well as the characteristic pelte shield, these men can be relied upon to hold the line in most battles. Notwithstanding their prowess, they are still but the anvil upon which Baktria’s mighty cavalry should break its foes, and should not be counted on to win battles against enemy infantry on their own.
+
+### Historical background
+
+While the phalanx seems to have been relatively less important to Alexander during his Bactrian campaigns, his continued use of phalangites is accounted for by Arrian (Arr. 4.4). Bactria was also a place where many of the older veterans of his army, though mostly from his Greek allies, were settled (Plut. Mor. 328). This makes it plausible that a tradition of phalanx-combat was established in these far-removed satrapies.
+
+Some scholars even argue that Macedonian military tactics were used in central Asia as late as 36 BC. While fighting Chinese and allied forces, the defenders of an unnamed city assumed a "fish scale formation" with interlocking shields (Hanshu, 70.3b). This has been interpreted as both a Roman style testudo, possibly being performed by veterans of Crassus’ campaign (Ball, Rome in the East (2016), pp. 132-133) and as a Hellenistic Phalanx (Matthew, ‘Greek Hoplites’, Journal of Asian History, 45-1/2 (2011) pp. 17-37). It is, however, important to remember that a formation of interlocking shields, while possibly a phalanx in the Greek sense, is neither conclusive evidence of these men actually fighting as a traditional Hellenistic phalanx, nor for them to consider themselves culturally or ethnically Greek.
 
 ## Stats
 
@@ -82,20 +92,10 @@ A core roster unit for one faction, which can raise it anywhere it holds the rig
 
 | Building | Also requires |
 |---|---|
-| Indirect Rule | Tier 2 Military Industrial Complex · not [Baktrian Reforms](/Tarnholm/ris-wiki/wiki/reforms-bactria_reforms) · Tier 1 Colony |
-| Direct Rule | Tier 2 Military Industrial Complex · not [Baktrian Reforms](/Tarnholm/ris-wiki/wiki/reforms-bactria_reforms) · Tier 1 Colony |
-| Homeland | Tier 2 Military Industrial Complex · not [Baktrian Reforms](/Tarnholm/ris-wiki/wiki/reforms-bactria_reforms) |
+| [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · not [Baktrian Reforms](/Tarnholm/ris-wiki/wiki/reforms-bactria_reforms) · [Tier 1 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+| [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · not [Baktrian Reforms](/Tarnholm/ris-wiki/wiki/reforms-bactria_reforms) · [Tier 1 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+| [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · not [Baktrian Reforms](/Tarnholm/ris-wiki/wiki/reforms-bactria_reforms) |
 
 </details>
-
-## Description
-
-Bactrian Chalkaspides (lit. "Bronze Shields" or "Brass Shields") are recruited among the Greek and Macedonian settlers in the land of thousand cities. Armed and armoured in the style of Alexander’s phalangites, they confront their foes with a bristling wall of sarissa lances. Protected by sturdy linothorax armour, pteryges, greaves, a combination of Bactrian and Konos helmets as well as the characteristic pelte shield, these men can be relied upon to hold the line in most battles. Notwithstanding their prowess, they are still but the anvil upon which Baktria’s mighty cavalry should break its foes, and should not be counted on to win battles against enemy infantry on their own.
-
-### Historical background
-
-While the phalanx seems to have been relatively less important to Alexander during his Bactrian campaigns, his continued use of phalangites is accounted for by Arrian (Arr. 4.4). Bactria was also a place where many of the older veterans of his army, though mostly from his Greek allies, were settled (Plut. Mor. 328). This makes it plausible that a tradition of phalanx-combat was established in these far-removed satrapies.
-
-Some scholars even argue that Macedonian military tactics were used in central Asia as late as 36 BC. While fighting Chinese and allied forces, the defenders of an unnamed city assumed a "fish scale formation" with interlocking shields (Hanshu, 70.3b). This has been interpreted as both a Roman style testudo, possibly being performed by veterans of Crassus’ campaign (Ball, Rome in the East (2016), pp. 132-133) and as a Hellenistic Phalanx (Matthew, ‘Greek Hoplites’, Journal of Asian History, 45-1/2 (2011) pp. 17-37). It is, however, important to remember that a formation of interlocking shields, while possibly a phalanx in the Greek sense, is neither conclusive evidence of these men actually fighting as a traditional Hellenistic phalanx, nor for them to consider themselves culturally or ethnically Greek.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

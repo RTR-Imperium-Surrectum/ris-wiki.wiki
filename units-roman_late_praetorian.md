@@ -2,11 +2,15 @@
 
 [← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/roman_late_praetorian_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/roman_late_praetorian.png" alt="Late Praetorian Cohort unit card" width="164" align="right"></a>
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/roman_late_praetorian_info.png" alt="Late Praetorian Cohort info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/roman_late_praetorian.png" alt="Late Praetorian Cohort unit card" width="164" height="224" align="right">
 
 **Class:** heavy · **Category:** infantry
 
 **Reforms:** Unlocked by [A New Man: Gaius Marius](/Tarnholm/ris-wiki/wiki/reforms-marian_reforms) _(switched off)_
+
+## Description
+
+This unit represents the Praetorians from the mid-1st century AD onwards. These soldiers would have been Claudius' and Nero's bodyguards, and would have been involved in the tumultuous Year of the Four Emperors. Subsequently, soldiers such as these would have been the bodyguards of the Flavian and Antonine Emperors. As the dynasties changed, so too did the recruiting among the Praetorians - there is now a higher number of non-Italians in the ranks. Veteran legionaries from Gaul, Spain, and Macedonia now fight among their Italian brethren. Gone by now is the lorica hamata, replaced by the distinctive lorica segmentata, of the Corbridge A type. The bronze Montefortino helmet has been replaced with an iron Imperial Italic Type D helmet with bronze decorations. The gladius is of the Pompeii-type, which has no tapering edges. Note that now only one belt is worn, to which the pugio is attached - the scabbard of the gladius now attached to a baldric slung over the left shoulder so that the gladius hangs on the right side of the body, as was conventional in the Roman Army. Evidence of various kinds of scutum (both ovoid and rectangular cylindrical) is available for the period, and the Praetorians would also have their two pila just as normal legionaries would.
 
 ## Stats
 
@@ -83,13 +87,9 @@ A core roster unit for 4 factions, each able to raise it anywhere they hold the 
 
 | Building | Also requires |
 |---|---|
-| Direct Rule | Tier 3 Military Industrial Complex · [A New Man: Gaius Marius](/Tarnholm/ris-wiki/wiki/reforms-marian_reforms) · Tier 2 Colony |
-| Homeland | Tier 2 Military Industrial Complex · [A New Man: Gaius Marius](/Tarnholm/ris-wiki/wiki/reforms-marian_reforms) |
+| [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | [Tier 3 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [A New Man: Gaius Marius](/Tarnholm/ris-wiki/wiki/reforms-marian_reforms) · [Tier 2 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+| [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [A New Man: Gaius Marius](/Tarnholm/ris-wiki/wiki/reforms-marian_reforms) |
 
 </details>
-
-## Description
-
-This unit represents the Praetorians from the mid-1st century AD onwards. These soldiers would have been Claudius' and Nero's bodyguards, and would have been involved in the tumultuous Year of the Four Emperors. Subsequently, soldiers such as these would have been the bodyguards of the Flavian and Antonine Emperors. As the dynasties changed, so too did the recruiting among the Praetorians - there is now a higher number of non-Italians in the ranks. Veteran legionaries from Gaul, Spain, and Macedonia now fight among their Italian brethren. Gone by now is the lorica hamata, replaced by the distinctive lorica segmentata, of the Corbridge A type. The bronze Montefortino helmet has been replaced with an iron Imperial Italic Type D helmet with bronze decorations. The gladius is of the Pompeii-type, which has no tapering edges. Note that now only one belt is worn, to which the pugio is attached - the scabbard of the gladius now attached to a baldric slung over the left shoulder so that the gladius hangs on the right side of the body, as was conventional in the Roman Army. Evidence of various kinds of scutum (both ovoid and rectangular cylindrical) is available for the period, and the Praetorians would also have their two pila just as normal legionaries would.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

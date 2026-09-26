@@ -2,9 +2,13 @@
 
 [← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/freemen_cavalry_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/freemen_cavalry.png" alt="Freemen Cavalry unit card" width="164" align="right"></a>
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/freemen_cavalry_info.png" alt="Freemen Cavalry info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/freemen_cavalry.png" alt="Freemen Cavalry unit card" width="164" height="224" align="right">
 
 **Class:** missile · **Category:** cavalry
+
+## Description
+
+Carrying just shields and several frameae, the freemen cavalry may appear like mere skirmish cavalry. Yet, these men are cavalry killers employing clever counter-cavalry tactics to strike way above their weight-class. A wise commander would use them to control the battlefield, rather than as a hammer to shatter enemy lines.
 
 ## Stats
 
@@ -85,11 +89,11 @@ Any faction holding one of the provinces below can field it.
 
 | Building | Also requires |
 |---|---|
-| Region Information Scroll | Tier 2 Military Industrial Complex · Germanic area of recruitment · not Suebian area of recruitment · not Gallic area of recruitment · Any Government \| Tier 2 Colony not built · Requires horses resource, if not available locally you can build Fine Horse Exports to supply it |
-| Indirect Rule | Tier 2 Military Industrial Complex · Tier 1 Colony · Requires horses resource, if not available locally you can build Fine Horse Exports to supply it |
-| Direct Rule | Tier 2 Military Industrial Complex · Tier 1 Colony · Requires horses resource, if not available locally you can build Fine Horse Exports to supply it |
-| Homeland | Tier 2 Military Industrial Complex |
-| Region Information Scroll | Tier 2 Military Industrial Complex · Germanic area of recruitment · not Suebian area of recruitment · not Gallic area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built |
+| [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Germanic area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#germanic) · not [Suebian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#suebian) · not [Gallic area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#gallic) · Any Government ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) or [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc)) \| [Tier 2 Colony not built](/Tarnholm/ris-wiki/wiki/buildings-colony) · Requires [horses](/Tarnholm/ris-wiki/wiki/goods-horses) resource, if not available locally you can build [Fine Horse Exports](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer) to supply it |
+| [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 1 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) · Requires [horses](/Tarnholm/ris-wiki/wiki/goods-horses) resource, if not available locally you can build [Fine Horse Exports](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer) to supply it |
+| [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 1 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) · Requires [horses](/Tarnholm/ris-wiki/wiki/goods-horses) resource, if not available locally you can build [Fine Horse Exports](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer) to supply it |
+| [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) |
+| [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Germanic area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#germanic) · not [Suebian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#suebian) · not [Gallic area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#gallic) · [Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta) or [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) \| [Tier 1 Colony not built](/Tarnholm/ris-wiki/wiki/buildings-colony) |
 
 </details>
 
@@ -100,9 +104,5 @@ Any faction holding one of the provinces below can field it.
 | Zone | Provinces |
 |---|---:|
 | [Germanic](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#germanic) | 63 |
-
-## Description
-
-Carrying just shields and several frameae, the freemen cavalry may appear like mere skirmish cavalry. Yet, these men are cavalry killers employing clever counter-cavalry tactics to strike way above their weight-class. A wise commander would use them to control the battlefield, rather than as a hammer to shatter enemy lines.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

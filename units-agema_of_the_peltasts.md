@@ -2,9 +2,13 @@
 
 [← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/agema_of_the_peltasts_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/agema_of_the_peltasts.png" alt="Agema of the Peltasts unit card" width="164" align="right"></a>
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/agema_of_the_peltasts_info.png" alt="Agema of the Peltasts info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/agema_of_the_peltasts.png" alt="Agema of the Peltasts unit card" width="164" height="224" align="right">
 
 **Class:** spearmen · **Category:** infantry · **Men per unit:** 60
+
+## Description
+
+The Peltasts were an elite regiment, recruited from the wealthy and well-educated parts of the Macedonian population. These phalangites represent a picked force selected from this larger regiment: the agema. Armed with the best equipment available, which they would decorate with the ancient insignia of the Kingdom of Macedon, these men are the best of the best of the best! Trained to fight in almost every way, they are your best unit on the battlefield.
 
 ## Stats
 
@@ -80,13 +84,9 @@ A core roster unit for one faction, which can raise it anywhere it holds the rig
 
 | Building | Also requires |
 |---|---|
-| Direct Rule | Tier 3 Military Industrial Complex · Tier 2 Colony |
-| Homeland | Tier 2 Military Industrial Complex |
+| [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | [Tier 3 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 2 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+| [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) |
 
 </details>
-
-## Description
-
-The Peltasts were an elite regiment, recruited from the wealthy and well-educated parts of the Macedonian population. These phalangites represent a picked force selected from this larger regiment: the agema. Armed with the best equipment available, which they would decorate with the ancient insignia of the Kingdom of Macedon, these men are the best of the best of the best! Trained to fight in almost every way, they are your best unit on the battlefield.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

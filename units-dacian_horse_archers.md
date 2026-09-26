@@ -2,9 +2,13 @@
 
 [← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/dacian_horse_archers_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/dacian_horse_archers.png" alt="Dacian Horse Archers unit card" width="164" align="right"></a>
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/dacian_horse_archers_info.png" alt="Dacian Horse Archers info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/dacian_horse_archers.png" alt="Dacian Horse Archers unit card" width="164" height="224" align="right">
 
 **Class:** missile · **Category:** cavalry
+
+## Description
+
+Dacians are good horse archers, well able to inflict losses as they harass enemies.
 
 ## Stats
 
@@ -85,11 +89,11 @@ Any faction holding one of the provinces below can field it.
 
 | Building | Also requires |
 |---|---|
-| Region Information Scroll | Tier 2 Military Industrial Complex · Getic area of recruitment · not Galatian area of recruitment · Any Government \| Tier 2 Colony not built · Requires horses resource, if not available locally you can build Fine Horse Exports to supply it |
-| Indirect Rule | Tier 2 Military Industrial Complex · Tier 1 Colony · Requires horses resource, if not available locally you can build Fine Horse Exports to supply it |
-| Direct Rule | Tier 2 Military Industrial Complex · Tier 1 Colony · Requires horses resource, if not available locally you can build Fine Horse Exports to supply it |
-| Homeland | Tier 2 Military Industrial Complex |
-| Region Information Scroll | Tier 2 Military Industrial Complex · Getic area of recruitment · not Galatian area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built |
+| [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Getic area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#getic) · not [Galatian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#galatian) · Any Government ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) or [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc)) \| [Tier 2 Colony not built](/Tarnholm/ris-wiki/wiki/buildings-colony) · Requires [horses](/Tarnholm/ris-wiki/wiki/goods-horses) resource, if not available locally you can build [Fine Horse Exports](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer) to supply it |
+| [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 1 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) · Requires [horses](/Tarnholm/ris-wiki/wiki/goods-horses) resource, if not available locally you can build [Fine Horse Exports](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer) to supply it |
+| [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 1 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) · Requires [horses](/Tarnholm/ris-wiki/wiki/goods-horses) resource, if not available locally you can build [Fine Horse Exports](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer) to supply it |
+| [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) |
+| [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Getic area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#getic) · not [Galatian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#galatian) · [Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta) or [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) \| [Tier 1 Colony not built](/Tarnholm/ris-wiki/wiki/buildings-colony) |
 
 </details>
 
@@ -100,9 +104,5 @@ Any faction holding one of the provinces below can field it.
 | Zone | Provinces |
 |---|---:|
 | [Getic](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#getic) | 31 |
-
-## Description
-
-Dacians are good horse archers, well able to inflict losses as they harass enemies.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

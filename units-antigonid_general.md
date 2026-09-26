@@ -2,9 +2,13 @@
 
 [← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/antigonid_general_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/antigonid_general.png" alt="Antigonid General's Bodyguard unit card" width="164" align="right"></a>
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/antigonid_general_info.png" alt="Antigonid General's Bodyguard info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/antigonid_general.png" alt="Antigonid General's Bodyguard unit card" width="164" height="224" align="right">
 
 **Class:** heavy · **Category:** cavalry · **Men per unit:** 6
+
+## Description
+
+Antigonid generals are accompanied by their picked Hetairoi or ‘Companions’ – those near the king. The Hetaroi were the elite shock cavalry of the Macedonian kingdom, well-mounted on strong horses, and lavishly equipped with a metal cuirass, greaves, as well as a large (plumed) helmet. The latter are mainly of the Boiotian type, but smaller numbers of the Companions have also been equipped with Crested Phrygian and Konos type helmets. The Hetairoi fought in the ‘Macedonian style’, charging home with the typical one-handed cavalry lance, the xyston. This cavalry spear was about seven to ten feet in length, made of tough cornel wood, and generally used to stab and thrust the enemy. When the shaft broke, it was most likely reversed in order to bring the metal butt spike into play – or it was dropped and the sword was drawn (Sidnell, Warhorse (2007), p. 80). Like all bodyguards, this unit is best committed to the fight at the point of crisis, when the general's inspirational leadership and the combat power of his men can tip the balance in your favour.
 
 ## Stats
 
@@ -81,13 +85,9 @@ A core roster unit for one faction, which can raise it anywhere it holds the rig
 
 | Building | Also requires |
 |---|---|
-| Direct Rule | Tier 3 Military Industrial Complex · Tier 2 Colony |
-| Homeland | Tier 2 Military Industrial Complex |
+| [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | [Tier 3 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 2 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+| [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) |
 
 </details>
-
-## Description
-
-Antigonid generals are accompanied by their picked Hetairoi or ‘Companions’ – those near the king. The Hetaroi were the elite shock cavalry of the Macedonian kingdom, well-mounted on strong horses, and lavishly equipped with a metal cuirass, greaves, as well as a large (plumed) helmet. The latter are mainly of the Boiotian type, but smaller numbers of the Companions have also been equipped with Crested Phrygian and Konos type helmets. The Hetairoi fought in the ‘Macedonian style’, charging home with the typical one-handed cavalry lance, the xyston. This cavalry spear was about seven to ten feet in length, made of tough cornel wood, and generally used to stab and thrust the enemy. When the shaft broke, it was most likely reversed in order to bring the metal butt spike into play – or it was dropped and the sword was drawn (Sidnell, Warhorse (2007), p. 80). Like all bodyguards, this unit is best committed to the fight at the point of crisis, when the general's inspirational leadership and the combat power of his men can tip the balance in your favour.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

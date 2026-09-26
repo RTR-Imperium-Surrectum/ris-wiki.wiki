@@ -2,9 +2,13 @@
 
 [← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/brittonic_heavy_chariots_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/brittonic_heavy_chariots.png" alt="Brittonic Heavy Chariots unit card" width="164" align="right"></a>
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/brittonic_heavy_chariots_info.png" alt="Brittonic Heavy Chariots info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/brittonic_heavy_chariots.png" alt="Brittonic Heavy Chariots unit card" width="164" height="224" align="right">
 
 **Class:** heavy · **Category:** cavalry
+
+## Description
+
+The heavy chariot crew does not hesitate to engage in melee if so commanded, as they carry reckless and dangerous warriors into battle, flinging javelins and bringing their swords down on any that are too near. Their tenacity provides excellent offensive ability against slow moving enemies as they can hit and run with ease, while their target cannot hope to outrun nor out maneuver them. The chilling sound of chariots driving across the battlefield, scaring the enemy and affecting their morale, is well attested by Caesar. These charioteers consist of Britons possessing the woad markings to further shock the enemy, as this practice is usually seen only in Britain. An exception is with the warriors of the Pictones tribes who are beside the great ocean in Gaul. They are also known to use their painted bodies in battle alongside the Arverni, in the same manner as the Britons do with the Belgae.
 
 ## Stats
 
@@ -85,13 +89,9 @@ A core roster unit for 10 factions, each able to raise it anywhere they hold the
 
 | Building | Also requires |
 |---|---|
-| Direct Rule | Tier 3 Military Industrial Complex · Tier 2 Colony |
-| Homeland | Tier 2 Military Industrial Complex |
+| [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | [Tier 3 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 2 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+| [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) |
 
 </details>
-
-## Description
-
-The heavy chariot crew does not hesitate to engage in melee if so commanded, as they carry reckless and dangerous warriors into battle, flinging javelins and bringing their swords down on any that are too near. Their tenacity provides excellent offensive ability against slow moving enemies as they can hit and run with ease, while their target cannot hope to outrun nor out maneuver them. The chilling sound of chariots driving across the battlefield, scaring the enemy and affecting their morale, is well attested by Caesar. These charioteers consist of Britons possessing the woad markings to further shock the enemy, as this practice is usually seen only in Britain. An exception is with the warriors of the Pictones tribes who are beside the great ocean in Gaul. They are also known to use their painted bodies in battle alongside the Arverni, in the same manner as the Britons do with the Belgae.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

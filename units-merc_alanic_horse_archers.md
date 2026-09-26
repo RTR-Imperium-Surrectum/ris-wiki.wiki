@@ -2,11 +2,15 @@
 
 [← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_alanic_horse_archers_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_alanic_horse_archers.png" alt="Mercenary Alanic Horse Archers unit card" width="164" align="right"></a>
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_alanic_horse_archers_info.png" alt="Mercenary Alanic Horse Archers info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_alanic_horse_archers.png" alt="Mercenary Alanic Horse Archers unit card" width="164" height="224" align="right">
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 
 **Class:** missile · **Category:** cavalry
+
+## Description
+
+Alans were a subtribe of the Sarmatians. In fact, the name Roxolani that the Romans spoke of seems to originate from Rauksa Alana, meaning "Royal Alans" or the best Alans, or a sub-tribe or clan that the Alan kings came from. These are the regular Horse Archers of the Alan sub-tribe of the Sarmatians. Today they are known as Ossetians or Alans. They took part in all the battles among the royalty of the Bosporan Kingdom, sometimes fighting for the pretender to the throne, and sometimes for the lawful heir...only problem was that winning often determined who was who. They were among the Sarmatians and other Caucasian Iberian tribes who invaded Northern and Central Anatolia during the second century AD and were successfully fought off by Arrian, the best writer of Alexandros' memoirs who, by his own admission, used some of Megas Alexandros tactics to fight them off.
 
 ## Stats
 
@@ -92,9 +96,5 @@ At least one of those pools sells to **any faction** that has an army in range �
 
 > The **Recruitment cost** in the stats table above is the EDU figure the engine uses for
 > building-recruited units. What you actually pay for this unit is the pool price above.
-
-## Description
-
-Alans were a subtribe of the Sarmatians. In fact, the name Roxolani that the Romans spoke of seems to originate from Rauksa Alana, meaning "Royal Alans" or the best Alans, or a sub-tribe or clan that the Alan kings came from. These are the regular Horse Archers of the Alan sub-tribe of the Sarmatians. Today they are known as Ossetians or Alans. They took part in all the battles among the royalty of the Bosporan Kingdom, sometimes fighting for the pretender to the throne, and sometimes for the lawful heir...only problem was that winning often determined who was who. They were among the Sarmatians and other Caucasian Iberian tribes who invaded Northern and Central Anatolia during the second century AD and were successfully fought off by Arrian, the best writer of Alexandros' memoirs who, by his own admission, used some of Megas Alexandros tactics to fight them off.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

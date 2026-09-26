@@ -2,9 +2,13 @@
 
 [← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/greek_slingers_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/greek_slingers.png" alt="Greek Slingers unit card" width="164" align="right"></a>
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/greek_slingers_info.png" alt="Greek Slingers info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/greek_slingers.png" alt="Greek Slingers unit card" width="164" height="224" align="right">
 
 **Class:** missile · **Category:** infantry · **Men per unit:** 40
+
+## Description
+
+Commoners who eked out a living as farmers and pastoralists were typically skilled with the sling from boyhood. The slingers wore only a simple tunic (chiton), with a sling and pouch for holding pebbles or specially made lead bullets, and perhaps a small knife or dagger. They were unable to withstand close combat for any length of time, lacking both proper arms and training. At proper striking distance, however, they form a real threat for the enemy, therefore being an integral part of the light-infantry corps that could be put to a wide variety of military uses.
 
 ## Stats
 
@@ -85,13 +89,13 @@ Any faction holding one of the provinces below can field it.
 
 | Building | Also requires |
 |---|---|
-| Region Information Scroll | Garrison Building or Tier 1 Military Industrial Complex · Greek area of recruitment · not Issaian area of recruitment · not Cretan area of recruitment · not Rhodian area of recruitment · not Massaliote area of recruitment · not Ionian area of recruitment · not Chian area of recruitment · not Byzantine area of recruitment · not Sinopian area of recruitment · not Aitolian area of recruitment · not Akarnanian area of recruitment · not Caucasian area of recruitment · not Achaian area of recruitment · not Selgian area of recruitment · not Libyan area of recruitment · not Pamphylian area of recruitment · not Phrygian area of recruitment · not Cilician area of recruitment · Any Government \| Tier 2 Colony not built |
-| Indirect Rule | Garrison Building or Tier 1 Military Industrial Complex · Tier 1 Colony |
-| Indirect Rule | Garrison Building or Tier 1 Military Industrial Complex · Greek area of recruitment · Tier 1 Colony |
-| Direct Rule | Garrison Building or Tier 1 Military Industrial Complex · Tier 1 Colony |
-| Direct Rule | Garrison Building or Tier 1 Military Industrial Complex · Greek area of recruitment · Tier 1 Colony |
-| Homeland | Garrison Building or Tier 1 Military Industrial Complex |
-| Homeland | Garrison Building or Tier 1 Military Industrial Complex · Greek area of recruitment |
+| [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [Garrison Building](/Tarnholm/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Greek area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#greek) · not [Issaian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#issaian) · not [Cretan area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#cretan) · not [Rhodian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#rhodian) · not [Massaliote area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#massaliote) · not [Ionian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#ionian) · not [Chian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#chian) · not [Byzantine area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#byzantine) · not [Sinopian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#sinopian) · not [Aitolian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#aitolian) · not [Akarnanian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#akarnanian) · not [Caucasian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#caucasian) · not [Achaian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#achaian) · not [Selgian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#selgian) · not [Libyan area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#libyan) · not [Pamphylian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#pamphylian) · not [Phrygian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#phrygian) · not [Cilician area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#cilician) · Any Government ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) or [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc)) \| [Tier 2 Colony not built](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+| [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) | [Garrison Building](/Tarnholm/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 1 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+| [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) | [Garrison Building](/Tarnholm/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Greek area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#greek) · [Tier 1 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+| [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | [Garrison Building](/Tarnholm/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 1 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+| [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | [Garrison Building](/Tarnholm/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Greek area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#greek) · [Tier 1 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+| [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | [Garrison Building](/Tarnholm/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) |
+| [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | [Garrison Building](/Tarnholm/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Greek area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#greek) |
 
 </details>
 
@@ -102,9 +106,5 @@ Any faction holding one of the provinces below can field it.
 | Zone | Provinces |
 |---|---:|
 | [Greek](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#greek) | 263 |
-
-## Description
-
-Commoners who eked out a living as farmers and pastoralists were typically skilled with the sling from boyhood. The slingers wore only a simple tunic (chiton), with a sling and pouch for holding pebbles or specially made lead bullets, and perhaps a small knife or dagger. They were unable to withstand close combat for any length of time, lacking both proper arms and training. At proper striking distance, however, they form a real threat for the enemy, therefore being an integral part of the light-infantry corps that could be put to a wide variety of military uses.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

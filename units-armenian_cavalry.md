@@ -2,9 +2,13 @@
 
 [← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/armenian_cavalry_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/armenian_cavalry.png" alt="Armenian Cavalry unit card" width="164" align="right"></a>
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/armenian_cavalry_info.png" alt="Armenian Cavalry info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/armenian_cavalry.png" alt="Armenian Cavalry unit card" width="164" height="224" align="right">
 
 **Class:** light · **Category:** cavalry
+
+## Description
+
+Armenian cavalry are excellent horsemen, best suited to charging into and breaking through enemy formations. They are not as headstrong as other elite heavy cavalry and will not charge without orders - war is a serious business that has little room for vainglorious folly. They wear heavy scale armour and carry deadly Scythian Sagaris axes for use in close combat once the initial charge is over and momentum has been lost. While not in quite the same class as the super-heavy cataphracts of later periods, these men are a powerful force. They should not, however, be expected to charge into prepared spearmen.
 
 ## Stats
 
@@ -81,11 +85,11 @@ Any faction holding one of the provinces below can field it.
 
 | Building | Also requires |
 |---|---|
-| Region Information Scroll | Tier 2 Military Industrial Complex · Armenian area of recruitment · Any Government \| Tier 2 Colony not built · Requires horses resource, if not available locally you can build Fine Horse Exports to supply it |
-| Indirect Rule | Tier 2 Military Industrial Complex · Tier 1 Colony · Requires horses resource, if not available locally you can build Fine Horse Exports to supply it |
-| Direct Rule | Tier 2 Military Industrial Complex · Tier 1 Colony · Requires horses resource, if not available locally you can build Fine Horse Exports to supply it |
-| Homeland | Tier 2 Military Industrial Complex |
-| Region Information Scroll | Tier 2 Military Industrial Complex · Armenian area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built |
+| [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Armenian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#armenian) · Any Government ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) or [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc)) \| [Tier 2 Colony not built](/Tarnholm/ris-wiki/wiki/buildings-colony) · Requires [horses](/Tarnholm/ris-wiki/wiki/goods-horses) resource, if not available locally you can build [Fine Horse Exports](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer) to supply it |
+| [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 1 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) · Requires [horses](/Tarnholm/ris-wiki/wiki/goods-horses) resource, if not available locally you can build [Fine Horse Exports](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer) to supply it |
+| [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 1 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) · Requires [horses](/Tarnholm/ris-wiki/wiki/goods-horses) resource, if not available locally you can build [Fine Horse Exports](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer) to supply it |
+| [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) |
+| [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Armenian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#armenian) · [Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta) or [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) \| [Tier 1 Colony not built](/Tarnholm/ris-wiki/wiki/buildings-colony) |
 
 </details>
 
@@ -96,9 +100,5 @@ Any faction holding one of the provinces below can field it.
 | Zone | Provinces |
 |---|---:|
 | [Armenian](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#armenian) | 12 |
-
-## Description
-
-Armenian cavalry are excellent horsemen, best suited to charging into and breaking through enemy formations. They are not as headstrong as other elite heavy cavalry and will not charge without orders - war is a serious business that has little room for vainglorious folly. They wear heavy scale armour and carry deadly Scythian Sagaris axes for use in close combat once the initial charge is over and momentum has been lost. While not in quite the same class as the super-heavy cataphracts of later periods, these men are a powerful force. They should not, however, be expected to charge into prepared spearmen.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

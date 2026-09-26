@@ -2,11 +2,15 @@
 
 [← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_gautic_freemen_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_gautic_freemen.png" alt="Mercenary Gautic Freemen unit card" width="164" align="right"></a>
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_gautic_freemen_info.png" alt="Mercenary Gautic Freemen info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_gautic_freemen.png" alt="Mercenary Gautic Freemen unit card" width="164" height="224" align="right">
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 
 **Class:** light · **Category:** infantry
+
+## Description
+
+Jordanes described the Gauts as a "race of men bold and quick to fight,” and that was compared to other inhabitants of Scandza who were already described as "surpassing the Germans in size and spirit, and fighting with the cruelty of wild beasts" (Jordanes, Getica, 22-24). Moreover, Jordanes described the Goths proper, progeny of the Gauts, as not the swiftest of foot, but exceptionally steadfast (Jordanes, Getica, 99-100, 117-118.). Tacitus in turn described the early Goths proper, the Gothones as fighting with short swords and round shields, and being obedient to strong kings. And he also suggested the same conditions were true in Scandinavia (Tacitus, Germania, 44-45.)
 
 ## Stats
 
@@ -87,9 +91,5 @@ At least one of those pools sells to **any faction** that has an army in range �
 
 > The **Recruitment cost** in the stats table above is the EDU figure the engine uses for
 > building-recruited units. What you actually pay for this unit is the pool price above.
-
-## Description
-
-Jordanes described the Gauts as a "race of men bold and quick to fight,” and that was compared to other inhabitants of Scandza who were already described as "surpassing the Germans in size and spirit, and fighting with the cruelty of wild beasts" (Jordanes, Getica, 22-24). Moreover, Jordanes described the Goths proper, progeny of the Gauts, as not the swiftest of foot, but exceptionally steadfast (Jordanes, Getica, 99-100, 117-118.). Tacitus in turn described the early Goths proper, the Gothones as fighting with short swords and round shields, and being obedient to strong kings. And he also suggested the same conditions were true in Scandinavia (Tacitus, Germania, 44-45.)
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

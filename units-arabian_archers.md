@@ -2,9 +2,13 @@
 
 [← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/arabian_archers_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/arabian_archers.png" alt="Arabian Archers unit card" width="164" align="right"></a>
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/arabian_archers_info.png" alt="Arabian Archers info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/arabian_archers.png" alt="Arabian Archers unit card" width="164" height="224" align="right">
 
 **Class:** missile · **Category:** infantry
+
+## Description
+
+These mercenaries are light archers from the nomadic tribes of Arabia. They are rugged men used to harsh conditions and they do not tire quickly. With their excellent mobility they can shower an enemy with arrows and retreat from the first signs of trouble.
 
 ## Stats
 
@@ -82,7 +86,7 @@ Any faction holding one of the provinces below can field it.
 
 | Building | Also requires |
 |---|---|
-| Region Information Scroll | Tier 2 Military Industrial Complex · Arab area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built |
+| [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Arab area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#arab) · [Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta) or [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) \| [Tier 1 Colony not built](/Tarnholm/ris-wiki/wiki/buildings-colony) |
 
 </details>
 
@@ -93,9 +97,5 @@ Any faction holding one of the provinces below can field it.
 | Zone | Provinces |
 |---|---:|
 | [Arab](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#arab) | 73 |
-
-## Description
-
-These mercenaries are light archers from the nomadic tribes of Arabia. They are rugged men used to harsh conditions and they do not tire quickly. With their excellent mobility they can shower an enemy with arrows and retreat from the first signs of trouble.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

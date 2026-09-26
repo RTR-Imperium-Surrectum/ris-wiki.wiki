@@ -2,11 +2,15 @@
 
 [← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/neodamodeis_phalangites_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/neodamodeis_phalangites.png" alt="Neodamodeis Phalangites unit card" width="164" align="right"></a>
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/neodamodeis_phalangites_info.png" alt="Neodamodeis Phalangites info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/neodamodeis_phalangites.png" alt="Neodamodeis Phalangites unit card" width="164" height="224" align="right">
 
 **Class:** spearmen · **Category:** infantry · **Men per unit:** 60
 
 **Reforms:** Unlocked by [The Kleomenean Reforms](/Tarnholm/ris-wiki/wiki/reforms-sparta_reforms_1)
+
+## Description
+
+Made up of a plethora of new citizens, the Spartan phalanx is the definite symbol that Kleomenes III has freed Lakedaimon from the shadows of the past. Kleomenes equipped the Neodamodeis pikemen with Konos helmets, painted composite linothorakes, double pteryges and greaves. The small pelte shield, measuring 66cm in diameter, is bearing the emblem of the Mora (regiment) of Elos, a raging bull. Though there had been uniform training, the experience of the soldiers greatly varied according to its makeup of former Spartiate Hoplites, mercenary peltasts (Griffith, Hellenistic Mercenaries p. 98), Perioikoi Hoplites, possibly Helots, who had at most fought as light javelinmen, and Hypomeiones, who may not have been a regular part of the army at all. They performed well enough, however, to be retained by Kleomenes' successor, so that we can still find Spartan phalangites in the army of the 'tyrant' Machanidas in 207 BC (Polyb. XI, 15, 6).
 
 ## Stats
 
@@ -82,14 +86,10 @@ A core roster unit for one faction, which can raise it anywhere it holds the rig
 
 | Building | Also requires |
 |---|---|
-| Indirect Rule | Tier 2 Military Industrial Complex · [The Kleomenean Reforms](/Tarnholm/ris-wiki/wiki/reforms-sparta_reforms_1) · Tier 1 Colony |
-| Direct Rule | Tier 2 Military Industrial Complex · [The Kleomenean Reforms](/Tarnholm/ris-wiki/wiki/reforms-sparta_reforms_1) · Tier 1 Colony |
-| Homeland | Tier 2 Military Industrial Complex · [The Kleomenean Reforms](/Tarnholm/ris-wiki/wiki/reforms-sparta_reforms_1) |
+| [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [The Kleomenean Reforms](/Tarnholm/ris-wiki/wiki/reforms-sparta_reforms_1) · [Tier 1 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+| [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [The Kleomenean Reforms](/Tarnholm/ris-wiki/wiki/reforms-sparta_reforms_1) · [Tier 1 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+| [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [The Kleomenean Reforms](/Tarnholm/ris-wiki/wiki/reforms-sparta_reforms_1) |
 
 </details>
-
-## Description
-
-Made up of a plethora of new citizens, the Spartan phalanx is the definite symbol that Kleomenes III has freed Lakedaimon from the shadows of the past. Kleomenes equipped the Neodamodeis pikemen with Konos helmets, painted composite linothorakes, double pteryges and greaves. The small pelte shield, measuring 66cm in diameter, is bearing the emblem of the Mora (regiment) of Elos, a raging bull. Though there had been uniform training, the experience of the soldiers greatly varied according to its makeup of former Spartiate Hoplites, mercenary peltasts (Griffith, Hellenistic Mercenaries p. 98), Perioikoi Hoplites, possibly Helots, who had at most fought as light javelinmen, and Hypomeiones, who may not have been a regular part of the army at all. They performed well enough, however, to be retained by Kleomenes' successor, so that we can still find Spartan phalangites in the army of the 'tyrant' Machanidas in 207 BC (Polyb. XI, 15, 6).
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

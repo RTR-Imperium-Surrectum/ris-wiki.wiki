@@ -6,6 +6,10 @@
 
 **Class:** spearmen · **Category:** infantry · **Men per unit:** 40
 
+## Description
+
+Needs description
+
 ## Stats
 
 | | | Rank in roster |
@@ -90,9 +94,5 @@ At least one of those pools sells to **any faction** that has an army in range �
 
 > The **Recruitment cost** in the stats table above is the EDU figure the engine uses for
 > building-recruited units. What you actually pay for this unit is the pool price above.
-
-## Description
-
-Needs description
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

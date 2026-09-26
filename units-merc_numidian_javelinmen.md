@@ -2,11 +2,15 @@
 
 [← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_numidian_javelinmen_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_numidian_javelinmen.png" alt="Mercenary Numidian Javelinmen unit card" width="164" align="right"></a>
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_numidian_javelinmen_info.png" alt="Mercenary Numidian Javelinmen info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_numidian_javelinmen.png" alt="Mercenary Numidian Javelinmen unit card" width="164" height="224" align="right">
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 
 **Class:** missile · **Category:** infantry · **Men per unit:** 40
+
+## Description
+
+Numidian javelinmen are fast moving skirmishers trained from infancy in the use of the javelin for hunting. They are recruited from amongst nomadic peoples who need their weapon skills to survive in harsh conditions.
 
 ## Stats
 
@@ -94,9 +98,5 @@ _…and 3 more._
 
 > The **Recruitment cost** in the stats table above is the EDU figure the engine uses for
 > building-recruited units. What you actually pay for this unit is the pool price above.
-
-## Description
-
-Numidian javelinmen are fast moving skirmishers trained from infancy in the use of the javelin for hunting. They are recruited from amongst nomadic peoples who need their weapon skills to survive in harsh conditions.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

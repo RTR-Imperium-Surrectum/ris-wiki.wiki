@@ -2,9 +2,13 @@
 
 [← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/freemen_hundred_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/freemen_hundred.png" alt="Freemen Hundred unit card" width="164" align="right"></a>
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/freemen_hundred_info.png" alt="Freemen Hundred info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/freemen_hundred.png" alt="Freemen Hundred unit card" width="164" height="224" align="right">
 
 **Class:** spearmen · **Category:** infantry
+
+## Description
+
+The freemen hundred are chosen from among the youngest and fittest men of their canton to run alongside the cavalry. Modestly armed with shields and frameae, but exceptionally swift and agile, and excelling at taking out enemy mounts.
 
 ## Stats
 
@@ -82,14 +86,10 @@ A core roster unit for 13 factions, each able to raise it anywhere they hold the
 
 | Building | Also requires |
 |---|---|
-| Indirect Rule | Garrison Building or Tier 1 Military Industrial Complex · Tier 1 Colony |
-| Direct Rule | Garrison Building or Tier 1 Military Industrial Complex · Tier 1 Colony |
-| Homeland | Garrison Building or Tier 1 Military Industrial Complex |
+| [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) | [Garrison Building](/Tarnholm/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 1 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+| [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | [Garrison Building](/Tarnholm/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 1 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+| [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | [Garrison Building](/Tarnholm/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) |
 
 </details>
-
-## Description
-
-The freemen hundred are chosen from among the youngest and fittest men of their canton to run alongside the cavalry. Modestly armed with shields and frameae, but exceptionally swift and agile, and excelling at taking out enemy mounts.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

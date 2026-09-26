@@ -2,11 +2,15 @@
 
 [← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_oscan_cavalry_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_oscan_cavalry.png" alt="Mercenary Oscan Cavalry unit card" width="164" align="right"></a>
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_oscan_cavalry_info.png" alt="Mercenary Oscan Cavalry info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_oscan_cavalry.png" alt="Mercenary Oscan Cavalry unit card" width="164" height="224" align="right">
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 
 **Class:** heavy · **Category:** cavalry · **Men per unit:** 30
+
+## Description
+
+Needs description
 
 ## Stats
 
@@ -95,9 +99,5 @@ At least one of those pools sells to **any faction** that has an army in range �
 
 > The **Recruitment cost** in the stats table above is the EDU figure the engine uses for
 > building-recruited units. What you actually pay for this unit is the pool price above.
-
-## Description
-
-Needs description
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

@@ -2,9 +2,13 @@
 
 [← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/molossian_agema_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/molossian_agema.png" alt="Molossian Agema unit card" width="164" align="right"></a>
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/molossian_agema_info.png" alt="Molossian Agema info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/molossian_agema.png" alt="Molossian Agema unit card" width="164" height="224" align="right">
 
 **Class:** heavy · **Category:** cavalry · **Men per unit:** 30
+
+## Description
+
+The Molossian Agema were recruited from the King's companions and courtiers. They were equipped in the new "Hellenistic fashion" with a metal cuirass, greaves, and a crested bronze helmet. They fought in the "Macedonian style", charging home with a one-handed cavalry lance, the xyston, which was used to stab and thrust the enemy. When the shaft broke, it was most likely reversed in order to bring the metal butt spike into play - or it was dropped, and the sword was drawn. The xyston was longer and heavier than a javelin, seven to ten feet in length.
 
 ## Stats
 
@@ -81,13 +85,9 @@ A core roster unit for one faction, which can raise it anywhere it holds the rig
 
 | Building | Also requires |
 |---|---|
-| Direct Rule | Tier 3 Military Industrial Complex · Tier 2 Colony · Requires horses resource, if not available locally you can build Fine Horse Exports to supply it |
-| Homeland | Tier 2 Military Industrial Complex |
+| [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | [Tier 3 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 2 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) · Requires [horses](/Tarnholm/ris-wiki/wiki/goods-horses) resource, if not available locally you can build [Fine Horse Exports](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer) to supply it |
+| [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) |
 
 </details>
-
-## Description
-
-The Molossian Agema were recruited from the King's companions and courtiers. They were equipped in the new "Hellenistic fashion" with a metal cuirass, greaves, and a crested bronze helmet. They fought in the "Macedonian style", charging home with a one-handed cavalry lance, the xyston, which was used to stab and thrust the enemy. When the shaft broke, it was most likely reversed in order to bring the metal butt spike into play - or it was dropped, and the sword was drawn. The xyston was longer and heavier than a javelin, seven to ten feet in length.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

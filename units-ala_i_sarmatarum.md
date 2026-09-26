@@ -2,9 +2,13 @@
 
 [← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/ala_i_sarmatarum_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/ala_i_sarmatarum.png" alt="Ala I Sarmatarum unit card" width="164" align="right"></a>
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/ala_i_sarmatarum_info.png" alt="Ala I Sarmatarum info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/ala_i_sarmatarum.png" alt="Ala I Sarmatarum unit card" width="164" height="224" align="right">
 
 **Class:** heavy · **Category:** cavalry
+
+## Description
+
+Cassius Dio (Historiarum Romanorum quae Supersunt LXXI.xvi.2) records that 5,500 Sarmatian cavalry were posted to Britain under the terms of the treaty of AD175. These men would very likely have been split into eleven Cavalry Alae of quingenaria strength (i.e. 500 troopers), or may have been used to provide a cavalry contingent for around twenty-odd under-strength infantry units, thus forming cohors equitatae, or indeed, any combination. It is very unlikely that any were formed into a large cavalry ala milliaria, as these are very rare, there being generally only a single example in any one province, and the only one recorded in Britain was housed in the Stanwix fort on Hadrian's Wall, the Ala Petriana. These cavalry troopers must have been housed in forts scattered throughout northern Britain and Wales; some of which were apparently formed into the Ala Sarmatarum and stationed at the Ribchester fort. The unit is attested only on two undated inscriptions.
 
 ## Stats
 
@@ -73,9 +77,5 @@
 ## Who can recruit it
 
 _No recruitment route for this unit was found in the building files._
-
-## Description
-
-Cassius Dio (Historiarum Romanorum quae Supersunt LXXI.xvi.2) records that 5,500 Sarmatian cavalry were posted to Britain under the terms of the treaty of AD175. These men would very likely have been split into eleven Cavalry Alae of quingenaria strength (i.e. 500 troopers), or may have been used to provide a cavalry contingent for around twenty-odd under-strength infantry units, thus forming cohors equitatae, or indeed, any combination. It is very unlikely that any were formed into a large cavalry ala milliaria, as these are very rare, there being generally only a single example in any one province, and the only one recorded in Britain was housed in the Stanwix fort on Hadrian's Wall, the Ala Petriana. These cavalry troopers must have been housed in forts scattered throughout northern Britain and Wales; some of which were apparently formed into the Ala Sarmatarum and stationed at the Ribchester fort. The unit is attested only on two undated inscriptions.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

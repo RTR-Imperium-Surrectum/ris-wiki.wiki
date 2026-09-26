@@ -2,9 +2,13 @@
 
 [← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/gallic_ambacti_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/gallic_ambacti.png" alt="Celtic Heavy Swordsmen unit card" width="164" align="right"></a>
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/gallic_ambacti_info.png" alt="Celtic Heavy Swordsmen info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/gallic_ambacti.png" alt="Celtic Heavy Swordsmen unit card" width="164" height="224" align="right">
 
 **Class:** heavy · **Category:** infantry
+
+## Description
+
+These warriors, known as Ambacti, were excellent swordsmen and feared throughout Europe and the Mediterranean; they were at the forefront of any Celtic army and widely found as mercenaries.
 
 ## Stats
 
@@ -80,10 +84,10 @@ Any faction holding one of the provinces below can field it.
 
 | Building | Also requires |
 |---|---|
-| Region Information Scroll | Tier 3 Military Industrial Complex · Gallic area of recruitment · not Allobrogian area of recruitment · not Belgic area of recruitment · not Salluvian area of recruitment · not Volcaean area of recruitment · Any Government \| Tier 2 Colony not built |
-| Direct Rule | Tier 3 Military Industrial Complex · Tier 2 Colony |
-| Homeland | Tier 2 Military Industrial Complex |
-| Region Information Scroll | Tier 2 Military Industrial Complex · Gallic area of recruitment · not Allobrogian area of recruitment · not Belgic area of recruitment · not Salluvian area of recruitment · not Volcaean area of recruitment · Dependency only \| Tier 1 Colony not built |
+| [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [Tier 3 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Gallic area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#gallic) · not [Allobrogian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#allobrogian) · not [Belgic area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#belgic) · not [Salluvian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#salluvian) · not [Volcaean area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#volcaean) · Any Government ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) or [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc)) \| [Tier 2 Colony not built](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+| [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | [Tier 3 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 2 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+| [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) |
+| [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Gallic area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#gallic) · not [Allobrogian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#allobrogian) · not [Belgic area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#belgic) · not [Salluvian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#salluvian) · not [Volcaean area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#volcaean) · [Dependency only](/Tarnholm/ris-wiki/wiki/buildings-governmenta) \| [Tier 1 Colony not built](/Tarnholm/ris-wiki/wiki/buildings-colony) |
 
 </details>
 
@@ -94,9 +98,5 @@ Any faction holding one of the provinces below can field it.
 | Zone | Provinces |
 |---|---:|
 | [Gallic](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#gallic) | 170 |
-
-## Description
-
-These warriors, known as Ambacti, were excellent swordsmen and feared throughout Europe and the Mediterranean; they were at the forefront of any Celtic army and widely found as mercenaries.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

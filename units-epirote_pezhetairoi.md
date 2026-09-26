@@ -2,9 +2,13 @@
 
 [← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/epirote_pezhetairoi_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/epirote_pezhetairoi.png" alt="Epirote Pezhetairoi unit card" width="164" align="right"></a>
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/epirote_pezhetairoi_info.png" alt="Epirote Pezhetairoi info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/epirote_pezhetairoi.png" alt="Epirote Pezhetairoi unit card" width="164" height="224" align="right">
 
 **Class:** spearmen · **Category:** infantry · **Men per unit:** 60
+
+## Description
+
+Armed with long Sarissa pikes, colourful Pelte shields, Macedonian style helmets and – in difference to the old days – armour; these men are some of the best soldiers Epeiros can offer. After the death of their famous king Pyrrhos, they now follow his young son Alexandros in his quest to rebuild the kingdom and finally secure the throne in Pella for the Argead line.
 
 ## Stats
 
@@ -80,13 +84,9 @@ A core roster unit for one faction, which can raise it anywhere it holds the rig
 
 | Building | Also requires |
 |---|---|
-| Direct Rule | Tier 3 Military Industrial Complex · Tier 2 Colony |
-| Homeland | Tier 2 Military Industrial Complex |
+| [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | [Tier 3 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 2 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+| [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) |
 
 </details>
-
-## Description
-
-Armed with long Sarissa pikes, colourful Pelte shields, Macedonian style helmets and – in difference to the old days – armour; these men are some of the best soldiers Epeiros can offer. After the death of their famous king Pyrrhos, they now follow his young son Alexandros in his quest to rebuild the kingdom and finally secure the throne in Pella for the Argead line.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

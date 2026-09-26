@@ -2,11 +2,15 @@
 
 [← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_scordiscian_infantry_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_scordiscian_infantry.png" alt="Mercenary Celtic Swordsmen unit card" width="164" align="right"></a>
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_scordiscian_infantry_info.png" alt="Mercenary Celtic Swordsmen info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_scordiscian_infantry.png" alt="Mercenary Celtic Swordsmen unit card" width="164" height="224" align="right">
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 
 **Class:** light · **Category:** infantry
+
+## Description
+
+The Scordisci were an ancient tribe centred in what would become the Roman Province of lower Pannonia, at the confluence of the Savus (Sava), Dravus (Drava) and Danube rivers. They were historically notable from the beginning of the third century B.C. until the turn of the common era. At their zenith, their influence stretched over regions comprising parts of the present-day Austria, Croatia, Hungary, Serbia, Slovenia, Slovakia and Bosnia and Herzegovina. Their tribal name may be connected to the name of the Scordus mountain (Šar mountain) which was located between the regions of Illyria and Paionia.
 
 ## Stats
 
@@ -96,9 +100,5 @@ _…and 203 more._
 
 > The **Recruitment cost** in the stats table above is the EDU figure the engine uses for
 > building-recruited units. What you actually pay for this unit is the pool price above.
-
-## Description
-
-The Scordisci were an ancient tribe centred in what would become the Roman Province of lower Pannonia, at the confluence of the Savus (Sava), Dravus (Drava) and Danube rivers. They were historically notable from the beginning of the third century B.C. until the turn of the common era. At their zenith, their influence stretched over regions comprising parts of the present-day Austria, Croatia, Hungary, Serbia, Slovenia, Slovakia and Bosnia and Herzegovina. Their tribal name may be connected to the name of the Scordus mountain (Šar mountain) which was located between the regions of Illyria and Paionia.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

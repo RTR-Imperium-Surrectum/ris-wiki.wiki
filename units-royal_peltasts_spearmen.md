@@ -2,9 +2,13 @@
 
 [← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/royal_peltasts_spearmen_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/royal_peltasts_spearmen.png" alt="Royal Peltasts (Spearmen) unit card" width="164" align="right"></a>
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/royal_peltasts_spearmen_info.png" alt="Royal Peltasts (Spearmen) info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/royal_peltasts_spearmen.png" alt="Royal Peltasts (Spearmen) unit card" width="164" height="224" align="right">
 
 **Class:** spearmen · **Category:** infantry · **Men per unit:** 40
+
+## Description
+
+In the armies of Philip II and Alexander the Great, the elite infantry regiments were the Hypaspists and the Argyraspides. While the Argyraspides ended up in the East, in the ranks of the Seleucid army, "Hypaspist" become more of a title for high-ranking officers (as mentioned by Polybios in XVIII, 33, 2). For a long time, there was confusion among historians as to what the elite regiment of the Antigonid army was. In the 1950s respectively 1980s, however, two stones with inscriptions were unearthed in Greek Macedonia, with inscriptions describing the "Peltasts" of the 3rd century BC Macedonian army. The beginning of the first inscription, the so called Drama stone, was restored by Pierre Juhel and Nick Sekunda to: "They shall enrol those well provided with property in the agema and the other peltastai [...]." This tells us that the Peltasts were an elite regiment, recruited from the wealthy and well educated parts of the Macedonian population, and that there was an Agema regiment within them.
 
 ## Stats
 
@@ -80,13 +84,9 @@ A core roster unit for one faction, which can raise it anywhere it holds the rig
 
 | Building | Also requires |
 |---|---|
-| Direct Rule | Tier 3 Military Industrial Complex · Tier 2 Colony |
-| Homeland | Tier 2 Military Industrial Complex |
+| [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | [Tier 3 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 2 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+| [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) |
 
 </details>
-
-## Description
-
-In the armies of Philip II and Alexander the Great, the elite infantry regiments were the Hypaspists and the Argyraspides. While the Argyraspides ended up in the East, in the ranks of the Seleucid army, "Hypaspist" become more of a title for high-ranking officers (as mentioned by Polybios in XVIII, 33, 2). For a long time, there was confusion among historians as to what the elite regiment of the Antigonid army was. In the 1950s respectively 1980s, however, two stones with inscriptions were unearthed in Greek Macedonia, with inscriptions describing the "Peltasts" of the 3rd century BC Macedonian army. The beginning of the first inscription, the so called Drama stone, was restored by Pierre Juhel and Nick Sekunda to: "They shall enrol those well provided with property in the agema and the other peltastai [...]." This tells us that the Peltasts were an elite regiment, recruited from the wealthy and well educated parts of the Macedonian population, and that there was an Agema regiment within them.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

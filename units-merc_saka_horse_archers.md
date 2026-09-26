@@ -2,11 +2,15 @@
 
 [← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_saka_horse_archers_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_saka_horse_archers.png" alt="Mercenary Saka Horse Archers unit card" width="164" align="right"></a>
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_saka_horse_archers_info.png" alt="Mercenary Saka Horse Archers info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_saka_horse_archers.png" alt="Mercenary Saka Horse Archers unit card" width="164" height="224" align="right">
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 
 **Class:** missile · **Category:** cavalry
+
+## Description
+
+Sakae were the name given to many tribes, the vast majority of which were located in what is now Kazakstan, Tajikistan and Siberia and, with amazing finds from areas as diverse as Pazyryk and the territories in what is now Uzbekistan, Tajikistan and Eastern Siberia of Russia. Though their name is a synonym to that of the Skythai, and they did belong to the wide-ranging Indo-Iranian branch of the Indo-Europeans, there were actual and varied differences between them and the Skythai. Even so, looking at the Pazyryk man riding off and his lady watching him go, one can't help but notice the varied similarities between them and the Ossetians of today, the 'Sarmatians' and Western Iranians, their only known living descendants. The "ballerina style" way of riding, which is depicted in the way they ride their horses, and their dress are so alike that the man of Pazyryk could be living and dancing now among his Ossetian cousins.
 
 ## Stats
 
@@ -94,9 +98,5 @@ At least one of those pools sells to **any faction** that has an army in range �
 
 > The **Recruitment cost** in the stats table above is the EDU figure the engine uses for
 > building-recruited units. What you actually pay for this unit is the pool price above.
-
-## Description
-
-Sakae were the name given to many tribes, the vast majority of which were located in what is now Kazakstan, Tajikistan and Siberia and, with amazing finds from areas as diverse as Pazyryk and the territories in what is now Uzbekistan, Tajikistan and Eastern Siberia of Russia. Though their name is a synonym to that of the Skythai, and they did belong to the wide-ranging Indo-Iranian branch of the Indo-Europeans, there were actual and varied differences between them and the Skythai. Even so, looking at the Pazyryk man riding off and his lady watching him go, one can't help but notice the varied similarities between them and the Ossetians of today, the 'Sarmatians' and Western Iranians, their only known living descendants. The "ballerina style" way of riding, which is depicted in the way they ride their horses, and their dress are so alike that the man of Pazyryk could be living and dancing now among his Ossetian cousins.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

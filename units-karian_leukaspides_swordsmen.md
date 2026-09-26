@@ -4,6 +4,10 @@
 
 **Class:** heavy · **Category:** infantry · **Men per unit:** 40
 
+## Description
+
+Swordsmen, but Karian.
+
 ## Stats
 
 | | | Rank in roster |
@@ -78,13 +82,9 @@ A core roster unit for one faction, which can raise it anywhere it holds the rig
 
 | Building | Also requires |
 |---|---|
-| Direct Rule | Tier 3 Military Industrial Complex · Tier 2 Colony |
-| Homeland | Tier 2 Military Industrial Complex |
+| [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | [Tier 3 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 2 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+| [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) |
 
 </details>
-
-## Description
-
-Swordsmen, but Karian.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

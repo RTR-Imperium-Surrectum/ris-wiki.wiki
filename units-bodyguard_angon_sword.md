@@ -2,11 +2,15 @@
 
 [← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/bodyguard_angon_sword_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/bodyguard_angon_sword.png" alt="Bodyguard (Angons and Swords) unit card" width="164" align="right"></a>
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/bodyguard_angon_sword_info.png" alt="Bodyguard (Angons and Swords) info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/bodyguard_angon_sword.png" alt="Bodyguard (Angons and Swords) unit card" width="164" height="224" align="right">
 
 **Class:** heavy · **Category:** cavalry
 
 **Reforms:** Unlocked by [Spoils of War](/Tarnholm/ris-wiki/wiki/reforms-suebi_reforms_2)
+
+## Description
+
+Towards the end of the first century AD, the personal guard of Germanic leaders would have been drawn from the best warriors of his warband. In other words, these are the very finest and handpicked warriors of a very warlike culture, and unlike other Germanic units they do not suffer the drawback of being unarmored. Accordingly, the bodyguards of a Germanic leader would have been some of the most fearsome warriors of the ancient world. Like all Germanic cavalry, they excel at taking out enemy cavalry. Unlike earlier bodyguards, they have replaced their throwing frameae for armor-piercing angons. It is difficult to conclude exactly when Germanics adopted the angon, but since it was clearly based on the pilum, it must have been introduced before the pilum was replaced be the spiculum in the mid-3rd century.
 
 ## Stats
 
@@ -87,13 +91,9 @@ A core roster unit for 13 factions, each able to raise it anywhere they hold the
 
 | Building | Also requires |
 |---|---|
-| Direct Rule | Tier 3 Military Industrial Complex · [Spoils of War](/Tarnholm/ris-wiki/wiki/reforms-suebi_reforms_2) · Tier 2 Colony |
-| Homeland | Tier 2 Military Industrial Complex · [Spoils of War](/Tarnholm/ris-wiki/wiki/reforms-suebi_reforms_2) |
+| [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | [Tier 3 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Spoils of War](/Tarnholm/ris-wiki/wiki/reforms-suebi_reforms_2) · [Tier 2 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+| [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Spoils of War](/Tarnholm/ris-wiki/wiki/reforms-suebi_reforms_2) |
 
 </details>
-
-## Description
-
-Towards the end of the first century AD, the personal guard of Germanic leaders would have been drawn from the best warriors of his warband. In other words, these are the very finest and handpicked warriors of a very warlike culture, and unlike other Germanic units they do not suffer the drawback of being unarmored. Accordingly, the bodyguards of a Germanic leader would have been some of the most fearsome warriors of the ancient world. Like all Germanic cavalry, they excel at taking out enemy cavalry. Unlike earlier bodyguards, they have replaced their throwing frameae for armor-piercing angons. It is difficult to conclude exactly when Germanics adopted the angon, but since it was clearly based on the pilum, it must have been introduced before the pilum was replaced be the spiculum in the mid-3rd century.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

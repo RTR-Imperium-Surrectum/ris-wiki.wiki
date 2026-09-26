@@ -2,11 +2,15 @@
 
 [← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/achaian_thorakitai_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/achaian_thorakitai.png" alt="Achaian Thorakitai unit card" width="164" align="right"></a>
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/achaian_thorakitai_info.png" alt="Achaian Thorakitai info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/achaian_thorakitai.png" alt="Achaian Thorakitai unit card" width="164" height="224" align="right">
 
 **Class:** heavy · **Category:** infantry · **Men per unit:** 40
 
 **Reforms:** Unlocked by [Military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms), [The Decree of Aratos](/Tarnholm/ris-wiki/wiki/reforms-achaea_reforms_1)
+
+## Description
+
+The Achaian Thorakitai are a flexible, heavier version of the Thureophoroi, made up of foreign mercenaries. Carrying a Thureos shield and javelins like the Thureophoroi, as well as swords for melee, this unit represents a powerful main line infantry force. The Thorakitai are protected by a combination of chainmail and reinforced linothorax armour.
 
 ## Stats
 
@@ -87,11 +91,11 @@ Any faction holding one of the provinces below can field it.
 
 | Building | Also requires |
 |---|---|
-| Region Information Scroll | Tier 2 Military Industrial Complex · [Military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms) · Achaian area of recruitment · Any Government \| Tier 2 Colony not built |
-| Indirect Rule | Tier 2 Military Industrial Complex · [The Decree of Aratos](/Tarnholm/ris-wiki/wiki/reforms-achaea_reforms_1) · Tier 1 Colony |
-| Direct Rule | Tier 2 Military Industrial Complex · [The Decree of Aratos](/Tarnholm/ris-wiki/wiki/reforms-achaea_reforms_1) · Tier 1 Colony |
-| Homeland | Tier 2 Military Industrial Complex · [The Decree of Aratos](/Tarnholm/ris-wiki/wiki/reforms-achaea_reforms_1) |
-| Region Information Scroll | Tier 2 Military Industrial Complex · [Military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms) · Achaian area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built |
+| [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms) · [Achaian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#achaian) · Any Government ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) or [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc)) \| [Tier 2 Colony not built](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+| [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [The Decree of Aratos](/Tarnholm/ris-wiki/wiki/reforms-achaea_reforms_1) · [Tier 1 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+| [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [The Decree of Aratos](/Tarnholm/ris-wiki/wiki/reforms-achaea_reforms_1) · [Tier 1 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+| [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [The Decree of Aratos](/Tarnholm/ris-wiki/wiki/reforms-achaea_reforms_1) |
+| [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms) · [Achaian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#achaian) · [Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta) or [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) \| [Tier 1 Colony not built](/Tarnholm/ris-wiki/wiki/buildings-colony) |
 
 </details>
 
@@ -102,9 +106,5 @@ Any faction holding one of the provinces below can field it.
 | Zone | Provinces |
 |---|---:|
 | [Achaian](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#achaian) | 3 |
-
-## Description
-
-The Achaian Thorakitai are a flexible, heavier version of the Thureophoroi, made up of foreign mercenaries. Carrying a Thureos shield and javelins like the Thureophoroi, as well as swords for melee, this unit represents a powerful main line infantry force. The Thorakitai are protected by a combination of chainmail and reinforced linothorax armour.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

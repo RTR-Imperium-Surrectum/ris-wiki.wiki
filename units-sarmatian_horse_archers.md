@@ -2,9 +2,13 @@
 
 [← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/sarmatian_horse_archers_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/sarmatian_horse_archers.png" alt="Sarmatian Horse Archers unit card" width="164" align="right"></a>
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/sarmatian_horse_archers_info.png" alt="Sarmatian Horse Archers info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/sarmatian_horse_archers.png" alt="Sarmatian Horse Archers unit card" width="164" height="224" align="right">
 
 **Class:** missile · **Category:** cavalry
+
+## Description
+
+Sarmatians are superb horse archers, well able to inflict losses as they harass enemies.
 
 ## Stats
 
@@ -83,14 +87,10 @@ A core roster unit for 5 factions, each able to raise it anywhere they hold the 
 
 | Building | Also requires |
 |---|---|
-| Indirect Rule | Garrison Building or Tier 1 Military Industrial Complex · Tier 1 Colony |
-| Direct Rule | Garrison Building or Tier 1 Military Industrial Complex · Tier 1 Colony |
-| Homeland | Garrison Building or Tier 1 Military Industrial Complex |
+| [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) | [Garrison Building](/Tarnholm/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 1 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+| [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | [Garrison Building](/Tarnholm/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 1 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+| [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | [Garrison Building](/Tarnholm/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) |
 
 </details>
-
-## Description
-
-Sarmatians are superb horse archers, well able to inflict losses as they harass enemies.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

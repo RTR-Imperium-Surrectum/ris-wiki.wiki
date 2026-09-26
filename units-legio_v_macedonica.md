@@ -2,9 +2,13 @@
 
 [← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/legio_v_macedonica_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/legio_v_macedonica.png" alt="V Macedonica VII Pia VII Fidelis unit card" width="164" align="right"></a>
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/legio_v_macedonica_info.png" alt="V Macedonica VII Pia VII Fidelis info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/legio_v_macedonica.png" alt="V Macedonica VII Pia VII Fidelis unit card" width="164" height="224" align="right">
 
 **Class:** heavy · **Category:** infantry
+
+## Description
+
+Legio V was one of the original twenty-eight legions raised by Octavian. There are two fifth legions recorded: the V Gallica and the V Urbana. It is possible that these both were early names for the V Macedonica. The legion probably participated in the Battle of Actium (31 BC). It later moved to Macedonia, where it stayed from 30 BC to AD 6, gaining its cognomen, before moving to Oescus (Moesia).
 
 ## Stats
 
@@ -73,9 +77,5 @@
 ## Who can recruit it
 
 _No recruitment route for this unit was found in the building files._
-
-## Description
-
-Legio V was one of the original twenty-eight legions raised by Octavian. There are two fifth legions recorded: the V Gallica and the V Urbana. It is possible that these both were early names for the V Macedonica. The legion probably participated in the Battle of Actium (31 BC). It later moved to Macedonia, where it stayed from 30 BC to AD 6, gaining its cognomen, before moving to Oescus (Moesia).
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

@@ -2,11 +2,15 @@
 
 [← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/roman_polybian_socii_cohort_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/roman_polybian_socii_cohort.png" alt="Socii Cohort unit card" width="164" align="right"></a>
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/roman_polybian_socii_cohort_info.png" alt="Socii Cohort info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/roman_polybian_socii_cohort.png" alt="Socii Cohort unit card" width="164" height="224" align="right">
 
 **Class:** light · **Category:** infantry · **Men per unit:** 40
 
 **Reforms:** Unlocked by [Polybian Reform](/Tarnholm/ris-wiki/wiki/reforms-polybian_reforms) · Older units become this one with [Polybian Reform](/Tarnholm/ris-wiki/wiki/reforms-polybian_reforms) · No longer recruitable after [A New Man: Gaius Marius](/Tarnholm/ris-wiki/wiki/reforms-marian_reforms) _(switched off)_, [The Late Republican Reforms](/Tarnholm/ris-wiki/wiki/reforms-late_republican_reforms) · Becomes a newer unit with [The Late Republican Reforms](/Tarnholm/ris-wiki/wiki/reforms-late_republican_reforms)
+
+## Description
+
+Needs description
 
 ## Stats
 
@@ -85,14 +89,10 @@ A core roster unit for 4 factions, each able to raise it anywhere they hold the 
 
 | Building | Also requires |
 |---|---|
-| Indirect Rule | Garrison Building or Tier 1 Military Industrial Complex · Tier 1 Colony · [Polybian Reform](/Tarnholm/ris-wiki/wiki/reforms-polybian_reforms) · not [A New Man: Gaius Marius](/Tarnholm/ris-wiki/wiki/reforms-marian_reforms) |
-| Direct Rule | Garrison Building or Tier 1 Military Industrial Complex · Tier 1 Colony · [Polybian Reform](/Tarnholm/ris-wiki/wiki/reforms-polybian_reforms) · not [The Late Republican Reforms](/Tarnholm/ris-wiki/wiki/reforms-late_republican_reforms) |
-| Homeland | Garrison Building or Tier 1 Military Industrial Complex · [Polybian Reform](/Tarnholm/ris-wiki/wiki/reforms-polybian_reforms) · not [The Late Republican Reforms](/Tarnholm/ris-wiki/wiki/reforms-late_republican_reforms) |
+| [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) | [Garrison Building](/Tarnholm/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 1 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) · [Polybian Reform](/Tarnholm/ris-wiki/wiki/reforms-polybian_reforms) · not [A New Man: Gaius Marius](/Tarnholm/ris-wiki/wiki/reforms-marian_reforms) |
+| [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | [Garrison Building](/Tarnholm/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 1 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) · [Polybian Reform](/Tarnholm/ris-wiki/wiki/reforms-polybian_reforms) · not [The Late Republican Reforms](/Tarnholm/ris-wiki/wiki/reforms-late_republican_reforms) |
+| [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | [Garrison Building](/Tarnholm/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Polybian Reform](/Tarnholm/ris-wiki/wiki/reforms-polybian_reforms) · not [The Late Republican Reforms](/Tarnholm/ris-wiki/wiki/reforms-late_republican_reforms) |
 
 </details>
-
-## Description
-
-Needs description
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

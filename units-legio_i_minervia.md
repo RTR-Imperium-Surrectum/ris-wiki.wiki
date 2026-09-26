@@ -2,9 +2,13 @@
 
 [← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/legio_i_minervia_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/legio_i_minervia.png" alt="I Minervia Pia Fidelis Domitiana unit card" width="164" align="right"></a>
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/legio_i_minervia_info.png" alt="I Minervia Pia Fidelis Domitiana info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/legio_i_minervia.png" alt="I Minervia Pia Fidelis Domitiana unit card" width="164" height="224" align="right">
 
 **Class:** heavy · **Category:** infantry
+
+## Description
+
+Legio I Minervia was levied by emperor Domitian in 82, for the campaign against the Germanic tribe of the Chatti. Its cognomen is related to the goddess Minerva, the legion's protector. There are still records of the I Minervia in the Rhine border in the middle of the 4th century. The legion's emblem is an image of goddess Minerva.
 
 ## Stats
 
@@ -73,9 +77,5 @@
 ## Who can recruit it
 
 _No recruitment route for this unit was found in the building files._
-
-## Description
-
-Legio I Minervia was levied by emperor Domitian in 82, for the campaign against the Germanic tribe of the Chatti. Its cognomen is related to the goddess Minerva, the legion's protector. There are still records of the I Minervia in the Rhine border in the middle of the 4th century. The legion's emblem is an image of goddess Minerva.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

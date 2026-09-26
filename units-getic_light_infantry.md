@@ -2,9 +2,13 @@
 
 [← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/getic_light_infantry_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/getic_light_infantry.png" alt="Getic Light Infantry unit card" width="164" align="right"></a>
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/getic_light_infantry_info.png" alt="Getic Light Infantry info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/getic_light_infantry.png" alt="Getic Light Infantry unit card" width="164" height="224" align="right">
 
 **Class:** spearmen · **Category:** infantry
+
+## Description
+
+A Getic warband is composed of soldiers and comati (peasants) that are capable of holding their own, although they can be impetuous in nature. These units are comprised of the common people of all Dacian tribes and know full well how to use the terrain to their advantage. Equipped with a spear and shield they can be an effective defender against cavalry. They have a throwing spear similar to the Roman pilum (heavy javelin) and oval shields decorated with a lot of emblems. Some had in the middle a rosette as the symbol of the sun, and some had on their edges decoration with the moon and stars. On other shields we can see a crown of laurel and floral decoration. Most wore hard leather helmets for protection against dangerous blows. Each man had to wear a knife in his left side in all times and come to battle when their nobles asked them to.
 
 ## Stats
 
@@ -80,10 +84,10 @@ Any faction holding one of the provinces below can field it.
 
 | Building | Also requires |
 |---|---|
-| Region Information Scroll | Garrison Building or Tier 1 Military Industrial Complex · Getic area of recruitment · not Galatian area of recruitment · Any Government \| Tier 2 Colony not built |
-| Indirect Rule | Garrison Building or Tier 1 Military Industrial Complex · Tier 1 Colony |
-| Direct Rule | Garrison Building or Tier 1 Military Industrial Complex · Tier 1 Colony |
-| Homeland | Garrison Building or Tier 1 Military Industrial Complex |
+| [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [Garrison Building](/Tarnholm/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Getic area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#getic) · not [Galatian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#galatian) · Any Government ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) or [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc)) \| [Tier 2 Colony not built](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+| [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) | [Garrison Building](/Tarnholm/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 1 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+| [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | [Garrison Building](/Tarnholm/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 1 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+| [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | [Garrison Building](/Tarnholm/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) |
 
 </details>
 
@@ -94,9 +98,5 @@ Any faction holding one of the provinces below can field it.
 | Zone | Provinces |
 |---|---:|
 | [Getic](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#getic) | 31 |
-
-## Description
-
-A Getic warband is composed of soldiers and comati (peasants) that are capable of holding their own, although they can be impetuous in nature. These units are comprised of the common people of all Dacian tribes and know full well how to use the terrain to their advantage. Equipped with a spear and shield they can be an effective defender against cavalry. They have a throwing spear similar to the Roman pilum (heavy javelin) and oval shields decorated with a lot of emblems. Some had in the middle a rosette as the symbol of the sun, and some had on their edges decoration with the moon and stars. On other shields we can see a crown of laurel and floral decoration. Most wore hard leather helmets for protection against dangerous blows. Each man had to wear a knife in his left side in all times and come to battle when their nobles asked them to.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

@@ -2,11 +2,15 @@
 
 [← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_mardian_horse_archers_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_mardian_horse_archers.png" alt="Mercenary Median Horse Archers unit card" width="164" align="right"></a>
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_mardian_horse_archers_info.png" alt="Mercenary Median Horse Archers info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_mardian_horse_archers.png" alt="Mercenary Median Horse Archers unit card" width="164" height="224" align="right">
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 
 **Class:** missile · **Category:** cavalry
+
+## Description
+
+The Horse archer had a very wide and varied reign. The first to terrorise all of the middle east, were the Scythians, who, at the invitation of the Assyrians wrought havoc on all they met. This, in turn aided many of the Assyrian neighbours to join forces and destroy them utterly. Then the Neo-Babylonian empire rose along with the Median one to the North. Persians (dwelling in present day S. Iran to N. Iran) took power and they, in turn, under Cyrus annihilated the Neo-Babylonian empire, allowing the Israelites to return to their native land and rebuild the Temple. A big part of Median power were the Horse Archers. Even as Persians won supremacy over the Medes, by 216 BCE Medians were coalescing into a Atropatene-Median state. Not as good as their Northern neighbours whom they called "Dahae" or "robbers" as they were civilised and sedentary, not nomad, but they could pack a punch, dressed in their gear. They are depicted in the Achaimenid stele of 6th cent. BCE at King's court where a guardsman is depicted in Median dress. This indicates that Medians, along with the Persians, were both the "Royal troopers" or part of the "Royal Agema" or "King's army" in the Macedonian terminology.
 
 ## Stats
 
@@ -94,9 +98,5 @@ Some pools additionally restrict it to [Pontus](/Tarnholm/ris-wiki/wiki/factions
 
 > The **Recruitment cost** in the stats table above is the EDU figure the engine uses for
 > building-recruited units. What you actually pay for this unit is the pool price above.
-
-## Description
-
-The Horse archer had a very wide and varied reign. The first to terrorise all of the middle east, were the Scythians, who, at the invitation of the Assyrians wrought havoc on all they met. This, in turn aided many of the Assyrian neighbours to join forces and destroy them utterly. Then the Neo-Babylonian empire rose along with the Median one to the North. Persians (dwelling in present day S. Iran to N. Iran) took power and they, in turn, under Cyrus annihilated the Neo-Babylonian empire, allowing the Israelites to return to their native land and rebuild the Temple. A big part of Median power were the Horse Archers. Even as Persians won supremacy over the Medes, by 216 BCE Medians were coalescing into a Atropatene-Median state. Not as good as their Northern neighbours whom they called "Dahae" or "robbers" as they were civilised and sedentary, not nomad, but they could pack a punch, dressed in their gear. They are depicted in the Achaimenid stele of 6th cent. BCE at King's court where a guardsman is depicted in Median dress. This indicates that Medians, along with the Persians, were both the "Royal troopers" or part of the "Royal Agema" or "King's army" in the Macedonian terminology.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

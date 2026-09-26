@@ -4,6 +4,10 @@
 
 **Class:** heavy · **Category:** infantry · **Men per unit:** 40
 
+## Description
+
+If you see this: Run!
+
 ## Stats
 
 | | | Rank in roster |
@@ -73,9 +77,5 @@
 ## Who can recruit it
 
 _No recruitment route for this unit was found in the building files._
-
-## Description
-
-If you see this: Run!
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

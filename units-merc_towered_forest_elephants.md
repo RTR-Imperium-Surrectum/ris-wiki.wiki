@@ -2,11 +2,15 @@
 
 [← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_towered_forest_elephants_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_towered_forest_elephants.png" alt="Mercenary Towered Forest Elephants unit card" width="164" align="right"></a>
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_towered_forest_elephants_info.png" alt="Mercenary Towered Forest Elephants info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_towered_forest_elephants.png" alt="Mercenary Towered Forest Elephants unit card" width="164" height="224" align="right">
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 
 **Class:** heavy · **Category:** cavalry · **Men per unit:** 24
+
+## Description
+
+Elephants are a terrifying spectacle to opposing troops, well able to smash battle lines and toss men aside like dogs.
 
 ## Stats
 
@@ -94,14 +98,10 @@ A core roster unit for 2 factions, each able to raise it anywhere they hold the 
 
 | Building | Also requires |
 |---|---|
-| Indirect Rule | Tier 2 Military Industrial Complex · Elephants · Tier 1 Colony |
-| Direct Rule | Tier 2 Military Industrial Complex · Elephants · Tier 1 Colony |
-| Homeland | Tier 2 Military Industrial Complex · Elephants |
+| [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · Elephants · [Tier 1 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+| [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · Elephants · [Tier 1 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+| [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · Elephants |
 
 </details>
-
-## Description
-
-Elephants are a terrifying spectacle to opposing troops, well able to smash battle lines and toss men aside like dogs.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

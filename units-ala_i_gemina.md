@@ -2,9 +2,13 @@
 
 [← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/ala_i_gemina_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/ala_i_gemina.png" alt="Ala I Gallorum et Pannoniorum Catafractata unit card" width="164" align="right"></a>
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/ala_i_gemina_info.png" alt="Ala I Gallorum et Pannoniorum Catafractata info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/ala_i_gemina.png" alt="Ala I Gallorum et Pannoniorum Catafractata unit card" width="164" height="224" align="right">
 
 **Class:** heavy · **Category:** cavalry
+
+## Description
+
+The cataphract was widely adopted by the Seleucid Empire, the Hellenistic successors of Alexander the Great's kingdom who reigned over conquered Persia and Asia minor after his death in 323 BC. The Parthians, who finally wrested control over Persia from the Seleucids Kingdom, were also noted for their reliance upon cataphracts as well as horse archers in battle.
 
 ## Stats
 
@@ -73,9 +77,5 @@
 ## Who can recruit it
 
 _No recruitment route for this unit was found in the building files._
-
-## Description
-
-The cataphract was widely adopted by the Seleucid Empire, the Hellenistic successors of Alexander the Great's kingdom who reigned over conquered Persia and Asia minor after his death in 323 BC. The Parthians, who finally wrested control over Persia from the Seleucids Kingdom, were also noted for their reliance upon cataphracts as well as horse archers in battle.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

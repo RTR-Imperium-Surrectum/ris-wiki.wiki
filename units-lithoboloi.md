@@ -2,9 +2,13 @@
 
 [← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/lithoboloi_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/lithoboloi.png" alt="Lithoboloi unit card" width="164" align="right"></a>
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/lithoboloi_info.png" alt="Lithoboloi info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/lithoboloi.png" alt="Lithoboloi unit card" width="164" height="224" align="right">
 
 **Class:** missile · **Category:** siege · **Men per unit:** 16
+
+## Description
+
+In the ancient world, artillery was a weapon of the Greek and later on, the Roman world. From the invention of the Ballista (circa 400 BC), this technology remained the standard form of artillery until gunpowder reached Europe hundreds of years later. The ballista itself was derived from the gastraphetes, an ancient crossbow that was enlarged and mounted on a turret to form an artillery weapon. This in turn was evolved and perfected by the Romans. Over the centuries they produced many variants, from the smaller scorpiones used by the Legions, to the Lithobolos itself.
 
 ## Stats
 
@@ -81,15 +85,11 @@ Every faction, from its own buildings, with no regional gate.
 
 | Building | Also requires |
 |---|---|
-| Armourer (Industry) | Government Building · not `academic` |
-| Armourer (Industry) | Government Building · `academic` |
-| Foundry (Industry) | Government Building · not `academic` |
-| Foundry (Industry) | Government Building · `academic` |
+| [Armourer (Industry)](/Tarnholm/ris-wiki/wiki/buildings-smith) | Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd)) · not [Academies - Sharpens the minds and skills of our people, one lesson at a time](/Tarnholm/ris-wiki/wiki/buildings-academic) |
+| [Armourer (Industry)](/Tarnholm/ris-wiki/wiki/buildings-smith) | Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd)) · [Academies - Sharpens the minds and skills of our people, one lesson at a time](/Tarnholm/ris-wiki/wiki/buildings-academic) |
+| [Foundry (Industry)](/Tarnholm/ris-wiki/wiki/buildings-smith) | Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd)) · not [Academies - Sharpens the minds and skills of our people, one lesson at a time](/Tarnholm/ris-wiki/wiki/buildings-academic) |
+| [Foundry (Industry)](/Tarnholm/ris-wiki/wiki/buildings-smith) | Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd)) · [Academies - Sharpens the minds and skills of our people, one lesson at a time](/Tarnholm/ris-wiki/wiki/buildings-academic) |
 
 </details>
-
-## Description
-
-In the ancient world, artillery was a weapon of the Greek and later on, the Roman world. From the invention of the Ballista (circa 400 BC), this technology remained the standard form of artillery until gunpowder reached Europe hundreds of years later. The ballista itself was derived from the gastraphetes, an ancient crossbow that was enlarged and mounted on a turret to form an artillery weapon. This in turn was evolved and perfected by the Romans. Over the centuries they produced many variants, from the smaller scorpiones used by the Legions, to the Lithobolos itself.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

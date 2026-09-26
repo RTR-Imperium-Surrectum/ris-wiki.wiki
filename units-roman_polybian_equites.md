@@ -2,11 +2,15 @@
 
 [← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/roman_polybian_equites_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/roman_polybian_equites.png" alt="Equites (Polybian) unit card" width="164" align="right"></a>
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/roman_polybian_equites_info.png" alt="Equites (Polybian) info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/roman_polybian_equites.png" alt="Equites (Polybian) unit card" width="164" height="224" align="right">
 
 **Class:** heavy · **Category:** cavalry · **Men per unit:** 30
 
 **Reforms:** Unlocked by [Polybian Reform](/Tarnholm/ris-wiki/wiki/reforms-polybian_reforms) · Older units become this one with [Polybian Reform](/Tarnholm/ris-wiki/wiki/reforms-polybian_reforms), [The Late Republican Reforms](/Tarnholm/ris-wiki/wiki/reforms-late_republican_reforms) · No longer recruitable after [The Late Republican Reforms](/Tarnholm/ris-wiki/wiki/reforms-late_republican_reforms)
+
+## Description
+
+The Equites were a caste of the Roman elite, who served as cavalry in a Roman legion of this time, and were formed from the 18 centuries of Equites, which were created by the Roman King, Servius Tullius. Those serving were provided with a Public Horse (equus publicus) by the state, and the money for its upkeep.
 
 ## Stats
 
@@ -83,13 +87,9 @@ A core roster unit for 4 factions, each able to raise it anywhere they hold the 
 
 | Building | Also requires |
 |---|---|
-| Direct Rule | Tier 2 Military Industrial Complex · Tier 2 Colony · [Polybian Reform](/Tarnholm/ris-wiki/wiki/reforms-polybian_reforms) · not [The Late Republican Reforms](/Tarnholm/ris-wiki/wiki/reforms-late_republican_reforms) |
-| Homeland | Garrison Building or Tier 1 Military Industrial Complex · [Polybian Reform](/Tarnholm/ris-wiki/wiki/reforms-polybian_reforms) · not [The Late Republican Reforms](/Tarnholm/ris-wiki/wiki/reforms-late_republican_reforms) |
+| [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 2 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) · [Polybian Reform](/Tarnholm/ris-wiki/wiki/reforms-polybian_reforms) · not [The Late Republican Reforms](/Tarnholm/ris-wiki/wiki/reforms-late_republican_reforms) |
+| [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | [Garrison Building](/Tarnholm/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Polybian Reform](/Tarnholm/ris-wiki/wiki/reforms-polybian_reforms) · not [The Late Republican Reforms](/Tarnholm/ris-wiki/wiki/reforms-late_republican_reforms) |
 
 </details>
-
-## Description
-
-The Equites were a caste of the Roman elite, who served as cavalry in a Roman legion of this time, and were formed from the 18 centuries of Equites, which were created by the Roman King, Servius Tullius. Those serving were provided with a Public Horse (equus publicus) by the state, and the money for its upkeep.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

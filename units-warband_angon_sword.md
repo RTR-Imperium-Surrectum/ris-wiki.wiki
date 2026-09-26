@@ -2,11 +2,15 @@
 
 [← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/warband_angon_sword_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/warband_angon_sword.png" alt="Warband (Angons and Swords) unit card" width="164" align="right"></a>
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/warband_angon_sword_info.png" alt="Warband (Angons and Swords) info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/warband_angon_sword.png" alt="Warband (Angons and Swords) unit card" width="164" height="224" align="right">
 
 **Class:** heavy · **Category:** infantry
 
 **Reforms:** Unlocked by [Spoils of War](/Tarnholm/ris-wiki/wiki/reforms-suebi_reforms_2)
+
+## Description
+
+Continuous warfare against Romans and other Germanics gave rise to a new type of warrior organization: The warband. It appears the warband emerged as a military unit in the first century AD.  And by the time of Tacitus, the warbands were an integral part of Germanic warfare. These warbands consisted of professional soldiers who did not work, but solely fought – and feasted. Somewhat paradoxically, these full-time soldiers seems to have been less coordinated than the traditional freemen formations. Instead they prioritized individual martial prowess and battlefield heroics. Still, man for man, they were better fighters than the average freeman, even if their armaments initially differed little from that of the freemen armies. Yet, later warbands were much better armed than the ones Tacitus described and had begun resembling small armies. These men represent a later form of warband and therefore armed with swords and angons. According to Agathias, Germanic soldiers used their armor-piercing angons in a similar way to how the Romans had once used their pila: To pierce and disable shields (Agathias, Histories, II.v.2-8).
 
 ## Stats
 
@@ -83,13 +87,9 @@ A core roster unit for 13 factions, each able to raise it anywhere they hold the
 
 | Building | Also requires |
 |---|---|
-| Direct Rule | Tier 2 Military Industrial Complex · [Spoils of War](/Tarnholm/ris-wiki/wiki/reforms-suebi_reforms_2) · Tier 2 Colony |
-| Homeland | Tier 2 Military Industrial Complex · [Spoils of War](/Tarnholm/ris-wiki/wiki/reforms-suebi_reforms_2) |
+| [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Spoils of War](/Tarnholm/ris-wiki/wiki/reforms-suebi_reforms_2) · [Tier 2 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+| [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Spoils of War](/Tarnholm/ris-wiki/wiki/reforms-suebi_reforms_2) |
 
 </details>
-
-## Description
-
-Continuous warfare against Romans and other Germanics gave rise to a new type of warrior organization: The warband. It appears the warband emerged as a military unit in the first century AD.  And by the time of Tacitus, the warbands were an integral part of Germanic warfare. These warbands consisted of professional soldiers who did not work, but solely fought – and feasted. Somewhat paradoxically, these full-time soldiers seems to have been less coordinated than the traditional freemen formations. Instead they prioritized individual martial prowess and battlefield heroics. Still, man for man, they were better fighters than the average freeman, even if their armaments initially differed little from that of the freemen armies. Yet, later warbands were much better armed than the ones Tacitus described and had begun resembling small armies. These men represent a later form of warband and therefore armed with swords and angons. According to Agathias, Germanic soldiers used their armor-piercing angons in a similar way to how the Romans had once used their pila: To pierce and disable shields (Agathias, Histories, II.v.2-8).
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

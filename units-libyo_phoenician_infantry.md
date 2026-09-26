@@ -2,9 +2,13 @@
 
 [← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/libyo_phoenician_infantry_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/libyo_phoenician_infantry.png" alt="Libyo-Phoenician Infantry unit card" width="164" align="right"></a>
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/libyo_phoenician_infantry_info.png" alt="Libyo-Phoenician Infantry info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/libyo_phoenician_infantry.png" alt="Libyo-Phoenician Infantry unit card" width="164" height="224" align="right">
 
 **Class:** spearmen · **Category:** infantry · **Men per unit:** 40
+
+## Description
+
+The Libyan Hoplites were the standard line infantry of Carthaginian armies who fought as a spear-armed phalanx and were highly valued as hardy spearmen by Punic commanders.
 
 ## Stats
 
@@ -80,13 +84,9 @@ A core roster unit for 2 factions, each able to raise it anywhere they hold the 
 
 | Building | Also requires |
 |---|---|
-| Direct Rule | Tier 2 Military Industrial Complex · Tier 2 Colony |
-| Homeland | Tier 2 Military Industrial Complex |
+| [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 2 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+| [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) |
 
 </details>
-
-## Description
-
-The Libyan Hoplites were the standard line infantry of Carthaginian armies who fought as a spear-armed phalanx and were highly valued as hardy spearmen by Punic commanders.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

@@ -2,11 +2,15 @@
 
 [← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/chryaspides_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/chryaspides.png" alt="Seleucid Chrysaspides unit card" width="164" align="right"></a>
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/chryaspides_info.png" alt="Seleucid Chrysaspides info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/chryaspides.png" alt="Seleucid Chrysaspides unit card" width="164" height="224" align="right">
 
 **Class:** spearmen · **Category:** infantry · **Men per unit:** 60
 
 **Reforms:** Unlocked by [Adoption of the Thorakitai](/Tarnholm/ris-wiki/wiki/reforms-seleucid_reforms_1)
+
+## Description
+
+"They were followed by twenty thousand Macedonians of whom ten thousand bore golden shields, five thousand brazen shields and the rest silver shields." (Polyb. 30.25.5)
 
 ## Stats
 
@@ -82,14 +86,10 @@ A core roster unit for 4 factions, each able to raise it anywhere they hold the 
 
 | Building | Also requires |
 |---|---|
-| Indirect Rule | Garrison Building or Tier 1 Military Industrial Complex · [Adoption of the Thorakitai](/Tarnholm/ris-wiki/wiki/reforms-seleucid_reforms_1) · Tier 1 Colony |
-| Direct Rule | Garrison Building or Tier 1 Military Industrial Complex · [Adoption of the Thorakitai](/Tarnholm/ris-wiki/wiki/reforms-seleucid_reforms_1) · Tier 1 Colony |
-| Homeland | Garrison Building or Tier 1 Military Industrial Complex · [Adoption of the Thorakitai](/Tarnholm/ris-wiki/wiki/reforms-seleucid_reforms_1) |
+| [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) | [Garrison Building](/Tarnholm/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Adoption of the Thorakitai](/Tarnholm/ris-wiki/wiki/reforms-seleucid_reforms_1) · [Tier 1 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+| [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | [Garrison Building](/Tarnholm/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Adoption of the Thorakitai](/Tarnholm/ris-wiki/wiki/reforms-seleucid_reforms_1) · [Tier 1 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+| [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | [Garrison Building](/Tarnholm/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Adoption of the Thorakitai](/Tarnholm/ris-wiki/wiki/reforms-seleucid_reforms_1) |
 
 </details>
-
-## Description
-
-"They were followed by twenty thousand Macedonians of whom ten thousand bore golden shields, five thousand brazen shields and the rest silver shields." (Polyb. 30.25.5)
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

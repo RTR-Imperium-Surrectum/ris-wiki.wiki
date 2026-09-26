@@ -2,11 +2,15 @@
 
 [← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/legionary_first_cohort_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/legionary_first_cohort.png" alt="First Cohort unit card" width="164" align="right"></a>
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/legionary_first_cohort_info.png" alt="First Cohort info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/legionary_first_cohort.png" alt="First Cohort unit card" width="164" height="224" align="right">
 
 **Class:** heavy · **Category:** infantry
 
 **Reforms:** Unlocked by [A New Man: Gaius Marius](/Tarnholm/ris-wiki/wiki/reforms-marian_reforms) _(switched off)_ · Older units become this one with [A New Man: Gaius Marius](/Tarnholm/ris-wiki/wiki/reforms-marian_reforms) _(switched off)_
+
+## Description
+
+Each of these newly reformed legionnaires are well-trained heavy infantry, able to fight head-on against most other infantry units. They are equipped with a short sword (gladius), a heavy wooden shield (scutum), and armed with javelins (pila). In addition, most of these soldiers would wear armour provided by the state, most likely chainmail (lorica) and a helmet. The aquilifer in this unit carries the eagle standard of the legion with him, giving the men a point to rally around in battle.
 
 ## Stats
 
@@ -83,14 +87,10 @@ A core roster unit for 4 factions, each able to raise it anywhere they hold the 
 
 | Building | Also requires |
 |---|---|
-| Indirect Rule | Tier 2 Military Industrial Complex · [A New Man: Gaius Marius](/Tarnholm/ris-wiki/wiki/reforms-marian_reforms) · Tier 1 Colony |
-| Direct Rule | Tier 2 Military Industrial Complex · [A New Man: Gaius Marius](/Tarnholm/ris-wiki/wiki/reforms-marian_reforms) · Tier 1 Colony |
-| Homeland | Tier 2 Military Industrial Complex · [A New Man: Gaius Marius](/Tarnholm/ris-wiki/wiki/reforms-marian_reforms) |
+| [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [A New Man: Gaius Marius](/Tarnholm/ris-wiki/wiki/reforms-marian_reforms) · [Tier 1 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+| [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [A New Man: Gaius Marius](/Tarnholm/ris-wiki/wiki/reforms-marian_reforms) · [Tier 1 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+| [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [A New Man: Gaius Marius](/Tarnholm/ris-wiki/wiki/reforms-marian_reforms) |
 
 </details>
-
-## Description
-
-Each of these newly reformed legionnaires are well-trained heavy infantry, able to fight head-on against most other infantry units. They are equipped with a short sword (gladius), a heavy wooden shield (scutum), and armed with javelins (pila). In addition, most of these soldiers would wear armour provided by the state, most likely chainmail (lorica) and a helmet. The aquilifer in this unit carries the eagle standard of the legion with him, giving the men a point to rally around in battle.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

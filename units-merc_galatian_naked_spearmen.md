@@ -2,11 +2,15 @@
 
 [← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_galatian_naked_spearmen_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_galatian_naked_spearmen.png" alt="Mercenary Gaesatae unit card" width="164" align="right"></a>
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_galatian_naked_spearmen_info.png" alt="Mercenary Gaesatae info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_galatian_naked_spearmen.png" alt="Mercenary Gaesatae unit card" width="164" height="224" align="right">
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 
 **Class:** spearmen · **Category:** infantry
+
+## Description
+
+These Celts were warriors, respected by all major powers of the Mediterranean. They hired themselves out as mercenaries, sometimes fighting on both sides in the great battles of the times. For years the chieftains and their followers ravaged the western half of Asia Minor, as allies of one or another of the warring princes. Without any serious opposition, they sided with the renegade Seleucid prince Antiochus Hierax, in his attempt to defeat king Attalus I of Pergamon (241-197 BC). Instead, the Hellenised cities united under his banner, and Attalus inflicted several severe defeats upon the Galatians. Around 232 BC they were forced to settle permanently and to confine themselves in the region to which they had already given their name.
 
 ## Stats
 
@@ -89,9 +93,5 @@ Every pool offering it is restricted. Only these factions can hire it:
 
 > The **Recruitment cost** in the stats table above is the EDU figure the engine uses for
 > building-recruited units. What you actually pay for this unit is the pool price above.
-
-## Description
-
-These Celts were warriors, respected by all major powers of the Mediterranean. They hired themselves out as mercenaries, sometimes fighting on both sides in the great battles of the times. For years the chieftains and their followers ravaged the western half of Asia Minor, as allies of one or another of the warring princes. Without any serious opposition, they sided with the renegade Seleucid prince Antiochus Hierax, in his attempt to defeat king Attalus I of Pergamon (241-197 BC). Instead, the Hellenised cities united under his banner, and Attalus inflicted several severe defeats upon the Galatians. Around 232 BC they were forced to settle permanently and to confine themselves in the region to which they had already given their name.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

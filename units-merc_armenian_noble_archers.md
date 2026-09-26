@@ -2,11 +2,15 @@
 
 [← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_armenian_noble_archers_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_armenian_noble_archers.png" alt="Mercenary Armenian Noble Archers unit card" width="164" align="right"></a>
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_armenian_noble_archers_info.png" alt="Mercenary Armenian Noble Archers info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_armenian_noble_archers.png" alt="Mercenary Armenian Noble Archers unit card" width="164" height="224" align="right">
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 
 **Class:** missile · **Category:** infantry
+
+## Description
+
+Following the proud Assyrian, Urartian, and Achaemenid tradition of bowmanship, these archers are lower nobility who fight as an elite archer unit for Armenian monarchs. Armed with composite bows of the Scythian style, as well as a dagger sidearm, they wear the traditional ankle-length robes common already in the now-ancient Urartian period. As nobles, they have access to fine scale bronze armour to protect them from enemy arrow fire, as well as a highly decorated iron helmet with a curtain of mail riveted to the sides and back for additional protection. From childhood, these men have trained in bowmanship, and they are formidable with them. Their armour makes them less mobile than levy archers, but they are far more resilient in a skirmish, even if they are better kept away from a melee.
 
 ## Stats
 
@@ -93,9 +97,5 @@ Some pools additionally restrict it to [Pontus](/Tarnholm/ris-wiki/wiki/factions
 
 > The **Recruitment cost** in the stats table above is the EDU figure the engine uses for
 > building-recruited units. What you actually pay for this unit is the pool price above.
-
-## Description
-
-Following the proud Assyrian, Urartian, and Achaemenid tradition of bowmanship, these archers are lower nobility who fight as an elite archer unit for Armenian monarchs. Armed with composite bows of the Scythian style, as well as a dagger sidearm, they wear the traditional ankle-length robes common already in the now-ancient Urartian period. As nobles, they have access to fine scale bronze armour to protect them from enemy arrow fire, as well as a highly decorated iron helmet with a curtain of mail riveted to the sides and back for additional protection. From childhood, these men have trained in bowmanship, and they are formidable with them. Their armour makes them less mobile than levy archers, but they are far more resilient in a skirmish, even if they are better kept away from a melee.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

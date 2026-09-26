@@ -2,11 +2,15 @@
 
 [← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_galatian_swordsmen_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_galatian_swordsmen.png" alt="Mercenary Galatian Swordsmen unit card" width="164" align="right"></a>
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_galatian_swordsmen_info.png" alt="Mercenary Galatian Swordsmen info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_galatian_swordsmen.png" alt="Mercenary Galatian Swordsmen unit card" width="164" height="224" align="right">
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 
 **Class:** light · **Category:** infantry
+
+## Description
+
+Equipped with a long, slashing La Tene iron sword and an oval, Celtic shield (thureos) made of leather-covered wood, these young Galatian warriors are eager to prove their worth in battle and rise through the ranks of Celtic society. Different to many other cultures, the Celts were experts at smithing swords, and thus able to also equip poorer and less experienced warriors with these weapons.
 
 ## Stats
 
@@ -92,9 +96,5 @@ Some pools additionally restrict it to [Antigonid Kingdom](/Tarnholm/ris-wiki/wi
 
 > The **Recruitment cost** in the stats table above is the EDU figure the engine uses for
 > building-recruited units. What you actually pay for this unit is the pool price above.
-
-## Description
-
-Equipped with a long, slashing La Tene iron sword and an oval, Celtic shield (thureos) made of leather-covered wood, these young Galatian warriors are eager to prove their worth in battle and rise through the ranks of Celtic society. Different to many other cultures, the Celts were experts at smithing swords, and thus able to also equip poorer and less experienced warriors with these weapons.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

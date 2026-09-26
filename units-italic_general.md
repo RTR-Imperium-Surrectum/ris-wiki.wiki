@@ -4,6 +4,12 @@
 
 **Class:** heavy · **Category:** cavalry · **Men per unit:** 6
 
+## Description
+
+This general has a bodyguard of loyal spear-armed cavalry to accompany him onto the field. Armed with spears, these men are shock cavalry, able to deliver a devastating charge attack; they are then well trained enough to fight effectively in continued hand-to-hand combat.
+
+Like all general's guards, this unit is best committed to the fight at the point of crisis, when the general's inspirational leadership and the combat power of his men can tip the balance.
+
 ## Stats
 
 | | | Rank in roster |
@@ -73,11 +79,5 @@
 ## Who can recruit it
 
 _No recruitment route for this unit was found in the building files._
-
-## Description
-
-This general has a bodyguard of loyal spear-armed cavalry to accompany him onto the field. Armed with spears, these men are shock cavalry, able to deliver a devastating charge attack; they are then well trained enough to fight effectively in continued hand-to-hand combat.
-
-Like all general's guards, this unit is best committed to the fight at the point of crisis, when the general's inspirational leadership and the combat power of his men can tip the balance.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

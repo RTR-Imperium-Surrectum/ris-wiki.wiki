@@ -2,11 +2,15 @@
 
 [← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_scythian_royal_cavalry_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_scythian_royal_cavalry.png" alt="Mercenary Scythian Noble Cavalry unit card" width="164" align="right"></a>
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_scythian_royal_cavalry_info.png" alt="Mercenary Scythian Noble Cavalry info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_scythian_royal_cavalry.png" alt="Mercenary Scythian Noble Cavalry unit card" width="164" height="224" align="right">
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 
 **Class:** missile · **Category:** cavalry
+
+## Description
+
+The elite of the elite -- the nobles of the Royal Scythian tribe ride forth upon the best horses, bearing the highest quality weapons and armour, and convinced above all else of one thing: that they cannot be defeated in battle. These men train for war every day of their lives. They are expert bowmen, and even better lancers. They do not know fear. Their horses are armoured and well used to battle. Like the Scythian Guard, their status as Royal Scythians is an inspiration to all nearby troops. When everything hangs in the balance, when the battle seems lost, the charge of the Royal Scythians will turn the tide in our favour.
 
 ## Stats
 
@@ -94,9 +98,5 @@ Some pools additionally restrict it to [Bosporans](/Tarnholm/ris-wiki/wiki/facti
 
 > The **Recruitment cost** in the stats table above is the EDU figure the engine uses for
 > building-recruited units. What you actually pay for this unit is the pool price above.
-
-## Description
-
-The elite of the elite -- the nobles of the Royal Scythian tribe ride forth upon the best horses, bearing the highest quality weapons and armour, and convinced above all else of one thing: that they cannot be defeated in battle. These men train for war every day of their lives. They are expert bowmen, and even better lancers. They do not know fear. Their horses are armoured and well used to battle. Like the Scythian Guard, their status as Royal Scythians is an inspiration to all nearby troops. When everything hangs in the balance, when the battle seems lost, the charge of the Royal Scythians will turn the tide in our favour.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

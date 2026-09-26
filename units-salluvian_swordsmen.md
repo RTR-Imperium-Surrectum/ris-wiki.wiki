@@ -2,9 +2,13 @@
 
 [← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/salluvian_swordsmen_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/salluvian_swordsmen.png" alt="Salluvian Swordsmen unit card" width="164" align="right"></a>
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/salluvian_swordsmen_info.png" alt="Salluvian Swordsmen info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/salluvian_swordsmen.png" alt="Salluvian Swordsmen unit card" width="164" height="224" align="right">
 
 **Class:** heavy · **Category:** infantry
+
+## Description
+
+These formidable warriors are recruited from the Salluvii, a powerful tribe leading a Celto-Ligurian confederation in the Rhône basin north of Massalia. They are outfitted with the finest weapons and armour they could afford. An iron helmet protects their head, a mail shirt their torso, and a torc adorns their neck. As proud warriors, these swordsmen will seek to distinguish themselves by finding glory in battle. They will open an engagement with a volley of javelins before charging the enemy head on, slashing and hacking their way through with their two-edged swords and defending themselves with their richly decorated thureos shields. Both as warriors and as local guides, they make for excellent mercenaries, serving only those who can afford them.
 
 ## Stats
 
@@ -85,10 +89,10 @@ Any faction holding one of the provinces below can field it.
 
 | Building | Also requires |
 |---|---|
-| Region Information Scroll | Tier 3 Military Industrial Complex · Salluvian area of recruitment · Any Government \| Tier 2 Colony not built |
-| Direct Rule | Tier 3 Military Industrial Complex · Tier 2 Colony |
-| Homeland | Tier 2 Military Industrial Complex |
-| Region Information Scroll | Tier 2 Military Industrial Complex · Salluvian area of recruitment · Dependency only \| Tier 1 Colony not built |
+| [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [Tier 3 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Salluvian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#salluvian) · Any Government ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) or [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc)) \| [Tier 2 Colony not built](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+| [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | [Tier 3 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 2 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+| [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) |
+| [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Salluvian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#salluvian) · [Dependency only](/Tarnholm/ris-wiki/wiki/buildings-governmenta) \| [Tier 1 Colony not built](/Tarnholm/ris-wiki/wiki/buildings-colony) |
 
 </details>
 
@@ -99,9 +103,5 @@ Any faction holding one of the provinces below can field it.
 | Zone | Provinces |
 |---|---:|
 | [Salluvian](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#salluvian) | 4 |
-
-## Description
-
-These formidable warriors are recruited from the Salluvii, a powerful tribe leading a Celto-Ligurian confederation in the Rhône basin north of Massalia. They are outfitted with the finest weapons and armour they could afford. An iron helmet protects their head, a mail shirt their torso, and a torc adorns their neck. As proud warriors, these swordsmen will seek to distinguish themselves by finding glory in battle. They will open an engagement with a volley of javelins before charging the enemy head on, slashing and hacking their way through with their two-edged swords and defending themselves with their richly decorated thureos shields. Both as warriors and as local guides, they make for excellent mercenaries, serving only those who can afford them.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

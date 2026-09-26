@@ -2,11 +2,15 @@
 
 [← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_getic_archers_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_getic_archers.png" alt="Mercenary Getic Archers unit card" width="164" align="right"></a>
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_getic_archers_info.png" alt="Mercenary Getic Archers info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_getic_archers.png" alt="Mercenary Getic Archers unit card" width="164" height="224" align="right">
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 
 **Class:** missile · **Category:** infantry
+
+## Description
+
+The Getai were famed for their archery skills in the ancient world, as the bow was one of their most important and powerful weapons. The Geto-Dacian archers, either on foot or horseback, used composite bows to shoot waves of arrows from a distance, thinning the enemy lines before a charge. As if the power of the composite bow wasn't enough, the arrow tips were dipped in viper venom thus making them even a more deadly opponent. However, the archers should not be used without serious consideration in melee combat as they lack armour and carry only a knife or short sword for hand-to-hand combat.
 
 ## Stats
 
@@ -91,9 +95,5 @@ At least one of those pools sells to **any faction** that has an army in range �
 
 > The **Recruitment cost** in the stats table above is the EDU figure the engine uses for
 > building-recruited units. What you actually pay for this unit is the pool price above.
-
-## Description
-
-The Getai were famed for their archery skills in the ancient world, as the bow was one of their most important and powerful weapons. The Geto-Dacian archers, either on foot or horseback, used composite bows to shoot waves of arrows from a distance, thinning the enemy lines before a charge. As if the power of the composite bow wasn't enough, the arrow tips were dipped in viper venom thus making them even a more deadly opponent. However, the archers should not be used without serious consideration in melee combat as they lack armour and carry only a knife or short sword for hand-to-hand combat.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

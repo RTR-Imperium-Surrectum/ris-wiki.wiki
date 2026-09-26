@@ -2,9 +2,13 @@
 
 [← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/legio_xxii_primigenia_first_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/legio_xxii_primigenia_first.png" alt="XXII Primigenia 1st unit card" width="164" align="right"></a>
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/legio_xxii_primigenia_first_info.png" alt="XXII Primigenia 1st info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/legio_xxii_primigenia_first.png" alt="XXII Primigenia 1st unit card" width="164" height="224" align="right">
 
 **Class:** heavy · **Category:** infantry
+
+## Description
+
+Legio XXII Primigenia, was levied by emperor Caligula in 39, for his campaigns in Germania. There are still records of XXII Primigenia in Moguntiacum (modern Mainz) at the end of the 3rd century. The legion's symbols were a Capricorn and the demigod Hercules.
 
 ## Stats
 
@@ -73,9 +77,5 @@
 ## Who can recruit it
 
 _No recruitment route for this unit was found in the building files._
-
-## Description
-
-Legio XXII Primigenia, was levied by emperor Caligula in 39, for his campaigns in Germania. There are still records of XXII Primigenia in Moguntiacum (modern Mainz) at the end of the 3rd century. The legion's symbols were a Capricorn and the demigod Hercules.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

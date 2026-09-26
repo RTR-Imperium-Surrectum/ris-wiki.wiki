@@ -2,11 +2,15 @@
 
 [← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_illyrian_spearmen_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_illyrian_spearmen.png" alt="Mercenary Illyrian Epilektoi unit card" width="164" align="right"></a>
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_illyrian_spearmen_info.png" alt="Mercenary Illyrian Epilektoi info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_illyrian_spearmen.png" alt="Mercenary Illyrian Epilektoi unit card" width="164" height="224" align="right">
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 
 **Class:** heavy · **Category:** infantry · **Men per unit:** 40
+
+## Description
+
+Far and wide across the Greek and Roman worlds, the Illyrians are a byword for piracy, raids, and butchery. Their bloody legacy resounds across the ravaged coasts of Epirus, Italia, and Achaea; their skill as warriors acknowledged the world over. Yet, bravery and bloodlust are poor defense indeed against the lethal sting of an iron-tipped arrow or the stab of a Roman gladius. Therefore, Illyrian Heavy Infantry have made their entrance. Wearing bronze corselets, the distinctive Illyrian helm and bearing a large rectangular shield, these men are well-protected indeed. Yet their prowess at killing is in no way impeded by this armor; they remain free to use their lethal javelins and sharpened blades. Given half a chance, these men will rip apart all who stand in the way of their booty and loot.
 
 ## Stats
 
@@ -94,9 +98,5 @@ Some pools additionally restrict it to [Antigonid Kingdom](/Tarnholm/ris-wiki/wi
 
 > The **Recruitment cost** in the stats table above is the EDU figure the engine uses for
 > building-recruited units. What you actually pay for this unit is the pool price above.
-
-## Description
-
-Far and wide across the Greek and Roman worlds, the Illyrians are a byword for piracy, raids, and butchery. Their bloody legacy resounds across the ravaged coasts of Epirus, Italia, and Achaea; their skill as warriors acknowledged the world over. Yet, bravery and bloodlust are poor defense indeed against the lethal sting of an iron-tipped arrow or the stab of a Roman gladius. Therefore, Illyrian Heavy Infantry have made their entrance. Wearing bronze corselets, the distinctive Illyrian helm and bearing a large rectangular shield, these men are well-protected indeed. Yet their prowess at killing is in no way impeded by this armor; they remain free to use their lethal javelins and sharpened blades. Given half a chance, these men will rip apart all who stand in the way of their booty and loot.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

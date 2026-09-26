@@ -2,9 +2,13 @@
 
 [← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/brittonic_chariots_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/brittonic_chariots.png" alt="Brittonic Chariots unit card" width="164" align="right"></a>
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/brittonic_chariots_info.png" alt="Brittonic Chariots info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/brittonic_chariots.png" alt="Brittonic Chariots unit card" width="164" height="224" align="right">
 
 **Class:** heavy · **Category:** cavalry
+
+## Description
+
+Celtic chariots were a form of warfare that the Romans had serious problems with. It took them some time to find a way of dealing' with the devastating effect the chariot had. Polybius, in his accounts of the lead up to the battle of Telamon in 225 BC, reports that the Gauls had 20,000 cavalry and chariots. This was the last reference to the use of chariots on the mainland. By the time Caesar encountered them in Britain, the method of fighting against the chariot had been forgotten. Diodorus said that the chariot was drawn by two horses and could carry a driver and a warrior. The charioteer sat in the open front of the chariot and actually drove. The warrior stood behind the charioteer and threw his spears from the chariot before alighting and fighting on foot.
 
 ## Stats
 
@@ -85,14 +89,10 @@ A core roster unit for 10 factions, each able to raise it anywhere they hold the
 
 | Building | Also requires |
 |---|---|
-| Indirect Rule | Tier 2 Military Industrial Complex · Tier 1 Colony · Requires horses resource, if not available locally you can build Fine Horse Exports to supply it |
-| Direct Rule | Tier 2 Military Industrial Complex · Tier 1 Colony · Requires horses resource, if not available locally you can build Fine Horse Exports to supply it |
-| Homeland | Tier 2 Military Industrial Complex |
+| [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 1 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) · Requires [horses](/Tarnholm/ris-wiki/wiki/goods-horses) resource, if not available locally you can build [Fine Horse Exports](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer) to supply it |
+| [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 1 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) · Requires [horses](/Tarnholm/ris-wiki/wiki/goods-horses) resource, if not available locally you can build [Fine Horse Exports](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer) to supply it |
+| [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) |
 
 </details>
-
-## Description
-
-Celtic chariots were a form of warfare that the Romans had serious problems with. It took them some time to find a way of dealing' with the devastating effect the chariot had. Polybius, in his accounts of the lead up to the battle of Telamon in 225 BC, reports that the Gauls had 20,000 cavalry and chariots. This was the last reference to the use of chariots on the mainland. By the time Caesar encountered them in Britain, the method of fighting against the chariot had been forgotten. Diodorus said that the chariot was drawn by two horses and could carry a driver and a warrior. The charioteer sat in the open front of the chariot and actually drove. The warrior stood behind the charioteer and threw his spears from the chariot before alighting and fighting on foot.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

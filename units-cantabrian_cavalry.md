@@ -2,9 +2,13 @@
 
 [← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/cantabrian_cavalry.png" alt="Cantabrian Cavalry unit card" width="164" align="right">
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/cantabrian_cavalry.png" alt="Cantabrian Cavalry unit card" width="164" height="224" align="right">
 
 **Class:** missile · **Category:** cavalry
+
+## Description
+
+Cantabrian cavalry are javelin-armed mounted skirmishers who can strike quickly and be gone in the time it takes a more ponderous enemy to react. They do not wear armour, but do carry shields and swords so that they can fight in hand-to-hand combat should the need arise. They are, however, best used to dash in and harass a mass of enemies, such as heavy infantry who cannot hope to catch them. They are not ideally suited to fighting other skirmishers - many of their javelins will be wasted against targets who can dodge, after all - but they can be very useful in harrying fleeing enemies and driving them from the field.
 
 ## Stats
 
@@ -84,10 +88,10 @@ Any faction holding one of the provinces below can field it.
 
 | Building | Also requires |
 |---|---|
-| Region Information Scroll | Garrison Building or Tier 1 Military Industrial Complex · Cantabrian area of recruitment · Any Government \| Tier 2 Colony not built |
-| Indirect Rule | Garrison Building or Tier 1 Military Industrial Complex · Tier 1 Colony |
-| Direct Rule | Garrison Building or Tier 1 Military Industrial Complex · Tier 1 Colony |
-| Homeland | Garrison Building or Tier 1 Military Industrial Complex |
+| [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [Garrison Building](/Tarnholm/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Cantabrian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#cantabrian) · Any Government ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) or [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc)) \| [Tier 2 Colony not built](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+| [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) | [Garrison Building](/Tarnholm/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 1 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+| [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | [Garrison Building](/Tarnholm/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 1 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+| [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | [Garrison Building](/Tarnholm/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) |
 
 </details>
 
@@ -98,9 +102,5 @@ Any faction holding one of the provinces below can field it.
 | Zone | Provinces |
 |---|---:|
 | [Cantabrian](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#cantabrian) | 2 |
-
-## Description
-
-Cantabrian cavalry are javelin-armed mounted skirmishers who can strike quickly and be gone in the time it takes a more ponderous enemy to react. They do not wear armour, but do carry shields and swords so that they can fight in hand-to-hand combat should the need arise. They are, however, best used to dash in and harass a mass of enemies, such as heavy infantry who cannot hope to catch them. They are not ideally suited to fighting other skirmishers - many of their javelins will be wasted against targets who can dodge, after all - but they can be very useful in harrying fleeing enemies and driving them from the field.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

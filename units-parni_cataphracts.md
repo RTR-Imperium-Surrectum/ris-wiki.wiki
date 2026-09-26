@@ -2,9 +2,13 @@
 
 [← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/parni_cataphracts_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/parni_cataphracts.png" alt="Parni Cataphracts unit card" width="164" align="right"></a>
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/parni_cataphracts_info.png" alt="Parni Cataphracts info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/parni_cataphracts.png" alt="Parni Cataphracts unit card" width="164" height="224" align="right">
 
 **Class:** heavy · **Category:** cavalry
+
+## Description
+
+The Parthians are nothing if not inventive, seeking an answer to the heavily armoured infantry of their Seleucid and Bactrian enemies, they have taken the concept of the armoured horseman and perfected it with these metal-clad behemoths. Clad from head to toe in the finest armour available, their steeds likewise covered in scale barding, they are the tanks of the ancient world, fully prepared to smash into infantry formations and deal bloody death with their great kontos lances. Many a line of enemy infantry has turned and fled at the sight of these monstrosities lumbering down on them!
 
 ## Stats
 
@@ -81,13 +85,9 @@ A core roster unit for one faction, which can raise it anywhere it holds the rig
 
 | Building | Also requires |
 |---|---|
-| Direct Rule | Tier 3 Military Industrial Complex · Tier 2 Colony · Requires horses resource, if not available locally you can build Fine Horse Exports to supply it |
-| Homeland | Tier 2 Military Industrial Complex |
+| [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | [Tier 3 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 2 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) · Requires [horses](/Tarnholm/ris-wiki/wiki/goods-horses) resource, if not available locally you can build [Fine Horse Exports](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer) to supply it |
+| [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) |
 
 </details>
-
-## Description
-
-The Parthians are nothing if not inventive, seeking an answer to the heavily armoured infantry of their Seleucid and Bactrian enemies, they have taken the concept of the armoured horseman and perfected it with these metal-clad behemoths. Clad from head to toe in the finest armour available, their steeds likewise covered in scale barding, they are the tanks of the ancient world, fully prepared to smash into infantry formations and deal bloody death with their great kontos lances. Many a line of enemy infantry has turned and fled at the sight of these monstrosities lumbering down on them!
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

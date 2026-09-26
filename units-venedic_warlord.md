@@ -2,9 +2,13 @@
 
 [← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/venedic_warlord_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/venedic_warlord.png" alt="Venedic Warlord unit card" width="164" align="right"></a>
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/venedic_warlord_info.png" alt="Venedic Warlord info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/venedic_warlord.png" alt="Venedic Warlord unit card" width="164" height="224" align="right">
 
 **Class:** spearmen · **Category:** infantry
+
+## Description
+
+When and where the first Slavs emerged, remains a controversial and uncertain topic. A common theory is that they emerged somewhere around the Pripet Marshes – near Chernobyl – and for many centuries coexisted with Germanics, Sarmatians and their Baltic cousins; but occupying ecological niches spurned by those others, such as mountains, marshes and deep forests. Those circumstances would explain why the Slavs went unnoticed by Greco-Roman authors until the sixth century AD. Of course, tribes that would later be identified as Slavic, were known even earlier: Tacitus' recorded the Venedi already in AD 98, but rather typically he ended up classifying them as Germanic. After all, no Slavic category existed yet, and he argued they could not have been Sarmatian, given that they fought on foot and carried shields.
 
 ## Stats
 
@@ -70,9 +74,5 @@
 ## Who can recruit it
 
 _No recruitment route for this unit was found in the building files._
-
-## Description
-
-When and where the first Slavs emerged, remains a controversial and uncertain topic. A common theory is that they emerged somewhere around the Pripet Marshes – near Chernobyl – and for many centuries coexisted with Germanics, Sarmatians and their Baltic cousins; but occupying ecological niches spurned by those others, such as mountains, marshes and deep forests. Those circumstances would explain why the Slavs went unnoticed by Greco-Roman authors until the sixth century AD. Of course, tribes that would later be identified as Slavic, were known even earlier: Tacitus' recorded the Venedi already in AD 98, but rather typically he ended up classifying them as Germanic. After all, no Slavic category existed yet, and he argued they could not have been Sarmatian, given that they fought on foot and carried shields.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

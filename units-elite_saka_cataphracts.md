@@ -2,9 +2,13 @@
 
 [← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/elite_saka_cataphracts_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/elite_saka_cataphracts.png" alt="Saka General unit card" width="164" align="right"></a>
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/elite_saka_cataphracts_info.png" alt="Saka General info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/elite_saka_cataphracts.png" alt="Saka General unit card" width="164" height="224" align="right">
 
 **Class:** heavy · **Category:** cavalry
+
+## Description
+
+The Saka (Scythian) elite are the men of the highest class of Scythian society, the nobles. Armored and armed as Cataphracts, these men are very capable shock cavalry, able to cut through enemy infantry like a hot knife through butter. They wear the distinctive Saka red hats, also found on "the golden man", an 18 year old saka noble found in the Issyk kurgan. This burial mound lies in south-eastern Kazakhstan, and it was discovered in 1969.
 
 ## Stats
 
@@ -79,13 +83,9 @@ A core roster unit for 4 factions, each able to raise it anywhere they hold the 
 
 | Building | Also requires |
 |---|---|
-| Direct Rule | Tier 3 Military Industrial Complex · Tier 2 Colony |
-| Homeland | Tier 2 Military Industrial Complex |
+| [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | [Tier 3 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 2 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+| [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) |
 
 </details>
-
-## Description
-
-The Saka (Scythian) elite are the men of the highest class of Scythian society, the nobles. Armored and armed as Cataphracts, these men are very capable shock cavalry, able to cut through enemy infantry like a hot knife through butter. They wear the distinctive Saka red hats, also found on "the golden man", an 18 year old saka noble found in the Issyk kurgan. This burial mound lies in south-eastern Kazakhstan, and it was discovered in 1969.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

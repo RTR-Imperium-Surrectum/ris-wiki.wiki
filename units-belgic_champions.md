@@ -2,9 +2,17 @@
 
 [← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/belgic_champions_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/belgic_champions.png" alt="Belgic Champions unit card" width="164" align="right"></a>
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/belgic_champions_info.png" alt="Belgic Champions info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/belgic_champions.png" alt="Belgic Champions unit card" width="164" height="224" align="right">
 
 **Class:** heavy · **Category:** infantry
+
+## Description
+
+The champions of all the Belgae tribesmen, armed as richly as nobles, but fighting much better, help take the lead in planting the Belgic battle standards all over all enemy lands. Unmistakable in battle, the enemy that does not have the best armour or training will surely buckle under their furious charge and the melee that would immediately follow. Gleaming silver helmets cause them to stand out in a sword fight. They proudly wear their best and most impressive armour in battle. As with other Gallic shields, their shield is every bit as strong and reinforced with a standard metal boss for added life of the shield. The forges of the Belgae's own armour and weapon smiths have created the popular Celtic sword, and the chainmail that the champions wear is on par with what nobility would dress into on the eve of war. This affords the champion a complete suit of mail that will help save his life as they are often in the thickest areas of the battle line. Having these men nearby can inspire lesser troops and the young fighters with the bravery that is needed to become a champion in the future.
+
+Often accused of being glory seekers and nothing else, the Champions of the Belgae are composed of every fit warrior of the tribes that attained personal glory through combat and achieved outstanding success in war. They can be seen out front in a battle line, taunting, boasting of their action and the noble doings of their ancestors to unnerve the opposition. Champions are not born, however, they are definitely made, and in the Belgic warrior society every professional fighter would wish for this status. Only the chieftain or commander might have more experience and reputation than they. Some of them are following the dictates of Gallic war gods, such as Camulos, and bringing the heads of their enemies and captured slaves directly to those altars. Others are talented fighters, giving much time to sparing, duelling, and swordplay. All have seen action against other Belgix tribes at one time or another in raids and wars. As a champion, each and every warrior has attained a notorious reputation, and they are seldom in agreement over much, except that when battle is near, these men will put aside their differences and concentrate on the fight ahead.
+
+The champion features a rather lesser-known helmet found in France in Normandy's Louviers Forest. Dated from sometime in the 1st century B.C. It is forged in one piece in the shape of a hat with a conical point (original boss missing), a flat inclined rim with rounded beading around the periphery, reinforced with riveted sheet-iron protection over the forehead with oval cut-outs arched like eyebrows, attached strongly curved cheek flaps with an ornamental boss in the centre and with a riveted ring for the chin straps.
 
 ## Stats
 
@@ -80,10 +88,10 @@ Any faction holding one of the provinces below can field it.
 
 | Building | Also requires |
 |---|---|
-| Region Information Scroll | Tier 3 Military Industrial Complex · Belgic area of recruitment · Any Government \| Tier 2 Colony not built |
-| Direct Rule | Tier 3 Military Industrial Complex · Tier 2 Colony |
-| Homeland | Tier 2 Military Industrial Complex |
-| Region Information Scroll | Tier 2 Military Industrial Complex · Belgic area of recruitment · Dependency only \| Tier 1 Colony not built |
+| [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [Tier 3 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Belgic area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#belgic) · Any Government ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) or [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc)) \| [Tier 2 Colony not built](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+| [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | [Tier 3 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 2 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+| [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) |
+| [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Belgic area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#belgic) · [Dependency only](/Tarnholm/ris-wiki/wiki/buildings-governmenta) \| [Tier 1 Colony not built](/Tarnholm/ris-wiki/wiki/buildings-colony) |
 
 </details>
 
@@ -94,13 +102,5 @@ Any faction holding one of the provinces below can field it.
 | Zone | Provinces |
 |---|---:|
 | [Belgic](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#belgic) | 27 |
-
-## Description
-
-The champions of all the Belgae tribesmen, armed as richly as nobles, but fighting much better, help take the lead in planting the Belgic battle standards all over all enemy lands. Unmistakable in battle, the enemy that does not have the best armour or training will surely buckle under their furious charge and the melee that would immediately follow. Gleaming silver helmets cause them to stand out in a sword fight. They proudly wear their best and most impressive armour in battle. As with other Gallic shields, their shield is every bit as strong and reinforced with a standard metal boss for added life of the shield. The forges of the Belgae's own armour and weapon smiths have created the popular Celtic sword, and the chainmail that the champions wear is on par with what nobility would dress into on the eve of war. This affords the champion a complete suit of mail that will help save his life as they are often in the thickest areas of the battle line. Having these men nearby can inspire lesser troops and the young fighters with the bravery that is needed to become a champion in the future.
-
-Often accused of being glory seekers and nothing else, the Champions of the Belgae are composed of every fit warrior of the tribes that attained personal glory through combat and achieved outstanding success in war. They can be seen out front in a battle line, taunting, boasting of their action and the noble doings of their ancestors to unnerve the opposition. Champions are not born, however, they are definitely made, and in the Belgic warrior society every professional fighter would wish for this status. Only the chieftain or commander might have more experience and reputation than they. Some of them are following the dictates of Gallic war gods, such as Camulos, and bringing the heads of their enemies and captured slaves directly to those altars. Others are talented fighters, giving much time to sparing, duelling, and swordplay. All have seen action against other Belgix tribes at one time or another in raids and wars. As a champion, each and every warrior has attained a notorious reputation, and they are seldom in agreement over much, except that when battle is near, these men will put aside their differences and concentrate on the fight ahead.
-
-The champion features a rather lesser-known helmet found in France in Normandy's Louviers Forest. Dated from sometime in the 1st century B.C. It is forged in one piece in the shape of a hat with a conical point (original boss missing), a flat inclined rim with rounded beading around the periphery, reinforced with riveted sheet-iron protection over the forehead with oval cut-outs arched like eyebrows, attached strongly curved cheek flaps with an ornamental boss in the centre and with a riveted ring for the chin straps.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

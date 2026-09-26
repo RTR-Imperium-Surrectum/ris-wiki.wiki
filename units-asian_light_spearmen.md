@@ -2,9 +2,13 @@
 
 [← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/asian_light_spearmen_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/asian_light_spearmen.png" alt="Asian Light Spearmen unit card" width="164" align="right"></a>
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/asian_light_spearmen_info.png" alt="Asian Light Spearmen info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/asian_light_spearmen.png" alt="Asian Light Spearmen unit card" width="164" height="224" align="right">
 
 **Class:** spearmen · **Category:** infantry
+
+## Description
+
+The people of Western Asia are diverse, numerous, and fierce, and have a long tradition in warfare. These men's homes have been ruled by Assyrians, Babylonians, Urartians, Medians, Persians, Macedonians, and now the splinter kingdoms that traipse on these lands make use of these men as an important part of their fighting forces, appearing frequently in the armies of the Parthians, Pontians and Armenians. With good encouragement and support, their spears and shields are all these troops need to hold off infantry and provide time for cavalry to outflank the enemy. That is where these men's strengths lie: either in providing a flexible light infantry force to help protect the vulnerable flanks of heavier troops, or in holding a foe in place so they can be outflanked at some point with chariots, horse archers, cavalry or even elephants.
 
 ## Stats
 
@@ -80,10 +84,10 @@ Any faction holding one of the provinces below can field it.
 
 | Building | Also requires |
 |---|---|
-| Region Information Scroll | Garrison Building or Tier 1 Military Industrial Complex · Asian area of recruitment · not Cilician area of recruitment · not Isaurian area of recruitment · not Median area of recruitment · not Persian area of recruitment · not Phrygian area of recruitment · not Greco bactrian area of recruitment · not Paphlagonian area of recruitment · not Greek area of recruitment · not Armenian area of recruitment · not Judaean area of recruitment · not Cappadocian area of recruitment · Any Government \| Tier 2 Colony not built |
-| Indirect Rule | Garrison Building or Tier 1 Military Industrial Complex · Tier 1 Colony |
-| Direct Rule | Garrison Building or Tier 1 Military Industrial Complex · Tier 1 Colony |
-| Homeland | Garrison Building or Tier 1 Military Industrial Complex |
+| [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [Garrison Building](/Tarnholm/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Asian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#asian) · not [Cilician area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#cilician) · not [Isaurian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#isaurian) · not [Median area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#median) · not [Persian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#persian) · not [Phrygian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#phrygian) · not [Greco Bactrian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#greco-bactrian) · not [Paphlagonian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#paphlagonian) · not [Greek area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#greek) · not [Armenian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#armenian) · not [Judaean area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#judaean) · not [Cappadocian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#cappadocian) · Any Government ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) or [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc)) \| [Tier 2 Colony not built](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+| [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) | [Garrison Building](/Tarnholm/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 1 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+| [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | [Garrison Building](/Tarnholm/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 1 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+| [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | [Garrison Building](/Tarnholm/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) |
 
 </details>
 
@@ -94,9 +98,5 @@ Any faction holding one of the provinces below can field it.
 | Zone | Provinces |
 |---|---:|
 | [Asian](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#asian) | 111 |
-
-## Description
-
-The people of Western Asia are diverse, numerous, and fierce, and have a long tradition in warfare. These men's homes have been ruled by Assyrians, Babylonians, Urartians, Medians, Persians, Macedonians, and now the splinter kingdoms that traipse on these lands make use of these men as an important part of their fighting forces, appearing frequently in the armies of the Parthians, Pontians and Armenians. With good encouragement and support, their spears and shields are all these troops need to hold off infantry and provide time for cavalry to outflank the enemy. That is where these men's strengths lie: either in providing a flexible light infantry force to help protect the vulnerable flanks of heavier troops, or in holding a foe in place so they can be outflanked at some point with chariots, horse archers, cavalry or even elephants.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

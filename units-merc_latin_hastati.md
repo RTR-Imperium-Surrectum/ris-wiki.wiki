@@ -2,11 +2,15 @@
 
 [← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_latin_hastati_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_latin_hastati.png" alt="Mercenary Latin Hastati unit card" width="164" align="right"></a>
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_latin_hastati_info.png" alt="Mercenary Latin Hastati info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_latin_hastati.png" alt="Mercenary Latin Hastati unit card" width="164" height="224" align="right">
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 
 **Class:** spearmen · **Category:** infantry · **Men per unit:** 40
+
+## Description
+
+Needs description
 
 ## Stats
 
@@ -78,9 +82,5 @@
 
 This unit is defined as a mercenary but **no mercenary pool anywhere on the map offers
 it**, so there is nowhere on the campaign map to hire it as the mod ships today.
-
-## Description
-
-Needs description
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

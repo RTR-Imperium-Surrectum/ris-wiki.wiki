@@ -2,9 +2,13 @@
 
 [← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/roxolanian_nobles_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/roxolanian_nobles.png" alt="Sarmatian Cataphracts unit card" width="164" align="right"></a>
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/roxolanian_nobles_info.png" alt="Sarmatian Cataphracts info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/roxolanian_nobles.png" alt="Sarmatian Cataphracts unit card" width="164" height="224" align="right">
 
 **Class:** heavy · **Category:** cavalry
+
+## Description
+
+Roxolani name comes from "Rauksa" and "Alana" which means "Royal Alans" much as their eastern cousins "Saka Rauka" means "Royal Saka". Alans were the most fierce and dominant within the many tribes which comprised the Sarmatian confederacy. The last ones of them exist to this day in the south of Caucasus, inhabitants of Ossetia or Alannia as it is called. In the west, it has been theorised that Arthur was actually a Sarmatian Alan and his entourage Roxolani Nobles. That may or not be true, but the use of the name Ala(i)n to this day in many areas of western Europe, especially France means that they did actually have some impact. They were among the finest mounted warriors of their time, and it was only by using Alexandros' tactics against the Saka that Arrian, (when serving as Roman governor of Cappadocia), was able to defeat them.
 
 ## Stats
 
@@ -81,13 +85,9 @@ A core roster unit for 5 factions, each able to raise it anywhere they hold the 
 
 | Building | Also requires |
 |---|---|
-| Direct Rule | Tier 3 Military Industrial Complex · Tier 2 Colony · Requires horses resource, if not available locally you can build Fine Horse Exports to supply it |
-| Homeland | Tier 2 Military Industrial Complex |
+| [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | [Tier 3 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 2 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) · Requires [horses](/Tarnholm/ris-wiki/wiki/goods-horses) resource, if not available locally you can build [Fine Horse Exports](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer) to supply it |
+| [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) |
 
 </details>
-
-## Description
-
-Roxolani name comes from "Rauksa" and "Alana" which means "Royal Alans" much as their eastern cousins "Saka Rauka" means "Royal Saka". Alans were the most fierce and dominant within the many tribes which comprised the Sarmatian confederacy. The last ones of them exist to this day in the south of Caucasus, inhabitants of Ossetia or Alannia as it is called. In the west, it has been theorised that Arthur was actually a Sarmatian Alan and his entourage Roxolani Nobles. That may or not be true, but the use of the name Ala(i)n to this day in many areas of western Europe, especially France means that they did actually have some impact. They were among the finest mounted warriors of their time, and it was only by using Alexandros' tactics against the Saka that Arrian, (when serving as Roman governor of Cappadocia), was able to defeat them.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

@@ -2,11 +2,15 @@
 
 [← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/ambrakiote_phalangites_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/ambrakiote_phalangites.png" alt="Ambrakiote Phalangites unit card" width="164" align="right"></a>
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/ambrakiote_phalangites_info.png" alt="Ambrakiote Phalangites info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/ambrakiote_phalangites.png" alt="Ambrakiote Phalangites unit card" width="164" height="224" align="right">
 
 **Class:** spearmen · **Category:** infantry · **Men per unit:** 60
 
 **Reforms:** Unlocked by [Military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms)
+
+## Description
+
+The Ambrakiote phalangites are a well-trained and -armoured infantry unit from the Greek city of Ambrakia, drilled in the ways of the Macedonian phalanx. They are armed with sarissa pikes (4-6m/13-20 ft long) and beautifully decorated aspides, depicting either the thunderbolt of Zeus, the monogram of Pyrrhos, or the head of Athena. Their equipment is of the finest quality: bronze Thracian and Pilos helmets, kept shiny or painted red, bronze greaves, colourful linothorakes with shoulder-pieces and pteryges ("feathers"), not just protecting them in battle but also displaying the immense wealth of their proud polis. The Ambrakiote phalangites are a steadfast unit, reliably holding their position against any enemy charge, and are thus best positioned in the centre of the main battle line.
 
 ## Stats
 
@@ -82,11 +86,11 @@ A further 7 factions can raise it in the provinces below.
 
 | Building | Also requires |
 |---|---|
-| Region Information Scroll | Tier 2 Military Industrial Complex · [Military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms) · Ambrakiote area of recruitment · Any Government \| Tier 2 Colony not built |
-| Indirect Rule | Tier 2 Military Industrial Complex · Ambrakiote area of recruitment · Tier 1 Colony |
-| Direct Rule | Tier 2 Military Industrial Complex · Ambrakiote area of recruitment · Tier 1 Colony |
-| Homeland | Tier 2 Military Industrial Complex · Ambrakiote area of recruitment |
-| Region Information Scroll | Tier 2 Military Industrial Complex · [Military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms) · Ambrakiote area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built |
+| [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms) · [Ambrakiote area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#ambrakiote) · Any Government ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) or [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc)) \| [Tier 2 Colony not built](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+| [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Ambrakiote area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#ambrakiote) · [Tier 1 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+| [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Ambrakiote area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#ambrakiote) · [Tier 1 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+| [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Ambrakiote area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#ambrakiote) |
+| [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms) · [Ambrakiote area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#ambrakiote) · [Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta) or [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) \| [Tier 1 Colony not built](/Tarnholm/ris-wiki/wiki/buildings-colony) |
 
 </details>
 
@@ -97,9 +101,5 @@ A further 7 factions can raise it in the provinces below.
 | Zone | Provinces |
 |---|---:|
 | [Ambrakiote](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#ambrakiote) | 1 |
-
-## Description
-
-The Ambrakiote phalangites are a well-trained and -armoured infantry unit from the Greek city of Ambrakia, drilled in the ways of the Macedonian phalanx. They are armed with sarissa pikes (4-6m/13-20 ft long) and beautifully decorated aspides, depicting either the thunderbolt of Zeus, the monogram of Pyrrhos, or the head of Athena. Their equipment is of the finest quality: bronze Thracian and Pilos helmets, kept shiny or painted red, bronze greaves, colourful linothorakes with shoulder-pieces and pteryges ("feathers"), not just protecting them in battle but also displaying the immense wealth of their proud polis. The Ambrakiote phalangites are a steadfast unit, reliably holding their position against any enemy charge, and are thus best positioned in the centre of the main battle line.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

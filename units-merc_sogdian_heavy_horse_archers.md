@@ -2,11 +2,15 @@
 
 [← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_sogdian_heavy_horse_archers_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_sogdian_heavy_horse_archers.png" alt="Mercenary Sogdian Heavy Horse Archers unit card" width="164" align="right"></a>
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_sogdian_heavy_horse_archers_info.png" alt="Mercenary Sogdian Heavy Horse Archers info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_sogdian_heavy_horse_archers.png" alt="Mercenary Sogdian Heavy Horse Archers unit card" width="164" height="224" align="right">
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 
 **Class:** missile · **Category:** cavalry
+
+## Description
+
+In case the Seleucids didn't have enough reasons to fear the east, this horse archer provides another great example. Heavily armoured and with a powerful bow, these units can be the doom of a slow-moving army--or even a quick one!
 
 ## Stats
 
@@ -92,9 +96,5 @@ At least one of those pools sells to **any faction** that has an army in range �
 
 > The **Recruitment cost** in the stats table above is the EDU figure the engine uses for
 > building-recruited units. What you actually pay for this unit is the pool price above.
-
-## Description
-
-In case the Seleucids didn't have enough reasons to fear the east, this horse archer provides another great example. Heavily armoured and with a powerful bow, these units can be the doom of a slow-moving army--or even a quick one!
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

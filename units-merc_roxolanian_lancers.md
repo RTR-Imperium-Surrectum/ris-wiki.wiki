@@ -2,11 +2,15 @@
 
 [← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_roxolanian_lancers_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_roxolanian_lancers.png" alt="Mercenary Saka Noble Cavalry unit card" width="164" align="right"></a>
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_roxolanian_lancers_info.png" alt="Mercenary Saka Noble Cavalry info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_roxolanian_lancers.png" alt="Mercenary Saka Noble Cavalry unit card" width="164" height="224" align="right">
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 
 **Class:** missile · **Category:** cavalry
+
+## Description
+
+Sarmatian Roxolani lancers are the horse archer killers. While enemy horse archers are busy skirmishing with the enemy, these lancers will charge through their lines and kill as many as possible. They aren't as armoured as their noble compatriots, as the nobles have more money to spend on armour, but they get the job done. Having them go against Cataphracts isn't advised as they would lose handily. Going against horse archers, or light infantry is their natural role and in this role they excel.
 
 ## Stats
 
@@ -94,9 +98,5 @@ Some pools additionally restrict it to [Bactria](/Tarnholm/ris-wiki/wiki/faction
 
 > The **Recruitment cost** in the stats table above is the EDU figure the engine uses for
 > building-recruited units. What you actually pay for this unit is the pool price above.
-
-## Description
-
-Sarmatian Roxolani lancers are the horse archer killers. While enemy horse archers are busy skirmishing with the enemy, these lancers will charge through their lines and kill as many as possible. They aren't as armoured as their noble compatriots, as the nobles have more money to spend on armour, but they get the job done. Having them go against Cataphracts isn't advised as they would lose handily. Going against horse archers, or light infantry is their natural role and in this role they excel.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

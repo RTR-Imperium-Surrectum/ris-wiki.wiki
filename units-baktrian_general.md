@@ -2,11 +2,15 @@
 
 [← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/baktrian_general_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/baktrian_general.png" alt="Bactrian General's Bodyguard unit card" width="164" align="right"></a>
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/baktrian_general_info.png" alt="Bactrian General's Bodyguard info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/baktrian_general.png" alt="Bactrian General's Bodyguard unit card" width="164" height="224" align="right">
 
 **Class:** heavy · **Category:** cavalry · **Men per unit:** 6
 
 **Reforms:** No longer recruitable after [Baktrian Reforms](/Tarnholm/ris-wiki/wiki/reforms-bactria_reforms) · Becomes a newer unit with [Baktrian Reforms](/Tarnholm/ris-wiki/wiki/reforms-bactria_reforms)
+
+## Description
+
+This general has a bodyguard of loyal spear-armed cavalry to accompany him onto the field of battle. These men are shock cavalry, able to deliver a devastating charge attack. Subsequently, they are sufficiently trained to fight on in continued hand-to-hand combat.
 
 ## Stats
 
@@ -83,13 +87,9 @@ A core roster unit for one faction, which can raise it anywhere it holds the rig
 
 | Building | Also requires |
 |---|---|
-| Direct Rule | Tier 3 Military Industrial Complex · not [Baktrian Reforms](/Tarnholm/ris-wiki/wiki/reforms-bactria_reforms) · Tier 2 Colony |
-| Homeland | Tier 2 Military Industrial Complex · not [Baktrian Reforms](/Tarnholm/ris-wiki/wiki/reforms-bactria_reforms) |
+| [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | [Tier 3 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · not [Baktrian Reforms](/Tarnholm/ris-wiki/wiki/reforms-bactria_reforms) · [Tier 2 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+| [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · not [Baktrian Reforms](/Tarnholm/ris-wiki/wiki/reforms-bactria_reforms) |
 
 </details>
-
-## Description
-
-This general has a bodyguard of loyal spear-armed cavalry to accompany him onto the field of battle. These men are shock cavalry, able to deliver a devastating charge attack. Subsequently, they are sufficiently trained to fight on in continued hand-to-hand combat.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

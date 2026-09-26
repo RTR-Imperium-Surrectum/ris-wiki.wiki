@@ -2,9 +2,13 @@
 
 [← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/hetairoi_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/hetairoi.png" alt="Hetairoi unit card" width="164" align="right"></a>
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/hetairoi_info.png" alt="Hetairoi info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/hetairoi.png" alt="Hetairoi unit card" width="164" height="224" align="right">
 
 **Class:** heavy · **Category:** cavalry · **Men per unit:** 30
+
+## Description
+
+The Hetaroi were the elite shock cavalry of the Macedonian kingdom, recruited from among the king’s companions and their clients, well-mounted on strong horses, and lavishly equipped with a metal cuirass, greaves, as well as a large helmet. The latter are mainly of the Boiotian type, but smaller numbers of the Hetairoi have also been equipped with Phrygiboiotian and Ascalon type helmets. The Hetairoi fought in the ‘Macedonian style’, charging home with the typical one-handed cavalry lance, the xyston. This cavalry spear was about seven to ten feet in length, made of tough cornel wood, and generally used to stab and thrust the enemy. When the shaft broke, it was most likely reversed in order to bring the metal butt spike into play – or it was dropped and the sword was drawn (Sidnell, Warhorse (2007), p. 80).
 
 ## Stats
 
@@ -79,13 +83,9 @@ A core roster unit for one faction, which can raise it anywhere it holds the rig
 
 | Building | Also requires |
 |---|---|
-| Direct Rule | Tier 3 Military Industrial Complex · Tier 2 Colony · Requires horses resource, if not available locally you can build Fine Horse Exports to supply it |
-| Homeland | Tier 2 Military Industrial Complex |
+| [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | [Tier 3 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 2 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) · Requires [horses](/Tarnholm/ris-wiki/wiki/goods-horses) resource, if not available locally you can build [Fine Horse Exports](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer) to supply it |
+| [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) |
 
 </details>
-
-## Description
-
-The Hetaroi were the elite shock cavalry of the Macedonian kingdom, recruited from among the king’s companions and their clients, well-mounted on strong horses, and lavishly equipped with a metal cuirass, greaves, as well as a large helmet. The latter are mainly of the Boiotian type, but smaller numbers of the Hetairoi have also been equipped with Phrygiboiotian and Ascalon type helmets. The Hetairoi fought in the ‘Macedonian style’, charging home with the typical one-handed cavalry lance, the xyston. This cavalry spear was about seven to ten feet in length, made of tough cornel wood, and generally used to stab and thrust the enemy. When the shaft broke, it was most likely reversed in order to bring the metal butt spike into play – or it was dropped and the sword was drawn (Sidnell, Warhorse (2007), p. 80).
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

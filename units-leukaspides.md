@@ -2,9 +2,13 @@
 
 [← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/leukaspides_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/leukaspides.png" alt="Leukaspides unit card" width="164" align="right"></a>
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/leukaspides_info.png" alt="Leukaspides info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/leukaspides.png" alt="Leukaspides unit card" width="164" height="224" align="right">
 
 **Class:** spearmen · **Category:** infantry · **Men per unit:** 60
+
+## Description
+
+The Leukaspides ("White Shields") appear as the second corps of the Antigonid Phalanx from the late 3rd century BC on. Plutarch (Life of Kleomenes, 23,1) attests their presence at the Battle of Sellasia in 222 BC, where they fought against the Spartan Helots that had been armed in the manner of the Macedonian Phalanx. This implies that the Leukaspides were seen as the weaker part of the Antigonid pikemen and they were possibly less armoured than the Chalkaspides, who wore kottybos armour and a sort of padded linen vest - only the front ranks were equipped with hermithorax. Maybe the Leukaspides had to do without the hermithorax, but their weaker equipment might only refer to the early days of the unit. As a recent article convincingly argued, Antigonos III Doson had probably recruited them from the Thraco-Macedonian inhabitants east of Mygdonia and from other population groups at the fringes of the kingdom to increase the manpower of his phalanx. By the 2nd century, they might have become virtually unrecognisable from the Chalkaspides.
 
 ## Stats
 
@@ -80,14 +84,10 @@ A core roster unit for one faction, which can raise it anywhere it holds the rig
 
 | Building | Also requires |
 |---|---|
-| Indirect Rule | Garrison Building or Tier 1 Military Industrial Complex · Tier 1 Colony |
-| Direct Rule | Garrison Building or Tier 1 Military Industrial Complex · Tier 1 Colony |
-| Homeland | Garrison Building or Tier 1 Military Industrial Complex |
+| [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) | [Garrison Building](/Tarnholm/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 1 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+| [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | [Garrison Building](/Tarnholm/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 1 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+| [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | [Garrison Building](/Tarnholm/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) |
 
 </details>
-
-## Description
-
-The Leukaspides ("White Shields") appear as the second corps of the Antigonid Phalanx from the late 3rd century BC on. Plutarch (Life of Kleomenes, 23,1) attests their presence at the Battle of Sellasia in 222 BC, where they fought against the Spartan Helots that had been armed in the manner of the Macedonian Phalanx. This implies that the Leukaspides were seen as the weaker part of the Antigonid pikemen and they were possibly less armoured than the Chalkaspides, who wore kottybos armour and a sort of padded linen vest - only the front ranks were equipped with hermithorax. Maybe the Leukaspides had to do without the hermithorax, but their weaker equipment might only refer to the early days of the unit. As a recent article convincingly argued, Antigonos III Doson had probably recruited them from the Thraco-Macedonian inhabitants east of Mygdonia and from other population groups at the fringes of the kingdom to increase the manpower of his phalanx. By the 2nd century, they might have become virtually unrecognisable from the Chalkaspides.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

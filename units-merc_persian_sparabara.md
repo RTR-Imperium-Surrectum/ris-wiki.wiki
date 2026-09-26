@@ -2,11 +2,15 @@
 
 [← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_persian_sparabara_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_persian_sparabara.png" alt="Mercenary Persian Sparabara unit card" width="164" align="right"></a>
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_persian_sparabara_info.png" alt="Mercenary Persian Sparabara info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_persian_sparabara.png" alt="Mercenary Persian Sparabara unit card" width="164" height="224" align="right">
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 
 **Class:** spearmen · **Category:** infantry
+
+## Description
+
+These mercenaries are spearmen, though their lack of armour and training means they can't match most professional infantry. They carry a 2m long spear and a large shield.
 
 ## Stats
 
@@ -89,9 +93,5 @@ Some pools additionally restrict it to [Seleucid Empire](/Tarnholm/ris-wiki/wiki
 
 > The **Recruitment cost** in the stats table above is the EDU figure the engine uses for
 > building-recruited units. What you actually pay for this unit is the pool price above.
-
-## Description
-
-These mercenaries are spearmen, though their lack of armour and training means they can't match most professional infantry. They carry a 2m long spear and a large shield.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

@@ -2,9 +2,13 @@
 
 [← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/iberian_noble_cavalry_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/iberian_noble_cavalry.png" alt="Iberian Noble Cavalry unit card" width="164" align="right"></a>
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/iberian_noble_cavalry_info.png" alt="Iberian Noble Cavalry info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/iberian_noble_cavalry.png" alt="Iberian Noble Cavalry unit card" width="164" height="224" align="right">
 
 **Class:** missile · **Category:** cavalry
+
+## Description
+
+The East was renowned for its horse-archers, and these one may have strongly participate in forging the legend. The wealthiest people of their homeland, Caucasian Iberia, their equipment and horses are some of the best. Indeed, they fight mainly as ranged cavalry, so they need light armours, but they won't recoil if they need to fight right in the middle of the melee. This led to a mix of light and heavy cavalry features, like a scale armour over the torso, but with rest of the body bare. They use the composite bow, which is one of the strongest bow that existed, yet a small one; this is the perfect weapon when fighting on a horse back.
 
 ## Stats
 
@@ -83,10 +87,10 @@ Any faction holding one of the provinces below can field it.
 
 | Building | Also requires |
 |---|---|
-| Region Information Scroll | Tier 3 Military Industrial Complex · Caucasian iberian area of recruitment · Any Government \| Tier 2 Colony not built · Requires horses resource, if not available locally you can build Fine Horse Exports to supply it |
-| Direct Rule | Tier 3 Military Industrial Complex · Albanian area of recruitment · Tier 2 Colony · Requires horses resource, if not available locally you can build Fine Horse Exports to supply it |
-| Homeland | Tier 2 Military Industrial Complex · Albanian area of recruitment |
-| Region Information Scroll | Tier 2 Military Industrial Complex · Caucasian iberian area of recruitment · Dependency only \| Tier 1 Colony not built |
+| [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [Tier 3 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Caucasian Iberian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#caucasian-iberian) · Any Government ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) or [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc)) \| [Tier 2 Colony not built](/Tarnholm/ris-wiki/wiki/buildings-colony) · Requires [horses](/Tarnholm/ris-wiki/wiki/goods-horses) resource, if not available locally you can build [Fine Horse Exports](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer) to supply it |
+| [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | [Tier 3 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Albanian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#albanian) · [Tier 2 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) · Requires [horses](/Tarnholm/ris-wiki/wiki/goods-horses) resource, if not available locally you can build [Fine Horse Exports](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer) to supply it |
+| [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Albanian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#albanian) |
+| [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Caucasian Iberian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#caucasian-iberian) · [Dependency only](/Tarnholm/ris-wiki/wiki/buildings-governmenta) \| [Tier 1 Colony not built](/Tarnholm/ris-wiki/wiki/buildings-colony) |
 
 </details>
 
@@ -98,9 +102,5 @@ Any faction holding one of the provinces below can field it.
 |---|---:|
 | [Albanian](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#albanian) | 2 |
 | [Caucasian iberian](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#caucasian-iberian) | 5 |
-
-## Description
-
-The East was renowned for its horse-archers, and these one may have strongly participate in forging the legend. The wealthiest people of their homeland, Caucasian Iberia, their equipment and horses are some of the best. Indeed, they fight mainly as ranged cavalry, so they need light armours, but they won't recoil if they need to fight right in the middle of the melee. This led to a mix of light and heavy cavalry features, like a scale armour over the torso, but with rest of the body bare. They use the composite bow, which is one of the strongest bow that existed, yet a small one; this is the perfect weapon when fighting on a horse back.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

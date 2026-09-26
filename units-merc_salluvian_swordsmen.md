@@ -2,11 +2,15 @@
 
 [← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_salluvian_swordsmen_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_salluvian_swordsmen.png" alt="Mercenary Salluvian Swordsmen unit card" width="164" align="right"></a>
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_salluvian_swordsmen_info.png" alt="Mercenary Salluvian Swordsmen info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_salluvian_swordsmen.png" alt="Mercenary Salluvian Swordsmen unit card" width="164" height="224" align="right">
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 
 **Class:** heavy · **Category:** infantry
+
+## Description
+
+These formidable warriors are recruited from the Salluvii, a powerful tribe leading a Celto-Ligurian confederation in the Rhône basin north of Massalia. They are outfitted with the finest weapons and armour they could afford. An iron helmet protects their head, a mail shirt their torso, and a torc adorns their neck. As proud warriors, these swordsmen will seek to distinguish themselves by finding glory in battle. They will open an engagement with a volley of javelins before charging the enemy head on, slashing and hacking their way through with their two-edged swords and defending themselves with their richly decorated thureos shields. Both as warriors and as local guides, they make for excellent mercenaries, serving only those who can afford them.
 
 ## Stats
 
@@ -92,9 +96,5 @@ At least one of those pools sells to **any faction** that has an army in range �
 
 > The **Recruitment cost** in the stats table above is the EDU figure the engine uses for
 > building-recruited units. What you actually pay for this unit is the pool price above.
-
-## Description
-
-These formidable warriors are recruited from the Salluvii, a powerful tribe leading a Celto-Ligurian confederation in the Rhône basin north of Massalia. They are outfitted with the finest weapons and armour they could afford. An iron helmet protects their head, a mail shirt their torso, and a torc adorns their neck. As proud warriors, these swordsmen will seek to distinguish themselves by finding glory in battle. They will open an engagement with a volley of javelins before charging the enemy head on, slashing and hacking their way through with their two-edged swords and defending themselves with their richly decorated thureos shields. Both as warriors and as local guides, they make for excellent mercenaries, serving only those who can afford them.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

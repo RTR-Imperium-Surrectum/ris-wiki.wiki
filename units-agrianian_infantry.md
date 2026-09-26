@@ -2,9 +2,13 @@
 
 [← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/agrianian_infantry_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/agrianian_infantry.png" alt="Agrianian Infantry unit card" width="164" align="right"></a>
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/agrianian_infantry_info.png" alt="Agrianian Infantry info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/agrianian_infantry.png" alt="Agrianian Infantry unit card" width="164" height="224" align="right">
 
 **Class:** light · **Category:** infantry · **Men per unit:** 40
+
+## Description
+
+The Agrianes are the special forces of the Macedonian army. Recruited from a Paionian tribe on the upper Strymon to the Northwest of Macedon that has sworn personal loyalty to Philip II, they excel as light infantry. The Agrianes primarily act as peltasts, throwing javelins at the enemy from afar with deadly precision. However, their curved Sica-style swords, crescent Pelte shields, and bronze helmets also enable them to survive in melee. They are specifically trained to take on mounted enemies.
 
 ## Stats
 
@@ -85,10 +89,10 @@ Any faction holding one of the provinces below can field it.
 
 | Building | Also requires |
 |---|---|
-| Region Information Scroll | Tier 3 Military Industrial Complex · Paionian area of recruitment · Any Government \| Tier 2 Colony not built |
-| Direct Rule | Tier 3 Military Industrial Complex · Tier 2 Colony |
-| Homeland | Tier 2 Military Industrial Complex |
-| Region Information Scroll | Tier 2 Military Industrial Complex · Paionian area of recruitment · Dependency only \| Tier 1 Colony not built |
+| [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [Tier 3 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Paionian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#paionian) · Any Government ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) or [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc)) \| [Tier 2 Colony not built](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+| [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | [Tier 3 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 2 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+| [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) |
+| [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Paionian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#paionian) · [Dependency only](/Tarnholm/ris-wiki/wiki/buildings-governmenta) \| [Tier 1 Colony not built](/Tarnholm/ris-wiki/wiki/buildings-colony) |
 
 </details>
 
@@ -99,9 +103,5 @@ Any faction holding one of the provinces below can field it.
 | Zone | Provinces |
 |---|---:|
 | [Paionian](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#paionian) | 5 |
-
-## Description
-
-The Agrianes are the special forces of the Macedonian army. Recruited from a Paionian tribe on the upper Strymon to the Northwest of Macedon that has sworn personal loyalty to Philip II, they excel as light infantry. The Agrianes primarily act as peltasts, throwing javelins at the enemy from afar with deadly precision. However, their curved Sica-style swords, crescent Pelte shields, and bronze helmets also enable them to survive in melee. They are specifically trained to take on mounted enemies.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

@@ -2,11 +2,15 @@
 
 [← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_thureophoroi_cavalry_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_thureophoroi_cavalry.png" alt="Mercenary Thureophoroi Cavalry unit card" width="164" align="right"></a>
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_thureophoroi_cavalry_info.png" alt="Mercenary Thureophoroi Cavalry info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_thureophoroi_cavalry.png" alt="Mercenary Thureophoroi Cavalry unit card" width="164" height="224" align="right">
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 
 **Class:** missile · **Category:** cavalry · **Men per unit:** 30
+
+## Description
+
+These mobile, javelin-wielding cavalry are protected by a classic Galatian thureos shield, while some additionally wear light armour and helmets. The Thureophoroi Cavalry were skilled riders, who could pepper the enemy from a distance or charge at unarmoured infantry with their spears.
 
 ## Stats
 
@@ -95,9 +99,5 @@ _…and 13 more._
 
 > The **Recruitment cost** in the stats table above is the EDU figure the engine uses for
 > building-recruited units. What you actually pay for this unit is the pool price above.
-
-## Description
-
-These mobile, javelin-wielding cavalry are protected by a classic Galatian thureos shield, while some additionally wear light armour and helmets. The Thureophoroi Cavalry were skilled riders, who could pepper the enemy from a distance or charge at unarmoured infantry with their spears.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

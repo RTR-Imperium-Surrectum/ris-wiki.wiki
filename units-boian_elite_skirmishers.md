@@ -2,9 +2,13 @@
 
 [← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/boian_elite_skirmishers_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/boian_elite_skirmishers.png" alt="Boii Elite Skirmishers unit card" width="164" align="right"></a>
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/boian_elite_skirmishers_info.png" alt="Boii Elite Skirmishers info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/boian_elite_skirmishers.png" alt="Boii Elite Skirmishers unit card" width="164" height="224" align="right">
 
 **Class:** missile · **Category:** infantry
+
+## Description
+
+The heaviest and most experienced of the Boii skirmishers, these veterans can be considered the epitome of Celtic skirmishing. Comprised of the fittest warriors from each tribe, these skirmishers strike from a distance with viciously barbed javelins, crafted in such a way to cause maximum injury to the enemy. Neglecting the use of a helmet for improved visibility, they wear cuirasses of small overlapping iron plates and wield large oval shields to protect from hostile missiles. Although primarily focused on fighting at a distance, if the need arises, they are very capable fighters in a melee. For this purpose, they carry a short, flexible spear, making them formidable against light cavalry and light infantry, such as enemy skirmishers. However, it is not their job to be infantry-of-the-line and will likely struggle against enemy medium and heavy infantry. Likewise, though courageous and daring, they are liable to capitulate in the face of heavy cavalry.
 
 ## Stats
 
@@ -83,10 +87,10 @@ Any faction holding one of the provinces below can field it.
 
 | Building | Also requires |
 |---|---|
-| Region Information Scroll | Tier 3 Military Industrial Complex · Boian area of recruitment · Any Government \| Tier 2 Colony not built |
-| Direct Rule | Tier 3 Military Industrial Complex · Tier 2 Colony |
-| Homeland | Tier 2 Military Industrial Complex |
-| Region Information Scroll | Tier 2 Military Industrial Complex · Boian area of recruitment · Dependency only \| Tier 1 Colony not built |
+| [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [Tier 3 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Boian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#boian) · Any Government ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) or [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc)) \| [Tier 2 Colony not built](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+| [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | [Tier 3 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 2 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+| [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) |
+| [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Boian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#boian) · [Dependency only](/Tarnholm/ris-wiki/wiki/buildings-governmenta) \| [Tier 1 Colony not built](/Tarnholm/ris-wiki/wiki/buildings-colony) |
 
 </details>
 
@@ -97,9 +101,5 @@ Any faction holding one of the provinces below can field it.
 | Zone | Provinces |
 |---|---:|
 | [Boian](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#boian) | 6 |
-
-## Description
-
-The heaviest and most experienced of the Boii skirmishers, these veterans can be considered the epitome of Celtic skirmishing. Comprised of the fittest warriors from each tribe, these skirmishers strike from a distance with viciously barbed javelins, crafted in such a way to cause maximum injury to the enemy. Neglecting the use of a helmet for improved visibility, they wear cuirasses of small overlapping iron plates and wield large oval shields to protect from hostile missiles. Although primarily focused on fighting at a distance, if the need arises, they are very capable fighters in a melee. For this purpose, they carry a short, flexible spear, making them formidable against light cavalry and light infantry, such as enemy skirmishers. However, it is not their job to be infantry-of-the-line and will likely struggle against enemy medium and heavy infantry. Likewise, though courageous and daring, they are liable to capitulate in the face of heavy cavalry.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

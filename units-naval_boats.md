@@ -2,9 +2,13 @@
 
 [← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/naval_boats_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/naval_boats.png" alt="Boats unit card" width="164" align="right"></a>
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/naval_boats_info.png" alt="Boats info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/naval_boats.png" alt="Boats unit card" width="164" height="224" align="right">
 
 **Class:** light · **Category:** ship
+
+## Description
+
+These vessels are seaworthy, but small, craft capable of carrying a small cargo or a few men along coastal routes. Like other ships of the time these craft use sail when cruising and oar-powers when in combat.
 
 ## Stats
 
@@ -77,15 +81,11 @@ _No recruitment route for this unit was found in the building files._
 
 | Building | Also requires |
 |---|---|
-| Trade Port | Government Building · `disabling_in_winter` · Garrison Building or Tier 1 Military Industrial Complex |
-| Shipwright | Government Building · `disabling_in_winter` · Garrison Building or Tier 1 Military Industrial Complex |
-| Dockyard | Government Building · `disabling_in_winter` · Garrison Building or Tier 1 Military Industrial Complex |
-| The Cothon of Carthage | Government Building · Garrison Building or Tier 1 Military Industrial Complex |
+| [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings) | Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd)) · `disabling_in_winter` · [Garrison Building](/Tarnholm/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) |
+| [Shipwright](/Tarnholm/ris-wiki/wiki/buildings-port_buildings) | Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd)) · `disabling_in_winter` · [Garrison Building](/Tarnholm/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) |
+| [Dockyard](/Tarnholm/ris-wiki/wiki/buildings-port_buildings) | Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd)) · `disabling_in_winter` · [Garrison Building](/Tarnholm/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) |
+| [The Cothon of Carthage](/Tarnholm/ris-wiki/wiki/buildings-port_buildings) | Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd)) · [Garrison Building](/Tarnholm/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) |
 
 </details>
-
-## Description
-
-These vessels are seaworthy, but small, craft capable of carrying a small cargo or a few men along coastal routes. Like other ships of the time these craft use sail when cruising and oar-powers when in combat.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

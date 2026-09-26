@@ -2,9 +2,13 @@
 
 [← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/seleucid_hypaspists_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/seleucid_hypaspists.png" alt="Seleucid Hypaspists unit card" width="164" align="right"></a>
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/seleucid_hypaspists_info.png" alt="Seleucid Hypaspists info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/seleucid_hypaspists.png" alt="Seleucid Hypaspists unit card" width="164" height="224" align="right">
 
 **Class:** spearmen · **Category:** infantry · **Men per unit:** 40
+
+## Description
+
+"Next he tells us that the king (Antiochos III) posted the elephants at some distance in advance of the phalanx together with Antipater’s Tarantines, the spaces between the elephants being filled with bowmen and slingers, while he himself with his horse and foot guards (Hypaspists) took up a position behind the elephants." (Polyb. 16.18.7-8)
 
 ## Stats
 
@@ -80,13 +84,9 @@ A core roster unit for 4 factions, each able to raise it anywhere they hold the 
 
 | Building | Also requires |
 |---|---|
-| Direct Rule | Tier 3 Military Industrial Complex · Tier 2 Colony |
-| Homeland | Tier 2 Military Industrial Complex |
+| [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | [Tier 3 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 2 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+| [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) |
 
 </details>
-
-## Description
-
-"Next he tells us that the king (Antiochos III) posted the elephants at some distance in advance of the phalanx together with Antipater’s Tarantines, the spaces between the elephants being filled with bowmen and slingers, while he himself with his horse and foot guards (Hypaspists) took up a position behind the elephants." (Polyb. 16.18.7-8)
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

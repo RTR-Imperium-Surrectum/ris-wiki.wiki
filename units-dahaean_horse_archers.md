@@ -2,9 +2,13 @@
 
 [← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/dahaean_horse_archers_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/dahaean_horse_archers.png" alt="Dahaean Horse Archers unit card" width="164" align="right"></a>
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/dahaean_horse_archers_info.png" alt="Dahaean Horse Archers info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/dahaean_horse_archers.png" alt="Dahaean Horse Archers unit card" width="164" height="224" align="right">
 
 **Class:** missile · **Category:** cavalry
+
+## Description
+
+The Parthians belong to a great family of horse-riding tribes who have dominated the areas east of the Caspian for centuries. The Dahae are wild, undisciplined horsemen, the unruly cousins of the Parthians, who have retained the ancient ways of raiding and banditry. Drawn to the recent successes of the Parthian kings, they seek to enrich themselves with the plunder of the south. But they are fickle men and lack the discipline and stalwart nature of the true Parthian warrior, so they must be used them with care.
 
 ## Stats
 
@@ -83,7 +87,7 @@ Any faction holding one of the provinces below can field it.
 
 | Building | Also requires |
 |---|---|
-| Region Information Scroll | Garrison Building or Tier 1 Military Industrial Complex · Dahae area of recruitment · Any Government \| Tier 2 Colony not built |
+| [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [Garrison Building](/Tarnholm/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Dahae area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#dahae) · Any Government ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) or [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc)) \| [Tier 2 Colony not built](/Tarnholm/ris-wiki/wiki/buildings-colony) |
 
 </details>
 
@@ -94,9 +98,5 @@ Any faction holding one of the provinces below can field it.
 | Zone | Provinces |
 |---|---:|
 | [Dahae](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#dahae) | 8 |
-
-## Description
-
-The Parthians belong to a great family of horse-riding tribes who have dominated the areas east of the Caspian for centuries. The Dahae are wild, undisciplined horsemen, the unruly cousins of the Parthians, who have retained the ancient ways of raiding and banditry. Drawn to the recent successes of the Parthian kings, they seek to enrich themselves with the plunder of the south. But they are fickle men and lack the discipline and stalwart nature of the true Parthian warrior, so they must be used them with care.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

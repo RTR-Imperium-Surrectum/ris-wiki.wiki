@@ -2,11 +2,21 @@
 
 [← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/ptolemaic_cavalry_of_the_court_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/ptolemaic_cavalry_of_the_court.png" alt="Ptolemaic General's Bodyguard unit card" width="164" align="right"></a>
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/ptolemaic_cavalry_of_the_court_info.png" alt="Ptolemaic General's Bodyguard info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/ptolemaic_cavalry_of_the_court.png" alt="Ptolemaic General's Bodyguard unit card" width="164" height="224" align="right">
 
 **Class:** heavy · **Category:** cavalry · **Men per unit:** 6
 
 **Reforms:** No longer recruitable after [Ptolemaic Military Reforms](/Tarnholm/ris-wiki/wiki/reforms-ptolemaic_reforms_3) · Becomes a newer unit with [Ptolemaic Military Reforms](/Tarnholm/ris-wiki/wiki/reforms-ptolemaic_reforms_3)
+
+## Description
+
+The Therapeia cavalry represents the mounted household guard of the Ptolemaic kings. Their appearance betrays their role: the saffron-yellow chlamys (cloak) with purple borders, white chiton, brown boots and golden headgear for the horses is as costly as magnificent. They are protected by plumed Boiotian helmets and composite cuirasses, while they will charge with a deadly xyston. A sword on a baldric is available for prolonged melee. These picked men will defend the lives of their king and his relatives as if it were their own!
+
+### Historical background
+
+The Therapeia were the Household troops of the Ptolemaic Empire, forming a guard that protected the Pharaoh-King in Alexandria and, if needed, on campaign. Papyri describe regiments "at the court" (περὶ τὴν αὐλὴν), which might have included bodyguards and ceremonial troops (Fischer-Bovet, Army and Society (2014), p. 150). The Hellenistic historian Polybios of Megalopolis (ca. 200-118 BC) mentions the θεραπεία and the troops περὶ τὴν αὐλὴν ("around the court") together (Polyb. XV, 25a, 17), and they are thus represented by a single unit. The household regiments seem to have consisted of both infantry and cavalry, forming a reliable elite force. They were arguably not as battle-hardened as the Basilikon Agema or, respectively, the Agema of the Hippeis, but still equipped with the best weapons and armour available, and trained under the supervision of the king himself. At the Battle of Raphia in 217 BC, the Therapeia cavalry numbered 700 men, and was under the command of Polykrates of Argos (Polyb. V, 65, 5), who had only recently arrived from Greece and may have been responsible for reforming the regiment (Polyb. V, 64, 4) – a reform you will be able to unlock in the campaign.
+
+The equipment of the Therapeia resembles that of the Hetairoi of Alexander the Great, as is attested by several stelae. The so-called Funerary Stela of a Soldier on Horseback (Alexandria, Graeco-Roman Museum Inv. 10228, ca. 300 BC) shows a man in a white chiton, wearing brown boots, a saffron-yellow chlamys with purple borders, composite cuirass, plumed Boiotian helmet, sword on a baldric and Xyston. Some of the stelae of Ptolemaic Hippeis fitted as Xystophoroi show them with blue Linothorakes and belted tunics (Funerary Stela of a Man on Horseback, Alexandria, Graeco-Roman Museum, Inv. 22116, 3rd century BC), as represented in this unit. Finally, Fischer-Bovet (2014, pp. 148-150) has suggested, apparently following one of the speculative theories of Nick Sekunda, that the Therapeia cavalry was equipped with Aspis shields. There is, however, no evidence on this. Neither shielded (Graeco-Macedonian) cavalry nor shielded cavalry with the two-handed Xyston appears in the sources, and indeed Fischer-Bovet says as much herself (2014, p. 131). Therefore, the idea can be safely dismissed.
 
 ## Stats
 
@@ -85,19 +95,9 @@ A core roster unit for 2 factions, each able to raise it anywhere they hold the 
 
 | Building | Also requires |
 |---|---|
-| Direct Rule | Tier 3 Military Industrial Complex · not [Ptolemaic Military Reforms](/Tarnholm/ris-wiki/wiki/reforms-ptolemaic_reforms_3) · Tier 2 Colony |
-| Homeland | Tier 2 Military Industrial Complex · not [Ptolemaic Military Reforms](/Tarnholm/ris-wiki/wiki/reforms-ptolemaic_reforms_3) |
+| [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | [Tier 3 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · not [Ptolemaic Military Reforms](/Tarnholm/ris-wiki/wiki/reforms-ptolemaic_reforms_3) · [Tier 2 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+| [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · not [Ptolemaic Military Reforms](/Tarnholm/ris-wiki/wiki/reforms-ptolemaic_reforms_3) |
 
 </details>
-
-## Description
-
-The Therapeia cavalry represents the mounted household guard of the Ptolemaic kings. Their appearance betrays their role: the saffron-yellow chlamys (cloak) with purple borders, white chiton, brown boots and golden headgear for the horses is as costly as magnificent. They are protected by plumed Boiotian helmets and composite cuirasses, while they will charge with a deadly xyston. A sword on a baldric is available for prolonged melee. These picked men will defend the lives of their king and his relatives as if it were their own!
-
-### Historical background
-
-The Therapeia were the Household troops of the Ptolemaic Empire, forming a guard that protected the Pharaoh-King in Alexandria and, if needed, on campaign. Papyri describe regiments "at the court" (περὶ τὴν αὐλὴν), which might have included bodyguards and ceremonial troops (Fischer-Bovet, Army and Society (2014), p. 150). The Hellenistic historian Polybios of Megalopolis (ca. 200-118 BC) mentions the θεραπεία and the troops περὶ τὴν αὐλὴν ("around the court") together (Polyb. XV, 25a, 17), and they are thus represented by a single unit. The household regiments seem to have consisted of both infantry and cavalry, forming a reliable elite force. They were arguably not as battle-hardened as the Basilikon Agema or, respectively, the Agema of the Hippeis, but still equipped with the best weapons and armour available, and trained under the supervision of the king himself. At the Battle of Raphia in 217 BC, the Therapeia cavalry numbered 700 men, and was under the command of Polykrates of Argos (Polyb. V, 65, 5), who had only recently arrived from Greece and may have been responsible for reforming the regiment (Polyb. V, 64, 4) – a reform you will be able to unlock in the campaign.
-
-The equipment of the Therapeia resembles that of the Hetairoi of Alexander the Great, as is attested by several stelae. The so-called Funerary Stela of a Soldier on Horseback (Alexandria, Graeco-Roman Museum Inv. 10228, ca. 300 BC) shows a man in a white chiton, wearing brown boots, a saffron-yellow chlamys with purple borders, composite cuirass, plumed Boiotian helmet, sword on a baldric and Xyston. Some of the stelae of Ptolemaic Hippeis fitted as Xystophoroi show them with blue Linothorakes and belted tunics (Funerary Stela of a Man on Horseback, Alexandria, Graeco-Roman Museum, Inv. 22116, 3rd century BC), as represented in this unit. Finally, Fischer-Bovet (2014, pp. 148-150) has suggested, apparently following one of the speculative theories of Nick Sekunda, that the Therapeia cavalry was equipped with Aspis shields. There is, however, no evidence on this. Neither shielded (Graeco-Macedonian) cavalry nor shielded cavalry with the two-handed Xyston appears in the sources, and indeed Fischer-Bovet says as much herself (2014, p. 131). Therefore, the idea can be safely dismissed.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

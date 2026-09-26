@@ -2,9 +2,13 @@
 
 [← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/thracian_light_lancers_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/thracian_light_lancers.png" alt="Thracian Light Lancers unit card" width="164" align="right"></a>
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/thracian_light_lancers_info.png" alt="Thracian Light Lancers info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/thracian_light_lancers.png" alt="Thracian Light Lancers unit card" width="164" height="224" align="right">
 
 **Class:** light · **Category:** cavalry · **Men per unit:** 30
+
+## Description
+
+In December 2000, an impressive Thracian tomb chamber was found at Alexandrovo in South West Bulgaria. The frescoes surrounding the show depict a king, probably of the Triballi, at hunting. Subsequent analysis showed that some of the horsemen depicted also represent a Thracian military unit: the so called Cavalryman B and C from the Alexandrovo tomb both wear lances, no helmets, no shields and a straight sword as a secondary weapon. Both are clad in a white tunic, B with long sleeves, C with short sleeves. It now seems likely that many young Thracian nobles, especially those from among the poorer parts of the Odrysian and Triballian nobility, went to war as light lancers. Fast and agile, they could deliver a devastating charge, but their lack of protection made them vulnerable against missiles or in prolonged melee.
 
 ## Stats
 
@@ -85,10 +89,10 @@ Any faction holding one of the provinces below can field it.
 
 | Building | Also requires |
 |---|---|
-| Region Information Scroll | Garrison Building or Tier 1 Military Industrial Complex · Thracian area of recruitment · not Paionian area of recruitment · not Kabylean area of recruitment · not Galatian area of recruitment · Any Government \| Tier 2 Colony not built |
-| Indirect Rule | Garrison Building or Tier 1 Military Industrial Complex · Tier 1 Colony |
-| Direct Rule | Garrison Building or Tier 1 Military Industrial Complex · Tier 1 Colony |
-| Homeland | Garrison Building or Tier 1 Military Industrial Complex |
+| [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [Garrison Building](/Tarnholm/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Thracian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#thracian) · not [Paionian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#paionian) · not [Kabylean area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#kabylean) · not [Galatian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#galatian) · Any Government ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) or [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc)) \| [Tier 2 Colony not built](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+| [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) | [Garrison Building](/Tarnholm/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 1 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+| [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | [Garrison Building](/Tarnholm/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 1 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+| [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | [Garrison Building](/Tarnholm/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) |
 
 </details>
 
@@ -99,9 +103,5 @@ Any faction holding one of the provinces below can field it.
 | Zone | Provinces |
 |---|---:|
 | [Thracian](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#thracian) | 28 |
-
-## Description
-
-In December 2000, an impressive Thracian tomb chamber was found at Alexandrovo in South West Bulgaria. The frescoes surrounding the show depict a king, probably of the Triballi, at hunting. Subsequent analysis showed that some of the horsemen depicted also represent a Thracian military unit: the so called Cavalryman B and C from the Alexandrovo tomb both wear lances, no helmets, no shields and a straight sword as a secondary weapon. Both are clad in a white tunic, B with long sleeves, C with short sleeves. It now seems likely that many young Thracian nobles, especially those from among the poorer parts of the Odrysian and Triballian nobility, went to war as light lancers. Fast and agile, they could deliver a devastating charge, but their lack of protection made them vulnerable against missiles or in prolonged melee.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

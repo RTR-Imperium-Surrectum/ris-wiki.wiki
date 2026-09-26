@@ -2,11 +2,15 @@
 
 [← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/spartan_general_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/spartan_general.png" alt="Spartan General's Bodyguard unit card" width="164" align="right"></a>
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/spartan_general_info.png" alt="Spartan General's Bodyguard info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/spartan_general.png" alt="Spartan General's Bodyguard unit card" width="164" height="224" align="right">
 
 **Class:** spearmen · **Category:** infantry · **Men per unit:** 20
 
 **Reforms:** No longer recruitable after [The Kleomenean Reforms](/Tarnholm/ris-wiki/wiki/reforms-sparta_reforms_1) · Becomes a newer unit with [The Kleomenean Reforms](/Tarnholm/ris-wiki/wiki/reforms-sparta_reforms_1)
+
+## Description
+
+In their armament, the Spartan bodyguards (hippeis) were no different than the rest of the Spartiate Hoplites, but for the bronze muscle cuirass which they all wore. The emblem on their shields is the snare in a "Π" shape and the two snakes on their vertical limbs stand for the twin protectors of Sparta, the Dioskouroi Kastor and Polydeukes. The snake in the middle is the symbol of " Athena Chalkioikos ", literally the "Athena living in a bronze house”, the city goddess of Sparta.
 
 ## Stats
 
@@ -82,13 +86,9 @@ A core roster unit for one faction, which can raise it anywhere it holds the rig
 
 | Building | Also requires |
 |---|---|
-| Direct Rule | Tier 3 Military Industrial Complex · not [The Kleomenean Reforms](/Tarnholm/ris-wiki/wiki/reforms-sparta_reforms_1) · Tier 2 Colony |
-| Homeland | Tier 2 Military Industrial Complex · not [The Kleomenean Reforms](/Tarnholm/ris-wiki/wiki/reforms-sparta_reforms_1) |
+| [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | [Tier 3 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · not [The Kleomenean Reforms](/Tarnholm/ris-wiki/wiki/reforms-sparta_reforms_1) · [Tier 2 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+| [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · not [The Kleomenean Reforms](/Tarnholm/ris-wiki/wiki/reforms-sparta_reforms_1) |
 
 </details>
-
-## Description
-
-In their armament, the Spartan bodyguards (hippeis) were no different than the rest of the Spartiate Hoplites, but for the bronze muscle cuirass which they all wore. The emblem on their shields is the snare in a "Π" shape and the two snakes on their vertical limbs stand for the twin protectors of Sparta, the Dioskouroi Kastor and Polydeukes. The snake in the middle is the symbol of " Athena Chalkioikos ", literally the "Athena living in a bronze house”, the city goddess of Sparta.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

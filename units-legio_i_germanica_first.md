@@ -2,9 +2,13 @@
 
 [← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/legio_i_germanica_first_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/legio_i_germanica_first.png" alt="I Germanica 1st unit card" width="164" align="right"></a>
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/legio_i_germanica_first_info.png" alt="I Germanica 1st info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/legio_i_germanica_first.png" alt="I Germanica 1st unit card" width="164" height="224" align="right">
 
 **Class:** heavy · **Category:** infantry
+
+## Description
+
+Legio I Germanica, the German legion, was a Roman legion, possibly levied in 48 BC by Julius Caesar to fight for him in the civil war against Pompey. After the Batavian rebellion (70), the remaining men of the Germanica were added to Galba's seventh legion, which became VII Gemina. The emblem of Legio I is unknown, but it was probably a taurus (Bull), like all the other legions levied by Caesar.
 
 ## Stats
 
@@ -73,9 +77,5 @@
 ## Who can recruit it
 
 _No recruitment route for this unit was found in the building files._
-
-## Description
-
-Legio I Germanica, the German legion, was a Roman legion, possibly levied in 48 BC by Julius Caesar to fight for him in the civil war against Pompey. After the Batavian rebellion (70), the remaining men of the Germanica were added to Galba's seventh legion, which became VII Gemina. The emblem of Legio I is unknown, but it was probably a taurus (Bull), like all the other legions levied by Caesar.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

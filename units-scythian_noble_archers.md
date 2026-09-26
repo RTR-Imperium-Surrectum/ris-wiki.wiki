@@ -2,9 +2,13 @@
 
 [← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/scythian_noble_archers_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/scythian_noble_archers.png" alt="Sarmatian Noble Cavalry unit card" width="164" align="right"></a>
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/scythian_noble_archers_info.png" alt="Sarmatian Noble Cavalry info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/scythian_noble_archers.png" alt="Sarmatian Noble Cavalry unit card" width="164" height="224" align="right">
 
 **Class:** missile · **Category:** cavalry
+
+## Description
+
+Horse-archery is the defining characteristic of warfare on the wide-open steppes of the east. Most nobles and their retinues from these territories are highly practiced in this deadly art from an early age. Scythian nobles are disciplined, following the well-established code of honour of the upper circles of their people.
 
 ## Stats
 
@@ -83,13 +87,9 @@ A core roster unit for 5 factions, each able to raise it anywhere they hold the 
 
 | Building | Also requires |
 |---|---|
-| Direct Rule | Tier 3 Military Industrial Complex · Tier 2 Colony · Requires horses resource, if not available locally you can build Fine Horse Exports to supply it |
-| Homeland | Tier 2 Military Industrial Complex |
+| [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | [Tier 3 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 2 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) · Requires [horses](/Tarnholm/ris-wiki/wiki/goods-horses) resource, if not available locally you can build [Fine Horse Exports](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer) to supply it |
+| [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) |
 
 </details>
-
-## Description
-
-Horse-archery is the defining characteristic of warfare on the wide-open steppes of the east. Most nobles and their retinues from these territories are highly practiced in this deadly art from an early age. Scythian nobles are disciplined, following the well-established code of honour of the upper circles of their people.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

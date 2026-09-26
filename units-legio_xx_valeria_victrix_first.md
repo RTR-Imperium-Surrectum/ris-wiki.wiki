@@ -2,9 +2,13 @@
 
 [← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/legio_xx_valeria_victrix_first_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/legio_xx_valeria_victrix_first.png" alt="XX Valeria Victrix 1st unit card" width="164" align="right"></a>
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/legio_xx_valeria_victrix_first_info.png" alt="XX Valeria Victrix 1st info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/legio_xx_valeria_victrix_first.png" alt="XX Valeria Victrix 1st unit card" width="164" height="224" align="right">
 
 **Class:** heavy · **Category:** infantry
+
+## Description
+
+Legio XX Valeria Victrix was probably raised by Augustus sometime after 31 BC. It served in Hispania, Illyricum, and Germania before participating in the invasion of Britannia in 43, where it remained and was active until at least the beginning of the 4th century. The emblem of the legion was a boar.
 
 ## Stats
 
@@ -73,9 +77,5 @@
 ## Who can recruit it
 
 _No recruitment route for this unit was found in the building files._
-
-## Description
-
-Legio XX Valeria Victrix was probably raised by Augustus sometime after 31 BC. It served in Hispania, Illyricum, and Germania before participating in the invasion of Britannia in 43, where it remained and was active until at least the beginning of the 4th century. The emblem of the legion was a boar.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

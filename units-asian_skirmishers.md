@@ -2,9 +2,13 @@
 
 [← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/asian_skirmishers_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/asian_skirmishers.png" alt="Asian Skirmishers unit card" width="164" align="right"></a>
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/asian_skirmishers_info.png" alt="Asian Skirmishers info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/asian_skirmishers.png" alt="Asian Skirmishers unit card" width="164" height="224" align="right">
 
 **Class:** missile · **Category:** infantry
+
+## Description
+
+The people of Western Asia are diverse, numerous, and fierce, and have a long tradition in warfare. These skirmishers rush forward to pepper an enemy with javelins, and then withdraw in good order before a counterattack can be organised. They are skirmishers and not intended to hold a position in a battle line. Instead, their job is to harass and disrupt enemy units as well as screen the main force of the army. They are also adept - as their abilities would suggest - at staging tactical ambushes.
 
 ## Stats
 
@@ -83,10 +87,10 @@ Any faction holding one of the provinces below can field it.
 
 | Building | Also requires |
 |---|---|
-| Region Information Scroll | Garrison Building or Tier 1 Military Industrial Complex · Asian area of recruitment · not Isaurian area of recruitment · not Persian area of recruitment · not Phrygian area of recruitment · not Greco bactrian area of recruitment · not Greek area of recruitment · not Cilician area of recruitment · not Cappadocian area of recruitment · Any Government \| Tier 2 Colony not built |
-| Indirect Rule | Garrison Building or Tier 1 Military Industrial Complex · Tier 1 Colony |
-| Direct Rule | Garrison Building or Tier 1 Military Industrial Complex · Tier 1 Colony |
-| Homeland | Garrison Building or Tier 1 Military Industrial Complex |
+| [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [Garrison Building](/Tarnholm/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Asian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#asian) · not [Isaurian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#isaurian) · not [Persian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#persian) · not [Phrygian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#phrygian) · not [Greco Bactrian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#greco-bactrian) · not [Greek area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#greek) · not [Cilician area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#cilician) · not [Cappadocian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#cappadocian) · Any Government ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) or [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc)) \| [Tier 2 Colony not built](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+| [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) | [Garrison Building](/Tarnholm/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 1 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+| [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | [Garrison Building](/Tarnholm/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 1 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+| [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | [Garrison Building](/Tarnholm/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) |
 
 </details>
 
@@ -97,9 +101,5 @@ Any faction holding one of the provinces below can field it.
 | Zone | Provinces |
 |---|---:|
 | [Asian](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#asian) | 111 |
-
-## Description
-
-The people of Western Asia are diverse, numerous, and fierce, and have a long tradition in warfare. These skirmishers rush forward to pepper an enemy with javelins, and then withdraw in good order before a counterattack can be organised. They are skirmishers and not intended to hold a position in a battle line. Instead, their job is to harass and disrupt enemy units as well as screen the main force of the army. They are also adept - as their abilities would suggest - at staging tactical ambushes.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

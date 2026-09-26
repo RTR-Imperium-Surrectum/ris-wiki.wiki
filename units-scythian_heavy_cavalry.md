@@ -2,9 +2,13 @@
 
 [← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/scythian_heavy_cavalry_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/scythian_heavy_cavalry.png" alt="Scythian Cataphracts unit card" width="164" align="right"></a>
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/scythian_heavy_cavalry_info.png" alt="Scythian Cataphracts info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/scythian_heavy_cavalry.png" alt="Scythian Cataphracts unit card" width="164" height="224" align="right">
 
 **Class:** heavy · **Category:** cavalry
+
+## Description
+
+Scythia is frequently mistaken as a nation comprised of primitive nomads from the steppes North of the Black Sea, who simply swept 'civilised' nations like the Macedonians before them with hordes of farmers on horseback with composite bows, like the Huns. This is a completely distorted view: Scythia was a rich land, and one that had conquered countless tribes and empires. Even Greek historians, famous for their arrogance, all agreed that these men were the best horsemen the world had ever seen. The lands ruled by the Scythian chiefs were rich in natural resources, and Scythians raided all over the Eastern lands for hundreds of years, helping to topple the mighty Assyrian Empire and even receiving tribute from the Pharoah! Not bad for a bunch of 'primitive nomads'.
 
 ## Stats
 
@@ -79,8 +83,8 @@ Any faction holding one of the provinces below can field it.
 
 | Building | Also requires |
 |---|---|
-| Region Information Scroll | Tier 2 Military Industrial Complex · Scythian area of recruitment · not Dahae area of recruitment · Dependency only \| Tier 1 Colony not built |
-| Region Information Scroll | Tier 2 Military Industrial Complex · Scythian area of recruitment · not Dahae area of recruitment · Any Government \| Tier 2 Colony not built · Requires horses resource, if not available locally you can build Fine Horse Exports to supply it |
+| [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Scythian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#scythian) · not [Dahae area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#dahae) · [Dependency only](/Tarnholm/ris-wiki/wiki/buildings-governmenta) \| [Tier 1 Colony not built](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+| [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Scythian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#scythian) · not [Dahae area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#dahae) · Any Government ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) or [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc)) \| [Tier 2 Colony not built](/Tarnholm/ris-wiki/wiki/buildings-colony) · Requires [horses](/Tarnholm/ris-wiki/wiki/goods-horses) resource, if not available locally you can build [Fine Horse Exports](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer) to supply it |
 
 </details>
 
@@ -91,9 +95,5 @@ Any faction holding one of the provinces below can field it.
 | Zone | Provinces |
 |---|---:|
 | [Scythian](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#scythian) | 68 |
-
-## Description
-
-Scythia is frequently mistaken as a nation comprised of primitive nomads from the steppes North of the Black Sea, who simply swept 'civilised' nations like the Macedonians before them with hordes of farmers on horseback with composite bows, like the Huns. This is a completely distorted view: Scythia was a rich land, and one that had conquered countless tribes and empires. Even Greek historians, famous for their arrogance, all agreed that these men were the best horsemen the world had ever seen. The lands ruled by the Scythian chiefs were rich in natural resources, and Scythians raided all over the Eastern lands for hundreds of years, helping to topple the mighty Assyrian Empire and even receiving tribute from the Pharoah! Not bad for a bunch of 'primitive nomads'.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

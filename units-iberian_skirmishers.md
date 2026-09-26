@@ -2,9 +2,13 @@
 
 [← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/iberian_skirmishers_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/iberian_skirmishers.png" alt="Iberian Skirmishers unit card" width="164" align="right"></a>
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/iberian_skirmishers_info.png" alt="Iberian Skirmishers info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/iberian_skirmishers.png" alt="Iberian Skirmishers unit card" width="164" height="224" align="right">
 
 **Class:** missile · **Category:** infantry · **Men per unit:** 40
+
+## Description
+
+The Iberian Skirmisher is a lightly armed and armored infantry unit. In fact, the only armor he has is his small round shield, made of wood. This allows the skirmishers to outrun a heavier unit that might want to engage them. They fight by throwing javelins at the enemy flanks, acting as more of a nuisance to draw their enemies' attention away from the true killers of the army. But their utility should not be overlooked; indeed, when used at a proper time by a skilled general, they can tip the balance of the battle. A well-crafted ambush, or firing at the back of some previously engaged units can be decisive.
 
 ## Stats
 
@@ -85,11 +89,11 @@ Any faction holding one of the provinces below can field it.
 
 | Building | Also requires |
 |---|---|
-| Region Information Scroll | Tier 2 Military Industrial Complex · Iberian area of recruitment · Any Government \| Tier 2 Colony not built |
-| Indirect Rule | Tier 2 Military Industrial Complex · Tier 1 Colony |
-| Direct Rule | Tier 2 Military Industrial Complex · Tier 1 Colony |
-| Homeland | Tier 2 Military Industrial Complex |
-| Region Information Scroll | Tier 2 Military Industrial Complex · Iberian area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built |
+| [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Iberian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#iberian) · Any Government ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) or [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc)) \| [Tier 2 Colony not built](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+| [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 1 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+| [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 1 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+| [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) |
+| [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Iberian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#iberian) · [Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta) or [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) \| [Tier 1 Colony not built](/Tarnholm/ris-wiki/wiki/buildings-colony) |
 
 </details>
 
@@ -100,9 +104,5 @@ Any faction holding one of the provinces below can field it.
 | Zone | Provinces |
 |---|---:|
 | [Iberian](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#iberian) | 106 |
-
-## Description
-
-The Iberian Skirmisher is a lightly armed and armored infantry unit. In fact, the only armor he has is his small round shield, made of wood. This allows the skirmishers to outrun a heavier unit that might want to engage them. They fight by throwing javelins at the enemy flanks, acting as more of a nuisance to draw their enemies' attention away from the true killers of the army. But their utility should not be overlooked; indeed, when used at a proper time by a skilled general, they can tip the balance of the battle. A well-crafted ambush, or firing at the back of some previously engaged units can be decisive.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

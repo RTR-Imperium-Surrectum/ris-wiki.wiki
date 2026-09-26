@@ -2,11 +2,15 @@
 
 [← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_nubian_cavalry_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_nubian_cavalry.png" alt="Mercenary Nubian Cavalry unit card" width="164" align="right"></a>
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_nubian_cavalry_info.png" alt="Mercenary Nubian Cavalry info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_nubian_cavalry.png" alt="Mercenary Nubian Cavalry unit card" width="164" height="224" align="right">
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 
 **Class:** missile · **Category:** cavalry
+
+## Description
+
+Nubian cavalry are lightly equipped raiders who are perfect for flanking attacks on an enemy line. They are recruited into the service of the Pharaoh from the upper reaches of the Nile. They are superb horsemen, proud and independently minded. Nubians do not wear armour, but then this is only to be expected among people from such a hot, harsh climate, but they carry good war gear otherwise: a shield, a spear for the initial charge, and a sword so that they can fight effectively in close combat.
 
 ## Stats
 
@@ -92,9 +96,5 @@ At least one of those pools sells to **any faction** that has an army in range �
 
 > The **Recruitment cost** in the stats table above is the EDU figure the engine uses for
 > building-recruited units. What you actually pay for this unit is the pool price above.
-
-## Description
-
-Nubian cavalry are lightly equipped raiders who are perfect for flanking attacks on an enemy line. They are recruited into the service of the Pharaoh from the upper reaches of the Nile. They are superb horsemen, proud and independently minded. Nubians do not wear armour, but then this is only to be expected among people from such a hot, harsh climate, but they carry good war gear otherwise: a shield, a spear for the initial charge, and a sword so that they can fight effectively in close combat.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

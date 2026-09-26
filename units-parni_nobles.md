@@ -2,9 +2,13 @@
 
 [← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/parni_nobles_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/parni_nobles.png" alt="Parni Nobles unit card" width="164" align="right"></a>
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/parni_nobles_info.png" alt="Parni Nobles info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/parni_nobles.png" alt="Parni Nobles unit card" width="164" height="224" align="right">
 
 **Class:** missile · **Category:** cavalry
+
+## Description
+
+From the great estates of Parthia come these warriors, combining the wild horsemanship of the steppes with the armour and discipline of the Parthian culture. These are the young nobles who hope to one day rule the many provinces of a future Parthian Empire. As horsemen and archers they are excellent, and they perform equally well in close combat. Their impetuous nature can be troublesome, but they are less expensive to maintain than the Cataphracts or other Parthian armoured horsemen, so they are likely to be the main armoured contingent of a Parthian host.
 
 ## Stats
 
@@ -83,13 +87,9 @@ A core roster unit for one faction, which can raise it anywhere it holds the rig
 
 | Building | Also requires |
 |---|---|
-| Direct Rule | Tier 3 Military Industrial Complex · Tier 2 Colony · Requires horses resource, if not available locally you can build Fine Horse Exports to supply it |
-| Homeland | Tier 2 Military Industrial Complex |
+| [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | [Tier 3 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 2 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) · Requires [horses](/Tarnholm/ris-wiki/wiki/goods-horses) resource, if not available locally you can build [Fine Horse Exports](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer) to supply it |
+| [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) |
 
 </details>
-
-## Description
-
-From the great estates of Parthia come these warriors, combining the wild horsemanship of the steppes with the armour and discipline of the Parthian culture. These are the young nobles who hope to one day rule the many provinces of a future Parthian Empire. As horsemen and archers they are excellent, and they perform equally well in close combat. Their impetuous nature can be troublesome, but they are less expensive to maintain than the Cataphracts or other Parthian armoured horsemen, so they are likely to be the main armoured contingent of a Parthian host.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

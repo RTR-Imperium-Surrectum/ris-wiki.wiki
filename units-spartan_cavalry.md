@@ -2,9 +2,13 @@
 
 [← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/spartan_cavalry_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/spartan_cavalry.png" alt="Spartan Cavalry unit card" width="164" align="right"></a>
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/spartan_cavalry_info.png" alt="Spartan Cavalry info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/spartan_cavalry.png" alt="Spartan Cavalry unit card" width="164" height="224" align="right">
 
 **Class:** light · **Category:** cavalry · **Men per unit:** 30
+
+## Description
+
+Spartan cavalry did exist, but these were not the Spartan elite themselves: while the horses were in possession of the Hippeis class, they had men from the lower classes fight on them. Such emergency cavalry forces could be activated at any time even into the 3rd century, but they never played a big role militarily. Armed with a long spear or lance and protected by a medium sized aspis shield, these men can serve to hunt enemy skirmishers or fleeing forces, but they are no match for the professional and experienced cavalry of the Hellenistic kingdoms.
 
 ## Stats
 
@@ -83,14 +87,10 @@ A core roster unit for one faction, which can raise it anywhere it holds the rig
 
 | Building | Also requires |
 |---|---|
-| Indirect Rule | Garrison Building or Tier 1 Military Industrial Complex · Tier 1 Colony |
-| Direct Rule | Garrison Building or Tier 1 Military Industrial Complex · Tier 1 Colony |
-| Homeland | Garrison Building or Tier 1 Military Industrial Complex |
+| [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) | [Garrison Building](/Tarnholm/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 1 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+| [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | [Garrison Building](/Tarnholm/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 1 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+| [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | [Garrison Building](/Tarnholm/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) |
 
 </details>
-
-## Description
-
-Spartan cavalry did exist, but these were not the Spartan elite themselves: while the horses were in possession of the Hippeis class, they had men from the lower classes fight on them. Such emergency cavalry forces could be activated at any time even into the 3rd century, but they never played a big role militarily. Armed with a long spear or lance and protected by a medium sized aspis shield, these men can serve to hunt enemy skirmishers or fleeing forces, but they are no match for the professional and experienced cavalry of the Hellenistic kingdoms.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

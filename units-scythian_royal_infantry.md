@@ -2,9 +2,13 @@
 
 [← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/scythian_royal_infantry_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/scythian_royal_infantry.png" alt="Scythian Royal Infantry unit card" width="164" align="right"></a>
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/scythian_royal_infantry_info.png" alt="Scythian Royal Infantry info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/scythian_royal_infantry.png" alt="Scythian Royal Infantry unit card" width="164" height="224" align="right">
 
 **Class:** missile · **Category:** infantry
+
+## Description
+
+If the Scythians are the greatest of all men - and who can deny that? - Then the Royal Scythians are the greatest of all Scythians. They are a small tribe, true, but their men are bred for war and leadership. They commission the best weapons and armour from the Greek metal smiths, and their bravery is legendary. While most Royal Scythians fight on horseback, in the manner of our ancestors, the Guards are drilled to fight on foot. These men are trained to confront the horsemen of Sarmatia. On foot, they use their composite bows to deadly effect, and when the enemy cavalry charge, they close ranks and fend them off with long spears. But more than this, these men are born leaders -- their status as members of the Royal tribe inspires confidence in their brother Scythians.
 
 ## Stats
 
@@ -84,9 +88,9 @@ Any faction holding one of the provinces below can field it.
 
 | Building | Also requires |
 |---|---|
-| Direct Rule | Tier 3 Military Industrial Complex · Tier 2 Colony |
-| Homeland | Tier 2 Military Industrial Complex |
-| Region Information Scroll | Tier 2 Military Industrial Complex · Scythian area of recruitment · Dependency only \| Tier 1 Colony not built |
+| [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | [Tier 3 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 2 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+| [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) |
+| [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Scythian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#scythian) · [Dependency only](/Tarnholm/ris-wiki/wiki/buildings-governmenta) \| [Tier 1 Colony not built](/Tarnholm/ris-wiki/wiki/buildings-colony) |
 
 </details>
 
@@ -97,9 +101,5 @@ Any faction holding one of the provinces below can field it.
 | Zone | Provinces |
 |---|---:|
 | [Scythian](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#scythian) | 68 |
-
-## Description
-
-If the Scythians are the greatest of all men - and who can deny that? - Then the Royal Scythians are the greatest of all Scythians. They are a small tribe, true, but their men are bred for war and leadership. They commission the best weapons and armour from the Greek metal smiths, and their bravery is legendary. While most Royal Scythians fight on horseback, in the manner of our ancestors, the Guards are drilled to fight on foot. These men are trained to confront the horsemen of Sarmatia. On foot, they use their composite bows to deadly effect, and when the enemy cavalry charge, they close ranks and fend them off with long spears. But more than this, these men are born leaders -- their status as members of the Royal tribe inspires confidence in their brother Scythians.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

@@ -2,11 +2,15 @@
 
 [← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_scythian_heavy_cavalry_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_scythian_heavy_cavalry.png" alt="Mercenary Scythian Cataphracts unit card" width="164" align="right"></a>
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_scythian_heavy_cavalry_info.png" alt="Mercenary Scythian Cataphracts info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_scythian_heavy_cavalry.png" alt="Mercenary Scythian Cataphracts unit card" width="164" height="224" align="right">
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 
 **Class:** heavy · **Category:** cavalry
+
+## Description
+
+Scythia is frequently mistaken as a nation comprised of primitive nomads from the steppes North of the Black Sea, who simply swept 'civilised' nations like the Macedonians before them with hordes of farmers on horseback with composite bows, like the Huns. This is a completely distorted view: Scythia was a rich land, and one that had conquered countless tribes and empires. Even Greek historians, famous for their arrogance, all agreed that these men were the best horsemen the world had ever seen. The lands ruled by the Scythian chiefs were rich in natural resources, and Scythians raided all over the Eastern lands for hundreds of years, helping to topple the mighty Assyrian Empire and even receiving tribute from the Pharoah! Not bad for a bunch of 'primitive nomads'.
 
 ## Stats
 
@@ -88,9 +92,5 @@ At least one of those pools sells to **any faction** that has an army in range �
 
 > The **Recruitment cost** in the stats table above is the EDU figure the engine uses for
 > building-recruited units. What you actually pay for this unit is the pool price above.
-
-## Description
-
-Scythia is frequently mistaken as a nation comprised of primitive nomads from the steppes North of the Black Sea, who simply swept 'civilised' nations like the Macedonians before them with hordes of farmers on horseback with composite bows, like the Huns. This is a completely distorted view: Scythia was a rich land, and one that had conquered countless tribes and empires. Even Greek historians, famous for their arrogance, all agreed that these men were the best horsemen the world had ever seen. The lands ruled by the Scythian chiefs were rich in natural resources, and Scythians raided all over the Eastern lands for hundreds of years, helping to topple the mighty Assyrian Empire and even receiving tribute from the Pharoah! Not bad for a bunch of 'primitive nomads'.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

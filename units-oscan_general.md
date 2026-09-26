@@ -2,9 +2,15 @@
 
 [← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/oscan_general_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/oscan_general.png" alt="Oscan General's Bodyguard unit card" width="164" align="right"></a>
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/oscan_general_info.png" alt="Oscan General's Bodyguard info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/oscan_general.png" alt="Oscan General's Bodyguard unit card" width="164" height="224" align="right">
 
 **Class:** heavy · **Category:** cavalry · **Men per unit:** 6
+
+## Description
+
+This general has a bodyguard of loyal spear-armed cavalry to accompany him onto the field. Armed with spears, these men are shock cavalry, able to deliver a devastating charge attack; they are then well trained enough to fight effectively in continued hand-to-hand combat.
+
+Like all general's guards, this unit is best committed to the fight at the point of crisis, when the general's inspirational leadership and the combat power of his men can tip the balance.
 
 ## Stats
 
@@ -86,15 +92,9 @@ A core roster unit for 3 factions, each able to raise it anywhere they hold the 
 
 | Building | Also requires |
 |---|---|
-| Direct Rule | Tier 3 Military Industrial Complex · Tier 2 Colony |
-| Homeland | Tier 2 Military Industrial Complex |
+| [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | [Tier 3 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 2 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+| [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) |
 
 </details>
-
-## Description
-
-This general has a bodyguard of loyal spear-armed cavalry to accompany him onto the field. Armed with spears, these men are shock cavalry, able to deliver a devastating charge attack; they are then well trained enough to fight effectively in continued hand-to-hand combat.
-
-Like all general's guards, this unit is best committed to the fight at the point of crisis, when the general's inspirational leadership and the combat power of his men can tip the balance.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

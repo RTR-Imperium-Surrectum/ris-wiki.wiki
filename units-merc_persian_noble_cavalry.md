@@ -2,11 +2,15 @@
 
 [← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_persian_noble_cavalry_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_persian_noble_cavalry.png" alt="Mercenary Persian Noble Cavalry unit card" width="164" align="right"></a>
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_persian_noble_cavalry_info.png" alt="Mercenary Persian Noble Cavalry info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_persian_noble_cavalry.png" alt="Mercenary Persian Noble Cavalry unit card" width="164" height="224" align="right">
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 
 **Class:** missile · **Category:** cavalry
+
+## Description
+
+These men are the descendants of the Great Kings, the rulers of the immense Achaemenid Empire that once spanned from the edges of Greece to the Indus. Long ago cast down by the wandering barbarian butcher Iskander the so-called 'Great', these proud people have waited long years for the chance at revenge and now, allied with their Parthian cousins, their time has come. Persian nobles ride the best steeds, wield the finest weapons and wear the best armour available. They are a powerful and versatile force, both excellent archers and fearsome in close combat. If only their slaves and henchmen did not cost so much to feed!
 
 ## Stats
 
@@ -92,9 +96,5 @@ At least one of those pools sells to **any faction** that has an army in range �
 
 > The **Recruitment cost** in the stats table above is the EDU figure the engine uses for
 > building-recruited units. What you actually pay for this unit is the pool price above.
-
-## Description
-
-These men are the descendants of the Great Kings, the rulers of the immense Achaemenid Empire that once spanned from the edges of Greece to the Indus. Long ago cast down by the wandering barbarian butcher Iskander the so-called 'Great', these proud people have waited long years for the chance at revenge and now, allied with their Parthian cousins, their time has come. Persian nobles ride the best steeds, wield the finest weapons and wear the best armour available. They are a powerful and versatile force, both excellent archers and fearsome in close combat. If only their slaves and henchmen did not cost so much to feed!
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

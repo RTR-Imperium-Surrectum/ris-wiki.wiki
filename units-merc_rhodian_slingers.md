@@ -2,11 +2,15 @@
 
 [← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_rhodian_slingers_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_rhodian_slingers.png" alt="Mercenary Rhodian Slingers unit card" width="164" align="right"></a>
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_rhodian_slingers_info.png" alt="Mercenary Rhodian Slingers info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_rhodian_slingers.png" alt="Mercenary Rhodian Slingers unit card" width="164" height="224" align="right">
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 
 **Class:** missile · **Category:** infantry · **Men per unit:** 40
+
+## Description
+
+These slingers are notorious for their deadly aim and thus both revered and dreaded throughout the Mediterranean world. Equipped with slings made from leather, hemp, or braided flax, they could shoot small lead bullets as far as 400 metres and were able to easily outrange most other missile troops of the time. Xenophon describes their effectiveness during the campaign of the mercenary army known as the "Ten Thousand" through Asia Minor. On their way back to Greece, they were constantly harassed by Persian horse archers and slingers, who remained outside of the range of the Cretan archers. Xenophon had his Rhodian hoplites produce make-shift slings to "sent back an answering volley, and not a man among them missed his mark" (Xen. Anab. 3.4.15). Thanks to their smaller lead bullets the Rhodian slingers could shoot further than the Persians, who were using stones, and forced them to give up the chase.
 
 ## Stats
 
@@ -94,9 +98,5 @@ Some pools additionally restrict it to [Antigonid Kingdom](/Tarnholm/ris-wiki/wi
 
 > The **Recruitment cost** in the stats table above is the EDU figure the engine uses for
 > building-recruited units. What you actually pay for this unit is the pool price above.
-
-## Description
-
-These slingers are notorious for their deadly aim and thus both revered and dreaded throughout the Mediterranean world. Equipped with slings made from leather, hemp, or braided flax, they could shoot small lead bullets as far as 400 metres and were able to easily outrange most other missile troops of the time. Xenophon describes their effectiveness during the campaign of the mercenary army known as the "Ten Thousand" through Asia Minor. On their way back to Greece, they were constantly harassed by Persian horse archers and slingers, who remained outside of the range of the Cretan archers. Xenophon had his Rhodian hoplites produce make-shift slings to "sent back an answering volley, and not a man among them missed his mark" (Xen. Anab. 3.4.15). Thanks to their smaller lead bullets the Rhodian slingers could shoot further than the Persians, who were using stones, and forced them to give up the chase.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

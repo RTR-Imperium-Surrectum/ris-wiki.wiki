@@ -2,9 +2,13 @@
 
 [← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/armoured_sarmatian_general_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/armoured_sarmatian_general.png" alt="Armoured Sarmatian General unit card" width="164" align="right"></a>
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/armoured_sarmatian_general_info.png" alt="Armoured Sarmatian General info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/armoured_sarmatian_general.png" alt="Armoured Sarmatian General unit card" width="164" height="224" align="right">
 
 **Class:** heavy · **Category:** cavalry
+
+## Description
+
+A Sarmatian General (or a minor King of a tribe), would be the leader who would be sworn before Shahanshah or the King of all Kings (leader of the Sarmatian Tribal federation) to lead the troops into battle. His guards would be the best of the best. Clad in the latest gear, wearing the heaviest armor they could afford, sometimes full hellenistic battle armor and even bronze muscle cuirass imported by the Greek colonies of Kimmerios Bosporos (Bosporan kingdom). Their role in battle was simple protect the General first, then obey his orders and follow him into the thick of battle. There really must have been a lot of honour involved in being part of the elite protectors of the King. There must also have been great legends spoken out loud over the campfire to enhance morale and promote bravery among these men. As a few thousand of Sarmatians ended up protecting Roman Britain against the Celts who lived in present day Scotland, it isn't unlikely that some of their tales morphed into Celtic and later Anglo Saxon lore. We know for a fact that they had ceremonies in which there were contests of who could pull a sword from the ground, and even a legend to that effect. The Nobles' songs and dances (if we relate them to their direct Ossetian descendants) were very close to what 'knighthood' was all about in the Middle Ages. Even the clothes of the Noble's wives preserved to this day are similar to the traditional Ossetian ones, the same that Sarmatian and Sakae women wore since before Christ.
 
 ## Stats
 
@@ -79,13 +83,9 @@ A core roster unit for 5 factions, each able to raise it anywhere they hold the 
 
 | Building | Also requires |
 |---|---|
-| Direct Rule | Tier 3 Military Industrial Complex · Tier 2 Colony |
-| Homeland | Tier 2 Military Industrial Complex |
+| [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | [Tier 3 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 2 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+| [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) |
 
 </details>
-
-## Description
-
-A Sarmatian General (or a minor King of a tribe), would be the leader who would be sworn before Shahanshah or the King of all Kings (leader of the Sarmatian Tribal federation) to lead the troops into battle. His guards would be the best of the best. Clad in the latest gear, wearing the heaviest armor they could afford, sometimes full hellenistic battle armor and even bronze muscle cuirass imported by the Greek colonies of Kimmerios Bosporos (Bosporan kingdom). Their role in battle was simple protect the General first, then obey his orders and follow him into the thick of battle. There really must have been a lot of honour involved in being part of the elite protectors of the King. There must also have been great legends spoken out loud over the campfire to enhance morale and promote bravery among these men. As a few thousand of Sarmatians ended up protecting Roman Britain against the Celts who lived in present day Scotland, it isn't unlikely that some of their tales morphed into Celtic and later Anglo Saxon lore. We know for a fact that they had ceremonies in which there were contests of who could pull a sword from the ground, and even a legend to that effect. The Nobles' songs and dances (if we relate them to their direct Ossetian descendants) were very close to what 'knighthood' was all about in the Middle Ages. Even the clothes of the Noble's wives preserved to this day are similar to the traditional Ossetian ones, the same that Sarmatian and Sakae women wore since before Christ.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

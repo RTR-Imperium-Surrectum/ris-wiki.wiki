@@ -2,11 +2,15 @@
 
 [← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/spartan_homoioi_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/spartan_homoioi.png" alt="Spartan Homoioi unit card" width="164" align="right"></a>
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/spartan_homoioi_info.png" alt="Spartan Homoioi info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/spartan_homoioi.png" alt="Spartan Homoioi unit card" width="164" height="224" align="right">
 
 **Class:** spearmen · **Category:** infantry · **Men per unit:** 40
 
 **Reforms:** No longer recruitable after [The Kleomenean Reforms](/Tarnholm/ris-wiki/wiki/reforms-sparta_reforms_1)
+
+## Description
+
+These world-famous Spartan Hoplites are armed with a big round aspis shield, measuring on average 90 cm in diameter, a two-meter-long iron headed spear and the characteristic Spartan sword, which was more reminiscent of a dagger with its very short and straight blade and could thus only be used in melee (by the 4th century, some Spartans also used the more widespread xiphos sword, that was longer than the Spartan model). A pilos helmet made of high-quality bronze covers their heads, while their body is protected by a linothorax with attached pteryges and bronze greaves shield their lower legs from enemy hits. Few Spartans could still afford the classical bronze body armour by the 3rd century, so that it was usually reserved for the bodyguards of the kings. Despite their shrinking number, these men are still some of the finest warriors of the ancient world: war is their way and victory is their reward!
 
 ## Stats
 
@@ -82,13 +86,9 @@ A core roster unit for one faction, which can raise it anywhere it holds the rig
 
 | Building | Also requires |
 |---|---|
-| Direct Rule | Tier 3 Military Industrial Complex · not [The Kleomenean Reforms](/Tarnholm/ris-wiki/wiki/reforms-sparta_reforms_1) · Tier 2 Colony |
-| Homeland | Tier 2 Military Industrial Complex · not [The Kleomenean Reforms](/Tarnholm/ris-wiki/wiki/reforms-sparta_reforms_1) |
+| [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | [Tier 3 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · not [The Kleomenean Reforms](/Tarnholm/ris-wiki/wiki/reforms-sparta_reforms_1) · [Tier 2 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+| [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · not [The Kleomenean Reforms](/Tarnholm/ris-wiki/wiki/reforms-sparta_reforms_1) |
 
 </details>
-
-## Description
-
-These world-famous Spartan Hoplites are armed with a big round aspis shield, measuring on average 90 cm in diameter, a two-meter-long iron headed spear and the characteristic Spartan sword, which was more reminiscent of a dagger with its very short and straight blade and could thus only be used in melee (by the 4th century, some Spartans also used the more widespread xiphos sword, that was longer than the Spartan model). A pilos helmet made of high-quality bronze covers their heads, while their body is protected by a linothorax with attached pteryges and bronze greaves shield their lower legs from enemy hits. Few Spartans could still afford the classical bronze body armour by the 3rd century, so that it was usually reserved for the bodyguards of the kings. Despite their shrinking number, these men are still some of the finest warriors of the ancient world: war is their way and victory is their reward!
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

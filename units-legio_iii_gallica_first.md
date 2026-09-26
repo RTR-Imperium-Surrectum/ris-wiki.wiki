@@ -2,9 +2,13 @@
 
 [← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/legio_iii_gallica_first_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/legio_iii_gallica_first.png" alt="III Gallica 1st unit card" width="164" align="right"></a>
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/legio_iii_gallica_first_info.png" alt="III Gallica 1st info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/legio_iii_gallica_first.png" alt="III Gallica 1st unit card" width="164" height="224" align="right">
 
 **Class:** heavy · **Category:** infantry
+
+## Description
+
+Legio III Gallica was a Roman legion levied by Julius Caesar around 49 BC, for his civil war against the conservative republicans led by Pompey. The cognomen Gallica suggests that recruits were originally from the Gallic Roman provinces. The legion was still active in Egypt in the early 4th century. The legion's symbol was a bull.
 
 ## Stats
 
@@ -73,9 +77,5 @@
 ## Who can recruit it
 
 _No recruitment route for this unit was found in the building files._
-
-## Description
-
-Legio III Gallica was a Roman legion levied by Julius Caesar around 49 BC, for his civil war against the conservative republicans led by Pompey. The cognomen Gallica suggests that recruits were originally from the Gallic Roman provinces. The legion was still active in Egypt in the early 4th century. The legion's symbol was a bull.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

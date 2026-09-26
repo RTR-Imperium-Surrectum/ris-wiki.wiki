@@ -2,11 +2,15 @@
 
 [← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_asian_skirmishers_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_asian_skirmishers.png" alt="Mercenary Asian Skirmishers unit card" width="164" align="right"></a>
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_asian_skirmishers_info.png" alt="Mercenary Asian Skirmishers info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_asian_skirmishers.png" alt="Mercenary Asian Skirmishers unit card" width="164" height="224" align="right">
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 
 **Class:** missile · **Category:** infantry
+
+## Description
+
+The people of Western Asia are diverse, numerous, and fierce, and have a long tradition in warfare. These skirmishers rush forward to pepper an enemy with javelins, and then withdraw in good order before a counterattack can be organised. They are skirmishers and not intended to hold a position in a battle line. Instead, their job is to harass and disrupt enemy units as well as screen the main force of the army. They are also adept - as their abilities would suggest - at staging tactical ambushes.
 
 ## Stats
 
@@ -92,9 +96,5 @@ _…and 136 more._
 
 > The **Recruitment cost** in the stats table above is the EDU figure the engine uses for
 > building-recruited units. What you actually pay for this unit is the pool price above.
-
-## Description
-
-The people of Western Asia are diverse, numerous, and fierce, and have a long tradition in warfare. These skirmishers rush forward to pepper an enemy with javelins, and then withdraw in good order before a counterattack can be organised. They are skirmishers and not intended to hold a position in a battle line. Instead, their job is to harass and disrupt enemy units as well as screen the main force of the army. They are also adept - as their abilities would suggest - at staging tactical ambushes.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

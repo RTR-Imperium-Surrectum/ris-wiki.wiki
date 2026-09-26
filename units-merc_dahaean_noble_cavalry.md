@@ -2,11 +2,15 @@
 
 [← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_dahaean_noble_cavalry_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_dahaean_noble_cavalry.png" alt="Mercenary Dahaean Noble Cavalry unit card" width="164" align="right"></a>
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_dahaean_noble_cavalry_info.png" alt="Mercenary Dahaean Noble Cavalry info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_dahaean_noble_cavalry.png" alt="Mercenary Dahaean Noble Cavalry unit card" width="164" height="224" align="right">
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 
 **Class:** heavy · **Category:** cavalry
+
+## Description
+
+The Dahae are not a subtle people....when they arm themselves for close combat, they layer themselves in scale armour, wield an enormous two-handed kontos lance, and as a back-up keep an iron-bound club to bash in the skulls of their enemies. These are the tribal leaders of the Dahae, men as unpleasant as they are ferocious. They prefer to watch from a distance as their countrymen riddle the enemy with arrows, then, when the moment is right, they charge and break the enemy formation like a ripe melon. While not as heavily armed as the Parthian Cataphracts, they move faster and are more easily able to circle round the enemy and find the weak point for their final charge.
 
 ## Stats
 
@@ -88,9 +92,5 @@ At least one of those pools sells to **any faction** that has an army in range �
 
 > The **Recruitment cost** in the stats table above is the EDU figure the engine uses for
 > building-recruited units. What you actually pay for this unit is the pool price above.
-
-## Description
-
-The Dahae are not a subtle people....when they arm themselves for close combat, they layer themselves in scale armour, wield an enormous two-handed kontos lance, and as a back-up keep an iron-bound club to bash in the skulls of their enemies. These are the tribal leaders of the Dahae, men as unpleasant as they are ferocious. They prefer to watch from a distance as their countrymen riddle the enemy with arrows, then, when the moment is right, they charge and break the enemy formation like a ripe melon. While not as heavily armed as the Parthian Cataphracts, they move faster and are more easily able to circle round the enemy and find the weak point for their final charge.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

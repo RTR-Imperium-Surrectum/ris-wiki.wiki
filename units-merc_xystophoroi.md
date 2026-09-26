@@ -2,11 +2,15 @@
 
 [← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_xystophoroi_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_xystophoroi.png" alt="Mercenary Xystophoroi unit card" width="164" align="right"></a>
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_xystophoroi_info.png" alt="Mercenary Xystophoroi info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_xystophoroi.png" alt="Mercenary Xystophoroi unit card" width="164" height="224" align="right">
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 
 **Class:** heavy · **Category:** cavalry · **Men per unit:** 30
+
+## Description
+
+The Xystophoroi are a heavy cavalry unit named after their iconic weapon, the Xyston: a 3-4m/ 11-14 ft long lance with a bronze butt-spike, used in case it broke during a powerful charge (Sekunda, Macedonian Armies (2012), p. 9). They operate shield-less, using both hands to hold the lance steady while charging the enemy, whereafter they change their fighting style to a one-handed grip in close combat. The Xystophoroi wear heavy armour, either bronze muscle cuirasses or colourful linothorakes; decorated Phrygian, Attic, or Boiotian helmets; and protect their legs with bronze greaves. Their main strength as heavy shock cavalry lies in a devastating charge into enemy cavalry, or the flanks and backs of infantry engaged in melee. Though they can hold their own for a while, the Xystophoroi should not stay in close combat too long. Especially against spear units or under heavy fire by skirmishers, they might face heavy losses due to their lack of shields.
 
 ## Stats
 
@@ -96,9 +100,5 @@ _…and 13 more._
 
 > The **Recruitment cost** in the stats table above is the EDU figure the engine uses for
 > building-recruited units. What you actually pay for this unit is the pool price above.
-
-## Description
-
-The Xystophoroi are a heavy cavalry unit named after their iconic weapon, the Xyston: a 3-4m/ 11-14 ft long lance with a bronze butt-spike, used in case it broke during a powerful charge (Sekunda, Macedonian Armies (2012), p. 9). They operate shield-less, using both hands to hold the lance steady while charging the enemy, whereafter they change their fighting style to a one-handed grip in close combat. The Xystophoroi wear heavy armour, either bronze muscle cuirasses or colourful linothorakes; decorated Phrygian, Attic, or Boiotian helmets; and protect their legs with bronze greaves. Their main strength as heavy shock cavalry lies in a devastating charge into enemy cavalry, or the flanks and backs of infantry engaged in melee. Though they can hold their own for a while, the Xystophoroi should not stay in close combat too long. Especially against spear units or under heavy fire by skirmishers, they might face heavy losses due to their lack of shields.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

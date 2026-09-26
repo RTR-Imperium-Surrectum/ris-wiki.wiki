@@ -2,11 +2,15 @@
 
 [← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/libyan_phalangites_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/libyan_phalangites.png" alt="Libyan Phalangites unit card" width="164" align="right"></a>
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/libyan_phalangites_info.png" alt="Libyan Phalangites info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/libyan_phalangites.png" alt="Libyan Phalangites unit card" width="164" height="224" align="right">
 
 **Class:** spearmen · **Category:** infantry · **Men per unit:** 60
 
 **Reforms:** Unlocked by [Military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms), [Kyrenean Reforms](/Tarnholm/ris-wiki/wiki/reforms-cyrene_reforms_1)
+
+## Description
+
+It is well known that Ptolemy IV recruited Egyptians into his phalanx to increase his manpower at the outbreak of the Fourth Syrian War. Less known is the Libyan contingent at the Battle of Raphia, which we only know about from Polybios (V, 65, 8): "They also armed in the Macedonian fashion three thousand Libyans under the command of Ammonios of Barke." Where these Libyans where from remains anyone's guess. Barke (today's Marj or el Merdj) was a Kyrenean sub colony on the Mediterranean seaboard of Libya, but Ammonios' men must not have necessarily come from that region. Polybios seems to imply that they had to be trained to fight in the Macedonian style, and it thus seems more likely to think of a non-Greek origin, most likely from the Marmaridae, who lived between the western border of Egypt and Cyrenaica. In any case the Libyans formed part of the Ptolemaic phalanx which defeated their Seleucid opponents in the centre of the Battle of Raphia in 217 BC and must thus be seen as a valuable addition.
 
 ## Stats
 
@@ -84,14 +88,14 @@ A further 9 factions can raise it in the provinces below.
 
 | Building | Also requires |
 |---|---|
-| Region Information Scroll | Tier 2 Military Industrial Complex · [Military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms) · Libyan area of recruitment · not Numidian area of recruitment · Any Government \| Tier 2 Colony not built |
-| Indirect Rule | Tier 2 Military Industrial Complex · [Kyrenean Reforms](/Tarnholm/ris-wiki/wiki/reforms-cyrene_reforms_1) · Tier 1 Colony |
-| Indirect Rule | Tier 2 Military Industrial Complex · [Kyrenean Reforms](/Tarnholm/ris-wiki/wiki/reforms-cyrene_reforms_1) · Libyan area of recruitment · Tier 1 Colony |
-| Direct Rule | Tier 2 Military Industrial Complex · [Kyrenean Reforms](/Tarnholm/ris-wiki/wiki/reforms-cyrene_reforms_1) · Tier 1 Colony |
-| Direct Rule | Tier 2 Military Industrial Complex · [Kyrenean Reforms](/Tarnholm/ris-wiki/wiki/reforms-cyrene_reforms_1) · Libyan area of recruitment · Tier 1 Colony |
-| Homeland | Tier 2 Military Industrial Complex · [Kyrenean Reforms](/Tarnholm/ris-wiki/wiki/reforms-cyrene_reforms_1) |
-| Homeland | Tier 2 Military Industrial Complex · [Kyrenean Reforms](/Tarnholm/ris-wiki/wiki/reforms-cyrene_reforms_1) · Libyan area of recruitment |
-| Region Information Scroll | Tier 2 Military Industrial Complex · [Military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms) · Libyan area of recruitment · not Numidian area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built |
+| [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms) · [Libyan area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#libyan) · not [Numidian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#numidian) · Any Government ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) or [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc)) \| [Tier 2 Colony not built](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+| [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Kyrenean Reforms](/Tarnholm/ris-wiki/wiki/reforms-cyrene_reforms_1) · [Tier 1 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+| [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Kyrenean Reforms](/Tarnholm/ris-wiki/wiki/reforms-cyrene_reforms_1) · [Libyan area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#libyan) · [Tier 1 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+| [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Kyrenean Reforms](/Tarnholm/ris-wiki/wiki/reforms-cyrene_reforms_1) · [Tier 1 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+| [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Kyrenean Reforms](/Tarnholm/ris-wiki/wiki/reforms-cyrene_reforms_1) · [Libyan area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#libyan) · [Tier 1 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+| [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Kyrenean Reforms](/Tarnholm/ris-wiki/wiki/reforms-cyrene_reforms_1) |
+| [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Kyrenean Reforms](/Tarnholm/ris-wiki/wiki/reforms-cyrene_reforms_1) · [Libyan area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#libyan) |
+| [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms) · [Libyan area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#libyan) · not [Numidian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#numidian) · [Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta) or [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) \| [Tier 1 Colony not built](/Tarnholm/ris-wiki/wiki/buildings-colony) |
 
 </details>
 
@@ -102,9 +106,5 @@ A further 9 factions can raise it in the provinces below.
 | Zone | Provinces |
 |---|---:|
 | [Libyan](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#libyan) | 48 |
-
-## Description
-
-It is well known that Ptolemy IV recruited Egyptians into his phalanx to increase his manpower at the outbreak of the Fourth Syrian War. Less known is the Libyan contingent at the Battle of Raphia, which we only know about from Polybios (V, 65, 8): "They also armed in the Macedonian fashion three thousand Libyans under the command of Ammonios of Barke." Where these Libyans where from remains anyone's guess. Barke (today's Marj or el Merdj) was a Kyrenean sub colony on the Mediterranean seaboard of Libya, but Ammonios' men must not have necessarily come from that region. Polybios seems to imply that they had to be trained to fight in the Macedonian style, and it thus seems more likely to think of a non-Greek origin, most likely from the Marmaridae, who lived between the western border of Egypt and Cyrenaica. In any case the Libyans formed part of the Ptolemaic phalanx which defeated their Seleucid opponents in the centre of the Battle of Raphia in 217 BC and must thus be seen as a valuable addition.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

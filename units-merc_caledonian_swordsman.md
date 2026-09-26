@@ -2,11 +2,15 @@
 
 [← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_caledonian_swordsman_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_caledonian_swordsman.png" alt="Mercenary Caledonian Swordsmen unit card" width="164" align="right"></a>
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_caledonian_swordsman_info.png" alt="Mercenary Caledonian Swordsmen info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_caledonian_swordsman.png" alt="Mercenary Caledonian Swordsmen unit card" width="164" height="224" align="right">
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 
 **Class:** light · **Category:** infantry
+
+## Description
+
+In the temperate hills and cold mountains of the north of Britannia, the woods have eyes, and they are treacherous. Armed with a small round shield, some javelins, and a short sword, these Caledonian swordsmen are vicious ambushers of any who dare tread in their homeland uninvited. Painted and tattooed as is customary for many of the inhabitants of Britannia, they display their finely
 
 ## Stats
 
@@ -92,9 +96,5 @@ At least one of those pools sells to **any faction** that has an army in range �
 
 > The **Recruitment cost** in the stats table above is the EDU figure the engine uses for
 > building-recruited units. What you actually pay for this unit is the pool price above.
-
-## Description
-
-In the temperate hills and cold mountains of the north of Britannia, the woods have eyes, and they are treacherous. Armed with a small round shield, some javelins, and a short sword, these Caledonian swordsmen are vicious ambushers of any who dare tread in their homeland uninvited. Painted and tattooed as is customary for many of the inhabitants of Britannia, they display their finely
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

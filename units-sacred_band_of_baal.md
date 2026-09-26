@@ -2,9 +2,13 @@
 
 [← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/sacred_band_of_baal_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/sacred_band_of_baal.png" alt="Sacred Band of Baal unit card" width="164" align="right"></a>
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/sacred_band_of_baal_info.png" alt="Sacred Band of Baal info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/sacred_band_of_baal.png" alt="Sacred Band of Baal unit card" width="164" height="224" align="right">
 
 **Class:** spearmen · **Category:** infantry · **Men per unit:** 40
+
+## Description
+
+The Sacred Band was the military elite of Carthage. Lavishly equipped, this formation was comprised of Carthaginian citizens of high rank. As Carthaginians were exempt from military service, the Sacred Band were those who had volunteered for a military life. They fought as a well-drilled phalanx of hoplites, in muscled iron cuirasses with pteruges, plumed Montefortino helmets, greaves and round shields. The large boss-less "Argive" shields are about a metre in diameter, at the high end of the size range for "Argive" shields. They have no blazon, but are simply painted a plain white.
 
 ## Stats
 
@@ -80,13 +84,9 @@ A core roster unit for 2 factions, each able to raise it anywhere they hold the 
 
 | Building | Also requires |
 |---|---|
-| Direct Rule | Tier 3 Military Industrial Complex · Tier 2 Colony |
-| Homeland | Tier 2 Military Industrial Complex |
+| [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | [Tier 3 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 2 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+| [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) |
 
 </details>
-
-## Description
-
-The Sacred Band was the military elite of Carthage. Lavishly equipped, this formation was comprised of Carthaginian citizens of high rank. As Carthaginians were exempt from military service, the Sacred Band were those who had volunteered for a military life. They fought as a well-drilled phalanx of hoplites, in muscled iron cuirasses with pteruges, plumed Montefortino helmets, greaves and round shields. The large boss-less "Argive" shields are about a metre in diameter, at the high end of the size range for "Argive" shields. They have no blazon, but are simply painted a plain white.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

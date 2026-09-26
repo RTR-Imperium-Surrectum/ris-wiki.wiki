@@ -2,11 +2,19 @@
 
 [← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/argyraspides_reformed_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/argyraspides_reformed.png" alt="Seleucid Argyraspides (Reform Swordsmen) unit card" width="164" align="right"></a>
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/argyraspides_reformed_info.png" alt="Seleucid Argyraspides (Reform Swordsmen) info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/argyraspides_reformed.png" alt="Seleucid Argyraspides (Reform Swordsmen) unit card" width="164" height="224" align="right">
 
 **Class:** heavy · **Category:** infantry · **Men per unit:** 40
 
 **Reforms:** Unlocked by [The Daphne Reforms](/Tarnholm/ris-wiki/wiki/reforms-seleucid_reforms_3)
+
+## Description
+
+"When this same king (Antiochos IV Epiphanes) heard of the games in Macedonia held by the Roman proconsul Aemilius Paulus (after victory in the Third Roman-Macedonian War), wishing to outdo Paulus by the splendour of his liberality, he sent envoys to the several cities announcing games to be held by him at Daphne; and it became the rage in Greece to attend them. The public ceremonies began with a procession composed as follows: first came some men armed in the Roman fashion, with their coats made of chain armour, five thousand in the prime of life. Next came five thousand Mysians, who were followed by three thousand Cilicians armed like light infantry, and wearing gold crowns. Next to them came three thousand Thracians and five thousand Gauls." (Polybios, Histories, Book XXX, 25, 1-4)
+
+Polybios' report on the Parade of Daphne, a suburb of Antiocheia on the Orontes, in the year 166 BC is full of interesting details. We have here only focused on the beginning of the parade, where the Achaian historian speaks about 5,000 men "armed in the Roman fashion", i.e. bearing the equipment of Roman infantry. Since he later only mentions 5,000 men of the Argyraspides ("Silver Shields"), too, the eminent Seleucid historian Bezalel Bar-Kochva concluded (Seleucid Army 1976, 60/61) that half of the Argyraspides, who normally numbered 10,000 men, had been re-equipped in the way of 'legionaries'. Hence these soldiers were an absolute elite, the bravest and fittest among the foot soldiers of the empire, easily adapting to a new way of fighting.
+
+Heavily armoured, experienced and yet young and vigorous, these Argyraspides are among the best warriors of the oikumene.
 
 ## Stats
 
@@ -85,17 +93,9 @@ A core roster unit for 3 factions, each able to raise it anywhere they hold the 
 
 | Building | Also requires |
 |---|---|
-| Direct Rule | Tier 3 Military Industrial Complex · [The Daphne Reforms](/Tarnholm/ris-wiki/wiki/reforms-seleucid_reforms_3) · Tier 2 Colony |
-| Homeland | Tier 2 Military Industrial Complex · [The Daphne Reforms](/Tarnholm/ris-wiki/wiki/reforms-seleucid_reforms_3) |
+| [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | [Tier 3 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [The Daphne Reforms](/Tarnholm/ris-wiki/wiki/reforms-seleucid_reforms_3) · [Tier 2 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+| [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [The Daphne Reforms](/Tarnholm/ris-wiki/wiki/reforms-seleucid_reforms_3) |
 
 </details>
-
-## Description
-
-"When this same king (Antiochos IV Epiphanes) heard of the games in Macedonia held by the Roman proconsul Aemilius Paulus (after victory in the Third Roman-Macedonian War), wishing to outdo Paulus by the splendour of his liberality, he sent envoys to the several cities announcing games to be held by him at Daphne; and it became the rage in Greece to attend them. The public ceremonies began with a procession composed as follows: first came some men armed in the Roman fashion, with their coats made of chain armour, five thousand in the prime of life. Next came five thousand Mysians, who were followed by three thousand Cilicians armed like light infantry, and wearing gold crowns. Next to them came three thousand Thracians and five thousand Gauls." (Polybios, Histories, Book XXX, 25, 1-4)
-
-Polybios' report on the Parade of Daphne, a suburb of Antiocheia on the Orontes, in the year 166 BC is full of interesting details. We have here only focused on the beginning of the parade, where the Achaian historian speaks about 5,000 men "armed in the Roman fashion", i.e. bearing the equipment of Roman infantry. Since he later only mentions 5,000 men of the Argyraspides ("Silver Shields"), too, the eminent Seleucid historian Bezalel Bar-Kochva concluded (Seleucid Army 1976, 60/61) that half of the Argyraspides, who normally numbered 10,000 men, had been re-equipped in the way of 'legionaries'. Hence these soldiers were an absolute elite, the bravest and fittest among the foot soldiers of the empire, easily adapting to a new way of fighting.
-
-Heavily armoured, experienced and yet young and vigorous, these Argyraspides are among the best warriors of the oikumene.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

@@ -2,9 +2,13 @@
 
 [← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/helvetian_infantry_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/helvetian_infantry.png" alt="Allobrogian Infantry unit card" width="164" align="right"></a>
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/helvetian_infantry_info.png" alt="Allobrogian Infantry info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/helvetian_infantry.png" alt="Allobrogian Infantry unit card" width="164" height="224" align="right">
 
 **Class:** spearmen · **Category:** infantry
+
+## Description
+
+In 107 BC, influenced by reports of gold and plunder available in southern Gaul and in Rome, the Helvetii had crossed the Jura Mountains and defeated a Roman army under L. Cassius Longinus near Agendicum. Five years later they joined the Cimbri and their allies in an attempted invasion of Italy but were repulsed by Marius. In 58 BC, under the pressure of mounting Germanic invasions, all the Helvetii, numbering almost 370,000, began a mass migration to what is now southern France. Caesar received ambassadors from the Helvetii who informed him that they simply intended to march through his territory en route to central Gaul. Recollecting the earlier embarrassing death and defeat of Lucius Cassius by the Helvetii, and doubting that they would actually march through the territory without harm to the area, Caesar began preparing for war.
 
 ## Stats
 
@@ -80,10 +84,10 @@ Any faction holding one of the provinces below can field it.
 
 | Building | Also requires |
 |---|---|
-| Region Information Scroll | Tier 3 Military Industrial Complex · Allobrogian area of recruitment · Any Government \| Tier 2 Colony not built |
-| Direct Rule | Tier 3 Military Industrial Complex · Tier 2 Colony |
-| Homeland | Tier 2 Military Industrial Complex |
-| Region Information Scroll | Tier 2 Military Industrial Complex · Allobrogian area of recruitment · Dependency only \| Tier 1 Colony not built |
+| [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [Tier 3 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Allobrogian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#allobrogian) · Any Government ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) or [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc)) \| [Tier 2 Colony not built](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+| [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | [Tier 3 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 2 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+| [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) |
+| [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Allobrogian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#allobrogian) · [Dependency only](/Tarnholm/ris-wiki/wiki/buildings-governmenta) \| [Tier 1 Colony not built](/Tarnholm/ris-wiki/wiki/buildings-colony) |
 
 </details>
 
@@ -94,9 +98,5 @@ Any faction holding one of the provinces below can field it.
 | Zone | Provinces |
 |---|---:|
 | [Allobrogian](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#allobrogian) | 2 |
-
-## Description
-
-In 107 BC, influenced by reports of gold and plunder available in southern Gaul and in Rome, the Helvetii had crossed the Jura Mountains and defeated a Roman army under L. Cassius Longinus near Agendicum. Five years later they joined the Cimbri and their allies in an attempted invasion of Italy but were repulsed by Marius. In 58 BC, under the pressure of mounting Germanic invasions, all the Helvetii, numbering almost 370,000, began a mass migration to what is now southern France. Caesar received ambassadors from the Helvetii who informed him that they simply intended to march through his territory en route to central Gaul. Recollecting the earlier embarrassing death and defeat of Lucius Cassius by the Helvetii, and doubting that they would actually march through the territory without harm to the area, Caesar began preparing for war.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

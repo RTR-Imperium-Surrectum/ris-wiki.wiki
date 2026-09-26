@@ -2,9 +2,13 @@
 
 [← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/legio_ix_hispana_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/legio_ix_hispana.png" alt="IX Hispaniensis unit card" width="164" align="right"></a>
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/legio_ix_hispana_info.png" alt="IX Hispaniensis info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/legio_ix_hispana.png" alt="IX Hispaniensis unit card" width="164" height="224" align="right">
 
 **Class:** heavy · **Category:** infantry
+
+## Description
+
+Legio IX Hispaniensis was probably levied by Julius Caesar before 58 BC, for his Gallic wars. The legion disappeared during the reign of Marcus Aurelius in the 2nd century, probably destroyed. The legion's symbol is unknown, likely a bull, as other legions created by Caesar.
 
 ## Stats
 
@@ -73,9 +77,5 @@
 ## Who can recruit it
 
 _No recruitment route for this unit was found in the building files._
-
-## Description
-
-Legio IX Hispaniensis was probably levied by Julius Caesar before 58 BC, for his Gallic wars. The legion disappeared during the reign of Marcus Aurelius in the 2nd century, probably destroyed. The legion's symbol is unknown, likely a bull, as other legions created by Caesar.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

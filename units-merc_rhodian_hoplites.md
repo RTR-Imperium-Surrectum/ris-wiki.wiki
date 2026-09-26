@@ -2,11 +2,15 @@
 
 [← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_rhodian_hoplites_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_rhodian_hoplites.png" alt="Mercenary Rhodian Hoplites unit card" width="164" align="right"></a>
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_rhodian_hoplites_info.png" alt="Mercenary Rhodian Hoplites info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_rhodian_hoplites.png" alt="Mercenary Rhodian Hoplites unit card" width="164" height="224" align="right">
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 
 **Class:** spearmen · **Category:** infantry · **Men per unit:** 40
+
+## Description
+
+After the death of Kyros the Younger in 401 BC, the mercenary army he had employed, known as the "Ten Thousand”, found itself stranded in Asia Minor, surrounded by hostile forces and with their Cretan archers outranged by the Persian slingers. Xenophon, the newly elected commander of the Ten Thousand, remembered the Rhodian hoplites in his ranks and their expertise with the sling. He employed 200 of them to produce make-shift slings and lead bullets, which could be shot twice as far as the stones used by the Persians (Xen. Anab. 3.3.16-17). The following days, the Persian slingers and archers now found themselves outranged by the Rhodians and stopped harassing the Ten Thousand from afar (Xen. Anab. 3.4.16).
 
 ## Stats
 
@@ -89,9 +93,5 @@ At least one of those pools sells to **any faction** that has an army in range �
 
 > The **Recruitment cost** in the stats table above is the EDU figure the engine uses for
 > building-recruited units. What you actually pay for this unit is the pool price above.
-
-## Description
-
-After the death of Kyros the Younger in 401 BC, the mercenary army he had employed, known as the "Ten Thousand”, found itself stranded in Asia Minor, surrounded by hostile forces and with their Cretan archers outranged by the Persian slingers. Xenophon, the newly elected commander of the Ten Thousand, remembered the Rhodian hoplites in his ranks and their expertise with the sling. He employed 200 of them to produce make-shift slings and lead bullets, which could be shot twice as far as the stones used by the Persians (Xen. Anab. 3.3.16-17). The following days, the Persian slingers and archers now found themselves outranged by the Rhodians and stopped harassing the Ten Thousand from afar (Xen. Anab. 3.4.16).
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

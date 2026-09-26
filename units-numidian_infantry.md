@@ -2,11 +2,15 @@
 
 [← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/numidian_infantry_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/numidian_infantry.png" alt="Numidian Infantry unit card" width="164" align="right"></a>
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/numidian_infantry_info.png" alt="Numidian Infantry info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/numidian_infantry.png" alt="Numidian Infantry unit card" width="164" height="224" align="right">
 
 **Class:** light · **Category:** infantry
 
 **Reforms:** Unlocked by [Numidian Military Reforms](/Tarnholm/ris-wiki/wiki/reforms-massylii_reforms)
+
+## Description
+
+This Numidian Infantry is equipped with an oval thureos shield with spine and winged metal boss, two javelins, sword and helmet, which was of the typical Punic design with a thick rim.
 
 ## Stats
 
@@ -83,14 +87,10 @@ A core roster unit for 7 factions, each able to raise it anywhere they hold the 
 
 | Building | Also requires |
 |---|---|
-| Indirect Rule | Tier 2 Military Industrial Complex · [Numidian Military Reforms](/Tarnholm/ris-wiki/wiki/reforms-massylii_reforms) · Tier 1 Colony |
-| Direct Rule | Tier 2 Military Industrial Complex · [Numidian Military Reforms](/Tarnholm/ris-wiki/wiki/reforms-massylii_reforms) · Tier 1 Colony |
-| Homeland | Tier 2 Military Industrial Complex · [Numidian Military Reforms](/Tarnholm/ris-wiki/wiki/reforms-massylii_reforms) |
+| [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Numidian Military Reforms](/Tarnholm/ris-wiki/wiki/reforms-massylii_reforms) · [Tier 1 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+| [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Numidian Military Reforms](/Tarnholm/ris-wiki/wiki/reforms-massylii_reforms) · [Tier 1 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+| [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Numidian Military Reforms](/Tarnholm/ris-wiki/wiki/reforms-massylii_reforms) |
 
 </details>
-
-## Description
-
-This Numidian Infantry is equipped with an oval thureos shield with spine and winged metal boss, two javelins, sword and helmet, which was of the typical Punic design with a thick rim.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

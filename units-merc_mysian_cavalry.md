@@ -2,11 +2,15 @@
 
 [← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_mysian_cavalry_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_mysian_cavalry.png" alt="Mercenary Mysian Cavalry unit card" width="164" align="right"></a>
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_mysian_cavalry_info.png" alt="Mercenary Mysian Cavalry info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_mysian_cavalry.png" alt="Mercenary Mysian Cavalry unit card" width="164" height="224" align="right">
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 
 **Class:** heavy · **Category:** cavalry · **Men per unit:** 30
+
+## Description
+
+The ancient city of Pergamon lay in the South West of a landscape called Mysia, after the Thracian tribe that settled here at the end of the 2nd millennium BC. Bounded by the Hellespont in the North, the Rhyndakos river and the Asiatic Olympos in the East and the Aisepos river in the West (Strab. XII, 4, 4-5, C564), Mysia was a central thoroughfare for traders, messengers, migrants or armies between Europe and Asia. It was inhabited by the Thraco-Phyrgian Mysians, who mainly dwelled in the interior and on the mountains, and by Ionian and Aeolian Greeks who founded cities on the coast (such as Kyzikos) or in its immediate hinterland (such as Pergamon, if it was, indeed, founded by Greeks).
 
 ## Stats
 
@@ -94,9 +98,5 @@ Some pools additionally restrict it to [Kydonia](/Tarnholm/ris-wiki/wiki/faction
 
 > The **Recruitment cost** in the stats table above is the EDU figure the engine uses for
 > building-recruited units. What you actually pay for this unit is the pool price above.
-
-## Description
-
-The ancient city of Pergamon lay in the South West of a landscape called Mysia, after the Thracian tribe that settled here at the end of the 2nd millennium BC. Bounded by the Hellespont in the North, the Rhyndakos river and the Asiatic Olympos in the East and the Aisepos river in the West (Strab. XII, 4, 4-5, C564), Mysia was a central thoroughfare for traders, messengers, migrants or armies between Europe and Asia. It was inhabited by the Thraco-Phyrgian Mysians, who mainly dwelled in the interior and on the mountains, and by Ionian and Aeolian Greeks who founded cities on the coast (such as Kyzikos) or in its immediate hinterland (such as Pergamon, if it was, indeed, founded by Greeks).
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

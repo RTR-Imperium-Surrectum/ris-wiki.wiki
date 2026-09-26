@@ -2,11 +2,15 @@
 
 [← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_median_spearmen_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_median_spearmen.png" alt="Mercenary Median Spearmen unit card" width="164" align="right"></a>
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_median_spearmen_info.png" alt="Mercenary Median Spearmen info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_median_spearmen.png" alt="Mercenary Median Spearmen unit card" width="164" height="224" align="right">
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 
 **Class:** spearmen · **Category:** infantry
+
+## Description
+
+The lands of the East have seen many Empires come and go, and now the air is more tumultuous than ever with the coming of the Macedonian successor factions. These men's homes have over the years been ruled by Assyrians, Babylonians, Persians, Alexander the Great, and now the splinter kingdoms of the latest conqueror's Empire have control of these men as part of their fighting forces. Initially developed for chasing down unorganised tribal armies on the plains of Asia, they still do that job extremely effectively, although it is hard to find tribes in Mesopotamia any more since the Macedonians arrived. They also appear frequently in the armies of the Parthians, Pontics and Armenians.
 
 ## Stats
 
@@ -87,9 +91,5 @@ At least one of those pools sells to **any faction** that has an army in range �
 
 > The **Recruitment cost** in the stats table above is the EDU figure the engine uses for
 > building-recruited units. What you actually pay for this unit is the pool price above.
-
-## Description
-
-The lands of the East have seen many Empires come and go, and now the air is more tumultuous than ever with the coming of the Macedonian successor factions. These men's homes have over the years been ruled by Assyrians, Babylonians, Persians, Alexander the Great, and now the splinter kingdoms of the latest conqueror's Empire have control of these men as part of their fighting forces. Initially developed for chasing down unorganised tribal armies on the plains of Asia, they still do that job extremely effectively, although it is hard to find tribes in Mesopotamia any more since the Macedonians arrived. They also appear frequently in the armies of the Parthians, Pontics and Armenians.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

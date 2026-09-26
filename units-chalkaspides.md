@@ -2,9 +2,13 @@
 
 [← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/chalkaspides_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/chalkaspides.png" alt="Chalkaspides unit card" width="164" align="right"></a>
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/chalkaspides_info.png" alt="Chalkaspides info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/chalkaspides.png" alt="Chalkaspides unit card" width="164" height="224" align="right">
 
 **Class:** spearmen · **Category:** infantry · **Men per unit:** 60
+
+## Description
+
+The Chalkaspides (literally "Bronze Shields" or "Brass Shields") were the main regiment of Macedonian phalangites in the Antigonid army. Recruited from among the peasants of Macedon proper (the regions around Pella) they were the backbone and most famous unit of the Antigonid army, featuring in all major battles and remaining virtually undefeated for over a century. Usually, the peasants would receive about a year of military training before then being levied every time they were needed, as is attested e.g. by Polybios (Polyb. V, 97, 3-4). They existed before the Leukaspides ("White Shields") and normally numbered about 5000 men. As the heirs of the phalanx of Alexander the Great, they were the most reliable non-guard regiment of the Antigonid army, being made up of more able and experienced men than the later Leukaspides or any local or momentarily formed unit.
 
 ## Stats
 
@@ -80,14 +84,10 @@ A core roster unit for one faction, which can raise it anywhere it holds the rig
 
 | Building | Also requires |
 |---|---|
-| Indirect Rule | Tier 2 Military Industrial Complex · Tier 1 Colony |
-| Direct Rule | Tier 2 Military Industrial Complex · Tier 1 Colony |
-| Homeland | Tier 2 Military Industrial Complex |
+| [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 1 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+| [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 1 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+| [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) |
 
 </details>
-
-## Description
-
-The Chalkaspides (literally "Bronze Shields" or "Brass Shields") were the main regiment of Macedonian phalangites in the Antigonid army. Recruited from among the peasants of Macedon proper (the regions around Pella) they were the backbone and most famous unit of the Antigonid army, featuring in all major battles and remaining virtually undefeated for over a century. Usually, the peasants would receive about a year of military training before then being levied every time they were needed, as is attested e.g. by Polybios (Polyb. V, 97, 3-4). They existed before the Leukaspides ("White Shields") and normally numbered about 5000 men. As the heirs of the phalanx of Alexander the Great, they were the most reliable non-guard regiment of the Antigonid army, being made up of more able and experienced men than the later Leukaspides or any local or momentarily formed unit.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

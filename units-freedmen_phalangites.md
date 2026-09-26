@@ -2,11 +2,15 @@
 
 [← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/freedmen_phalangites_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/freedmen_phalangites.png" alt="Freedmen Phalangites unit card" width="164" align="right"></a>
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/freedmen_phalangites_info.png" alt="Freedmen Phalangites info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/freedmen_phalangites.png" alt="Freedmen Phalangites unit card" width="164" height="224" align="right">
 
 **Class:** spearmen · **Category:** infantry · **Men per unit:** 60
 
 **Reforms:** Unlocked by [Pontic Hellenistic Reforms](/Tarnholm/ris-wiki/wiki/reforms-pontus_reforms_2)
+
+## Description
+
+Very much like other kings and generals who faced Rome, Mithridates VI of Pontos suffered from a shortage of manpower compared with the seemingly endless resources of his enemy. Hence, during his first war against Rome, in 86 BC, he resorted to a well-known strategy: to free slaves and recruit them as additional men, promising them permanent freedom and possibly land if they contributed to a victory. They made up for their lack of experience with their fervour, as Plutarch claims in his account of the Battle of Chaironeia in 86 BC: "Thereupon the infantry forces engaged, the Barbarians (Pontic troops) holding their pikes before them at full length, and endeavouring, by locking their shields together, to keep their line of battle intact; while the Romans threw down their javelins, drew their swords, and sought to dash the pikes aside, that they might get at their enemies as soon as possible, in the fury that possessed them. For they saw drawn up in front of the enemy fifteen thousand slaves, whom the king's generals had set free by proclamation in the cities and enrolled among the phalanx. And a certain Roman centurion is reported to have said that it was only at the Saturnalia, so far as he knew, that slaves participated in the general license. These men, however, owing to the depth and density of their array, and the unnatural courage with which they held their ground, were only slowly repulsed by the Roman legionaries; but at last the fiery bolts and the javelins which the Romans in the rear ranks plied unsparingly, threw them into confusion and drove them back." Plutarch, Life of Sulla, 18, 4-6
 
 ## Stats
 
@@ -82,14 +86,10 @@ A core roster unit for one faction, which can raise it anywhere it holds the rig
 
 | Building | Also requires |
 |---|---|
-| Indirect Rule | Garrison Building or Tier 1 Military Industrial Complex · [Pontic Hellenistic Reforms](/Tarnholm/ris-wiki/wiki/reforms-pontus_reforms_2) · Tier 1 Colony |
-| Direct Rule | Garrison Building or Tier 1 Military Industrial Complex · [Pontic Hellenistic Reforms](/Tarnholm/ris-wiki/wiki/reforms-pontus_reforms_2) · Tier 1 Colony |
-| Homeland | Garrison Building or Tier 1 Military Industrial Complex · [Pontic Hellenistic Reforms](/Tarnholm/ris-wiki/wiki/reforms-pontus_reforms_2) |
+| [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) | [Garrison Building](/Tarnholm/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Pontic Hellenistic Reforms](/Tarnholm/ris-wiki/wiki/reforms-pontus_reforms_2) · [Tier 1 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+| [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | [Garrison Building](/Tarnholm/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Pontic Hellenistic Reforms](/Tarnholm/ris-wiki/wiki/reforms-pontus_reforms_2) · [Tier 1 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+| [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | [Garrison Building](/Tarnholm/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Pontic Hellenistic Reforms](/Tarnholm/ris-wiki/wiki/reforms-pontus_reforms_2) |
 
 </details>
-
-## Description
-
-Very much like other kings and generals who faced Rome, Mithridates VI of Pontos suffered from a shortage of manpower compared with the seemingly endless resources of his enemy. Hence, during his first war against Rome, in 86 BC, he resorted to a well-known strategy: to free slaves and recruit them as additional men, promising them permanent freedom and possibly land if they contributed to a victory. They made up for their lack of experience with their fervour, as Plutarch claims in his account of the Battle of Chaironeia in 86 BC: "Thereupon the infantry forces engaged, the Barbarians (Pontic troops) holding their pikes before them at full length, and endeavouring, by locking their shields together, to keep their line of battle intact; while the Romans threw down their javelins, drew their swords, and sought to dash the pikes aside, that they might get at their enemies as soon as possible, in the fury that possessed them. For they saw drawn up in front of the enemy fifteen thousand slaves, whom the king's generals had set free by proclamation in the cities and enrolled among the phalanx. And a certain Roman centurion is reported to have said that it was only at the Saturnalia, so far as he knew, that slaves participated in the general license. These men, however, owing to the depth and density of their array, and the unnatural courage with which they held their ground, were only slowly repulsed by the Roman legionaries; but at last the fiery bolts and the javelins which the Romans in the rear ranks plied unsparingly, threw them into confusion and drove them back." Plutarch, Life of Sulla, 18, 4-6
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

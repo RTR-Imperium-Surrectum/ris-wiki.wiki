@@ -2,11 +2,15 @@
 
 [← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_babylonian_horse_archers_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_babylonian_horse_archers.png" alt="Mercenary Babylonian Horse Archers unit card" width="164" align="right"></a>
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_babylonian_horse_archers_info.png" alt="Mercenary Babylonian Horse Archers info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_babylonian_horse_archers.png" alt="Mercenary Babylonian Horse Archers unit card" width="164" height="224" align="right">
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 
 **Class:** missile · **Category:** cavalry
+
+## Description
+
+The Babylonian Horse Archers are the richer, older aristocrats who can afford good armour and are experienced enough on the field to engage in the melee more frequently. With a scale mail cuirass to protect them, these cavaliers can be a very effective anti - cavalry force. But again, their lack of shields means attacks on suspecting infantry formations are not advisable. They also carry bows to engage the enemy from a distance, and with this extra dimension to their skills, their combat effectiveness soars in comparison to regular cavalry. With more experience in the field, these men do not take so quickly to panic and flight, but hold the line and fight to protect their honour and their country.
 
 ## Stats
 
@@ -92,9 +96,5 @@ At least one of those pools sells to **any faction** that has an army in range �
 
 > The **Recruitment cost** in the stats table above is the EDU figure the engine uses for
 > building-recruited units. What you actually pay for this unit is the pool price above.
-
-## Description
-
-The Babylonian Horse Archers are the richer, older aristocrats who can afford good armour and are experienced enough on the field to engage in the melee more frequently. With a scale mail cuirass to protect them, these cavaliers can be a very effective anti - cavalry force. But again, their lack of shields means attacks on suspecting infantry formations are not advisable. They also carry bows to engage the enemy from a distance, and with this extra dimension to their skills, their combat effectiveness soars in comparison to regular cavalry. With more experience in the field, these men do not take so quickly to panic and flight, but hold the line and fight to protect their honour and their country.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

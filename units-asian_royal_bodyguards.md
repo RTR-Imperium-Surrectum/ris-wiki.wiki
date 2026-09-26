@@ -2,9 +2,13 @@
 
 [← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/asian_royal_bodyguards_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/asian_royal_bodyguards.png" alt="Asian Royal Bodyguards unit card" width="164" align="right"></a>
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/asian_royal_bodyguards_info.png" alt="Asian Royal Bodyguards info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/asian_royal_bodyguards.png" alt="Asian Royal Bodyguards unit card" width="164" height="224" align="right">
 
 **Class:** heavy · **Category:** cavalry
+
+## Description
+
+The people of Western Asia are diverse, numerous, and fierce, and have a long tradition in warfare. This general has a bodyguard of loyal and heavily armoured cavalry to accompany him onto the field. Armed with lances, these men are superb shock cavalry, able to deliver a devastating and almost unstoppable charge; they are then equipped with maces so that they can fight effectively in continued hand-to-hand combat.
 
 ## Stats
 
@@ -79,13 +83,9 @@ A core roster unit for 8 factions, each able to raise it anywhere they hold the 
 
 | Building | Also requires |
 |---|---|
-| Direct Rule | Tier 3 Military Industrial Complex · Tier 2 Colony |
-| Homeland | Tier 2 Military Industrial Complex |
+| [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | [Tier 3 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 2 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+| [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) |
 
 </details>
-
-## Description
-
-The people of Western Asia are diverse, numerous, and fierce, and have a long tradition in warfare. This general has a bodyguard of loyal and heavily armoured cavalry to accompany him onto the field. Armed with lances, these men are superb shock cavalry, able to deliver a devastating and almost unstoppable charge; they are then equipped with maces so that they can fight effectively in continued hand-to-hand combat.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

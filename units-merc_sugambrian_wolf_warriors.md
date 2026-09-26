@@ -2,11 +2,15 @@
 
 [← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_sugambrian_wolf_warriors_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_sugambrian_wolf_warriors.png" alt="Mercenary Sugambrian Wolf Warriors unit card" width="164" align="right"></a>
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_sugambrian_wolf_warriors_info.png" alt="Mercenary Sugambrian Wolf Warriors info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_sugambrian_wolf_warriors.png" alt="Mercenary Sugambrian Wolf Warriors unit card" width="164" height="224" align="right">
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 
 **Class:** spearmen · **Category:** infantry
+
+## Description
+
+Tacitus has left the only known written description of Germanic warriors dressed in animal-skins. These men were auxiliaries, wielding over-sized spears (Tacitus, Histories, 2.88). Since these troops had been recruited near the Rhine, it is very possible that they were Sugambrians. The wild fighting-style of the Sugambrians certainly make them probable candidates (Caesar, Gallic War, 6.35, 6.37-41. Tacitus, Annals, 4.47. Tacitus, Annals, 4.47. Cassius Dio, 54.33.1-5).
 
 ## Stats
 
@@ -87,9 +91,5 @@ At least one of those pools sells to **any faction** that has an army in range �
 
 > The **Recruitment cost** in the stats table above is the EDU figure the engine uses for
 > building-recruited units. What you actually pay for this unit is the pool price above.
-
-## Description
-
-Tacitus has left the only known written description of Germanic warriors dressed in animal-skins. These men were auxiliaries, wielding over-sized spears (Tacitus, Histories, 2.88). Since these troops had been recruited near the Rhine, it is very possible that they were Sugambrians. The wild fighting-style of the Sugambrians certainly make them probable candidates (Caesar, Gallic War, 6.35, 6.37-41. Tacitus, Annals, 4.47. Tacitus, Annals, 4.47. Cassius Dio, 54.33.1-5).
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

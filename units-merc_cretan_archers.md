@@ -2,11 +2,15 @@
 
 [← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_cretan_archers_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_cretan_archers.png" alt="Mercenary Cretan Archers unit card" width="164" align="right"></a>
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_cretan_archers_info.png" alt="Mercenary Cretan Archers info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_cretan_archers.png" alt="Mercenary Cretan Archers unit card" width="164" height="224" align="right">
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 
 **Class:** missile · **Category:** infantry · **Men per unit:** 40
+
+## Description
+
+By far the most famous of Greek archers, the Cretan Archers are renowned as specialist mercenaries throughout Greece and the Eastern Mediterranean. The political instability and endemic warfare of Crete means a steady supply of Cretans is available for mercenary service overseas. With their composite bows, they outrange most other archers, and due to their experience and skills learned from childhood they are some of the best bowmen of the ancient world. In this period, the Hellenistic era, they were protected by light Linothorakes with Pteryges, bronze helmets or Petasos hats, boots, as well as small round Pelte shields. Should these mercenary Cretan Archers be forced into a melee, they can defend themselves with curved Machaira swords.
 
 ## Stats
 
@@ -97,9 +101,5 @@ _…and 153 more._
 
 > The **Recruitment cost** in the stats table above is the EDU figure the engine uses for
 > building-recruited units. What you actually pay for this unit is the pool price above.
-
-## Description
-
-By far the most famous of Greek archers, the Cretan Archers are renowned as specialist mercenaries throughout Greece and the Eastern Mediterranean. The political instability and endemic warfare of Crete means a steady supply of Cretans is available for mercenary service overseas. With their composite bows, they outrange most other archers, and due to their experience and skills learned from childhood they are some of the best bowmen of the ancient world. In this period, the Hellenistic era, they were protected by light Linothorakes with Pteryges, bronze helmets or Petasos hats, boots, as well as small round Pelte shields. Should these mercenary Cretan Archers be forced into a melee, they can defend themselves with curved Machaira swords.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

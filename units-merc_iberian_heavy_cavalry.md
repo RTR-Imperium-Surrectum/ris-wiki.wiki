@@ -2,11 +2,15 @@
 
 [← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_iberian_heavy_cavalry_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_iberian_heavy_cavalry.png" alt="Mercenary Scutarii Cavalry unit card" width="164" align="right"></a>
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_iberian_heavy_cavalry_info.png" alt="Mercenary Scutarii Cavalry info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_iberian_heavy_cavalry.png" alt="Mercenary Scutarii Cavalry unit card" width="164" height="224" align="right">
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 
 **Class:** heavy · **Category:** cavalry · **Men per unit:** 32
+
+## Description
+
+The heavy cavalry were formed from among the kin, aristocrats and personal retainers of the Iberian petty kings. They were a warrior elite, lavishly equipped cavalry bred to a life of raiding, warring and vendetta. The horse enjoyed great importance in the social and military life of the Iberian elites, and Spain was rich in wild horses, creating mounts that were fast and of great stamina and beauty. It may have been the Iberians that invented the horseshoe in the fourth century BC, which improved the military potential of cavalry. The Iberians decorated their mounts with care, using bells and a prominent, distinctive frontal ornament attached to the brow.
 
 ## Stats
 
@@ -95,9 +99,5 @@ _…and 72 more._
 
 > The **Recruitment cost** in the stats table above is the EDU figure the engine uses for
 > building-recruited units. What you actually pay for this unit is the pool price above.
-
-## Description
-
-The heavy cavalry were formed from among the kin, aristocrats and personal retainers of the Iberian petty kings. They were a warrior elite, lavishly equipped cavalry bred to a life of raiding, warring and vendetta. The horse enjoyed great importance in the social and military life of the Iberian elites, and Spain was rich in wild horses, creating mounts that were fast and of great stamina and beauty. It may have been the Iberians that invented the horseshoe in the fourth century BC, which improved the military potential of cavalry. The Iberians decorated their mounts with care, using bells and a prominent, distinctive frontal ornament attached to the brow.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

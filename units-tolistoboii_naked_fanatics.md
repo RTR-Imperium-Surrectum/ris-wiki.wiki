@@ -2,9 +2,13 @@
 
 [← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/tolistoboii_naked_fanatics_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/tolistoboii_naked_fanatics.png" alt="Galatian Naked Warriors unit card" width="164" align="right"></a>
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/tolistoboii_naked_fanatics_info.png" alt="Galatian Naked Warriors info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/tolistoboii_naked_fanatics.png" alt="Galatian Naked Warriors unit card" width="164" height="224" align="right">
 
 **Class:** spearmen · **Category:** infantry
+
+## Description
+
+These men disdain the use of armour, preferring instead to place their lives in the hands of the gods, and their own prodigious skill. Their primary weapon is an eight-foot spear which, when wielded by an experienced warrior, is effective against cavalry and infantry alike. These fanatics crave the din of battle and the sight of carnage and will willingly fight under a foreign general, as long as he is willing to pay enough. However, at times these blood-thirsty men can prove to be a liability as they have been known to charge, screaming wildly, into the enemy ranks without even hint of an order to attack. As such a wise commander may choose to keep them in reserve where he has closer control over them, until the time is right to unleash them and cause maximum chaos.
 
 ## Stats
 
@@ -78,14 +82,10 @@ A core roster unit for 3 factions, each able to raise it anywhere they hold the 
 
 | Building | Also requires |
 |---|---|
-| Indirect Rule | Tier 2 Military Industrial Complex · Tier 1 Colony |
-| Direct Rule | Tier 2 Military Industrial Complex · Tier 1 Colony |
-| Homeland | Tier 2 Military Industrial Complex |
+| [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 1 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+| [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 1 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+| [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) |
 
 </details>
-
-## Description
-
-These men disdain the use of armour, preferring instead to place their lives in the hands of the gods, and their own prodigious skill. Their primary weapon is an eight-foot spear which, when wielded by an experienced warrior, is effective against cavalry and infantry alike. These fanatics crave the din of battle and the sight of carnage and will willingly fight under a foreign general, as long as he is willing to pay enough. However, at times these blood-thirsty men can prove to be a liability as they have been known to charge, screaming wildly, into the enemy ranks without even hint of an order to attack. As such a wise commander may choose to keep them in reserve where he has closer control over them, until the time is right to unleash them and cause maximum chaos.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

@@ -2,9 +2,13 @@
 
 [← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/barb_peasant_slave_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/barb_peasant_slave.png" alt="Mob unit card" width="164" align="right"></a>
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/barb_peasant_slave_info.png" alt="Mob info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/barb_peasant_slave.png" alt="Mob unit card" width="164" height="224" align="right">
 
 **Class:** light · **Category:** infantry
+
+## Description
+
+A mob of people angry at the incompetence of the powers that be, and seeking to enact bloody justice for their cause. They are poorly armed and not suited for pitched battles, but very adept at spilling the blood of even those sitting in the tallest and most gilded thrones at the cost of their own lives in hope of a better tomorrow. They are tired, hungry, overworked, and not in the mood for petty concessions. "Recruitable" only if you neglect the people, infrastructure and treasury.
 
 ## Stats
 
@@ -70,9 +74,5 @@
 ## Who can recruit it
 
 _No recruitment route for this unit was found in the building files._
-
-## Description
-
-A mob of people angry at the incompetence of the powers that be, and seeking to enact bloody justice for their cause. They are poorly armed and not suited for pitched battles, but very adept at spilling the blood of even those sitting in the tallest and most gilded thrones at the cost of their own lives in hope of a better tomorrow. They are tired, hungry, overworked, and not in the mood for petty concessions. "Recruitable" only if you neglect the people, infrastructure and treasury.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

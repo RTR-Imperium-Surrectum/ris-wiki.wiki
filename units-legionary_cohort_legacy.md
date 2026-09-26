@@ -6,6 +6,8 @@
 
 **Class:** heavy · **Category:** infantry
 
+> This unit has no written description in the mod yet.
+
 ## Stats
 
 | | | Rank in roster |
@@ -73,7 +75,5 @@
 ## Who can recruit it
 
 _No recruitment route for this unit was found in the building files._
-
-> This unit has no written description in the mod yet.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

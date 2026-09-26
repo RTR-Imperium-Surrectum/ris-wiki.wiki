@@ -2,9 +2,13 @@
 
 [← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/legio_xi_cpfidelis_first_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/legio_xi_cpfidelis_first.png" alt="XI Claudia VI Pia VI Fidelis 1st unit card" width="164" align="right"></a>
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/legio_xi_cpfidelis_first_info.png" alt="XI Claudia VI Pia VI Fidelis 1st info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/legio_xi_cpfidelis_first.png" alt="XI Claudia VI Pia VI Fidelis 1st unit card" width="164" height="224" align="right">
 
 **Class:** heavy · **Category:** infantry
+
+## Description
+
+Legio XI Claudia Pia Fidelis (faithful and loyal Claudian legion) dates back to the two legions (the other was the XIIth) recruited by Julius Caesar to invade Gallia in 58 BC, and it existed at least until early 5th century, guarding lower Danube in Durostorum (modern Silistra, Bulgaria). The emblem of this legion is not recorded; it could have been, as were all Caesar's legions, the bull, possibly the she-wolf feeding the twins.
 
 ## Stats
 
@@ -73,9 +77,5 @@
 ## Who can recruit it
 
 _No recruitment route for this unit was found in the building files._
-
-## Description
-
-Legio XI Claudia Pia Fidelis (faithful and loyal Claudian legion) dates back to the two legions (the other was the XIIth) recruited by Julius Caesar to invade Gallia in 58 BC, and it existed at least until early 5th century, guarding lower Danube in Durostorum (modern Silistra, Bulgaria). The emblem of this legion is not recorded; it could have been, as were all Caesar's legions, the bull, possibly the she-wolf feeding the twins.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

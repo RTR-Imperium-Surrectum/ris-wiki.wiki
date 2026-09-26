@@ -2,11 +2,15 @@
 
 [← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_agrianian_infantry_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_agrianian_infantry.png" alt="Mercenary Agrianian Infantry unit card" width="164" align="right"></a>
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_agrianian_infantry_info.png" alt="Mercenary Agrianian Infantry info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_agrianian_infantry.png" alt="Mercenary Agrianian Infantry unit card" width="164" height="224" align="right">
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 
 **Class:** light · **Category:** infantry · **Men per unit:** 40
+
+## Description
+
+The Agrianes are the special forces of the Macedonian army. Recruited from a Paionian tribe on the upper Strymon to the Northwest of Macedon that has sworn personal loyalty to Philip II, they excel as light infantry. The Agrianes primarily act as peltasts, throwing javelins at the enemy from afar with deadly precision. However, their curved Sica-style swords, crescent Pelte shields, and bronze helmets also enable them to survive in melee. They are specifically trained to take on mounted enemies.
 
 ## Stats
 
@@ -92,9 +96,5 @@ At least one of those pools sells to **any faction** that has an army in range �
 
 > The **Recruitment cost** in the stats table above is the EDU figure the engine uses for
 > building-recruited units. What you actually pay for this unit is the pool price above.
-
-## Description
-
-The Agrianes are the special forces of the Macedonian army. Recruited from a Paionian tribe on the upper Strymon to the Northwest of Macedon that has sworn personal loyalty to Philip II, they excel as light infantry. The Agrianes primarily act as peltasts, throwing javelins at the enemy from afar with deadly precision. However, their curved Sica-style swords, crescent Pelte shields, and bronze helmets also enable them to survive in melee. They are specifically trained to take on mounted enemies.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

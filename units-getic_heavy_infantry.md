@@ -2,9 +2,13 @@
 
 [← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/getic_heavy_infantry_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/getic_heavy_infantry.png" alt="Getic Heavy Infantry unit card" width="164" align="right"></a>
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/getic_heavy_infantry_info.png" alt="Getic Heavy Infantry info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/getic_heavy_infantry.png" alt="Getic Heavy Infantry unit card" width="164" height="224" align="right">
 
 **Class:** spearmen · **Category:** infantry
+
+## Description
+
+Burebista, the first who united the Dacian tribes, had an army of 200,000 men. He drove the Celtic Taurisci, Scordisci and Boii westwards, away from Dacian lands and conquered the Greek ports of Pontus Euxinus (from Apollonia to Olbia). All Dacian men had bows with poisoned arrows and war knives. Even priests joined battles armed with a spear and a bow. Many of Burebista's men were the inexperienced comati but he also had well trained troops comprised of professional soldiers that could be trusted to stand their ground and win the battle. Akantion Heavy Infantry consists of experienced soldiers and even nobles and wealthy people. In ancient Dacia it seems soldiers had a higher status than the common comati people. Many afforded iron or bronze helmets and had leather armour and even chainmail or scalemail armour. They wielded the well-known akantion spear which measured between 2.5 and 3 m and had an up to 50 cm blade.
 
 ## Stats
 
@@ -80,11 +84,11 @@ Any faction holding one of the provinces below can field it.
 
 | Building | Also requires |
 |---|---|
-| Region Information Scroll | Tier 2 Military Industrial Complex · Getic area of recruitment · not Tylisian area of recruitment · Any Government \| Tier 2 Colony not built |
-| Indirect Rule | Tier 2 Military Industrial Complex · Tier 1 Colony |
-| Direct Rule | Tier 2 Military Industrial Complex · Tier 1 Colony |
-| Homeland | Tier 2 Military Industrial Complex |
-| Region Information Scroll | Tier 2 Military Industrial Complex · Getic area of recruitment · not Tylisian area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built |
+| [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Getic area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#getic) · not [Tylisian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#tylisian) · Any Government ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) or [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc)) \| [Tier 2 Colony not built](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+| [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 1 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+| [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 1 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+| [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) |
+| [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Getic area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#getic) · not [Tylisian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#tylisian) · [Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta) or [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) \| [Tier 1 Colony not built](/Tarnholm/ris-wiki/wiki/buildings-colony) |
 
 </details>
 
@@ -95,9 +99,5 @@ Any faction holding one of the provinces below can field it.
 | Zone | Provinces |
 |---|---:|
 | [Getic](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#getic) | 31 |
-
-## Description
-
-Burebista, the first who united the Dacian tribes, had an army of 200,000 men. He drove the Celtic Taurisci, Scordisci and Boii westwards, away from Dacian lands and conquered the Greek ports of Pontus Euxinus (from Apollonia to Olbia). All Dacian men had bows with poisoned arrows and war knives. Even priests joined battles armed with a spear and a bow. Many of Burebista's men were the inexperienced comati but he also had well trained troops comprised of professional soldiers that could be trusted to stand their ground and win the battle. Akantion Heavy Infantry consists of experienced soldiers and even nobles and wealthy people. In ancient Dacia it seems soldiers had a higher status than the common comati people. Many afforded iron or bronze helmets and had leather armour and even chainmail or scalemail armour. They wielded the well-known akantion spear which measured between 2.5 and 3 m and had an up to 50 cm blade.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

@@ -2,9 +2,13 @@
 
 [← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/armenian_heavy_cataphracts_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/armenian_heavy_cataphracts.png" alt="Armenian Heavy Cataphracts unit card" width="164" align="right"></a>
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/armenian_heavy_cataphracts_info.png" alt="Armenian Heavy Cataphracts info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/armenian_heavy_cataphracts.png" alt="Armenian Heavy Cataphracts unit card" width="164" height="224" align="right">
 
 **Class:** heavy · **Category:** cavalry
+
+## Description
+
+Cataphracts are extremely heavily-armoured cavalry who can turn a battle with one thunderous charge. They are the ultimate in shock cavalry, an armoured battering ram to crash into an enemy position and sweep aside all who stand against them. They are armed with heavy lances for the initial charge and maces for use in close combat. They wear armour that is almost unmatched for weight and protection, and their horses are similarly armoured. On the move they are a wall of metal bearing down on enemies, tipped with razor-sharp spear points.
 
 ## Stats
 
@@ -81,13 +85,9 @@ A core roster unit for 9 factions, each able to raise it anywhere they hold the 
 
 | Building | Also requires |
 |---|---|
-| Direct Rule | Tier 3 Military Industrial Complex · Tier 2 Colony · Requires horses resource, if not available locally you can build Fine Horse Exports to supply it |
-| Homeland | Tier 2 Military Industrial Complex |
+| [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | [Tier 3 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 2 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) · Requires [horses](/Tarnholm/ris-wiki/wiki/goods-horses) resource, if not available locally you can build [Fine Horse Exports](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer) to supply it |
+| [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) |
 
 </details>
-
-## Description
-
-Cataphracts are extremely heavily-armoured cavalry who can turn a battle with one thunderous charge. They are the ultimate in shock cavalry, an armoured battering ram to crash into an enemy position and sweep aside all who stand against them. They are armed with heavy lances for the initial charge and maces for use in close combat. They wear armour that is almost unmatched for weight and protection, and their horses are similarly armoured. On the move they are a wall of metal bearing down on enemies, tipped with razor-sharp spear points.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

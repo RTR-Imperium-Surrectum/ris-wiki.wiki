@@ -2,9 +2,13 @@
 
 [← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/persian_noble_cavalry_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/persian_noble_cavalry.png" alt="Persian Noble Cavalry unit card" width="164" align="right"></a>
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/persian_noble_cavalry_info.png" alt="Persian Noble Cavalry info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/persian_noble_cavalry.png" alt="Persian Noble Cavalry unit card" width="164" height="224" align="right">
 
 **Class:** missile · **Category:** cavalry
+
+## Description
+
+These men are the descendants of the Great Kings, the rulers of the immense Achaemenid Empire that once spanned from the edges of Greece to the Indus. Long ago cast down by the wandering barbarian butcher Iskander the so-called 'Great', these proud people have waited long years for the chance at revenge and now, allied with their Parthian cousins, their time has come. Persian nobles ride the best steeds, wield the finest weapons and wear the best armour available. They are a powerful and versatile force, both excellent archers and fearsome in close combat. If only their slaves and henchmen did not cost so much to feed!
 
 ## Stats
 
@@ -85,10 +89,10 @@ Any faction holding one of the provinces below can field it.
 
 | Building | Also requires |
 |---|---|
-| Region Information Scroll | Tier 3 Military Industrial Complex · Persian area of recruitment · Any Government \| Tier 2 Colony not built · Requires horses resource, if not available locally you can build Fine Horse Exports to supply it |
-| Direct Rule | Tier 3 Military Industrial Complex · Tier 2 Colony · Requires horses resource, if not available locally you can build Fine Horse Exports to supply it |
-| Homeland | Tier 2 Military Industrial Complex |
-| Region Information Scroll | Tier 2 Military Industrial Complex · Persian area of recruitment · Dependency only \| Tier 1 Colony not built |
+| [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [Tier 3 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Persian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#persian) · Any Government ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) or [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc)) \| [Tier 2 Colony not built](/Tarnholm/ris-wiki/wiki/buildings-colony) · Requires [horses](/Tarnholm/ris-wiki/wiki/goods-horses) resource, if not available locally you can build [Fine Horse Exports](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer) to supply it |
+| [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | [Tier 3 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 2 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) · Requires [horses](/Tarnholm/ris-wiki/wiki/goods-horses) resource, if not available locally you can build [Fine Horse Exports](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer) to supply it |
+| [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) |
+| [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Persian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#persian) · [Dependency only](/Tarnholm/ris-wiki/wiki/buildings-governmenta) \| [Tier 1 Colony not built](/Tarnholm/ris-wiki/wiki/buildings-colony) |
 
 </details>
 
@@ -99,9 +103,5 @@ Any faction holding one of the provinces below can field it.
 | Zone | Provinces |
 |---|---:|
 | [Persian](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#persian) | 26 |
-
-## Description
-
-These men are the descendants of the Great Kings, the rulers of the immense Achaemenid Empire that once spanned from the edges of Greece to the Indus. Long ago cast down by the wandering barbarian butcher Iskander the so-called 'Great', these proud people have waited long years for the chance at revenge and now, allied with their Parthian cousins, their time has come. Persian nobles ride the best steeds, wield the finest weapons and wear the best armour available. They are a powerful and versatile force, both excellent archers and fearsome in close combat. If only their slaves and henchmen did not cost so much to feed!
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

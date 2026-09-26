@@ -6,6 +6,10 @@
 
 **Class:** missile · **Category:** infantry
 
+## Description
+
+Slingers joined the Batavian revolt, they appear to have been among the reinforcements Julius Civilis brought in from across the Rhine. Given symbolic importance of the framea, it seems likely that men armed with slings instead were not full members of the nation they served.
+
 ## Stats
 
 | | | Rank in roster |
@@ -74,9 +78,5 @@
 
 This unit is defined as a mercenary but **no mercenary pool anywhere on the map offers
 it**, so there is nowhere on the campaign map to hire it as the mod ships today.
-
-## Description
-
-Slingers joined the Batavian revolt, they appear to have been among the reinforcements Julius Civilis brought in from across the Rhine. Given symbolic importance of the framea, it seems likely that men armed with slings instead were not full members of the nation they served.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

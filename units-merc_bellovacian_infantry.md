@@ -2,11 +2,15 @@
 
 [← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_bellovacian_infantry_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_bellovacian_infantry.png" alt="Mercenary Celtic Spearmen unit card" width="164" align="right"></a>
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_bellovacian_infantry_info.png" alt="Mercenary Celtic Spearmen info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_bellovacian_infantry.png" alt="Mercenary Celtic Spearmen unit card" width="164" height="224" align="right">
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 
 **Class:** spearmen · **Category:** infantry
+
+## Description
+
+The Bellovaci are among the greatest warriors of the Belgae confederation. Due to the remote nature of their homelands, armour is not very common, so these warriors have learned to do without it. By remaining unarmoured like many Belgae, they have honed their abilities of speed, ambush, and stealth to do great deeds in war and in the face of combat. Despite this, they have finely crafted Gallic helmets and shields to bring to battle. They rely upon the javelin to do its deadly work as it flies into the ranks of enemy warriors. After these are used, they will close for hand-to-hand combat most eagerly! These are excellent medium infantry to have present on the battlefield.
 
 ## Stats
 
@@ -92,9 +96,5 @@ _…and 214 more._
 
 > The **Recruitment cost** in the stats table above is the EDU figure the engine uses for
 > building-recruited units. What you actually pay for this unit is the pool price above.
-
-## Description
-
-The Bellovaci are among the greatest warriors of the Belgae confederation. Due to the remote nature of their homelands, armour is not very common, so these warriors have learned to do without it. By remaining unarmoured like many Belgae, they have honed their abilities of speed, ambush, and stealth to do great deeds in war and in the face of combat. Despite this, they have finely crafted Gallic helmets and shields to bring to battle. They rely upon the javelin to do its deadly work as it flies into the ranks of enemy warriors. After these are used, they will close for hand-to-hand combat most eagerly! These are excellent medium infantry to have present on the battlefield.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

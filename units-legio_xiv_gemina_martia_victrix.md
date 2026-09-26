@@ -2,9 +2,13 @@
 
 [← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/legio_xiv_gemina_martia_victrix_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/legio_xiv_gemina_martia_victrix.png" alt="XIIII Gemina Martia Victrix Pia VI Fidelis VI unit card" width="164" align="right"></a>
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/legio_xiv_gemina_martia_victrix_info.png" alt="XIIII Gemina Martia Victrix Pia VI Fidelis VI info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/legio_xiv_gemina_martia_victrix.png" alt="XIIII Gemina Martia Victrix Pia VI Fidelis VI unit card" width="164" height="224" align="right">
 
 **Class:** heavy · **Category:** infantry
+
+## Description
+
+Legio XIV Gemina Martia Victrix was levied by Octavian after 41 BC. The cognomen Gemina (twin, in Latin) suggests that the legion resulted from fusion of two previous ones, one of them possibly being the XIVth that fought in the Battle of Alesia. Martia Victrix (martial victory) were cognomens added by Nero following the victory over Queen Boudicca. The emblem of the legion was the Capricorn and the Black Eagle.
 
 ## Stats
 
@@ -73,9 +77,5 @@
 ## Who can recruit it
 
 _No recruitment route for this unit was found in the building files._
-
-## Description
-
-Legio XIV Gemina Martia Victrix was levied by Octavian after 41 BC. The cognomen Gemina (twin, in Latin) suggests that the legion resulted from fusion of two previous ones, one of them possibly being the XIVth that fought in the Battle of Alesia. Martia Victrix (martial victory) were cognomens added by Nero following the victory over Queen Boudicca. The emblem of the legion was the Capricorn and the Black Eagle.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

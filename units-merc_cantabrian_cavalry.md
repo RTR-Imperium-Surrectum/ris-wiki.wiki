@@ -2,11 +2,15 @@
 
 [← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_cantabrian_cavalry_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_cantabrian_cavalry.png" alt="Mercenary Cantabrian Cavalry unit card" width="164" align="right"></a>
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_cantabrian_cavalry_info.png" alt="Mercenary Cantabrian Cavalry info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_cantabrian_cavalry.png" alt="Mercenary Cantabrian Cavalry unit card" width="164" height="224" align="right">
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 
 **Class:** missile · **Category:** cavalry
+
+## Description
+
+Cantabrian cavalry are javelin-armed mounted skirmishers who can strike quickly and be gone in the time it takes a more ponderous enemy to react. They do not wear armour, but do carry shields and swords so that they can fight in hand-to-hand combat should the need arise. They are, however, best used to dash in and harass a mass of enemies, such as heavy infantry who cannot hope to catch them. They are not ideally suited to fighting other skirmishers - many of their javelins will be wasted against targets who can dodge, after all - but they can be very useful in harrying fleeing enemies and driving them from the field.
 
 ## Stats
 
@@ -91,9 +95,5 @@ At least one of those pools sells to **any faction** that has an army in range �
 
 > The **Recruitment cost** in the stats table above is the EDU figure the engine uses for
 > building-recruited units. What you actually pay for this unit is the pool price above.
-
-## Description
-
-Cantabrian cavalry are javelin-armed mounted skirmishers who can strike quickly and be gone in the time it takes a more ponderous enemy to react. They do not wear armour, but do carry shields and swords so that they can fight in hand-to-hand combat should the need arise. They are, however, best used to dash in and harass a mass of enemies, such as heavy infantry who cannot hope to catch them. They are not ideally suited to fighting other skirmishers - many of their javelins will be wasted against targets who can dodge, after all - but they can be very useful in harrying fleeing enemies and driving them from the field.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

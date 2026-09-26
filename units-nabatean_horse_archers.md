@@ -2,9 +2,13 @@
 
 [← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/nabatean_horse_archers_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/nabatean_horse_archers.png" alt="Nabataean Horse Archers unit card" width="164" align="right"></a>
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/nabatean_horse_archers_info.png" alt="Nabataean Horse Archers info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/nabatean_horse_archers.png" alt="Nabataean Horse Archers unit card" width="164" height="224" align="right">
 
 **Class:** missile · **Category:** cavalry
+
+## Description
+
+Immediately following the dissolution of Alexander's empire one of his generals, Antigonus The-One-Eyed, briefly rose to a position of power in Syria. He aspired to defeat his rival, Ptolemy, whose power base was in Egypt. Antigonus' plan for success had two components: military and economic, and the mountain top settlement of Selah and the Nabataean people figured in both. By this time the Nabataeans had not only made a name for themselves as one of the principal trading powers in the region, they had also established a monopoly on bitumen which they harvested from the Dead Sea. They shipped this product to Egypt where it was essential in the embalming process. Antigonus felt that if he could gain control of the Nabataean stronghold of Selah, the hub of the major caravan routes in the region, then he would gain control over the frankincense and bitumen market as well. This would mean that he would not only command access to and from Egypt but he would have in his possession commodities more valuable to the Egyptians than gold.
 
 ## Stats
 
@@ -83,14 +87,10 @@ A core roster unit for 3 factions, each able to raise it anywhere they hold the 
 
 | Building | Also requires |
 |---|---|
-| Indirect Rule | Garrison Building or Tier 1 Military Industrial Complex · Tier 1 Colony |
-| Direct Rule | Garrison Building or Tier 1 Military Industrial Complex · Tier 1 Colony |
-| Homeland | Garrison Building or Tier 1 Military Industrial Complex |
+| [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) | [Garrison Building](/Tarnholm/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 1 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+| [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | [Garrison Building](/Tarnholm/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 1 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+| [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | [Garrison Building](/Tarnholm/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) |
 
 </details>
-
-## Description
-
-Immediately following the dissolution of Alexander's empire one of his generals, Antigonus The-One-Eyed, briefly rose to a position of power in Syria. He aspired to defeat his rival, Ptolemy, whose power base was in Egypt. Antigonus' plan for success had two components: military and economic, and the mountain top settlement of Selah and the Nabataean people figured in both. By this time the Nabataeans had not only made a name for themselves as one of the principal trading powers in the region, they had also established a monopoly on bitumen which they harvested from the Dead Sea. They shipped this product to Egypt where it was essential in the embalming process. Antigonus felt that if he could gain control of the Nabataean stronghold of Selah, the hub of the major caravan routes in the region, then he would gain control over the frankincense and bitumen market as well. This would mean that he would not only command access to and from Egypt but he would have in his possession commodities more valuable to the Egyptians than gold.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

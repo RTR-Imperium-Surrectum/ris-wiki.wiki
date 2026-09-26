@@ -2,9 +2,13 @@
 
 [← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/segobrigian_heavy_spearmen_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/segobrigian_heavy_spearmen.png" alt="Tylisian Heavy Spearmen unit card" width="164" align="right"></a>
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/segobrigian_heavy_spearmen_info.png" alt="Tylisian Heavy Spearmen info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/segobrigian_heavy_spearmen.png" alt="Tylisian Heavy Spearmen unit card" width="164" height="224" align="right">
 
 **Class:** spearmen · **Category:** infantry
+
+## Description
+
+These Celto-Ligurians are a formidable force. Hailing from Massalia and the lands surrounding it, these troops are also influenced by Greek warfare tactics. As constant allies, neighbours, and often brothers (if not more) of the Greeks in Massalia, they have an attachment to the city itself. Serving as heavy infantry in support of the more traditionally Greek hoplite forces, these men carry a coat of mail armour, a large Celtic shield, a spear, and a highly decorated helmet. Despite the Segobriges's loyalty to the city of Massilia, and its enmity with the neighbouring Salyes (or Salluvii, in the barbarian tongue), some of their members are free to seek out fame, glory, and plunder in the service of foreign kings, be they Celts or otherwise.
 
 ## Stats
 
@@ -80,10 +84,10 @@ Any faction holding one of the provinces below can field it.
 
 | Building | Also requires |
 |---|---|
-| Region Information Scroll | Tier 3 Military Industrial Complex · Tylisian area of recruitment · Any Government \| Tier 2 Colony not built |
-| Direct Rule | Tier 3 Military Industrial Complex · Tier 2 Colony |
-| Homeland | Tier 2 Military Industrial Complex |
-| Region Information Scroll | Tier 2 Military Industrial Complex · Tylisian area of recruitment · Dependency only \| Tier 1 Colony not built |
+| [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [Tier 3 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Tylisian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#tylisian) · Any Government ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) or [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc)) \| [Tier 2 Colony not built](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+| [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | [Tier 3 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 2 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+| [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) |
+| [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Tylisian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#tylisian) · [Dependency only](/Tarnholm/ris-wiki/wiki/buildings-governmenta) \| [Tier 1 Colony not built](/Tarnholm/ris-wiki/wiki/buildings-colony) |
 
 </details>
 
@@ -94,9 +98,5 @@ Any faction holding one of the provinces below can field it.
 | Zone | Provinces |
 |---|---:|
 | [Tylisian](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#tylisian) | 1 |
-
-## Description
-
-These Celto-Ligurians are a formidable force. Hailing from Massalia and the lands surrounding it, these troops are also influenced by Greek warfare tactics. As constant allies, neighbours, and often brothers (if not more) of the Greeks in Massalia, they have an attachment to the city itself. Serving as heavy infantry in support of the more traditionally Greek hoplite forces, these men carry a coat of mail armour, a large Celtic shield, a spear, and a highly decorated helmet. Despite the Segobriges's loyalty to the city of Massilia, and its enmity with the neighbouring Salyes (or Salluvii, in the barbarian tongue), some of their members are free to seek out fame, glory, and plunder in the service of foreign kings, be they Celts or otherwise.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

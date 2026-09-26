@@ -2,11 +2,15 @@
 
 [← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_celtic_spearmen_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_celtic_spearmen.png" alt="Mercenary Spear Warband unit card" width="164" align="right"></a>
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_celtic_spearmen_info.png" alt="Mercenary Spear Warband info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_celtic_spearmen.png" alt="Mercenary Spear Warband unit card" width="164" height="224" align="right">
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 
 **Class:** spearmen · **Category:** infantry
+
+## Description
+
+Celtic armies were formed from among nobles, warriors and commoners. The spearmen were recruited from among the free commoners and noble-clients of a Celtic tribe, and they were the most common of Celts. They were famed for being taller than the peoples of the Mediterranean, muscular, fair-skinned and fair-haired. Most men wore flowing moustaches and short beards. For battle the Celts smeared their hair with a thick wash of lime, which bleached it and made it stiff and spiky.
 
 ## Stats
 
@@ -89,9 +93,5 @@ _…and 147 more._
 
 > The **Recruitment cost** in the stats table above is the EDU figure the engine uses for
 > building-recruited units. What you actually pay for this unit is the pool price above.
-
-## Description
-
-Celtic armies were formed from among nobles, warriors and commoners. The spearmen were recruited from among the free commoners and noble-clients of a Celtic tribe, and they were the most common of Celts. They were famed for being taller than the peoples of the Mediterranean, muscular, fair-skinned and fair-haired. Most men wore flowing moustaches and short beards. For battle the Celts smeared their hair with a thick wash of lime, which bleached it and made it stiff and spiky.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

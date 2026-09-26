@@ -2,11 +2,15 @@
 
 [← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/achaian_epilektoi_phalangites_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/achaian_epilektoi_phalangites.png" alt="Achaian Epilektoi Phalangites unit card" width="164" align="right"></a>
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/achaian_epilektoi_phalangites_info.png" alt="Achaian Epilektoi Phalangites info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/achaian_epilektoi_phalangites.png" alt="Achaian Epilektoi Phalangites unit card" width="164" height="224" align="right">
 
 **Class:** spearmen · **Category:** infantry · **Men per unit:** 60
 
 **Reforms:** Unlocked by [The Great Reforms of Philopoimen](/Tarnholm/ris-wiki/wiki/reforms-achaea_reforms_2) · Older units become this one with [The Great Reforms of Philopoimen](/Tarnholm/ris-wiki/wiki/reforms-achaea_reforms_2)
+
+## Description
+
+The ‘Epilektoi’ elite phalangites are equipped with the finest panoply available to the Achaians and their wealth of experience makes them a formidable force on the battlefield. These wealthier and most able men of both city and phalanx were armed with bronze shields that were silvered over, gilded breastplates, plumed helmets, and bronze greaves that display their somewhat more elevated social status. Remaining permanently under arms, the Epilektoi must have been the strongest force in the Achaian army.
 
 ## Stats
 
@@ -82,13 +86,9 @@ A core roster unit for one faction, which can raise it anywhere it holds the rig
 
 | Building | Also requires |
 |---|---|
-| Direct Rule | Tier 3 Military Industrial Complex · [The Great Reforms of Philopoimen](/Tarnholm/ris-wiki/wiki/reforms-achaea_reforms_2) · Tier 2 Colony |
-| Homeland | Tier 2 Military Industrial Complex · [The Great Reforms of Philopoimen](/Tarnholm/ris-wiki/wiki/reforms-achaea_reforms_2) |
+| [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | [Tier 3 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [The Great Reforms of Philopoimen](/Tarnholm/ris-wiki/wiki/reforms-achaea_reforms_2) · [Tier 2 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+| [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [The Great Reforms of Philopoimen](/Tarnholm/ris-wiki/wiki/reforms-achaea_reforms_2) |
 
 </details>
-
-## Description
-
-The ‘Epilektoi’ elite phalangites are equipped with the finest panoply available to the Achaians and their wealth of experience makes them a formidable force on the battlefield. These wealthier and most able men of both city and phalanx were armed with bronze shields that were silvered over, gilded breastplates, plumed helmets, and bronze greaves that display their somewhat more elevated social status. Remaining permanently under arms, the Epilektoi must have been the strongest force in the Achaian army.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

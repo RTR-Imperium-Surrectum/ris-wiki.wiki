@@ -4,6 +4,8 @@
 
 **Class:** heavy · **Category:** infantry
 
+> This unit has no written description in the mod yet.
+
 ## Stats
 
 | | | Rank in roster |
@@ -79,7 +81,7 @@ Any faction holding one of the provinces below can field it.
 
 | Building | Also requires |
 |---|---|
-| Region Information Scroll | Tier 2 Military Industrial Complex · Indian area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built |
+| [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Indian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#indian) · [Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta) or [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) \| [Tier 1 Colony not built](/Tarnholm/ris-wiki/wiki/buildings-colony) |
 
 </details>
 
@@ -90,7 +92,5 @@ Any faction holding one of the provinces below can field it.
 | Zone | Provinces |
 |---|---:|
 | [Indian](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#indian) | 28 |
-
-> This unit has no written description in the mod yet.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

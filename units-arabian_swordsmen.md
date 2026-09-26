@@ -2,9 +2,13 @@
 
 [← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/arabian_swordsmen_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/arabian_swordsmen.png" alt="Nabataean Thorakitai unit card" width="164" align="right"></a>
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/arabian_swordsmen_info.png" alt="Nabataean Thorakitai info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/arabian_swordsmen.png" alt="Nabataean Thorakitai unit card" width="164" height="224" align="right">
 
 **Class:** heavy · **Category:** infantry
+
+## Description
+
+These troops are mercenaries from the nomadic Arabian tribes who have sought loot and plunder in foreign lands. They have discarded their traditional camelhair and goat wool cloaks, and have taken to instead plundering and adopting equipment from the foes they vanquish. Celtic Thureos shields, plumed Boeotian cavalry helmets, Mesopotamian scale cuirasses, as well as Greek Xiphos swords. This mishmash of equipment has led them to become formidable heavy shock infantry, and with their previous experience in warfare in arid regions, they have good stamina despite their equipment. They carry javelins to throw at the enemy before a charge, and can easily turn the tide of battle in the hands of a good commander.
 
 ## Stats
 
@@ -81,13 +85,9 @@ A core roster unit for 4 factions, each able to raise it anywhere they hold the 
 
 | Building | Also requires |
 |---|---|
-| Direct Rule | Tier 3 Military Industrial Complex · Tier 2 Colony |
-| Homeland | Tier 2 Military Industrial Complex |
+| [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | [Tier 3 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 2 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+| [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) |
 
 </details>
-
-## Description
-
-These troops are mercenaries from the nomadic Arabian tribes who have sought loot and plunder in foreign lands. They have discarded their traditional camelhair and goat wool cloaks, and have taken to instead plundering and adopting equipment from the foes they vanquish. Celtic Thureos shields, plumed Boeotian cavalry helmets, Mesopotamian scale cuirasses, as well as Greek Xiphos swords. This mishmash of equipment has led them to become formidable heavy shock infantry, and with their previous experience in warfare in arid regions, they have good stamina despite their equipment. They carry javelins to throw at the enemy before a charge, and can easily turn the tide of battle in the hands of a good commander.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

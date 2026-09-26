@@ -2,11 +2,15 @@
 
 [← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/deuteroi_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/deuteroi.png" alt="Deuteroi unit card" width="164" align="right"></a>
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/deuteroi_info.png" alt="Deuteroi info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/deuteroi.png" alt="Deuteroi unit card" width="164" height="224" align="right">
 
 **Class:** spearmen · **Category:** infantry · **Men per unit:** 60
 
 **Reforms:** Unlocked by [Military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms)
+
+## Description
+
+The word Deuteroi means "the second ones" in ancient Greek. There is no safe evidence for the application of this name to the levy phalangites of Epeiros, but it will be familiar for many RTW players from many mods, and while it has not always been used in the right context, the Epirote army really did have phalangites that were Deuteroi in the actual sense of the word. When Pyrrhos landed in Tarentum in the spring of 280 BC, he had the local militia trained as phalangites and equipped with white pelte shields (Dion. Hal. XX, 1, 2). These Leukaspides ("White Shields") formed part of his army until his eventual retreat to Greece. There, he levied new phalangites to increase the size of his army, and so did his son Alexander II upon the death of his father in 272 BC.
 
 ## Stats
 
@@ -84,10 +88,10 @@ A further 8 factions can raise it in the provinces below.
 
 | Building | Also requires |
 |---|---|
-| Region Information Scroll | Garrison Building or Tier 1 Military Industrial Complex · [Military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms) · Deuteroi area of recruitment · Any Government \| Tier 2 Colony not built |
-| Indirect Rule | Garrison Building or Tier 1 Military Industrial Complex · Tier 1 Colony |
-| Direct Rule | Garrison Building or Tier 1 Military Industrial Complex · Tier 1 Colony |
-| Homeland | Garrison Building or Tier 1 Military Industrial Complex |
+| [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [Garrison Building](/Tarnholm/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms) · [Deuteroi area of recruitment](/Tarnholm/ris-wiki/wiki/tags-specialty-recruitment#deuteroi) · Any Government ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) or [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc)) \| [Tier 2 Colony not built](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+| [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) | [Garrison Building](/Tarnholm/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 1 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+| [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | [Garrison Building](/Tarnholm/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 1 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+| [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | [Garrison Building](/Tarnholm/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) |
 
 </details>
 
@@ -98,9 +102,5 @@ A further 8 factions can raise it in the provinces below.
 | Zone | Provinces |
 |---|---:|
 | [Deuteroi](/Tarnholm/ris-wiki/wiki/tags-specialty-recruitment#deuteroi) | 7 |
-
-## Description
-
-The word Deuteroi means "the second ones" in ancient Greek. There is no safe evidence for the application of this name to the levy phalangites of Epeiros, but it will be familiar for many RTW players from many mods, and while it has not always been used in the right context, the Epirote army really did have phalangites that were Deuteroi in the actual sense of the word. When Pyrrhos landed in Tarentum in the spring of 280 BC, he had the local militia trained as phalangites and equipped with white pelte shields (Dion. Hal. XX, 1, 2). These Leukaspides ("White Shields") formed part of his army until his eventual retreat to Greece. There, he levied new phalangites to increase the size of his army, and so did his son Alexander II upon the death of his father in 272 BC.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

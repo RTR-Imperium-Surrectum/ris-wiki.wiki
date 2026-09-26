@@ -2,11 +2,15 @@
 
 [← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_phalangites_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_phalangites.png" alt="Mercenary Phalangites unit card" width="164" align="right"></a>
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_phalangites_info.png" alt="Mercenary Phalangites info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_phalangites.png" alt="Mercenary Phalangites unit card" width="164" height="224" align="right">
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 
 **Class:** spearmen · **Category:** infantry · **Men per unit:** 60
+
+## Description
+
+Even though the training to fight in a Macedonian phalanx took a long time, we often find mercenary phalangites in Hellenistic armies. At the Battle of Raphia in 217 BC, for instance, the Ptolemies fielded 8000 Hoplite and Phalangite mercenaries (Polyb. V, 65, 4), while the Seleucids had 5000 men at their disposal (Polyb. V, 79, 9). Even the Achaian League, reputedly built on civic values and the honour of the citizen soldiers and being traditional Hoplite country, passed a decree under Aratos of Sikyon at the same time that "they were to keep up a mercenary force of eight thousand foot and five hundred horse" (Polyb. V, 91, 6). Increasing numbers of these mercenaries will have been phalangites, and they encompassed both men who might have fought as (mercenary) Hoplites in the past, and those who served in the regiments of defeated kings and warriors, such as Lysimachos, Pyrrhos or Ptolemaios Keraunos. Suddenly without a job, they offered their services to whoever would pay them best. Some of them might even have been part of foreign armies and were "rented" for a certain campaign or war, a practice known for some Achaians and Aitolians.
 
 ## Stats
 
@@ -93,9 +97,5 @@ _…and 26 more._
 
 > The **Recruitment cost** in the stats table above is the EDU figure the engine uses for
 > building-recruited units. What you actually pay for this unit is the pool price above.
-
-## Description
-
-Even though the training to fight in a Macedonian phalanx took a long time, we often find mercenary phalangites in Hellenistic armies. At the Battle of Raphia in 217 BC, for instance, the Ptolemies fielded 8000 Hoplite and Phalangite mercenaries (Polyb. V, 65, 4), while the Seleucids had 5000 men at their disposal (Polyb. V, 79, 9). Even the Achaian League, reputedly built on civic values and the honour of the citizen soldiers and being traditional Hoplite country, passed a decree under Aratos of Sikyon at the same time that "they were to keep up a mercenary force of eight thousand foot and five hundred horse" (Polyb. V, 91, 6). Increasing numbers of these mercenaries will have been phalangites, and they encompassed both men who might have fought as (mercenary) Hoplites in the past, and those who served in the regiments of defeated kings and warriors, such as Lysimachos, Pyrrhos or Ptolemaios Keraunos. Suddenly without a job, they offered their services to whoever would pay them best. Some of them might even have been part of foreign armies and were "rented" for a certain campaign or war, a practice known for some Achaians and Aitolians.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

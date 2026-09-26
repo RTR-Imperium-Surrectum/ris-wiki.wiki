@@ -2,9 +2,13 @@
 
 [← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/roman_evocatii_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/roman_evocatii.png" alt="Roman Evocati unit card" width="164" align="right"></a>
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/roman_evocatii_info.png" alt="Roman Evocati info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/roman_evocatii.png" alt="Roman Evocati unit card" width="164" height="224" align="right">
 
 **Class:** heavy · **Category:** infantry
+
+## Description
+
+Every Roman soldier, once he is armed and ready, is able to meet an attack from any quarter, at any time or place. He is equally prepared and in condition to fight as part of the whole army, or a section of it, or in maniples, or singly. (Polybius)
 
 ## Stats
 
@@ -73,9 +77,5 @@
 ## Who can recruit it
 
 _No recruitment route for this unit was found in the building files._
-
-## Description
-
-Every Roman soldier, once he is armed and ready, is able to meet an attack from any quarter, at any time or place. He is equally prepared and in condition to fight as part of the whole army, or a section of it, or in maniples, or singly. (Polybius)
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

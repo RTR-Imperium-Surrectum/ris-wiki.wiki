@@ -2,9 +2,15 @@
 
 [← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/bithynian_general_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/bithynian_general.png" alt="Bithynian General's Bodyguard unit card" width="164" align="right"></a>
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/bithynian_general_info.png" alt="Bithynian General's Bodyguard info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/bithynian_general.png" alt="Bithynian General's Bodyguard unit card" width="164" height="224" align="right">
 
 **Class:** heavy · **Category:** cavalry · **Men per unit:** 6
+
+## Description
+
+These men are shock cavalry, able to deliver a devastating charge attack. Subsequently, they are sufficiently trained to fight on in continued hand-to-hand combat.
+
+Like all general's guards, this unit is best committed to the fight at the point of crisis, when the general's inspirational leadership and the combat power of his picked men can tip the balance in your favour.
 
 ## Stats
 
@@ -81,15 +87,9 @@ A core roster unit for one faction, which can raise it anywhere it holds the rig
 
 | Building | Also requires |
 |---|---|
-| Direct Rule | Tier 3 Military Industrial Complex · Tier 2 Colony |
-| Homeland | Tier 2 Military Industrial Complex |
+| [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | [Tier 3 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 2 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+| [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) |
 
 </details>
-
-## Description
-
-These men are shock cavalry, able to deliver a devastating charge attack. Subsequently, they are sufficiently trained to fight on in continued hand-to-hand combat.
-
-Like all general's guards, this unit is best committed to the fight at the point of crisis, when the general's inspirational leadership and the combat power of his picked men can tip the balance in your favour.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

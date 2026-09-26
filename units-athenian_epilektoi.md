@@ -2,9 +2,13 @@
 
 [← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/athenian_epilektoi_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/athenian_epilektoi.png" alt="Athenian Epilektoi unit card" width="164" align="right"></a>
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/athenian_epilektoi_info.png" alt="Athenian Epilektoi info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/athenian_epilektoi.png" alt="Athenian Epilektoi unit card" width="164" height="224" align="right">
 
 **Class:** spearmen · **Category:** infantry · **Men per unit:** 40
+
+## Description
+
+The Epilektoi were small in number (possibly only 1000 men), but permanently kept on standby, different from basically all other military forces of Hellenistic Athens, bar some of the mercenaries who garrisoned the forts of Attica. Armed as Hoplites, the Epilektoi are recruited from among wealthy and brave citizens who could afford a full bronze muscle cuirass, a richly decorated Attic or Thracian helmet with engraved cheek guards and a bronze coated Aspis shield. Possibly some or all of them fought in the style of the Iphicratean Peltasts (Thompson 1983), but unfortunately this remains speculation. In any case, they are Athens’ best infantry unit and should be deployed wisely.
 
 ## Stats
 
@@ -80,13 +84,9 @@ A core roster unit for one faction, which can raise it anywhere it holds the rig
 
 | Building | Also requires |
 |---|---|
-| Direct Rule | Tier 3 Military Industrial Complex · Tier 2 Colony |
-| Homeland | Tier 2 Military Industrial Complex |
+| [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | [Tier 3 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 2 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+| [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) |
 
 </details>
-
-## Description
-
-The Epilektoi were small in number (possibly only 1000 men), but permanently kept on standby, different from basically all other military forces of Hellenistic Athens, bar some of the mercenaries who garrisoned the forts of Attica. Armed as Hoplites, the Epilektoi are recruited from among wealthy and brave citizens who could afford a full bronze muscle cuirass, a richly decorated Attic or Thracian helmet with engraved cheek guards and a bronze coated Aspis shield. Possibly some or all of them fought in the style of the Iphicratean Peltasts (Thompson 1983), but unfortunately this remains speculation. In any case, they are Athens’ best infantry unit and should be deployed wisely.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

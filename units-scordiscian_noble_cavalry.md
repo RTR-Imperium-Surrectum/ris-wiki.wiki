@@ -2,9 +2,13 @@
 
 [← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/scordiscian_noble_cavalry_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/scordiscian_noble_cavalry.png" alt="Scordiscian Noble Cavalry unit card" width="164" align="right"></a>
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/scordiscian_noble_cavalry_info.png" alt="Scordiscian Noble Cavalry info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/scordiscian_noble_cavalry.png" alt="Scordiscian Noble Cavalry unit card" width="164" height="224" align="right">
 
 **Class:** light · **Category:** cavalry
+
+## Description
+
+The Scordisci were, in ancient geography, a war-like tribe inhabiting the southern part of lower Pannonia, comprising parts of the present-day countries Austria, Croatia, Hungary, Serbia, Slovenia, Slovakia and Bosnia and Herzegovina, between the Savus (Sava), Dravus (Drava) and Danube rivers. Their tribal name may be connected to the name of the Scordus mountain (Šar mountain), which was located between Illyria and Paionia. The ancient writers refer to the Scordisci as a bloodthirsty people engaging in human sacrifice and drinking out of human skulls.
 
 ## Stats
 
@@ -84,11 +88,11 @@ Any faction holding one of the provinces below can field it.
 
 | Building | Also requires |
 |---|---|
-| Region Information Scroll | Tier 2 Military Industrial Complex · Scordiscian area of recruitment · Any Government \| Tier 2 Colony not built · Requires horses resource, if not available locally you can build Fine Horse Exports to supply it |
-| Indirect Rule | Tier 2 Military Industrial Complex · Tier 1 Colony · Requires horses resource, if not available locally you can build Fine Horse Exports to supply it |
-| Direct Rule | Tier 2 Military Industrial Complex · Tier 1 Colony · Requires horses resource, if not available locally you can build Fine Horse Exports to supply it |
-| Homeland | Tier 2 Military Industrial Complex |
-| Region Information Scroll | Tier 2 Military Industrial Complex · Scordiscian area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built |
+| [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Scordiscian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#scordiscian) · Any Government ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) or [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc)) \| [Tier 2 Colony not built](/Tarnholm/ris-wiki/wiki/buildings-colony) · Requires [horses](/Tarnholm/ris-wiki/wiki/goods-horses) resource, if not available locally you can build [Fine Horse Exports](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer) to supply it |
+| [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 1 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) · Requires [horses](/Tarnholm/ris-wiki/wiki/goods-horses) resource, if not available locally you can build [Fine Horse Exports](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer) to supply it |
+| [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 1 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) · Requires [horses](/Tarnholm/ris-wiki/wiki/goods-horses) resource, if not available locally you can build [Fine Horse Exports](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer) to supply it |
+| [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) |
+| [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Scordiscian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#scordiscian) · [Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta) or [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) \| [Tier 1 Colony not built](/Tarnholm/ris-wiki/wiki/buildings-colony) |
 
 </details>
 
@@ -99,9 +103,5 @@ Any faction holding one of the provinces below can field it.
 | Zone | Provinces |
 |---|---:|
 | [Scordiscian](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#scordiscian) | 2 |
-
-## Description
-
-The Scordisci were, in ancient geography, a war-like tribe inhabiting the southern part of lower Pannonia, comprising parts of the present-day countries Austria, Croatia, Hungary, Serbia, Slovenia, Slovakia and Bosnia and Herzegovina, between the Savus (Sava), Dravus (Drava) and Danube rivers. Their tribal name may be connected to the name of the Scordus mountain (Šar mountain), which was located between Illyria and Paionia. The ancient writers refer to the Scordisci as a bloodthirsty people engaging in human sacrifice and drinking out of human skulls.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

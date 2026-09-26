@@ -2,11 +2,15 @@
 
 [← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/perioikoi_phalangites_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/perioikoi_phalangites.png" alt="Perioikoi Phalangites unit card" width="164" align="right"></a>
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/perioikoi_phalangites_info.png" alt="Perioikoi Phalangites info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/perioikoi_phalangites.png" alt="Perioikoi Phalangites unit card" width="164" height="224" align="right">
 
 **Class:** spearmen · **Category:** infantry · **Men per unit:** 60
 
 **Reforms:** Unlocked by [The Kleomenean Reforms](/Tarnholm/ris-wiki/wiki/reforms-sparta_reforms_1) · Older units become this one with [The Kleomenean Reforms](/Tarnholm/ris-wiki/wiki/reforms-sparta_reforms_1)
+
+## Description
+
+Even the Perioikoi from the towns of Lakonia were eventually trained to fight in a Macedonian phalanx. Kleomenes equipped his pikemen with konos helmets, pelte shields, painted composite linothorakes, double pteryges and greaves. At the Battle of Sellasia, they were eventually overcome by the Antigonid Chalkaspides and Leukaspides. They performed well enough, however, to be retained by Kleomenes' successor, so that we can still find Spartan phalangites in the army of the 'tyrant' Machanidas in 207 BC (Polyb. XI, 15, 6).
 
 ## Stats
 
@@ -82,13 +86,9 @@ A core roster unit for one faction, which can raise it anywhere it holds the rig
 
 | Building | Also requires |
 |---|---|
-| Direct Rule | Tier 3 Military Industrial Complex · [The Kleomenean Reforms](/Tarnholm/ris-wiki/wiki/reforms-sparta_reforms_1) · Tier 2 Colony |
-| Homeland | Tier 2 Military Industrial Complex · [The Kleomenean Reforms](/Tarnholm/ris-wiki/wiki/reforms-sparta_reforms_1) |
+| [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | [Tier 3 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [The Kleomenean Reforms](/Tarnholm/ris-wiki/wiki/reforms-sparta_reforms_1) · [Tier 2 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+| [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [The Kleomenean Reforms](/Tarnholm/ris-wiki/wiki/reforms-sparta_reforms_1) |
 
 </details>
-
-## Description
-
-Even the Perioikoi from the towns of Lakonia were eventually trained to fight in a Macedonian phalanx. Kleomenes equipped his pikemen with konos helmets, pelte shields, painted composite linothorakes, double pteryges and greaves. At the Battle of Sellasia, they were eventually overcome by the Antigonid Chalkaspides and Leukaspides. They performed well enough, however, to be retained by Kleomenes' successor, so that we can still find Spartan phalangites in the army of the 'tyrant' Machanidas in 207 BC (Polyb. XI, 15, 6).
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

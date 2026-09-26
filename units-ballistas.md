@@ -2,9 +2,13 @@
 
 [← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/ballistas_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/ballistas.png" alt="Ballistas unit card" width="164" align="right"></a>
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/ballistas_info.png" alt="Ballistas info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/ballistas.png" alt="Ballistas unit card" width="164" height="224" align="right">
 
 **Class:** missile · **Category:** siege · **Men per unit:** 12
+
+## Description
+
+A Ballista is a sinew-powered weapon that looks like an enormous crossbow. It has tremendous range and can skewer files of men with a single bolt!
 
 ## Stats
 
@@ -81,15 +85,11 @@ Every faction, from its own buildings, with no regional gate.
 
 | Building | Also requires |
 |---|---|
-| Armourer (Industry) | Government Building · not `academic` |
-| Armourer (Industry) | Government Building · `academic` |
-| Foundry (Industry) | Government Building · not `academic` |
-| Foundry (Industry) | Government Building · `academic` |
+| [Armourer (Industry)](/Tarnholm/ris-wiki/wiki/buildings-smith) | Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd)) · not [Academies - Sharpens the minds and skills of our people, one lesson at a time](/Tarnholm/ris-wiki/wiki/buildings-academic) |
+| [Armourer (Industry)](/Tarnholm/ris-wiki/wiki/buildings-smith) | Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd)) · [Academies - Sharpens the minds and skills of our people, one lesson at a time](/Tarnholm/ris-wiki/wiki/buildings-academic) |
+| [Foundry (Industry)](/Tarnholm/ris-wiki/wiki/buildings-smith) | Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd)) · not [Academies - Sharpens the minds and skills of our people, one lesson at a time](/Tarnholm/ris-wiki/wiki/buildings-academic) |
+| [Foundry (Industry)](/Tarnholm/ris-wiki/wiki/buildings-smith) | Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd)) · [Academies - Sharpens the minds and skills of our people, one lesson at a time](/Tarnholm/ris-wiki/wiki/buildings-academic) |
 
 </details>
-
-## Description
-
-A Ballista is a sinew-powered weapon that looks like an enormous crossbow. It has tremendous range and can skewer files of men with a single bolt!
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

@@ -2,9 +2,13 @@
 
 [← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/dahaean_noble_cavalry_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/dahaean_noble_cavalry.png" alt="Dahaean Noble Cavalry unit card" width="164" align="right"></a>
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/dahaean_noble_cavalry_info.png" alt="Dahaean Noble Cavalry info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/dahaean_noble_cavalry.png" alt="Dahaean Noble Cavalry unit card" width="164" height="224" align="right">
 
 **Class:** heavy · **Category:** cavalry
+
+## Description
+
+The Dahae are not a subtle people....when they arm themselves for close combat, they layer themselves in scale armour, wield an enormous two-handed kontos lance, and as a back-up keep an iron-bound club to bash in the skulls of their enemies. These are the tribal leaders of the Dahae, men as unpleasant as they are ferocious. They prefer to watch from a distance as their countrymen riddle the enemy with arrows, then, when the moment is right, they charge and break the enemy formation like a ripe melon. While not as heavily armed as the Parthian Cataphracts, they move faster and are more easily able to circle round the enemy and find the weak point for their final charge.
 
 ## Stats
 
@@ -79,7 +83,7 @@ Any faction holding one of the provinces below can field it.
 
 | Building | Also requires |
 |---|---|
-| Region Information Scroll | Tier 2 Military Industrial Complex · Dahae area of recruitment · Dependency only \| Tier 1 Colony not built |
+| [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Dahae area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#dahae) · [Dependency only](/Tarnholm/ris-wiki/wiki/buildings-governmenta) \| [Tier 1 Colony not built](/Tarnholm/ris-wiki/wiki/buildings-colony) |
 
 </details>
 
@@ -90,9 +94,5 @@ Any faction holding one of the provinces below can field it.
 | Zone | Provinces |
 |---|---:|
 | [Dahae](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#dahae) | 8 |
-
-## Description
-
-The Dahae are not a subtle people....when they arm themselves for close combat, they layer themselves in scale armour, wield an enormous two-handed kontos lance, and as a back-up keep an iron-bound club to bash in the skulls of their enemies. These are the tribal leaders of the Dahae, men as unpleasant as they are ferocious. They prefer to watch from a distance as their countrymen riddle the enemy with arrows, then, when the moment is right, they charge and break the enemy formation like a ripe melon. While not as heavily armed as the Parthian Cataphracts, they move faster and are more easily able to circle round the enemy and find the weak point for their final charge.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

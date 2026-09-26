@@ -2,11 +2,15 @@
 
 [← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_iberian_noble_cavalry_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_iberian_noble_cavalry.png" alt="Mercenary Iberian Noble Cavalry unit card" width="164" align="right"></a>
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_iberian_noble_cavalry_info.png" alt="Mercenary Iberian Noble Cavalry info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_iberian_noble_cavalry.png" alt="Mercenary Iberian Noble Cavalry unit card" width="164" height="224" align="right">
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 
 **Class:** missile · **Category:** cavalry
+
+## Description
+
+The East was renowned for its horse-archers, and these one may have strongly participate in forging the legend. The wealthiest people of their homeland, Caucasian Iberia, their equipment and horses are some of the best. Indeed, they fight mainly as ranged cavalry, so they need light armours, but they won't recoil if they need to fight right in the middle of the melee. This led to a mix of light and heavy cavalry features, like a scale armour over the torso, but with rest of the body bare. They use the composite bow, which is one of the strongest bow that existed, yet a small one; this is the perfect weapon when fighting on a horse back.
 
 ## Stats
 
@@ -94,9 +98,5 @@ Some pools additionally restrict it to [Pontus](/Tarnholm/ris-wiki/wiki/factions
 
 > The **Recruitment cost** in the stats table above is the EDU figure the engine uses for
 > building-recruited units. What you actually pay for this unit is the pool price above.
-
-## Description
-
-The East was renowned for its horse-archers, and these one may have strongly participate in forging the legend. The wealthiest people of their homeland, Caucasian Iberia, their equipment and horses are some of the best. Indeed, they fight mainly as ranged cavalry, so they need light armours, but they won't recoil if they need to fight right in the middle of the melee. This led to a mix of light and heavy cavalry features, like a scale armour over the torso, but with rest of the body bare. They use the composite bow, which is one of the strongest bow that existed, yet a small one; this is the perfect weapon when fighting on a horse back.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

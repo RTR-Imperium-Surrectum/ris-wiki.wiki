@@ -2,11 +2,15 @@
 
 [← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/illyrian_spearmen_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/illyrian_spearmen.png" alt="Illyrian Epilektoi unit card" width="164" align="right"></a>
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/illyrian_spearmen_info.png" alt="Illyrian Epilektoi info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/illyrian_spearmen.png" alt="Illyrian Epilektoi unit card" width="164" height="224" align="right">
 
 **Class:** heavy · **Category:** infantry · **Men per unit:** 40
 
 **Reforms:** Unlocked by [Second wave of military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms_2), [Illyrian Epilektoi Reform](/Tarnholm/ris-wiki/wiki/reforms-illyrian_epilektoi_reforms)
+
+## Description
+
+Far and wide across the Greek and Roman worlds, the Illyrians are a byword for piracy, raids, and butchery. Their bloody legacy resounds across the ravaged coasts of Epirus, Italia, and Achaea; their skill as warriors acknowledged the world over. Yet, bravery and bloodlust are poor defense indeed against the lethal sting of an iron-tipped arrow or the stab of a Roman gladius. Therefore, Illyrian Heavy Infantry have made their entrance. Wearing bronze corselets, the distinctive Illyrian helm and bearing a large rectangular shield, these men are well-protected indeed. Yet their prowess at killing is in no way impeded by this armor; they remain free to use their lethal javelins and sharpened blades. Given half a chance, these men will rip apart all who stand in the way of their booty and loot.
 
 ## Stats
 
@@ -87,10 +91,10 @@ Any faction holding one of the provinces below can field it.
 
 | Building | Also requires |
 |---|---|
-| Region Information Scroll | Tier 3 Military Industrial Complex · [Second wave of military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms_2) · Southern illyrian area of recruitment · not Dardanian area of recruitment · Any Government \| Tier 2 Colony not built |
-| Direct Rule | Tier 3 Military Industrial Complex · [Illyrian Epilektoi Reform](/Tarnholm/ris-wiki/wiki/reforms-illyrian_epilektoi_reforms) · Tier 2 Colony |
-| Homeland | Tier 2 Military Industrial Complex · [Illyrian Epilektoi Reform](/Tarnholm/ris-wiki/wiki/reforms-illyrian_epilektoi_reforms) |
-| Region Information Scroll | Tier 2 Military Industrial Complex · [Second wave of military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms_2) · Southern illyrian area of recruitment · not Dardanian area of recruitment · Dependency only \| Tier 1 Colony not built |
+| [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [Tier 3 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Second wave of military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms_2) · [Southern Illyrian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#southern-illyrian) · not [Dardanian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#dardanian) · Any Government ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) or [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc)) \| [Tier 2 Colony not built](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+| [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | [Tier 3 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Illyrian Epilektoi Reform](/Tarnholm/ris-wiki/wiki/reforms-illyrian_epilektoi_reforms) · [Tier 2 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+| [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Illyrian Epilektoi Reform](/Tarnholm/ris-wiki/wiki/reforms-illyrian_epilektoi_reforms) |
+| [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Second wave of military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms_2) · [Southern Illyrian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#southern-illyrian) · not [Dardanian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#dardanian) · [Dependency only](/Tarnholm/ris-wiki/wiki/buildings-governmenta) \| [Tier 1 Colony not built](/Tarnholm/ris-wiki/wiki/buildings-colony) |
 
 </details>
 
@@ -101,9 +105,5 @@ Any faction holding one of the provinces below can field it.
 | Zone | Provinces |
 |---|---:|
 | [Southern illyrian](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#southern-illyrian) | 29 |
-
-## Description
-
-Far and wide across the Greek and Roman worlds, the Illyrians are a byword for piracy, raids, and butchery. Their bloody legacy resounds across the ravaged coasts of Epirus, Italia, and Achaea; their skill as warriors acknowledged the world over. Yet, bravery and bloodlust are poor defense indeed against the lethal sting of an iron-tipped arrow or the stab of a Roman gladius. Therefore, Illyrian Heavy Infantry have made their entrance. Wearing bronze corselets, the distinctive Illyrian helm and bearing a large rectangular shield, these men are well-protected indeed. Yet their prowess at killing is in no way impeded by this armor; they remain free to use their lethal javelins and sharpened blades. Given half a chance, these men will rip apart all who stand in the way of their booty and loot.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

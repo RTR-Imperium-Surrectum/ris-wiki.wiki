@@ -2,11 +2,27 @@
 
 [← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/gortynian_thureophoroi_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/gortynian_thureophoroi.png" alt="Gortynian Thureophoroi unit card" width="164" align="right"></a>
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/gortynian_thureophoroi_info.png" alt="Gortynian Thureophoroi info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/gortynian_thureophoroi.png" alt="Gortynian Thureophoroi unit card" width="164" height="224" align="right">
 
 **Class:** spearmen · **Category:** infantry · **Men per unit:** 40
 
 **Reforms:** Unlocked by [Second wave of military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms_2), [Gortynian Reforms](/Tarnholm/ris-wiki/wiki/reforms-gortyn_reforms)
+
+## Description
+
+The proliferation of thureophoroi in Hellenistic militaries reached even the island of Crete. Here, they were utilised in much the same fashion as they were used by the warring polities of the mainland, with some regional variations. The Gortynian Thureophoros traded in his javelins for a short sword (xiphos), while his shield (thureos) was slightly curved compared to those of his foreign contemporaries. More typical were their clothing and protective equipment. The Gortynian Thureophoroi wore a mix of helmet styles, tunics, linothorakes with pteryges, as well as,  occasionally, bronze greaves.
+
+While one might see the Gortynian Thureophoroi as hamstringed due to their lack of javelins, the true value of this unit lies in their mobility as a spear-armed unit. They are best-utilised as a mobile reserve, or deployed on the flanks, where they will acquit themselves well in close-quarter combat and flanking manoeuvres.
+
+### Historical background
+
+‘‘Gortyna was one of the trio of great Kretan towns, and is called by Homer ‘the well-walled’.” – (Merriam, Law Code of the Kretan Gortyna (1885), p. 325)
+
+Also known as Gortyn or Gortys, the city was supposedly home to the tree under which Zeus and Europa spent their first night together. This is not the only time that Gortyn is linked with Greek mythology, as it also makes an appearance in Homer’s Odyssey, as well as in the Iliad. It is said that the Cretans of Knossos and Gortyn were led by “the famous spearman Idomeneus” (Hom., Illiad 2.646). Gortyna had already been settled during the Minoan period, where it was subject to the rule of the city-state Phaistos (Bennet, Knossos in Context (1990), p. 200).
+
+It was sometime in the 3rd or 2nd century BC that Gortyn would subjugate Phaistos during its period of expansion, which saw Gortyna attempting to partition Crete between itself and Knossos with the Lyttian war of 220-216 BC. This caused internal strife in Gortyn, however, which saw the young men of Gortyna oppose the war against Lyttos (Polyb. 4.53). It is hypothesised that the dominant position of Gortyna and Knossos may, without external interference, have continued to result “in the eventual division of the island into larger territories [… ] under a number of “super-states,” such as […] Gortyna” (Bennet, Knossos in Context (1990), pp. 201-203). Though Polybius (4.53) attests that Gortyna along with Knossos “had a short time previously reduced the whole island under their control”, the long-term partitioning of Crete between “super-states” did not occur, and Crete was ultimately conquered in the 1st century BC, where Gortyna was established as the capital of the Roman province of Crete.
+
+Thureophoroi were widely available as mercenaries throughout the Hellenic world, and were typically deployed along the flanks of the heavily armoured hoplite phalanx (Ma, Fighting poleis of the Hellenistic World (2009), p. 357). The thureophoroi fulfilled their role as a mobile reserve, capable of reinforcing faltering troops or being committed to the defence of an army’s flanks (Taylor, Celtic Military Equipment in the Ancient Mediterranean (2024), p. 591). In RIS, the Gortynian Thureophoroi are distinguished from their counterparts by their equipment. Their oval shields are slightly curved, and they lack the javelins that other thureophoroi units possess. This distinction is based on a Gortynian stele from the Heraklion Archaeological Museum, which is dated to the late 3rd or early 2nd century BC, which presents a thureophoros with a xiphos (short sword) and spear, with a bent thureos (shield) and without any javelins. They are armoured in a similar fashion, however, bearing plumed Konos helmets, as well as Thracian, Chalcidian, and Askalon helmets. This compliments their mix of Greek tunics and linothoraxes with pteryges and occasional bronze greaves.
 
 ## Stats
 
@@ -84,10 +100,10 @@ Any faction holding one of the provinces below can field it.
 
 | Building | Also requires |
 |---|---|
-| Region Information Scroll | Garrison Building or Tier 1 Military Industrial Complex · [Second wave of military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms_2) · Gortynian area of recruitment · Any Government \| Tier 2 Colony not built |
-| Indirect Rule | Garrison Building or Tier 1 Military Industrial Complex · [Gortynian Reforms](/Tarnholm/ris-wiki/wiki/reforms-gortyn_reforms) · Tier 1 Colony |
-| Direct Rule | Garrison Building or Tier 1 Military Industrial Complex · [Gortynian Reforms](/Tarnholm/ris-wiki/wiki/reforms-gortyn_reforms) · Tier 1 Colony |
-| Homeland | Garrison Building or Tier 1 Military Industrial Complex · [Gortynian Reforms](/Tarnholm/ris-wiki/wiki/reforms-gortyn_reforms) |
+| [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [Garrison Building](/Tarnholm/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Second wave of military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms_2) · [Gortynian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#gortynian) · Any Government ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) or [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc)) \| [Tier 2 Colony not built](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+| [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) | [Garrison Building](/Tarnholm/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Gortynian Reforms](/Tarnholm/ris-wiki/wiki/reforms-gortyn_reforms) · [Tier 1 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+| [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | [Garrison Building](/Tarnholm/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Gortynian Reforms](/Tarnholm/ris-wiki/wiki/reforms-gortyn_reforms) · [Tier 1 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+| [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | [Garrison Building](/Tarnholm/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Gortynian Reforms](/Tarnholm/ris-wiki/wiki/reforms-gortyn_reforms) |
 
 </details>
 
@@ -98,21 +114,5 @@ Any faction holding one of the provinces below can field it.
 | Zone | Provinces |
 |---|---:|
 | [Gortynian](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#gortynian) | 1 |
-
-## Description
-
-The proliferation of thureophoroi in Hellenistic militaries reached even the island of Crete. Here, they were utilised in much the same fashion as they were used by the warring polities of the mainland, with some regional variations. The Gortynian Thureophoros traded in his javelins for a short sword (xiphos), while his shield (thureos) was slightly curved compared to those of his foreign contemporaries. More typical were their clothing and protective equipment. The Gortynian Thureophoroi wore a mix of helmet styles, tunics, linothorakes with pteryges, as well as,  occasionally, bronze greaves.
-
-While one might see the Gortynian Thureophoroi as hamstringed due to their lack of javelins, the true value of this unit lies in their mobility as a spear-armed unit. They are best-utilised as a mobile reserve, or deployed on the flanks, where they will acquit themselves well in close-quarter combat and flanking manoeuvres.
-
-### Historical background
-
-‘‘Gortyna was one of the trio of great Kretan towns, and is called by Homer ‘the well-walled’.” – (Merriam, Law Code of the Kretan Gortyna (1885), p. 325)
-
-Also known as Gortyn or Gortys, the city was supposedly home to the tree under which Zeus and Europa spent their first night together. This is not the only time that Gortyn is linked with Greek mythology, as it also makes an appearance in Homer’s Odyssey, as well as in the Iliad. It is said that the Cretans of Knossos and Gortyn were led by “the famous spearman Idomeneus” (Hom., Illiad 2.646). Gortyna had already been settled during the Minoan period, where it was subject to the rule of the city-state Phaistos (Bennet, Knossos in Context (1990), p. 200).
-
-It was sometime in the 3rd or 2nd century BC that Gortyn would subjugate Phaistos during its period of expansion, which saw Gortyna attempting to partition Crete between itself and Knossos with the Lyttian war of 220-216 BC. This caused internal strife in Gortyn, however, which saw the young men of Gortyna oppose the war against Lyttos (Polyb. 4.53). It is hypothesised that the dominant position of Gortyna and Knossos may, without external interference, have continued to result “in the eventual division of the island into larger territories [… ] under a number of “super-states,” such as […] Gortyna” (Bennet, Knossos in Context (1990), pp. 201-203). Though Polybius (4.53) attests that Gortyna along with Knossos “had a short time previously reduced the whole island under their control”, the long-term partitioning of Crete between “super-states” did not occur, and Crete was ultimately conquered in the 1st century BC, where Gortyna was established as the capital of the Roman province of Crete.
-
-Thureophoroi were widely available as mercenaries throughout the Hellenic world, and were typically deployed along the flanks of the heavily armoured hoplite phalanx (Ma, Fighting poleis of the Hellenistic World (2009), p. 357). The thureophoroi fulfilled their role as a mobile reserve, capable of reinforcing faltering troops or being committed to the defence of an army’s flanks (Taylor, Celtic Military Equipment in the Ancient Mediterranean (2024), p. 591). In RIS, the Gortynian Thureophoroi are distinguished from their counterparts by their equipment. Their oval shields are slightly curved, and they lack the javelins that other thureophoroi units possess. This distinction is based on a Gortynian stele from the Heraklion Archaeological Museum, which is dated to the late 3rd or early 2nd century BC, which presents a thureophoros with a xiphos (short sword) and spear, with a bent thureos (shield) and without any javelins. They are armoured in a similar fashion, however, bearing plumed Konos helmets, as well as Thracian, Chalcidian, and Askalon helmets. This compliments their mix of Greek tunics and linothoraxes with pteryges and occasional bronze greaves.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

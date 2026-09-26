@@ -2,9 +2,13 @@
 
 [← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/legioiv_flavia_felix_first_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/legioiv_flavia_felix_first.png" alt="IIII Flavia Felix 1st unit card" width="164" align="right"></a>
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/legioiv_flavia_felix_first_info.png" alt="IIII Flavia Felix 1st info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/legioiv_flavia_felix_first.png" alt="IIII Flavia Felix 1st unit card" width="164" height="224" align="right">
 
 **Class:** heavy · **Category:** infantry
+
+## Description
+
+Legio IV Flavia Felix (serene Flavian legion), was levied by Vespasian in 70, from the ashes of the Legio IV Macedonica. The legion was active in Moesia Superior well into the first half of the 4th century. The legion symbol was a lion.
 
 ## Stats
 
@@ -73,9 +77,5 @@
 ## Who can recruit it
 
 _No recruitment route for this unit was found in the building files._
-
-## Description
-
-Legio IV Flavia Felix (serene Flavian legion), was levied by Vespasian in 70, from the ashes of the Legio IV Macedonica. The legion was active in Moesia Superior well into the first half of the 4th century. The legion symbol was a lion.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

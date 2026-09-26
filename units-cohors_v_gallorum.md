@@ -2,9 +2,13 @@
 
 [← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/cohors_v_gallorum_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/cohors_v_gallorum.png" alt="Cohors V Gallorum unit card" width="164" align="right"></a>
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/cohors_v_gallorum_info.png" alt="Cohors V Gallorum info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/cohors_v_gallorum.png" alt="Cohors V Gallorum unit card" width="164" height="224" align="right">
 
 **Class:** spearmen · **Category:** infantry
+
+## Description
+
+The Emperor Augustus' reforms of the Roman army resulted in the creation of the Auxilia cohorts that were recruited from the free non-citizens (or "peregrini") of the Empire. These were needed to add extra manpower to the Imperial army but at a far lower cost than a legion of citizen-legionaries. The auxilia were recruited from every corner of the empire, and their unit names usually reflect the tribe or area from which they came. The auxiliary cohorts were either "quingenaria" ("five-hundred-strong") or "milliaria" ("one-thousand-strong"), which were 480 men, and 800 men strong respectively. Though some units were recruited especially as light troops, skirmishers, or archers, most units of auxilia were heavy infantry that fought in much the same way as their legionary counterparts.
 
 ## Stats
 
@@ -73,9 +77,5 @@
 ## Who can recruit it
 
 _No recruitment route for this unit was found in the building files._
-
-## Description
-
-The Emperor Augustus' reforms of the Roman army resulted in the creation of the Auxilia cohorts that were recruited from the free non-citizens (or "peregrini") of the Empire. These were needed to add extra manpower to the Imperial army but at a far lower cost than a legion of citizen-legionaries. The auxilia were recruited from every corner of the empire, and their unit names usually reflect the tribe or area from which they came. The auxiliary cohorts were either "quingenaria" ("five-hundred-strong") or "milliaria" ("one-thousand-strong"), which were 480 men, and 800 men strong respectively. Though some units were recruited especially as light troops, skirmishers, or archers, most units of auxilia were heavy infantry that fought in much the same way as their legionary counterparts.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

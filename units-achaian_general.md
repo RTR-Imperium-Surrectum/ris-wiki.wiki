@@ -2,11 +2,25 @@
 
 [← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/achaian_general_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/achaian_general.png" alt="Achaian General's Bodyguard unit card" width="164" align="right"></a>
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/achaian_general_info.png" alt="Achaian General's Bodyguard info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/achaian_general.png" alt="Achaian General's Bodyguard unit card" width="164" height="224" align="right">
 
 **Class:** heavy · **Category:** cavalry · **Men per unit:** 6
 
 **Reforms:** No longer recruitable after [The Decree of Aratos](/Tarnholm/ris-wiki/wiki/reforms-achaea_reforms_1) · Becomes a newer unit with [The Decree of Aratos](/Tarnholm/ris-wiki/wiki/reforms-achaea_reforms_1)
+
+## Description
+
+The Achaian Xystophoroi lack the tactical training of their Macedonian counterparts, but are very similarly equipped. Carrying a long two-pointed wooden lance, the xyston; these horsemen rely on the devastating effect of a rapid charge rather than on heavy armour or shields. Even if too poorly trained to survive proper frontal engagements with the enemy, these early Achaian Xystophoroi are a useful unit to charge down and hunt enemy skirmishers or other light units.
+
+### Historical background
+
+The Xystophoroi were the cavalry introduced into Greek warfare by Philip II and his son Alexander the Great of Macedon. They were named after the xyston, a wooden lance of 3.5 to 4.25m length with two pointy ends (the exact length remains a topic of hot debate among historians, however, cf. Bugh, Greek Cavalry 2020, pp. 73-74). Rather than to rely on heavy armour and shields like the horsemen of e.g. Celts or Thracians, the Xystophoroi relied on the devastating effect of a rapid charge with their long lances. Alexander used them to great effect and his Hetairoi were armed in the same way. Impressed by the successes of Alexander’s cavalry, most Greeks soon swapped their cavalry spears for the longer lances – including the Achaians (Head, Armies 1982, p. 117).
+
+However, equipment is not everything, and the Achaians soon realised that fighting with a sarissa on horseback was not much easier than using it in the Macedonian phalanx – something they also only adopted much later (cf. description of Achaian phalangites). Therefore, they were not very efficient on the battlefield and it would take them until the reforms of Philopoimen of Megalopolis (253-183/182 BC) in 207 BC to address their weaknesses. The historian Polybios (ca. 200-118 BC), himself a former cavalry officer of the Achaian League, gives the following account (Polyb. X, 22, 6-7; 23, 1-8):
+
+"6 Being appointed by the Achaians to the command of the cavalry at this time and finding the regiments in every way disorganised and the men dispirited, 7 he made them in a short time not only superior to what they had been but superior to the enemy by submitting them to a course of real training and inspiring them with such zeal as could not fail to ensure success [...] 23, 1 The movements in which he thought the cavalry should be trained, as being applicable to all circumstances, were as follows. 2 Each separate horseman must learn to wheel his horse to the left or to the right and also to wheel round and again return. 3 In sections and double sections they were to wheel so as to describe either a quarter, a half, or three-quarters of a circle and next to dash out at full speed from either of the wings or from the centre in single or double companies and then reining in to resume their formation in troops, squadrons, or regiments. 5 Besides this they must be able to extend their line on either wing either by filling up intervals or by bringing up men from the rear. 6 He considered that deployment by wheeling required no practice, as it was much the same thing as falling into marching order. 7 After this they were to practise charging and retiring in every kind of formation until they could advance at a tremendous pace but without falling out of line or column, keeping at the same time the proper distances between the squadrons, 8 as he considered that nothing was more dangerous or ineffectual than cavalry which have broken their order in squadrons and choose to engage the enemy while in this state.”
+
+This makes the inferiority of the early Achaian horsemen very clear. Though equipped like other Xystophoroi, they were unable to perform tactical manoeuvres due to poor training. The mountainous region of Achaia on the northern Peloponnese had no great cavalry traditions and the local nobility was probably not keen to devote their time to horse riding lessons. Yet, the early Achaian Xystophoroi are a useful unit to charge down and hunt enemy skirmishers or other light units. The best men of the cavalry are assigned to guard the commanders of the armies and they will die for Achaia.
 
 ## Stats
 
@@ -85,23 +99,9 @@ A core roster unit for one faction, which can raise it anywhere it holds the rig
 
 | Building | Also requires |
 |---|---|
-| Direct Rule | Tier 3 Military Industrial Complex · not [The Decree of Aratos](/Tarnholm/ris-wiki/wiki/reforms-achaea_reforms_1) · Tier 2 Colony |
-| Homeland | Tier 2 Military Industrial Complex · not [The Decree of Aratos](/Tarnholm/ris-wiki/wiki/reforms-achaea_reforms_1) |
+| [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | [Tier 3 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · not [The Decree of Aratos](/Tarnholm/ris-wiki/wiki/reforms-achaea_reforms_1) · [Tier 2 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+| [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · not [The Decree of Aratos](/Tarnholm/ris-wiki/wiki/reforms-achaea_reforms_1) |
 
 </details>
-
-## Description
-
-The Achaian Xystophoroi lack the tactical training of their Macedonian counterparts, but are very similarly equipped. Carrying a long two-pointed wooden lance, the xyston; these horsemen rely on the devastating effect of a rapid charge rather than on heavy armour or shields. Even if too poorly trained to survive proper frontal engagements with the enemy, these early Achaian Xystophoroi are a useful unit to charge down and hunt enemy skirmishers or other light units.
-
-### Historical background
-
-The Xystophoroi were the cavalry introduced into Greek warfare by Philip II and his son Alexander the Great of Macedon. They were named after the xyston, a wooden lance of 3.5 to 4.25m length with two pointy ends (the exact length remains a topic of hot debate among historians, however, cf. Bugh, Greek Cavalry 2020, pp. 73-74). Rather than to rely on heavy armour and shields like the horsemen of e.g. Celts or Thracians, the Xystophoroi relied on the devastating effect of a rapid charge with their long lances. Alexander used them to great effect and his Hetairoi were armed in the same way. Impressed by the successes of Alexander’s cavalry, most Greeks soon swapped their cavalry spears for the longer lances – including the Achaians (Head, Armies 1982, p. 117).
-
-However, equipment is not everything, and the Achaians soon realised that fighting with a sarissa on horseback was not much easier than using it in the Macedonian phalanx – something they also only adopted much later (cf. description of Achaian phalangites). Therefore, they were not very efficient on the battlefield and it would take them until the reforms of Philopoimen of Megalopolis (253-183/182 BC) in 207 BC to address their weaknesses. The historian Polybios (ca. 200-118 BC), himself a former cavalry officer of the Achaian League, gives the following account (Polyb. X, 22, 6-7; 23, 1-8):
-
-"6 Being appointed by the Achaians to the command of the cavalry at this time and finding the regiments in every way disorganised and the men dispirited, 7 he made them in a short time not only superior to what they had been but superior to the enemy by submitting them to a course of real training and inspiring them with such zeal as could not fail to ensure success [...] 23, 1 The movements in which he thought the cavalry should be trained, as being applicable to all circumstances, were as follows. 2 Each separate horseman must learn to wheel his horse to the left or to the right and also to wheel round and again return. 3 In sections and double sections they were to wheel so as to describe either a quarter, a half, or three-quarters of a circle and next to dash out at full speed from either of the wings or from the centre in single or double companies and then reining in to resume their formation in troops, squadrons, or regiments. 5 Besides this they must be able to extend their line on either wing either by filling up intervals or by bringing up men from the rear. 6 He considered that deployment by wheeling required no practice, as it was much the same thing as falling into marching order. 7 After this they were to practise charging and retiring in every kind of formation until they could advance at a tremendous pace but without falling out of line or column, keeping at the same time the proper distances between the squadrons, 8 as he considered that nothing was more dangerous or ineffectual than cavalry which have broken their order in squadrons and choose to engage the enemy while in this state.”
-
-This makes the inferiority of the early Achaian horsemen very clear. Though equipped like other Xystophoroi, they were unable to perform tactical manoeuvres due to poor training. The mountainous region of Achaia on the northern Peloponnese had no great cavalry traditions and the local nobility was probably not keen to devote their time to horse riding lessons. Yet, the early Achaian Xystophoroi are a useful unit to charge down and hunt enemy skirmishers or other light units. The best men of the cavalry are assigned to guard the commanders of the armies and they will die for Achaia.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

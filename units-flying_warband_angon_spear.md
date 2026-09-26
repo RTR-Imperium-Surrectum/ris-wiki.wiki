@@ -2,11 +2,15 @@
 
 [← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/flying_warband_angon_spear_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/flying_warband_angon_spear.png" alt="Flying Warband (Angons and Spears) unit card" width="164" align="right"></a>
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/flying_warband_angon_spear_info.png" alt="Flying Warband (Angons and Spears) info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/flying_warband_angon_spear.png" alt="Flying Warband (Angons and Spears) unit card" width="164" height="224" align="right">
 
 **Class:** spearmen · **Category:** infantry
 
 **Reforms:** Unlocked by [Spoils of War](/Tarnholm/ris-wiki/wiki/reforms-suebi_reforms_2)
+
+## Description
+
+These men acted as a dedicated flanking force called a flying company by Vegetius, which used its mobility as its chief weapon against an enemy (Vegetius, De Re Militari, 3.19.2). Vegetius refers to a unit that had clearly evolved out of the earlier freemen hundreds. Whether these men belonged to a warband is not stated clearly, but a warband would have needed its own swift-footed infantry either way since the later warbands successfully grew to the size of small armies.
 
 ## Stats
 
@@ -84,13 +88,9 @@ A core roster unit for 13 factions, each able to raise it anywhere they hold the
 
 | Building | Also requires |
 |---|---|
-| Direct Rule | Tier 2 Military Industrial Complex · [Spoils of War](/Tarnholm/ris-wiki/wiki/reforms-suebi_reforms_2) · Tier 2 Colony |
-| Homeland | Tier 2 Military Industrial Complex · [Spoils of War](/Tarnholm/ris-wiki/wiki/reforms-suebi_reforms_2) |
+| [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Spoils of War](/Tarnholm/ris-wiki/wiki/reforms-suebi_reforms_2) · [Tier 2 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+| [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Spoils of War](/Tarnholm/ris-wiki/wiki/reforms-suebi_reforms_2) |
 
 </details>
-
-## Description
-
-These men acted as a dedicated flanking force called a flying company by Vegetius, which used its mobility as its chief weapon against an enemy (Vegetius, De Re Militari, 3.19.2). Vegetius refers to a unit that had clearly evolved out of the earlier freemen hundreds. Whether these men belonged to a warband is not stated clearly, but a warband would have needed its own swift-footed infantry either way since the later warbands successfully grew to the size of small armies.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

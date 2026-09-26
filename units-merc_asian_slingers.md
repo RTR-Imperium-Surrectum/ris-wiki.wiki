@@ -2,11 +2,15 @@
 
 [← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_asian_slingers_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_asian_slingers.png" alt="Mercenary Asian Slingers unit card" width="164" align="right"></a>
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_asian_slingers_info.png" alt="Mercenary Asian Slingers info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_asian_slingers.png" alt="Mercenary Asian Slingers unit card" width="164" height="224" align="right">
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 
 **Class:** missile · **Category:** infantry
+
+## Description
+
+The people of Western Asia are diverse, numerous, and fierce, and have a long tradition in warfare. These slingers are highly skilled missile troops but are at a huge disadvantage in hand-to-hand combat, especially against cavalry. They can maintain a sustained and concentrated barrage on enemies and then fall back rapidly to avoid hand-to-hand combat. Slingers carry a shoulder bag with many pieces of lead shot (they can also use stones picked up on the battlefield) and several spare slings including slings of different length for greater or lesser range. Other than a knife and a small shield, they carry no other equipment.
 
 ## Stats
 
@@ -92,9 +96,5 @@ _…and 136 more._
 
 > The **Recruitment cost** in the stats table above is the EDU figure the engine uses for
 > building-recruited units. What you actually pay for this unit is the pool price above.
-
-## Description
-
-The people of Western Asia are diverse, numerous, and fierce, and have a long tradition in warfare. These slingers are highly skilled missile troops but are at a huge disadvantage in hand-to-hand combat, especially against cavalry. They can maintain a sustained and concentrated barrage on enemies and then fall back rapidly to avoid hand-to-hand combat. Slingers carry a shoulder bag with many pieces of lead shot (they can also use stones picked up on the battlefield) and several spare slings including slings of different length for greater or lesser range. Other than a knife and a small shield, they carry no other equipment.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

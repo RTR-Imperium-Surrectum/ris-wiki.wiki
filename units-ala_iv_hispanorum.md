@@ -2,9 +2,13 @@
 
 [← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/ala_iv_hispanorum_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/ala_iv_hispanorum.png" alt="Ala IIII Hispanorum Campagonum Equestrus unit card" width="164" align="right"></a>
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/ala_iv_hispanorum_info.png" alt="Ala IIII Hispanorum Campagonum Equestrus info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/ala_iv_hispanorum.png" alt="Ala IIII Hispanorum Campagonum Equestrus unit card" width="164" height="224" align="right">
 
 **Class:** heavy · **Category:** cavalry
+
+## Description
+
+Ala IV Hispanorum Campagonvm Equestrvs was an auxiliary unit of cavalry of Roman imperial army of the type quinquagenaria of cavalry. It was recruited in Hispania, and its name, Hispanorum, indicates that it was recruited from all the Roman provinces of the Peninsula, unlike other orders of recruitment directed to specific towns.
 
 ## Stats
 
@@ -73,9 +77,5 @@
 ## Who can recruit it
 
 _No recruitment route for this unit was found in the building files._
-
-## Description
-
-Ala IV Hispanorum Campagonvm Equestrvs was an auxiliary unit of cavalry of Roman imperial army of the type quinquagenaria of cavalry. It was recruited in Hispania, and its name, Hispanorum, indicates that it was recruited from all the Roman provinces of the Peninsula, unlike other orders of recruitment directed to specific towns.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

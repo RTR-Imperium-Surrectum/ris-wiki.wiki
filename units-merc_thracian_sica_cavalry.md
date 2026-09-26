@@ -2,13 +2,23 @@
 
 [← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_thracian_sica_cavalry_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_thracian_sica_cavalry.png" alt="Mercenary Thracian Sica Cavalry unit card" width="164" align="right"></a>
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_thracian_sica_cavalry_info.png" alt="Mercenary Thracian Sica Cavalry info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_thracian_sica_cavalry.png" alt="Mercenary Thracian Sica Cavalry unit card" width="164" height="224" align="right">
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 
 **Class:** light · **Category:** cavalry · **Men per unit:** 30
 
 **Reforms:** Unlocked by [Thracian Sica Cavalry Reforms](/Tarnholm/ris-wiki/wiki/reforms-thracian_sica_cavalry_reforms)
+
+## Description
+
+Mercenary Thracian Sica Cavalry is a reform unit in the region of Thrace. They are protected by Chalcidian and Attic helmets, thureos shields, and greaves. Wearing Thracian patterned tunics, their offensive equipment consists of javelins and the iconic sicas: sharp curved swords that can easily cut off the limbs of any person on the receiving end! These men are a very effective melee unit that can stay in prolonged combat much longer than either lancers or hippakontistai.
+
+### Historical background
+
+The Thracian sica was a curved sword, slightly shorter than the romphaia. The word was probably the Roman name for curved swords and knives in general, as they also called the swords of Thracian gladiators and Celtic knives sicas (Webber, The Gods of Battle (2011), ch. The Sica – Sword or Romphaia?). Similar to the romphaia or the falx, the curve of the sica allowed it to easily cut through limbs. Valerius Maximus (III. 2. 12) says a Thracian rider in the service of the Pergamene usurper Aristonikos cut off the head of the consul Crassus with a sica in 130 BC, and according to 2 Macc. XII, 32-35, in the battle of Marissa in 163 BC, a Thracian horseman in Seleucid service cut off the arm of a Jewish rebel, probably with his sica. It was less unwieldy than a romphaia and thus allowed for better usage on horseback.
+
+The adoption of the thureos (oblong shield) must have happened before the Celtic invasion of Greece in 279 BC, as it appears in earlier sources (Webber (2011) ch. New Shields). A Thracian cavalryman on a tombstone from Abdera is armed with a thureos (Sekunda, Seleucid Army (1993), fig. 22) and Thracian cavalry continued carrying oval shields well into the time of their Roman service (tombstone of Rufus Sita, RIB 121). For clothing, the Thracian sica cavalrymen wear white tunics with black underlayers, and are additionally equipped with greaves (Plut. Aemilius 18, 5), and javelins. Their Chalcidian and Thraco-Attic helmets were widespread in Thrace at the time, as can be seen on the tomb painting of the royal necropolis in Kazanlak and in Thracian findings (Chalcidian helmet in the grave of Seuthes III: Marazov, Philomele's Tongue (2011), p. 174).
 
 ## Stats
 
@@ -93,19 +103,9 @@ A core roster unit for 7 factions, each able to raise it anywhere they hold the 
 
 | Building | Also requires |
 |---|---|
-| Direct Rule | Tier 2 Military Industrial Complex · Tier 2 Colony · [Thracian Sica Cavalry Reforms](/Tarnholm/ris-wiki/wiki/reforms-thracian_sica_cavalry_reforms) · Requires horses resource, if not available locally you can build Fine Horse Exports to supply it |
-| Homeland | Garrison Building or Tier 1 Military Industrial Complex · [Thracian Sica Cavalry Reforms](/Tarnholm/ris-wiki/wiki/reforms-thracian_sica_cavalry_reforms) · Requires horses resource, if not available locally you can build Fine Horse Exports to supply it |
+| [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 2 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) · [Thracian Sica Cavalry Reforms](/Tarnholm/ris-wiki/wiki/reforms-thracian_sica_cavalry_reforms) · Requires [horses](/Tarnholm/ris-wiki/wiki/goods-horses) resource, if not available locally you can build [Fine Horse Exports](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer) to supply it |
+| [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | [Garrison Building](/Tarnholm/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Thracian Sica Cavalry Reforms](/Tarnholm/ris-wiki/wiki/reforms-thracian_sica_cavalry_reforms) · Requires [horses](/Tarnholm/ris-wiki/wiki/goods-horses) resource, if not available locally you can build [Fine Horse Exports](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer) to supply it |
 
 </details>
-
-## Description
-
-Mercenary Thracian Sica Cavalry is a reform unit in the region of Thrace. They are protected by Chalcidian and Attic helmets, thureos shields, and greaves. Wearing Thracian patterned tunics, their offensive equipment consists of javelins and the iconic sicas: sharp curved swords that can easily cut off the limbs of any person on the receiving end! These men are a very effective melee unit that can stay in prolonged combat much longer than either lancers or hippakontistai.
-
-### Historical background
-
-The Thracian sica was a curved sword, slightly shorter than the romphaia. The word was probably the Roman name for curved swords and knives in general, as they also called the swords of Thracian gladiators and Celtic knives sicas (Webber, The Gods of Battle (2011), ch. The Sica – Sword or Romphaia?). Similar to the romphaia or the falx, the curve of the sica allowed it to easily cut through limbs. Valerius Maximus (III. 2. 12) says a Thracian rider in the service of the Pergamene usurper Aristonikos cut off the head of the consul Crassus with a sica in 130 BC, and according to 2 Macc. XII, 32-35, in the battle of Marissa in 163 BC, a Thracian horseman in Seleucid service cut off the arm of a Jewish rebel, probably with his sica. It was less unwieldy than a romphaia and thus allowed for better usage on horseback.
-
-The adoption of the thureos (oblong shield) must have happened before the Celtic invasion of Greece in 279 BC, as it appears in earlier sources (Webber (2011) ch. New Shields). A Thracian cavalryman on a tombstone from Abdera is armed with a thureos (Sekunda, Seleucid Army (1993), fig. 22) and Thracian cavalry continued carrying oval shields well into the time of their Roman service (tombstone of Rufus Sita, RIB 121). For clothing, the Thracian sica cavalrymen wear white tunics with black underlayers, and are additionally equipped with greaves (Plut. Aemilius 18, 5), and javelins. Their Chalcidian and Thraco-Attic helmets were widespread in Thrace at the time, as can be seen on the tomb painting of the royal necropolis in Kazanlak and in Thracian findings (Chalcidian helmet in the grave of Seuthes III: Marazov, Philomele's Tongue (2011), p. 174).
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

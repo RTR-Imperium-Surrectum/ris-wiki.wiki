@@ -2,9 +2,13 @@
 
 [← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/towered_forest_elephants_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/towered_forest_elephants.png" alt="Towered Forest Elephants unit card" width="164" align="right"></a>
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/towered_forest_elephants_info.png" alt="Towered Forest Elephants info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/towered_forest_elephants.png" alt="Towered Forest Elephants unit card" width="164" height="224" align="right">
 
 **Class:** heavy · **Category:** cavalry · **Men per unit:** 24
+
+## Description
+
+Elephants are a terrifying spectacle to opposing troops, well able to smash battle lines and toss men aside like dogs.
 
 ## Stats
 
@@ -89,16 +93,12 @@ Any faction holding one of the provinces below can field it.
 
 | Building | Also requires |
 |---|---|
-| Region Information Scroll | Tier 2 Military Industrial Complex · Elephants · not Indian area of recruitment · not Greco bactrian area of recruitment · not Seleucid · not Babylonian area of recruitment · not Syrian area of recruitment · Any Government \| Tier 2 Colony not built |
-| Indirect Rule | Tier 2 Military Industrial Complex · Elephants · Tier 1 Colony |
-| Direct Rule | Tier 2 Military Industrial Complex · Elephants · Tier 1 Colony |
-| Homeland | Tier 2 Military Industrial Complex · Elephants |
-| Region Information Scroll | Tier 2 Military Industrial Complex · Elephants · not Indian area of recruitment · not Greco bactrian area of recruitment · not Seleucid · not Babylonian area of recruitment · not Syrian area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built |
+| [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · Elephants · not [Indian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#indian) · not [Greco Bactrian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#greco-bactrian) · not in a [Seleucid region](/Tarnholm/ris-wiki/wiki/tags-recruitment-other#seleucid) · not [Babylonian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#babylonian) · not [Syrian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#syrian) · Any Government ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) or [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc)) \| [Tier 2 Colony not built](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+| [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · Elephants · [Tier 1 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+| [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · Elephants · [Tier 1 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+| [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · Elephants |
+| [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · Elephants · not [Indian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#indian) · not [Greco Bactrian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#greco-bactrian) · not in a [Seleucid region](/Tarnholm/ris-wiki/wiki/tags-recruitment-other#seleucid) · not [Babylonian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#babylonian) · not [Syrian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#syrian) · [Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta) or [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) \| [Tier 1 Colony not built](/Tarnholm/ris-wiki/wiki/buildings-colony) |
 
 </details>
-
-## Description
-
-Elephants are a terrifying spectacle to opposing troops, well able to smash battle lines and toss men aside like dogs.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

@@ -2,9 +2,27 @@
 
 [← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/indian_elephants_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/indian_elephants.png" alt="Indian War Elephants unit card" width="164" align="right"></a>
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/indian_elephants_info.png" alt="Indian War Elephants info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/indian_elephants.png" alt="Indian War Elephants unit card" width="164" height="224" align="right">
 
 **Class:** heavy · **Category:** cavalry · **Men per unit:** 24
+
+## Description
+
+"The Greek shall come against thee,
+
+The conqueror of the East;
+
+Besides him stalks to battle
+
+The huge earth-shaking beast,
+
+The beast on whom the castle
+
+With all its guards doth stand,
+
+The beast who hath between his eyes
+
+The serpent for a hand."
 
 ## Stats
 
@@ -89,29 +107,11 @@ Any faction holding one of the provinces below can field it.
 
 | Building | Also requires |
 |---|---|
-| Region Information Scroll | Tier 2 Military Industrial Complex · Elephants · not Libyan area of recruitment · not Egyptian area of recruitment · not Numidian area of recruitment · not Ptolemaic · not Ethiopian area of recruitment · not Arab area of recruitment · Dependency only \| Tier 1 Colony not built |
-| Region Information Scroll | Tier 2 Military Industrial Complex · Elephants · not Libyan area of recruitment · not Egyptian area of recruitment · not Numidian area of recruitment · not Ptolemaic · not Ethiopian area of recruitment · not Arab area of recruitment · Any Government \| Tier 2 Colony not built |
-| Direct Rule | Tier 3 Military Industrial Complex · Elephants · Tier 2 Colony |
-| Homeland | Tier 2 Military Industrial Complex · Elephants |
+| [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · Elephants · not [Libyan area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#libyan) · not [Egyptian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#egyptian) · not [Numidian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#numidian) · not in a [Ptolemaic region](/Tarnholm/ris-wiki/wiki/tags-recruitment-other#ptolemaic) · not [Ethiopian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#ethiopian) · not [Arab area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#arab) · [Dependency only](/Tarnholm/ris-wiki/wiki/buildings-governmenta) \| [Tier 1 Colony not built](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+| [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · Elephants · not [Libyan area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#libyan) · not [Egyptian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#egyptian) · not [Numidian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#numidian) · not in a [Ptolemaic region](/Tarnholm/ris-wiki/wiki/tags-recruitment-other#ptolemaic) · not [Ethiopian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#ethiopian) · not [Arab area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#arab) · Any Government ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) or [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc)) \| [Tier 2 Colony not built](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+| [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | [Tier 3 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · Elephants · [Tier 2 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+| [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · Elephants |
 
 </details>
-
-## Description
-
-"The Greek shall come against thee,
-
-The conqueror of the East;
-
-Besides him stalks to battle
-
-The huge earth-shaking beast,
-
-The beast on whom the castle
-
-With all its guards doth stand,
-
-The beast who hath between his eyes
-
-The serpent for a hand."
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

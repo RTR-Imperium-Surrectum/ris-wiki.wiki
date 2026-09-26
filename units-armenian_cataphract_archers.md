@@ -2,9 +2,13 @@
 
 [← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/armenian_cataphract_archers_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/armenian_cataphract_archers.png" alt="Armenian Cataphract Archers unit card" width="164" align="right"></a>
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/armenian_cataphract_archers_info.png" alt="Armenian Cataphract Archers info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/armenian_cataphract_archers.png" alt="Armenian Cataphract Archers unit card" width="164" height="224" align="right">
 
 **Class:** missile · **Category:** cavalry
+
+## Description
+
+Cataphract archers are very heavily armoured, but slow, horse-archers that are almost impervious to attacks and can fight in close combat. They are not as armoured as cataphract lancers, yet most enemy missiles are turned aside quite easily. Mobility and speed have been sacrificed to provide protection. Their composite bows allow them to attack enemies at long range, but they also carry swords so that - if needs be - they can close up and fight hand-to-hand.
 
 ## Stats
 
@@ -83,13 +87,9 @@ A core roster unit for 9 factions, each able to raise it anywhere they hold the 
 
 | Building | Also requires |
 |---|---|
-| Direct Rule | Tier 3 Military Industrial Complex · Tier 2 Colony · Requires horses resource, if not available locally you can build Fine Horse Exports to supply it |
-| Homeland | Tier 2 Military Industrial Complex |
+| [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | [Tier 3 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 2 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) · Requires [horses](/Tarnholm/ris-wiki/wiki/goods-horses) resource, if not available locally you can build [Fine Horse Exports](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer) to supply it |
+| [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) |
 
 </details>
-
-## Description
-
-Cataphract archers are very heavily armoured, but slow, horse-archers that are almost impervious to attacks and can fight in close combat. They are not as armoured as cataphract lancers, yet most enemy missiles are turned aside quite easily. Mobility and speed have been sacrificed to provide protection. Their composite bows allow them to attack enemies at long range, but they also carry swords so that - if needs be - they can close up and fight hand-to-hand.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

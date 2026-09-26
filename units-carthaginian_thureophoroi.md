@@ -2,11 +2,15 @@
 
 [← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/carthaginian_thureophoroi_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/carthaginian_thureophoroi.png" alt="Carthaginian Thureophoroi unit card" width="164" align="right"></a>
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/carthaginian_thureophoroi_info.png" alt="Carthaginian Thureophoroi info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/carthaginian_thureophoroi.png" alt="Carthaginian Thureophoroi unit card" width="164" height="224" align="right">
 
 **Class:** spearmen · **Category:** infantry · **Men per unit:** 40
 
 **Reforms:** Unlocked by [Xanthippos Reforms](/Tarnholm/ris-wiki/wiki/reforms-carthage_reforms_1)
+
+## Description
+
+The main body of the Carthaginian infantry was made up of mercenaries and Libyan allies, but there were also Punic citizens from Carthage and its adjacent cities. The younger and less wealthy fought as infantry, many with equipment similar to Greek and Macedonian Thureophoroi. Their long, oblong shield was probably influenced by contacts with Gallic and Celtiberian mercenaries, and must have been introduced by the time of the First Punic War. It is also possible that Xanthippos of Sparta re-equipped the Carthaginian troops with the Thureos when he retrained them before the Battle of Tunis in 255 BC, but since Lakedaimon did not deploy any Thureophoroi at the time, this is rather unlikely.
 
 ## Stats
 
@@ -85,14 +89,10 @@ A core roster unit for 2 factions, each able to raise it anywhere they hold the 
 
 | Building | Also requires |
 |---|---|
-| Indirect Rule | Garrison Building or Tier 1 Military Industrial Complex · [Xanthippos Reforms](/Tarnholm/ris-wiki/wiki/reforms-carthage_reforms_1) · Tier 1 Colony |
-| Direct Rule | Garrison Building or Tier 1 Military Industrial Complex · [Xanthippos Reforms](/Tarnholm/ris-wiki/wiki/reforms-carthage_reforms_1) · Tier 1 Colony |
-| Homeland | Garrison Building or Tier 1 Military Industrial Complex · [Xanthippos Reforms](/Tarnholm/ris-wiki/wiki/reforms-carthage_reforms_1) |
+| [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) | [Garrison Building](/Tarnholm/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Xanthippos Reforms](/Tarnholm/ris-wiki/wiki/reforms-carthage_reforms_1) · [Tier 1 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+| [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | [Garrison Building](/Tarnholm/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Xanthippos Reforms](/Tarnholm/ris-wiki/wiki/reforms-carthage_reforms_1) · [Tier 1 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+| [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | [Garrison Building](/Tarnholm/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Xanthippos Reforms](/Tarnholm/ris-wiki/wiki/reforms-carthage_reforms_1) |
 
 </details>
-
-## Description
-
-The main body of the Carthaginian infantry was made up of mercenaries and Libyan allies, but there were also Punic citizens from Carthage and its adjacent cities. The younger and less wealthy fought as infantry, many with equipment similar to Greek and Macedonian Thureophoroi. Their long, oblong shield was probably influenced by contacts with Gallic and Celtiberian mercenaries, and must have been introduced by the time of the First Punic War. It is also possible that Xanthippos of Sparta re-equipped the Carthaginian troops with the Thureos when he retrained them before the Battle of Tunis in 255 BC, but since Lakedaimon did not deploy any Thureophoroi at the time, this is rather unlikely.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

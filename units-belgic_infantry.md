@@ -2,9 +2,15 @@
 
 [← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/belgic_infantry_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/belgic_infantry.png" alt="Belgic Infantry unit card" width="164" align="right"></a>
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/belgic_infantry_info.png" alt="Belgic Infantry info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/belgic_infantry.png" alt="Belgic Infantry unit card" width="164" height="224" align="right">
 
 **Class:** spearmen · **Category:** infantry
+
+## Description
+
+The tribes in northern Gaul, like the Arverni in the south of Gaul, are a nation of spears it seems, as every tribe produces men trained to use the spear in some fashion. The Belgic heavy spearman is one such body of warriors with the bonus of being heavily armoured and of a higher calibre than the common spearman. When defending against cavalry, these spearmen brace for the charge, striking without mercy, forcing heavily armoured riders to bring their mounts out of the midst of such turmoil or die. Even the veteran troops of other nations would be hard pressed to overcome them without a struggle. In the normal Celtic formations, its often best to keep these spearmen in reserve, in case any holes open up in their battle line that need brave warriors to plug. If cavalry is present, the spearmen are perfect for marching at both ends of the formation, keeping an eye on any enemy warriors that might try to get around behind their position. Unlike the spearmen of other Celtic nations, these wear leather armour instead of chainmail. This is due to the expensive and rare nature of chainmail in the more remote areas the Belgae call home.
+
+Having a band of these spearmen within Belgae army forces is a must. For an enemy cavalry commander, they might even present the most fearsome Celtic force that can be sent against you. Against foot troops, they are still formidable opponents with their skill with the spear. Though the heavy swordsmen can do much of the same things that the spearman can do offensively, only the heavy spearman can do lethal amounts of damage to all grades of cavalry in a very short period of time while usually avoiding overwhelming injury to its own spear group. Only the elite cavalry forces would cause a potential mounted problem for these warriors.
 
 ## Stats
 
@@ -80,10 +86,10 @@ Any faction holding one of the provinces below can field it.
 
 | Building | Also requires |
 |---|---|
-| Region Information Scroll | Garrison Building or Tier 1 Military Industrial Complex · Belgic area of recruitment · Any Government \| Tier 2 Colony not built |
-| Indirect Rule | Garrison Building or Tier 1 Military Industrial Complex · Tier 1 Colony |
-| Direct Rule | Garrison Building or Tier 1 Military Industrial Complex · Tier 1 Colony |
-| Homeland | Garrison Building or Tier 1 Military Industrial Complex |
+| [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [Garrison Building](/Tarnholm/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Belgic area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#belgic) · Any Government ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) or [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc)) \| [Tier 2 Colony not built](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+| [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) | [Garrison Building](/Tarnholm/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 1 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+| [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | [Garrison Building](/Tarnholm/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 1 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+| [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | [Garrison Building](/Tarnholm/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) |
 
 </details>
 
@@ -94,11 +100,5 @@ Any faction holding one of the provinces below can field it.
 | Zone | Provinces |
 |---|---:|
 | [Belgic](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#belgic) | 27 |
-
-## Description
-
-The tribes in northern Gaul, like the Arverni in the south of Gaul, are a nation of spears it seems, as every tribe produces men trained to use the spear in some fashion. The Belgic heavy spearman is one such body of warriors with the bonus of being heavily armoured and of a higher calibre than the common spearman. When defending against cavalry, these spearmen brace for the charge, striking without mercy, forcing heavily armoured riders to bring their mounts out of the midst of such turmoil or die. Even the veteran troops of other nations would be hard pressed to overcome them without a struggle. In the normal Celtic formations, its often best to keep these spearmen in reserve, in case any holes open up in their battle line that need brave warriors to plug. If cavalry is present, the spearmen are perfect for marching at both ends of the formation, keeping an eye on any enemy warriors that might try to get around behind their position. Unlike the spearmen of other Celtic nations, these wear leather armour instead of chainmail. This is due to the expensive and rare nature of chainmail in the more remote areas the Belgae call home.
-
-Having a band of these spearmen within Belgae army forces is a must. For an enemy cavalry commander, they might even present the most fearsome Celtic force that can be sent against you. Against foot troops, they are still formidable opponents with their skill with the spear. Though the heavy swordsmen can do much of the same things that the spearman can do offensively, only the heavy spearman can do lethal amounts of damage to all grades of cavalry in a very short period of time while usually avoiding overwhelming injury to its own spear group. Only the elite cavalry forces would cause a potential mounted problem for these warriors.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

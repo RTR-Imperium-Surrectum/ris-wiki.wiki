@@ -2,11 +2,15 @@
 
 [← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_iberian_cataphracts_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_iberian_cataphracts.png" alt="Mercenary Albanian Cataphracts unit card" width="164" align="right"></a>
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_iberian_cataphracts_info.png" alt="Mercenary Albanian Cataphracts info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_iberian_cataphracts.png" alt="Mercenary Albanian Cataphracts unit card" width="164" height="224" align="right">
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 
 **Class:** heavy · **Category:** cavalry
+
+## Description
+
+The term Cataphract comes from the Greek, and it means enclosed from all sides. These men and their horses are a perfect example of it. Covered from tail to head with scale, their horses can smash right through an enemy line with few problems. The riders themselves have little to fear, their scale armour protect most of their body, in exception to the legs because it is impossible to lead a horse when the lower half of the body is rigid. When charging, the cataphracts used their six-foot long lance, the kontos, with both hands, resulting in a dreadful chock for the soldiers skewered.
 
 ## Stats
 
@@ -90,9 +94,5 @@ At least one of those pools sells to **any faction** that has an army in range �
 
 > The **Recruitment cost** in the stats table above is the EDU figure the engine uses for
 > building-recruited units. What you actually pay for this unit is the pool price above.
-
-## Description
-
-The term Cataphract comes from the Greek, and it means enclosed from all sides. These men and their horses are a perfect example of it. Covered from tail to head with scale, their horses can smash right through an enemy line with few problems. The riders themselves have little to fear, their scale armour protect most of their body, in exception to the legs because it is impossible to lead a horse when the lower half of the body is rigid. When charging, the cataphracts used their six-foot long lance, the kontos, with both hands, resulting in a dreadful chock for the soldiers skewered.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

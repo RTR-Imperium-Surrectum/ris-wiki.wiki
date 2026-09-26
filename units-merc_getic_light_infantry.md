@@ -2,11 +2,15 @@
 
 [← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_getic_light_infantry_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_getic_light_infantry.png" alt="Mercenary Getic Light Infantry unit card" width="164" align="right"></a>
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_getic_light_infantry_info.png" alt="Mercenary Getic Light Infantry info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_getic_light_infantry.png" alt="Mercenary Getic Light Infantry unit card" width="164" height="224" align="right">
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 
 **Class:** spearmen · **Category:** infantry
+
+## Description
+
+A Getic warband is composed of soldiers and comati (peasants) that are capable of holding their own, although they can be impetuous in nature. These units are comprised of the common people of all Dacian tribes and know full well how to use the terrain to their advantage. Equipped with a spear and shield they can be an effective defender against cavalry. They have a throwing spear similar to the Roman pilum (heavy javelin) and oval shields decorated with a lot of emblems. Some had in the middle a rosette as the symbol of the sun, and some had on their edges decoration with the moon and stars. On other shields we can see a crown of laurel and floral decoration. Most wore hard leather helmets for protection against dangerous blows. Each man had to wear a knife in his left side in all times and come to battle when their nobles asked them to.
 
 ## Stats
 
@@ -87,9 +91,5 @@ At least one of those pools sells to **any faction** that has an army in range �
 
 > The **Recruitment cost** in the stats table above is the EDU figure the engine uses for
 > building-recruited units. What you actually pay for this unit is the pool price above.
-
-## Description
-
-A Getic warband is composed of soldiers and comati (peasants) that are capable of holding their own, although they can be impetuous in nature. These units are comprised of the common people of all Dacian tribes and know full well how to use the terrain to their advantage. Equipped with a spear and shield they can be an effective defender against cavalry. They have a throwing spear similar to the Roman pilum (heavy javelin) and oval shields decorated with a lot of emblems. Some had in the middle a rosette as the symbol of the sun, and some had on their edges decoration with the moon and stars. On other shields we can see a crown of laurel and floral decoration. Most wore hard leather helmets for protection against dangerous blows. Each man had to wear a knife in his left side in all times and come to battle when their nobles asked them to.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

@@ -2,11 +2,15 @@
 
 [← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/legatus_legionis_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/legatus_legionis.png" alt="Legatus Legionis unit card" width="164" align="right"></a>
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/legatus_legionis_info.png" alt="Legatus Legionis info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/legatus_legionis.png" alt="Legatus Legionis unit card" width="164" height="224" align="right">
 
 **Class:** heavy · **Category:** cavalry
 
 **Reforms:** Unlocked by [A New Man: Gaius Marius](/Tarnholm/ris-wiki/wiki/reforms-marian_reforms) _(switched off)_ · Older units become this one with [A New Man: Gaius Marius](/Tarnholm/ris-wiki/wiki/reforms-marian_reforms) _(switched off)_
+
+## Description
+
+After the Marian reforms created a professional system, legions were commanded by a legionary legate (legatus). Six tribunes were still posted to a legion, but their duties and responsibilities had changed. The second in command to the legate was the tribunus laticlavius, a young man of Senatorial rank. He was given this position to learn and watch the actions of the legate. The other five tribunes were slightly lower in rank, and were called the tribuni angusticlavii. These were men of equestrian rank who had seen prior military action.
 
 ## Stats
 
@@ -83,13 +87,9 @@ A core roster unit for 4 factions, each able to raise it anywhere they hold the 
 
 | Building | Also requires |
 |---|---|
-| Direct Rule | Tier 3 Military Industrial Complex · [A New Man: Gaius Marius](/Tarnholm/ris-wiki/wiki/reforms-marian_reforms) · Tier 2 Colony |
-| Homeland | Tier 2 Military Industrial Complex · [A New Man: Gaius Marius](/Tarnholm/ris-wiki/wiki/reforms-marian_reforms) |
+| [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | [Tier 3 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [A New Man: Gaius Marius](/Tarnholm/ris-wiki/wiki/reforms-marian_reforms) · [Tier 2 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+| [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [A New Man: Gaius Marius](/Tarnholm/ris-wiki/wiki/reforms-marian_reforms) |
 
 </details>
-
-## Description
-
-After the Marian reforms created a professional system, legions were commanded by a legionary legate (legatus). Six tribunes were still posted to a legion, but their duties and responsibilities had changed. The second in command to the legate was the tribunus laticlavius, a young man of Senatorial rank. He was given this position to learn and watch the actions of the legate. The other five tribunes were slightly lower in rank, and were called the tribuni angusticlavii. These were men of equestrian rank who had seen prior military action.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

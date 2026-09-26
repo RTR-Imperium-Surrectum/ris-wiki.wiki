@@ -2,11 +2,15 @@
 
 [← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_massaliote_hoplites_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_massaliote_hoplites.png" alt="Mercenary Massaliote Hoplites unit card" width="164" align="right"></a>
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_massaliote_hoplites_info.png" alt="Mercenary Massaliote Hoplites info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_massaliote_hoplites.png" alt="Mercenary Massaliote Hoplites unit card" width="164" height="224" align="right">
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 
 **Class:** spearmen · **Category:** infantry · **Men per unit:** 40
+
+## Description
+
+Massalia finds itself in a difficult position. Being the only major Greek polis in Southern Gaul and being surrounded by various Celtic and Ligurian tribes, it must cement its influence over the strange lands it has colonised. The Massaliote aristocracy has strictly upheld its traditional Ionian laws over the centuries since the foundation of the city around 600 BC. The only way to become a respectable member of the ruling council of 600, the timouchoi, is to have children, thus securing the Greek future, and to be the son of someone who has been a citizen of Massalia for over three generations (Strab. IV.1.4). This conservative practice has made the well-off citizenry a small but proud class of men. Though Massalia’s hoplite force was never huge, possibly counting around 6,000 men at its high-point in the 1st century BC (Dietler, Archaeologies of Colonialism, p. 180), it is battle-hardened from constant fighting with the neighbouring tribes (Iust. 43.3). Demonstrating his traditional ways, the Massaliote hoplite is clad in a Linothorax cuirass, a bronze helmet, and greaves; equipped with a dory (a 2-3m/ 6-9 ft spear), and an aspis, a round shield bearing the Massaliote lion.
 
 ## Stats
 
@@ -75,9 +79,5 @@
 
 This unit is defined as a mercenary but **no mercenary pool anywhere on the map offers
 it**, so there is nowhere on the campaign map to hire it as the mod ships today.
-
-## Description
-
-Massalia finds itself in a difficult position. Being the only major Greek polis in Southern Gaul and being surrounded by various Celtic and Ligurian tribes, it must cement its influence over the strange lands it has colonised. The Massaliote aristocracy has strictly upheld its traditional Ionian laws over the centuries since the foundation of the city around 600 BC. The only way to become a respectable member of the ruling council of 600, the timouchoi, is to have children, thus securing the Greek future, and to be the son of someone who has been a citizen of Massalia for over three generations (Strab. IV.1.4). This conservative practice has made the well-off citizenry a small but proud class of men. Though Massalia’s hoplite force was never huge, possibly counting around 6,000 men at its high-point in the 1st century BC (Dietler, Archaeologies of Colonialism, p. 180), it is battle-hardened from constant fighting with the neighbouring tribes (Iust. 43.3). Demonstrating his traditional ways, the Massaliote hoplite is clad in a Linothorax cuirass, a bronze helmet, and greaves; equipped with a dory (a 2-3m/ 6-9 ft spear), and an aspis, a round shield bearing the Massaliote lion.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

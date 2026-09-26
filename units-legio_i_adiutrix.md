@@ -2,9 +2,13 @@
 
 [← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/legio_i_adiutrix_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/legio_i_adiutrix.png" alt="I Adiutrix Pia Fidelis Bis Constans unit card" width="164" align="right"></a>
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/legio_i_adiutrix_info.png" alt="I Adiutrix Pia Fidelis Bis Constans info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/legio_i_adiutrix.png" alt="I Adiutrix Pia Fidelis Bis Constans unit card" width="164" height="224" align="right">
 
 **Class:** heavy · **Category:** infantry
+
+## Description
+
+Legio I Adiutrix ("assistant"), was a Roman legion formed in 68, possibly by Galba under orders of Nero. The last record mentioning the Adiutrix is in 444, when it was stationed at Brigetio, in the Roman province of Pannonia. The emblem of the legion was a capricorn, used along with the winged horse Pegasus.
 
 ## Stats
 
@@ -73,9 +77,5 @@
 ## Who can recruit it
 
 _No recruitment route for this unit was found in the building files._
-
-## Description
-
-Legio I Adiutrix ("assistant"), was a Roman legion formed in 68, possibly by Galba under orders of Nero. The last record mentioning the Adiutrix is in 444, when it was stationed at Brigetio, in the Roman province of Pannonia. The emblem of the legion was a capricorn, used along with the winged horse Pegasus.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

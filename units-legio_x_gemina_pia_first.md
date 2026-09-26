@@ -2,9 +2,13 @@
 
 [← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/legio_x_gemina_pia_first_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/legio_x_gemina_pia_first.png" alt="X Gemina (Equestris) Pia VI Fidelis VI 1st unit card" width="164" align="right"></a>
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/legio_x_gemina_pia_first_info.png" alt="X Gemina (Equestris) Pia VI Fidelis VI 1st info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/legio_x_gemina_pia_first.png" alt="X Gemina (Equestris) Pia VI Fidelis VI 1st unit card" width="164" height="224" align="right">
 
 **Class:** heavy · **Category:** infantry
+
+## Description
+
+In the Gallic wars, X Equestris played an important role in Caesar's military success and for this reason is sometimes said to have been his favourite. In Caesar's campaigns they were present at the battle against the Nervians, the invasions of Britain, and the siege of Gergovia. They remained faithful to Caesar in the civil war against Pompey, being present in the battles of Pharsalus (49 BC) and Munda (45 BC). In 45 BC Caesar disbanded the legion, giving the veterans farmlands near Narbonne.
 
 ## Stats
 
@@ -73,9 +77,5 @@
 ## Who can recruit it
 
 _No recruitment route for this unit was found in the building files._
-
-## Description
-
-In the Gallic wars, X Equestris played an important role in Caesar's military success and for this reason is sometimes said to have been his favourite. In Caesar's campaigns they were present at the battle against the Nervians, the invasions of Britain, and the siege of Gergovia. They remained faithful to Caesar in the civil war against Pompey, being present in the battles of Pharsalus (49 BC) and Munda (45 BC). In 45 BC Caesar disbanded the legion, giving the veterans farmlands near Narbonne.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

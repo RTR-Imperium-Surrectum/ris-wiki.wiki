@@ -2,9 +2,13 @@
 
 [← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/massaliote_archer_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/massaliote_archer.png" alt="Massaliote Archers unit card" width="164" align="right"></a>
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/massaliote_archer_info.png" alt="Massaliote Archers info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/massaliote_archer.png" alt="Massaliote Archers unit card" width="164" height="224" align="right">
 
 **Class:** missile · **Category:** infantry · **Men per unit:** 40
+
+## Description
+
+Toxotai (archers) were recruited from the lower classes and poorer citizens of Greek societies, who could not afford the full panoply of a Hoplite (Pritchard, Athenian Democracy at War, p. 65). Archery was often considered a cowardly practice, since these soldiers did not adhere to the Greek ideal of bravery and holding the line, but rather ran away in the face of danger and fought from a safe distance. Due to the heavy use of archery in Persian and Scythian armies, the Greeks associated this practice with barbarism, though their own toxotai never reached the professionalism of Persian archers (Pritchard, Athenian Democracy at War, p. 70-72). Nevertheless, toxotai, just like other psiloi, were an important part of Greek armies, as the heavily armoured hoplites were unable to oppose them if they were not supported by light infantry or cavalry of their own. They were especially useful on ships, where they could use the distance to their advantage to kill enemy rowers, sailors, and marines from afar (Pritchard, Athenian Democracy at War, p. 68). These Massaliote archers are armed with bows and daggers and protected by a small round Pelte shields, light Linothorakes, and Pilos helmets.
 
 ## Stats
 
@@ -86,11 +90,11 @@ Any faction holding one of the provinces below can field it.
 
 | Building | Also requires |
 |---|---|
-| Region Information Scroll | Tier 2 Military Industrial Complex · Massaliote area of recruitment · Any Government \| Tier 2 Colony not built |
-| Indirect Rule | Tier 2 Military Industrial Complex · Tier 1 Colony |
-| Direct Rule | Tier 2 Military Industrial Complex · Tier 1 Colony |
-| Homeland | Tier 2 Military Industrial Complex |
-| Region Information Scroll | Tier 2 Military Industrial Complex · Massaliote area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built |
+| [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Massaliote area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#massaliote) · Any Government ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) or [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc)) \| [Tier 2 Colony not built](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+| [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 1 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+| [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 1 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+| [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) |
+| [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Massaliote area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#massaliote) · [Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta) or [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) \| [Tier 1 Colony not built](/Tarnholm/ris-wiki/wiki/buildings-colony) |
 
 </details>
 
@@ -101,9 +105,5 @@ Any faction holding one of the provinces below can field it.
 | Zone | Provinces |
 |---|---:|
 | [Massaliote](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#massaliote) | 3 |
-
-## Description
-
-Toxotai (archers) were recruited from the lower classes and poorer citizens of Greek societies, who could not afford the full panoply of a Hoplite (Pritchard, Athenian Democracy at War, p. 65). Archery was often considered a cowardly practice, since these soldiers did not adhere to the Greek ideal of bravery and holding the line, but rather ran away in the face of danger and fought from a safe distance. Due to the heavy use of archery in Persian and Scythian armies, the Greeks associated this practice with barbarism, though their own toxotai never reached the professionalism of Persian archers (Pritchard, Athenian Democracy at War, p. 70-72). Nevertheless, toxotai, just like other psiloi, were an important part of Greek armies, as the heavily armoured hoplites were unable to oppose them if they were not supported by light infantry or cavalry of their own. They were especially useful on ships, where they could use the distance to their advantage to kill enemy rowers, sailors, and marines from afar (Pritchard, Athenian Democracy at War, p. 68). These Massaliote archers are armed with bows and daggers and protected by a small round Pelte shields, light Linothorakes, and Pilos helmets.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

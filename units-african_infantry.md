@@ -2,11 +2,15 @@
 
 [← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/african_infantry_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/african_infantry.png" alt="African Infantry unit card" width="164" align="right"></a>
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/african_infantry_info.png" alt="African Infantry info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/african_infantry.png" alt="African Infantry unit card" width="164" height="224" align="right">
 
 **Class:** spearmen · **Category:** infantry · **Men per unit:** 40
 
 **Reforms:** Unlocked by [Barcid Reforms](/Tarnholm/ris-wiki/wiki/reforms-carthage_reforms_2)
+
+## Description
+
+Spearmen recruited from the home provinces of the Carthaginian Empire have always been just as key to its success as their excellent cavalry and bountiful mercenaries, and from nowhere more so than Libya. However, the Empire has outlasted its Phoenician forebears, and has been fighting for a long time. When once they fought against African tribal armies or the men of Iberia, now the men of Rome stand in the way as their greatest obstacle.
 
 ## Stats
 
@@ -82,13 +86,9 @@ A core roster unit for 2 factions, each able to raise it anywhere they hold the 
 
 | Building | Also requires |
 |---|---|
-| Direct Rule | Tier 3 Military Industrial Complex · [Barcid Reforms](/Tarnholm/ris-wiki/wiki/reforms-carthage_reforms_2) · Tier 2 Colony |
-| Homeland | Tier 2 Military Industrial Complex · [Barcid Reforms](/Tarnholm/ris-wiki/wiki/reforms-carthage_reforms_2) |
+| [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | [Tier 3 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Barcid Reforms](/Tarnholm/ris-wiki/wiki/reforms-carthage_reforms_2) · [Tier 2 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+| [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Barcid Reforms](/Tarnholm/ris-wiki/wiki/reforms-carthage_reforms_2) |
 
 </details>
-
-## Description
-
-Spearmen recruited from the home provinces of the Carthaginian Empire have always been just as key to its success as their excellent cavalry and bountiful mercenaries, and from nowhere more so than Libya. However, the Empire has outlasted its Phoenician forebears, and has been fighting for a long time. When once they fought against African tribal armies or the men of Iberia, now the men of Rome stand in the way as their greatest obstacle.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

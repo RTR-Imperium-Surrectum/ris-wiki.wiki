@@ -2,11 +2,21 @@
 
 [← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_baktrian_hoplites_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_baktrian_hoplites.png" alt="Mercenary Bactrian Hoplites unit card" width="164" align="right"></a>
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_baktrian_hoplites_info.png" alt="Mercenary Bactrian Hoplites info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_baktrian_hoplites.png" alt="Mercenary Bactrian Hoplites unit card" width="164" height="224" align="right">
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 
 **Class:** spearmen · **Category:** infantry · **Men per unit:** 40
+
+## Description
+
+Bactrian Hoplites are recruited from among the Greek settlers in Bactria, armed with the usual aspis shields, dory spears, and xiphos swords, and protected by linothorakes and Bactrian or Konos helmets. They are best used to hold the line and pin down the enemy, to allow other units to deal the decisive blow. As the citizen militias of Greek poleis all around the ancient world, they can be relied upon to defend their local communities, but often lack the skill and motivation that is essential for long campaigns abroad.
+
+### Historical background
+
+Greek settlement in Bactria was actually older than the campaigns of Alexander, the Persian great-kings having forcibly settled some Ionian Greeks in the region after the Great Ionian Revolt of the 490s BC (Curt. 7.5.28-35). Later, Alexander dotted the Bactrian landscape with a number of Greek colonies, mostly intended to exert Macedonian control over this remote and rebellious region. According to Plutarch, Bactria was the region in which Alexander founded the largest number of settlements (Plut. Mor. 328). Living in these colonies was not very popular, though, resulting in multiple revolts of the colonists, whom are reported to have tried to return to the Mediterranean. After first revolting in 326/25 BC upon the rumour of Alexanders death in India, the colonists of Bactria started another revolt in 323 BC, once they heard of the king’s death in Alexandria. This revolt was brutally repressed on the orders of the regent Perdiccas in 322 BC, resulting in the wholesale slaughter of 20,000 mutinous colonists at the hands of his forces (Diod. 18.7.1-9). The mere fact that this disastrous battle did not spell the end of Greek life in Bactria hints at the scale of Greek settlement in the region.
+
+The Greek influence in Bactria remained strong until at least the late second century BC, when the first Chinese explorer entered the region and named it Dayuan, which can reasonably be assumed to stem from a transliteration of the Iranian word Yona, meaning Greek (Yang, Chinese Historical Sources and the Greeks (2020), p. 447). Therefore, we have decided to include a Bactrian hoplite unit in RIS, resembling the classic Greek infantry found in poleis across the ancient world.
 
 ## Stats
 
@@ -75,15 +85,5 @@
 
 This unit is defined as a mercenary but **no mercenary pool anywhere on the map offers
 it**, so there is nowhere on the campaign map to hire it as the mod ships today.
-
-## Description
-
-Bactrian Hoplites are recruited from among the Greek settlers in Bactria, armed with the usual aspis shields, dory spears, and xiphos swords, and protected by linothorakes and Bactrian or Konos helmets. They are best used to hold the line and pin down the enemy, to allow other units to deal the decisive blow. As the citizen militias of Greek poleis all around the ancient world, they can be relied upon to defend their local communities, but often lack the skill and motivation that is essential for long campaigns abroad.
-
-### Historical background
-
-Greek settlement in Bactria was actually older than the campaigns of Alexander, the Persian great-kings having forcibly settled some Ionian Greeks in the region after the Great Ionian Revolt of the 490s BC (Curt. 7.5.28-35). Later, Alexander dotted the Bactrian landscape with a number of Greek colonies, mostly intended to exert Macedonian control over this remote and rebellious region. According to Plutarch, Bactria was the region in which Alexander founded the largest number of settlements (Plut. Mor. 328). Living in these colonies was not very popular, though, resulting in multiple revolts of the colonists, whom are reported to have tried to return to the Mediterranean. After first revolting in 326/25 BC upon the rumour of Alexanders death in India, the colonists of Bactria started another revolt in 323 BC, once they heard of the king’s death in Alexandria. This revolt was brutally repressed on the orders of the regent Perdiccas in 322 BC, resulting in the wholesale slaughter of 20,000 mutinous colonists at the hands of his forces (Diod. 18.7.1-9). The mere fact that this disastrous battle did not spell the end of Greek life in Bactria hints at the scale of Greek settlement in the region.
-
-The Greek influence in Bactria remained strong until at least the late second century BC, when the first Chinese explorer entered the region and named it Dayuan, which can reasonably be assumed to stem from a transliteration of the Iranian word Yona, meaning Greek (Yang, Chinese Historical Sources and the Greeks (2020), p. 447). Therefore, we have decided to include a Bactrian hoplite unit in RIS, resembling the classic Greek infantry found in poleis across the ancient world.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

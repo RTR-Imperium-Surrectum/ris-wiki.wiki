@@ -2,11 +2,15 @@
 
 [← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_brittonic_swordsmen_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_brittonic_swordsmen.png" alt="Mercenary Brittonic Swordsmen unit card" width="164" align="right"></a>
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_brittonic_swordsmen_info.png" alt="Mercenary Brittonic Swordsmen info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_brittonic_swordsmen.png" alt="Mercenary Brittonic Swordsmen unit card" width="164" height="224" align="right">
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 
 **Class:** light · **Category:** infantry · **Men per unit:** 60
+
+## Description
+
+The Celts were excellent swordsmen and feared throughout Europe and the Mediterranean; they were at the forefront of any Celtic army and widely found as mercenaries. The Celts were "… madly fond of war, high spirited and quick to battle…" (Strabo, Geog., 4.4.2).
 
 ## Stats
 
@@ -94,9 +98,5 @@ _…and 15 more._
 
 > The **Recruitment cost** in the stats table above is the EDU figure the engine uses for
 > building-recruited units. What you actually pay for this unit is the pool price above.
-
-## Description
-
-The Celts were excellent swordsmen and feared throughout Europe and the Mediterranean; they were at the forefront of any Celtic army and widely found as mercenaries. The Celts were "… madly fond of war, high spirited and quick to battle…" (Strabo, Geog., 4.4.2).
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

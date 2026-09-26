@@ -2,11 +2,15 @@
 
 [← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/warband_frameae_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/warband_frameae.png" alt="Warband (Frameae) unit card" width="164" align="right"></a>
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/warband_frameae_info.png" alt="Warband (Frameae) info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/warband_frameae.png" alt="Warband (Frameae) unit card" width="164" height="224" align="right">
 
 **Class:** heavy · **Category:** infantry
 
 **Reforms:** Unlocked by [Rise of the Warbands](/Tarnholm/ris-wiki/wiki/reforms-suebi_reforms_1)
+
+## Description
+
+Continuous warfare against Romans and other Germanics gave rise to a new type of warrior organization: The warband. It appears the warband emerged as a military unit in the first century AD.  And by the time of Tacitus, the warbands were an integral part of Germanic warfare. These warbands consisted of professional soldiers who did not work, but solely fought – and feasted. Somewhat paradoxically, these full-time soldiers seems to have been less coordinated than the traditional freemen formations. Instead they prioritized individual martial prowess and battlefield heroics. Still, man for man, they were better fighters than the average freeman, even if their armaments initially differed little from that of the freemen armies.
 
 ## Stats
 
@@ -83,14 +87,10 @@ A core roster unit for 14 factions, each able to raise it anywhere they hold the
 
 | Building | Also requires |
 |---|---|
-| Indirect Rule | Tier 2 Military Industrial Complex · [Rise of the Warbands](/Tarnholm/ris-wiki/wiki/reforms-suebi_reforms_1) · Tier 1 Colony |
-| Direct Rule | Tier 2 Military Industrial Complex · [Rise of the Warbands](/Tarnholm/ris-wiki/wiki/reforms-suebi_reforms_1) · Tier 1 Colony |
-| Homeland | Tier 2 Military Industrial Complex · [Rise of the Warbands](/Tarnholm/ris-wiki/wiki/reforms-suebi_reforms_1) |
+| [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Rise of the Warbands](/Tarnholm/ris-wiki/wiki/reforms-suebi_reforms_1) · [Tier 1 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+| [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Rise of the Warbands](/Tarnholm/ris-wiki/wiki/reforms-suebi_reforms_1) · [Tier 1 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+| [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Rise of the Warbands](/Tarnholm/ris-wiki/wiki/reforms-suebi_reforms_1) |
 
 </details>
-
-## Description
-
-Continuous warfare against Romans and other Germanics gave rise to a new type of warrior organization: The warband. It appears the warband emerged as a military unit in the first century AD.  And by the time of Tacitus, the warbands were an integral part of Germanic warfare. These warbands consisted of professional soldiers who did not work, but solely fought – and feasted. Somewhat paradoxically, these full-time soldiers seems to have been less coordinated than the traditional freemen formations. Instead they prioritized individual martial prowess and battlefield heroics. Still, man for man, they were better fighters than the average freeman, even if their armaments initially differed little from that of the freemen armies.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

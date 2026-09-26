@@ -2,11 +2,15 @@
 
 [← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_aestian_clubmen_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_aestian_clubmen.png" alt="Mercenary Aestian Clubmen unit card" width="164" align="right"></a>
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_aestian_clubmen_info.png" alt="Mercenary Aestian Clubmen info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_aestian_clubmen.png" alt="Mercenary Aestian Clubmen unit card" width="164" height="224" align="right">
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 
 **Class:** spearmen · **Category:** infantry
+
+## Description
+
+Tacitus wrote that the Aestii lacked iron weaponry; making do with wooden clubs for offense, and boar talismans for defense. Despite their humble armaments, the Aestii must have fielded a formidable force: For the priceless amber, glaesum, washing up on Aestii shores, was coveted by all, and yet, the Aestii remained independent.
 
 ## Stats
 
@@ -87,9 +91,5 @@ At least one of those pools sells to **any faction** that has an army in range �
 
 > The **Recruitment cost** in the stats table above is the EDU figure the engine uses for
 > building-recruited units. What you actually pay for this unit is the pool price above.
-
-## Description
-
-Tacitus wrote that the Aestii lacked iron weaponry; making do with wooden clubs for offense, and boar talismans for defense. Despite their humble armaments, the Aestii must have fielded a formidable force: For the priceless amber, glaesum, washing up on Aestii shores, was coveted by all, and yet, the Aestii remained independent.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

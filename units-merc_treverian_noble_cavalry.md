@@ -2,11 +2,15 @@
 
 [← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-<a href="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_treverian_noble_cavalry_info.png" title="Click for the info card"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_treverian_noble_cavalry.png" alt="Mercenary Celtic Cavalry unit card" width="164" align="right"></a>
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_treverian_noble_cavalry_info.png" alt="Mercenary Celtic Cavalry info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_treverian_noble_cavalry.png" alt="Mercenary Celtic Cavalry unit card" width="164" height="224" align="right">
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 
 **Class:** light · **Category:** cavalry
+
+## Description
+
+Coming directly from the skilful trainers and veteran cavalry, the Treveri cavalryman will sometimes have need for better protection, such as helmets and larger shields, when going off to war. When they equip themselves in this manner, the medium cavalry wing is born. Their helmets are of true Gallic make and model. Such superior helmets of Gallic make and design were adopted by the Romans eventually. The Gallic saddle enables a more effective strike from the rider's weapons as they are extremely secure and firmly placed in the saddle than riders in common saddles. For the sake of speed, these horsemen do not wear armor, instead they rest all hopes of victory on their skill with their javelins, raining them down upon their targets, and when those are used up, they bring their close combat spear to arms and continue the fight in that manner.
 
 ## Stats
 
@@ -95,9 +99,5 @@ _…and 191 more._
 
 > The **Recruitment cost** in the stats table above is the EDU figure the engine uses for
 > building-recruited units. What you actually pay for this unit is the pool price above.
-
-## Description
-
-Coming directly from the skilful trainers and veteran cavalry, the Treveri cavalryman will sometimes have need for better protection, such as helmets and larger shields, when going off to war. When they equip themselves in this manner, the medium cavalry wing is born. Their helmets are of true Gallic make and model. Such superior helmets of Gallic make and design were adopted by the Romans eventually. The Gallic saddle enables a more effective strike from the rider's weapons as they are extremely secure and firmly placed in the saddle than riders in common saddles. For the sake of speed, these horsemen do not wear armor, instead they rest all hopes of victory on their skill with their javelins, raining them down upon their targets, and when those are used up, they bring their close combat spear to arms and continue the fight in that manner.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
